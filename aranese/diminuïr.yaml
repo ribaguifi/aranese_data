@@ -43,7 +43,7 @@ conjugations:
     - auec diminuït
     - auérem diminuït
     - auéretz diminuït
-    - auren diminuït
+    - aueren diminuït
     futur:
     - diminuïré
     - diminuïràs
@@ -55,31 +55,16 @@ conjugations:
     - aurè diminuït
     - auràs diminuït
     - aurà diminuït
-    - aurem diminuït
-    - auretz diminuït
+    - auram diminuït
+    - auratz diminuït
     - auràn diminuït
-  subjunctiu:
-    present:
-    - diminuïria
-    - diminuïries
-    - diminuïrie
-    - diminuïríem
-    - diminuïríetz
-    - diminuïrien
-    passat compausat:
-    - auria diminuït
-    - auries diminuït
-    - aurie diminuït
-    - auríem diminuït
-    - auríetz diminuït
-    - aurien diminuït
   imperatiu:
     present:
     - diminuïsca
     - diminuïsques
     - diminuïsque
-    - diminuïsgam
-    - diminuïsgatz
+    - diminuïgam
+    - diminuïgatz
     - diminuïsquen
     passat compausat:
     - aja diminuït
@@ -102,4 +87,19 @@ conjugations:
     - auéssem diminuït
     - auéssetz diminuït
     - auessen diminuït
+  subjunctiu:
+    present:
+    - diminuïria
+    - diminuïries
+    - diminuïrie
+    - diminuïríem
+    - diminuïríetz
+    - diminuïrien
+    passat compausat:
+    - auria diminuït
+    - auries diminuït
+    - aurie diminuït
+    - auríem diminuït
+    - auríetz diminuït
+    - aurien diminuït
 notes: ''

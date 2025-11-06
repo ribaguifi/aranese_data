@@ -43,7 +43,7 @@ conjugations:
     - auec retalhat
     - auérem retalhat
     - auéretz retalhat
-    - auren retalhat
+    - aueren retalhat
     futur:
     - retalharè
     - retalharàs
@@ -55,9 +55,24 @@ conjugations:
     - aurè retalhat
     - auràs retalhat
     - aurà retalhat
-    - aurem retalhat
-    - auretz retalhat
+    - auram retalhat
+    - auratz retalhat
     - auràn retalhat
+  subjunctiu:
+    present:
+    - retalharia
+    - retalharies
+    - retalharie
+    - retalharíem
+    - retalharíetz
+    - retalharien
+    passat compausat:
+    - auria retalhat
+    - auries retalhat
+    - aurie retalhat
+    - auríem retalhat
+    - auríetz retalhat
+    - aurien retalhat
   imperatiu:
     present:
     - retalha
@@ -87,19 +102,4 @@ conjugations:
     - auéssem retalhat
     - auéssetz retalhat
     - auessen retalhat
-  subjunctiu:
-    present:
-    - retalharia
-    - retalharies
-    - retalharie
-    - retalharíem
-    - retalharíetz
-    - retalharien
-    passat compausat:
-    - auria retalhat
-    - auries retalhat
-    - aurie retalhat
-    - auríem retalhat
-    - auríetz retalhat
-    - aurien retalhat
 notes: ''

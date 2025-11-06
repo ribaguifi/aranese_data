@@ -43,7 +43,7 @@ conjugations:
     - auec votat
     - auérem votat
     - auéretz votat
-    - auren votat
+    - aueren votat
     futur:
     - votarè
     - votaràs
@@ -55,24 +55,9 @@ conjugations:
     - aurè votat
     - auràs votat
     - aurà votat
-    - aurem votat
-    - auretz votat
+    - auram votat
+    - auratz votat
     - auràn votat
-  subjunctiu:
-    present:
-    - votaria
-    - votaries
-    - votarie
-    - votaríem
-    - votaríetz
-    - votarien
-    passat compausat:
-    - auria votat
-    - auries votat
-    - aurie votat
-    - auríem votat
-    - auríetz votat
-    - aurien votat
   imperatiu:
     present:
     - vòta
@@ -102,4 +87,19 @@ conjugations:
     - auéssem votat
     - auéssetz votat
     - auessen votat
+  subjunctiu:
+    present:
+    - votaria
+    - votaries
+    - votarie
+    - votaríem
+    - votaríetz
+    - votarien
+    passat compausat:
+    - auria votat
+    - auries votat
+    - aurie votat
+    - auríem votat
+    - auríetz votat
+    - aurien votat
 notes: ''

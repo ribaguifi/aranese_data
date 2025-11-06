@@ -43,7 +43,7 @@ conjugations:
     - auec ratificat
     - auérem ratificat
     - auéretz ratificat
-    - auren ratificat
+    - aueren ratificat
     futur:
     - ratificarè
     - ratificaràs
@@ -55,9 +55,24 @@ conjugations:
     - aurè ratificat
     - auràs ratificat
     - aurà ratificat
-    - aurem ratificat
-    - auretz ratificat
+    - auram ratificat
+    - auratz ratificat
     - auràn ratificat
+  subjunctiu:
+    present:
+    - ratificaria
+    - ratificaries
+    - ratificarie
+    - ratificaríem
+    - ratificaríetz
+    - ratificarien
+    passat compausat:
+    - auria ratificat
+    - auries ratificat
+    - aurie ratificat
+    - auríem ratificat
+    - auríetz ratificat
+    - aurien ratificat
   imperatiu:
     present:
     - ratifica
@@ -87,19 +102,4 @@ conjugations:
     - auéssem ratificat
     - auéssetz ratificat
     - auessen ratificat
-  subjunctiu:
-    present:
-    - ratificaria
-    - ratificaries
-    - ratificarie
-    - ratificaríem
-    - ratificaríetz
-    - ratificarien
-    passat compausat:
-    - auria ratificat
-    - auries ratificat
-    - aurie ratificat
-    - auríem ratificat
-    - auríetz ratificat
-    - aurien ratificat
 notes: ''

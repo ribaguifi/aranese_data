@@ -43,7 +43,7 @@ conjugations:
     - auec nheuat
     - auérem nheuat
     - auéretz nheuat
-    - auren nheuat
+    - aueren nheuat
     futur:
     - nheuarè
     - nheuaràs
@@ -55,9 +55,24 @@ conjugations:
     - aurè nheuat
     - auràs nheuat
     - aurà nheuat
-    - aurem nheuat
-    - auretz nheuat
+    - auram nheuat
+    - auratz nheuat
     - auràn nheuat
+  subjunctiu:
+    present:
+    - nheuaria
+    - nheuaries
+    - nheuarie
+    - nheuaríem
+    - nheuaríetz
+    - nheuarien
+    passat compausat:
+    - auria nheuat
+    - auries nheuat
+    - aurie nheuat
+    - auríem nheuat
+    - auríetz nheuat
+    - aurien nheuat
   imperatiu:
     present:
     - nhèua
@@ -87,19 +102,4 @@ conjugations:
     - auéssem nheuat
     - auéssetz nheuat
     - auessen nheuat
-  subjunctiu:
-    present:
-    - nheuaria
-    - nheuaries
-    - nheuarie
-    - nheuaríem
-    - nheuaríetz
-    - nheuarien
-    passat compausat:
-    - auria nheuat
-    - auries nheuat
-    - aurie nheuat
-    - auríem nheuat
-    - auríetz nheuat
-    - aurien nheuat
 notes: ''

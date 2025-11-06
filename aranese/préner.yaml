@@ -34,16 +34,16 @@ conjugations:
     - prení
     - prenís o preneres
     - prenec
-    - prenéren
+    - prenérem
     - prenéretz
-    - prenéren
+    - preneren
     preterit anterior:
     - auí prenut o prengut o pres
     - auís prenut o prengut o pres
     - auec prenut o prengut o pres
     - auérem prenut o prengut o pres
     - auéretz prenut o prengut o pres
-    - auren prenut o prengut o pres
+    - aueren prenut o prengut o pres
     futur:
     - prenerè
     - preneràs
@@ -55,30 +55,15 @@ conjugations:
     - aurè prenut o prengut o pres
     - auràs prenut o prengut o pres
     - aurà prenut o prengut o pres
-    - aurem prenut o prengut o pres
-    - auretz prenut o prengut o pres
+    - auram prenut o prengut o pres
+    - auratz prenut o prengut o pres
     - auràn prenut o prengut o pres
-  subjunctiu:
-    present:
-    - preneria
-    - preneries
-    - prenerie
-    - preneríen
-    - preneríetz
-    - prenerien
-    passat compausat:
-    - auria prenut o prengut o pres
-    - auries prenut o prengut o pres
-    - aurie prenut o prengut o pres
-    - auríem prenut o prengut o pres
-    - auríetz prenut o prengut o pres
-    - aurien prenut o prengut o pres
   imperatiu:
     present:
     - prena o prenga
-    - prenes o prengues
+    - pren
     - prene o prengue
-    - prenam o prengam
+    - prenem o prenam o prengam
     - prenatz o prengatz
     - prenen o prenguen
     passat compausat:
@@ -102,4 +87,19 @@ conjugations:
     - auéssem prenut o prengut o pres
     - auéssetz prenut o prengut o pres
     - auessen prenut o prengut o pres
+  subjunctiu:
+    present:
+    - preneria
+    - preneries
+    - prenerie
+    - preneríen
+    - preneríetz
+    - prenerien
+    passat compausat:
+    - auria prenut o prengut o pres
+    - auries prenut o prengut o pres
+    - aurie prenut o prengut o pres
+    - auríem prenut o prengut o pres
+    - auríetz prenut o prengut o pres
+    - aurien prenut o prengut o pres
 notes: ''

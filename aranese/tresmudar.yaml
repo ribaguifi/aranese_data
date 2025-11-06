@@ -43,7 +43,7 @@ conjugations:
     - auec tresmudat
     - auérem tresmudat
     - auéretz tresmudat
-    - auren tresmudat
+    - aueren tresmudat
     futur:
     - tresmudarè
     - tresmudaràs
@@ -55,24 +55,9 @@ conjugations:
     - aurè tresmudat
     - auràs tresmudat
     - aurà tresmudat
-    - aurem tresmudat
-    - auretz tresmudat
+    - auram tresmudat
+    - auratz tresmudat
     - auràn tresmudat
-  subjunctiu:
-    present:
-    - tresmudaria
-    - tresmudaries
-    - tresmudarie
-    - tresmudaríem
-    - tresmudaríetz
-    - tresmudarien
-    passat compausat:
-    - auria tresmudat
-    - auries tresmudat
-    - aurie tresmudat
-    - auríem tresmudat
-    - auríetz tresmudat
-    - aurien tresmudat
   imperatiu:
     present:
     - tresmuda
@@ -102,4 +87,19 @@ conjugations:
     - auéssem tresmudat
     - auéssetz tresmudat
     - auessen tresmudat
+  subjunctiu:
+    present:
+    - tresmudaria
+    - tresmudaries
+    - tresmudarie
+    - tresmudaríem
+    - tresmudaríetz
+    - tresmudarien
+    passat compausat:
+    - auria tresmudat
+    - auries tresmudat
+    - aurie tresmudat
+    - auríem tresmudat
+    - auríetz tresmudat
+    - aurien tresmudat
 notes: ''

@@ -43,7 +43,7 @@ conjugations:
     - auec polluït
     - auérem polluït
     - auéretz polluït
-    - auren polluït
+    - aueren polluït
     futur:
     - polluïré
     - polluïràs
@@ -55,31 +55,16 @@ conjugations:
     - aurè polluït
     - auràs polluït
     - aurà polluït
-    - aurem polluït
-    - auretz polluït
+    - auram polluït
+    - auratz polluït
     - auràn polluït
-  subjunctiu:
-    present:
-    - polluïria
-    - polluïries
-    - polluïrie
-    - polluïríem
-    - polluïríetz
-    - polluïrien
-    passat compausat:
-    - auria polluït
-    - auries polluït
-    - aurie polluït
-    - auríem polluït
-    - auríetz polluït
-    - aurien polluït
   imperatiu:
     present:
     - polluïsca
     - polluïsques
     - polluïsque
-    - polluïsgam
-    - polluïsgatz
+    - polluïgam
+    - polluïgatz
     - polluïsquen
     passat compausat:
     - aja polluït
@@ -102,4 +87,19 @@ conjugations:
     - auéssem polluït
     - auéssetz polluït
     - auessen polluït
+  subjunctiu:
+    present:
+    - polluïria
+    - polluïries
+    - polluïrie
+    - polluïríem
+    - polluïríetz
+    - polluïrien
+    passat compausat:
+    - auria polluït
+    - auries polluït
+    - aurie polluït
+    - auríem polluït
+    - auríetz polluït
+    - aurien polluït
 notes: ''

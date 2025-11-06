@@ -43,7 +43,7 @@ conjugations:
     - auec sometut
     - auérem sometut
     - auéretz sometut
-    - auren sometut
+    - aueren sometut
     futur:
     - someterè
     - someteràs
@@ -55,24 +55,9 @@ conjugations:
     - aurè sometut
     - auràs sometut
     - aurà sometut
-    - aurem sometut
-    - auretz sometut
+    - auram sometut
+    - auratz sometut
     - auràn sometut
-  subjunctiu:
-    present:
-    - someteria
-    - someteries
-    - someterie
-    - someteríem
-    - someteríetz
-    - someterien
-    passat compausat:
-    - auria sometut
-    - auries sometut
-    - aurie sometut
-    - auríem sometut
-    - auríetz sometut
-    - aurien sometut
   imperatiu:
     present:
     - someta
@@ -102,4 +87,19 @@ conjugations:
     - auéssem sometut
     - auéssetz sometut
     - auessen sometut
+  subjunctiu:
+    present:
+    - someteria
+    - someteries
+    - someterie
+    - someteríem
+    - someteríetz
+    - someterien
+    passat compausat:
+    - auria sometut
+    - auries sometut
+    - aurie sometut
+    - auríem sometut
+    - auríetz sometut
+    - aurien sometut
 notes: ''

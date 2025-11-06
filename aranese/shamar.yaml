@@ -43,7 +43,7 @@ conjugations:
     - auec shamat
     - auérem shamat
     - auéretz shamat
-    - auren shamat
+    - aueren shamat
     futur:
     - shamarè
     - shamaràs
@@ -55,24 +55,9 @@ conjugations:
     - aurè shamat
     - auràs shamat
     - aurà shamat
-    - aurem shamat
-    - auretz shamat
+    - auram shamat
+    - auratz shamat
     - auràn shamat
-  subjunctiu:
-    present:
-    - shamaria
-    - shamaries
-    - shamarie
-    - shamaríem
-    - shamaríetz
-    - shamarien
-    passat compausat:
-    - auria shamat
-    - auries shamat
-    - aurie shamat
-    - auríem shamat
-    - auríetz shamat
-    - aurien shamat
   imperatiu:
     present:
     - shama
@@ -102,4 +87,19 @@ conjugations:
     - auéssem shamat
     - auéssetz shamat
     - auessen shamat
+  subjunctiu:
+    present:
+    - shamaria
+    - shamaries
+    - shamarie
+    - shamaríem
+    - shamaríetz
+    - shamarien
+    passat compausat:
+    - auria shamat
+    - auries shamat
+    - aurie shamat
+    - auríem shamat
+    - auríetz shamat
+    - aurien shamat
 notes: ''

@@ -43,7 +43,7 @@ conjugations:
     - auec instruït
     - auérem instruït
     - auéretz instruït
-    - auren instruït
+    - aueren instruït
     futur:
     - instruïré
     - instruïràs
@@ -55,31 +55,16 @@ conjugations:
     - aurè instruït
     - auràs instruït
     - aurà instruït
-    - aurem instruït
-    - auretz instruït
+    - auram instruït
+    - auratz instruït
     - auràn instruït
-  subjunctiu:
-    present:
-    - instruïria
-    - instruïries
-    - instruïrie
-    - instruïríem
-    - instruïríetz
-    - instruïrien
-    passat compausat:
-    - auria instruït
-    - auries instruït
-    - aurie instruït
-    - auríem instruït
-    - auríetz instruït
-    - aurien instruït
   imperatiu:
     present:
     - instruïsca
     - instruïsques
     - instruïsque
-    - instruïsgam
-    - instruïsgatz
+    - instruïgam
+    - instruïgatz
     - instruïsquen
     passat compausat:
     - aja instruït
@@ -102,4 +87,19 @@ conjugations:
     - auéssem instruït
     - auéssetz instruït
     - auessen instruït
+  subjunctiu:
+    present:
+    - instruïria
+    - instruïries
+    - instruïrie
+    - instruïríem
+    - instruïríetz
+    - instruïrien
+    passat compausat:
+    - auria instruït
+    - auries instruït
+    - aurie instruït
+    - auríem instruït
+    - auríetz instruït
+    - aurien instruït
 notes: ''

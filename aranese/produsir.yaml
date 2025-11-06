@@ -43,7 +43,7 @@ conjugations:
     - auec produsit
     - auérem produsit
     - auéretz produsit
-    - auren produsit
+    - aueren produsit
     futur:
     - produsirè
     - produsiràs
@@ -55,9 +55,24 @@ conjugations:
     - aurè produsit
     - auràs produsit
     - aurà produsit
-    - aurem produsit
-    - auretz produsit
+    - auram produsit
+    - auratz produsit
     - auràn produsit
+  subjunctiu:
+    present:
+    - produsiria
+    - produsiries
+    - produsirie
+    - produsiríem
+    - produsiríetz
+    - produsirien
+    passat compausat:
+    - auria produsit
+    - auries produsit
+    - aurie produsit
+    - auríem produsit
+    - auríetz produsit
+    - aurien produsit
   imperatiu:
     present:
     - produsisca
@@ -87,19 +102,4 @@ conjugations:
     - auéssem produsit
     - auéssetz produsit
     - auessen produsit
-  subjunctiu:
-    present:
-    - produsiria
-    - produsiries
-    - produsirie
-    - produsiríem
-    - produsiríetz
-    - produsirien
-    passat compausat:
-    - auria produsit
-    - auries produsit
-    - aurie produsit
-    - auríem produsit
-    - auríetz produsit
-    - aurien produsit
 notes: ''

@@ -43,7 +43,7 @@ conjugations:
     - auec repoblat
     - auérem repoblat
     - auéretz repoblat
-    - auren repoblat
+    - aueren repoblat
     futur:
     - repoblarè
     - repoblaràs
@@ -55,9 +55,24 @@ conjugations:
     - aurè repoblat
     - auràs repoblat
     - aurà repoblat
-    - aurem repoblat
-    - auretz repoblat
+    - auram repoblat
+    - auratz repoblat
     - auràn repoblat
+  subjunctiu:
+    present:
+    - repoblaria
+    - repoblaries
+    - repoblarie
+    - repoblaríem
+    - repoblaríetz
+    - repoblarien
+    passat compausat:
+    - auria repoblat
+    - auries repoblat
+    - aurie repoblat
+    - auríem repoblat
+    - auríetz repoblat
+    - aurien repoblat
   imperatiu:
     present:
     - repòbla
@@ -87,19 +102,4 @@ conjugations:
     - auéssem repoblat
     - auéssetz repoblat
     - auessen repoblat
-  subjunctiu:
-    present:
-    - repoblaria
-    - repoblaries
-    - repoblarie
-    - repoblaríem
-    - repoblaríetz
-    - repoblarien
-    passat compausat:
-    - auria repoblat
-    - auries repoblat
-    - aurie repoblat
-    - auríem repoblat
-    - auríetz repoblat
-    - aurien repoblat
 notes: ''

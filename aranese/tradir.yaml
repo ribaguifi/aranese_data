@@ -43,7 +43,7 @@ conjugations:
     - auec tradit
     - auérem tradit
     - auéretz tradit
-    - auren tradit
+    - aueren tradit
     futur:
     - tradirè
     - tradiràs
@@ -55,24 +55,9 @@ conjugations:
     - aurè tradit
     - auràs tradit
     - aurà tradit
-    - aurem tradit
-    - auretz tradit
+    - auram tradit
+    - auratz tradit
     - auràn tradit
-  subjunctiu:
-    present:
-    - tradiria
-    - tradiries
-    - tradirie
-    - tradiríem
-    - tradiríetz
-    - tradirien
-    passat compausat:
-    - auria tradit
-    - auries tradit
-    - aurie tradit
-    - auríem tradit
-    - auríetz tradit
-    - aurien tradit
   imperatiu:
     present:
     - tradisca
@@ -102,4 +87,19 @@ conjugations:
     - auéssem tradit
     - auéssetz tradit
     - auessen tradit
+  subjunctiu:
+    present:
+    - tradiria
+    - tradiries
+    - tradirie
+    - tradiríem
+    - tradiríetz
+    - tradirien
+    passat compausat:
+    - auria tradit
+    - auries tradit
+    - aurie tradit
+    - auríem tradit
+    - auríetz tradit
+    - aurien tradit
 notes: ''

@@ -43,7 +43,7 @@ conjugations:
     - auec remat
     - auérem remat
     - auéretz remat
-    - auren remat
+    - aueren remat
     futur:
     - remarè
     - remaràs
@@ -55,9 +55,24 @@ conjugations:
     - aurè remat
     - auràs remat
     - aurà remat
-    - aurem remat
-    - auretz remat
+    - auram remat
+    - auratz remat
     - auràn remat
+  subjunctiu:
+    present:
+    - remaria
+    - remaries
+    - remarie
+    - remaríem
+    - remaríetz
+    - remarien
+    passat compausat:
+    - auria remat
+    - auries remat
+    - aurie remat
+    - auríem remat
+    - auríetz remat
+    - aurien remat
   imperatiu:
     present:
     - rema
@@ -87,19 +102,4 @@ conjugations:
     - auéssem remat
     - auéssetz remat
     - auessen remat
-  subjunctiu:
-    present:
-    - remaria
-    - remaries
-    - remarie
-    - remaríem
-    - remaríetz
-    - remarien
-    passat compausat:
-    - auria remat
-    - auries remat
-    - aurie remat
-    - auríem remat
-    - auríetz remat
-    - aurien remat
 notes: ''

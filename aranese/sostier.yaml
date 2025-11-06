@@ -43,7 +43,7 @@ conjugations:
     - auec sostengut
     - auérem sostengut
     - auéretz sostengut
-    - auren sostengut
+    - aueren sostengut
     futur:
     - sostierè
     - sostieràs
@@ -55,24 +55,9 @@ conjugations:
     - aurè sostengut
     - auràs sostengut
     - aurà sostengut
-    - aurem sostengut
-    - auretz sostengut
+    - auram sostengut
+    - auratz sostengut
     - auràn sostengut
-  subjunctiu:
-    present:
-    - sostieria
-    - sostieries
-    - sostierie
-    - sostieríem
-    - sostieríetz
-    - sostierien
-    passat compausat:
-    - auria sostengut
-    - auries sostengut
-    - aurie sostengut
-    - auríem sostengut
-    - auríetz sostengut
-    - aurien sostengut
   imperatiu:
     present:
     - sostenga
@@ -102,4 +87,19 @@ conjugations:
     - auéssem sostengut
     - auéssetz sostengut
     - auessen sostengut
+  subjunctiu:
+    present:
+    - sostieria
+    - sostieries
+    - sostierie
+    - sostieríem
+    - sostieríetz
+    - sostierien
+    passat compausat:
+    - auria sostengut
+    - auries sostengut
+    - aurie sostengut
+    - auríem sostengut
+    - auríetz sostengut
+    - aurien sostengut
 notes: ''

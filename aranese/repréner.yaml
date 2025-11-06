@@ -10,12 +10,12 @@ conjugations:
     - reprenetz
     - reprenen
     passat compausat:
-    - è reprenut o reprengut o repres
-    - as reprenut o reprengut o repres
-    - a reprenut o reprengut o repres
-    - auem reprenut o reprengut o repres
-    - auetz reprenut o reprengut o repres
-    - an reprenut o reprengut o repres
+    - è reprenut o reprengut o représ
+    - as reprenut o reprengut o représ
+    - a reprenut o reprengut o représ
+    - auem reprenut o reprengut o représ
+    - auetz reprenut o reprengut o représ
+    - an reprenut o reprengut o représ
     imperfècte:
     - reprenia o repreneva
     - reprenies o repreneves
@@ -24,40 +24,69 @@ conjugations:
     - repreníetz o reprenévetz
     - reprenien o repreneven
     plus-que-perfècte:
-    - auia reprenut o reprengut o repres
-    - auies reprenut o reprengut o repres
-    - auie reprenut o reprengut o repres
-    - auíem reprenut o reprengut o repres
-    - auíetz reprenut o reprengut o repres
-    - auien reprenut o reprengut o repres
+    - auia reprenut o reprengut o représ
+    - auies reprenut o reprengut o représ
+    - auie reprenut o reprengut o représ
+    - auíem reprenut o reprengut o représ
+    - auíetz reprenut o reprengut o représ
+    - auien reprenut o reprengut o représ
     preterit:
     - reprení
     - reprenís o repreneres
     - reprenec
-    - reprenéren
+    - reprenérem
     - reprenéretz
-    - reprenéren
+    - repreneren
     preterit anterior:
-    - auí reprenut o reprengut o repres
-    - auís reprenut o reprengut o repres
-    - auec reprenut o reprengut o repres
-    - auérem reprenut o reprengut o repres
-    - auéretz reprenut o reprengut o repres
-    - auren reprenut o reprengut o repres
+    - auí reprenut o reprengut o représ
+    - auís reprenut o reprengut o représ
+    - auec reprenut o reprengut o représ
+    - auérem reprenut o reprengut o représ
+    - auéretz reprenut o reprengut o représ
+    - aueren reprenut o reprengut o représ
     futur:
     - reprenerè
     - repreneràs
     - reprenerà
-    - repreneran
+    - repreneram
     - repreneratz
     - repreneràn
     futur anterior:
-    - aurè reprenut o reprengut o repres
-    - auràs reprenut o reprengut o repres
-    - aurà reprenut o reprengut o repres
-    - aurem reprenut o reprengut o repres
-    - auretz reprenut o reprengut o repres
-    - auràn reprenut o reprengut o repres
+    - aurè reprenut o reprengut o représ
+    - auràs reprenut o reprengut o représ
+    - aurà reprenut o reprengut o représ
+    - auram reprenut o reprengut o représ
+    - auratz reprenut o reprengut o représ
+    - auràn reprenut o reprengut o représ
+  imperatiu:
+    present:
+    - reprena o reprenga
+    - repren
+    - reprene o reprengue
+    - reprenem o reprenam o reprengam
+    - reprenetz
+    - reprenen o reprenguen
+    passat compausat:
+    - aja reprenut o reprengut o représ
+    - ages reprenut o reprengut o représ
+    - age reprenut o reprengut o représ
+    - ajam reprenut o reprengut o représ
+    - ajatz reprenut o reprengut o représ
+    - agen reprenut o reprengut o représ
+    imperfècte:
+    - reprenessa
+    - reprenesses
+    - reprenesse
+    - reprenéssem
+    - reprenéssetz
+    - reprenessen
+    plus-que-perfècte:
+    - auessa reprenut o reprengut o représ
+    - auesses reprenut o reprengut o représ
+    - auesse reprenut o reprengut o représ
+    - auéssem reprenut o reprengut o représ
+    - auéssetz reprenut o reprengut o représ
+    - auessen reprenut o reprengut o représ
   subjunctiu:
     present:
     - repreneria
@@ -67,39 +96,10 @@ conjugations:
     - repreneríetz
     - reprenerien
     passat compausat:
-    - auria reprenut o reprengut o repres
-    - auries reprenut o reprengut o repres
-    - aurie reprenut o reprengut o repres
-    - auríem reprenut o reprengut o repres
-    - auríetz reprenut o reprengut o repres
-    - aurien reprenut o reprengut o repres
-  imperatiu:
-    present:
-    - reprena o reprenga
-    - reprenes o reprengues
-    - reprene o reprengue
-    - reprenam o reprengam
-    - reprenatz o reprengatz
-    - reprenen o reprenguen
-    passat compausat:
-    - aja reprenut o reprengut o repres
-    - ages reprenut o reprengut o repres
-    - age reprenut o reprengut o repres
-    - ajam reprenut o reprengut o repres
-    - ajatz reprenut o reprengut o repres
-    - agen reprenut o reprengut o repres
-    imperfècte:
-    - reprenessa
-    - reprenesses
-    - reprenesse
-    - reprenéssem
-    - reprenéssetz
-    - reprenessen
-    plus-que-perfècte:
-    - auessa reprenut o reprengut o repres
-    - auesses reprenut o reprengut o repres
-    - auesse reprenut o reprengut o repres
-    - auéssem reprenut o reprengut o repres
-    - auéssetz reprenut o reprengut o repres
-    - auessen reprenut o reprengut o repres
+    - auria reprenut o reprengut o représ
+    - auries reprenut o reprengut o représ
+    - aurie reprenut o reprengut o représ
+    - auríem reprenut o reprengut o représ
+    - auríetz reprenut o reprengut o représ
+    - aurien reprenut o reprengut o représ
 notes: ''

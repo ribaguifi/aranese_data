@@ -43,7 +43,7 @@ conjugations:
     - auec quiquiriquejat
     - auérem quiquiriquejat
     - auéretz quiquiriquejat
-    - auren quiquiriquejat
+    - aueren quiquiriquejat
     futur:
     - quiquiriquejarè
     - quiquiriquejaràs
@@ -55,9 +55,24 @@ conjugations:
     - aurè quiquiriquejat
     - auràs quiquiriquejat
     - aurà quiquiriquejat
-    - aurem quiquiriquejat
-    - auretz quiquiriquejat
+    - auram quiquiriquejat
+    - auratz quiquiriquejat
     - auràn quiquiriquejat
+  subjunctiu:
+    present:
+    - quiquiriquejaria
+    - quiquiriquejaries
+    - quiquiriquejarie
+    - quiquiriquejaríem
+    - quiquiriquejaríetz
+    - quiquiriquejarien
+    passat compausat:
+    - auria quiquiriquejat
+    - auries quiquiriquejat
+    - aurie quiquiriquejat
+    - auríem quiquiriquejat
+    - auríetz quiquiriquejat
+    - aurien quiquiriquejat
   imperatiu:
     present:
     - quiquiriqueja
@@ -87,19 +102,4 @@ conjugations:
     - auéssem quiquiriquejat
     - auéssetz quiquiriquejat
     - auessen quiquiriquejat
-  subjunctiu:
-    present:
-    - quiquiriquejaria
-    - quiquiriquejaries
-    - quiquiriquejarie
-    - quiquiriquejaríem
-    - quiquiriquejaríetz
-    - quiquiriquejarien
-    passat compausat:
-    - auria quiquiriquejat
-    - auries quiquiriquejat
-    - aurie quiquiriquejat
-    - auríem quiquiriquejat
-    - auríetz quiquiriquejat
-    - aurien quiquiriquejat
 notes: ''

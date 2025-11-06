@@ -43,7 +43,7 @@ conjugations:
     - auec hèt
     - auérem hèt
     - auéretz hèt
-    - auren hèt
+    - aueren hèt
     futur:
     - harè
     - haràs
@@ -55,9 +55,24 @@ conjugations:
     - aurè hèt
     - auràs hèt
     - aurà hèt
-    - aurem hèt
-    - auretz hèt
+    - auram hèt
+    - auratz hèt
     - auràn hèt
+  subjunctiu:
+    present:
+    - haria
+    - haries
+    - harie
+    - haríem
+    - haríetz
+    - harien
+    passat compausat:
+    - auria hèt
+    - auries hèt
+    - aurie hèt
+    - auríem hèt
+    - auríetz hèt
+    - aurien hèt
   imperatiu:
     present:
     - hèsca
@@ -87,19 +102,4 @@ conjugations:
     - auéssem hèt
     - auéssetz hèt
     - auessen hèt
-  subjunctiu:
-    present:
-    - haria
-    - haries
-    - harie
-    - haríem
-    - haríetz
-    - harien
-    passat compausat:
-    - auria hèt
-    - auries hèt
-    - aurie hèt
-    - auríem hèt
-    - auríetz hèt
-    - aurien hèt
 notes: ''

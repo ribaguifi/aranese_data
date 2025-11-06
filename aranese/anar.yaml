@@ -1,6 +1,35 @@
 verb: anar
 model: ''
 conjugations:
+  imperatiu:
+    present:
+    - vaja
+    - vè o vè’n
+    - vage
+    - anem
+    - anetz
+    - vagen
+    passat compausat:
+    - aja anat
+    - ages anat
+    - age anat
+    - ajam anat
+    - ajatz anat
+    - agen anat
+    imperfècte:
+    - anèssa
+    - anèsses
+    - anèsse
+    - anèssem
+    - anèssetz
+    - anèssen
+    plus-que-perfècte:
+    - auessa anat
+    - auesses anat
+    - auesse anat
+    - auéssem anat
+    - auéssetz anat
+    - auessen anat
   indicatiu:
     present:
     - vau
@@ -43,7 +72,7 @@ conjugations:
     - auec anat
     - auérem anat
     - auéretz anat
-    - auren anat
+    - aueren anat
     futur:
     - anarè
     - anaràs
@@ -55,8 +84,8 @@ conjugations:
     - aurè anat
     - auràs anat
     - aurà anat
-    - aurem anat
-    - auretz anat
+    - auram anat
+    - auratz anat
     - auràn anat
   subjunctiu:
     present:
@@ -73,33 +102,4 @@ conjugations:
     - auríem anat
     - auríetz anat
     - aurien anat
-  imperatiu:
-    present:
-    - vaja
-    - vages
-    - vage
-    - anem
-    - anetz
-    - vagen
-    passat compausat:
-    - aja anat
-    - ages anat
-    - age anat
-    - ajam anat
-    - ajatz anat
-    - agen anat
-    imperfècte:
-    - anèssa
-    - anèsses
-    - anèsse
-    - anèssem
-    - anèssetz
-    - anèssen
-    plus-que-perfècte:
-    - auessa anat
-    - auesses anat
-    - auesse anat
-    - auéssem anat
-    - auéssetz anat
-    - auessen anat
 notes: ''

@@ -43,7 +43,7 @@ conjugations:
     - auec retorçut
     - auérem retorçut
     - auéretz retorçut
-    - auren retorçut
+    - aueren retorçut
     futur:
     - retorcerè
     - retorceràs
@@ -55,9 +55,24 @@ conjugations:
     - aurè retorçut
     - auràs retorçut
     - aurà retorçut
-    - aurem retorçut
-    - auretz retorçut
+    - auram retorçut
+    - auratz retorçut
     - auràn retorçut
+  subjunctiu:
+    present:
+    - retorceria
+    - retorceries
+    - retorcerie
+    - retorceríem
+    - retorceríetz
+    - retorcerien
+    passat compausat:
+    - auria retorçut
+    - auries retorçut
+    - aurie retorçut
+    - auríem retorçut
+    - auríetz retorçut
+    - aurien retorçut
   imperatiu:
     present:
     - retòrça
@@ -87,19 +102,4 @@ conjugations:
     - auéssem retorçut
     - auéssetz retorçut
     - auessen retorçut
-  subjunctiu:
-    present:
-    - retorceria
-    - retorceries
-    - retorcerie
-    - retorceríem
-    - retorceríetz
-    - retorcerien
-    passat compausat:
-    - auria retorçut
-    - auries retorçut
-    - aurie retorçut
-    - auríem retorçut
-    - auríetz retorçut
-    - aurien retorçut
 notes: ''

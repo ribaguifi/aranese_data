@@ -43,7 +43,7 @@ conjugations:
     - auec penjat
     - auérem penjat
     - auéretz penjat
-    - auren penjat
+    - aueren penjat
     futur:
     - penjarè
     - penjaràs
@@ -55,9 +55,24 @@ conjugations:
     - aurè penjat
     - auràs penjat
     - aurà penjat
-    - aurem penjat
-    - auretz penjat
+    - auram penjat
+    - auratz penjat
     - auràn penjat
+  subjunctiu:
+    present:
+    - penjaria
+    - penjaries
+    - penjarie
+    - penjaríem
+    - penjaríetz
+    - penjarien
+    passat compausat:
+    - auria penjat
+    - auries penjat
+    - aurie penjat
+    - auríem penjat
+    - auríetz penjat
+    - aurien penjat
   imperatiu:
     present:
     - penja
@@ -87,19 +102,4 @@ conjugations:
     - auéssem penjat
     - auéssetz penjat
     - auessen penjat
-  subjunctiu:
-    present:
-    - penjaria
-    - penjaries
-    - penjarie
-    - penjaríem
-    - penjaríetz
-    - penjarien
-    passat compausat:
-    - auria penjat
-    - auries penjat
-    - aurie penjat
-    - auríem penjat
-    - auríetz penjat
-    - aurien penjat
 notes: ''

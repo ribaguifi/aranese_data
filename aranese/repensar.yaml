@@ -43,7 +43,7 @@ conjugations:
     - auec repensat
     - auérem repensat
     - auéretz repensat
-    - auren repensat
+    - aueren repensat
     futur:
     - repensarè
     - repensaràs
@@ -55,9 +55,24 @@ conjugations:
     - aurè repensat
     - auràs repensat
     - aurà repensat
-    - aurem repensat
-    - auretz repensat
+    - auram repensat
+    - auratz repensat
     - auràn repensat
+  subjunctiu:
+    present:
+    - repensaria
+    - repensaries
+    - repensarie
+    - repensaríem
+    - repensaríetz
+    - repensarien
+    passat compausat:
+    - auria repensat
+    - auries repensat
+    - aurie repensat
+    - auríem repensat
+    - auríetz repensat
+    - aurien repensat
   imperatiu:
     present:
     - repensa
@@ -87,19 +102,4 @@ conjugations:
     - auéssem repensat
     - auéssetz repensat
     - auessen repensat
-  subjunctiu:
-    present:
-    - repensaria
-    - repensaries
-    - repensarie
-    - repensaríem
-    - repensaríetz
-    - repensarien
-    passat compausat:
-    - auria repensat
-    - auries repensat
-    - aurie repensat
-    - auríem repensat
-    - auríetz repensat
-    - aurien repensat
 notes: ''

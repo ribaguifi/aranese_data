@@ -34,8 +34,8 @@ conjugations:
     - proroguè
     - proroguès o proroguères
     - proroguèc
-    - proroguèm
-    - proroguètz
+    - proroguèrem
+    - proroguèretz
     - proroguèren
     preterit anterior:
     - auí prorogat
@@ -43,7 +43,7 @@ conjugations:
     - auec prorogat
     - auérem prorogat
     - auéretz prorogat
-    - auren prorogat
+    - aueren prorogat
     futur:
     - prorogarè
     - prorogaràs
@@ -55,9 +55,24 @@ conjugations:
     - aurè prorogat
     - auràs prorogat
     - aurà prorogat
-    - aurem prorogat
-    - auretz prorogat
+    - auram prorogat
+    - auratz prorogat
     - auràn prorogat
+  subjunctiu:
+    present:
+    - prorogaria
+    - prorogaries
+    - prorogarie
+    - prorogaríem
+    - prorogaríetz
+    - prorogarien
+    passat compausat:
+    - auria prorogat
+    - auries prorogat
+    - aurie prorogat
+    - auríem prorogat
+    - auríetz prorogat
+    - aurien prorogat
   imperatiu:
     present:
     - proròga
@@ -87,19 +102,4 @@ conjugations:
     - auéssem prorogat
     - auéssetz prorogat
     - auessen prorogat
-  subjunctiu:
-    present:
-    - prorogaria
-    - prorogaries
-    - prorogarie
-    - prorogaríem
-    - prorogaríetz
-    - prorogarien
-    passat compausat:
-    - auria prorogat
-    - auries prorogat
-    - aurie prorogat
-    - auríem prorogat
-    - auríetz prorogat
-    - aurien prorogat
 notes: ''

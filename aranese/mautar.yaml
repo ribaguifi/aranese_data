@@ -43,7 +43,7 @@ conjugations:
     - auec mautat
     - auérem mautat
     - auéretz mautat
-    - auren mautat
+    - aueren mautat
     futur:
     - mautarè
     - mautaràs
@@ -55,24 +55,9 @@ conjugations:
     - aurè mautat
     - auràs mautat
     - aurà mautat
-    - aurem mautat
-    - auretz mautat
+    - auram mautat
+    - auratz mautat
     - auràn mautat
-  subjunctiu:
-    present:
-    - mautaria
-    - mautaries
-    - mautarie
-    - mautaríem
-    - mautaríetz
-    - mautarien
-    passat compausat:
-    - auria mautat
-    - auries mautat
-    - aurie mautat
-    - auríem mautat
-    - auríetz mautat
-    - aurien mautat
   imperatiu:
     present:
     - mauta
@@ -102,4 +87,19 @@ conjugations:
     - auéssem mautat
     - auéssetz mautat
     - auessen mautat
+  subjunctiu:
+    present:
+    - mautaria
+    - mautaries
+    - mautarie
+    - mautaríem
+    - mautaríetz
+    - mautarien
+    passat compausat:
+    - auria mautat
+    - auries mautat
+    - aurie mautat
+    - auríem mautat
+    - auríetz mautat
+    - aurien mautat
 notes: ''

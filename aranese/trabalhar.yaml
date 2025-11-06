@@ -43,7 +43,7 @@ conjugations:
     - auec trabalhat
     - auérem trabalhat
     - auéretz trabalhat
-    - auren trabalhat
+    - aueren trabalhat
     futur:
     - trabalharè
     - trabalharàs
@@ -55,24 +55,9 @@ conjugations:
     - aurè trabalhat
     - auràs trabalhat
     - aurà trabalhat
-    - aurem trabalhat
-    - auretz trabalhat
+    - auram trabalhat
+    - auratz trabalhat
     - auràn trabalhat
-  subjunctiu:
-    present:
-    - trabalharia
-    - trabalharies
-    - trabalharie
-    - trabalharíem
-    - trabalharíetz
-    - trabalharien
-    passat compausat:
-    - auria trabalhat
-    - auries trabalhat
-    - aurie trabalhat
-    - auríem trabalhat
-    - auríetz trabalhat
-    - aurien trabalhat
   imperatiu:
     present:
     - trabalha
@@ -102,4 +87,19 @@ conjugations:
     - auéssem trabalhat
     - auéssetz trabalhat
     - auessen trabalhat
+  subjunctiu:
+    present:
+    - trabalharia
+    - trabalharies
+    - trabalharie
+    - trabalharíem
+    - trabalharíetz
+    - trabalharien
+    passat compausat:
+    - auria trabalhat
+    - auries trabalhat
+    - aurie trabalhat
+    - auríem trabalhat
+    - auríetz trabalhat
+    - aurien trabalhat
 notes: ''

@@ -43,7 +43,7 @@ conjugations:
     - auec pogut o podut
     - auérem pogut o podut
     - auéretz pogut o podut
-    - auren pogut o podut
+    - aueren pogut o podut
     futur:
     - poderè o poirè
     - poderàs o poiràs
@@ -55,9 +55,24 @@ conjugations:
     - aurè pogut o podut
     - auràs pogut o podut
     - aurà pogut o podut
-    - aurem pogut o podut
-    - auretz pogut o podut
+    - auram pogut o podut
+    - auratz pogut o podut
     - auràn pogut o podut
+  subjunctiu:
+    present:
+    - poderia o poiria
+    - poderies o poiries
+    - poderie o poirie
+    - poderíem o poiríem
+    - poderíetz o poiríetz
+    - poderien o poirien
+    passat compausat:
+    - auria pogut o podut
+    - auries pogut o podut
+    - aurie pogut o podut
+    - auríem pogut o podut
+    - auríetz pogut o podut
+    - aurien pogut o podut
   imperatiu:
     present:
     - poga o posca
@@ -87,19 +102,4 @@ conjugations:
     - auéssem pogut o podut
     - auéssetz pogut o podut
     - auessen pogut o podut
-  subjunctiu:
-    present:
-    - poderia o poiria
-    - poderies o poiries
-    - poderie o poirie
-    - poderíem o poiríem
-    - poderíetz o poiríetz
-    - poderien o poirien
-    passat compausat:
-    - auria pogut o podut
-    - auries pogut o podut
-    - aurie pogut o podut
-    - auríem pogut o podut
-    - auríetz pogut o podut
-    - aurien pogut o podut
 notes: ''

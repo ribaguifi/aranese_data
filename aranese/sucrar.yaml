@@ -43,7 +43,7 @@ conjugations:
     - auec sucrat
     - auérem sucrat
     - auéretz sucrat
-    - auren sucrat
+    - aueren sucrat
     futur:
     - sucrarè
     - sucraràs
@@ -55,24 +55,9 @@ conjugations:
     - aurè sucrat
     - auràs sucrat
     - aurà sucrat
-    - aurem sucrat
-    - auretz sucrat
+    - auram sucrat
+    - auratz sucrat
     - auràn sucrat
-  subjunctiu:
-    present:
-    - sucraria
-    - sucraries
-    - sucrarie
-    - sucraríem
-    - sucraríetz
-    - sucrarien
-    passat compausat:
-    - auria sucrat
-    - auries sucrat
-    - aurie sucrat
-    - auríem sucrat
-    - auríetz sucrat
-    - aurien sucrat
   imperatiu:
     present:
     - sucra
@@ -102,4 +87,19 @@ conjugations:
     - auéssem sucrat
     - auéssetz sucrat
     - auessen sucrat
+  subjunctiu:
+    present:
+    - sucraria
+    - sucraries
+    - sucrarie
+    - sucraríem
+    - sucraríetz
+    - sucrarien
+    passat compausat:
+    - auria sucrat
+    - auries sucrat
+    - aurie sucrat
+    - auríem sucrat
+    - auríetz sucrat
+    - aurien sucrat
 notes: ''

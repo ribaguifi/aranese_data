@@ -43,7 +43,7 @@ conjugations:
     - auec ressorgit
     - auérem ressorgit
     - auéretz ressorgit
-    - auren ressorgit
+    - aueren ressorgit
     futur:
     - ressorgirè
     - ressorgiràs
@@ -55,9 +55,24 @@ conjugations:
     - aurè ressorgit
     - auràs ressorgit
     - aurà ressorgit
-    - aurem ressorgit
-    - auretz ressorgit
+    - auram ressorgit
+    - auratz ressorgit
     - auràn ressorgit
+  subjunctiu:
+    present:
+    - ressorgiria
+    - ressorgiries
+    - ressorgirie
+    - ressorgiríem
+    - ressorgiríetz
+    - ressorgirien
+    passat compausat:
+    - auria ressorgit
+    - auries ressorgit
+    - aurie ressorgit
+    - auríem ressorgit
+    - auríetz ressorgit
+    - aurien ressorgit
   imperatiu:
     present:
     - ressorgisca
@@ -87,19 +102,4 @@ conjugations:
     - auéssem ressorgit
     - auéssetz ressorgit
     - auessen ressorgit
-  subjunctiu:
-    present:
-    - ressorgiria
-    - ressorgiries
-    - ressorgirie
-    - ressorgiríem
-    - ressorgiríetz
-    - ressorgirien
-    passat compausat:
-    - auria ressorgit
-    - auries ressorgit
-    - aurie ressorgit
-    - auríem ressorgit
-    - auríetz ressorgit
-    - aurien ressorgit
 notes: ''

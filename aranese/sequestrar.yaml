@@ -43,7 +43,7 @@ conjugations:
     - auec sequestrat
     - auérem sequestrat
     - auéretz sequestrat
-    - auren sequestrat
+    - aueren sequestrat
     futur:
     - sequestrarè
     - sequestraràs
@@ -55,24 +55,9 @@ conjugations:
     - aurè sequestrat
     - auràs sequestrat
     - aurà sequestrat
-    - aurem sequestrat
-    - auretz sequestrat
+    - auram sequestrat
+    - auratz sequestrat
     - auràn sequestrat
-  subjunctiu:
-    present:
-    - sequestraria
-    - sequestraries
-    - sequestrarie
-    - sequestraríem
-    - sequestraríetz
-    - sequestrarien
-    passat compausat:
-    - auria sequestrat
-    - auries sequestrat
-    - aurie sequestrat
-    - auríem sequestrat
-    - auríetz sequestrat
-    - aurien sequestrat
   imperatiu:
     present:
     - sequèstra
@@ -102,4 +87,19 @@ conjugations:
     - auéssem sequestrat
     - auéssetz sequestrat
     - auessen sequestrat
+  subjunctiu:
+    present:
+    - sequestraria
+    - sequestraries
+    - sequestrarie
+    - sequestraríem
+    - sequestraríetz
+    - sequestrarien
+    passat compausat:
+    - auria sequestrat
+    - auries sequestrat
+    - aurie sequestrat
+    - auríem sequestrat
+    - auríetz sequestrat
+    - aurien sequestrat
 notes: ''

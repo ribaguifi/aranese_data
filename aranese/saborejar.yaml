@@ -43,7 +43,7 @@ conjugations:
     - auec saborejat
     - auérem saborejat
     - auéretz saborejat
-    - auren saborejat
+    - aueren saborejat
     futur:
     - saborejarè
     - saborejaràs
@@ -55,24 +55,9 @@ conjugations:
     - aurè saborejat
     - auràs saborejat
     - aurà saborejat
-    - aurem saborejat
-    - auretz saborejat
+    - auram saborejat
+    - auratz saborejat
     - auràn saborejat
-  subjunctiu:
-    present:
-    - saborejaria
-    - saborejaries
-    - saborejarie
-    - saborejaríem
-    - saborejaríetz
-    - saborejarien
-    passat compausat:
-    - auria saborejat
-    - auries saborejat
-    - aurie saborejat
-    - auríem saborejat
-    - auríetz saborejat
-    - aurien saborejat
   imperatiu:
     present:
     - saboreja
@@ -102,4 +87,19 @@ conjugations:
     - auéssem saborejat
     - auéssetz saborejat
     - auessen saborejat
+  subjunctiu:
+    present:
+    - saborejaria
+    - saborejaries
+    - saborejarie
+    - saborejaríem
+    - saborejaríetz
+    - saborejarien
+    passat compausat:
+    - auria saborejat
+    - auries saborejat
+    - aurie saborejat
+    - auríem saborejat
+    - auríetz saborejat
+    - aurien saborejat
 notes: ''

@@ -43,7 +43,7 @@ conjugations:
     - auec tapat
     - auérem tapat
     - auéretz tapat
-    - auren tapat
+    - aueren tapat
     futur:
     - taparè
     - taparàs
@@ -55,24 +55,9 @@ conjugations:
     - aurè tapat
     - auràs tapat
     - aurà tapat
-    - aurem tapat
-    - auretz tapat
+    - auram tapat
+    - auratz tapat
     - auràn tapat
-  subjunctiu:
-    present:
-    - taparia
-    - taparies
-    - taparie
-    - taparíem
-    - taparíetz
-    - taparien
-    passat compausat:
-    - auria tapat
-    - auries tapat
-    - aurie tapat
-    - auríem tapat
-    - auríetz tapat
-    - aurien tapat
   imperatiu:
     present:
     - tapa
@@ -102,4 +87,19 @@ conjugations:
     - auéssem tapat
     - auéssetz tapat
     - auessen tapat
+  subjunctiu:
+    present:
+    - taparia
+    - taparies
+    - taparie
+    - taparíem
+    - taparíetz
+    - taparien
+    passat compausat:
+    - auria tapat
+    - auries tapat
+    - aurie tapat
+    - auríem tapat
+    - auríetz tapat
+    - aurien tapat
 notes: ''

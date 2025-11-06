@@ -43,7 +43,7 @@ conjugations:
     - auec respectat
     - auérem respectat
     - auéretz respectat
-    - auren respectat
+    - aueren respectat
     futur:
     - respectarè
     - respectaràs
@@ -55,9 +55,24 @@ conjugations:
     - aurè respectat
     - auràs respectat
     - aurà respectat
-    - aurem respectat
-    - auretz respectat
+    - auram respectat
+    - auratz respectat
     - auràn respectat
+  subjunctiu:
+    present:
+    - respectaria
+    - respectaries
+    - respectarie
+    - respectaríem
+    - respectaríetz
+    - respectarien
+    passat compausat:
+    - auria respectat
+    - auries respectat
+    - aurie respectat
+    - auríem respectat
+    - auríetz respectat
+    - aurien respectat
   imperatiu:
     present:
     - respècta
@@ -87,19 +102,4 @@ conjugations:
     - auéssem respectat
     - auéssetz respectat
     - auessen respectat
-  subjunctiu:
-    present:
-    - respectaria
-    - respectaries
-    - respectarie
-    - respectaríem
-    - respectaríetz
-    - respectarien
-    passat compausat:
-    - auria respectat
-    - auries respectat
-    - aurie respectat
-    - auríem respectat
-    - auríetz respectat
-    - aurien respectat
 notes: ''

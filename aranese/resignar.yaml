@@ -43,7 +43,7 @@ conjugations:
     - auec resignat
     - auérem resignat
     - auéretz resignat
-    - auren resignat
+    - aueren resignat
     futur:
     - resignarè
     - resignaràs
@@ -55,9 +55,24 @@ conjugations:
     - aurè resignat
     - auràs resignat
     - aurà resignat
-    - aurem resignat
-    - auretz resignat
+    - auram resignat
+    - auratz resignat
     - auràn resignat
+  subjunctiu:
+    present:
+    - resignaria
+    - resignaries
+    - resignarie
+    - resignaríem
+    - resignaríetz
+    - resignarien
+    passat compausat:
+    - auria resignat
+    - auries resignat
+    - aurie resignat
+    - auríem resignat
+    - auríetz resignat
+    - aurien resignat
   imperatiu:
     present:
     - resigna
@@ -87,19 +102,4 @@ conjugations:
     - auéssem resignat
     - auéssetz resignat
     - auessen resignat
-  subjunctiu:
-    present:
-    - resignaria
-    - resignaries
-    - resignarie
-    - resignaríem
-    - resignaríetz
-    - resignarien
-    passat compausat:
-    - auria resignat
-    - auries resignat
-    - aurie resignat
-    - auríem resignat
-    - auríetz resignat
-    - aurien resignat
 notes: ''

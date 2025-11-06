@@ -43,7 +43,7 @@ conjugations:
     - auec retractat
     - auérem retractat
     - auéretz retractat
-    - auren retractat
+    - aueren retractat
     futur:
     - retractarè
     - retractaràs
@@ -55,9 +55,24 @@ conjugations:
     - aurè retractat
     - auràs retractat
     - aurà retractat
-    - aurem retractat
-    - auretz retractat
+    - auram retractat
+    - auratz retractat
     - auràn retractat
+  subjunctiu:
+    present:
+    - retractaria
+    - retractaries
+    - retractarie
+    - retractaríem
+    - retractaríetz
+    - retractarien
+    passat compausat:
+    - auria retractat
+    - auries retractat
+    - aurie retractat
+    - auríem retractat
+    - auríetz retractat
+    - aurien retractat
   imperatiu:
     present:
     - retracta
@@ -87,19 +102,4 @@ conjugations:
     - auéssem retractat
     - auéssetz retractat
     - auessen retractat
-  subjunctiu:
-    present:
-    - retractaria
-    - retractaries
-    - retractarie
-    - retractaríem
-    - retractaríetz
-    - retractarien
-    passat compausat:
-    - auria retractat
-    - auries retractat
-    - aurie retractat
-    - auríem retractat
-    - auríetz retractat
-    - aurien retractat
 notes: ''

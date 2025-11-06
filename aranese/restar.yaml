@@ -43,7 +43,7 @@ conjugations:
     - auec restat
     - auérem restat
     - auéretz restat
-    - auren restat
+    - aueren restat
     futur:
     - restarè
     - restaràs
@@ -55,9 +55,24 @@ conjugations:
     - aurè restat
     - auràs restat
     - aurà restat
-    - aurem restat
-    - auretz restat
+    - auram restat
+    - auratz restat
     - auràn restat
+  subjunctiu:
+    present:
+    - restaria
+    - restaries
+    - restarie
+    - restaríem
+    - restaríetz
+    - restarien
+    passat compausat:
+    - auria restat
+    - auries restat
+    - aurie restat
+    - auríem restat
+    - auríetz restat
+    - aurien restat
   imperatiu:
     present:
     - rèsta
@@ -87,19 +102,4 @@ conjugations:
     - auéssem restat
     - auéssetz restat
     - auessen restat
-  subjunctiu:
-    present:
-    - restaria
-    - restaries
-    - restarie
-    - restaríem
-    - restaríetz
-    - restarien
-    passat compausat:
-    - auria restat
-    - auries restat
-    - aurie restat
-    - auríem restat
-    - auríetz restat
-    - aurien restat
 notes: ''
