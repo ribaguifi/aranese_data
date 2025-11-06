@@ -1,0 +1,105 @@
+verb: espolsetar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - espolseti
+    - espolsetes
+    - espolsete
+    - espolsetam
+    - espolsetatz
+    - espolseten
+    passat compausat:
+    - è espolsetat
+    - as espolsetat
+    - a espolsetat
+    - auem espolsetat
+    - auetz espolsetat
+    - an espolsetat
+    imperfècte:
+    - espolsetaua o espolsetava
+    - espolsetaues o espolsetaves
+    - espolsetaue o espolsetave
+    - espolsetàuem o espolsetàvem
+    - espolsetàuetz o espolsetàvetz
+    - espolsetauen o espolsetaven
+    plus-que-perfècte:
+    - auia espolsetat
+    - auies espolsetat
+    - auie espolsetat
+    - auíem espolsetat
+    - auíetz espolsetat
+    - auien espolsetat
+    preterit:
+    - espolsetè
+    - espolsetès o espolsetères
+    - espolsetèc
+    - espolsetèrem
+    - espolsetèretz
+    - espolsetèren
+    preterit anterior:
+    - auí espolsetat
+    - auís espolsetat
+    - auec espolsetat
+    - auérem espolsetat
+    - auéretz espolsetat
+    - auren espolsetat
+    futur:
+    - espolsetarè
+    - espolsetaràs
+    - espolsetarà
+    - espolsetaram
+    - espolsetaratz
+    - espolsetaràn
+    futur anterior:
+    - aurè espolsetat
+    - auràs espolsetat
+    - aurà espolsetat
+    - aurem espolsetat
+    - auretz espolsetat
+    - auràn espolsetat
+  subjunctiu:
+    present:
+    - espolsetaria
+    - espolsetaries
+    - espolsetarie
+    - espolsetaríem
+    - espolsetaríetz
+    - espolsetarien
+    passat compausat:
+    - auria espolsetat
+    - auries espolsetat
+    - aurie espolsetat
+    - auríem espolsetat
+    - auríetz espolsetat
+    - aurien espolsetat
+  imperatiu:
+    present:
+    - espolseta
+    - espolsetes
+    - espolsete
+    - espolsetem
+    - espolsetetz
+    - espolseten
+    passat compausat:
+    - aja espolsetat
+    - ages espolsetat
+    - age espolsetat
+    - ajam espolsetat
+    - ajatz espolsetat
+    - agen espolsetat
+    imperfècte:
+    - espolsetèssa
+    - espolsetèsses
+    - espolsetèsse
+    - espolsetèssem
+    - espolsetèssetz
+    - espolsetèssen
+    plus-que-perfècte:
+    - auessa espolsetat
+    - auesses espolsetat
+    - auesse espolsetat
+    - auéssem espolsetat
+    - auéssetz espolsetat
+    - auessen espolsetat
+notes: ''

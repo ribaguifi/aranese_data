@@ -1,0 +1,105 @@
+verb: arropir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - arropisqui
+    - arropisses
+    - arropís
+    - arropim
+    - arropitz
+    - arropissen
+    passat compausat:
+    - è arropit
+    - as arropit
+    - a arropit
+    - auem arropit
+    - auetz arropit
+    - an arropit
+    imperfècte:
+    - arropia o arropiva
+    - arropies o arropives
+    - arropie o arropive
+    - arropíem o arropívem
+    - arropíetz o arropívetz
+    - arropien o arropiven
+    plus-que-perfècte:
+    - auia arropit
+    - auies arropit
+    - auie arropit
+    - auíem arropit
+    - auíetz arropit
+    - auien arropit
+    preterit:
+    - arropí
+    - arropís o arropires
+    - arropic
+    - arropírem
+    - arropíretz
+    - arropiren
+    preterit anterior:
+    - auí arropit
+    - auís arropit
+    - auec arropit
+    - auérem arropit
+    - auéretz arropit
+    - auren arropit
+    futur:
+    - arropirè
+    - arropiràs
+    - arropirà
+    - arropiram
+    - arropiratz
+    - arropiràn
+    futur anterior:
+    - aurè arropit
+    - auràs arropit
+    - aurà arropit
+    - aurem arropit
+    - auretz arropit
+    - auràn arropit
+  subjunctiu:
+    present:
+    - arropiria
+    - arropiries
+    - arropirie
+    - arropiríem
+    - arropiríetz
+    - arropirien
+    passat compausat:
+    - auria arropit
+    - auries arropit
+    - aurie arropit
+    - auríem arropit
+    - auríetz arropit
+    - aurien arropit
+  imperatiu:
+    present:
+    - arropisca
+    - arropisques
+    - arropisque
+    - arropigam
+    - arropigatz
+    - arropisquen
+    passat compausat:
+    - aja arropit
+    - ages arropit
+    - age arropit
+    - ajam arropit
+    - ajatz arropit
+    - agen arropit
+    imperfècte:
+    - arropissa
+    - arropisses
+    - arropisse
+    - arropíssem
+    - arropíssetz
+    - arropissen
+    plus-que-perfècte:
+    - auessa arropit
+    - auesses arropit
+    - auesse arropit
+    - auéssem arropit
+    - auéssetz arropit
+    - auessen arropit
+notes: ''

@@ -1,0 +1,105 @@
+verb: pilar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pili
+    - piles
+    - pile
+    - pilam
+    - pilatz
+    - pilen
+    passat compausat:
+    - è pilat
+    - as pilat
+    - a pilat
+    - auem pilat
+    - auetz pilat
+    - an pilat
+    imperfècte:
+    - pilaua o pilava
+    - pilaues o pilaves
+    - pilaue o pilave
+    - pilàuem o pilàvem
+    - pilàuetz o pilàvetz
+    - pilauen o pilaven
+    plus-que-perfècte:
+    - auia pilat
+    - auies pilat
+    - auie pilat
+    - auíem pilat
+    - auíetz pilat
+    - auien pilat
+    preterit:
+    - pilè
+    - pilès o pilères
+    - pilèc
+    - pilèrem
+    - pilèretz
+    - pilèren
+    preterit anterior:
+    - auí pilat
+    - auís pilat
+    - auec pilat
+    - auérem pilat
+    - auéretz pilat
+    - auren pilat
+    futur:
+    - pilarè
+    - pilaràs
+    - pilarà
+    - pilaram
+    - pilaratz
+    - pilaràn
+    futur anterior:
+    - aurè pilat
+    - auràs pilat
+    - aurà pilat
+    - aurem pilat
+    - auretz pilat
+    - auràn pilat
+  subjunctiu:
+    present:
+    - pilaria
+    - pilaries
+    - pilarie
+    - pilaríem
+    - pilaríetz
+    - pilarien
+    passat compausat:
+    - auria pilat
+    - auries pilat
+    - aurie pilat
+    - auríem pilat
+    - auríetz pilat
+    - aurien pilat
+  imperatiu:
+    present:
+    - pila
+    - piles
+    - pile
+    - pilem
+    - piletz
+    - pilen
+    passat compausat:
+    - aja pilat
+    - ages pilat
+    - age pilat
+    - ajam pilat
+    - ajatz pilat
+    - agen pilat
+    imperfècte:
+    - pilèssa
+    - pilèsses
+    - pilèsse
+    - pilèssem
+    - pilèssetz
+    - pilèssen
+    plus-que-perfècte:
+    - auessa pilat
+    - auesses pilat
+    - auesse pilat
+    - auéssem pilat
+    - auéssetz pilat
+    - auessen pilat
+notes: ''

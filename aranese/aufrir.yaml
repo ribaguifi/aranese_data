@@ -1,0 +1,105 @@
+verb: aufrir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aufrisqui
+    - aufrisses
+    - aufrís
+    - aufrim
+    - aufritz
+    - aufrissen
+    passat compausat:
+    - è aufrit
+    - as aufrit
+    - a aufrit
+    - auem aufrit
+    - auetz aufrit
+    - an aufrit
+    imperfècte:
+    - aufria o aufriva
+    - aufries o aufrives
+    - aufrie o aufrive
+    - aufríem o aufrívem
+    - aufríetz o aufrívetz
+    - aufrien o aufriven
+    plus-que-perfècte:
+    - auia aufrit
+    - auies aufrit
+    - auie aufrit
+    - auíem aufrit
+    - auíetz aufrit
+    - auien aufrit
+    preterit:
+    - aufrí
+    - aufrís o aufrires
+    - aufric
+    - aufrírem
+    - aufríretz
+    - aufriren
+    preterit anterior:
+    - auí aufrit
+    - auís aufrit
+    - auec aufrit
+    - auérem aufrit
+    - auéretz aufrit
+    - auren aufrit
+    futur:
+    - aufrirè
+    - aufriràs
+    - aufrirà
+    - aufriram
+    - aufriratz
+    - aufriràn
+    futur anterior:
+    - aurè aufrit
+    - auràs aufrit
+    - aurà aufrit
+    - aurem aufrit
+    - auretz aufrit
+    - auràn aufrit
+  subjunctiu:
+    present:
+    - aufriria
+    - aufriries
+    - aufririe
+    - aufriríem
+    - aufriríetz
+    - aufririen
+    passat compausat:
+    - auria aufrit
+    - auries aufrit
+    - aurie aufrit
+    - auríem aufrit
+    - auríetz aufrit
+    - aurien aufrit
+  imperatiu:
+    present:
+    - aufrisca
+    - aufrisques
+    - aufrisque
+    - aufrigam
+    - aufrigatz
+    - aufrisquen
+    passat compausat:
+    - aja aufrit
+    - ages aufrit
+    - age aufrit
+    - ajam aufrit
+    - ajatz aufrit
+    - agen aufrit
+    imperfècte:
+    - aufrissa
+    - aufrisses
+    - aufrisse
+    - aufríssem
+    - aufríssetz
+    - aufrissen
+    plus-que-perfècte:
+    - auessa aufrit
+    - auesses aufrit
+    - auesse aufrit
+    - auéssem aufrit
+    - auéssetz aufrit
+    - auessen aufrit
+notes: ''

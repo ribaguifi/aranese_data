@@ -1,0 +1,105 @@
+verb: ospitalizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ospitalizi
+    - ospitalizes
+    - ospitalize
+    - ospitalizam
+    - ospitalizatz
+    - ospitalizen
+    passat compausat:
+    - è ospitalizat
+    - as ospitalizat
+    - a ospitalizat
+    - auem ospitalizat
+    - auetz ospitalizat
+    - an ospitalizat
+    imperfècte:
+    - ospitalizaua o ospitalizava
+    - ospitalizaues o ospitalizaves
+    - ospitalizaue o ospitalizave
+    - ospitalizàuem o ospitalizàvem
+    - ospitalizàuetz o ospitalizàvetz
+    - ospitalizauen o ospitalizaven
+    plus-que-perfècte:
+    - auia ospitalizat
+    - auies ospitalizat
+    - auie ospitalizat
+    - auíem ospitalizat
+    - auíetz ospitalizat
+    - auien ospitalizat
+    preterit:
+    - ospitalizè
+    - ospitalizès o ospitalizères
+    - ospitalizèc
+    - ospitalizèrem
+    - ospitalizèretz
+    - ospitalizèren
+    preterit anterior:
+    - auí ospitalizat
+    - auís ospitalizat
+    - auec ospitalizat
+    - auérem ospitalizat
+    - auéretz ospitalizat
+    - auren ospitalizat
+    futur:
+    - ospitalizarè
+    - ospitalizaràs
+    - ospitalizarà
+    - ospitalizaram
+    - ospitalizaratz
+    - ospitalizaràn
+    futur anterior:
+    - aurè ospitalizat
+    - auràs ospitalizat
+    - aurà ospitalizat
+    - aurem ospitalizat
+    - auretz ospitalizat
+    - auràn ospitalizat
+  subjunctiu:
+    present:
+    - ospitalizaria
+    - ospitalizaries
+    - ospitalizarie
+    - ospitalizaríem
+    - ospitalizaríetz
+    - ospitalizarien
+    passat compausat:
+    - auria ospitalizat
+    - auries ospitalizat
+    - aurie ospitalizat
+    - auríem ospitalizat
+    - auríetz ospitalizat
+    - aurien ospitalizat
+  imperatiu:
+    present:
+    - ospitaliza
+    - ospitalizes
+    - ospitalize
+    - ospitalizem
+    - ospitalizetz
+    - ospitalizen
+    passat compausat:
+    - aja ospitalizat
+    - ages ospitalizat
+    - age ospitalizat
+    - ajam ospitalizat
+    - ajatz ospitalizat
+    - agen ospitalizat
+    imperfècte:
+    - ospitalizèssa
+    - ospitalizèsses
+    - ospitalizèsse
+    - ospitalizèssem
+    - ospitalizèssetz
+    - ospitalizèssen
+    plus-que-perfècte:
+    - auessa ospitalizat
+    - auesses ospitalizat
+    - auesse ospitalizat
+    - auéssem ospitalizat
+    - auéssetz ospitalizat
+    - auessen ospitalizat
+notes: ''

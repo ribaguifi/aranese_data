@@ -1,0 +1,105 @@
+verb: acalorar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - acalori
+    - acalores
+    - acalore
+    - acaloram
+    - acaloratz
+    - acaloren
+    passat compausat:
+    - è acalorat
+    - as acalorat
+    - a acalorat
+    - auem acalorat
+    - auetz acalorat
+    - an acalorat
+    imperfècte:
+    - acaloraua o acalorava
+    - acaloraues o acaloraves
+    - acaloraue o acalorave
+    - acaloràuem o acaloràvem
+    - acaloràuetz o acaloràvetz
+    - acalorauen o acaloraven
+    plus-que-perfècte:
+    - auia acalorat
+    - auies acalorat
+    - auie acalorat
+    - auíem acalorat
+    - auíetz acalorat
+    - auien acalorat
+    preterit:
+    - acalorè
+    - acalorès o acalorères
+    - acalorèc
+    - acalorèrem
+    - acalorèretz
+    - acalorèren
+    preterit anterior:
+    - auí acalorat
+    - auís acalorat
+    - auec acalorat
+    - auérem acalorat
+    - auéretz acalorat
+    - auren acalorat
+    futur:
+    - acalorarè
+    - acaloraràs
+    - acalorarà
+    - acaloraram
+    - acaloraratz
+    - acaloraràn
+    futur anterior:
+    - aurè acalorat
+    - auràs acalorat
+    - aurà acalorat
+    - aurem acalorat
+    - auretz acalorat
+    - auràn acalorat
+  subjunctiu:
+    present:
+    - acaloraria
+    - acaloraries
+    - acalorarie
+    - acaloraríem
+    - acaloraríetz
+    - acalorarien
+    passat compausat:
+    - auria acalorat
+    - auries acalorat
+    - aurie acalorat
+    - auríem acalorat
+    - auríetz acalorat
+    - aurien acalorat
+  imperatiu:
+    present:
+    - acalora
+    - acalores
+    - acalore
+    - acalorem
+    - acaloretz
+    - acaloren
+    passat compausat:
+    - aja acalorat
+    - ages acalorat
+    - age acalorat
+    - ajam acalorat
+    - ajatz acalorat
+    - agen acalorat
+    imperfècte:
+    - acalorèssa
+    - acalorèsses
+    - acalorèsse
+    - acalorèssem
+    - acalorèssetz
+    - acalorèssen
+    plus-que-perfècte:
+    - auessa acalorat
+    - auesses acalorat
+    - auesse acalorat
+    - auéssem acalorat
+    - auéssetz acalorat
+    - auessen acalorat
+notes: ''

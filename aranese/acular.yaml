@@ -1,0 +1,105 @@
+verb: acular
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aculi
+    - acules
+    - acule
+    - aculam
+    - aculatz
+    - aculen
+    passat compausat:
+    - è aculat
+    - as aculat
+    - a aculat
+    - auem aculat
+    - auetz aculat
+    - an aculat
+    imperfècte:
+    - aculaua o aculava
+    - aculaues o aculaves
+    - aculaue o aculave
+    - aculàuem o aculàvem
+    - aculàuetz o aculàvetz
+    - aculauen o aculaven
+    plus-que-perfècte:
+    - auia aculat
+    - auies aculat
+    - auie aculat
+    - auíem aculat
+    - auíetz aculat
+    - auien aculat
+    preterit:
+    - aculè
+    - aculès o aculères
+    - aculèc
+    - aculèrem
+    - aculèretz
+    - aculèren
+    preterit anterior:
+    - auí aculat
+    - auís aculat
+    - auec aculat
+    - auérem aculat
+    - auéretz aculat
+    - auren aculat
+    futur:
+    - acularè
+    - acularàs
+    - acularà
+    - acularam
+    - acularatz
+    - acularàn
+    futur anterior:
+    - aurè aculat
+    - auràs aculat
+    - aurà aculat
+    - aurem aculat
+    - auretz aculat
+    - auràn aculat
+  subjunctiu:
+    present:
+    - acularia
+    - acularies
+    - acularie
+    - acularíem
+    - acularíetz
+    - acularien
+    passat compausat:
+    - auria aculat
+    - auries aculat
+    - aurie aculat
+    - auríem aculat
+    - auríetz aculat
+    - aurien aculat
+  imperatiu:
+    present:
+    - acula
+    - acules
+    - acule
+    - aculem
+    - aculetz
+    - aculen
+    passat compausat:
+    - aja aculat
+    - ages aculat
+    - age aculat
+    - ajam aculat
+    - ajatz aculat
+    - agen aculat
+    imperfècte:
+    - aculèssa
+    - aculèsses
+    - aculèsse
+    - aculèssem
+    - aculèssetz
+    - aculèssen
+    plus-que-perfècte:
+    - auessa aculat
+    - auesses aculat
+    - auesse aculat
+    - auéssem aculat
+    - auéssetz aculat
+    - auessen aculat
+notes: ''

@@ -1,0 +1,105 @@
+verb: distribuïr
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - distribuïsqui
+    - distribuïsses
+    - distribuís
+    - distribuïm
+    - distribuïtz
+    - distribuïssen
+    passat compausat:
+    - è distribuït
+    - as distribuït
+    - a distribuït
+    - auem distribuït
+    - auetz distribuït
+    - an distribuït
+    imperfècte:
+    - distribuïa o distribuïva
+    - distribuïes o distribuïves
+    - distribuïe o distribuïve
+    - distribuíem o distribuívem
+    - distribuíetz o distribuívetz
+    - distribuïen o distribuïven
+    plus-que-perfècte:
+    - auia distribuït
+    - auies distribuït
+    - auie distribuït
+    - auíem distribuït
+    - auíetz distribuït
+    - auien distribuït
+    preterit:
+    - distribuí
+    - distribuís o distribuïres
+    - distribuïc
+    - distribuírem
+    - distribuíretz
+    - distribuïren
+    preterit anterior:
+    - auí distribuït
+    - auís distribuït
+    - auec distribuït
+    - auérem distribuït
+    - auéretz distribuït
+    - auren distribuït
+    futur:
+    - distribuïré
+    - distribuïràs
+    - distribuïrà
+    - distribuïram
+    - distribuïratz
+    - distribuïràn
+    futur anterior:
+    - aurè distribuït
+    - auràs distribuït
+    - aurà distribuït
+    - aurem distribuït
+    - auretz distribuït
+    - auràn distribuït
+  subjunctiu:
+    present:
+    - distribuïria
+    - distribuïries
+    - distribuïrie
+    - distribuïríem
+    - distribuïríetz
+    - distribuïrien
+    passat compausat:
+    - auria distribuït
+    - auries distribuït
+    - aurie distribuït
+    - auríem distribuït
+    - auríetz distribuït
+    - aurien distribuït
+  imperatiu:
+    present:
+    - distribuïsca
+    - distribuïsques
+    - distribuïsque
+    - distribuïsgam
+    - distribuïsgatz
+    - distribuïsquen
+    passat compausat:
+    - aja distribuït
+    - ages distribuït
+    - age distribuït
+    - ajam distribuït
+    - ajatz distribuït
+    - agen distribuït
+    imperfècte:
+    - distribuïssa
+    - distribuïsses
+    - distribuïsse
+    - distribuíssem
+    - distribuíssetz
+    - distribuïssen
+    plus-que-perfècte:
+    - auessa distribuït
+    - auesses distribuït
+    - auesse distribuït
+    - auéssem distribuït
+    - auéssetz distribuït
+    - auessen distribuït
+notes: ''

@@ -1,0 +1,105 @@
+verb: eretar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ereti
+    - eretes
+    - erete
+    - eretam
+    - eretatz
+    - ereten
+    passat compausat:
+    - è eretat
+    - as eretat
+    - a eretat
+    - auem eretat
+    - auetz eretat
+    - an eretat
+    imperfècte:
+    - eretaua o eretava
+    - eretaues o eretaves
+    - eretaue o eretave
+    - eretàuem o eretàvem
+    - eretàuetz o eretàvetz
+    - eretauen o eretaven
+    plus-que-perfècte:
+    - auia eretat
+    - auies eretat
+    - auie eretat
+    - auíem eretat
+    - auíetz eretat
+    - auien eretat
+    preterit:
+    - eretè
+    - eretès o eretères
+    - eretèc
+    - eretèrem
+    - eretèretz
+    - eretèren
+    preterit anterior:
+    - auí eretat
+    - auís eretat
+    - auec eretat
+    - auérem eretat
+    - auéretz eretat
+    - auren eretat
+    futur:
+    - eretarè
+    - eretaràs
+    - eretarà
+    - eretaram
+    - eretaratz
+    - eretaràn
+    futur anterior:
+    - aurè eretat
+    - auràs eretat
+    - aurà eretat
+    - aurem eretat
+    - auretz eretat
+    - auràn eretat
+  subjunctiu:
+    present:
+    - eretaria
+    - eretaries
+    - eretarie
+    - eretaríem
+    - eretaríetz
+    - eretarien
+    passat compausat:
+    - auria eretat
+    - auries eretat
+    - aurie eretat
+    - auríem eretat
+    - auríetz eretat
+    - aurien eretat
+  imperatiu:
+    present:
+    - ereta
+    - eretes
+    - erete
+    - eretem
+    - eretetz
+    - ereten
+    passat compausat:
+    - aja eretat
+    - ages eretat
+    - age eretat
+    - ajam eretat
+    - ajatz eretat
+    - agen eretat
+    imperfècte:
+    - eretèssa
+    - eretèsses
+    - eretèsse
+    - eretèssem
+    - eretèssetz
+    - eretèssen
+    plus-que-perfècte:
+    - auessa eretat
+    - auesses eretat
+    - auesse eretat
+    - auéssem eretat
+    - auéssetz eretat
+    - auessen eretat
+notes: ''

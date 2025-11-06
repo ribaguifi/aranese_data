@@ -1,0 +1,105 @@
+verb: respectar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - respècti
+    - respèctes
+    - respècte
+    - respectam
+    - respectatz
+    - respècten
+    passat compausat:
+    - è respectat
+    - as respectat
+    - a respectat
+    - auem respectat
+    - auetz respectat
+    - an respectat
+    imperfècte:
+    - respectaua o respectava
+    - respectaues o respectaves
+    - respectaue o respectave
+    - respectàuem o respectàvem
+    - respectàuetz o respectàvetz
+    - respectauen o respectaven
+    plus-que-perfècte:
+    - auia respectat
+    - auies respectat
+    - auie respectat
+    - auíem respectat
+    - auíetz respectat
+    - auien respectat
+    preterit:
+    - respectè
+    - respectès o respectères
+    - respectèc
+    - respectèrem
+    - respectèretz
+    - respectèren
+    preterit anterior:
+    - auí respectat
+    - auís respectat
+    - auec respectat
+    - auérem respectat
+    - auéretz respectat
+    - auren respectat
+    futur:
+    - respectarè
+    - respectaràs
+    - respectarà
+    - respectaram
+    - respectaratz
+    - respectaràn
+    futur anterior:
+    - aurè respectat
+    - auràs respectat
+    - aurà respectat
+    - aurem respectat
+    - auretz respectat
+    - auràn respectat
+  imperatiu:
+    present:
+    - respècta
+    - respèctes
+    - respècte
+    - respectem
+    - respectetz
+    - respècten
+    passat compausat:
+    - aja respectat
+    - ages respectat
+    - age respectat
+    - ajam respectat
+    - ajatz respectat
+    - agen respectat
+    imperfècte:
+    - respectèssa
+    - respectèsses
+    - respectèsse
+    - respectèssem
+    - respectèssetz
+    - respectèssen
+    plus-que-perfècte:
+    - auessa respectat
+    - auesses respectat
+    - auesse respectat
+    - auéssem respectat
+    - auéssetz respectat
+    - auessen respectat
+  subjunctiu:
+    present:
+    - respectaria
+    - respectaries
+    - respectarie
+    - respectaríem
+    - respectaríetz
+    - respectarien
+    passat compausat:
+    - auria respectat
+    - auries respectat
+    - aurie respectat
+    - auríem respectat
+    - auríetz respectat
+    - aurien respectat
+notes: ''

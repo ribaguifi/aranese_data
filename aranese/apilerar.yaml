@@ -1,0 +1,105 @@
+verb: apilerar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - apilèri
+    - apilères
+    - apilère
+    - apileram
+    - apileratz
+    - apilèren
+    passat compausat:
+    - è apilerat
+    - as apilerat
+    - a apilerat
+    - auem apilerat
+    - auetz apilerat
+    - an apilerat
+    imperfècte:
+    - apileraua o apilerava
+    - apileraues o apileraves
+    - apileraue o apilerave
+    - apileràuem o apileràvem
+    - apileràuetz o apileràvetz
+    - apilerauen o apileraven
+    plus-que-perfècte:
+    - auia apilerat
+    - auies apilerat
+    - auie apilerat
+    - auíem apilerat
+    - auíetz apilerat
+    - auien apilerat
+    preterit:
+    - apilerè
+    - apilerès o apilerères
+    - apilerèc
+    - apilerèrem
+    - apilerèretz
+    - apilerèren
+    preterit anterior:
+    - auí apilerat
+    - auís apilerat
+    - auec apilerat
+    - auérem apilerat
+    - auéretz apilerat
+    - auren apilerat
+    futur:
+    - apilerarè
+    - apileraràs
+    - apilerarà
+    - apileraram
+    - apileraratz
+    - apileraràn
+    futur anterior:
+    - aurè apilerat
+    - auràs apilerat
+    - aurà apilerat
+    - aurem apilerat
+    - auretz apilerat
+    - auràn apilerat
+  subjunctiu:
+    present:
+    - apileraria
+    - apileraries
+    - apilerarie
+    - apileraríem
+    - apileraríetz
+    - apilerarien
+    passat compausat:
+    - auria apilerat
+    - auries apilerat
+    - aurie apilerat
+    - auríem apilerat
+    - auríetz apilerat
+    - aurien apilerat
+  imperatiu:
+    present:
+    - apilèra
+    - apilères
+    - apilère
+    - apilerem
+    - apileretz
+    - apilèren
+    passat compausat:
+    - aja apilerat
+    - ages apilerat
+    - age apilerat
+    - ajam apilerat
+    - ajatz apilerat
+    - agen apilerat
+    imperfècte:
+    - apilerèssa
+    - apilerèsses
+    - apilerèsse
+    - apilerèssem
+    - apilerèssetz
+    - apilerèssen
+    plus-que-perfècte:
+    - auessa apilerat
+    - auesses apilerat
+    - auesse apilerat
+    - auéssem apilerat
+    - auéssetz apilerat
+    - auessen apilerat
+notes: ''

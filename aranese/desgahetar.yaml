@@ -1,0 +1,105 @@
+verb: desgahetar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desgaheti
+    - desgahetes
+    - desgahete
+    - desgahetam
+    - desgahetatz
+    - desgaheten
+    passat compausat:
+    - è desgahetat
+    - as desgahetat
+    - a desgahetat
+    - auem desgahetat
+    - auetz desgahetat
+    - an desgahetat
+    imperfècte:
+    - desgahetaua o desgahetava
+    - desgahetaues o desgahetaves
+    - desgahetaue o desgahetave
+    - desgahetàuem o desgahetàvem
+    - desgahetàuetz o desgahetàvetz
+    - desgahetauen o desgahetaven
+    plus-que-perfècte:
+    - auia desgahetat
+    - auies desgahetat
+    - auie desgahetat
+    - auíem desgahetat
+    - auíetz desgahetat
+    - auien desgahetat
+    preterit:
+    - desgahetè
+    - desgahetès o desgahetères
+    - desgahetèc
+    - desgahetèrem
+    - desgahetèretz
+    - desgahetèren
+    preterit anterior:
+    - auí desgahetat
+    - auís desgahetat
+    - auec desgahetat
+    - auérem desgahetat
+    - auéretz desgahetat
+    - auren desgahetat
+    futur:
+    - desgahetarè
+    - desgahetaràs
+    - desgahetarà
+    - desgahetaram
+    - desgahetaratz
+    - desgahetaràn
+    futur anterior:
+    - aurè desgahetat
+    - auràs desgahetat
+    - aurà desgahetat
+    - aurem desgahetat
+    - auretz desgahetat
+    - auràn desgahetat
+  subjunctiu:
+    present:
+    - desgahetaria
+    - desgahetaries
+    - desgahetarie
+    - desgahetaríem
+    - desgahetaríetz
+    - desgahetarien
+    passat compausat:
+    - auria desgahetat
+    - auries desgahetat
+    - aurie desgahetat
+    - auríem desgahetat
+    - auríetz desgahetat
+    - aurien desgahetat
+  imperatiu:
+    present:
+    - desgaheta
+    - desgahetes
+    - desgahete
+    - desgahetem
+    - desgahetetz
+    - desgaheten
+    passat compausat:
+    - aja desgahetat
+    - ages desgahetat
+    - age desgahetat
+    - ajam desgahetat
+    - ajatz desgahetat
+    - agen desgahetat
+    imperfècte:
+    - desgahetèssa
+    - desgahetèsses
+    - desgahetèsse
+    - desgahetèssem
+    - desgahetèssetz
+    - desgahetèssen
+    plus-que-perfècte:
+    - auessa desgahetat
+    - auesses desgahetat
+    - auesse desgahetat
+    - auéssem desgahetat
+    - auéssetz desgahetat
+    - auessen desgahetat
+notes: ''

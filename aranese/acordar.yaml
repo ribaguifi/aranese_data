@@ -1,0 +1,105 @@
+verb: acordar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - acòrdi
+    - acòrdes
+    - acòrde
+    - acordam
+    - acordatz
+    - acòrden
+    passat compausat:
+    - è acordat
+    - as acordat
+    - a acordat
+    - auem acordat
+    - auetz acordat
+    - an acordat
+    imperfècte:
+    - acordaua o acordava
+    - acordaues o acordaves
+    - acordaue o acordave
+    - acordàuem o acordàvem
+    - acordàuetz o acordàvetz
+    - acordauen o acordaven
+    plus-que-perfècte:
+    - auia acordat
+    - auies acordat
+    - auie acordat
+    - auíem acordat
+    - auíetz acordat
+    - auien acordat
+    preterit:
+    - acordè
+    - acordès o acordères
+    - acordèc
+    - acordèrem
+    - acordèretz
+    - acordèren
+    preterit anterior:
+    - auí acordat
+    - auís acordat
+    - auec acordat
+    - auérem acordat
+    - auéretz acordat
+    - auren acordat
+    futur:
+    - acordarè
+    - acordaràs
+    - acordarà
+    - acordaram
+    - acordaratz
+    - acordaràn
+    futur anterior:
+    - aurè acordat
+    - auràs acordat
+    - aurà acordat
+    - aurem acordat
+    - auretz acordat
+    - auràn acordat
+  subjunctiu:
+    present:
+    - acordaria
+    - acordaries
+    - acordarie
+    - acordaríem
+    - acordaríetz
+    - acordarien
+    passat compausat:
+    - auria acordat
+    - auries acordat
+    - aurie acordat
+    - auríem acordat
+    - auríetz acordat
+    - aurien acordat
+  imperatiu:
+    present:
+    - acòrda
+    - acòrdes
+    - acòrde
+    - acordem
+    - acordetz
+    - acòrden
+    passat compausat:
+    - aja acordat
+    - ages acordat
+    - age acordat
+    - ajam acordat
+    - ajatz acordat
+    - agen acordat
+    imperfècte:
+    - acordèssa
+    - acordèsses
+    - acordèsse
+    - acordèssem
+    - acordèssetz
+    - acordèssen
+    plus-que-perfècte:
+    - auessa acordat
+    - auesses acordat
+    - auesse acordat
+    - auéssem acordat
+    - auéssetz acordat
+    - auessen acordat
+notes: ''

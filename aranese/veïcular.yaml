@@ -1,0 +1,105 @@
+verb: veïcular
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - veïculi
+    - veïcules
+    - veïcule
+    - veïculam
+    - veïculatz
+    - veïculen
+    passat compausat:
+    - è veïculat
+    - as veïculat
+    - a veïculat
+    - auem veïculat
+    - auetz veïculat
+    - an veïculat
+    imperfècte:
+    - veïculaua o veïculava
+    - veïculaues o veïculaves
+    - veïculaue o veïculave
+    - veïculàuem o veïculàvem
+    - veïculàuetz o veïculàvetz
+    - veïculauen o veïculaven
+    plus-que-perfècte:
+    - auia veïculat
+    - auies veïculat
+    - auie veïculat
+    - auíem veïculat
+    - auíetz veïculat
+    - auien veïculat
+    preterit:
+    - veïculè
+    - veïculès o veïculères
+    - veïculèc
+    - veïculèrem
+    - veïculèretz
+    - veïculèren
+    preterit anterior:
+    - auí veïculat
+    - auís veïculat
+    - auec veïculat
+    - auérem veïculat
+    - auéretz veïculat
+    - auren veïculat
+    futur:
+    - veïcularè
+    - veïcularàs
+    - veïcularà
+    - veïcularam
+    - veïcularatz
+    - veïcularàn
+    futur anterior:
+    - aurè veïculat
+    - auràs veïculat
+    - aurà veïculat
+    - aurem veïculat
+    - auretz veïculat
+    - auràn veïculat
+  subjunctiu:
+    present:
+    - veïcularia
+    - veïcularies
+    - veïcularie
+    - veïcularíem
+    - veïcularíetz
+    - veïcularien
+    passat compausat:
+    - auria veïculat
+    - auries veïculat
+    - aurie veïculat
+    - auríem veïculat
+    - auríetz veïculat
+    - aurien veïculat
+  imperatiu:
+    present:
+    - veïcula
+    - veïcules
+    - veïcule
+    - veïculem
+    - veïculetz
+    - veïculen
+    passat compausat:
+    - aja veïculat
+    - ages veïculat
+    - age veïculat
+    - ajam veïculat
+    - ajatz veïculat
+    - agen veïculat
+    imperfècte:
+    - veïculèssa
+    - veïculèsses
+    - veïculèsse
+    - veïculèssem
+    - veïculèssetz
+    - veïculèssen
+    plus-que-perfècte:
+    - auessa veïculat
+    - auesses veïculat
+    - auesse veïculat
+    - auéssem veïculat
+    - auéssetz veïculat
+    - auessen veïculat
+notes: ''

@@ -1,0 +1,105 @@
+verb: enregistrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - enregistri
+    - enregistres
+    - enregistre
+    - enregistram
+    - enregistratz
+    - enregistren
+    passat compausat:
+    - è enregistrat
+    - as enregistrat
+    - a enregistrat
+    - auem enregistrat
+    - auetz enregistrat
+    - an enregistrat
+    imperfècte:
+    - enregistraua o enregistrava
+    - enregistraues o enregistraves
+    - enregistraue o enregistrave
+    - enregistràuem o enregistràvem
+    - enregistràuetz o enregistràvetz
+    - enregistrauen o enregistraven
+    plus-que-perfècte:
+    - auia enregistrat
+    - auies enregistrat
+    - auie enregistrat
+    - auíem enregistrat
+    - auíetz enregistrat
+    - auien enregistrat
+    preterit:
+    - enregistrè
+    - enregistrès o enregistrères
+    - enregistrèc
+    - enregistrèrem
+    - enregistrèretz
+    - enregistrèren
+    preterit anterior:
+    - auí enregistrat
+    - auís enregistrat
+    - auec enregistrat
+    - auérem enregistrat
+    - auéretz enregistrat
+    - auren enregistrat
+    futur:
+    - enregistrarè
+    - enregistraràs
+    - enregistrarà
+    - enregistraram
+    - enregistraratz
+    - enregistraràn
+    futur anterior:
+    - aurè enregistrat
+    - auràs enregistrat
+    - aurà enregistrat
+    - aurem enregistrat
+    - auretz enregistrat
+    - auràn enregistrat
+  subjunctiu:
+    present:
+    - enregistraria
+    - enregistraries
+    - enregistrarie
+    - enregistraríem
+    - enregistraríetz
+    - enregistrarien
+    passat compausat:
+    - auria enregistrat
+    - auries enregistrat
+    - aurie enregistrat
+    - auríem enregistrat
+    - auríetz enregistrat
+    - aurien enregistrat
+  imperatiu:
+    present:
+    - enregistra
+    - enregistres
+    - enregistre
+    - enregistrem
+    - enregistretz
+    - enregistren
+    passat compausat:
+    - aja enregistrat
+    - ages enregistrat
+    - age enregistrat
+    - ajam enregistrat
+    - ajatz enregistrat
+    - agen enregistrat
+    imperfècte:
+    - enregistrèssa
+    - enregistrèsses
+    - enregistrèsse
+    - enregistrèssem
+    - enregistrèssetz
+    - enregistrèssen
+    plus-que-perfècte:
+    - auessa enregistrat
+    - auesses enregistrat
+    - auesse enregistrat
+    - auéssem enregistrat
+    - auéssetz enregistrat
+    - auessen enregistrat
+notes: ''

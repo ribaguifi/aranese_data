@@ -1,0 +1,105 @@
+verb: desmentir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desmentisqui
+    - desmentisses
+    - desmentís
+    - desmentim
+    - desmentitz
+    - desmentissen
+    passat compausat:
+    - è desmentit
+    - as desmentit
+    - a desmentit
+    - auem desmentit
+    - auetz desmentit
+    - an desmentit
+    imperfècte:
+    - desmentia o desmentiva
+    - desmenties o desmentives
+    - desmentie o desmentive
+    - desmentíem o desmentívem
+    - desmentíetz o desmentívetz
+    - desmentien o desmentiven
+    plus-que-perfècte:
+    - auia desmentit
+    - auies desmentit
+    - auie desmentit
+    - auíem desmentit
+    - auíetz desmentit
+    - auien desmentit
+    preterit:
+    - desmentí
+    - desmentís o desmentires
+    - desmentic
+    - desmentírem
+    - desmentíretz
+    - desmentiren
+    preterit anterior:
+    - auí desmentit
+    - auís desmentit
+    - auec desmentit
+    - auérem desmentit
+    - auéretz desmentit
+    - auren desmentit
+    futur:
+    - desmentirè
+    - desmentiràs
+    - desmentirà
+    - desmentiram
+    - desmentiratz
+    - desmentiràn
+    futur anterior:
+    - aurè desmentit
+    - auràs desmentit
+    - aurà desmentit
+    - aurem desmentit
+    - auretz desmentit
+    - auràn desmentit
+  subjunctiu:
+    present:
+    - desmentiria
+    - desmentiries
+    - desmentirie
+    - desmentiríem
+    - desmentiríetz
+    - desmentirien
+    passat compausat:
+    - auria desmentit
+    - auries desmentit
+    - aurie desmentit
+    - auríem desmentit
+    - auríetz desmentit
+    - aurien desmentit
+  imperatiu:
+    present:
+    - desmentisca
+    - desmentisques
+    - desmentisque
+    - desmentigam
+    - desmentigatz
+    - desmentisquen
+    passat compausat:
+    - aja desmentit
+    - ages desmentit
+    - age desmentit
+    - ajam desmentit
+    - ajatz desmentit
+    - agen desmentit
+    imperfècte:
+    - desmentissa
+    - desmentisses
+    - desmentisse
+    - desmentíssem
+    - desmentíssetz
+    - desmentissen
+    plus-que-perfècte:
+    - auessa desmentit
+    - auesses desmentit
+    - auesse desmentit
+    - auéssem desmentit
+    - auéssetz desmentit
+    - auessen desmentit
+notes: ''

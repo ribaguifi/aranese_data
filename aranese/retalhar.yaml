@@ -1,0 +1,105 @@
+verb: retalhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - retalhi
+    - retalhes
+    - retalhe
+    - retalham
+    - retalhatz
+    - retalhen
+    passat compausat:
+    - è retalhat
+    - as retalhat
+    - a retalhat
+    - auem retalhat
+    - auetz retalhat
+    - an retalhat
+    imperfècte:
+    - retalhaua o retalhava
+    - retalhaues o retalhaves
+    - retalhaue o retalhave
+    - retalhàuem o retalhàvem
+    - retalhàuetz o retalhàvetz
+    - retalhauen o retalhaven
+    plus-que-perfècte:
+    - auia retalhat
+    - auies retalhat
+    - auie retalhat
+    - auíem retalhat
+    - auíetz retalhat
+    - auien retalhat
+    preterit:
+    - retalhè
+    - retalhès o retalhères
+    - retalhèc
+    - retalhèrem
+    - retalhèretz
+    - retalhèren
+    preterit anterior:
+    - auí retalhat
+    - auís retalhat
+    - auec retalhat
+    - auérem retalhat
+    - auéretz retalhat
+    - auren retalhat
+    futur:
+    - retalharè
+    - retalharàs
+    - retalharà
+    - retalharam
+    - retalharatz
+    - retalharàn
+    futur anterior:
+    - aurè retalhat
+    - auràs retalhat
+    - aurà retalhat
+    - aurem retalhat
+    - auretz retalhat
+    - auràn retalhat
+  imperatiu:
+    present:
+    - retalha
+    - retalhes
+    - retalhe
+    - retalhem
+    - retalhetz
+    - retalhen
+    passat compausat:
+    - aja retalhat
+    - ages retalhat
+    - age retalhat
+    - ajam retalhat
+    - ajatz retalhat
+    - agen retalhat
+    imperfècte:
+    - retalhèssa
+    - retalhèsses
+    - retalhèsse
+    - retalhèssem
+    - retalhèssetz
+    - retalhèssen
+    plus-que-perfècte:
+    - auessa retalhat
+    - auesses retalhat
+    - auesse retalhat
+    - auéssem retalhat
+    - auéssetz retalhat
+    - auessen retalhat
+  subjunctiu:
+    present:
+    - retalharia
+    - retalharies
+    - retalharie
+    - retalharíem
+    - retalharíetz
+    - retalharien
+    passat compausat:
+    - auria retalhat
+    - auries retalhat
+    - aurie retalhat
+    - auríem retalhat
+    - auríetz retalhat
+    - aurien retalhat
+notes: ''

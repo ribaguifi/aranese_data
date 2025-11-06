@@ -1,0 +1,105 @@
+verb: acotar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - acòti
+    - acòtes
+    - acòte
+    - acotam
+    - acotatz
+    - acòten
+    passat compausat:
+    - è acotat
+    - as acotat
+    - a acotat
+    - auem acotat
+    - auetz acotat
+    - an acotat
+    imperfècte:
+    - acotaua o acotava
+    - acotaues o acotaves
+    - acotaue o acotave
+    - acotàuem o acotàvem
+    - acotàuetz o acotàvetz
+    - acotauen o acotaven
+    plus-que-perfècte:
+    - auia acotat
+    - auies acotat
+    - auie acotat
+    - auíem acotat
+    - auíetz acotat
+    - auien acotat
+    preterit:
+    - acotè
+    - acotès o acotères
+    - acotèc
+    - acotèrem
+    - acotèretz
+    - acotèren
+    preterit anterior:
+    - auí acotat
+    - auís acotat
+    - auec acotat
+    - auérem acotat
+    - auéretz acotat
+    - auren acotat
+    futur:
+    - acotarè
+    - acotaràs
+    - acotarà
+    - acotaram
+    - acotaratz
+    - acotaràn
+    futur anterior:
+    - aurè acotat
+    - auràs acotat
+    - aurà acotat
+    - aurem acotat
+    - auretz acotat
+    - auràn acotat
+  subjunctiu:
+    present:
+    - acotaria
+    - acotaries
+    - acotarie
+    - acotaríem
+    - acotaríetz
+    - acotarien
+    passat compausat:
+    - auria acotat
+    - auries acotat
+    - aurie acotat
+    - auríem acotat
+    - auríetz acotat
+    - aurien acotat
+  imperatiu:
+    present:
+    - acòta
+    - acòtes
+    - acòte
+    - acotem
+    - acotetz
+    - acòten
+    passat compausat:
+    - aja acotat
+    - ages acotat
+    - age acotat
+    - ajam acotat
+    - ajatz acotat
+    - agen acotat
+    imperfècte:
+    - acotèssa
+    - acotèsses
+    - acotèsse
+    - acotèssem
+    - acotèssetz
+    - acotèssen
+    plus-que-perfècte:
+    - auessa acotat
+    - auesses acotat
+    - auesse acotat
+    - auéssem acotat
+    - auéssetz acotat
+    - auessen acotat
+notes: ''

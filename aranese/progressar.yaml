@@ -1,0 +1,105 @@
+verb: progressar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - progrèssi
+    - progrèsses
+    - progrèsse
+    - progressam
+    - progressatz
+    - progrèssen
+    passat compausat:
+    - è progressat
+    - as progressat
+    - a progressat
+    - auem progressat
+    - auetz progressat
+    - an progressat
+    imperfècte:
+    - progressaua o progressava
+    - progressaues o progressaves
+    - progressaue o progressave
+    - progressàuem o progressàvem
+    - progressàuetz o progressàvetz
+    - progressauen o progressaven
+    plus-que-perfècte:
+    - auia progressat
+    - auies progressat
+    - auie progressat
+    - auíem progressat
+    - auíetz progressat
+    - auien progressat
+    preterit:
+    - progressè
+    - progressès o progressères
+    - progressèc
+    - progressèrem
+    - progressèretz
+    - progressèren
+    preterit anterior:
+    - auí progressat
+    - auís progressat
+    - auec progressat
+    - auérem progressat
+    - auéretz progressat
+    - auren progressat
+    futur:
+    - progressarè
+    - progressaràs
+    - progressarà
+    - progressaram
+    - progressaratz
+    - progressaràn
+    futur anterior:
+    - aurè progressat
+    - auràs progressat
+    - aurà progressat
+    - aurem progressat
+    - auretz progressat
+    - auràn progressat
+  subjunctiu:
+    present:
+    - progressaria
+    - progressaries
+    - progressarie
+    - progressaríem
+    - progressaríetz
+    - progressarien
+    passat compausat:
+    - auria progressat
+    - auries progressat
+    - aurie progressat
+    - auríem progressat
+    - auríetz progressat
+    - aurien progressat
+  imperatiu:
+    present:
+    - progrèssa
+    - progrèsses
+    - progrèsse
+    - progressem
+    - progressetz
+    - progrèssen
+    passat compausat:
+    - aja progressat
+    - ages progressat
+    - age progressat
+    - ajam progressat
+    - ajatz progressat
+    - agen progressat
+    imperfècte:
+    - progressèssa
+    - progressèsses
+    - progressèsse
+    - progressèssem
+    - progressèssetz
+    - progressèssen
+    plus-que-perfècte:
+    - auessa progressat
+    - auesses progressat
+    - auesse progressat
+    - auéssem progressat
+    - auéssetz progressat
+    - auessen progressat
+notes: ''

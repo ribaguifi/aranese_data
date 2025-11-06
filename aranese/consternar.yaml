@@ -1,0 +1,105 @@
+verb: consternar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - constèrni
+    - constèrnes
+    - constèrne
+    - consternam
+    - consternatz
+    - constèrnen
+    passat compausat:
+    - è consternat
+    - as consternat
+    - a consternat
+    - auem consternat
+    - auetz consternat
+    - an consternat
+    imperfècte:
+    - consternaua o consternava
+    - consternaues o consternaves
+    - consternaue o consternave
+    - consternàuem o consternàvem
+    - consternàuetz o consternàvetz
+    - consternauen o consternaven
+    plus-que-perfècte:
+    - auia consternat
+    - auies consternat
+    - auie consternat
+    - auíem consternat
+    - auíetz consternat
+    - auien consternat
+    preterit:
+    - consternè
+    - consternès o consternères
+    - consternèc
+    - consternèrem
+    - consternèretz
+    - consternèren
+    preterit anterior:
+    - auí consternat
+    - auís consternat
+    - auec consternat
+    - auérem consternat
+    - auéretz consternat
+    - auren consternat
+    futur:
+    - consternarè
+    - consternaràs
+    - consternarà
+    - consternaram
+    - consternaratz
+    - consternaràn
+    futur anterior:
+    - aurè consternat
+    - auràs consternat
+    - aurà consternat
+    - aurem consternat
+    - auretz consternat
+    - auràn consternat
+  subjunctiu:
+    present:
+    - consternaria
+    - consternaries
+    - consternarie
+    - consternaríem
+    - consternaríetz
+    - consternarien
+    passat compausat:
+    - auria consternat
+    - auries consternat
+    - aurie consternat
+    - auríem consternat
+    - auríetz consternat
+    - aurien consternat
+  imperatiu:
+    present:
+    - constèrna
+    - constèrnes
+    - constèrne
+    - consternem
+    - consternetz
+    - constèrnen
+    passat compausat:
+    - aja consternat
+    - ages consternat
+    - age consternat
+    - ajam consternat
+    - ajatz consternat
+    - agen consternat
+    imperfècte:
+    - consternèssa
+    - consternèsses
+    - consternèsse
+    - consternèssem
+    - consternèssetz
+    - consternèssen
+    plus-que-perfècte:
+    - auessa consternat
+    - auesses consternat
+    - auesse consternat
+    - auéssem consternat
+    - auéssetz consternat
+    - auessen consternat
+notes: ''

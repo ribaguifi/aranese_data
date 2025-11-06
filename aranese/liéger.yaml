@@ -1,0 +1,105 @@
+verb: liéger
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - liegi
+    - lieges
+    - lieg
+    - liegem
+    - liegetz
+    - liegen
+    passat compausat:
+    - è liejut
+    - as liejut
+    - a liejut
+    - auem liejut
+    - auetz liejut
+    - an liejut
+    imperfècte:
+    - liegia o liegeva
+    - liegies o liegeves
+    - liegie o liegeve
+    - liegíem o liegévem
+    - liegíetz o liegévetz
+    - liegien o liegeven
+    plus-que-perfècte:
+    - auia liejut
+    - auies liejut
+    - auie liejut
+    - auíem liejut
+    - auíetz liejut
+    - auien liejut
+    preterit:
+    - liegí
+    - liegís o liegeres
+    - liegec
+    - liegérem
+    - liegéretz
+    - liegeren
+    preterit anterior:
+    - auí liejut
+    - auís liejut
+    - auec liejut
+    - auérem liejut
+    - auéretz liejut
+    - auren liejut
+    futur:
+    - liegerè
+    - liegeràs
+    - liegerà
+    - liegeram
+    - liegeratz
+    - liegeràn
+    futur anterior:
+    - aurè liejut
+    - auràs liejut
+    - aurà liejut
+    - aurem liejut
+    - auretz liejut
+    - auràn liejut
+  subjunctiu:
+    present:
+    - liegeria
+    - liegeries
+    - liegerie
+    - liegeríem
+    - liegeríetz
+    - liegerien
+    passat compausat:
+    - auria liejut
+    - auries liejut
+    - aurie liejut
+    - auríem liejut
+    - auríetz liejut
+    - aurien liejut
+  imperatiu:
+    present:
+    - lieja
+    - lieges
+    - liege
+    - liejam
+    - liejatz
+    - liegen
+    passat compausat:
+    - aja liejut
+    - ages liejut
+    - age liejut
+    - ajam liejut
+    - ajatz liejut
+    - agen liejut
+    imperfècte:
+    - liegessa
+    - liegesses
+    - liegesse
+    - liegéssem
+    - liegéssetz
+    - liegessen
+    plus-que-perfècte:
+    - auessa liejut
+    - auesses liejut
+    - auesse liejut
+    - auéssem liejut
+    - auéssetz liejut
+    - auessen liejut
+notes: ''

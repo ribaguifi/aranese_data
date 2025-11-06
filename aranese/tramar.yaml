@@ -1,0 +1,105 @@
+verb: tramar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - trami
+    - trames
+    - trame
+    - tramam
+    - tramatz
+    - tramen
+    passat compausat:
+    - è tramat
+    - as tramat
+    - a tramat
+    - auem tramat
+    - auetz tramat
+    - an tramat
+    imperfècte:
+    - tramaua o tramava
+    - tramaues o tramaves
+    - tramaue o tramave
+    - tramàuem o tramàvem
+    - tramàuetz o tramàvetz
+    - tramauen o tramaven
+    plus-que-perfècte:
+    - auia tramat
+    - auies tramat
+    - auie tramat
+    - auíem tramat
+    - auíetz tramat
+    - auien tramat
+    preterit:
+    - tramè
+    - tramès o tramères
+    - tramèc
+    - tramèrem
+    - tramèretz
+    - tramèren
+    preterit anterior:
+    - auí tramat
+    - auís tramat
+    - auec tramat
+    - auérem tramat
+    - auéretz tramat
+    - auren tramat
+    futur:
+    - tramarè
+    - tramaràs
+    - tramarà
+    - tramaram
+    - tramaratz
+    - tramaràn
+    futur anterior:
+    - aurè tramat
+    - auràs tramat
+    - aurà tramat
+    - aurem tramat
+    - auretz tramat
+    - auràn tramat
+  subjunctiu:
+    present:
+    - tramaria
+    - tramaries
+    - tramarie
+    - tramaríem
+    - tramaríetz
+    - tramarien
+    passat compausat:
+    - auria tramat
+    - auries tramat
+    - aurie tramat
+    - auríem tramat
+    - auríetz tramat
+    - aurien tramat
+  imperatiu:
+    present:
+    - trama
+    - trames
+    - trame
+    - tramem
+    - trametz
+    - tramen
+    passat compausat:
+    - aja tramat
+    - ages tramat
+    - age tramat
+    - ajam tramat
+    - ajatz tramat
+    - agen tramat
+    imperfècte:
+    - tramèssa
+    - tramèsses
+    - tramèsse
+    - tramèssem
+    - tramèssetz
+    - tramèssen
+    plus-que-perfècte:
+    - auessa tramat
+    - auesses tramat
+    - auesse tramat
+    - auéssem tramat
+    - auéssetz tramat
+    - auessen tramat
+notes: ''

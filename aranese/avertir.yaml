@@ -1,0 +1,105 @@
+verb: avertir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - avertisqui
+    - avertisses
+    - avertís
+    - avertim
+    - avertitz
+    - avertissen
+    passat compausat:
+    - è avertit
+    - as avertit
+    - a avertit
+    - auem avertit
+    - auetz avertit
+    - an avertit
+    imperfècte:
+    - avertia o avertiva
+    - averties o avertives
+    - avertie o avertive
+    - avertíem o avertívem
+    - avertíetz o avertívetz
+    - avertien o avertiven
+    plus-que-perfècte:
+    - auia avertit
+    - auies avertit
+    - auie avertit
+    - auíem avertit
+    - auíetz avertit
+    - auien avertit
+    preterit:
+    - avertí
+    - avertís o avertires
+    - avertic
+    - avertírem
+    - avertíretz
+    - avertiren
+    preterit anterior:
+    - auí avertit
+    - auís avertit
+    - auec avertit
+    - auérem avertit
+    - auéretz avertit
+    - auren avertit
+    futur:
+    - avertirè
+    - avertiràs
+    - avertirà
+    - avertiram
+    - avertiratz
+    - avertiràn
+    futur anterior:
+    - aurè avertit
+    - auràs avertit
+    - aurà avertit
+    - aurem avertit
+    - auretz avertit
+    - auràn avertit
+  subjunctiu:
+    present:
+    - avertiria
+    - avertiries
+    - avertirie
+    - avertiríem
+    - avertiríetz
+    - avertirien
+    passat compausat:
+    - auria avertit
+    - auries avertit
+    - aurie avertit
+    - auríem avertit
+    - auríetz avertit
+    - aurien avertit
+  imperatiu:
+    present:
+    - avertisca
+    - avertisques
+    - avertisque
+    - avertigam
+    - avertigatz
+    - avertisquen
+    passat compausat:
+    - aja avertit
+    - ages avertit
+    - age avertit
+    - ajam avertit
+    - ajatz avertit
+    - agen avertit
+    imperfècte:
+    - avertissa
+    - avertisses
+    - avertisse
+    - avertíssem
+    - avertíssetz
+    - avertissen
+    plus-que-perfècte:
+    - auessa avertit
+    - auesses avertit
+    - auesse avertit
+    - auéssem avertit
+    - auéssetz avertit
+    - auessen avertit
+notes: ''

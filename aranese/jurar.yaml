@@ -1,0 +1,105 @@
+verb: jurar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - juri
+    - jures
+    - jure
+    - juram
+    - juratz
+    - juren
+    passat compausat:
+    - è jurat
+    - as jurat
+    - a jurat
+    - auem jurat
+    - auetz jurat
+    - an jurat
+    imperfècte:
+    - juraua o jurava
+    - juraues o juraves
+    - juraue o jurave
+    - juràuem o juràvem
+    - juràuetz o juràvetz
+    - jurauen o juraven
+    plus-que-perfècte:
+    - auia jurat
+    - auies jurat
+    - auie jurat
+    - auíem jurat
+    - auíetz jurat
+    - auien jurat
+    preterit:
+    - jurè
+    - jurès o jurères
+    - jurèc
+    - jurèrem
+    - jurèretz
+    - jurèren
+    preterit anterior:
+    - auí jurat
+    - auís jurat
+    - auec jurat
+    - auérem jurat
+    - auéretz jurat
+    - auren jurat
+    futur:
+    - jurarè
+    - juraràs
+    - jurarà
+    - juraram
+    - juraratz
+    - juraràn
+    futur anterior:
+    - aurè jurat
+    - auràs jurat
+    - aurà jurat
+    - aurem jurat
+    - auretz jurat
+    - auràn jurat
+  subjunctiu:
+    present:
+    - juraria
+    - juraries
+    - jurarie
+    - juraríem
+    - juraríetz
+    - jurarien
+    passat compausat:
+    - auria jurat
+    - auries jurat
+    - aurie jurat
+    - auríem jurat
+    - auríetz jurat
+    - aurien jurat
+  imperatiu:
+    present:
+    - jura
+    - jures
+    - jure
+    - jurem
+    - juretz
+    - juren
+    passat compausat:
+    - aja jurat
+    - ages jurat
+    - age jurat
+    - ajam jurat
+    - ajatz jurat
+    - agen jurat
+    imperfècte:
+    - jurèssa
+    - jurèsses
+    - jurèsse
+    - jurèssem
+    - jurèssetz
+    - jurèssen
+    plus-que-perfècte:
+    - auessa jurat
+    - auesses jurat
+    - auesse jurat
+    - auéssem jurat
+    - auéssetz jurat
+    - auessen jurat
+notes: ''

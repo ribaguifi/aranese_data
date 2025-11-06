@@ -1,0 +1,105 @@
+verb: digerir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - digerisqui
+    - digerisses
+    - digerís
+    - digerim
+    - digeritz
+    - digerissen
+    passat compausat:
+    - è digerit
+    - as digerit
+    - a digerit
+    - auem digerit
+    - auetz digerit
+    - an digerit
+    imperfècte:
+    - digeria o digeriva
+    - digeries o digerives
+    - digerie o digerive
+    - digeríem o digerívem
+    - digeríetz o digerívetz
+    - digerien o digeriven
+    plus-que-perfècte:
+    - auia digerit
+    - auies digerit
+    - auie digerit
+    - auíem digerit
+    - auíetz digerit
+    - auien digerit
+    preterit:
+    - digerí
+    - digerís o digerires
+    - digeric
+    - digerírem
+    - digeríretz
+    - digeriren
+    preterit anterior:
+    - auí digerit
+    - auís digerit
+    - auec digerit
+    - auérem digerit
+    - auéretz digerit
+    - auren digerit
+    futur:
+    - digerirè
+    - digeriràs
+    - digerirà
+    - digeriram
+    - digeriratz
+    - digeriràn
+    futur anterior:
+    - aurè digerit
+    - auràs digerit
+    - aurà digerit
+    - aurem digerit
+    - auretz digerit
+    - auràn digerit
+  subjunctiu:
+    present:
+    - digeriria
+    - digeriries
+    - digeririe
+    - digeriríem
+    - digeriríetz
+    - digeririen
+    passat compausat:
+    - auria digerit
+    - auries digerit
+    - aurie digerit
+    - auríem digerit
+    - auríetz digerit
+    - aurien digerit
+  imperatiu:
+    present:
+    - digerisca
+    - digerisques
+    - digerisque
+    - digerigam
+    - digerigatz
+    - digerisquen
+    passat compausat:
+    - aja digerit
+    - ages digerit
+    - age digerit
+    - ajam digerit
+    - ajatz digerit
+    - agen digerit
+    imperfècte:
+    - digerissa
+    - digerisses
+    - digerisse
+    - digeríssem
+    - digeríssetz
+    - digerissen
+    plus-que-perfècte:
+    - auessa digerit
+    - auesses digerit
+    - auesse digerit
+    - auéssem digerit
+    - auéssetz digerit
+    - auessen digerit
+notes: ''

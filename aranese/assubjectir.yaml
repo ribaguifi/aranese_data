@@ -1,0 +1,105 @@
+verb: assubjectir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - assubjectisqui
+    - assubjectisses
+    - assubjectís
+    - assubjectim
+    - assubjectitz
+    - assubjectissen
+    passat compausat:
+    - è assubjectit
+    - as assubjectit
+    - a assubjectit
+    - auem assubjectit
+    - auetz assubjectit
+    - an assubjectit
+    imperfècte:
+    - assubjectia o assubjectiva
+    - assubjecties o assubjectives
+    - assubjectie o assubjective
+    - assubjectíem o assubjectívem
+    - assubjectíetz o assubjectívetz
+    - assubjectien o assubjectiven
+    plus-que-perfècte:
+    - auia assubjectit
+    - auies assubjectit
+    - auie assubjectit
+    - auíem assubjectit
+    - auíetz assubjectit
+    - auien assubjectit
+    preterit:
+    - assubjectí
+    - assubjectís o assubjectires
+    - assubjectic
+    - assubjectírem
+    - assubjectíretz
+    - assubjectiren
+    preterit anterior:
+    - auí assubjectit
+    - auís assubjectit
+    - auec assubjectit
+    - auérem assubjectit
+    - auéretz assubjectit
+    - auren assubjectit
+    futur:
+    - assubjectirè
+    - assubjectiràs
+    - assubjectirà
+    - assubjectiram
+    - assubjectiratz
+    - assubjectiràn
+    futur anterior:
+    - aurè assubjectit
+    - auràs assubjectit
+    - aurà assubjectit
+    - aurem assubjectit
+    - auretz assubjectit
+    - auràn assubjectit
+  subjunctiu:
+    present:
+    - assubjectiria
+    - assubjectiries
+    - assubjectirie
+    - assubjectiríem
+    - assubjectiríetz
+    - assubjectirien
+    passat compausat:
+    - auria assubjectit
+    - auries assubjectit
+    - aurie assubjectit
+    - auríem assubjectit
+    - auríetz assubjectit
+    - aurien assubjectit
+  imperatiu:
+    present:
+    - assubjectisca
+    - assubjectisques
+    - assubjectisque
+    - assubjectigam
+    - assubjectigatz
+    - assubjectisquen
+    passat compausat:
+    - aja assubjectit
+    - ages assubjectit
+    - age assubjectit
+    - ajam assubjectit
+    - ajatz assubjectit
+    - agen assubjectit
+    imperfècte:
+    - assubjectissa
+    - assubjectisses
+    - assubjectisse
+    - assubjectíssem
+    - assubjectíssetz
+    - assubjectissen
+    plus-que-perfècte:
+    - auessa assubjectit
+    - auesses assubjectit
+    - auesse assubjectit
+    - auéssem assubjectit
+    - auéssetz assubjectit
+    - auessen assubjectit
+notes: ''

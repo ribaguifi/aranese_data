@@ -1,0 +1,105 @@
+verb: maufidar-se
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - me maufidi
+    - te maufides
+    - se maufide
+    - mos maufidam
+    - vos maufidatz
+    - se maufiden
+    passat compausat:
+    - m' è maufidat
+    - t' as maufidat
+    - s' a maufidat
+    - mos auem maufidat
+    - vos auetz maufidat
+    - s' an maufidat
+    imperfècte:
+    - me maufidaua o maufidava
+    - te maufidaues o maufidaves
+    - se maufidaue o maufidave
+    - mos maufidàuem o maufidàvem
+    - vos maufidàuetz o maufidàvetz
+    - se maufidauen o maufidaven
+    plus-que-perfècte:
+    - m' auia maufidat
+    - t' auies maufidat
+    - s' auie maufidat
+    - mos auíem maufidat
+    - vos auíetz maufidat
+    - s' auien maufidat
+    preterit:
+    - me maufidè
+    - te maufidès o maufidères
+    - se maufidèc
+    - mos maufidèrem
+    - vos maufidèretz
+    - se maufidèren
+    preterit anterior:
+    - m' auí maufidat
+    - t' auís maufidat
+    - s' auec maufidat
+    - mos auérem maufidat
+    - vos auéretz maufidat
+    - s' auren maufidat
+    futur:
+    - me maufidarè
+    - te maufidaràs
+    - se maufidarà
+    - mos maufidaram
+    - vos maufidaratz
+    - se maufidaràn
+    futur anterior:
+    - m' aurè maufidat
+    - t' auràs maufidat
+    - s' aurà maufidat
+    - mos aurem maufidat
+    - vos auretz maufidat
+    - s' auràn maufidat
+  subjunctiu:
+    present:
+    - me maufidaria
+    - te maufidaries
+    - se maufidarie
+    - mos maufidaríem
+    - vos maufidaríetz
+    - se maufidarien
+    passat compausat:
+    - m' auria maufidat
+    - t' auries maufidat
+    - s' aurie maufidat
+    - mos auríem maufidat
+    - vos auríetz maufidat
+    - s' aurien maufidat
+  imperatiu:
+    present:
+    - me maufida
+    - te maufides
+    - se maufide
+    - mos maufidem
+    - vos maufidetz
+    - se maufiden
+    passat compausat:
+    - m' aja maufidat
+    - t' ages maufidat
+    - s' age maufidat
+    - mos ajam maufidat
+    - vos ajatz maufidat
+    - s' agen maufidat
+    imperfècte:
+    - me maufidèssa
+    - te maufidèsses
+    - se maufidèsse
+    - mos maufidèssem
+    - vos maufidèssetz
+    - se maufidèssen
+    plus-que-perfècte:
+    - m' auessa maufidat
+    - t' auesses maufidat
+    - s' auesse maufidat
+    - mos auéssem maufidat
+    - vos auéssetz maufidat
+    - s' auessen maufidat
+notes: ''

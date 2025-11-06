@@ -1,0 +1,105 @@
+verb: acreditar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - acrediti
+    - acredites
+    - acredite
+    - acreditam
+    - acreditatz
+    - acrediten
+    passat compausat:
+    - è acreditat
+    - as acreditat
+    - a acreditat
+    - auem acreditat
+    - auetz acreditat
+    - an acreditat
+    imperfècte:
+    - acreditaua o acreditava
+    - acreditaues o acreditaves
+    - acreditaue o acreditave
+    - acreditàuem o acreditàvem
+    - acreditàuetz o acreditàvetz
+    - acreditauen o acreditaven
+    plus-que-perfècte:
+    - auia acreditat
+    - auies acreditat
+    - auie acreditat
+    - auíem acreditat
+    - auíetz acreditat
+    - auien acreditat
+    preterit:
+    - acreditè
+    - acreditès o acreditères
+    - acreditèc
+    - acreditèrem
+    - acreditèretz
+    - acreditèren
+    preterit anterior:
+    - auí acreditat
+    - auís acreditat
+    - auec acreditat
+    - auérem acreditat
+    - auéretz acreditat
+    - auren acreditat
+    futur:
+    - acreditarè
+    - acreditaràs
+    - acreditarà
+    - acreditaram
+    - acreditaratz
+    - acreditaràn
+    futur anterior:
+    - aurè acreditat
+    - auràs acreditat
+    - aurà acreditat
+    - aurem acreditat
+    - auretz acreditat
+    - auràn acreditat
+  subjunctiu:
+    present:
+    - acreditaria
+    - acreditaries
+    - acreditarie
+    - acreditaríem
+    - acreditaríetz
+    - acreditarien
+    passat compausat:
+    - auria acreditat
+    - auries acreditat
+    - aurie acreditat
+    - auríem acreditat
+    - auríetz acreditat
+    - aurien acreditat
+  imperatiu:
+    present:
+    - acredita
+    - acredites
+    - acredite
+    - acreditem
+    - acreditetz
+    - acrediten
+    passat compausat:
+    - aja acreditat
+    - ages acreditat
+    - age acreditat
+    - ajam acreditat
+    - ajatz acreditat
+    - agen acreditat
+    imperfècte:
+    - acreditèssa
+    - acreditèsses
+    - acreditèsse
+    - acreditèssem
+    - acreditèssetz
+    - acreditèssen
+    plus-que-perfècte:
+    - auessa acreditat
+    - auesses acreditat
+    - auesse acreditat
+    - auéssem acreditat
+    - auéssetz acreditat
+    - auessen acreditat
+notes: ''

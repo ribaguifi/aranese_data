@@ -1,0 +1,105 @@
+verb: enumerar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - enumèri
+    - enumères
+    - enumère
+    - enumeram
+    - enumeratz
+    - enumèren
+    passat compausat:
+    - è enumerat
+    - as enumerat
+    - a enumerat
+    - auem enumerat
+    - auetz enumerat
+    - an enumerat
+    imperfècte:
+    - enumeraua o enumerava
+    - enumeraues o enumeraves
+    - enumeraue o enumerave
+    - enumeràuem o enumeràvem
+    - enumeràuetz o enumeràvetz
+    - enumerauen o enumeraven
+    plus-que-perfècte:
+    - auia enumerat
+    - auies enumerat
+    - auie enumerat
+    - auíem enumerat
+    - auíetz enumerat
+    - auien enumerat
+    preterit:
+    - enumerè
+    - enumerès o enumerères
+    - enumerèc
+    - enumerèrem
+    - enumerèretz
+    - enumerèren
+    preterit anterior:
+    - auí enumerat
+    - auís enumerat
+    - auec enumerat
+    - auérem enumerat
+    - auéretz enumerat
+    - auren enumerat
+    futur:
+    - enumerarè
+    - enumeraràs
+    - enumerarà
+    - enumeraram
+    - enumeraratz
+    - enumeraràn
+    futur anterior:
+    - aurè enumerat
+    - auràs enumerat
+    - aurà enumerat
+    - aurem enumerat
+    - auretz enumerat
+    - auràn enumerat
+  subjunctiu:
+    present:
+    - enumeraria
+    - enumeraries
+    - enumerarie
+    - enumeraríem
+    - enumeraríetz
+    - enumerarien
+    passat compausat:
+    - auria enumerat
+    - auries enumerat
+    - aurie enumerat
+    - auríem enumerat
+    - auríetz enumerat
+    - aurien enumerat
+  imperatiu:
+    present:
+    - enumèra
+    - enumères
+    - enumère
+    - enumerem
+    - enumeretz
+    - enumèren
+    passat compausat:
+    - aja enumerat
+    - ages enumerat
+    - age enumerat
+    - ajam enumerat
+    - ajatz enumerat
+    - agen enumerat
+    imperfècte:
+    - enumerèssa
+    - enumerèsses
+    - enumerèsse
+    - enumerèssem
+    - enumerèssetz
+    - enumerèssen
+    plus-que-perfècte:
+    - auessa enumerat
+    - auesses enumerat
+    - auesse enumerat
+    - auéssem enumerat
+    - auéssetz enumerat
+    - auessen enumerat
+notes: ''

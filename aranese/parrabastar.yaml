@@ -1,0 +1,105 @@
+verb: parrabastar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - parrabasti
+    - parrabastes
+    - parrabaste
+    - parrabastam
+    - parrabastatz
+    - parrabasten
+    passat compausat:
+    - è parrabastat
+    - as parrabastat
+    - a parrabastat
+    - auem parrabastat
+    - auetz parrabastat
+    - an parrabastat
+    imperfècte:
+    - parrabastaua o parrabastava
+    - parrabastaues o parrabastaves
+    - parrabastaue o parrabastave
+    - parrabastàuem o parrabastàvem
+    - parrabastàuetz o parrabastàvetz
+    - parrabastauen o parrabastaven
+    plus-que-perfècte:
+    - auia parrabastat
+    - auies parrabastat
+    - auie parrabastat
+    - auíem parrabastat
+    - auíetz parrabastat
+    - auien parrabastat
+    preterit:
+    - parrabastè
+    - parrabastès o parrabastères
+    - parrabastèc
+    - parrabastèrem
+    - parrabastèretz
+    - parrabastèren
+    preterit anterior:
+    - auí parrabastat
+    - auís parrabastat
+    - auec parrabastat
+    - auérem parrabastat
+    - auéretz parrabastat
+    - auren parrabastat
+    futur:
+    - parrabastarè
+    - parrabastaràs
+    - parrabastarà
+    - parrabastaram
+    - parrabastaratz
+    - parrabastaràn
+    futur anterior:
+    - aurè parrabastat
+    - auràs parrabastat
+    - aurà parrabastat
+    - aurem parrabastat
+    - auretz parrabastat
+    - auràn parrabastat
+  subjunctiu:
+    present:
+    - parrabastaria
+    - parrabastaries
+    - parrabastarie
+    - parrabastaríem
+    - parrabastaríetz
+    - parrabastarien
+    passat compausat:
+    - auria parrabastat
+    - auries parrabastat
+    - aurie parrabastat
+    - auríem parrabastat
+    - auríetz parrabastat
+    - aurien parrabastat
+  imperatiu:
+    present:
+    - parrabasta
+    - parrabastes
+    - parrabaste
+    - parrabastem
+    - parrabastetz
+    - parrabasten
+    passat compausat:
+    - aja parrabastat
+    - ages parrabastat
+    - age parrabastat
+    - ajam parrabastat
+    - ajatz parrabastat
+    - agen parrabastat
+    imperfècte:
+    - parrabastèssa
+    - parrabastèsses
+    - parrabastèsse
+    - parrabastèssem
+    - parrabastèssetz
+    - parrabastèssen
+    plus-que-perfècte:
+    - auessa parrabastat
+    - auesses parrabastat
+    - auesse parrabastat
+    - auéssem parrabastat
+    - auéssetz parrabastat
+    - auessen parrabastat
+notes: ''

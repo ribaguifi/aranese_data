@@ -1,0 +1,105 @@
+verb: clarejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - claregi
+    - clareges
+    - clarege
+    - clarejam
+    - clarejatz
+    - claregen
+    passat compausat:
+    - è clarejat
+    - as clarejat
+    - a clarejat
+    - auem clarejat
+    - auetz clarejat
+    - an clarejat
+    imperfècte:
+    - clarejaua o clarejava
+    - clarejaues o clarejaves
+    - clarejaue o clarejave
+    - clarejàuem o clarejàvem
+    - clarejàuetz o clarejàvetz
+    - clarejauen o clarejaven
+    plus-que-perfècte:
+    - auia clarejat
+    - auies clarejat
+    - auie clarejat
+    - auíem clarejat
+    - auíetz clarejat
+    - auien clarejat
+    preterit:
+    - claregè
+    - claregès o claregères
+    - claregèc
+    - claregèrem
+    - claregèretz
+    - claregèren
+    preterit anterior:
+    - auí clarejat
+    - auís clarejat
+    - auec clarejat
+    - auérem clarejat
+    - auéretz clarejat
+    - auren clarejat
+    futur:
+    - clarejarè
+    - clarejaràs
+    - clarejarà
+    - clarejaram
+    - clarejaratz
+    - clarejaràn
+    futur anterior:
+    - aurè clarejat
+    - auràs clarejat
+    - aurà clarejat
+    - aurem clarejat
+    - auretz clarejat
+    - auràn clarejat
+  subjunctiu:
+    present:
+    - clarejaria
+    - clarejaries
+    - clarejarie
+    - clarejaríem
+    - clarejaríetz
+    - clarejarien
+    passat compausat:
+    - auria clarejat
+    - auries clarejat
+    - aurie clarejat
+    - auríem clarejat
+    - auríetz clarejat
+    - aurien clarejat
+  imperatiu:
+    present:
+    - clareja
+    - clareges
+    - clarege
+    - claregem
+    - claregetz
+    - claregen
+    passat compausat:
+    - aja clarejat
+    - ages clarejat
+    - age clarejat
+    - ajam clarejat
+    - ajatz clarejat
+    - agen clarejat
+    imperfècte:
+    - claregèssa
+    - claregèsses
+    - claregèsse
+    - claregèssem
+    - claregèssetz
+    - claregèssen
+    plus-que-perfècte:
+    - auessa clarejat
+    - auesses clarejat
+    - auesse clarejat
+    - auéssem clarejat
+    - auéssetz clarejat
+    - auessen clarejat
+notes: ''

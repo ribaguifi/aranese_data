@@ -1,0 +1,105 @@
+verb: enfonsar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - enfonsi
+    - enfonses
+    - enfonse
+    - enfonsam
+    - enfonsatz
+    - enfonsen
+    passat compausat:
+    - è enfonsat
+    - as enfonsat
+    - a enfonsat
+    - auem enfonsat
+    - auetz enfonsat
+    - an enfonsat
+    imperfècte:
+    - enfonsaua o enfonsava
+    - enfonsaues o enfonsaves
+    - enfonsaue o enfonsave
+    - enfonsàuem o enfonsàvem
+    - enfonsàuetz o enfonsàvetz
+    - enfonsauen o enfonsaven
+    plus-que-perfècte:
+    - auia enfonsat
+    - auies enfonsat
+    - auie enfonsat
+    - auíem enfonsat
+    - auíetz enfonsat
+    - auien enfonsat
+    preterit:
+    - enfonsè
+    - enfonsès o enfonsères
+    - enfonsèc
+    - enfonsèrem
+    - enfonsèretz
+    - enfonsèren
+    preterit anterior:
+    - auí enfonsat
+    - auís enfonsat
+    - auec enfonsat
+    - auérem enfonsat
+    - auéretz enfonsat
+    - auren enfonsat
+    futur:
+    - enfonsarè
+    - enfonsaràs
+    - enfonsarà
+    - enfonsaram
+    - enfonsaratz
+    - enfonsaràn
+    futur anterior:
+    - aurè enfonsat
+    - auràs enfonsat
+    - aurà enfonsat
+    - aurem enfonsat
+    - auretz enfonsat
+    - auràn enfonsat
+  subjunctiu:
+    present:
+    - enfonsaria
+    - enfonsaries
+    - enfonsarie
+    - enfonsaríem
+    - enfonsaríetz
+    - enfonsarien
+    passat compausat:
+    - auria enfonsat
+    - auries enfonsat
+    - aurie enfonsat
+    - auríem enfonsat
+    - auríetz enfonsat
+    - aurien enfonsat
+  imperatiu:
+    present:
+    - enfonsa
+    - enfonses
+    - enfonse
+    - enfonsem
+    - enfonsetz
+    - enfonsen
+    passat compausat:
+    - aja enfonsat
+    - ages enfonsat
+    - age enfonsat
+    - ajam enfonsat
+    - ajatz enfonsat
+    - agen enfonsat
+    imperfècte:
+    - enfonsèssa
+    - enfonsèsses
+    - enfonsèsse
+    - enfonsèssem
+    - enfonsèssetz
+    - enfonsèssen
+    plus-que-perfècte:
+    - auessa enfonsat
+    - auesses enfonsat
+    - auesse enfonsat
+    - auéssem enfonsat
+    - auéssetz enfonsat
+    - auessen enfonsat
+notes: ''

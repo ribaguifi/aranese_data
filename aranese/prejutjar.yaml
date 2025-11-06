@@ -1,0 +1,105 @@
+verb: prejutjar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - prejutgi
+    - prejutges
+    - prejutge
+    - prejutjam
+    - prejutjatz
+    - prejutgen
+    passat compausat:
+    - è prejutjat
+    - as prejutjat
+    - a prejutjat
+    - auem prejutjat
+    - auetz prejutjat
+    - an prejutjat
+    imperfècte:
+    - prejutjaua o prejutjava
+    - prejutjaues o prejutjaves
+    - prejutjaue o prejutjave
+    - prejutjàuem o prejutjàvem
+    - prejutjàuetz o prejutjàvetz
+    - prejutjauen o prejutjaven
+    plus-que-perfècte:
+    - auia prejutjat
+    - auies prejutjat
+    - auie prejutjat
+    - auíem prejutjat
+    - auíetz prejutjat
+    - auien prejutjat
+    preterit:
+    - prejutgè
+    - prejutgès o prejutgères
+    - prejutgèc
+    - prejutgèrem
+    - prejutgèretz
+    - prejutgèren
+    preterit anterior:
+    - auí prejutjat
+    - auís prejutjat
+    - auec prejutjat
+    - auérem prejutjat
+    - auéretz prejutjat
+    - auren prejutjat
+    futur:
+    - prejutjarè
+    - prejutjaràs
+    - prejutjarà
+    - prejutjaram
+    - prejutjaratz
+    - prejutjaràn
+    futur anterior:
+    - aurè prejutjat
+    - auràs prejutjat
+    - aurà prejutjat
+    - aurem prejutjat
+    - auretz prejutjat
+    - auràn prejutjat
+  subjunctiu:
+    present:
+    - prejutjaria
+    - prejutjaries
+    - prejutjarie
+    - prejutjaríem
+    - prejutjaríetz
+    - prejutjarien
+    passat compausat:
+    - auria prejutjat
+    - auries prejutjat
+    - aurie prejutjat
+    - auríem prejutjat
+    - auríetz prejutjat
+    - aurien prejutjat
+  imperatiu:
+    present:
+    - prejutja
+    - prejutges
+    - prejutge
+    - prejutgem
+    - prejutgetz
+    - prejutgen
+    passat compausat:
+    - aja prejutjat
+    - ages prejutjat
+    - age prejutjat
+    - ajam prejutjat
+    - ajatz prejutjat
+    - agen prejutjat
+    imperfècte:
+    - prejutgèssa
+    - prejutgèsses
+    - prejutgèsse
+    - prejutgèssem
+    - prejutgèssetz
+    - prejutgèssen
+    plus-que-perfècte:
+    - auessa prejutjat
+    - auesses prejutjat
+    - auesse prejutjat
+    - auéssem prejutjat
+    - auéssetz prejutjat
+    - auessen prejutjat
+notes: ''

@@ -1,0 +1,105 @@
+verb: valer
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - valgui
+    - vales
+    - vau
+    - valem
+    - valetz
+    - valen
+    passat compausat:
+    - è valgut o valut
+    - as valgut o valut
+    - a valgut o valut
+    - auem valgut o valut
+    - auetz valgut o valut
+    - an valgut o valut
+    imperfècte:
+    - valia
+    - valies
+    - valie
+    - valíem
+    - valíetz
+    - valien
+    plus-que-perfècte:
+    - auia valgut o valut
+    - auies valgut o valut
+    - auie valgut o valut
+    - auíem valgut o valut
+    - auíetz valgut o valut
+    - auien valgut o valut
+    preterit:
+    - valí
+    - valís o valeres
+    - valec
+    - valérem
+    - valéretz
+    - valéren
+    preterit anterior:
+    - auí valgut o valut
+    - auís valgut o valut
+    - auec valgut o valut
+    - auérem valgut o valut
+    - auéretz valgut o valut
+    - auren valgut o valut
+    futur:
+    - valirè
+    - valiràs
+    - valirà
+    - valiram
+    - valiratz
+    - valiràn
+    futur anterior:
+    - aurè valgut o valut
+    - auràs valgut o valut
+    - aurà valgut o valut
+    - aurem valgut o valut
+    - auretz valgut o valut
+    - auràn valgut o valut
+  subjunctiu:
+    present:
+    - valiria
+    - valiries
+    - valirie
+    - valiríem
+    - valiríetz
+    - valirien
+    passat compausat:
+    - auria valgut o valut
+    - auries valgut o valut
+    - aurie valgut o valut
+    - auríem valgut o valut
+    - auríetz valgut o valut
+    - aurien valgut o valut
+  imperatiu:
+    present:
+    - valga
+    - valgues
+    - valgue
+    - valgam
+    - valgatz
+    - valguen
+    passat compausat:
+    - aja valgut o valut
+    - ages valgut o valut
+    - age valgut o valut
+    - ajam valgut o valut
+    - ajatz valgut o valut
+    - agen valgut o valut
+    imperfècte:
+    - valessa
+    - valesses
+    - valesse
+    - valéssem
+    - valéssetz
+    - valessen
+    plus-que-perfècte:
+    - auessa valgut o valut
+    - auesses valgut o valut
+    - auesse valgut o valut
+    - auéssem valgut o valut
+    - auéssetz valgut o valut
+    - auessen valgut o valut
+notes: ''

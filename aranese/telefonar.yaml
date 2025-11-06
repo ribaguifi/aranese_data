@@ -1,0 +1,105 @@
+verb: telefonar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - telefòni
+    - telefònes
+    - telefòne
+    - telefonam
+    - telefonatz
+    - telefònen
+    passat compausat:
+    - è telefonat
+    - as telefonat
+    - a telefonat
+    - auem telefonat
+    - auetz telefonat
+    - an telefonat
+    imperfècte:
+    - telefonaua o telefonava
+    - telefonaues o telefonaves
+    - telefonaue o telefonave
+    - telefonàuem o telefonàvem
+    - telefonàuetz o telefonàvetz
+    - telefonauen o telefonaven
+    plus-que-perfècte:
+    - auia telefonat
+    - auies telefonat
+    - auie telefonat
+    - auíem telefonat
+    - auíetz telefonat
+    - auien telefonat
+    preterit:
+    - telefonè
+    - telefonès o telefonères
+    - telefonèc
+    - telefonèrem
+    - telefonèretz
+    - telefonèren
+    preterit anterior:
+    - auí telefonat
+    - auís telefonat
+    - auec telefonat
+    - auérem telefonat
+    - auéretz telefonat
+    - auren telefonat
+    futur:
+    - telefonarè
+    - telefonaràs
+    - telefonarà
+    - telefonaram
+    - telefonaratz
+    - telefonaràn
+    futur anterior:
+    - aurè telefonat
+    - auràs telefonat
+    - aurà telefonat
+    - aurem telefonat
+    - auretz telefonat
+    - auràn telefonat
+  subjunctiu:
+    present:
+    - telefonaria
+    - telefonaries
+    - telefonarie
+    - telefonaríem
+    - telefonaríetz
+    - telefonarien
+    passat compausat:
+    - auria telefonat
+    - auries telefonat
+    - aurie telefonat
+    - auríem telefonat
+    - auríetz telefonat
+    - aurien telefonat
+  imperatiu:
+    present:
+    - telefòna
+    - telefònes
+    - telefòne
+    - telefonem
+    - telefonetz
+    - telefònen
+    passat compausat:
+    - aja telefonat
+    - ages telefonat
+    - age telefonat
+    - ajam telefonat
+    - ajatz telefonat
+    - agen telefonat
+    imperfècte:
+    - telefonèssa
+    - telefonèsses
+    - telefonèsse
+    - telefonèssem
+    - telefonèssetz
+    - telefonèssen
+    plus-que-perfècte:
+    - auessa telefonat
+    - auesses telefonat
+    - auesse telefonat
+    - auéssem telefonat
+    - auéssetz telefonat
+    - auessen telefonat
+notes: ''

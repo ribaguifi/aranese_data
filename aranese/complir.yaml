@@ -1,0 +1,105 @@
+verb: complir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - complisqui
+    - complisses
+    - complís
+    - complim
+    - complitz
+    - complissen
+    passat compausat:
+    - è complit
+    - as complit
+    - a complit
+    - auem complit
+    - auetz complit
+    - an complit
+    imperfècte:
+    - complia o compliva
+    - complies o complives
+    - complie o complive
+    - complíem o complívem
+    - complíetz o complívetz
+    - complien o compliven
+    plus-que-perfècte:
+    - auia complit
+    - auies complit
+    - auie complit
+    - auíem complit
+    - auíetz complit
+    - auien complit
+    preterit:
+    - complí
+    - complís o complires
+    - complic
+    - complírem
+    - complíretz
+    - compliren
+    preterit anterior:
+    - auí complit
+    - auís complit
+    - auec complit
+    - auérem complit
+    - auéretz complit
+    - auren complit
+    futur:
+    - complirè
+    - compliràs
+    - complirà
+    - compliram
+    - compliratz
+    - compliràn
+    futur anterior:
+    - aurè complit
+    - auràs complit
+    - aurà complit
+    - aurem complit
+    - auretz complit
+    - auràn complit
+  subjunctiu:
+    present:
+    - compliria
+    - compliries
+    - complirie
+    - compliríem
+    - compliríetz
+    - complirien
+    passat compausat:
+    - auria complit
+    - auries complit
+    - aurie complit
+    - auríem complit
+    - auríetz complit
+    - aurien complit
+  imperatiu:
+    present:
+    - complisca
+    - complisques
+    - complisque
+    - compligam
+    - compligatz
+    - complisquen
+    passat compausat:
+    - aja complit
+    - ages complit
+    - age complit
+    - ajam complit
+    - ajatz complit
+    - agen complit
+    imperfècte:
+    - complissa
+    - complisses
+    - complisse
+    - complíssem
+    - complíssetz
+    - complissen
+    plus-que-perfècte:
+    - auessa complit
+    - auesses complit
+    - auesse complit
+    - auéssem complit
+    - auéssetz complit
+    - auessen complit
+notes: ''

@@ -1,0 +1,105 @@
+verb: molinar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - molini
+    - molines
+    - moline
+    - molinam
+    - molinatz
+    - molinen
+    passat compausat:
+    - è molinat
+    - as molinat
+    - a molinat
+    - auem molinat
+    - auetz molinat
+    - an molinat
+    imperfècte:
+    - molinaua o molinava
+    - molinaues o molinaves
+    - molinaue o molinave
+    - molinàuem o molinàvem
+    - molinàuetz o molinàvetz
+    - molinauen o molinaven
+    plus-que-perfècte:
+    - auia molinat
+    - auies molinat
+    - auie molinat
+    - auíem molinat
+    - auíetz molinat
+    - auien molinat
+    preterit:
+    - molinè
+    - molinès o molinères
+    - molinèc
+    - molinèrem
+    - molinèretz
+    - molinèren
+    preterit anterior:
+    - auí molinat
+    - auís molinat
+    - auec molinat
+    - auérem molinat
+    - auéretz molinat
+    - auren molinat
+    futur:
+    - molinarè
+    - molinaràs
+    - molinarà
+    - molinaram
+    - molinaratz
+    - molinaràn
+    futur anterior:
+    - aurè molinat
+    - auràs molinat
+    - aurà molinat
+    - aurem molinat
+    - auretz molinat
+    - auràn molinat
+  subjunctiu:
+    present:
+    - molinaria
+    - molinaries
+    - molinarie
+    - molinaríem
+    - molinaríetz
+    - molinarien
+    passat compausat:
+    - auria molinat
+    - auries molinat
+    - aurie molinat
+    - auríem molinat
+    - auríetz molinat
+    - aurien molinat
+  imperatiu:
+    present:
+    - molina
+    - molines
+    - moline
+    - molinem
+    - molinetz
+    - molinen
+    passat compausat:
+    - aja molinat
+    - ages molinat
+    - age molinat
+    - ajam molinat
+    - ajatz molinat
+    - agen molinat
+    imperfècte:
+    - molinèssa
+    - molinèsses
+    - molinèsse
+    - molinèssem
+    - molinèssetz
+    - molinèssen
+    plus-que-perfècte:
+    - auessa molinat
+    - auesses molinat
+    - auesse molinat
+    - auéssem molinat
+    - auéssetz molinat
+    - auessen molinat
+notes: ''

@@ -1,0 +1,105 @@
+verb: arrigar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - arrigui
+    - arrigues
+    - arrigue
+    - arrigam
+    - arrigatz
+    - arriguen
+    passat compausat:
+    - è arrigat
+    - as arrigat
+    - a arrigat
+    - auem arrigat
+    - auetz arrigat
+    - an arrigat
+    imperfècte:
+    - arrigaua o arrigava
+    - arrigaues o arrigaves
+    - arrigaue o arrigave
+    - arrigàuem o arrigàvem
+    - arrigàuetz o arrigàvetz
+    - arrigauen o arrigaven
+    plus-que-perfècte:
+    - auia arrigat
+    - auies arrigat
+    - auie arrigat
+    - auíem arrigat
+    - auíetz arrigat
+    - auien arrigat
+    preterit:
+    - arriguè
+    - arriguès o arriguères
+    - arriguèc
+    - arriguèm
+    - arriguètz
+    - arriguèren
+    preterit anterior:
+    - auí arrigat
+    - auís arrigat
+    - auec arrigat
+    - auérem arrigat
+    - auéretz arrigat
+    - auren arrigat
+    futur:
+    - arrigarè
+    - arrigaràs
+    - arrigarà
+    - arrigaram
+    - arrigaratz
+    - arrigaràn
+    futur anterior:
+    - aurè arrigat
+    - auràs arrigat
+    - aurà arrigat
+    - aurem arrigat
+    - auretz arrigat
+    - auràn arrigat
+  subjunctiu:
+    present:
+    - arrigaria
+    - arrigaries
+    - arrigarie
+    - arrigaríem
+    - arrigaríetz
+    - arrigarien
+    passat compausat:
+    - auria arrigat
+    - auries arrigat
+    - aurie arrigat
+    - auríem arrigat
+    - auríetz arrigat
+    - aurien arrigat
+  imperatiu:
+    present:
+    - arriga
+    - arrigues
+    - arrigue
+    - arriguem
+    - arriguetz
+    - arriguen
+    passat compausat:
+    - aja arrigat
+    - ages arrigat
+    - age arrigat
+    - ajam arrigat
+    - ajatz arrigat
+    - agen arrigat
+    imperfècte:
+    - arriguèssa
+    - arriguèsses
+    - arriguèsse
+    - arriguèssem
+    - arriguèssetz
+    - arriguèssen
+    plus-que-perfècte:
+    - auessa arrigat
+    - auesses arrigat
+    - auesse arrigat
+    - auéssem arrigat
+    - auéssetz arrigat
+    - auessen arrigat
+notes: ''

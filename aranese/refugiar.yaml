@@ -1,0 +1,105 @@
+verb: refugiar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - refúgii
+    - refúgies
+    - refúgie
+    - refugiam
+    - refugiatz
+    - refúgien
+    passat compausat:
+    - è refugiat
+    - as refugiat
+    - a refugiat
+    - auem refugiat
+    - auetz refugiat
+    - an refugiat
+    imperfècte:
+    - refugiaua o refugiava
+    - refugiaes o refugiaves
+    - refugiae o refugiave
+    - refugiàuem o refugiàvem
+    - refugiàuetz o refugiàvetz
+    - refugiauen o refugiaven
+    plus-que-perfècte:
+    - auia refugiat
+    - auies refugiat
+    - auie refugiat
+    - auíem refugiat
+    - auíetz refugiat
+    - auien refugiat
+    preterit:
+    - refugiè
+    - refugiès o refugières
+    - refugièc
+    - refugièrem
+    - refugièretz
+    - refugièren
+    preterit anterior:
+    - auí refugiat
+    - auís refugiat
+    - auec refugiat
+    - auérem refugiat
+    - auéretz refugiat
+    - auren refugiat
+    futur:
+    - refugiarè
+    - refugiaràs
+    - refugiarà
+    - refugiaram
+    - refugiaratz
+    - refugiaràn
+    futur anterior:
+    - aurè refugiat
+    - auràs refugiat
+    - aurà refugiat
+    - aurem refugiat
+    - auretz refugiat
+    - auràn refugiat
+  subjunctiu:
+    present:
+    - refugiaria
+    - refugiaries
+    - refugiarie
+    - refugiaríem
+    - refugiaríetz
+    - refugiarien
+    passat compausat:
+    - auria refugiat
+    - auries refugiat
+    - aurie refugiat
+    - auríem refugiat
+    - auríetz refugiat
+    - aurien refugiat
+  imperatiu:
+    present:
+    - refúgia
+    - refúgies
+    - refúgie
+    - refugiem
+    - refugietz
+    - refúgien
+    passat compausat:
+    - aja refugiat
+    - ages refugiat
+    - age refugiat
+    - ajam refugiat
+    - ajatz refugiat
+    - agen refugiat
+    imperfècte:
+    - refugièssa
+    - refugièsses
+    - refugièsse
+    - refugièssem
+    - refugièssetz
+    - refugièssen
+    plus-que-perfècte:
+    - auessa refugiat
+    - auesses refugiat
+    - auesse refugiat
+    - auéssem refugiat
+    - auéssetz refugiat
+    - auessen refugiat
+notes: ''

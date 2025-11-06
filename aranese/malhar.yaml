@@ -1,0 +1,105 @@
+verb: malhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - malhi
+    - malhes
+    - malhe
+    - malham
+    - malhatz
+    - malhen
+    passat compausat:
+    - è malhat
+    - as malhat
+    - a malhat
+    - auem malhat
+    - auetz malhat
+    - an malhat
+    imperfècte:
+    - malhaua o malhava
+    - malhaues o malhaves
+    - malhaue o malhave
+    - malhàuem o malhàvem
+    - malhàuetz o malhàvetz
+    - malhauen o malhaven
+    plus-que-perfècte:
+    - auia malhat
+    - auies malhat
+    - auie malhat
+    - auíem malhat
+    - auíetz malhat
+    - auien malhat
+    preterit:
+    - malhè
+    - malhès o malhères
+    - malhèc
+    - malhèrem
+    - malhèretz
+    - malhèren
+    preterit anterior:
+    - auí malhat
+    - auís malhat
+    - auec malhat
+    - auérem malhat
+    - auéretz malhat
+    - auren malhat
+    futur:
+    - malharè
+    - malharàs
+    - malharà
+    - malharam
+    - malharatz
+    - malharàn
+    futur anterior:
+    - aurè malhat
+    - auràs malhat
+    - aurà malhat
+    - aurem malhat
+    - auretz malhat
+    - auràn malhat
+  subjunctiu:
+    present:
+    - malharia
+    - malharies
+    - malharie
+    - malharíem
+    - malharíetz
+    - malharien
+    passat compausat:
+    - auria malhat
+    - auries malhat
+    - aurie malhat
+    - auríem malhat
+    - auríetz malhat
+    - aurien malhat
+  imperatiu:
+    present:
+    - malha
+    - malhes
+    - malhe
+    - malhem
+    - malhetz
+    - malhen
+    passat compausat:
+    - aja malhat
+    - ages malhat
+    - age malhat
+    - ajam malhat
+    - ajatz malhat
+    - agen malhat
+    imperfècte:
+    - malhèssa
+    - malhèsses
+    - malhèsse
+    - malhèssem
+    - malhèssetz
+    - malhèssen
+    plus-que-perfècte:
+    - auessa malhat
+    - auesses malhat
+    - auesse malhat
+    - auéssem malhat
+    - auéssetz malhat
+    - auessen malhat
+notes: ''

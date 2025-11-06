@@ -1,0 +1,105 @@
+verb: espetarrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - espetarri
+    - espetarres
+    - espetarre
+    - espetarram
+    - espetarratz
+    - espetarren
+    passat compausat:
+    - è espetarrat
+    - as espetarrat
+    - a espetarrat
+    - auem espetarrat
+    - auetz espetarrat
+    - an espetarrat
+    imperfècte:
+    - espetarraua o espetarrava
+    - espetarraues o espetarraves
+    - espetarraue o espetarrave
+    - espetarràuem o espetarràvem
+    - espetarràuetz o espetarràvetz
+    - espetarrauen o espetarraven
+    plus-que-perfècte:
+    - auia espetarrat
+    - auies espetarrat
+    - auie espetarrat
+    - auíem espetarrat
+    - auíetz espetarrat
+    - auien espetarrat
+    preterit:
+    - espetarrè
+    - espetarrès o espetarrères
+    - espetarrèc
+    - espetarrèrem
+    - espetarrèretz
+    - espetarrèren
+    preterit anterior:
+    - auí espetarrat
+    - auís espetarrat
+    - auec espetarrat
+    - auérem espetarrat
+    - auéretz espetarrat
+    - auren espetarrat
+    futur:
+    - espetarrarè
+    - espetarraràs
+    - espetarrarà
+    - espetarraram
+    - espetarraratz
+    - espetarraràn
+    futur anterior:
+    - aurè espetarrat
+    - auràs espetarrat
+    - aurà espetarrat
+    - aurem espetarrat
+    - auretz espetarrat
+    - auràn espetarrat
+  subjunctiu:
+    present:
+    - espetarraria
+    - espetarraries
+    - espetarrarie
+    - espetarraríem
+    - espetarraríetz
+    - espetarrarien
+    passat compausat:
+    - auria espetarrat
+    - auries espetarrat
+    - aurie espetarrat
+    - auríem espetarrat
+    - auríetz espetarrat
+    - aurien espetarrat
+  imperatiu:
+    present:
+    - espetarra
+    - espetarres
+    - espetarre
+    - espetarrem
+    - espetarretz
+    - espetarren
+    passat compausat:
+    - aja espetarrat
+    - ages espetarrat
+    - age espetarrat
+    - ajam espetarrat
+    - ajatz espetarrat
+    - agen espetarrat
+    imperfècte:
+    - espetarrèssa
+    - espetarrèsses
+    - espetarrèsse
+    - espetarrèssem
+    - espetarrèssetz
+    - espetarrèssen
+    plus-que-perfècte:
+    - auessa espetarrat
+    - auesses espetarrat
+    - auesse espetarrat
+    - auéssem espetarrat
+    - auéssetz espetarrat
+    - auessen espetarrat
+notes: ''

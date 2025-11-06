@@ -1,0 +1,105 @@
+verb: empalhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - empalhi
+    - empalhes
+    - empalhe
+    - empalham
+    - empalhatz
+    - empalhen
+    passat compausat:
+    - è empalhat
+    - as empalhat
+    - a empalhat
+    - auem empalhat
+    - auetz empalhat
+    - an empalhat
+    imperfècte:
+    - empalhaua o empalhava
+    - empalhaues o empalhaves
+    - empalhaue o empalhave
+    - empalhàuem o empalhàvem
+    - empalhàuetz o empalhàvetz
+    - empalhauen o empalhaven
+    plus-que-perfècte:
+    - auia empalhat
+    - auies empalhat
+    - auie empalhat
+    - auíem empalhat
+    - auíetz empalhat
+    - auien empalhat
+    preterit:
+    - empalhè
+    - empalhès o empalhères
+    - empalhèc
+    - empalhèrem
+    - empalhèretz
+    - empalhèren
+    preterit anterior:
+    - auí empalhat
+    - auís empalhat
+    - auec empalhat
+    - auérem empalhat
+    - auéretz empalhat
+    - auren empalhat
+    futur:
+    - empalharè
+    - empalharàs
+    - empalharà
+    - empalharam
+    - empalharatz
+    - empalharàn
+    futur anterior:
+    - aurè empalhat
+    - auràs empalhat
+    - aurà empalhat
+    - aurem empalhat
+    - auretz empalhat
+    - auràn empalhat
+  subjunctiu:
+    present:
+    - empalharia
+    - empalharies
+    - empalharie
+    - empalharíem
+    - empalharíetz
+    - empalharien
+    passat compausat:
+    - auria empalhat
+    - auries empalhat
+    - aurie empalhat
+    - auríem empalhat
+    - auríetz empalhat
+    - aurien empalhat
+  imperatiu:
+    present:
+    - empalha
+    - empalhes
+    - empalhe
+    - empalhem
+    - empalhetz
+    - empalhen
+    passat compausat:
+    - aja empalhat
+    - ages empalhat
+    - age empalhat
+    - ajam empalhat
+    - ajatz empalhat
+    - agen empalhat
+    imperfècte:
+    - empalhèssa
+    - empalhèsses
+    - empalhèsse
+    - empalhèssem
+    - empalhèssetz
+    - empalhèssen
+    plus-que-perfècte:
+    - auessa empalhat
+    - auesses empalhat
+    - auesse empalhat
+    - auéssem empalhat
+    - auéssetz empalhat
+    - auessen empalhat
+notes: ''

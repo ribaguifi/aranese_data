@@ -1,0 +1,105 @@
+verb: estabilizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - estabilizi
+    - estabilizes
+    - estabilize
+    - estabilizam
+    - estabilizatz
+    - estabilizen
+    passat compausat:
+    - è estabilizat
+    - as estabilizat
+    - a estabilizat
+    - auem estabilizat
+    - auetz estabilizat
+    - an estabilizat
+    imperfècte:
+    - estabilizaua o estabilizava
+    - estabilizaues o estabilizaves
+    - estabilizaue o estabilizave
+    - estabilizàuem o estabilizàvem
+    - estabilizàuetz o estabilizàvetz
+    - estabilizauen o estabilizaven
+    plus-que-perfècte:
+    - auia estabilizat
+    - auies estabilizat
+    - auie estabilizat
+    - auíem estabilizat
+    - auíetz estabilizat
+    - auien estabilizat
+    preterit:
+    - estabilizè
+    - estabilizès o estabilizères
+    - estabilizèc
+    - estabilizèrem
+    - estabilizèretz
+    - estabilizèren
+    preterit anterior:
+    - auí estabilizat
+    - auís estabilizat
+    - auec estabilizat
+    - auérem estabilizat
+    - auéretz estabilizat
+    - auren estabilizat
+    futur:
+    - estabilizarè
+    - estabilizaràs
+    - estabilizarà
+    - estabilizaram
+    - estabilizaratz
+    - estabilizaràn
+    futur anterior:
+    - aurè estabilizat
+    - auràs estabilizat
+    - aurà estabilizat
+    - aurem estabilizat
+    - auretz estabilizat
+    - auràn estabilizat
+  subjunctiu:
+    present:
+    - estabilizaria
+    - estabilizaries
+    - estabilizarie
+    - estabilizaríem
+    - estabilizaríetz
+    - estabilizarien
+    passat compausat:
+    - auria estabilizat
+    - auries estabilizat
+    - aurie estabilizat
+    - auríem estabilizat
+    - auríetz estabilizat
+    - aurien estabilizat
+  imperatiu:
+    present:
+    - estabiliza
+    - estabilizes
+    - estabilize
+    - estabilizem
+    - estabilizetz
+    - estabilizen
+    passat compausat:
+    - aja estabilizat
+    - ages estabilizat
+    - age estabilizat
+    - ajam estabilizat
+    - ajatz estabilizat
+    - agen estabilizat
+    imperfècte:
+    - estabilizèssa
+    - estabilizèsses
+    - estabilizèsse
+    - estabilizèssem
+    - estabilizèssetz
+    - estabilizèssen
+    plus-que-perfècte:
+    - auessa estabilizat
+    - auesses estabilizat
+    - auesse estabilizat
+    - auéssem estabilizat
+    - auéssetz estabilizat
+    - auessen estabilizat
+notes: ''

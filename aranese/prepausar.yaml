@@ -1,0 +1,105 @@
+verb: prepausar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - prepausi
+    - prepauses
+    - prepause
+    - prepausam
+    - prepausatz
+    - prepausen
+    passat compausat:
+    - è prepausat
+    - as prepausat
+    - a prepausat
+    - auem prepausat
+    - auetz prepausat
+    - an prepausat
+    imperfècte:
+    - prepausaua o prepausava
+    - prepausaues o prepausaves
+    - prepausaue o prepausave
+    - prepausàuem o prepausàvem
+    - prepausàuetz o prepausàvetz
+    - prepausauen o prepausaven
+    plus-que-perfècte:
+    - auia prepausat
+    - auies prepausat
+    - auie prepausat
+    - auíem prepausat
+    - auíetz prepausat
+    - auien prepausat
+    preterit:
+    - prepausè
+    - prepausès o prepausères
+    - prepausèc
+    - prepausèrem
+    - prepausèretz
+    - prepausèren
+    preterit anterior:
+    - auí prepausat
+    - auís prepausat
+    - auec prepausat
+    - auérem prepausat
+    - auéretz prepausat
+    - auren prepausat
+    futur:
+    - prepausarè
+    - prepausaràs
+    - prepausarà
+    - prepausaram
+    - prepausaratz
+    - prepausaràn
+    futur anterior:
+    - aurè prepausat
+    - auràs prepausat
+    - aurà prepausat
+    - aurem prepausat
+    - auretz prepausat
+    - auràn prepausat
+  subjunctiu:
+    present:
+    - prepausaria
+    - prepausaries
+    - prepausarie
+    - prepausaríem
+    - prepausaríetz
+    - prepausarien
+    passat compausat:
+    - auria prepausat
+    - auries prepausat
+    - aurie prepausat
+    - auríem prepausat
+    - auríetz prepausat
+    - aurien prepausat
+  imperatiu:
+    present:
+    - prepausa
+    - prepauses
+    - prepause
+    - prepausem
+    - prepausetz
+    - prepausen
+    passat compausat:
+    - aja prepausat
+    - ages prepausat
+    - age prepausat
+    - ajam prepausat
+    - ajatz prepausat
+    - agen prepausat
+    imperfècte:
+    - prepausèssa
+    - prepausèsses
+    - prepausèsse
+    - prepausèssem
+    - prepausèssetz
+    - prepausèssen
+    plus-que-perfècte:
+    - auessa prepausat
+    - auesses prepausat
+    - auesse prepausat
+    - auéssem prepausat
+    - auéssetz prepausat
+    - auessen prepausat
+notes: ''

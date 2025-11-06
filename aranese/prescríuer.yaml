@@ -1,0 +1,105 @@
+verb: prescríuer
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - prescriui
+    - prescriues
+    - prescriu
+    - prescriuem
+    - prescriuetz
+    - prescriuen
+    passat compausat:
+    - è prescrit
+    - as prescrit
+    - a prescrit
+    - auem prescrit
+    - auetz prescrit
+    - an prescrit
+    imperfècte:
+    - prescriuia o prescriveva
+    - prescriuies o prescriveves
+    - prescriuie o prescriveve
+    - prescriuíem o prescrivévem
+    - prescriuíetz o prescrivévetz
+    - prescriuien o prescriveven
+    plus-que-perfècte:
+    - auia prescrit
+    - auies prescrit
+    - auie prescrit
+    - auíem prescrit
+    - auíetz prescrit
+    - auien prescrit
+    preterit:
+    - prescriuí
+    - prescriuís o prescriueres
+    - prescriuec
+    - prescriuérem
+    - prescriuéretz
+    - prescriueren
+    preterit anterior:
+    - auí prescrit
+    - auís prescrit
+    - auec prescrit
+    - auérem prescrit
+    - auéretz prescrit
+    - auren prescrit
+    futur:
+    - prescriuerè
+    - prescriueràs
+    - prescriuerà
+    - prescriueram
+    - prescriueratz
+    - prescriueràn
+    futur anterior:
+    - aurè prescrit
+    - auràs prescrit
+    - aurà prescrit
+    - aurem prescrit
+    - auretz prescrit
+    - auràn prescrit
+  subjunctiu:
+    present:
+    - prescriueria
+    - prescriueries
+    - prescriuerie
+    - prescriueríem
+    - prescriueríetz
+    - prescriuerien
+    passat compausat:
+    - auria prescrit
+    - auries prescrit
+    - aurie prescrit
+    - auríem prescrit
+    - auríetz prescrit
+    - aurien prescrit
+  imperatiu:
+    present:
+    - prescriua o prescriga
+    - prescriues o prescrigues
+    - prescriue o prescrigue
+    - prescriuam o prescrigam
+    - prescriuatz o prescrigatz
+    - prescriuen o prescriguen
+    passat compausat:
+    - aja prescrit
+    - ages prescrit
+    - age prescrit
+    - ajam prescrit
+    - ajatz prescrit
+    - agen prescrit
+    imperfècte:
+    - prescriuessa
+    - prescriuesses
+    - prescriuesse
+    - prescriuéssem
+    - prescriuéssetz
+    - prescriuessen
+    plus-que-perfècte:
+    - auessa prescrit
+    - auesses prescrit
+    - auesse prescrit
+    - auéssem prescrit
+    - auéssetz prescrit
+    - auessen prescrit
+notes: ''

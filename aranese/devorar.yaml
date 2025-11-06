@@ -1,0 +1,105 @@
+verb: devorar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - devòri
+    - devòres
+    - devòre
+    - devoram
+    - devoratz
+    - devòren
+    passat compausat:
+    - è devorat
+    - as devorat
+    - a devorat
+    - auem devorat
+    - auetz devorat
+    - an devorat
+    imperfècte:
+    - devoraua o devorava
+    - devoraues o devoraves
+    - devoraue o devorave
+    - devoràuem o devoràvem
+    - devoràuetz o devoràvetz
+    - devorauen o devoraven
+    plus-que-perfècte:
+    - auia devorat
+    - auies devorat
+    - auie devorat
+    - auíem devorat
+    - auíetz devorat
+    - auien devorat
+    preterit:
+    - devorè
+    - devorès o devorères
+    - devorèc
+    - devorèrem
+    - devorèretz
+    - devorèren
+    preterit anterior:
+    - auí devorat
+    - auís devorat
+    - auec devorat
+    - auérem devorat
+    - auéretz devorat
+    - auren devorat
+    futur:
+    - devorarè
+    - devoraràs
+    - devorarà
+    - devoraram
+    - devoraratz
+    - devoraràn
+    futur anterior:
+    - aurè devorat
+    - auràs devorat
+    - aurà devorat
+    - aurem devorat
+    - auretz devorat
+    - auràn devorat
+  subjunctiu:
+    present:
+    - devoraria
+    - devoraries
+    - devorarie
+    - devoraríem
+    - devoraríetz
+    - devorarien
+    passat compausat:
+    - auria devorat
+    - auries devorat
+    - aurie devorat
+    - auríem devorat
+    - auríetz devorat
+    - aurien devorat
+  imperatiu:
+    present:
+    - devòra
+    - devòres
+    - devòre
+    - devorem
+    - devoretz
+    - devòren
+    passat compausat:
+    - aja devorat
+    - ages devorat
+    - age devorat
+    - ajam devorat
+    - ajatz devorat
+    - agen devorat
+    imperfècte:
+    - devorèssa
+    - devorèsses
+    - devorèsse
+    - devorèssem
+    - devorèssetz
+    - devorèssen
+    plus-que-perfècte:
+    - auessa devorat
+    - auesses devorat
+    - auesse devorat
+    - auéssem devorat
+    - auéssetz devorat
+    - auessen devorat
+notes: ''

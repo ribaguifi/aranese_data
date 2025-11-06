@@ -1,0 +1,105 @@
+verb: apoiridir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - apoiridisqui
+    - apoiridisses
+    - apoiridís
+    - apoiridim
+    - apoiriditz
+    - apoiridissen
+    passat compausat:
+    - è apoiridit
+    - as apoiridit
+    - a apoiridit
+    - auem apoiridit
+    - auetz apoiridit
+    - an apoiridit
+    imperfècte:
+    - apoiridia o apoiridiva
+    - apoiridies o apoiridives
+    - apoiridie o apoiridive
+    - apoiridíem o apoiridívem
+    - apoiridíetz o apoiridívetz
+    - apoiridien o apoiridiven
+    plus-que-perfècte:
+    - auia apoiridit
+    - auies apoiridit
+    - auie apoiridit
+    - auíem apoiridit
+    - auíetz apoiridit
+    - auien apoiridit
+    preterit:
+    - apoiridí
+    - apoiridís o apoiridires
+    - apoiridic
+    - apoiridírem
+    - apoiridíretz
+    - apoiridiren
+    preterit anterior:
+    - auí apoiridit
+    - auís apoiridit
+    - auec apoiridit
+    - auérem apoiridit
+    - auéretz apoiridit
+    - auren apoiridit
+    futur:
+    - apoiridirè
+    - apoiridiràs
+    - apoiridirà
+    - apoiridiram
+    - apoiridiratz
+    - apoiridiràn
+    futur anterior:
+    - aurè apoiridit
+    - auràs apoiridit
+    - aurà apoiridit
+    - aurem apoiridit
+    - auretz apoiridit
+    - auràn apoiridit
+  subjunctiu:
+    present:
+    - apoiridiria
+    - apoiridiries
+    - apoiridirie
+    - apoiridiríem
+    - apoiridiríetz
+    - apoiridirien
+    passat compausat:
+    - auria apoiridit
+    - auries apoiridit
+    - aurie apoiridit
+    - auríem apoiridit
+    - auríetz apoiridit
+    - aurien apoiridit
+  imperatiu:
+    present:
+    - apoiridisca
+    - apoiridisques
+    - apoiridisque
+    - apoiridigam
+    - apoiridigatz
+    - apoiridisquen
+    passat compausat:
+    - aja apoiridit
+    - ages apoiridit
+    - age apoiridit
+    - ajam apoiridit
+    - ajatz apoiridit
+    - agen apoiridit
+    imperfècte:
+    - apoiridissa
+    - apoiridisses
+    - apoiridisse
+    - apoiridíssem
+    - apoiridíssetz
+    - apoiridissen
+    plus-que-perfècte:
+    - auessa apoiridit
+    - auesses apoiridit
+    - auesse apoiridit
+    - auéssem apoiridit
+    - auéssetz apoiridit
+    - auessen apoiridit
+notes: ''

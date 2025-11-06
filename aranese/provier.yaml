@@ -1,0 +1,105 @@
+verb: provier
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - provengui
+    - provies
+    - proven o provie
+    - proviem o provenguem
+    - provietz o provenguetz
+    - provien
+    passat compausat:
+    - è provengut
+    - as provengut
+    - a provengut
+    - auem provengut
+    - auetz provengut
+    - an provengut
+    imperfècte:
+    - provieja o provenguia o provieva
+    - provieges o provenguies o provieves
+    - proviege o provenguie o provieve
+    - proviégem o provenguíem o proviévem
+    - proviégetz o provenguíetz o proviévetz
+    - proviegen o provenguien o provieven
+    plus-que-perfècte:
+    - auia provengut
+    - auies provengut
+    - auie provengut
+    - auíem provengut
+    - auíetz provengut
+    - auien provengut
+    preterit:
+    - provenguí
+    - provenguís o provengueres
+    - provenguec
+    - provenguérem
+    - provenguéretz
+    - provengueren
+    preterit anterior:
+    - auí provengut
+    - auís provengut
+    - auec provengut
+    - auérem provengut
+    - auéretz provengut
+    - auren provengut
+    futur:
+    - provierè
+    - provieràs
+    - provierà
+    - provieram
+    - provieratz
+    - provieràn
+    futur anterior:
+    - aurè provengut
+    - auràs provengut
+    - aurà provengut
+    - aurem provengut
+    - auretz provengut
+    - auràn provengut
+  subjunctiu:
+    present:
+    - provieria
+    - provieries
+    - provierie
+    - provieríem
+    - provieríetz
+    - provierien
+    passat compausat:
+    - auria provengut
+    - auries provengut
+    - aurie provengut
+    - auríem provengut
+    - auríetz provengut
+    - aurien provengut
+  imperatiu:
+    present:
+    - provenga
+    - provengues
+    - provengue
+    - provengam o provenguésquem
+    - provengatz o provenguésquetz
+    - provenguen
+    passat compausat:
+    - aja provengut
+    - ages provengut
+    - age provengut
+    - ajam provengut
+    - ajatz provengut
+    - agen provengut
+    imperfècte:
+    - provenguessa
+    - provenguesses
+    - provenguesse
+    - provenguéssem
+    - provenguéssetz
+    - provenguessen
+    plus-que-perfècte:
+    - auessa provengut
+    - auesses provengut
+    - auesse provengut
+    - auéssem provengut
+    - auéssetz provengut
+    - auessen provengut
+notes: ''

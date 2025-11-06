@@ -1,0 +1,105 @@
+verb: oscillar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - oscilli
+    - oscilles
+    - oscille
+    - oscillam
+    - oscillatz
+    - oscillen
+    passat compausat:
+    - è oscillat
+    - as oscillat
+    - a oscillat
+    - auem oscillat
+    - auetz oscillat
+    - an oscillat
+    imperfècte:
+    - oscillaua o oscillava
+    - oscillaues o oscillaves
+    - oscillaue o oscillave
+    - oscillàuem o oscillàvem
+    - oscillàuetz o oscillàvetz
+    - oscillauen o oscillaven
+    plus-que-perfècte:
+    - auia oscillat
+    - auies oscillat
+    - auie oscillat
+    - auíem oscillat
+    - auíetz oscillat
+    - auien oscillat
+    preterit:
+    - oscillè
+    - oscillès o oscillères
+    - oscillèc
+    - oscillèrem
+    - oscillèretz
+    - oscillèren
+    preterit anterior:
+    - auí oscillat
+    - auís oscillat
+    - auec oscillat
+    - auérem oscillat
+    - auéretz oscillat
+    - auren oscillat
+    futur:
+    - oscillarè
+    - oscillaràs
+    - oscillarà
+    - oscillaram
+    - oscillaratz
+    - oscillaràn
+    futur anterior:
+    - aurè oscillat
+    - auràs oscillat
+    - aurà oscillat
+    - aurem oscillat
+    - auretz oscillat
+    - auràn oscillat
+  subjunctiu:
+    present:
+    - oscillaria
+    - oscillaries
+    - oscillarie
+    - oscillaríem
+    - oscillaríetz
+    - oscillarien
+    passat compausat:
+    - auria oscillat
+    - auries oscillat
+    - aurie oscillat
+    - auríem oscillat
+    - auríetz oscillat
+    - aurien oscillat
+  imperatiu:
+    present:
+    - oscilla
+    - oscilles
+    - oscille
+    - oscillem
+    - oscilletz
+    - oscillen
+    passat compausat:
+    - aja oscillat
+    - ages oscillat
+    - age oscillat
+    - ajam oscillat
+    - ajatz oscillat
+    - agen oscillat
+    imperfècte:
+    - oscillèssa
+    - oscillèsses
+    - oscillèsse
+    - oscillèssem
+    - oscillèssetz
+    - oscillèssen
+    plus-que-perfècte:
+    - auessa oscillat
+    - auesses oscillat
+    - auesse oscillat
+    - auéssem oscillat
+    - auéssetz oscillat
+    - auessen oscillat
+notes: ''

@@ -1,0 +1,105 @@
+verb: aplanir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aplanisqui
+    - aplanisses
+    - aplanís
+    - aplanim
+    - aplanitz
+    - aplanissen
+    passat compausat:
+    - è aplanit
+    - as aplanit
+    - a aplanit
+    - auem aplanit
+    - auetz aplanit
+    - an aplanit
+    imperfècte:
+    - aplania o aplaniva
+    - aplanies o aplanives
+    - aplanie o aplanive
+    - aplaníem o aplanívem
+    - aplaníetz o aplanívetz
+    - aplanien o aplaniven
+    plus-que-perfècte:
+    - auia aplanit
+    - auies aplanit
+    - auie aplanit
+    - auíem aplanit
+    - auíetz aplanit
+    - auien aplanit
+    preterit:
+    - aplaní
+    - aplanís o aplanires
+    - aplanic
+    - aplanírem
+    - aplaníretz
+    - aplaniren
+    preterit anterior:
+    - auí aplanit
+    - auís aplanit
+    - auec aplanit
+    - auérem aplanit
+    - auéretz aplanit
+    - auren aplanit
+    futur:
+    - aplanirè
+    - aplaniràs
+    - aplanirà
+    - aplaniram
+    - aplaniratz
+    - aplaniràn
+    futur anterior:
+    - aurè aplanit
+    - auràs aplanit
+    - aurà aplanit
+    - aurem aplanit
+    - auretz aplanit
+    - auràn aplanit
+  subjunctiu:
+    present:
+    - aplaniria
+    - aplaniries
+    - aplanirie
+    - aplaniríem
+    - aplaniríetz
+    - aplanirien
+    passat compausat:
+    - auria aplanit
+    - auries aplanit
+    - aurie aplanit
+    - auríem aplanit
+    - auríetz aplanit
+    - aurien aplanit
+  imperatiu:
+    present:
+    - aplanisca
+    - aplanisques
+    - aplanisque
+    - aplanigam
+    - aplanigatz
+    - aplanisquen
+    passat compausat:
+    - aja aplanit
+    - ages aplanit
+    - age aplanit
+    - ajam aplanit
+    - ajatz aplanit
+    - agen aplanit
+    imperfècte:
+    - aplanissa
+    - aplanisses
+    - aplanisse
+    - aplaníssem
+    - aplaníssetz
+    - aplanissen
+    plus-que-perfècte:
+    - auessa aplanit
+    - auesses aplanit
+    - auesse aplanit
+    - auéssem aplanit
+    - auéssetz aplanit
+    - auessen aplanit
+notes: ''

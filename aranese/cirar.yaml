@@ -1,0 +1,105 @@
+verb: cirar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ciri
+    - cires
+    - cire
+    - ciram
+    - ciratz
+    - ciren
+    passat compausat:
+    - è cirat
+    - as cirat
+    - a cirat
+    - auem cirat
+    - auetz cirat
+    - an cirat
+    imperfècte:
+    - ciraua o cirava
+    - ciraues o ciraves
+    - ciraue o cirave
+    - ciràuem o ciràvem
+    - ciràuetz o ciràvetz
+    - cirauen o ciraven
+    plus-que-perfècte:
+    - auia cirat
+    - auies cirat
+    - auie cirat
+    - auíem cirat
+    - auíetz cirat
+    - auien cirat
+    preterit:
+    - cirè
+    - cirès o cirères
+    - cirèc
+    - cirèrem
+    - cirèretz
+    - cirèren
+    preterit anterior:
+    - auí cirat
+    - auís cirat
+    - auec cirat
+    - auérem cirat
+    - auéretz cirat
+    - auren cirat
+    futur:
+    - cirarè
+    - ciraràs
+    - cirarà
+    - ciraram
+    - ciraratz
+    - ciraràn
+    futur anterior:
+    - aurè cirat
+    - auràs cirat
+    - aurà cirat
+    - aurem cirat
+    - auretz cirat
+    - auràn cirat
+  subjunctiu:
+    present:
+    - ciraria
+    - ciraries
+    - cirarie
+    - ciraríem
+    - ciraríetz
+    - cirarien
+    passat compausat:
+    - auria cirat
+    - auries cirat
+    - aurie cirat
+    - auríem cirat
+    - auríetz cirat
+    - aurien cirat
+  imperatiu:
+    present:
+    - cira
+    - cires
+    - cire
+    - cirem
+    - ciretz
+    - ciren
+    passat compausat:
+    - aja cirat
+    - ages cirat
+    - age cirat
+    - ajam cirat
+    - ajatz cirat
+    - agen cirat
+    imperfècte:
+    - cirèssa
+    - cirèsses
+    - cirèsse
+    - cirèssem
+    - cirèssetz
+    - cirèssen
+    plus-que-perfècte:
+    - auessa cirat
+    - auesses cirat
+    - auesse cirat
+    - auéssem cirat
+    - auéssetz cirat
+    - auessen cirat
+notes: ''

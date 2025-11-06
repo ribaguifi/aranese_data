@@ -1,0 +1,105 @@
+verb: desbrembar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desbrembi
+    - desbrembes
+    - desbrembe
+    - desbrembam
+    - desbrembatz
+    - desbremben
+    passat compausat:
+    - è desbrembat
+    - as desbrembat
+    - a desbrembat
+    - auem desbrembat
+    - auetz desbrembat
+    - an desbrembat
+    imperfècte:
+    - desbrembaua o desbrembava
+    - desbrembaues o desbrembaves
+    - desbrembaue o desbrembave
+    - desbrembàuem o desbrembàvem
+    - desbrembàuetz o desbrembàvetz
+    - desbrembauen o desbrembaven
+    plus-que-perfècte:
+    - auia desbrembat
+    - auies desbrembat
+    - auie desbrembat
+    - auíem desbrembat
+    - auíetz desbrembat
+    - auien desbrembat
+    preterit:
+    - desbrembè
+    - desbrembès o desbrembères
+    - desbrembèc
+    - desbrembèrem
+    - desbrembèretz
+    - desbrembèren
+    preterit anterior:
+    - auí desbrembat
+    - auís desbrembat
+    - auec desbrembat
+    - auérem desbrembat
+    - auéretz desbrembat
+    - auren desbrembat
+    futur:
+    - desbrembarè
+    - desbrembaràs
+    - desbrembarà
+    - desbrembaram
+    - desbrembaratz
+    - desbrembaràn
+    futur anterior:
+    - aurè desbrembat
+    - auràs desbrembat
+    - aurà desbrembat
+    - aurem desbrembat
+    - auretz desbrembat
+    - auràn desbrembat
+  subjunctiu:
+    present:
+    - desbrembaria
+    - desbrembaries
+    - desbrembarie
+    - desbrembaríem
+    - desbrembaríetz
+    - desbrembarien
+    passat compausat:
+    - auria desbrembat
+    - auries desbrembat
+    - aurie desbrembat
+    - auríem desbrembat
+    - auríetz desbrembat
+    - aurien desbrembat
+  imperatiu:
+    present:
+    - desbremba
+    - desbrembes
+    - desbrembe
+    - desbrembem
+    - desbrembetz
+    - desbremben
+    passat compausat:
+    - aja desbrembat
+    - ages desbrembat
+    - age desbrembat
+    - ajam desbrembat
+    - ajatz desbrembat
+    - agen desbrembat
+    imperfècte:
+    - desbrembèssa
+    - desbrembèsses
+    - desbrembèsse
+    - desbrembèssem
+    - desbrembèssetz
+    - desbrembèssen
+    plus-que-perfècte:
+    - auessa desbrembat
+    - auesses desbrembat
+    - auesse desbrembat
+    - auéssem desbrembat
+    - auéssetz desbrembat
+    - auessen desbrembat
+notes: ''

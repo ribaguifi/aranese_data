@@ -1,0 +1,105 @@
+verb: campar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - campi
+    - campes
+    - campe
+    - campam
+    - campatz
+    - campen
+    passat compausat:
+    - è campat
+    - as campat
+    - a campat
+    - auem campat
+    - auetz campat
+    - an campat
+    imperfècte:
+    - campaua o campava
+    - campaues o campaves
+    - campaue o campave
+    - campàuem o campàvem
+    - campàuetz o campàvetz
+    - campauen o campaven
+    plus-que-perfècte:
+    - auia campat
+    - auies campat
+    - auie campat
+    - auíem campat
+    - auíetz campat
+    - auien campat
+    preterit:
+    - campè
+    - campès o campères
+    - campèc
+    - campèrem
+    - campèretz
+    - campèren
+    preterit anterior:
+    - auí campat
+    - auís campat
+    - auec campat
+    - auérem campat
+    - auéretz campat
+    - auren campat
+    futur:
+    - camparè
+    - camparàs
+    - camparà
+    - camparam
+    - camparatz
+    - camparàn
+    futur anterior:
+    - aurè campat
+    - auràs campat
+    - aurà campat
+    - aurem campat
+    - auretz campat
+    - auràn campat
+  subjunctiu:
+    present:
+    - camparia
+    - camparies
+    - camparie
+    - camparíem
+    - camparíetz
+    - camparien
+    passat compausat:
+    - auria campat
+    - auries campat
+    - aurie campat
+    - auríem campat
+    - auríetz campat
+    - aurien campat
+  imperatiu:
+    present:
+    - campa
+    - campes
+    - campe
+    - campem
+    - campetz
+    - campen
+    passat compausat:
+    - aja campat
+    - ages campat
+    - age campat
+    - ajam campat
+    - ajatz campat
+    - agen campat
+    imperfècte:
+    - campèssa
+    - campèsses
+    - campèsse
+    - campèssem
+    - campèssetz
+    - campèssen
+    plus-que-perfècte:
+    - auessa campat
+    - auesses campat
+    - auesse campat
+    - auéssem campat
+    - auéssetz campat
+    - auessen campat
+notes: ''

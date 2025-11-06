@@ -1,0 +1,105 @@
+verb: caumar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - caumi
+    - caumes
+    - caume
+    - caumam
+    - caumatz
+    - caumen
+    passat compausat:
+    - è caumat
+    - as caumat
+    - a caumat
+    - auem caumat
+    - auetz caumat
+    - an caumat
+    imperfècte:
+    - caumaua o caumava
+    - caumaues o caumaves
+    - caumaue o caumave
+    - caumàuem o caumàvem
+    - caumàuetz o caumàvetz
+    - caumauen o caumaven
+    plus-que-perfècte:
+    - auia caumat
+    - auies caumat
+    - auie caumat
+    - auíem caumat
+    - auíetz caumat
+    - auien caumat
+    preterit:
+    - caumè
+    - caumès o caumères
+    - caumèc
+    - caumèrem
+    - caumèretz
+    - caumèren
+    preterit anterior:
+    - auí caumat
+    - auís caumat
+    - auec caumat
+    - auérem caumat
+    - auéretz caumat
+    - auren caumat
+    futur:
+    - caumarè
+    - caumaràs
+    - caumarà
+    - caumaram
+    - caumaratz
+    - caumaràn
+    futur anterior:
+    - aurè caumat
+    - auràs caumat
+    - aurà caumat
+    - aurem caumat
+    - auretz caumat
+    - auràn caumat
+  subjunctiu:
+    present:
+    - caumaria
+    - caumaries
+    - caumarie
+    - caumaríem
+    - caumaríetz
+    - caumarien
+    passat compausat:
+    - auria caumat
+    - auries caumat
+    - aurie caumat
+    - auríem caumat
+    - auríetz caumat
+    - aurien caumat
+  imperatiu:
+    present:
+    - cauma
+    - caumes
+    - caume
+    - caumem
+    - caumetz
+    - caumen
+    passat compausat:
+    - aja caumat
+    - ages caumat
+    - age caumat
+    - ajam caumat
+    - ajatz caumat
+    - agen caumat
+    imperfècte:
+    - caumèssa
+    - caumèsses
+    - caumèsse
+    - caumèssem
+    - caumèssetz
+    - caumèssen
+    plus-que-perfècte:
+    - auessa caumat
+    - auesses caumat
+    - auesse caumat
+    - auéssem caumat
+    - auéssetz caumat
+    - auessen caumat
+notes: ''

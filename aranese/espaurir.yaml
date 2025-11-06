@@ -1,0 +1,105 @@
+verb: espaurir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - espaurisqui
+    - espaurisses
+    - espaurís
+    - espaurim
+    - espauritz
+    - espaurissen
+    passat compausat:
+    - è espaurit
+    - as espaurit
+    - a espaurit
+    - auem espaurit
+    - auetz espaurit
+    - an espaurit
+    imperfècte:
+    - espauria o espauriva
+    - espauries o espaurives
+    - espaurie o espaurive
+    - espauríem o espaurívem
+    - espauríetz o espaurívetz
+    - espaurien o espauriven
+    plus-que-perfècte:
+    - auia espaurit
+    - auies espaurit
+    - auie espaurit
+    - auíem espaurit
+    - auíetz espaurit
+    - auien espaurit
+    preterit:
+    - espaurí
+    - espaurís o espaurires
+    - espauric
+    - espaurírem
+    - espauríretz
+    - espauriren
+    preterit anterior:
+    - auí espaurit
+    - auís espaurit
+    - auec espaurit
+    - auérem espaurit
+    - auéretz espaurit
+    - auren espaurit
+    futur:
+    - espaurirè
+    - espauriràs
+    - espaurirà
+    - espauriram
+    - espauriratz
+    - espauriràn
+    futur anterior:
+    - aurè espaurit
+    - auràs espaurit
+    - aurà espaurit
+    - aurem espaurit
+    - auretz espaurit
+    - auràn espaurit
+  subjunctiu:
+    present:
+    - espauriria
+    - espauriries
+    - espauririe
+    - espauriríem
+    - espauriríetz
+    - espauririen
+    passat compausat:
+    - auria espaurit
+    - auries espaurit
+    - aurie espaurit
+    - auríem espaurit
+    - auríetz espaurit
+    - aurien espaurit
+  imperatiu:
+    present:
+    - espaurisca
+    - espaurisques
+    - espaurisque
+    - espaurigam
+    - espaurigatz
+    - espaurisquen
+    passat compausat:
+    - aja espaurit
+    - ages espaurit
+    - age espaurit
+    - ajam espaurit
+    - ajatz espaurit
+    - agen espaurit
+    imperfècte:
+    - espaurissa
+    - espaurisses
+    - espaurisse
+    - espauríssem
+    - espauríssetz
+    - espaurissen
+    plus-que-perfècte:
+    - auessa espaurit
+    - auesses espaurit
+    - auesse espaurit
+    - auéssem espaurit
+    - auéssetz espaurit
+    - auessen espaurit
+notes: ''

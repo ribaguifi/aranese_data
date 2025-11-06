@@ -1,0 +1,105 @@
+verb: recargar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - recargui
+    - recargues
+    - recargue
+    - recargam
+    - recargatz
+    - recarguen
+    passat compausat:
+    - è recargat
+    - as recargat
+    - a recargat
+    - auem recargat
+    - auetz recargat
+    - an recargat
+    imperfècte:
+    - recargaua o recargava
+    - recargaues o recargaves
+    - recargaue o recargave
+    - recargàuem o recargàvem
+    - recargàuetz o recargàvetz
+    - recargauen o recargaven
+    plus-que-perfècte:
+    - auia recargat
+    - auies recargat
+    - auie recargat
+    - auíem recargat
+    - auíetz recargat
+    - auien recargat
+    preterit:
+    - recarguè
+    - recarguès o recarguères
+    - recarguèc
+    - recarguèm
+    - recarguètz
+    - recarguèren
+    preterit anterior:
+    - auí recargat
+    - auís recargat
+    - auec recargat
+    - auérem recargat
+    - auéretz recargat
+    - auren recargat
+    futur:
+    - recargarè
+    - recargaràs
+    - recargarà
+    - recargaram
+    - recargaratz
+    - recargaràn
+    futur anterior:
+    - aurè recargat
+    - auràs recargat
+    - aurà recargat
+    - aurem recargat
+    - auretz recargat
+    - auràn recargat
+  subjunctiu:
+    present:
+    - recargaria
+    - recargaries
+    - recargarie
+    - recargaríem
+    - recargaríetz
+    - recargarien
+    passat compausat:
+    - auria recargat
+    - auries recargat
+    - aurie recargat
+    - auríem recargat
+    - auríetz recargat
+    - aurien recargat
+  imperatiu:
+    present:
+    - recarga
+    - recargues
+    - recargue
+    - recarguem
+    - recarguetz
+    - recarguen
+    passat compausat:
+    - aja recargat
+    - ages recargat
+    - age recargat
+    - ajam recargat
+    - ajatz recargat
+    - agen recargat
+    imperfècte:
+    - recarguèssa
+    - recarguèsses
+    - recarguèsse
+    - recarguèssem
+    - recarguèssetz
+    - recarguèssen
+    plus-que-perfècte:
+    - auessa recargat
+    - auesses recargat
+    - auesse recargat
+    - auéssem recargat
+    - auéssetz recargat
+    - auessen recargat
+notes: ''

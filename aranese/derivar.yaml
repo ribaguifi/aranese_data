@@ -1,0 +1,105 @@
+verb: derivar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - derivi
+    - derives
+    - derive
+    - derivam
+    - derivatz
+    - deriven
+    passat compausat:
+    - è derivat
+    - as derivat
+    - a derivat
+    - auem derivat
+    - auetz derivat
+    - an derivat
+    imperfècte:
+    - derivaua o derivava
+    - derivaues o derivaves
+    - derivaue o derivave
+    - derivàuem o derivàvem
+    - derivàuetz o derivàvetz
+    - derivauen o derivaven
+    plus-que-perfècte:
+    - auia derivat
+    - auies derivat
+    - auie derivat
+    - auíem derivat
+    - auíetz derivat
+    - auien derivat
+    preterit:
+    - derivè
+    - derivès o derivères
+    - derivèc
+    - derivèrem
+    - derivèretz
+    - derivèren
+    preterit anterior:
+    - auí derivat
+    - auís derivat
+    - auec derivat
+    - auérem derivat
+    - auéretz derivat
+    - auren derivat
+    futur:
+    - derivarè
+    - derivaràs
+    - derivarà
+    - derivaram
+    - derivaratz
+    - derivaràn
+    futur anterior:
+    - aurè derivat
+    - auràs derivat
+    - aurà derivat
+    - aurem derivat
+    - auretz derivat
+    - auràn derivat
+  subjunctiu:
+    present:
+    - derivaria
+    - derivaries
+    - derivarie
+    - derivaríem
+    - derivaríetz
+    - derivarien
+    passat compausat:
+    - auria derivat
+    - auries derivat
+    - aurie derivat
+    - auríem derivat
+    - auríetz derivat
+    - aurien derivat
+  imperatiu:
+    present:
+    - deriva
+    - derives
+    - derive
+    - derivem
+    - derivetz
+    - deriven
+    passat compausat:
+    - aja derivat
+    - ages derivat
+    - age derivat
+    - ajam derivat
+    - ajatz derivat
+    - agen derivat
+    imperfècte:
+    - derivèssa
+    - derivèsses
+    - derivèsse
+    - derivèssem
+    - derivèssetz
+    - derivèssen
+    plus-que-perfècte:
+    - auessa derivat
+    - auesses derivat
+    - auesse derivat
+    - auéssem derivat
+    - auéssetz derivat
+    - auessen derivat
+notes: ''

@@ -1,0 +1,105 @@
+verb: shiular
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - shiuli
+    - shiules
+    - shiule
+    - shiulam
+    - shiulatz
+    - shiulen
+    passat compausat:
+    - è shiulat
+    - as shiulat
+    - a shiulat
+    - auem shiulat
+    - auetz shiulat
+    - an shiulat
+    imperfècte:
+    - shiulaua o shiulava
+    - shiulaues o shiulaves
+    - shiulaue o shiulave
+    - shiulàuem o shiulàvem
+    - shiulàuetz o shiulàvetz
+    - shiulauen o shiulaven
+    plus-que-perfècte:
+    - auia shiulat
+    - auies shiulat
+    - auie shiulat
+    - auíem shiulat
+    - auíetz shiulat
+    - auien shiulat
+    preterit:
+    - shiulè
+    - shiulès o shiulères
+    - shiulèc
+    - shiulèrem
+    - shiulèretz
+    - shiulèren
+    preterit anterior:
+    - auí shiulat
+    - auís shiulat
+    - auec shiulat
+    - auérem shiulat
+    - auéretz shiulat
+    - auren shiulat
+    futur:
+    - shiularè
+    - shiularàs
+    - shiularà
+    - shiularam
+    - shiularatz
+    - shiularàn
+    futur anterior:
+    - aurè shiulat
+    - auràs shiulat
+    - aurà shiulat
+    - aurem shiulat
+    - auretz shiulat
+    - auràn shiulat
+  subjunctiu:
+    present:
+    - shiularia
+    - shiularies
+    - shiularie
+    - shiularíem
+    - shiularíetz
+    - shiularien
+    passat compausat:
+    - auria shiulat
+    - auries shiulat
+    - aurie shiulat
+    - auríem shiulat
+    - auríetz shiulat
+    - aurien shiulat
+  imperatiu:
+    present:
+    - shiula
+    - shiules
+    - shiule
+    - shiulem
+    - shiuletz
+    - shiulen
+    passat compausat:
+    - aja shiulat
+    - ages shiulat
+    - age shiulat
+    - ajam shiulat
+    - ajatz shiulat
+    - agen shiulat
+    imperfècte:
+    - shiulèssa
+    - shiulèsses
+    - shiulèsse
+    - shiulèssem
+    - shiulèssetz
+    - shiulèssen
+    plus-que-perfècte:
+    - auessa shiulat
+    - auesses shiulat
+    - auesse shiulat
+    - auéssem shiulat
+    - auéssetz shiulat
+    - auessen shiulat
+notes: ''

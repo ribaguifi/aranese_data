@@ -1,0 +1,105 @@
+verb: fotocopiar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - fotocòpii
+    - fotocòpies
+    - fotocòpie
+    - fotocopiam
+    - fotocopiatz
+    - fotocòpien
+    passat compausat:
+    - è fotocopiat
+    - as fotocopiat
+    - a fotocopiat
+    - auem fotocopiat
+    - auetz fotocopiat
+    - an fotocopiat
+    imperfècte:
+    - fotocopiaua o fotocopiava
+    - fotocopiaues o fotocopiaves
+    - fotocopiaue o fotocopiave
+    - fotocopiàuem o fotocopiàvem
+    - fotocopiàuetz o fotocopiàvetz
+    - fotocopiauen o fotocopiaven
+    plus-que-perfècte:
+    - auia fotocopiat
+    - auies fotocopiat
+    - auie fotocopiat
+    - auíem fotocopiat
+    - auíetz fotocopiat
+    - auien fotocopiat
+    preterit:
+    - fotocopiè
+    - fotocopiès o fotocopières
+    - fotocopièc
+    - fotocopièrem
+    - fotocopièretz
+    - fotocopièren
+    preterit anterior:
+    - auí fotocopiat
+    - auís fotocopiat
+    - auec fotocopiat
+    - auérem fotocopiat
+    - auéretz fotocopiat
+    - auren fotocopiat
+    futur:
+    - fotocopiarè
+    - fotocopiaràs
+    - fotocopiarà
+    - fotocopiaram
+    - fotocopiaratz
+    - fotocopiaràn
+    futur anterior:
+    - aurè fotocopiat
+    - auràs fotocopiat
+    - aurà fotocopiat
+    - aurem fotocopiat
+    - auretz fotocopiat
+    - auràn fotocopiat
+  subjunctiu:
+    present:
+    - fotocopiaria
+    - fotocopiaries
+    - fotocopiarie
+    - fotocopiaríem
+    - fotocopiaríetz
+    - fotocopiarien
+    passat compausat:
+    - auria fotocopiat
+    - auries fotocopiat
+    - aurie fotocopiat
+    - auríem fotocopiat
+    - auríetz fotocopiat
+    - aurien fotocopiat
+  imperatiu:
+    present:
+    - fotocòpia
+    - fotocòpies
+    - fotocòpie
+    - fotocopiem
+    - fotocopietz
+    - fotocòpien
+    passat compausat:
+    - aja fotocopiat
+    - ages fotocopiat
+    - age fotocopiat
+    - ajam fotocopiat
+    - ajatz fotocopiat
+    - agen fotocopiat
+    imperfècte:
+    - fotocopièssa
+    - fotocopièsses
+    - fotocopièsse
+    - fotocopièssem
+    - fotocopièssetz
+    - fotocopièssen
+    plus-que-perfècte:
+    - auessa fotocopiat
+    - auesses fotocopiat
+    - auesse fotocopiat
+    - auéssem fotocopiat
+    - auéssetz fotocopiat
+    - auessen fotocopiat
+notes: ''

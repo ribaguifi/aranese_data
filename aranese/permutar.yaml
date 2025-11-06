@@ -1,0 +1,105 @@
+verb: permutar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - permuti
+    - permutes
+    - permute
+    - permutam
+    - permutatz
+    - permuten
+    passat compausat:
+    - è permutat
+    - as permutat
+    - a permutat
+    - auem permutat
+    - auetz permutat
+    - an permutat
+    imperfècte:
+    - permutaua o permutava
+    - permutaues o permutaves
+    - permutaue o permutave
+    - permutàuem o permutàvem
+    - permutàuetz o permutàvetz
+    - permutauen o permutaven
+    plus-que-perfècte:
+    - auia permutat
+    - auies permutat
+    - auie permutat
+    - auíem permutat
+    - auíetz permutat
+    - auien permutat
+    preterit:
+    - permutè
+    - permutès o permutères
+    - permutèc
+    - permutèrem
+    - permutèretz
+    - permutèren
+    preterit anterior:
+    - auí permutat
+    - auís permutat
+    - auec permutat
+    - auérem permutat
+    - auéretz permutat
+    - auren permutat
+    futur:
+    - permutarè
+    - permutaràs
+    - permutarà
+    - permutaram
+    - permutaratz
+    - permutaràn
+    futur anterior:
+    - aurè permutat
+    - auràs permutat
+    - aurà permutat
+    - aurem permutat
+    - auretz permutat
+    - auràn permutat
+  subjunctiu:
+    present:
+    - permutaria
+    - permutaries
+    - permutarie
+    - permutaríem
+    - permutaríetz
+    - permutarien
+    passat compausat:
+    - auria permutat
+    - auries permutat
+    - aurie permutat
+    - auríem permutat
+    - auríetz permutat
+    - aurien permutat
+  imperatiu:
+    present:
+    - permuta
+    - permutes
+    - permute
+    - permutem
+    - permutetz
+    - permuten
+    passat compausat:
+    - aja permutat
+    - ages permutat
+    - age permutat
+    - ajam permutat
+    - ajatz permutat
+    - agen permutat
+    imperfècte:
+    - permutèssa
+    - permutèsses
+    - permutèsse
+    - permutèssem
+    - permutèssetz
+    - permutèssen
+    plus-que-perfècte:
+    - auessa permutat
+    - auesses permutat
+    - auesse permutat
+    - auéssem permutat
+    - auéssetz permutat
+    - auessen permutat
+notes: ''

@@ -1,0 +1,105 @@
+verb: preocupar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - preocupi
+    - preocupes
+    - preocupe
+    - preocupam
+    - preocupatz
+    - preocupen
+    passat compausat:
+    - è preocupat
+    - as preocupat
+    - a preocupat
+    - auem preocupat
+    - auetz preocupat
+    - an preocupat
+    imperfècte:
+    - preocupaua o preocupava
+    - preocupaues o preocupaves
+    - preocupaue o preocupave
+    - preocupàuem o preocupàvem
+    - preocupàuetz o preocupàvetz
+    - preocupauen o preocupaven
+    plus-que-perfècte:
+    - auia preocupat
+    - auies preocupat
+    - auie preocupat
+    - auíem preocupat
+    - auíetz preocupat
+    - auien preocupat
+    preterit:
+    - preocupè
+    - preocupès o preocupères
+    - preocupèc
+    - preocupèrem
+    - preocupèretz
+    - preocupèren
+    preterit anterior:
+    - auí preocupat
+    - auís preocupat
+    - auec preocupat
+    - auérem preocupat
+    - auéretz preocupat
+    - auren preocupat
+    futur:
+    - preocuparè
+    - preocuparàs
+    - preocuparà
+    - preocuparam
+    - preocuparatz
+    - preocuparàn
+    futur anterior:
+    - aurè preocupat
+    - auràs preocupat
+    - aurà preocupat
+    - aurem preocupat
+    - auretz preocupat
+    - auràn preocupat
+  subjunctiu:
+    present:
+    - preocuparia
+    - preocuparies
+    - preocuparie
+    - preocuparíem
+    - preocuparíetz
+    - preocuparien
+    passat compausat:
+    - auria preocupat
+    - auries preocupat
+    - aurie preocupat
+    - auríem preocupat
+    - auríetz preocupat
+    - aurien preocupat
+  imperatiu:
+    present:
+    - preocupa
+    - preocupes
+    - preocupe
+    - preocupem
+    - preocupetz
+    - preocupen
+    passat compausat:
+    - aja preocupat
+    - ages preocupat
+    - age preocupat
+    - ajam preocupat
+    - ajatz preocupat
+    - agen preocupat
+    imperfècte:
+    - preocupèssa
+    - preocupèsses
+    - preocupèsse
+    - preocupèssem
+    - preocupèssetz
+    - preocupèssen
+    plus-que-perfècte:
+    - auessa preocupat
+    - auesses preocupat
+    - auesse preocupat
+    - auéssem preocupat
+    - auéssetz preocupat
+    - auessen preocupat
+notes: ''

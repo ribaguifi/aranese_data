@@ -1,0 +1,105 @@
+verb: blocar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - blòqui
+    - blòques
+    - blòque
+    - blocam
+    - blocatz
+    - blòquen
+    passat compausat:
+    - è blocat
+    - as blocat
+    - a blocat
+    - auem blocat
+    - auetz blocat
+    - an blocat
+    imperfècte:
+    - blocaua o blocava
+    - blocaues o blocaves
+    - blocaue o blocave
+    - blocàuem o blocàvem
+    - blocàuetz o blocàvetz
+    - blocauen o blocaven
+    plus-que-perfècte:
+    - auia blocat
+    - auies blocat
+    - auie blocat
+    - auíem blocat
+    - auíetz blocat
+    - auien blocat
+    preterit:
+    - bloquè
+    - bloquès o bloquères
+    - bloquèc
+    - bloquèrem
+    - bloquèretz
+    - bloquèren
+    preterit anterior:
+    - auí blocat
+    - auís blocat
+    - auec blocat
+    - auérem blocat
+    - auéretz blocat
+    - auren blocat
+    futur:
+    - blocarè
+    - blocaràs
+    - blocarà
+    - blocaram
+    - blocaratz
+    - blocaràn
+    futur anterior:
+    - aurè blocat
+    - auràs blocat
+    - aurà blocat
+    - aurem blocat
+    - auretz blocat
+    - auràn blocat
+  subjunctiu:
+    present:
+    - blocaria
+    - blocaries
+    - blocarie
+    - blocaríem
+    - blocaríetz
+    - blocarien
+    passat compausat:
+    - auria blocat
+    - auries blocat
+    - aurie blocat
+    - auríem blocat
+    - auríetz blocat
+    - aurien blocat
+  imperatiu:
+    present:
+    - blòca
+    - blòques
+    - blòque
+    - bloquem
+    - bloquetz
+    - blòquen
+    passat compausat:
+    - aja blocat
+    - ages blocat
+    - age blocat
+    - ajam blocat
+    - ajatz blocat
+    - agen blocat
+    imperfècte:
+    - bloquèssa
+    - bloquèsses
+    - bloquèsse
+    - bloquèssem
+    - bloquèssetz
+    - bloquèssen
+    plus-que-perfècte:
+    - auessa blocat
+    - auesses blocat
+    - auesse blocat
+    - auéssem blocat
+    - auéssetz blocat
+    - auessen blocat
+notes: ''

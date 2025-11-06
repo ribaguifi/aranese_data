@@ -1,0 +1,105 @@
+verb: shugar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - shugui
+    - shugues
+    - shugue
+    - shugam
+    - shugatz
+    - shuguen
+    passat compausat:
+    - è shugat
+    - as shugat
+    - a shugat
+    - auem shugat
+    - auetz shugat
+    - an shugat
+    imperfècte:
+    - shugaua o shugava
+    - shugaues o shugaves
+    - shugaue o shugave
+    - shugàuem o shugàvem
+    - shugàuetz o shugàvetz
+    - shugauen o shugaven
+    plus-que-perfècte:
+    - auia shugat
+    - auies shugat
+    - auie shugat
+    - auíem shugat
+    - auíetz shugat
+    - auien shugat
+    preterit:
+    - shuguè
+    - shuguès o shuguères
+    - shuguèc
+    - shuguèm
+    - shuguètz
+    - shuguèren
+    preterit anterior:
+    - auí shugat
+    - auís shugat
+    - auec shugat
+    - auérem shugat
+    - auéretz shugat
+    - auren shugat
+    futur:
+    - shugarè
+    - shugaràs
+    - shugarà
+    - shugaram
+    - shugaratz
+    - shugaràn
+    futur anterior:
+    - aurè shugat
+    - auràs shugat
+    - aurà shugat
+    - aurem shugat
+    - auretz shugat
+    - auràn shugat
+  subjunctiu:
+    present:
+    - shugaria
+    - shugaries
+    - shugarie
+    - shugaríem
+    - shugaríetz
+    - shugarien
+    passat compausat:
+    - auria shugat
+    - auries shugat
+    - aurie shugat
+    - auríem shugat
+    - auríetz shugat
+    - aurien shugat
+  imperatiu:
+    present:
+    - shuga
+    - shugues
+    - shugue
+    - shuguem
+    - shuguetz
+    - shuguen
+    passat compausat:
+    - aja shugat
+    - ages shugat
+    - age shugat
+    - ajam shugat
+    - ajatz shugat
+    - agen shugat
+    imperfècte:
+    - shuguèssa
+    - shuguèsses
+    - shuguèsse
+    - shuguèssem
+    - shuguèssetz
+    - shuguèssen
+    plus-que-perfècte:
+    - auessa shugat
+    - auesses shugat
+    - auesse shugat
+    - auéssem shugat
+    - auéssetz shugat
+    - auessen shugat
+notes: ''

@@ -1,0 +1,105 @@
+verb: carar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - cari
+    - cares
+    - care
+    - caram
+    - caratz
+    - caren
+    passat compausat:
+    - è carat
+    - as carat
+    - a carat
+    - auem carat
+    - auetz carat
+    - an carat
+    imperfècte:
+    - caraua o carava
+    - caraues o caraves
+    - caraue o carave
+    - caràuem o caràvem
+    - caràuetz o caràvetz
+    - carauen o caraven
+    plus-que-perfècte:
+    - auia carat
+    - auies carat
+    - auie carat
+    - auíem carat
+    - auíetz carat
+    - auien carat
+    preterit:
+    - carè
+    - carès o carères
+    - carèc
+    - carèrem
+    - carèretz
+    - carèren
+    preterit anterior:
+    - auí carat
+    - auís carat
+    - auec carat
+    - auérem carat
+    - auéretz carat
+    - auren carat
+    futur:
+    - cararè
+    - cararàs
+    - cararà
+    - cararam
+    - cararatz
+    - cararàn
+    futur anterior:
+    - aurè carat
+    - auràs carat
+    - aurà carat
+    - aurem carat
+    - auretz carat
+    - auràn carat
+  subjunctiu:
+    present:
+    - cararia
+    - cararies
+    - cararie
+    - cararíem
+    - cararíetz
+    - cararien
+    passat compausat:
+    - auria carat
+    - auries carat
+    - aurie carat
+    - auríem carat
+    - auríetz carat
+    - aurien carat
+  imperatiu:
+    present:
+    - cara
+    - cares
+    - care
+    - carem
+    - caretz
+    - caren
+    passat compausat:
+    - aja carat
+    - ages carat
+    - age carat
+    - ajam carat
+    - ajatz carat
+    - agen carat
+    imperfècte:
+    - carèssa
+    - carèsses
+    - carèsse
+    - carèssem
+    - carèssetz
+    - carèssen
+    plus-que-perfècte:
+    - auessa carat
+    - auesses carat
+    - auesse carat
+    - auéssem carat
+    - auéssetz carat
+    - auessen carat
+notes: ''

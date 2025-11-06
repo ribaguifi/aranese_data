@@ -1,0 +1,105 @@
+verb: estipular
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - estipuli
+    - estipules
+    - estipule
+    - estipulam
+    - estipulatz
+    - estipulen
+    passat compausat:
+    - è estipulat
+    - as estipulat
+    - a estipulat
+    - auem estipulat
+    - auetz estipulat
+    - an estipulat
+    imperfècte:
+    - estipulaua o estipulava
+    - estipulaues o estipulaves
+    - estipulaue o estipulave
+    - estipulàuem o estipulàvem
+    - estipulàuetz o estipulàvetz
+    - estipulauen o estipulaven
+    plus-que-perfècte:
+    - auia estipulat
+    - auies estipulat
+    - auie estipulat
+    - auíem estipulat
+    - auíetz estipulat
+    - auien estipulat
+    preterit:
+    - estipulè
+    - estipulès o estipulères
+    - estipulèc
+    - estipulèrem
+    - estipulèretz
+    - estipulèren
+    preterit anterior:
+    - auí estipulat
+    - auís estipulat
+    - auec estipulat
+    - auérem estipulat
+    - auéretz estipulat
+    - auren estipulat
+    futur:
+    - estipularè
+    - estipularàs
+    - estipularà
+    - estipularam
+    - estipularatz
+    - estipularàn
+    futur anterior:
+    - aurè estipulat
+    - auràs estipulat
+    - aurà estipulat
+    - aurem estipulat
+    - auretz estipulat
+    - auràn estipulat
+  subjunctiu:
+    present:
+    - estipularia
+    - estipularies
+    - estipularie
+    - estipularíem
+    - estipularíetz
+    - estipularien
+    passat compausat:
+    - auria estipulat
+    - auries estipulat
+    - aurie estipulat
+    - auríem estipulat
+    - auríetz estipulat
+    - aurien estipulat
+  imperatiu:
+    present:
+    - estipula
+    - estipules
+    - estipule
+    - estipulem
+    - estipuletz
+    - estipulen
+    passat compausat:
+    - aja estipulat
+    - ages estipulat
+    - age estipulat
+    - ajam estipulat
+    - ajatz estipulat
+    - agen estipulat
+    imperfècte:
+    - estipulèssa
+    - estipulèsses
+    - estipulèsse
+    - estipulèssem
+    - estipulèssetz
+    - estipulèssen
+    plus-que-perfècte:
+    - auessa estipulat
+    - auesses estipulat
+    - auesse estipulat
+    - auéssem estipulat
+    - auéssetz estipulat
+    - auessen estipulat
+notes: ''

@@ -1,0 +1,105 @@
+verb: reeducar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - reeduqui
+    - reeduques
+    - reeduque
+    - reeducam
+    - reeducatz
+    - reeduquen
+    passat compausat:
+    - è reeducat
+    - as reeducat
+    - a reeducat
+    - auem reeducat
+    - auetz reeducat
+    - an reeducat
+    imperfècte:
+    - reeducaua o reeducava
+    - reeducaues o reeducaves
+    - reeducaue o reeducave
+    - reeducàuem o reeducàvem
+    - reeducàuetz o reeducàvetz
+    - reeducauen o reeducaven
+    plus-que-perfècte:
+    - auia reeducat
+    - auies reeducat
+    - auie reeducat
+    - auíem reeducat
+    - auíetz reeducat
+    - auien reeducat
+    preterit:
+    - reeduquè
+    - reeduquès o reeduquères
+    - reeduquèc
+    - reeduquèrem
+    - reeduquèretz
+    - reeduquèren
+    preterit anterior:
+    - auí reeducat
+    - auís reeducat
+    - auec reeducat
+    - auérem reeducat
+    - auéretz reeducat
+    - auren reeducat
+    futur:
+    - reeducarè
+    - reeducaràs
+    - reeducarà
+    - reeducaram
+    - reeducaratz
+    - reeducaràn
+    futur anterior:
+    - aurè reeducat
+    - auràs reeducat
+    - aurà reeducat
+    - aurem reeducat
+    - auretz reeducat
+    - auràn reeducat
+  subjunctiu:
+    present:
+    - reeducaria
+    - reeducaries
+    - reeducarie
+    - reeducaríem
+    - reeducaríetz
+    - reeducarien
+    passat compausat:
+    - auria reeducat
+    - auries reeducat
+    - aurie reeducat
+    - auríem reeducat
+    - auríetz reeducat
+    - aurien reeducat
+  imperatiu:
+    present:
+    - reeduca
+    - reeduques
+    - reeduque
+    - reeduquem
+    - reeduquetz
+    - reeduquen
+    passat compausat:
+    - aja reeducat
+    - ages reeducat
+    - age reeducat
+    - ajam reeducat
+    - ajatz reeducat
+    - agen reeducat
+    imperfècte:
+    - reeduquèssa
+    - reeduquèsses
+    - reeduquèsse
+    - reeduquèssem
+    - reeduquèssetz
+    - reeduquèssen
+    plus-que-perfècte:
+    - auessa reeducat
+    - auesses reeducat
+    - auesse reeducat
+    - auéssem reeducat
+    - auéssetz reeducat
+    - auessen reeducat
+notes: ''

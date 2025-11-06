@@ -1,0 +1,105 @@
+verb: tapar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - tapi
+    - tapes
+    - tape
+    - tapam
+    - tapatz
+    - tapen
+    passat compausat:
+    - è tapat
+    - as tapat
+    - a tapat
+    - auem tapat
+    - auetz tapat
+    - an tapat
+    imperfècte:
+    - tapaua o tapava
+    - tapaues o tapaves
+    - tapaue o tapave
+    - tapàuem o tapàvem
+    - tapàuetz o tapàvetz
+    - tapauen o tapaven
+    plus-que-perfècte:
+    - auia tapat
+    - auies tapat
+    - auie tapat
+    - auíem tapat
+    - auíetz tapat
+    - auien tapat
+    preterit:
+    - tapè
+    - tapès o tapères
+    - tapèc
+    - tapèrem
+    - tapèretz
+    - tapèren
+    preterit anterior:
+    - auí tapat
+    - auís tapat
+    - auec tapat
+    - auérem tapat
+    - auéretz tapat
+    - auren tapat
+    futur:
+    - taparè
+    - taparàs
+    - taparà
+    - taparam
+    - taparatz
+    - taparàn
+    futur anterior:
+    - aurè tapat
+    - auràs tapat
+    - aurà tapat
+    - aurem tapat
+    - auretz tapat
+    - auràn tapat
+  subjunctiu:
+    present:
+    - taparia
+    - taparies
+    - taparie
+    - taparíem
+    - taparíetz
+    - taparien
+    passat compausat:
+    - auria tapat
+    - auries tapat
+    - aurie tapat
+    - auríem tapat
+    - auríetz tapat
+    - aurien tapat
+  imperatiu:
+    present:
+    - tapa
+    - tapes
+    - tape
+    - tapem
+    - tapetz
+    - tapen
+    passat compausat:
+    - aja tapat
+    - ages tapat
+    - age tapat
+    - ajam tapat
+    - ajatz tapat
+    - agen tapat
+    imperfècte:
+    - tapèssa
+    - tapèsses
+    - tapèsse
+    - tapèssem
+    - tapèssetz
+    - tapèssen
+    plus-que-perfècte:
+    - auessa tapat
+    - auesses tapat
+    - auesse tapat
+    - auéssem tapat
+    - auéssetz tapat
+    - auessen tapat
+notes: ''

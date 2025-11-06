@@ -1,0 +1,105 @@
+verb: composar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - compòsi
+    - compòses
+    - compòse
+    - composam
+    - composatz
+    - compòsen
+    passat compausat:
+    - è composat
+    - as composat
+    - a composat
+    - auem composat
+    - auetz composat
+    - an composat
+    imperfècte:
+    - composaua o composava
+    - composaues o composaves
+    - composaue o composave
+    - composàuem o composàvem
+    - composàuetz o composàvetz
+    - composauen o composaven
+    plus-que-perfècte:
+    - auia composat
+    - auies composat
+    - auie composat
+    - auíem composat
+    - auíetz composat
+    - auien composat
+    preterit:
+    - composè
+    - composès o composères
+    - composèc
+    - composèrem
+    - composèretz
+    - composèren
+    preterit anterior:
+    - auí composat
+    - auís composat
+    - auec composat
+    - auérem composat
+    - auéretz composat
+    - auren composat
+    futur:
+    - composarè
+    - composaràs
+    - composarà
+    - composaram
+    - composaratz
+    - composaràn
+    futur anterior:
+    - aurè composat
+    - auràs composat
+    - aurà composat
+    - aurem composat
+    - auretz composat
+    - auràn composat
+  subjunctiu:
+    present:
+    - composaria
+    - composaries
+    - composarie
+    - composaríem
+    - composaríetz
+    - composarien
+    passat compausat:
+    - auria composat
+    - auries composat
+    - aurie composat
+    - auríem composat
+    - auríetz composat
+    - aurien composat
+  imperatiu:
+    present:
+    - compòsa
+    - compòses
+    - compòse
+    - composem
+    - composetz
+    - compòsen
+    passat compausat:
+    - aja composat
+    - ages composat
+    - age composat
+    - ajam composat
+    - ajatz composat
+    - agen composat
+    imperfècte:
+    - composèssa
+    - composèsses
+    - composèsse
+    - composèssem
+    - composèssetz
+    - composèssen
+    plus-que-perfècte:
+    - auessa composat
+    - auesses composat
+    - auesse composat
+    - auéssem composat
+    - auéssetz composat
+    - auessen composat
+notes: ''

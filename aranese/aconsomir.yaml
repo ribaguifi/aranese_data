@@ -1,0 +1,105 @@
+verb: aconsomir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aconsomisqui
+    - aconsomisses
+    - aconsomís
+    - aconsomim
+    - aconsomitz
+    - aconsomissen
+    passat compausat:
+    - è aconsomit
+    - as aconsomit
+    - a aconsomit
+    - auem aconsomit
+    - auetz aconsomit
+    - an aconsomit
+    imperfècte:
+    - aconsomia o aconsomiva
+    - aconsomies o aconsomives
+    - aconsomie o aconsomive
+    - aconsomíem o aconsomívem
+    - aconsomíetz o aconsomívetz
+    - aconsomien o aconsomiven
+    plus-que-perfècte:
+    - auia aconsomit
+    - auies aconsomit
+    - auie aconsomit
+    - auíem aconsomit
+    - auíetz aconsomit
+    - auien aconsomit
+    preterit:
+    - aconsomí
+    - aconsomís o aconsomires
+    - aconsomic
+    - aconsomírem
+    - aconsomíretz
+    - aconsomiren
+    preterit anterior:
+    - auí aconsomit
+    - auís aconsomit
+    - auec aconsomit
+    - auérem aconsomit
+    - auéretz aconsomit
+    - auren aconsomit
+    futur:
+    - aconsomirè
+    - aconsomiràs
+    - aconsomirà
+    - aconsomiram
+    - aconsomiratz
+    - aconsomiràn
+    futur anterior:
+    - aurè aconsomit
+    - auràs aconsomit
+    - aurà aconsomit
+    - aurem aconsomit
+    - auretz aconsomit
+    - auràn aconsomit
+  subjunctiu:
+    present:
+    - aconsomiria
+    - aconsomiries
+    - aconsomirie
+    - aconsomiríem
+    - aconsomiríetz
+    - aconsomirien
+    passat compausat:
+    - auria aconsomit
+    - auries aconsomit
+    - aurie aconsomit
+    - auríem aconsomit
+    - auríetz aconsomit
+    - aurien aconsomit
+  imperatiu:
+    present:
+    - aconsomisca
+    - aconsomisques
+    - aconsomisque
+    - aconsomigam
+    - aconsomigatz
+    - aconsomisquen
+    passat compausat:
+    - aja aconsomit
+    - ages aconsomit
+    - age aconsomit
+    - ajam aconsomit
+    - ajatz aconsomit
+    - agen aconsomit
+    imperfècte:
+    - aconsomissa
+    - aconsomisses
+    - aconsomisse
+    - aconsomíssem
+    - aconsomíssetz
+    - aconsomissen
+    plus-que-perfècte:
+    - auessa aconsomit
+    - auesses aconsomit
+    - auesse aconsomit
+    - auéssem aconsomit
+    - auéssetz aconsomit
+    - auessen aconsomit
+notes: ''

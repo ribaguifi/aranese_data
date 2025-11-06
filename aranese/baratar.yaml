@@ -1,0 +1,105 @@
+verb: baratar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - barati
+    - barates
+    - barate
+    - baratam
+    - baratatz
+    - baraten
+    passat compausat:
+    - è baratat
+    - as baratat
+    - a baratat
+    - auem baratat
+    - auetz baratat
+    - an baratat
+    imperfècte:
+    - barataua o baratava
+    - barataues o barataves
+    - barataue o baratave
+    - baratàuem o baratàvem
+    - baratàuetz o baratàvetz
+    - baratauen o barataven
+    plus-que-perfècte:
+    - auia baratat
+    - auies baratat
+    - auie baratat
+    - auíem baratat
+    - auíetz baratat
+    - auien baratat
+    preterit:
+    - baratè
+    - baratès o baratères
+    - baratèc
+    - baratèrem
+    - baratèretz
+    - baratèren
+    preterit anterior:
+    - auí baratat
+    - auís baratat
+    - auec baratat
+    - auérem baratat
+    - auéretz baratat
+    - auren baratat
+    futur:
+    - baratarè
+    - barataràs
+    - baratarà
+    - barataram
+    - barataratz
+    - barataràn
+    futur anterior:
+    - aurè baratat
+    - auràs baratat
+    - aurà baratat
+    - aurem baratat
+    - auretz baratat
+    - auràn baratat
+  subjunctiu:
+    present:
+    - barataria
+    - barataries
+    - baratarie
+    - barataríem
+    - barataríetz
+    - baratarien
+    passat compausat:
+    - auria baratat
+    - auries baratat
+    - aurie baratat
+    - auríem baratat
+    - auríetz baratat
+    - aurien baratat
+  imperatiu:
+    present:
+    - barata
+    - barates
+    - barate
+    - baratem
+    - baratetz
+    - baraten
+    passat compausat:
+    - aja baratat
+    - ages baratat
+    - age baratat
+    - ajam baratat
+    - ajatz baratat
+    - agen baratat
+    imperfècte:
+    - baratèssa
+    - baratèsses
+    - baratèsse
+    - baratèssem
+    - baratèssetz
+    - baratèssen
+    plus-que-perfècte:
+    - auessa baratat
+    - auesses baratat
+    - auesse baratat
+    - auéssem baratat
+    - auéssetz baratat
+    - auessen baratat
+notes: ''

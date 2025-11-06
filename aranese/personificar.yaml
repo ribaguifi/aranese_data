@@ -1,0 +1,105 @@
+verb: personificar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - personifiqui
+    - personifiques
+    - personifique
+    - personificam
+    - personificatz
+    - personifiquen
+    passat compausat:
+    - è personificat
+    - as personificat
+    - a personificat
+    - auem personificat
+    - auetz personificat
+    - an personificat
+    imperfècte:
+    - personificaua o personificava
+    - personificaues o personificaves
+    - personificaue o personificave
+    - personificàuem o personificàvem
+    - personificàuetz o personificàvetz
+    - personificauen o personificaven
+    plus-que-perfècte:
+    - auia personificat
+    - auies personificat
+    - auie personificat
+    - auíem personificat
+    - auíetz personificat
+    - auien personificat
+    preterit:
+    - personifiquè
+    - personifiquès o personifiquères
+    - personifiquèc
+    - personifiquèrem
+    - personifiquèretz
+    - personifiquèren
+    preterit anterior:
+    - auí personificat
+    - auís personificat
+    - auec personificat
+    - auérem personificat
+    - auéretz personificat
+    - auren personificat
+    futur:
+    - personificarè
+    - personificaràs
+    - personificarà
+    - personificaram
+    - personificaratz
+    - personificaràn
+    futur anterior:
+    - aurè personificat
+    - auràs personificat
+    - aurà personificat
+    - aurem personificat
+    - auretz personificat
+    - auràn personificat
+  subjunctiu:
+    present:
+    - personificaria
+    - personificaries
+    - personificarie
+    - personificaríem
+    - personificaríetz
+    - personificarien
+    passat compausat:
+    - auria personificat
+    - auries personificat
+    - aurie personificat
+    - auríem personificat
+    - auríetz personificat
+    - aurien personificat
+  imperatiu:
+    present:
+    - personifica
+    - personifiques
+    - personifique
+    - personifiquem
+    - personifiquetz
+    - personifiquen
+    passat compausat:
+    - aja personificat
+    - ages personificat
+    - age personificat
+    - ajam personificat
+    - ajatz personificat
+    - agen personificat
+    imperfècte:
+    - personifiquèssa
+    - personifiquèsses
+    - personifiquèsse
+    - personifiquèssem
+    - personifiquèssetz
+    - personifiquèssen
+    plus-que-perfècte:
+    - auessa personificat
+    - auesses personificat
+    - auesse personificat
+    - auéssem personificat
+    - auéssetz personificat
+    - auessen personificat
+notes: ''

@@ -1,0 +1,105 @@
+verb: bramar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - brami
+    - brames
+    - brame
+    - bramam
+    - bramatz
+    - bramen
+    passat compausat:
+    - è bramat
+    - as bramat
+    - a bramat
+    - auem bramat
+    - auetz bramat
+    - an bramat
+    imperfècte:
+    - bramaua o bramava
+    - bramaues o bramaves
+    - bramaue o bramave
+    - bramàuem o bramàvem
+    - bramàuetz o bramàvetz
+    - bramauen o bramaven
+    plus-que-perfècte:
+    - auia bramat
+    - auies bramat
+    - auie bramat
+    - auíem bramat
+    - auíetz bramat
+    - auien bramat
+    preterit:
+    - bramè
+    - bramès o bramères
+    - bramèc
+    - bramèrem
+    - bramèretz
+    - bramèren
+    preterit anterior:
+    - auí bramat
+    - auís bramat
+    - auec bramat
+    - auérem bramat
+    - auéretz bramat
+    - auren bramat
+    futur:
+    - bramarè
+    - bramaràs
+    - bramarà
+    - bramaram
+    - bramaratz
+    - bramaràn
+    futur anterior:
+    - aurè bramat
+    - auràs bramat
+    - aurà bramat
+    - aurem bramat
+    - auretz bramat
+    - auràn bramat
+  subjunctiu:
+    present:
+    - bramaria
+    - bramaries
+    - bramarie
+    - bramaríem
+    - bramaríetz
+    - bramarien
+    passat compausat:
+    - auria bramat
+    - auries bramat
+    - aurie bramat
+    - auríem bramat
+    - auríetz bramat
+    - aurien bramat
+  imperatiu:
+    present:
+    - brama
+    - brames
+    - brame
+    - bramem
+    - brametz
+    - bramen
+    passat compausat:
+    - aja bramat
+    - ages bramat
+    - age bramat
+    - ajam bramat
+    - ajatz bramat
+    - agen bramat
+    imperfècte:
+    - bramèssa
+    - bramèsses
+    - bramèsse
+    - bramèssem
+    - bramèssetz
+    - bramèssen
+    plus-que-perfècte:
+    - auessa bramat
+    - auesses bramat
+    - auesse bramat
+    - auéssem bramat
+    - auéssetz bramat
+    - auessen bramat
+notes: ''

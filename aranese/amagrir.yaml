@@ -1,0 +1,105 @@
+verb: amagrir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - amagrisqui
+    - amagrisses
+    - amagrís
+    - amagrim
+    - amagritz
+    - amagrissen
+    passat compausat:
+    - è amagrit
+    - as amagrit
+    - a amagrit
+    - auem amagrit
+    - auetz amagrit
+    - an amagrit
+    imperfècte:
+    - amagria o amagriva
+    - amagries o amagrives
+    - amagrie o amagrive
+    - amagríem o amagrívem
+    - amagríetz o amagrívetz
+    - amagrien o amagriven
+    plus-que-perfècte:
+    - auia amagrit
+    - auies amagrit
+    - auie amagrit
+    - auíem amagrit
+    - auíetz amagrit
+    - auien amagrit
+    preterit:
+    - amagrí
+    - amagrís o amagrires
+    - amagric
+    - amagrírem
+    - amagríretz
+    - amagriren
+    preterit anterior:
+    - auí amagrit
+    - auís amagrit
+    - auec amagrit
+    - auérem amagrit
+    - auéretz amagrit
+    - auren amagrit
+    futur:
+    - amagrirè
+    - amagriràs
+    - amagrirà
+    - amagriram
+    - amagriratz
+    - amagriràn
+    futur anterior:
+    - aurè amagrit
+    - auràs amagrit
+    - aurà amagrit
+    - aurem amagrit
+    - auretz amagrit
+    - auràn amagrit
+  subjunctiu:
+    present:
+    - amagriria
+    - amagriries
+    - amagririe
+    - amagriríem
+    - amagriríetz
+    - amagririen
+    passat compausat:
+    - auria amagrit
+    - auries amagrit
+    - aurie amagrit
+    - auríem amagrit
+    - auríetz amagrit
+    - aurien amagrit
+  imperatiu:
+    present:
+    - amagrisca
+    - amagrisques
+    - amagrisque
+    - amagrigam
+    - amagrigatz
+    - amagrisquen
+    passat compausat:
+    - aja amagrit
+    - ages amagrit
+    - age amagrit
+    - ajam amagrit
+    - ajatz amagrit
+    - agen amagrit
+    imperfècte:
+    - amagrissa
+    - amagrisses
+    - amagrisse
+    - amagríssem
+    - amagríssetz
+    - amagrissen
+    plus-que-perfècte:
+    - auessa amagrit
+    - auesses amagrit
+    - auesse amagrit
+    - auéssem amagrit
+    - auéssetz amagrit
+    - auessen amagrit
+notes: ''

@@ -1,0 +1,105 @@
+verb: decretar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - decrèti
+    - decrètes
+    - decrète
+    - decretam
+    - decretatz
+    - decrèten
+    passat compausat:
+    - è decretat
+    - as decretat
+    - a decretat
+    - auem decretat
+    - auetz decretat
+    - an decretat
+    imperfècte:
+    - decretaua o decretava
+    - decretaues o decretaves
+    - decretaue o decretave
+    - decretàuem o decretàvem
+    - decretàuetz o decretàvetz
+    - decretauen o decretaven
+    plus-que-perfècte:
+    - auia decretat
+    - auies decretat
+    - auie decretat
+    - auíem decretat
+    - auíetz decretat
+    - auien decretat
+    preterit:
+    - decretè
+    - decretès o decretères
+    - decretèc
+    - decretèrem
+    - decretèretz
+    - decretèren
+    preterit anterior:
+    - auí decretat
+    - auís decretat
+    - auec decretat
+    - auérem decretat
+    - auéretz decretat
+    - auren decretat
+    futur:
+    - decretarè
+    - decretaràs
+    - decretarà
+    - decretaram
+    - decretaratz
+    - decretaràn
+    futur anterior:
+    - aurè decretat
+    - auràs decretat
+    - aurà decretat
+    - aurem decretat
+    - auretz decretat
+    - auràn decretat
+  subjunctiu:
+    present:
+    - decretaria
+    - decretaries
+    - decretarie
+    - decretaríem
+    - decretaríetz
+    - decretarien
+    passat compausat:
+    - auria decretat
+    - auries decretat
+    - aurie decretat
+    - auríem decretat
+    - auríetz decretat
+    - aurien decretat
+  imperatiu:
+    present:
+    - decrèta
+    - decrètes
+    - decrète
+    - decretem
+    - decretetz
+    - decrèten
+    passat compausat:
+    - aja decretat
+    - ages decretat
+    - age decretat
+    - ajam decretat
+    - ajatz decretat
+    - agen decretat
+    imperfècte:
+    - decretèssa
+    - decretèsses
+    - decretèsse
+    - decretèssem
+    - decretèssetz
+    - decretèssen
+    plus-que-perfècte:
+    - auessa decretat
+    - auesses decretat
+    - auesse decretat
+    - auéssem decretat
+    - auéssetz decretat
+    - auessen decretat
+notes: ''

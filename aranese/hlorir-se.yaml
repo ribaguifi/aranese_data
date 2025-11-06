@@ -1,0 +1,105 @@
+verb: hlorir-se
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - me hlorisqui
+    - te hlorisses
+    - se hlorís
+    - mos hlorim
+    - vos hloritz
+    - se hlorissen
+    passat compausat:
+    - m' è hlorit
+    - t' as hlorit
+    - s' a hlorit
+    - mos auem hlorit
+    - vos auetz hlorit
+    - s' an hlorit
+    imperfècte:
+    - me hloria o hloriva
+    - te hlories o hlorives
+    - se hlorie o hlorive
+    - mos hloríem o hlorívem
+    - vos hloríetz o hlorívetz
+    - se hlorien o hloriven
+    plus-que-perfècte:
+    - m' auia hlorit
+    - t' auies hlorit
+    - s' auie hlorit
+    - mos auíem hlorit
+    - vos auíetz hlorit
+    - s' auien hlorit
+    preterit:
+    - me hlorí
+    - te hlorís o hlorires
+    - se hloric
+    - mos hlorírem
+    - vos hloríretz
+    - se hloriren
+    preterit anterior:
+    - m' auí hlorit
+    - t' auís hlorit
+    - s' auec hlorit
+    - mos auérem hlorit
+    - vos auéretz hlorit
+    - s' auren hlorit
+    futur:
+    - me hlorirè
+    - te hloriràs
+    - se hlorirà
+    - mos hloriram
+    - vos hloriratz
+    - se hloriràn
+    futur anterior:
+    - m' aurè hlorit
+    - t' auràs hlorit
+    - s' aurà hlorit
+    - mos aurem hlorit
+    - vos auretz hlorit
+    - s' auràn hlorit
+  subjunctiu:
+    present:
+    - me hloriria
+    - te hloriries
+    - se hloririe
+    - mos hloriríem
+    - vos hloriríetz
+    - se hloririen
+    passat compausat:
+    - m' auria hlorit
+    - t' auries hlorit
+    - s' aurie hlorit
+    - mos auríem hlorit
+    - vos auríetz hlorit
+    - s' aurien hlorit
+  imperatiu:
+    present:
+    - me hlorisca
+    - te hlorisques
+    - se hlorisque
+    - mos hlorigam
+    - vos hlorigatz
+    - se hlorisquen
+    passat compausat:
+    - m' aja hlorit
+    - t' ages hlorit
+    - s' age hlorit
+    - mos ajam hlorit
+    - vos ajatz hlorit
+    - s' agen hlorit
+    imperfècte:
+    - me hlorissa
+    - te hlorisses
+    - se hlorisse
+    - mos hloríssem
+    - vos hloríssetz
+    - se hlorissen
+    plus-que-perfècte:
+    - m' auessa hlorit
+    - t' auesses hlorit
+    - s' auesse hlorit
+    - mos auéssem hlorit
+    - vos auéssetz hlorit
+    - s' auessen hlorit
+notes: ''

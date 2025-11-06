@@ -1,0 +1,105 @@
+verb: tamisar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - tamisi
+    - tamises
+    - tamise
+    - tamisam
+    - tamisatz
+    - tamisen
+    passat compausat:
+    - è tamisat
+    - as tamisat
+    - a tamisat
+    - auem tamisat
+    - auetz tamisat
+    - an tamisat
+    imperfècte:
+    - tamisaua o tamisava
+    - tamisaues o tamisaves
+    - tamisaue o tamisave
+    - tamisàuem o tamisàvem
+    - tamisàuetz o tamisàvetz
+    - tamisauen o tamisaven
+    plus-que-perfècte:
+    - auia tamisat
+    - auies tamisat
+    - auie tamisat
+    - auíem tamisat
+    - auíetz tamisat
+    - auien tamisat
+    preterit:
+    - tamisè
+    - tamisès o tamisères
+    - tamisèc
+    - tamisèrem
+    - tamisèretz
+    - tamisèren
+    preterit anterior:
+    - auí tamisat
+    - auís tamisat
+    - auec tamisat
+    - auérem tamisat
+    - auéretz tamisat
+    - auren tamisat
+    futur:
+    - tamisarè
+    - tamisaràs
+    - tamisarà
+    - tamisaram
+    - tamisaratz
+    - tamisaràn
+    futur anterior:
+    - aurè tamisat
+    - auràs tamisat
+    - aurà tamisat
+    - aurem tamisat
+    - auretz tamisat
+    - auràn tamisat
+  subjunctiu:
+    present:
+    - tamisaria
+    - tamisaries
+    - tamisarie
+    - tamisaríem
+    - tamisaríetz
+    - tamisarien
+    passat compausat:
+    - auria tamisat
+    - auries tamisat
+    - aurie tamisat
+    - auríem tamisat
+    - auríetz tamisat
+    - aurien tamisat
+  imperatiu:
+    present:
+    - tamisa
+    - tamises
+    - tamise
+    - tamisem
+    - tamisetz
+    - tamisen
+    passat compausat:
+    - aja tamisat
+    - ages tamisat
+    - age tamisat
+    - ajam tamisat
+    - ajatz tamisat
+    - agen tamisat
+    imperfècte:
+    - tamisèssa
+    - tamisèsses
+    - tamisèsse
+    - tamisèssem
+    - tamisèssetz
+    - tamisèssen
+    plus-que-perfècte:
+    - auessa tamisat
+    - auesses tamisat
+    - auesse tamisat
+    - auéssem tamisat
+    - auéssetz tamisat
+    - auessen tamisat
+notes: ''

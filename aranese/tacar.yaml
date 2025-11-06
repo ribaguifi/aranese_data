@@ -1,0 +1,105 @@
+verb: tacar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - taqui
+    - taques
+    - taque
+    - tacam
+    - tacatz
+    - taquen
+    passat compausat:
+    - è tacat
+    - as tacat
+    - a tacat
+    - auem tacat
+    - auetz tacat
+    - an tacat
+    imperfècte:
+    - tacaua o tacava
+    - tacaues o tacaves
+    - tacaue o tacave
+    - tacàuem o tacàvem
+    - tacàuetz o tacàvetz
+    - tacauen o tacaven
+    plus-que-perfècte:
+    - auia tacat
+    - auies tacat
+    - auie tacat
+    - auíem tacat
+    - auíetz tacat
+    - auien tacat
+    preterit:
+    - taquè
+    - taquès o taquères
+    - taquèc
+    - taquèrem
+    - taquèretz
+    - taquèren
+    preterit anterior:
+    - auí tacat
+    - auís tacat
+    - auec tacat
+    - auérem tacat
+    - auéretz tacat
+    - auren tacat
+    futur:
+    - tacarè
+    - tacaràs
+    - tacarà
+    - tacaram
+    - tacaratz
+    - tacaràn
+    futur anterior:
+    - aurè tacat
+    - auràs tacat
+    - aurà tacat
+    - aurem tacat
+    - auretz tacat
+    - auràn tacat
+  subjunctiu:
+    present:
+    - tacaria
+    - tacaries
+    - tacarie
+    - tacaríem
+    - tacaríetz
+    - tacarien
+    passat compausat:
+    - auria tacat
+    - auries tacat
+    - aurie tacat
+    - auríem tacat
+    - auríetz tacat
+    - aurien tacat
+  imperatiu:
+    present:
+    - taca
+    - taques
+    - taque
+    - taquem
+    - taquetz
+    - taquen
+    passat compausat:
+    - aja tacat
+    - ages tacat
+    - age tacat
+    - ajam tacat
+    - ajatz tacat
+    - agen tacat
+    imperfècte:
+    - taquèssa
+    - taquèsses
+    - taquèsse
+    - taquèssem
+    - taquèssetz
+    - taquèssen
+    plus-que-perfècte:
+    - auessa tacat
+    - auesses tacat
+    - auesse tacat
+    - auéssem tacat
+    - auéssetz tacat
+    - auessen tacat
+notes: ''

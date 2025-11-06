@@ -1,0 +1,105 @@
+verb: mencionar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - mencioni
+    - menciones
+    - mencione
+    - mencionam
+    - mencionatz
+    - mencionen
+    passat compausat:
+    - è mencionat
+    - as mencionat
+    - a mencionat
+    - auem mencionat
+    - auetz mencionat
+    - an mencionat
+    imperfècte:
+    - mencionaua o mencionava
+    - mencionaues o mencionaves
+    - mencionaue o mencionave
+    - mencionàuem o mencionàvem
+    - mencionàuetz o mencionàvetz
+    - mencionauen o mencionaven
+    plus-que-perfècte:
+    - auia mencionat
+    - auies mencionat
+    - auie mencionat
+    - auíem mencionat
+    - auíetz mencionat
+    - auien mencionat
+    preterit:
+    - mencionè
+    - mencionès o mencionères
+    - mencionèc
+    - mencionèrem
+    - mencionèretz
+    - mencionèren
+    preterit anterior:
+    - auí mencionat
+    - auís mencionat
+    - auec mencionat
+    - auérem mencionat
+    - auéretz mencionat
+    - auren mencionat
+    futur:
+    - mencionarè
+    - mencionaràs
+    - mencionarà
+    - mencionaram
+    - mencionaratz
+    - mencionaràn
+    futur anterior:
+    - aurè mencionat
+    - auràs mencionat
+    - aurà mencionat
+    - aurem mencionat
+    - auretz mencionat
+    - auràn mencionat
+  subjunctiu:
+    present:
+    - mencionaria
+    - mencionaries
+    - mencionarie
+    - mencionaríem
+    - mencionaríetz
+    - mencionarien
+    passat compausat:
+    - auria mencionat
+    - auries mencionat
+    - aurie mencionat
+    - auríem mencionat
+    - auríetz mencionat
+    - aurien mencionat
+  imperatiu:
+    present:
+    - menciona
+    - menciones
+    - mencione
+    - mencionem
+    - mencionetz
+    - mencionen
+    passat compausat:
+    - aja mencionat
+    - ages mencionat
+    - age mencionat
+    - ajam mencionat
+    - ajatz mencionat
+    - agen mencionat
+    imperfècte:
+    - mencionèssa
+    - mencionèsses
+    - mencionèsse
+    - mencionèssem
+    - mencionèssetz
+    - mencionèssen
+    plus-que-perfècte:
+    - auessa mencionat
+    - auesses mencionat
+    - auesse mencionat
+    - auéssem mencionat
+    - auéssetz mencionat
+    - auessen mencionat
+notes: ''

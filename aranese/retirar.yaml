@@ -1,0 +1,105 @@
+verb: retirar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - retiri
+    - retires
+    - retire
+    - retiram
+    - retiratz
+    - retiren
+    passat compausat:
+    - è retirat
+    - as retirat
+    - a retirat
+    - auem retirat
+    - auetz retirat
+    - an retirat
+    imperfècte:
+    - retiraua o retirava
+    - retiraues o retiraves
+    - retiraue o retirave
+    - retiràuem o retiràvem
+    - retiràuetz o retiràvetz
+    - retirauen o retiraven
+    plus-que-perfècte:
+    - auia retirat
+    - auies retirat
+    - auie retirat
+    - auíem retirat
+    - auíetz retirat
+    - auien retirat
+    preterit:
+    - retirè
+    - retirès o retirères
+    - retirèc
+    - retirèrem
+    - retirèretz
+    - retirèren
+    preterit anterior:
+    - auí retirat
+    - auís retirat
+    - auec retirat
+    - auérem retirat
+    - auéretz retirat
+    - auren retirat
+    futur:
+    - retirarè
+    - retiraràs
+    - retirarà
+    - retiraram
+    - retiraratz
+    - retiraràn
+    futur anterior:
+    - aurè retirat
+    - auràs retirat
+    - aurà retirat
+    - aurem retirat
+    - auretz retirat
+    - auràn retirat
+  subjunctiu:
+    present:
+    - retiraria
+    - retiraries
+    - retirarie
+    - retiraríem
+    - retiraríetz
+    - retirarien
+    passat compausat:
+    - auria retirat
+    - auries retirat
+    - aurie retirat
+    - auríem retirat
+    - auríetz retirat
+    - aurien retirat
+  imperatiu:
+    present:
+    - retira
+    - retires
+    - retire
+    - retirem
+    - retiretz
+    - retiren
+    passat compausat:
+    - aja retirat
+    - ages retirat
+    - age retirat
+    - ajam retirat
+    - ajatz retirat
+    - agen retirat
+    imperfècte:
+    - retirèssa
+    - retirèsses
+    - retirèsse
+    - retirèssem
+    - retirèssetz
+    - retirèssen
+    plus-que-perfècte:
+    - auessa retirat
+    - auesses retirat
+    - auesse retirat
+    - auéssem retirat
+    - auéssetz retirat
+    - auessen retirat
+notes: ''

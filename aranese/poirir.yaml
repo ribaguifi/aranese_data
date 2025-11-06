@@ -1,0 +1,105 @@
+verb: poirir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - poisqui
+    - poisses
+    - poís
+    - poim
+    - poitz
+    - poissen
+    passat compausat:
+    - è poit
+    - as poit
+    - a poit
+    - auem poit
+    - auetz poit
+    - an poit
+    imperfècte:
+    - poia o poiva
+    - poies o poives
+    - poie o poive
+    - poíem o poívem
+    - poíetz o poívetz
+    - poien o poiven
+    plus-que-perfècte:
+    - auia poit
+    - auies poit
+    - auie poit
+    - auíem poit
+    - auíetz poit
+    - auien poit
+    preterit:
+    - poí
+    - poís o poires
+    - poic
+    - poírem
+    - poíretz
+    - poiren
+    preterit anterior:
+    - auí poit
+    - auís poit
+    - auec poit
+    - auérem poit
+    - auéretz poit
+    - auren poit
+    futur:
+    - poirè
+    - poiràs
+    - poirà
+    - poiram
+    - poiratz
+    - poiràn
+    futur anterior:
+    - aurè poit
+    - auràs poit
+    - aurà poit
+    - aurem poit
+    - auretz poit
+    - auràn poit
+  subjunctiu:
+    present:
+    - poiria
+    - poiries
+    - poirie
+    - poiríem
+    - poiríetz
+    - poirien
+    passat compausat:
+    - auria poit
+    - auries poit
+    - aurie poit
+    - auríem poit
+    - auríetz poit
+    - aurien poit
+  imperatiu:
+    present:
+    - poisca
+    - poisques
+    - poisque
+    - poigam
+    - poigatz
+    - poisquen
+    passat compausat:
+    - aja poit
+    - ages poit
+    - age poit
+    - ajam poit
+    - ajatz poit
+    - agen poit
+    imperfècte:
+    - poissa
+    - poisses
+    - poisse
+    - poíssem
+    - poíssetz
+    - poissen
+    plus-que-perfècte:
+    - auessa poit
+    - auesses poit
+    - auesse poit
+    - auéssem poit
+    - auéssetz poit
+    - auessen poit
+notes: ''

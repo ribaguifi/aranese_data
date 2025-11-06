@@ -1,0 +1,105 @@
+verb: amossar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - amòssi
+    - amòsses
+    - amòsse
+    - amossam
+    - amossatz
+    - amòssen
+    passat compausat:
+    - è amossat
+    - as amossat
+    - a amossat
+    - auem amossat
+    - auetz amossat
+    - an amossat
+    imperfècte:
+    - amossaua o amossava
+    - amossaues o amossaves
+    - amossaue o amossave
+    - amossàuem o amossàvem
+    - amossàuetz o amossàvetz
+    - amossauen o amossaven
+    plus-que-perfècte:
+    - auia amossat
+    - auies amossat
+    - auie amossat
+    - auíem amossat
+    - auíetz amossat
+    - auien amossat
+    preterit:
+    - amossè
+    - amossès o amossères
+    - amossèc
+    - amossèrem
+    - amossèretz
+    - amossèren
+    preterit anterior:
+    - auí amossat
+    - auís amossat
+    - auec amossat
+    - auérem amossat
+    - auéretz amossat
+    - auren amossat
+    futur:
+    - amossarè
+    - amossaràs
+    - amossarà
+    - amossaram
+    - amossaratz
+    - amossaràn
+    futur anterior:
+    - aurè amossat
+    - auràs amossat
+    - aurà amossat
+    - aurem amossat
+    - auretz amossat
+    - auràn amossat
+  subjunctiu:
+    present:
+    - amossaria
+    - amossaries
+    - amossarie
+    - amossaríem
+    - amossaríetz
+    - amossarien
+    passat compausat:
+    - auria amossat
+    - auries amossat
+    - aurie amossat
+    - auríem amossat
+    - auríetz amossat
+    - aurien amossat
+  imperatiu:
+    present:
+    - amòssa
+    - amòsses
+    - amòsse
+    - amossem
+    - amossetz
+    - amòssen
+    passat compausat:
+    - aja amossat
+    - ages amossat
+    - age amossat
+    - ajam amossat
+    - ajatz amossat
+    - agen amossat
+    imperfècte:
+    - amossèssa
+    - amossèsses
+    - amossèsse
+    - amossèssem
+    - amossèssetz
+    - amossèssen
+    plus-que-perfècte:
+    - auessa amossat
+    - auesses amossat
+    - auesse amossat
+    - auéssem amossat
+    - auéssetz amossat
+    - auessen amossat
+notes: ''

@@ -1,0 +1,105 @@
+verb: aclapar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aclapi
+    - aclapes
+    - aclape
+    - aclapam
+    - aclapatz
+    - aclapen
+    passat compausat:
+    - è aclapat
+    - as aclapat
+    - a aclapat
+    - auem aclapat
+    - auetz aclapat
+    - an aclapat
+    imperfècte:
+    - aclapaua o aclapava
+    - aclapaues o aclapaves
+    - aclapaue o aclapave
+    - aclapàuem o aclapàvem
+    - aclapàuetz o aclapàvetz
+    - aclapauen o aclapaven
+    plus-que-perfècte:
+    - auia aclapat
+    - auies aclapat
+    - auie aclapat
+    - auíem aclapat
+    - auíetz aclapat
+    - auien aclapat
+    preterit:
+    - aclapè
+    - aclapès o aclapères
+    - aclapèc
+    - aclapèrem
+    - aclapèretz
+    - aclapèren
+    preterit anterior:
+    - auí aclapat
+    - auís aclapat
+    - auec aclapat
+    - auérem aclapat
+    - auéretz aclapat
+    - auren aclapat
+    futur:
+    - aclaparè
+    - aclaparàs
+    - aclaparà
+    - aclaparam
+    - aclaparatz
+    - aclaparàn
+    futur anterior:
+    - aurè aclapat
+    - auràs aclapat
+    - aurà aclapat
+    - aurem aclapat
+    - auretz aclapat
+    - auràn aclapat
+  subjunctiu:
+    present:
+    - aclaparia
+    - aclaparies
+    - aclaparie
+    - aclaparíem
+    - aclaparíetz
+    - aclaparien
+    passat compausat:
+    - auria aclapat
+    - auries aclapat
+    - aurie aclapat
+    - auríem aclapat
+    - auríetz aclapat
+    - aurien aclapat
+  imperatiu:
+    present:
+    - aclapa
+    - aclapes
+    - aclape
+    - aclapem
+    - aclapetz
+    - aclapen
+    passat compausat:
+    - aja aclapat
+    - ages aclapat
+    - age aclapat
+    - ajam aclapat
+    - ajatz aclapat
+    - agen aclapat
+    imperfècte:
+    - aclapèssa
+    - aclapèsses
+    - aclapèsse
+    - aclapèssem
+    - aclapèssetz
+    - aclapèssen
+    plus-que-perfècte:
+    - auessa aclapat
+    - auesses aclapat
+    - auesse aclapat
+    - auéssem aclapat
+    - auéssetz aclapat
+    - auessen aclapat
+notes: ''

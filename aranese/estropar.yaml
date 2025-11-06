@@ -1,0 +1,105 @@
+verb: estropar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - estròpi
+    - estròpes
+    - estròpe
+    - estropam
+    - estropatz
+    - estròpen
+    passat compausat:
+    - è estropat
+    - as estropat
+    - a estropat
+    - auem estropat
+    - auetz estropat
+    - an estropat
+    imperfècte:
+    - estropaua o estropava
+    - estropaues o estropaves
+    - estropaue o estropave
+    - estropàuem o estropàvem
+    - estropàuetz o estropàvetz
+    - estropauen o estropaven
+    plus-que-perfècte:
+    - auia estropat
+    - auies estropat
+    - auie estropat
+    - auíem estropat
+    - auíetz estropat
+    - auien estropat
+    preterit:
+    - estropè
+    - estropès o estropères
+    - estropèc
+    - estropèrem
+    - estropèretz
+    - estropèren
+    preterit anterior:
+    - auí estropat
+    - auís estropat
+    - auec estropat
+    - auérem estropat
+    - auéretz estropat
+    - auren estropat
+    futur:
+    - estroparè
+    - estroparàs
+    - estroparà
+    - estroparam
+    - estroparatz
+    - estroparàn
+    futur anterior:
+    - aurè estropat
+    - auràs estropat
+    - aurà estropat
+    - aurem estropat
+    - auretz estropat
+    - auràn estropat
+  subjunctiu:
+    present:
+    - estroparia
+    - estroparies
+    - estroparie
+    - estroparíem
+    - estroparíetz
+    - estroparien
+    passat compausat:
+    - auria estropat
+    - auries estropat
+    - aurie estropat
+    - auríem estropat
+    - auríetz estropat
+    - aurien estropat
+  imperatiu:
+    present:
+    - estròpa
+    - estròpes
+    - estròpe
+    - estropem
+    - estropetz
+    - estròpen
+    passat compausat:
+    - aja estropat
+    - ages estropat
+    - age estropat
+    - ajam estropat
+    - ajatz estropat
+    - agen estropat
+    imperfècte:
+    - estropèssa
+    - estropèsses
+    - estropèsse
+    - estropèssem
+    - estropèssetz
+    - estropèssen
+    plus-que-perfècte:
+    - auessa estropat
+    - auesses estropat
+    - auesse estropat
+    - auéssem estropat
+    - auéssetz estropat
+    - auessen estropat
+notes: ''

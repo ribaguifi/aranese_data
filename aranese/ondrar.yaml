@@ -1,0 +1,105 @@
+verb: ondrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ondri
+    - ondres
+    - ondre
+    - ondram
+    - ondratz
+    - ondren
+    passat compausat:
+    - è ondrat
+    - as ondrat
+    - a ondrat
+    - auem ondrat
+    - auetz ondrat
+    - an ondrat
+    imperfècte:
+    - ondraua o ondrava
+    - ondraues o ondraves
+    - ondraue o ondrave
+    - ondràuem o ondràvem
+    - ondràuetz o ondràvetz
+    - ondrauen o ondraven
+    plus-que-perfècte:
+    - auia ondrat
+    - auies ondrat
+    - auie ondrat
+    - auíem ondrat
+    - auíetz ondrat
+    - auien ondrat
+    preterit:
+    - ondrè
+    - ondrès o ondrères
+    - ondrèc
+    - ondrèrem
+    - ondrèretz
+    - ondrèren
+    preterit anterior:
+    - auí ondrat
+    - auís ondrat
+    - auec ondrat
+    - auérem ondrat
+    - auéretz ondrat
+    - auren ondrat
+    futur:
+    - ondrarè
+    - ondraràs
+    - ondrarà
+    - ondraram
+    - ondraratz
+    - ondraràn
+    futur anterior:
+    - aurè ondrat
+    - auràs ondrat
+    - aurà ondrat
+    - aurem ondrat
+    - auretz ondrat
+    - auràn ondrat
+  subjunctiu:
+    present:
+    - ondraria
+    - ondraries
+    - ondrarie
+    - ondraríem
+    - ondraríetz
+    - ondrarien
+    passat compausat:
+    - auria ondrat
+    - auries ondrat
+    - aurie ondrat
+    - auríem ondrat
+    - auríetz ondrat
+    - aurien ondrat
+  imperatiu:
+    present:
+    - ondra
+    - ondres
+    - ondre
+    - ondrem
+    - ondretz
+    - ondren
+    passat compausat:
+    - aja ondrat
+    - ages ondrat
+    - age ondrat
+    - ajam ondrat
+    - ajatz ondrat
+    - agen ondrat
+    imperfècte:
+    - ondrèssa
+    - ondrèsses
+    - ondrèsse
+    - ondrèssem
+    - ondrèssetz
+    - ondrèssen
+    plus-que-perfècte:
+    - auessa ondrat
+    - auesses ondrat
+    - auesse ondrat
+    - auéssem ondrat
+    - auéssetz ondrat
+    - auessen ondrat
+notes: ''

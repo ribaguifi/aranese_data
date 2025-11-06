@@ -1,0 +1,105 @@
+verb: renegar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - renègui
+    - renègues
+    - renègue
+    - renegam
+    - renegatz
+    - renèguen
+    passat compausat:
+    - è renegat
+    - as renegat
+    - a renegat
+    - auem renegat
+    - auetz renegat
+    - an renegat
+    imperfècte:
+    - renegaua o renegava
+    - renegaues o renegaves
+    - renegaue o renegave
+    - renegàuem o renegàvem
+    - renegàuetz o renegàvetz
+    - renegauen o renegaven
+    plus-que-perfècte:
+    - auia renegat
+    - auies renegat
+    - auie renegat
+    - auíem renegat
+    - auíetz renegat
+    - auien renegat
+    preterit:
+    - reneguè
+    - reneguès o reneguères
+    - reneguèc
+    - reneguèm
+    - reneguètz
+    - reneguèren
+    preterit anterior:
+    - auí renegat
+    - auís renegat
+    - auec renegat
+    - auérem renegat
+    - auéretz renegat
+    - auren renegat
+    futur:
+    - renegarè
+    - renegaràs
+    - renegarà
+    - renegaram
+    - renegaratz
+    - renegaràn
+    futur anterior:
+    - aurè renegat
+    - auràs renegat
+    - aurà renegat
+    - aurem renegat
+    - auretz renegat
+    - auràn renegat
+  imperatiu:
+    present:
+    - renèga
+    - renègues
+    - renègue
+    - reneguem
+    - reneguetz
+    - renèguen
+    passat compausat:
+    - aja renegat
+    - ages renegat
+    - age renegat
+    - ajam renegat
+    - ajatz renegat
+    - agen renegat
+    imperfècte:
+    - reneguèssa
+    - reneguèsses
+    - reneguèsse
+    - reneguèssem
+    - reneguèssetz
+    - reneguèssen
+    plus-que-perfècte:
+    - auessa renegat
+    - auesses renegat
+    - auesse renegat
+    - auéssem renegat
+    - auéssetz renegat
+    - auessen renegat
+  subjunctiu:
+    present:
+    - renegaria
+    - renegaries
+    - renegarie
+    - renegaríem
+    - renegaríetz
+    - renegarien
+    passat compausat:
+    - auria renegat
+    - auries renegat
+    - aurie renegat
+    - auríem renegat
+    - auríetz renegat
+    - aurien renegat
+notes: ''

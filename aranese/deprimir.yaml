@@ -1,0 +1,105 @@
+verb: deprimir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - deprimisqui
+    - deprimisses
+    - deprimís
+    - deprimim
+    - deprimitz
+    - deprimissen
+    passat compausat:
+    - è deprimit
+    - as deprimit
+    - a deprimit
+    - auem deprimit
+    - auetz deprimit
+    - an deprimit
+    imperfècte:
+    - deprimia o deprimiva
+    - deprimies o deprimives
+    - deprimie o deprimive
+    - deprimíem o deprimívem
+    - deprimíetz o deprimívetz
+    - deprimien o deprimiven
+    plus-que-perfècte:
+    - auia deprimit
+    - auies deprimit
+    - auie deprimit
+    - auíem deprimit
+    - auíetz deprimit
+    - auien deprimit
+    preterit:
+    - deprimí
+    - deprimís o deprimires
+    - deprimic
+    - deprimírem
+    - deprimíretz
+    - deprimiren
+    preterit anterior:
+    - auí deprimit
+    - auís deprimit
+    - auec deprimit
+    - auérem deprimit
+    - auéretz deprimit
+    - auren deprimit
+    futur:
+    - deprimirè
+    - deprimiràs
+    - deprimirà
+    - deprimiram
+    - deprimiratz
+    - deprimiràn
+    futur anterior:
+    - aurè deprimit
+    - auràs deprimit
+    - aurà deprimit
+    - aurem deprimit
+    - auretz deprimit
+    - auràn deprimit
+  subjunctiu:
+    present:
+    - deprimiria
+    - deprimiries
+    - deprimirie
+    - deprimiríem
+    - deprimiríetz
+    - deprimirien
+    passat compausat:
+    - auria deprimit
+    - auries deprimit
+    - aurie deprimit
+    - auríem deprimit
+    - auríetz deprimit
+    - aurien deprimit
+  imperatiu:
+    present:
+    - deprimisca
+    - deprimisques
+    - deprimisque
+    - deprimigam
+    - deprimigatz
+    - deprimisquen
+    passat compausat:
+    - aja deprimit
+    - ages deprimit
+    - age deprimit
+    - ajam deprimit
+    - ajatz deprimit
+    - agen deprimit
+    imperfècte:
+    - deprimissa
+    - deprimisses
+    - deprimisse
+    - deprimíssem
+    - deprimíssetz
+    - deprimissen
+    plus-que-perfècte:
+    - auessa deprimit
+    - auesses deprimit
+    - auesse deprimit
+    - auéssem deprimit
+    - auéssetz deprimit
+    - auessen deprimit
+notes: ''

@@ -1,0 +1,105 @@
+verb: amigar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - amigui
+    - amigues
+    - amigue
+    - amigam
+    - amigatz
+    - amiguen
+    passat compausat:
+    - è amigat
+    - as amigat
+    - a amigat
+    - auem amigat
+    - auetz amigat
+    - an amigat
+    imperfècte:
+    - amigaua o amigava
+    - amigaues o amigaves
+    - amigaue o amigave
+    - amigàuem o amigàvem
+    - amigàuetz o amigàvetz
+    - amigauen o amigaven
+    plus-que-perfècte:
+    - auia amigat
+    - auies amigat
+    - auie amigat
+    - auíem amigat
+    - auíetz amigat
+    - auien amigat
+    preterit:
+    - amiguè
+    - amiguès o amiguères
+    - amiguèc
+    - amiguèm
+    - amiguètz
+    - amiguèren
+    preterit anterior:
+    - auí amigat
+    - auís amigat
+    - auec amigat
+    - auérem amigat
+    - auéretz amigat
+    - auren amigat
+    futur:
+    - amigarè
+    - amigaràs
+    - amigarà
+    - amigaram
+    - amigaratz
+    - amigaràn
+    futur anterior:
+    - aurè amigat
+    - auràs amigat
+    - aurà amigat
+    - aurem amigat
+    - auretz amigat
+    - auràn amigat
+  subjunctiu:
+    present:
+    - amigaria
+    - amigaries
+    - amigarie
+    - amigaríem
+    - amigaríetz
+    - amigarien
+    passat compausat:
+    - auria amigat
+    - auries amigat
+    - aurie amigat
+    - auríem amigat
+    - auríetz amigat
+    - aurien amigat
+  imperatiu:
+    present:
+    - amiga
+    - amigues
+    - amigue
+    - amiguem
+    - amiguetz
+    - amiguen
+    passat compausat:
+    - aja amigat
+    - ages amigat
+    - age amigat
+    - ajam amigat
+    - ajatz amigat
+    - agen amigat
+    imperfècte:
+    - amiguèssa
+    - amiguèsses
+    - amiguèsse
+    - amiguèssem
+    - amiguèssetz
+    - amiguèssen
+    plus-que-perfècte:
+    - auessa amigat
+    - auesses amigat
+    - auesse amigat
+    - auéssem amigat
+    - auéssetz amigat
+    - auessen amigat
+notes: ''

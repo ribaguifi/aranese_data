@@ -1,0 +1,105 @@
+verb: discutir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - discutisqui
+    - discutisses
+    - discutís
+    - discutim
+    - discutitz
+    - discutissen
+    passat compausat:
+    - è discutit
+    - as discutit
+    - a discutit
+    - auem discutit
+    - auetz discutit
+    - an discutit
+    imperfècte:
+    - discutia o discutiva
+    - discuties o discutives
+    - discutie o discutive
+    - discutíem o discutívem
+    - discutíetz o discutívetz
+    - discutien o discutiven
+    plus-que-perfècte:
+    - auia discutit
+    - auies discutit
+    - auie discutit
+    - auíem discutit
+    - auíetz discutit
+    - auien discutit
+    preterit:
+    - discutí
+    - discutís o discutires
+    - discutic
+    - discutírem
+    - discutíretz
+    - discutiren
+    preterit anterior:
+    - auí discutit
+    - auís discutit
+    - auec discutit
+    - auérem discutit
+    - auéretz discutit
+    - auren discutit
+    futur:
+    - discutirè
+    - discutiràs
+    - discutirà
+    - discutiram
+    - discutiratz
+    - discutiràn
+    futur anterior:
+    - aurè discutit
+    - auràs discutit
+    - aurà discutit
+    - aurem discutit
+    - auretz discutit
+    - auràn discutit
+  subjunctiu:
+    present:
+    - discutiria
+    - discutiries
+    - discutirie
+    - discutiríem
+    - discutiríetz
+    - discutirien
+    passat compausat:
+    - auria discutit
+    - auries discutit
+    - aurie discutit
+    - auríem discutit
+    - auríetz discutit
+    - aurien discutit
+  imperatiu:
+    present:
+    - discutisca
+    - discutisques
+    - discutisque
+    - discutigam
+    - discutigatz
+    - discutisquen
+    passat compausat:
+    - aja discutit
+    - ages discutit
+    - age discutit
+    - ajam discutit
+    - ajatz discutit
+    - agen discutit
+    imperfècte:
+    - discutissa
+    - discutisses
+    - discutisse
+    - discutíssem
+    - discutíssetz
+    - discutissen
+    plus-que-perfècte:
+    - auessa discutit
+    - auesses discutit
+    - auesse discutit
+    - auéssem discutit
+    - auéssetz discutit
+    - auessen discutit
+notes: ''

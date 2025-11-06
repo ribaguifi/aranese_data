@@ -1,0 +1,105 @@
+verb: empentassar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - empentassi
+    - empentasses
+    - empentasse
+    - empentassam
+    - empentassatz
+    - empentassen
+    passat compausat:
+    - è empentassat
+    - as empentassat
+    - a empentassat
+    - auem empentassat
+    - auetz empentassat
+    - an empentassat
+    imperfècte:
+    - empentassaua o empentassava
+    - empentassaues o empentassaves
+    - empentassaue o empentassave
+    - empentassàuem o empentassàvem
+    - empentassàuetz o empentassàvetz
+    - empentassauen o empentassaven
+    plus-que-perfècte:
+    - auia empentassat
+    - auies empentassat
+    - auie empentassat
+    - auíem empentassat
+    - auíetz empentassat
+    - auien empentassat
+    preterit:
+    - empentassè
+    - empentassès o empentassères
+    - empentassèc
+    - empentassèrem
+    - empentassèretz
+    - empentassèren
+    preterit anterior:
+    - auí empentassat
+    - auís empentassat
+    - auec empentassat
+    - auérem empentassat
+    - auéretz empentassat
+    - auren empentassat
+    futur:
+    - empentassarè
+    - empentassaràs
+    - empentassarà
+    - empentassaram
+    - empentassaratz
+    - empentassaràn
+    futur anterior:
+    - aurè empentassat
+    - auràs empentassat
+    - aurà empentassat
+    - aurem empentassat
+    - auretz empentassat
+    - auràn empentassat
+  subjunctiu:
+    present:
+    - empentassaria
+    - empentassaries
+    - empentassarie
+    - empentassaríem
+    - empentassaríetz
+    - empentassarien
+    passat compausat:
+    - auria empentassat
+    - auries empentassat
+    - aurie empentassat
+    - auríem empentassat
+    - auríetz empentassat
+    - aurien empentassat
+  imperatiu:
+    present:
+    - empentassa
+    - empentasses
+    - empentasse
+    - empentassem
+    - empentassetz
+    - empentassen
+    passat compausat:
+    - aja empentassat
+    - ages empentassat
+    - age empentassat
+    - ajam empentassat
+    - ajatz empentassat
+    - agen empentassat
+    imperfècte:
+    - empentassèssa
+    - empentassèsses
+    - empentassèsse
+    - empentassèssem
+    - empentassèssetz
+    - empentassèssen
+    plus-que-perfècte:
+    - auessa empentassat
+    - auesses empentassat
+    - auesse empentassat
+    - auéssem empentassat
+    - auéssetz empentassat
+    - auessen empentassat
+notes: ''

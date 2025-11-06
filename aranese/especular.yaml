@@ -1,0 +1,105 @@
+verb: especular
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - especuli
+    - especules
+    - especule
+    - especulam
+    - especulatz
+    - especulen
+    passat compausat:
+    - è especulat
+    - as especulat
+    - a especulat
+    - auem especulat
+    - auetz especulat
+    - an especulat
+    imperfècte:
+    - especulaua o especulava
+    - especulaues o especulaves
+    - especulaue o especulave
+    - especulàuem o especulàvem
+    - especulàuetz o especulàvetz
+    - especulauen o especulaven
+    plus-que-perfècte:
+    - auia especulat
+    - auies especulat
+    - auie especulat
+    - auíem especulat
+    - auíetz especulat
+    - auien especulat
+    preterit:
+    - especulè
+    - especulès o especulères
+    - especulèc
+    - especulèrem
+    - especulèretz
+    - especulèren
+    preterit anterior:
+    - auí especulat
+    - auís especulat
+    - auec especulat
+    - auérem especulat
+    - auéretz especulat
+    - auren especulat
+    futur:
+    - especularè
+    - especularàs
+    - especularà
+    - especularam
+    - especularatz
+    - especularàn
+    futur anterior:
+    - aurè especulat
+    - auràs especulat
+    - aurà especulat
+    - aurem especulat
+    - auretz especulat
+    - auràn especulat
+  subjunctiu:
+    present:
+    - especularia
+    - especularies
+    - especularie
+    - especularíem
+    - especularíetz
+    - especularien
+    passat compausat:
+    - auria especulat
+    - auries especulat
+    - aurie especulat
+    - auríem especulat
+    - auríetz especulat
+    - aurien especulat
+  imperatiu:
+    present:
+    - especula
+    - especules
+    - especule
+    - especulem
+    - especuletz
+    - especulen
+    passat compausat:
+    - aja especulat
+    - ages especulat
+    - age especulat
+    - ajam especulat
+    - ajatz especulat
+    - agen especulat
+    imperfècte:
+    - especulèssa
+    - especulèsses
+    - especulèsse
+    - especulèssem
+    - especulèssetz
+    - especulèssen
+    plus-que-perfècte:
+    - auessa especulat
+    - auesses especulat
+    - auesse especulat
+    - auéssem especulat
+    - auéssetz especulat
+    - auessen especulat
+notes: ''

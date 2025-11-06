@@ -1,0 +1,105 @@
+verb: arrir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - arrisqui
+    - arrisses
+    - arrís
+    - arrim
+    - arritz
+    - arrissen
+    passat compausat:
+    - è arrit
+    - as arrit
+    - a arrit
+    - auem arrit
+    - auetz arrit
+    - an arrit
+    imperfècte:
+    - arria o arriva
+    - arries o arrives
+    - arrie o arrive
+    - arríem o arrívem
+    - arríetz o arrívetz
+    - arrien o arriven
+    plus-que-perfècte:
+    - auia arrit
+    - auies arrit
+    - auie arrit
+    - auíem arrit
+    - auíetz arrit
+    - auien arrit
+    preterit:
+    - arrí
+    - arrís o arrires
+    - arric
+    - arrírem
+    - arríretz
+    - arriren
+    preterit anterior:
+    - auí arrit
+    - auís arrit
+    - auec arrit
+    - auérem arrit
+    - auéretz arrit
+    - auren arrit
+    futur:
+    - arrirè
+    - arriràs
+    - arrirà
+    - arriram
+    - arriratz
+    - arriràn
+    futur anterior:
+    - aurè arrit
+    - auràs arrit
+    - aurà arrit
+    - aurem arrit
+    - auretz arrit
+    - auràn arrit
+  subjunctiu:
+    present:
+    - arriria
+    - arriries
+    - arririe
+    - arriríem
+    - arriríetz
+    - arririen
+    passat compausat:
+    - auria arrit
+    - auries arrit
+    - aurie arrit
+    - auríem arrit
+    - auríetz arrit
+    - aurien arrit
+  imperatiu:
+    present:
+    - arrisca
+    - arrisques
+    - arrisque
+    - arrigam
+    - arrigatz
+    - arrisquen
+    passat compausat:
+    - aja arrit
+    - ages arrit
+    - age arrit
+    - ajam arrit
+    - ajatz arrit
+    - agen arrit
+    imperfècte:
+    - arrissa
+    - arrisses
+    - arrisse
+    - arríssem
+    - arríssetz
+    - arrissen
+    plus-que-perfècte:
+    - auessa arrit
+    - auesses arrit
+    - auesse arrit
+    - auéssem arrit
+    - auéssetz arrit
+    - auessen arrit
+notes: ''

@@ -1,0 +1,105 @@
+verb: separar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - separi
+    - separes
+    - separe
+    - separam
+    - separatz
+    - separen
+    passat compausat:
+    - è separat
+    - as separat
+    - a separat
+    - auem separat
+    - auetz separat
+    - an separat
+    imperfècte:
+    - separaua o separava
+    - separaues o separaves
+    - separaue o separave
+    - separàuem o separàvem
+    - separàuetz o separàvetz
+    - separauen o separaven
+    plus-que-perfècte:
+    - auia separat
+    - auies separat
+    - auie separat
+    - auíem separat
+    - auíetz separat
+    - auien separat
+    preterit:
+    - separè
+    - separès o separères
+    - separèc
+    - separèrem
+    - separèretz
+    - separèren
+    preterit anterior:
+    - auí separat
+    - auís separat
+    - auec separat
+    - auérem separat
+    - auéretz separat
+    - auren separat
+    futur:
+    - separarè
+    - separaràs
+    - separarà
+    - separaram
+    - separaratz
+    - separaràn
+    futur anterior:
+    - aurè separat
+    - auràs separat
+    - aurà separat
+    - aurem separat
+    - auretz separat
+    - auràn separat
+  subjunctiu:
+    present:
+    - separaria
+    - separaries
+    - separarie
+    - separaríem
+    - separaríetz
+    - separarien
+    passat compausat:
+    - auria separat
+    - auries separat
+    - aurie separat
+    - auríem separat
+    - auríetz separat
+    - aurien separat
+  imperatiu:
+    present:
+    - separa
+    - separes
+    - separe
+    - separem
+    - separetz
+    - separen
+    passat compausat:
+    - aja separat
+    - ages separat
+    - age separat
+    - ajam separat
+    - ajatz separat
+    - agen separat
+    imperfècte:
+    - separèssa
+    - separèsses
+    - separèsse
+    - separèssem
+    - separèssetz
+    - separèssen
+    plus-que-perfècte:
+    - auessa separat
+    - auesses separat
+    - auesse separat
+    - auéssem separat
+    - auéssetz separat
+    - auessen separat
+notes: ''

@@ -1,0 +1,105 @@
+verb: vituperar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - vitupèri
+    - vitupères
+    - vitupère
+    - vituperam
+    - vituperatz
+    - vitupèren
+    passat compausat:
+    - è vituperat
+    - as vituperat
+    - a vituperat
+    - auem vituperat
+    - auetz vituperat
+    - an vituperat
+    imperfècte:
+    - vituperaua o vituperava
+    - vituperaues o vituperaves
+    - vituperaue o vituperave
+    - vituperàuem o vituperàvem
+    - vituperàuetz o vituperàvetz
+    - vituperauen o vituperaven
+    plus-que-perfècte:
+    - auia vituperat
+    - auies vituperat
+    - auie vituperat
+    - auíem vituperat
+    - auíetz vituperat
+    - auien vituperat
+    preterit:
+    - vituperè
+    - vituperès o vituperères
+    - vituperèc
+    - vituperèrem
+    - vituperèretz
+    - vituperèren
+    preterit anterior:
+    - auí vituperat
+    - auís vituperat
+    - auec vituperat
+    - auérem vituperat
+    - auéretz vituperat
+    - auren vituperat
+    futur:
+    - vituperarè
+    - vituperaràs
+    - vituperarà
+    - vituperaram
+    - vituperaratz
+    - vituperaràn
+    futur anterior:
+    - aurè vituperat
+    - auràs vituperat
+    - aurà vituperat
+    - aurem vituperat
+    - auretz vituperat
+    - auràn vituperat
+  subjunctiu:
+    present:
+    - vituperaria
+    - vituperaries
+    - vituperarie
+    - vituperaríem
+    - vituperaríetz
+    - vituperarien
+    passat compausat:
+    - auria vituperat
+    - auries vituperat
+    - aurie vituperat
+    - auríem vituperat
+    - auríetz vituperat
+    - aurien vituperat
+  imperatiu:
+    present:
+    - vitupèra
+    - vitupères
+    - vitupère
+    - vituperem
+    - vituperetz
+    - vitupèren
+    passat compausat:
+    - aja vituperat
+    - ages vituperat
+    - age vituperat
+    - ajam vituperat
+    - ajatz vituperat
+    - agen vituperat
+    imperfècte:
+    - vituperèssa
+    - vituperèsses
+    - vituperèsse
+    - vituperèssem
+    - vituperèssetz
+    - vituperèssen
+    plus-que-perfècte:
+    - auessa vituperat
+    - auesses vituperat
+    - auesse vituperat
+    - auéssem vituperat
+    - auéssetz vituperat
+    - auessen vituperat
+notes: ''

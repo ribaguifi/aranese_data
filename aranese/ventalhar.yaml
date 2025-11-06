@@ -1,0 +1,105 @@
+verb: ventalhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ventalhi
+    - ventalhes
+    - ventalhe
+    - ventalham
+    - ventalhatz
+    - ventalhen
+    passat compausat:
+    - è ventalhat
+    - as ventalhat
+    - a ventalhat
+    - auem ventalhat
+    - auetz ventalhat
+    - an ventalhat
+    imperfècte:
+    - ventalhaua o ventalhava
+    - ventalhaues o ventalhaves
+    - ventalhaue o ventalhave
+    - ventalhàuem o ventalhàvem
+    - ventalhàuetz o ventalhàvetz
+    - ventalhauen o ventalhaven
+    plus-que-perfècte:
+    - auia ventalhat
+    - auies ventalhat
+    - auie ventalhat
+    - auíem ventalhat
+    - auíetz ventalhat
+    - auien ventalhat
+    preterit:
+    - ventalhè
+    - ventalhès o ventalhères
+    - ventalhèc
+    - ventalhèrem
+    - ventalhèretz
+    - ventalhèren
+    preterit anterior:
+    - auí ventalhat
+    - auís ventalhat
+    - auec ventalhat
+    - auérem ventalhat
+    - auéretz ventalhat
+    - auren ventalhat
+    futur:
+    - ventalharè
+    - ventalharàs
+    - ventalharà
+    - ventalharam
+    - ventalharatz
+    - ventalharàn
+    futur anterior:
+    - aurè ventalhat
+    - auràs ventalhat
+    - aurà ventalhat
+    - aurem ventalhat
+    - auretz ventalhat
+    - auràn ventalhat
+  subjunctiu:
+    present:
+    - ventalharia
+    - ventalharies
+    - ventalharie
+    - ventalharíem
+    - ventalharíetz
+    - ventalharien
+    passat compausat:
+    - auria ventalhat
+    - auries ventalhat
+    - aurie ventalhat
+    - auríem ventalhat
+    - auríetz ventalhat
+    - aurien ventalhat
+  imperatiu:
+    present:
+    - ventalha
+    - ventalhes
+    - ventalhe
+    - ventalhem
+    - ventalhetz
+    - ventalhen
+    passat compausat:
+    - aja ventalhat
+    - ages ventalhat
+    - age ventalhat
+    - ajam ventalhat
+    - ajatz ventalhat
+    - agen ventalhat
+    imperfècte:
+    - ventalhèssa
+    - ventalhèsses
+    - ventalhèsse
+    - ventalhèssem
+    - ventalhèssetz
+    - ventalhèssen
+    plus-que-perfècte:
+    - auessa ventalhat
+    - auesses ventalhat
+    - auesse ventalhat
+    - auéssem ventalhat
+    - auéssetz ventalhat
+    - auessen ventalhat
+notes: ''

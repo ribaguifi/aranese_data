@@ -1,0 +1,105 @@
+verb: nadar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - nadi
+    - nades
+    - nade
+    - nadam
+    - nadatz
+    - naden
+    passat compausat:
+    - è nadat
+    - as nadat
+    - a nadat
+    - auem nadat
+    - auetz nadat
+    - an nadat
+    imperfècte:
+    - nadaua o nadava
+    - nadaues o nadaves
+    - nadaue o nadave
+    - nadàuem o nadàvem
+    - nadàuetz o nadàvetz
+    - nadauen o nadaven
+    plus-que-perfècte:
+    - auia nadat
+    - auies nadat
+    - auie nadat
+    - auíem nadat
+    - auíetz nadat
+    - auien nadat
+    preterit:
+    - nadè
+    - nadès o nadères
+    - nadèc
+    - nadèrem
+    - nadèretz
+    - nadèren
+    preterit anterior:
+    - auí nadat
+    - auís nadat
+    - auec nadat
+    - auérem nadat
+    - auéretz nadat
+    - auren nadat
+    futur:
+    - nadarè
+    - nadaràs
+    - nadarà
+    - nadaram
+    - nadaratz
+    - nadaràn
+    futur anterior:
+    - aurè nadat
+    - auràs nadat
+    - aurà nadat
+    - aurem nadat
+    - auretz nadat
+    - auràn nadat
+  subjunctiu:
+    present:
+    - nadaria
+    - nadaries
+    - nadarie
+    - nadaríem
+    - nadaríetz
+    - nadarien
+    passat compausat:
+    - auria nadat
+    - auries nadat
+    - aurie nadat
+    - auríem nadat
+    - auríetz nadat
+    - aurien nadat
+  imperatiu:
+    present:
+    - nada
+    - nades
+    - nade
+    - nadem
+    - nadetz
+    - naden
+    passat compausat:
+    - aja nadat
+    - ages nadat
+    - age nadat
+    - ajam nadat
+    - ajatz nadat
+    - agen nadat
+    imperfècte:
+    - nadèssa
+    - nadèsses
+    - nadèsse
+    - nadèssem
+    - nadèssetz
+    - nadèssen
+    plus-que-perfècte:
+    - auessa nadat
+    - auesses nadat
+    - auesse nadat
+    - auéssem nadat
+    - auéssetz nadat
+    - auessen nadat
+notes: ''

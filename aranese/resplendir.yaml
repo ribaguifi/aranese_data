@@ -1,0 +1,105 @@
+verb: resplendir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - resplendisqui
+    - resplendisses
+    - resplendís
+    - resplendim
+    - resplenditz
+    - resplendissen
+    passat compausat:
+    - è resplendit
+    - as resplendit
+    - a resplendit
+    - auem resplendit
+    - auetz resplendit
+    - an resplendit
+    imperfècte:
+    - resplendia o resplendiva
+    - resplendies o resplendives
+    - resplendie o resplendive
+    - resplendíem o resplendívem
+    - resplendíetz o resplendívetz
+    - resplendien o resplendiven
+    plus-que-perfècte:
+    - auia resplendit
+    - auies resplendit
+    - auie resplendit
+    - auíem resplendit
+    - auíetz resplendit
+    - auien resplendit
+    preterit:
+    - resplendí
+    - resplendís o resplendires
+    - resplendic
+    - resplendírem
+    - resplendíretz
+    - resplendiren
+    preterit anterior:
+    - auí resplendit
+    - auís resplendit
+    - auec resplendit
+    - auérem resplendit
+    - auéretz resplendit
+    - auren resplendit
+    futur:
+    - resplendirè
+    - resplendiràs
+    - resplendirà
+    - resplendiram
+    - resplendiratz
+    - resplendiràn
+    futur anterior:
+    - aurè resplendit
+    - auràs resplendit
+    - aurà resplendit
+    - aurem resplendit
+    - auretz resplendit
+    - auràn resplendit
+  imperatiu:
+    present:
+    - resplendisca
+    - resplendisques
+    - resplendisque
+    - resplendigam
+    - resplendigatz
+    - resplendisquen
+    passat compausat:
+    - aja resplendit
+    - ages resplendit
+    - age resplendit
+    - ajam resplendit
+    - ajatz resplendit
+    - agen resplendit
+    imperfècte:
+    - resplendissa
+    - resplendisses
+    - resplendisse
+    - resplendíssem
+    - resplendíssetz
+    - resplendissen
+    plus-que-perfècte:
+    - auessa resplendit
+    - auesses resplendit
+    - auesse resplendit
+    - auéssem resplendit
+    - auéssetz resplendit
+    - auessen resplendit
+  subjunctiu:
+    present:
+    - resplendiria
+    - resplendiries
+    - resplendirie
+    - resplendiríem
+    - resplendiríetz
+    - resplendirien
+    passat compausat:
+    - auria resplendit
+    - auries resplendit
+    - aurie resplendit
+    - auríem resplendit
+    - auríetz resplendit
+    - aurien resplendit
+notes: ''

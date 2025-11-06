@@ -1,0 +1,105 @@
+verb: economizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - economizi
+    - economizes
+    - economize
+    - economizam
+    - economizatz
+    - economizen
+    passat compausat:
+    - è economizat
+    - as economizat
+    - a economizat
+    - auem economizat
+    - auetz economizat
+    - an economizat
+    imperfècte:
+    - economizaua o economizava
+    - economizaues o economizaves
+    - economizaue o economizave
+    - economizàuem o economizàvem
+    - economizàuetz o economizàvetz
+    - economizauen o economizaven
+    plus-que-perfècte:
+    - auia economizat
+    - auies economizat
+    - auie economizat
+    - auíem economizat
+    - auíetz economizat
+    - auien economizat
+    preterit:
+    - economizè
+    - economizès o economizères
+    - economizèc
+    - economizèrem
+    - economizèretz
+    - economizèren
+    preterit anterior:
+    - auí economizat
+    - auís economizat
+    - auec economizat
+    - auérem economizat
+    - auéretz economizat
+    - auren economizat
+    futur:
+    - economizarè
+    - economizaràs
+    - economizarà
+    - economizaram
+    - economizaratz
+    - economizaràn
+    futur anterior:
+    - aurè economizat
+    - auràs economizat
+    - aurà economizat
+    - aurem economizat
+    - auretz economizat
+    - auràn economizat
+  subjunctiu:
+    present:
+    - economizaria
+    - economizaries
+    - economizarie
+    - economizaríem
+    - economizaríetz
+    - economizarien
+    passat compausat:
+    - auria economizat
+    - auries economizat
+    - aurie economizat
+    - auríem economizat
+    - auríetz economizat
+    - aurien economizat
+  imperatiu:
+    present:
+    - economiza
+    - economizes
+    - economize
+    - economizem
+    - economizetz
+    - economizen
+    passat compausat:
+    - aja economizat
+    - ages economizat
+    - age economizat
+    - ajam economizat
+    - ajatz economizat
+    - agen economizat
+    imperfècte:
+    - economizèssa
+    - economizèsses
+    - economizèsse
+    - economizèssem
+    - economizèssetz
+    - economizèssen
+    plus-que-perfècte:
+    - auessa economizat
+    - auesses economizat
+    - auesse economizat
+    - auéssem economizat
+    - auéssetz economizat
+    - auessen economizat
+notes: ''

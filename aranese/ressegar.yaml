@@ -1,0 +1,105 @@
+verb: ressegar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ressègui
+    - ressègues
+    - ressègue
+    - ressegam
+    - ressegatz
+    - ressèguen
+    passat compausat:
+    - è ressegat
+    - as ressegat
+    - a ressegat
+    - auem ressegat
+    - auetz ressegat
+    - an ressegat
+    imperfècte:
+    - ressegaua o ressegava
+    - ressegaues o ressegaves
+    - ressegaue o ressegave
+    - ressegàuem o ressegàvem
+    - ressegàuetz o ressegàvetz
+    - ressegauen o ressegaven
+    plus-que-perfècte:
+    - auia ressegat
+    - auies ressegat
+    - auie ressegat
+    - auíem ressegat
+    - auíetz ressegat
+    - auien ressegat
+    preterit:
+    - resseguè
+    - resseguès o resseguères
+    - resseguèc
+    - resseguèm
+    - resseguètz
+    - resseguèren
+    preterit anterior:
+    - auí ressegat
+    - auís ressegat
+    - auec ressegat
+    - auérem ressegat
+    - auéretz ressegat
+    - auren ressegat
+    futur:
+    - ressegarè
+    - ressegaràs
+    - ressegarà
+    - ressegaram
+    - ressegaratz
+    - ressegaràn
+    futur anterior:
+    - aurè ressegat
+    - auràs ressegat
+    - aurà ressegat
+    - aurem ressegat
+    - auretz ressegat
+    - auràn ressegat
+  subjunctiu:
+    present:
+    - ressegaria
+    - ressegaries
+    - ressegarie
+    - ressegaríem
+    - ressegaríetz
+    - ressegarien
+    passat compausat:
+    - auria ressegat
+    - auries ressegat
+    - aurie ressegat
+    - auríem ressegat
+    - auríetz ressegat
+    - aurien ressegat
+  imperatiu:
+    present:
+    - ressèga
+    - ressègues
+    - ressègue
+    - resseguem
+    - resseguetz
+    - ressèguen
+    passat compausat:
+    - aja ressegat
+    - ages ressegat
+    - age ressegat
+    - ajam ressegat
+    - ajatz ressegat
+    - agen ressegat
+    imperfècte:
+    - resseguèssa
+    - resseguèsses
+    - resseguèsse
+    - resseguèssem
+    - resseguèssetz
+    - resseguèssen
+    plus-que-perfècte:
+    - auessa ressegat
+    - auesses ressegat
+    - auesse ressegat
+    - auéssem ressegat
+    - auéssetz ressegat
+    - auessen ressegat
+notes: ''

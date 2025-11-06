@@ -1,0 +1,105 @@
+verb: neurir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - neurisqui
+    - neurisses
+    - neurís
+    - neurim
+    - neuritz
+    - neurissen
+    passat compausat:
+    - è neurit
+    - as neurit
+    - a neurit
+    - auem neurit
+    - auetz neurit
+    - an neurit
+    imperfècte:
+    - neuria o neuriva
+    - neuries o neurives
+    - neurie o neurive
+    - neuríem o neurívem
+    - neuríetz o neurívetz
+    - neurien o neuriven
+    plus-que-perfècte:
+    - auia neurit
+    - auies neurit
+    - auie neurit
+    - auíem neurit
+    - auíetz neurit
+    - auien neurit
+    preterit:
+    - neurí
+    - neurís o neurires
+    - neuric
+    - neurírem
+    - neuríretz
+    - neuriren
+    preterit anterior:
+    - auí neurit
+    - auís neurit
+    - auec neurit
+    - auérem neurit
+    - auéretz neurit
+    - auren neurit
+    futur:
+    - neurirè
+    - neuriràs
+    - neurirà
+    - neuriram
+    - neuriratz
+    - neuriràn
+    futur anterior:
+    - aurè neurit
+    - auràs neurit
+    - aurà neurit
+    - aurem neurit
+    - auretz neurit
+    - auràn neurit
+  subjunctiu:
+    present:
+    - neuriria
+    - neuriries
+    - neuririe
+    - neuriríem
+    - neuriríetz
+    - neuririen
+    passat compausat:
+    - auria neurit
+    - auries neurit
+    - aurie neurit
+    - auríem neurit
+    - auríetz neurit
+    - aurien neurit
+  imperatiu:
+    present:
+    - neurisca
+    - neurisques
+    - neurisque
+    - neurigam
+    - neurigatz
+    - neurisquen
+    passat compausat:
+    - aja neurit
+    - ages neurit
+    - age neurit
+    - ajam neurit
+    - ajatz neurit
+    - agen neurit
+    imperfècte:
+    - neurissa
+    - neurisses
+    - neurisse
+    - neuríssem
+    - neuríssetz
+    - neurissen
+    plus-que-perfècte:
+    - auessa neurit
+    - auesses neurit
+    - auesse neurit
+    - auéssem neurit
+    - auéssetz neurit
+    - auessen neurit
+notes: ''

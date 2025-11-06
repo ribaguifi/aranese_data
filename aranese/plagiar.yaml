@@ -1,0 +1,105 @@
+verb: plagiar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - plàgii
+    - plàgies
+    - plàgie
+    - plagiam
+    - plagiatz
+    - plàgien
+    passat compausat:
+    - è plagiat
+    - as plagiat
+    - a plagiat
+    - auem plagiat
+    - auetz plagiat
+    - an plagiat
+    imperfècte:
+    - plagiaua o plagiava
+    - plagiaes o plagiaves
+    - plagiae o plagiave
+    - plagiàuem o plagiàvem
+    - plagiàuetz o plagiàvetz
+    - plagiauen o plagiaven
+    plus-que-perfècte:
+    - auia plagiat
+    - auies plagiat
+    - auie plagiat
+    - auíem plagiat
+    - auíetz plagiat
+    - auien plagiat
+    preterit:
+    - plagiè
+    - plagiès o plagières
+    - plagièc
+    - plagièrem
+    - plagièretz
+    - plagièren
+    preterit anterior:
+    - auí plagiat
+    - auís plagiat
+    - auec plagiat
+    - auérem plagiat
+    - auéretz plagiat
+    - auren plagiat
+    futur:
+    - plagiarè
+    - plagiaràs
+    - plagiarà
+    - plagiaram
+    - plagiaratz
+    - plagiaràn
+    futur anterior:
+    - aurè plagiat
+    - auràs plagiat
+    - aurà plagiat
+    - aurem plagiat
+    - auretz plagiat
+    - auràn plagiat
+  subjunctiu:
+    present:
+    - plagiaria
+    - plagiaries
+    - plagiarie
+    - plagiaríem
+    - plagiaríetz
+    - plagiarien
+    passat compausat:
+    - auria plagiat
+    - auries plagiat
+    - aurie plagiat
+    - auríem plagiat
+    - auríetz plagiat
+    - aurien plagiat
+  imperatiu:
+    present:
+    - plàgia
+    - plàgies
+    - plàgie
+    - plagiem
+    - plagietz
+    - plàgien
+    passat compausat:
+    - aja plagiat
+    - ages plagiat
+    - age plagiat
+    - ajam plagiat
+    - ajatz plagiat
+    - agen plagiat
+    imperfècte:
+    - plagièssa
+    - plagièsses
+    - plagièsse
+    - plagièssem
+    - plagièssetz
+    - plagièssen
+    plus-que-perfècte:
+    - auessa plagiat
+    - auesses plagiat
+    - auesse plagiat
+    - auéssem plagiat
+    - auéssetz plagiat
+    - auessen plagiat
+notes: ''

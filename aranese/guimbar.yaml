@@ -1,0 +1,105 @@
+verb: guimbar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - guimbi
+    - guimbes
+    - guimbe
+    - guimbam
+    - guimbatz
+    - guimben
+    passat compausat:
+    - è guimbat
+    - as guimbat
+    - a guimbat
+    - auem guimbat
+    - auetz guimbat
+    - an guimbat
+    imperfècte:
+    - guimbaua o guimbava
+    - guimbaues o guimbaves
+    - guimbaue o guimbave
+    - guimbàuem o guimbàvem
+    - guimbàuetz o guimbàvetz
+    - guimbauen o guimbaven
+    plus-que-perfècte:
+    - auia guimbat
+    - auies guimbat
+    - auie guimbat
+    - auíem guimbat
+    - auíetz guimbat
+    - auien guimbat
+    preterit:
+    - guimbè
+    - guimbès o guimbères
+    - guimbèc
+    - guimbèrem
+    - guimbèretz
+    - guimbèren
+    preterit anterior:
+    - auí guimbat
+    - auís guimbat
+    - auec guimbat
+    - auérem guimbat
+    - auéretz guimbat
+    - auren guimbat
+    futur:
+    - guimbarè
+    - guimbaràs
+    - guimbarà
+    - guimbaram
+    - guimbaratz
+    - guimbaràn
+    futur anterior:
+    - aurè guimbat
+    - auràs guimbat
+    - aurà guimbat
+    - aurem guimbat
+    - auretz guimbat
+    - auràn guimbat
+  subjunctiu:
+    present:
+    - guimbaria
+    - guimbaries
+    - guimbarie
+    - guimbaríem
+    - guimbaríetz
+    - guimbarien
+    passat compausat:
+    - auria guimbat
+    - auries guimbat
+    - aurie guimbat
+    - auríem guimbat
+    - auríetz guimbat
+    - aurien guimbat
+  imperatiu:
+    present:
+    - guimba
+    - guimbes
+    - guimbe
+    - guimbem
+    - guimbetz
+    - guimben
+    passat compausat:
+    - aja guimbat
+    - ages guimbat
+    - age guimbat
+    - ajam guimbat
+    - ajatz guimbat
+    - agen guimbat
+    imperfècte:
+    - guimbèssa
+    - guimbèsses
+    - guimbèsse
+    - guimbèssem
+    - guimbèssetz
+    - guimbèssen
+    plus-que-perfècte:
+    - auessa guimbat
+    - auesses guimbat
+    - auesse guimbat
+    - auéssem guimbat
+    - auéssetz guimbat
+    - auessen guimbat
+notes: ''

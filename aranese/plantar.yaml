@@ -1,0 +1,105 @@
+verb: plantar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - planti
+    - plantes
+    - plante
+    - plantam
+    - plantatz
+    - planten
+    passat compausat:
+    - è plantat
+    - as plantat
+    - a plantat
+    - auem plantat
+    - auetz plantat
+    - an plantat
+    imperfècte:
+    - plantaua o plantava
+    - plantaues o plantaves
+    - plantaue o plantave
+    - plantàuem o plantàvem
+    - plantàuetz o plantàvetz
+    - plantauen o plantaven
+    plus-que-perfècte:
+    - auia plantat
+    - auies plantat
+    - auie plantat
+    - auíem plantat
+    - auíetz plantat
+    - auien plantat
+    preterit:
+    - plantè
+    - plantès o plantères
+    - plantèc
+    - plantèrem
+    - plantèretz
+    - plantèren
+    preterit anterior:
+    - auí plantat
+    - auís plantat
+    - auec plantat
+    - auérem plantat
+    - auéretz plantat
+    - auren plantat
+    futur:
+    - plantarè
+    - plantaràs
+    - plantarà
+    - plantaram
+    - plantaratz
+    - plantaràn
+    futur anterior:
+    - aurè plantat
+    - auràs plantat
+    - aurà plantat
+    - aurem plantat
+    - auretz plantat
+    - auràn plantat
+  subjunctiu:
+    present:
+    - plantaria
+    - plantaries
+    - plantarie
+    - plantaríem
+    - plantaríetz
+    - plantarien
+    passat compausat:
+    - auria plantat
+    - auries plantat
+    - aurie plantat
+    - auríem plantat
+    - auríetz plantat
+    - aurien plantat
+  imperatiu:
+    present:
+    - planta
+    - plantes
+    - plante
+    - plantem
+    - plantetz
+    - planten
+    passat compausat:
+    - aja plantat
+    - ages plantat
+    - age plantat
+    - ajam plantat
+    - ajatz plantat
+    - agen plantat
+    imperfècte:
+    - plantèssa
+    - plantèsses
+    - plantèsse
+    - plantèssem
+    - plantèssetz
+    - plantèssen
+    plus-que-perfècte:
+    - auessa plantat
+    - auesses plantat
+    - auesse plantat
+    - auéssem plantat
+    - auéssetz plantat
+    - auessen plantat
+notes: ''

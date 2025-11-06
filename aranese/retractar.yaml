@@ -1,0 +1,105 @@
+verb: retractar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - retracti
+    - retractes
+    - retracte
+    - retractam
+    - retractatz
+    - retracten
+    passat compausat:
+    - è retractat
+    - as retractat
+    - a retractat
+    - auem retractat
+    - auetz retractat
+    - an retractat
+    imperfècte:
+    - retractaua o retractava
+    - retractaues o retractaves
+    - retractaue o retractave
+    - retractàuem o retractàvem
+    - retractàuetz o retractàvetz
+    - retractauen o retractaven
+    plus-que-perfècte:
+    - auia retractat
+    - auies retractat
+    - auie retractat
+    - auíem retractat
+    - auíetz retractat
+    - auien retractat
+    preterit:
+    - retractè
+    - retractès o retractères
+    - retractèc
+    - retractèrem
+    - retractèretz
+    - retractèren
+    preterit anterior:
+    - auí retractat
+    - auís retractat
+    - auec retractat
+    - auérem retractat
+    - auéretz retractat
+    - auren retractat
+    futur:
+    - retractarè
+    - retractaràs
+    - retractarà
+    - retractaram
+    - retractaratz
+    - retractaràn
+    futur anterior:
+    - aurè retractat
+    - auràs retractat
+    - aurà retractat
+    - aurem retractat
+    - auretz retractat
+    - auràn retractat
+  imperatiu:
+    present:
+    - retracta
+    - retractes
+    - retracte
+    - retractem
+    - retractetz
+    - retracten
+    passat compausat:
+    - aja retractat
+    - ages retractat
+    - age retractat
+    - ajam retractat
+    - ajatz retractat
+    - agen retractat
+    imperfècte:
+    - retractèssa
+    - retractèsses
+    - retractèsse
+    - retractèssem
+    - retractèssetz
+    - retractèssen
+    plus-que-perfècte:
+    - auessa retractat
+    - auesses retractat
+    - auesse retractat
+    - auéssem retractat
+    - auéssetz retractat
+    - auessen retractat
+  subjunctiu:
+    present:
+    - retractaria
+    - retractaries
+    - retractarie
+    - retractaríem
+    - retractaríetz
+    - retractarien
+    passat compausat:
+    - auria retractat
+    - auries retractat
+    - aurie retractat
+    - auríem retractat
+    - auríetz retractat
+    - aurien retractat
+notes: ''

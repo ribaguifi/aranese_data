@@ -1,0 +1,105 @@
+verb: espessir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - espessisqui
+    - espessisses
+    - espessís
+    - espessim
+    - espessitz
+    - espessissen
+    passat compausat:
+    - è espessit
+    - as espessit
+    - a espessit
+    - auem espessit
+    - auetz espessit
+    - an espessit
+    imperfècte:
+    - espessia o espessiva
+    - espessies o espessives
+    - espessie o espessive
+    - espessíem o espessívem
+    - espessíetz o espessívetz
+    - espessien o espessiven
+    plus-que-perfècte:
+    - auia espessit
+    - auies espessit
+    - auie espessit
+    - auíem espessit
+    - auíetz espessit
+    - auien espessit
+    preterit:
+    - espessí
+    - espessís o espessires
+    - espessic
+    - espessírem
+    - espessíretz
+    - espessiren
+    preterit anterior:
+    - auí espessit
+    - auís espessit
+    - auec espessit
+    - auérem espessit
+    - auéretz espessit
+    - auren espessit
+    futur:
+    - espessirè
+    - espessiràs
+    - espessirà
+    - espessiram
+    - espessiratz
+    - espessiràn
+    futur anterior:
+    - aurè espessit
+    - auràs espessit
+    - aurà espessit
+    - aurem espessit
+    - auretz espessit
+    - auràn espessit
+  subjunctiu:
+    present:
+    - espessiria
+    - espessiries
+    - espessirie
+    - espessiríem
+    - espessiríetz
+    - espessirien
+    passat compausat:
+    - auria espessit
+    - auries espessit
+    - aurie espessit
+    - auríem espessit
+    - auríetz espessit
+    - aurien espessit
+  imperatiu:
+    present:
+    - espessisca
+    - espessisques
+    - espessisque
+    - espessigam
+    - espessigatz
+    - espessisquen
+    passat compausat:
+    - aja espessit
+    - ages espessit
+    - age espessit
+    - ajam espessit
+    - ajatz espessit
+    - agen espessit
+    imperfècte:
+    - espessissa
+    - espessisses
+    - espessisse
+    - espessíssem
+    - espessíssetz
+    - espessissen
+    plus-que-perfècte:
+    - auessa espessit
+    - auesses espessit
+    - auesse espessit
+    - auéssem espessit
+    - auéssetz espessit
+    - auessen espessit
+notes: ''

@@ -1,0 +1,105 @@
+verb: pullular
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pulluli
+    - pullules
+    - pullule
+    - pullulam
+    - pullulatz
+    - pullulen
+    passat compausat:
+    - è pullulat
+    - as pullulat
+    - a pullulat
+    - auem pullulat
+    - auetz pullulat
+    - an pullulat
+    imperfècte:
+    - pullulaua o pullulava
+    - pullulaues o pullulaves
+    - pullulaue o pullulave
+    - pullulàuem o pullulàvem
+    - pullulàuetz o pullulàvetz
+    - pullulauen o pullulaven
+    plus-que-perfècte:
+    - auia pullulat
+    - auies pullulat
+    - auie pullulat
+    - auíem pullulat
+    - auíetz pullulat
+    - auien pullulat
+    preterit:
+    - pullulè
+    - pullulès o pullulères
+    - pullulèc
+    - pullulèrem
+    - pullulèretz
+    - pullulèren
+    preterit anterior:
+    - auí pullulat
+    - auís pullulat
+    - auec pullulat
+    - auérem pullulat
+    - auéretz pullulat
+    - auren pullulat
+    futur:
+    - pullularè
+    - pullularàs
+    - pullularà
+    - pullularam
+    - pullularatz
+    - pullularàn
+    futur anterior:
+    - aurè pullulat
+    - auràs pullulat
+    - aurà pullulat
+    - aurem pullulat
+    - auretz pullulat
+    - auràn pullulat
+  subjunctiu:
+    present:
+    - pullularia
+    - pullularies
+    - pullularie
+    - pullularíem
+    - pullularíetz
+    - pullularien
+    passat compausat:
+    - auria pullulat
+    - auries pullulat
+    - aurie pullulat
+    - auríem pullulat
+    - auríetz pullulat
+    - aurien pullulat
+  imperatiu:
+    present:
+    - pullula
+    - pullules
+    - pullule
+    - pullulem
+    - pulluletz
+    - pullulen
+    passat compausat:
+    - aja pullulat
+    - ages pullulat
+    - age pullulat
+    - ajam pullulat
+    - ajatz pullulat
+    - agen pullulat
+    imperfècte:
+    - pullulèssa
+    - pullulèsses
+    - pullulèsse
+    - pullulèssem
+    - pullulèssetz
+    - pullulèssen
+    plus-que-perfècte:
+    - auessa pullulat
+    - auesses pullulat
+    - auesse pullulat
+    - auéssem pullulat
+    - auéssetz pullulat
+    - auessen pullulat
+notes: ''

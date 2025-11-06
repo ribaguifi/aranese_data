@@ -1,0 +1,105 @@
+verb: confiscar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - confisqui
+    - confisques
+    - confisque
+    - confiscam
+    - confiscatz
+    - confisquen
+    passat compausat:
+    - è confiscat
+    - as confiscat
+    - a confiscat
+    - auem confiscat
+    - auetz confiscat
+    - an confiscat
+    imperfècte:
+    - confiscaua o confiscava
+    - confiscaues o confiscaves
+    - confiscaue o confiscave
+    - confiscàuem o confiscàvem
+    - confiscàuetz o confiscàvetz
+    - confiscauen o confiscaven
+    plus-que-perfècte:
+    - auia confiscat
+    - auies confiscat
+    - auie confiscat
+    - auíem confiscat
+    - auíetz confiscat
+    - auien confiscat
+    preterit:
+    - confisquè
+    - confisquès o confisquères
+    - confisquèc
+    - confisquèrem
+    - confisquèretz
+    - confisquèren
+    preterit anterior:
+    - auí confiscat
+    - auís confiscat
+    - auec confiscat
+    - auérem confiscat
+    - auéretz confiscat
+    - auren confiscat
+    futur:
+    - confiscarè
+    - confiscaràs
+    - confiscarà
+    - confiscaram
+    - confiscaratz
+    - confiscaràn
+    futur anterior:
+    - aurè confiscat
+    - auràs confiscat
+    - aurà confiscat
+    - aurem confiscat
+    - auretz confiscat
+    - auràn confiscat
+  subjunctiu:
+    present:
+    - confiscaria
+    - confiscaries
+    - confiscarie
+    - confiscaríem
+    - confiscaríetz
+    - confiscarien
+    passat compausat:
+    - auria confiscat
+    - auries confiscat
+    - aurie confiscat
+    - auríem confiscat
+    - auríetz confiscat
+    - aurien confiscat
+  imperatiu:
+    present:
+    - confisca
+    - confisques
+    - confisque
+    - confisquem
+    - confisquetz
+    - confisquen
+    passat compausat:
+    - aja confiscat
+    - ages confiscat
+    - age confiscat
+    - ajam confiscat
+    - ajatz confiscat
+    - agen confiscat
+    imperfècte:
+    - confisquèssa
+    - confisquèsses
+    - confisquèsse
+    - confisquèssem
+    - confisquèssetz
+    - confisquèssen
+    plus-que-perfècte:
+    - auessa confiscat
+    - auesses confiscat
+    - auesse confiscat
+    - auéssem confiscat
+    - auéssetz confiscat
+    - auessen confiscat
+notes: ''

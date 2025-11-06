@@ -1,0 +1,105 @@
+verb: termiar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - tèrmii
+    - tèrmies
+    - tèrmie
+    - termiam
+    - termiatz
+    - tèrmien
+    passat compausat:
+    - è termiat
+    - as termiat
+    - a termiat
+    - auem termiat
+    - auetz termiat
+    - an termiat
+    imperfècte:
+    - termiaua o termiava
+    - termiaues o termiaves
+    - termiaue o termiave
+    - termiàuem o termiàvem
+    - termiàuetz o termiàvetz
+    - termiauen o termiaven
+    plus-que-perfècte:
+    - auia termiat
+    - auies termiat
+    - auie termiat
+    - auíem termiat
+    - auíetz termiat
+    - auien termiat
+    preterit:
+    - termiè
+    - termiès o termières
+    - termièc
+    - termièrem
+    - termièretz
+    - termièren
+    preterit anterior:
+    - auí termiat
+    - auís termiat
+    - auec termiat
+    - auérem termiat
+    - auéretz termiat
+    - auren termiat
+    futur:
+    - termiarè
+    - termiaràs
+    - termiarà
+    - termiaram
+    - termiaratz
+    - termiaràn
+    futur anterior:
+    - aurè termiat
+    - auràs termiat
+    - aurà termiat
+    - aurem termiat
+    - auretz termiat
+    - auràn termiat
+  subjunctiu:
+    present:
+    - termiaria
+    - termiaries
+    - termiarie
+    - termiaríem
+    - termiaríetz
+    - termiarien
+    passat compausat:
+    - auria termiat
+    - auries termiat
+    - aurie termiat
+    - auríem termiat
+    - auríetz termiat
+    - aurien termiat
+  imperatiu:
+    present:
+    - tèrmia
+    - tèrmies
+    - tèrmie
+    - termiem
+    - termietz
+    - tèrmien
+    passat compausat:
+    - aja termiat
+    - ages termiat
+    - age termiat
+    - ajam termiat
+    - ajatz termiat
+    - agen termiat
+    imperfècte:
+    - termièssa
+    - termièsses
+    - termièsse
+    - termièssem
+    - termièssetz
+    - termièssen
+    plus-que-perfècte:
+    - auessa termiat
+    - auesses termiat
+    - auesse termiat
+    - auéssem termiat
+    - auéssetz termiat
+    - auessen termiat
+notes: ''

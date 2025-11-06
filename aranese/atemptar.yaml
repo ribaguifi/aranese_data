@@ -1,0 +1,105 @@
+verb: atemptar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - atempti
+    - atemptes
+    - atempte
+    - atemptam
+    - atemptatz
+    - atempten
+    passat compausat:
+    - è atemptat
+    - as atemptat
+    - a atemptat
+    - auem atemptat
+    - auetz atemptat
+    - an atemptat
+    imperfècte:
+    - atemptaua o atemptava
+    - atemptaues o atemptaves
+    - atemptaue o atemptave
+    - atemptàuem o atemptàvem
+    - atemptàuetz o atemptàvetz
+    - atemptauen o atemptaven
+    plus-que-perfècte:
+    - auia atemptat
+    - auies atemptat
+    - auie atemptat
+    - auíem atemptat
+    - auíetz atemptat
+    - auien atemptat
+    preterit:
+    - atemptè
+    - atemptès o atemptères
+    - atemptèc
+    - atemptèrem
+    - atemptèretz
+    - atemptèren
+    preterit anterior:
+    - auí atemptat
+    - auís atemptat
+    - auec atemptat
+    - auérem atemptat
+    - auéretz atemptat
+    - auren atemptat
+    futur:
+    - atemptarè
+    - atemptaràs
+    - atemptarà
+    - atemptaram
+    - atemptaratz
+    - atemptaràn
+    futur anterior:
+    - aurè atemptat
+    - auràs atemptat
+    - aurà atemptat
+    - aurem atemptat
+    - auretz atemptat
+    - auràn atemptat
+  subjunctiu:
+    present:
+    - atemptaria
+    - atemptaries
+    - atemptarie
+    - atemptaríem
+    - atemptaríetz
+    - atemptarien
+    passat compausat:
+    - auria atemptat
+    - auries atemptat
+    - aurie atemptat
+    - auríem atemptat
+    - auríetz atemptat
+    - aurien atemptat
+  imperatiu:
+    present:
+    - atempta
+    - atemptes
+    - atempte
+    - atemptem
+    - atemptetz
+    - atempten
+    passat compausat:
+    - aja atemptat
+    - ages atemptat
+    - age atemptat
+    - ajam atemptat
+    - ajatz atemptat
+    - agen atemptat
+    imperfècte:
+    - atemptèssa
+    - atemptèsses
+    - atemptèsse
+    - atemptèssem
+    - atemptèssetz
+    - atemptèssen
+    plus-que-perfècte:
+    - auessa atemptat
+    - auesses atemptat
+    - auesse atemptat
+    - auéssem atemptat
+    - auéssetz atemptat
+    - auessen atemptat
+notes: ''

@@ -1,0 +1,105 @@
+verb: renonciar
+model: ''
+conjugations:
+  imperatiu:
+    present:
+    - renóncia
+    - renóncies
+    - renóncie
+    - renonciem
+    - renoncietz
+    - renóncien
+    passat compausat:
+    - aja renonciat
+    - ages renonciat
+    - age renonciat
+    - ajam renonciat
+    - ajatz renonciat
+    - agen renonciat
+    imperfècte:
+    - renoncièssa
+    - renoncièsses
+    - renoncièsse
+    - renoncièssem
+    - renoncièssetz
+    - renoncièssen
+    plus-que-perfècte:
+    - auessa renonciat
+    - auesses renonciat
+    - auesse renonciat
+    - auéssem renonciat
+    - auéssetz renonciat
+    - auessen renonciat
+  indicatiu:
+    present:
+    - renóncii
+    - renóncies
+    - renóncie
+    - renonciam
+    - renonciatz
+    - renóncien
+    passat compausat:
+    - è renonciat
+    - as renonciat
+    - a renonciat
+    - auem renonciat
+    - auetz renonciat
+    - an renonciat
+    imperfècte:
+    - renonciaua o renonciava
+    - renonciaues o renonciaves
+    - renonciaue o renonciave
+    - renonciàuem o renonciàvem
+    - renonciàuetz o renonciàvetz
+    - renonciauen o renonciaven
+    plus-que-perfècte:
+    - auia renonciat
+    - auies renonciat
+    - auie renonciat
+    - auíem renonciat
+    - auíetz renonciat
+    - auien renonciat
+    preterit:
+    - renonciè
+    - renonciès o renoncières
+    - renoncièc
+    - renoncièrem
+    - renoncièretz
+    - renoncièren
+    preterit anterior:
+    - auí renonciat
+    - auís renonciat
+    - auec renonciat
+    - auérem renonciat
+    - auéretz renonciat
+    - auren renonciat
+    futur:
+    - renonciarè
+    - renonciaràs
+    - renonciarà
+    - renonciaram
+    - renonciaratz
+    - renonciaràn
+    futur anterior:
+    - aurè renonciat
+    - auràs renonciat
+    - aurà renonciat
+    - aurem renonciat
+    - auretz renonciat
+    - auràn renonciat
+  subjunctiu:
+    present:
+    - renonciaria
+    - renonciaries
+    - renonciarie
+    - renonciaríem
+    - renonciaríetz
+    - renonciarien
+    passat compausat:
+    - auria renonciat
+    - auries renonciat
+    - aurie renonciat
+    - auríem renonciat
+    - auríetz renonciat
+    - aurien renonciat
+notes: ''

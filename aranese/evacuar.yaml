@@ -1,0 +1,105 @@
+verb: evacuar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - evacui
+    - evacues
+    - evacue
+    - evacuam
+    - evacuatz
+    - evacuen
+    passat compausat:
+    - è evacuat
+    - as evacuat
+    - a evacuat
+    - auem evacuat
+    - auetz evacuat
+    - an evacuat
+    imperfècte:
+    - evacuaua o evacuava
+    - evacuaues o evacuaves
+    - evacuaue o evacuave
+    - evacuàuem o evacuàvem
+    - evacuàuetz o evacuàvetz
+    - evacuauen o evacuaven
+    plus-que-perfècte:
+    - auia evacuat
+    - auies evacuat
+    - auie evacuat
+    - auíem evacuat
+    - auíetz evacuat
+    - auien evacuat
+    preterit:
+    - evacuè
+    - evacuès o evacuères
+    - evacuèc
+    - evacuèrem
+    - evacuèretz
+    - evacuèren
+    preterit anterior:
+    - auí evacuat
+    - auís evacuat
+    - auec evacuat
+    - auérem evacuat
+    - auéretz evacuat
+    - auren evacuat
+    futur:
+    - evacuarè
+    - evacuaràs
+    - evacuarà
+    - evacuaram
+    - evacuaratz
+    - evacuaràn
+    futur anterior:
+    - aurè evacuat
+    - auràs evacuat
+    - aurà evacuat
+    - aurem evacuat
+    - auretz evacuat
+    - auràn evacuat
+  subjunctiu:
+    present:
+    - evacuaria
+    - evacuaries
+    - evacuarie
+    - evacuaríem
+    - evacuaríetz
+    - evacuarien
+    passat compausat:
+    - auria evacuat
+    - auries evacuat
+    - aurie evacuat
+    - auríem evacuat
+    - auríetz evacuat
+    - aurien evacuat
+  imperatiu:
+    present:
+    - evacua
+    - evacues
+    - evacue
+    - evacuem
+    - evacuetz
+    - evacuen
+    passat compausat:
+    - aja evacuat
+    - ages evacuat
+    - age evacuat
+    - ajam evacuat
+    - ajatz evacuat
+    - agen evacuat
+    imperfècte:
+    - evacuèssa
+    - evacuèsses
+    - evacuèsse
+    - evacuèssem
+    - evacuèssetz
+    - evacuèssen
+    plus-que-perfècte:
+    - auessa evacuat
+    - auesses evacuat
+    - auesse evacuat
+    - auéssem evacuat
+    - auéssetz evacuat
+    - auessen evacuat
+notes: ''

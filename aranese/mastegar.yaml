@@ -1,0 +1,105 @@
+verb: mastegar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - mastègui
+    - mastègues
+    - mastègue
+    - mastegam
+    - mastegatz
+    - mastèguen
+    passat compausat:
+    - è mastegat
+    - as mastegat
+    - a mastegat
+    - auem mastegat
+    - auetz mastegat
+    - an mastegat
+    imperfècte:
+    - mastegaua o mastegava
+    - mastegaues o mastegaves
+    - mastegaue o mastegave
+    - mastegàuem o mastegàvem
+    - mastegàuetz o mastegàvetz
+    - mastegauen o mastegaven
+    plus-que-perfècte:
+    - auia mastegat
+    - auies mastegat
+    - auie mastegat
+    - auíem mastegat
+    - auíetz mastegat
+    - auien mastegat
+    preterit:
+    - masteguè
+    - masteguès o masteguères
+    - masteguèc
+    - masteguèm
+    - masteguètz
+    - masteguèren
+    preterit anterior:
+    - auí mastegat
+    - auís mastegat
+    - auec mastegat
+    - auérem mastegat
+    - auéretz mastegat
+    - auren mastegat
+    futur:
+    - mastegarè
+    - mastegaràs
+    - mastegarà
+    - mastegaram
+    - mastegaratz
+    - mastegaràn
+    futur anterior:
+    - aurè mastegat
+    - auràs mastegat
+    - aurà mastegat
+    - aurem mastegat
+    - auretz mastegat
+    - auràn mastegat
+  subjunctiu:
+    present:
+    - mastegaria
+    - mastegaries
+    - mastegarie
+    - mastegaríem
+    - mastegaríetz
+    - mastegarien
+    passat compausat:
+    - auria mastegat
+    - auries mastegat
+    - aurie mastegat
+    - auríem mastegat
+    - auríetz mastegat
+    - aurien mastegat
+  imperatiu:
+    present:
+    - mastèga
+    - mastègues
+    - mastègue
+    - masteguem
+    - masteguetz
+    - mastèguen
+    passat compausat:
+    - aja mastegat
+    - ages mastegat
+    - age mastegat
+    - ajam mastegat
+    - ajatz mastegat
+    - agen mastegat
+    imperfècte:
+    - masteguèssa
+    - masteguèsses
+    - masteguèsse
+    - masteguèssem
+    - masteguèssetz
+    - masteguèssen
+    plus-que-perfècte:
+    - auessa mastegat
+    - auesses mastegat
+    - auesse mastegat
+    - auéssem mastegat
+    - auéssetz mastegat
+    - auessen mastegat
+notes: ''

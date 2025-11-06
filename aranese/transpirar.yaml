@@ -1,0 +1,105 @@
+verb: transpirar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - transpiri
+    - transpires
+    - transpire
+    - transpiram
+    - transpiratz
+    - transpiren
+    passat compausat:
+    - è transpirat
+    - as transpirat
+    - a transpirat
+    - auem transpirat
+    - auetz transpirat
+    - an transpirat
+    imperfècte:
+    - transpiraua o transpirava
+    - transpiraues o transpiraves
+    - transpiraue o transpirave
+    - transpiràuem o transpiràvem
+    - transpiràuetz o transpiràvetz
+    - transpirauen o transpiraven
+    plus-que-perfècte:
+    - auia transpirat
+    - auies transpirat
+    - auie transpirat
+    - auíem transpirat
+    - auíetz transpirat
+    - auien transpirat
+    preterit:
+    - transpirè
+    - transpirès o transpirères
+    - transpirèc
+    - transpirèrem
+    - transpirèretz
+    - transpirèren
+    preterit anterior:
+    - auí transpirat
+    - auís transpirat
+    - auec transpirat
+    - auérem transpirat
+    - auéretz transpirat
+    - auren transpirat
+    futur:
+    - transpirarè
+    - transpiraràs
+    - transpirarà
+    - transpiraram
+    - transpiraratz
+    - transpiraràn
+    futur anterior:
+    - aurè transpirat
+    - auràs transpirat
+    - aurà transpirat
+    - aurem transpirat
+    - auretz transpirat
+    - auràn transpirat
+  subjunctiu:
+    present:
+    - transpiraria
+    - transpiraries
+    - transpirarie
+    - transpiraríem
+    - transpiraríetz
+    - transpirarien
+    passat compausat:
+    - auria transpirat
+    - auries transpirat
+    - aurie transpirat
+    - auríem transpirat
+    - auríetz transpirat
+    - aurien transpirat
+  imperatiu:
+    present:
+    - transpira
+    - transpires
+    - transpire
+    - transpirem
+    - transpiretz
+    - transpiren
+    passat compausat:
+    - aja transpirat
+    - ages transpirat
+    - age transpirat
+    - ajam transpirat
+    - ajatz transpirat
+    - agen transpirat
+    imperfècte:
+    - transpirèssa
+    - transpirèsses
+    - transpirèsse
+    - transpirèssem
+    - transpirèssetz
+    - transpirèssen
+    plus-que-perfècte:
+    - auessa transpirat
+    - auesses transpirat
+    - auesse transpirat
+    - auéssem transpirat
+    - auéssetz transpirat
+    - auessen transpirat
+notes: ''

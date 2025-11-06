@@ -1,0 +1,105 @@
+verb: nheuar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - nhèui
+    - nhèues
+    - nhèue
+    - nheuam
+    - nheuatz
+    - nhèuen
+    passat compausat:
+    - è nheuat
+    - as nheuat
+    - a nheuat
+    - auem nheuat
+    - auetz nheuat
+    - an nheuat
+    imperfècte:
+    - nheuaua o nheuava
+    - nheuaues o nheuaves
+    - nheuaue o nheuave
+    - nheuàuem o nheuàvem
+    - nheuàuetz o nheuàvetz
+    - nheuauen o nheuaven
+    plus-que-perfècte:
+    - auia nheuat
+    - auies nheuat
+    - auie nheuat
+    - auíem nheuat
+    - auíetz nheuat
+    - auien nheuat
+    preterit:
+    - nheuè
+    - nheuès o nheuères
+    - nheuèc
+    - nheuèrem
+    - nheuèretz
+    - nheuèren
+    preterit anterior:
+    - auí nheuat
+    - auís nheuat
+    - auec nheuat
+    - auérem nheuat
+    - auéretz nheuat
+    - auren nheuat
+    futur:
+    - nheuarè
+    - nheuaràs
+    - nheuarà
+    - nheuaram
+    - nheuaratz
+    - nheuaràn
+    futur anterior:
+    - aurè nheuat
+    - auràs nheuat
+    - aurà nheuat
+    - aurem nheuat
+    - auretz nheuat
+    - auràn nheuat
+  imperatiu:
+    present:
+    - nhèua
+    - nhèues
+    - nhèue
+    - nheuem
+    - nheuetz
+    - nhèuen
+    passat compausat:
+    - aja nheuat
+    - ages nheuat
+    - age nheuat
+    - ajam nheuat
+    - ajatz nheuat
+    - agen nheuat
+    imperfècte:
+    - nheuèssa
+    - nheuèsses
+    - nheuèsse
+    - nheuèssem
+    - nheuèssetz
+    - nheuèssen
+    plus-que-perfècte:
+    - auessa nheuat
+    - auesses nheuat
+    - auesse nheuat
+    - auéssem nheuat
+    - auéssetz nheuat
+    - auessen nheuat
+  subjunctiu:
+    present:
+    - nheuaria
+    - nheuaries
+    - nheuarie
+    - nheuaríem
+    - nheuaríetz
+    - nheuarien
+    passat compausat:
+    - auria nheuat
+    - auries nheuat
+    - aurie nheuat
+    - auríem nheuat
+    - auríetz nheuat
+    - aurien nheuat
+notes: ''

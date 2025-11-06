@@ -1,0 +1,105 @@
+verb: validar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - validi
+    - valides
+    - valide
+    - validam
+    - validatz
+    - validen
+    passat compausat:
+    - è validat
+    - as validat
+    - a validat
+    - auem validat
+    - auetz validat
+    - an validat
+    imperfècte:
+    - validaua o validava
+    - validaues o validaves
+    - validaue o validave
+    - validàuem o validàvem
+    - validàuetz o validàvetz
+    - validauen o validaven
+    plus-que-perfècte:
+    - auia validat
+    - auies validat
+    - auie validat
+    - auíem validat
+    - auíetz validat
+    - auien validat
+    preterit:
+    - validè
+    - validès o validères
+    - validèc
+    - validèrem
+    - validèretz
+    - validèren
+    preterit anterior:
+    - auí validat
+    - auís validat
+    - auec validat
+    - auérem validat
+    - auéretz validat
+    - auren validat
+    futur:
+    - validarè
+    - validaràs
+    - validarà
+    - validaram
+    - validaratz
+    - validaràn
+    futur anterior:
+    - aurè validat
+    - auràs validat
+    - aurà validat
+    - aurem validat
+    - auretz validat
+    - auràn validat
+  subjunctiu:
+    present:
+    - validaria
+    - validaries
+    - validarie
+    - validaríem
+    - validaríetz
+    - validarien
+    passat compausat:
+    - auria validat
+    - auries validat
+    - aurie validat
+    - auríem validat
+    - auríetz validat
+    - aurien validat
+  imperatiu:
+    present:
+    - valida
+    - valides
+    - valide
+    - validem
+    - validetz
+    - validen
+    passat compausat:
+    - aja validat
+    - ages validat
+    - age validat
+    - ajam validat
+    - ajatz validat
+    - agen validat
+    imperfècte:
+    - validèssa
+    - validèsses
+    - validèsse
+    - validèssem
+    - validèssetz
+    - validèssen
+    plus-que-perfècte:
+    - auessa validat
+    - auesses validat
+    - auesse validat
+    - auéssem validat
+    - auéssetz validat
+    - auessen validat
+notes: ''

@@ -1,0 +1,105 @@
+verb: escobar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - escobi
+    - escobes
+    - escobe
+    - escobam
+    - escobatz
+    - escoben
+    passat compausat:
+    - è escobat
+    - as escobat
+    - a escobat
+    - auem escobat
+    - auetz escobat
+    - an escobat
+    imperfècte:
+    - escobaua o escobava
+    - escobaues o escobaves
+    - escobaue o escobave
+    - escobàuem o escobàvem
+    - escobàuetz o escobàvetz
+    - escobauen o escobaven
+    plus-que-perfècte:
+    - auia escobat
+    - auies escobat
+    - auie escobat
+    - auíem escobat
+    - auíetz escobat
+    - auien escobat
+    preterit:
+    - escobè
+    - escobès o escobères
+    - escobèc
+    - escobèrem
+    - escobèretz
+    - escobèren
+    preterit anterior:
+    - auí escobat
+    - auís escobat
+    - auec escobat
+    - auérem escobat
+    - auéretz escobat
+    - auren escobat
+    futur:
+    - escobarè
+    - escobaràs
+    - escobarà
+    - escobaram
+    - escobaratz
+    - escobaràn
+    futur anterior:
+    - aurè escobat
+    - auràs escobat
+    - aurà escobat
+    - aurem escobat
+    - auretz escobat
+    - auràn escobat
+  subjunctiu:
+    present:
+    - escobaria
+    - escobaries
+    - escobarie
+    - escobaríem
+    - escobaríetz
+    - escobarien
+    passat compausat:
+    - auria escobat
+    - auries escobat
+    - aurie escobat
+    - auríem escobat
+    - auríetz escobat
+    - aurien escobat
+  imperatiu:
+    present:
+    - escoba
+    - escobes
+    - escobe
+    - escobem
+    - escobetz
+    - escoben
+    passat compausat:
+    - aja escobat
+    - ages escobat
+    - age escobat
+    - ajam escobat
+    - ajatz escobat
+    - agen escobat
+    imperfècte:
+    - escobèssa
+    - escobèsses
+    - escobèsse
+    - escobèssem
+    - escobèssetz
+    - escobèssen
+    plus-que-perfècte:
+    - auessa escobat
+    - auesses escobat
+    - auesse escobat
+    - auéssem escobat
+    - auéssetz escobat
+    - auessen escobat
+notes: ''

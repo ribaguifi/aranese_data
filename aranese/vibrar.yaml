@@ -1,0 +1,105 @@
+verb: vibrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - vibri
+    - vibres
+    - vibre
+    - vibram
+    - vibratz
+    - vibren
+    passat compausat:
+    - è vibrat
+    - as vibrat
+    - a vibrat
+    - auem vibrat
+    - auetz vibrat
+    - an vibrat
+    imperfècte:
+    - vibraua o vibrava
+    - vibraues o vibraves
+    - vibraue o vibrave
+    - vibràuem o vibràvem
+    - vibràuetz o vibràvetz
+    - vibrauen o vibraven
+    plus-que-perfècte:
+    - auia vibrat
+    - auies vibrat
+    - auie vibrat
+    - auíem vibrat
+    - auíetz vibrat
+    - auien vibrat
+    preterit:
+    - vibrè
+    - vibrès o vibrères
+    - vibrèc
+    - vibrèrem
+    - vibrèretz
+    - vibrèren
+    preterit anterior:
+    - auí vibrat
+    - auís vibrat
+    - auec vibrat
+    - auérem vibrat
+    - auéretz vibrat
+    - auren vibrat
+    futur:
+    - vibrarè
+    - vibraràs
+    - vibrarà
+    - vibraram
+    - vibraratz
+    - vibraràn
+    futur anterior:
+    - aurè vibrat
+    - auràs vibrat
+    - aurà vibrat
+    - aurem vibrat
+    - auretz vibrat
+    - auràn vibrat
+  subjunctiu:
+    present:
+    - vibraria
+    - vibraries
+    - vibrarie
+    - vibraríem
+    - vibraríetz
+    - vibrarien
+    passat compausat:
+    - auria vibrat
+    - auries vibrat
+    - aurie vibrat
+    - auríem vibrat
+    - auríetz vibrat
+    - aurien vibrat
+  imperatiu:
+    present:
+    - vibra
+    - vibres
+    - vibre
+    - vibrem
+    - vibretz
+    - vibren
+    passat compausat:
+    - aja vibrat
+    - ages vibrat
+    - age vibrat
+    - ajam vibrat
+    - ajatz vibrat
+    - agen vibrat
+    imperfècte:
+    - vibrèssa
+    - vibrèsses
+    - vibrèsse
+    - vibrèssem
+    - vibrèssetz
+    - vibrèssen
+    plus-que-perfècte:
+    - auessa vibrat
+    - auesses vibrat
+    - auesse vibrat
+    - auéssem vibrat
+    - auéssetz vibrat
+    - auessen vibrat
+notes: ''

@@ -1,0 +1,105 @@
+verb: apressar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aprèssi
+    - aprèsses
+    - aprèsse
+    - apressam
+    - apressatz
+    - aprèssen
+    passat compausat:
+    - è apressat
+    - as apressat
+    - a apressat
+    - auem apressat
+    - auetz apressat
+    - an apressat
+    imperfècte:
+    - apressaua o apressava
+    - apressaues o apressaves
+    - apressaue o apressave
+    - apressàuem o apressàvem
+    - apressàuetz o apressàvetz
+    - apressauen o apressaven
+    plus-que-perfècte:
+    - auia apressat
+    - auies apressat
+    - auie apressat
+    - auíem apressat
+    - auíetz apressat
+    - auien apressat
+    preterit:
+    - apressè
+    - apressès o apressères
+    - apressèc
+    - apressèrem
+    - apressèretz
+    - apressèren
+    preterit anterior:
+    - auí apressat
+    - auís apressat
+    - auec apressat
+    - auérem apressat
+    - auéretz apressat
+    - auren apressat
+    futur:
+    - apressarè
+    - apressaràs
+    - apressarà
+    - apressaram
+    - apressaratz
+    - apressaràn
+    futur anterior:
+    - aurè apressat
+    - auràs apressat
+    - aurà apressat
+    - aurem apressat
+    - auretz apressat
+    - auràn apressat
+  subjunctiu:
+    present:
+    - apressaria
+    - apressaries
+    - apressarie
+    - apressaríem
+    - apressaríetz
+    - apressarien
+    passat compausat:
+    - auria apressat
+    - auries apressat
+    - aurie apressat
+    - auríem apressat
+    - auríetz apressat
+    - aurien apressat
+  imperatiu:
+    present:
+    - aprèssa
+    - aprèsses
+    - aprèsse
+    - apressem
+    - apressetz
+    - aprèssen
+    passat compausat:
+    - aja apressat
+    - ages apressat
+    - age apressat
+    - ajam apressat
+    - ajatz apressat
+    - agen apressat
+    imperfècte:
+    - apressèssa
+    - apressèsses
+    - apressèsse
+    - apressèssem
+    - apressèssetz
+    - apressèssen
+    plus-que-perfècte:
+    - auessa apressat
+    - auesses apressat
+    - auesse apressat
+    - auéssem apressat
+    - auéssetz apressat
+    - auessen apressat
+notes: ''

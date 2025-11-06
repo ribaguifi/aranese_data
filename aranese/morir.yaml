@@ -1,0 +1,105 @@
+verb: morir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - morisqui o mòri
+    - morisses o mòres
+    - morís o mòr
+    - morim
+    - moritz
+    - morissen o mòren
+    passat compausat:
+    - è mòrt o morit
+    - as mòrt o morit
+    - a mòrt o morit
+    - auem mòrt o morit
+    - auetz mòrt o morit
+    - an mòrt o morit
+    imperfècte:
+    - moria o moriva
+    - mories o morives
+    - morie o morive
+    - moríem o morívem
+    - moríetz o morívetz
+    - morien o moriven
+    plus-que-perfècte:
+    - auia mòrt o morit
+    - auies mòrt o morit
+    - auie mòrt o morit
+    - auíem mòrt o morit
+    - auíetz mòrt o morit
+    - auien mòrt o morit
+    preterit:
+    - morí
+    - morís o morires
+    - moric
+    - morírem
+    - moríretz
+    - moriren
+    preterit anterior:
+    - auí mòrt o morit
+    - auís mòrt o morit
+    - auec mòrt o morit
+    - auérem mòrt o morit
+    - auéretz mòrt o morit
+    - auren mòrt o morit
+    futur:
+    - morirè
+    - moriràs
+    - morirà
+    - moriram
+    - moriratz
+    - moriràn
+    futur anterior:
+    - aurè mòrt o morit
+    - auràs mòrt o morit
+    - aurà mòrt o morit
+    - aurem mòrt o morit
+    - auretz mòrt o morit
+    - auràn mòrt o morit
+  subjunctiu:
+    present:
+    - moriria
+    - moriries
+    - moririe
+    - moriríem
+    - moriríetz
+    - moririen
+    passat compausat:
+    - auria mòrt o morit
+    - auries mòrt o morit
+    - aurie mòrt o morit
+    - auríem mòrt o morit
+    - auríetz mòrt o morit
+    - aurien mòrt o morit
+  imperatiu:
+    present:
+    - morisca o mòra
+    - morisques o mòres
+    - morisque o mòre
+    - morigam o moram
+    - morigatz o moratz
+    - morisquen o mòren
+    passat compausat:
+    - aja mòrt o morit
+    - ages mòrt o morit
+    - age mòrt o morit
+    - ajam mòrt o morit
+    - ajatz mòrt o morit
+    - agen mòrt o morit
+    imperfècte:
+    - morissa
+    - morisses
+    - morisse
+    - moríssem
+    - moríssetz
+    - morissen
+    plus-que-perfècte:
+    - auessa mòrt o morit
+    - auesses mòrt o morit
+    - auesse mòrt o morit
+    - auéssem mòrt o morit
+    - auéssetz mòrt o morit
+    - auessen mòrt o morit
+notes: ''

@@ -1,0 +1,105 @@
+verb: filtrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - filtri
+    - filtres
+    - filtre
+    - filtram
+    - filtratz
+    - filtren
+    passat compausat:
+    - è filtrat
+    - as filtrat
+    - a filtrat
+    - auem filtrat
+    - auetz filtrat
+    - an filtrat
+    imperfècte:
+    - filtraua o filtrava
+    - filtraues o filtraves
+    - filtraue o filtrave
+    - filtràuem o filtràvem
+    - filtràuetz o filtràvetz
+    - filtrauen o filtraven
+    plus-que-perfècte:
+    - auia filtrat
+    - auies filtrat
+    - auie filtrat
+    - auíem filtrat
+    - auíetz filtrat
+    - auien filtrat
+    preterit:
+    - filtrè
+    - filtrès o filtrères
+    - filtrèc
+    - filtrèrem
+    - filtrèretz
+    - filtrèren
+    preterit anterior:
+    - auí filtrat
+    - auís filtrat
+    - auec filtrat
+    - auérem filtrat
+    - auéretz filtrat
+    - auren filtrat
+    futur:
+    - filtrarè
+    - filtraràs
+    - filtrarà
+    - filtraram
+    - filtraratz
+    - filtraràn
+    futur anterior:
+    - aurè filtrat
+    - auràs filtrat
+    - aurà filtrat
+    - aurem filtrat
+    - auretz filtrat
+    - auràn filtrat
+  subjunctiu:
+    present:
+    - filtraria
+    - filtraries
+    - filtrarie
+    - filtraríem
+    - filtraríetz
+    - filtrarien
+    passat compausat:
+    - auria filtrat
+    - auries filtrat
+    - aurie filtrat
+    - auríem filtrat
+    - auríetz filtrat
+    - aurien filtrat
+  imperatiu:
+    present:
+    - filtra
+    - filtres
+    - filtre
+    - filtrem
+    - filtretz
+    - filtren
+    passat compausat:
+    - aja filtrat
+    - ages filtrat
+    - age filtrat
+    - ajam filtrat
+    - ajatz filtrat
+    - agen filtrat
+    imperfècte:
+    - filtrèssa
+    - filtrèsses
+    - filtrèsse
+    - filtrèssem
+    - filtrèssetz
+    - filtrèssen
+    plus-que-perfècte:
+    - auessa filtrat
+    - auesses filtrat
+    - auesse filtrat
+    - auéssem filtrat
+    - auéssetz filtrat
+    - auessen filtrat
+notes: ''

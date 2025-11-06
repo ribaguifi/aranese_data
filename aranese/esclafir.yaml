@@ -1,0 +1,105 @@
+verb: esclafir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - esclafisqui
+    - esclafisses
+    - esclafís
+    - esclafim
+    - esclafitz
+    - esclafissen
+    passat compausat:
+    - è esclafit
+    - as esclafit
+    - a esclafit
+    - auem esclafit
+    - auetz esclafit
+    - an esclafit
+    imperfècte:
+    - esclafia o esclafiva
+    - esclafies o esclafives
+    - esclafie o esclafive
+    - esclafíem o esclafívem
+    - esclafíetz o esclafívetz
+    - esclafien o esclafiven
+    plus-que-perfècte:
+    - auia esclafit
+    - auies esclafit
+    - auie esclafit
+    - auíem esclafit
+    - auíetz esclafit
+    - auien esclafit
+    preterit:
+    - esclafí
+    - esclafís o esclafires
+    - esclafic
+    - esclafírem
+    - esclafíretz
+    - esclafiren
+    preterit anterior:
+    - auí esclafit
+    - auís esclafit
+    - auec esclafit
+    - auérem esclafit
+    - auéretz esclafit
+    - auren esclafit
+    futur:
+    - esclafirè
+    - esclafiràs
+    - esclafirà
+    - esclafiram
+    - esclafiratz
+    - esclafiràn
+    futur anterior:
+    - aurè esclafit
+    - auràs esclafit
+    - aurà esclafit
+    - aurem esclafit
+    - auretz esclafit
+    - auràn esclafit
+  subjunctiu:
+    present:
+    - esclafiria
+    - esclafiries
+    - esclafirie
+    - esclafiríem
+    - esclafiríetz
+    - esclafirien
+    passat compausat:
+    - auria esclafit
+    - auries esclafit
+    - aurie esclafit
+    - auríem esclafit
+    - auríetz esclafit
+    - aurien esclafit
+  imperatiu:
+    present:
+    - esclafisca
+    - esclafisques
+    - esclafisque
+    - esclafigam
+    - esclafigatz
+    - esclafisquen
+    passat compausat:
+    - aja esclafit
+    - ages esclafit
+    - age esclafit
+    - ajam esclafit
+    - ajatz esclafit
+    - agen esclafit
+    imperfècte:
+    - esclafissa
+    - esclafisses
+    - esclafisse
+    - esclafíssem
+    - esclafíssetz
+    - esclafissen
+    plus-que-perfècte:
+    - auessa esclafit
+    - auesses esclafit
+    - auesse esclafit
+    - auéssem esclafit
+    - auéssetz esclafit
+    - auessen esclafit
+notes: ''

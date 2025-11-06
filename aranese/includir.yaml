@@ -1,0 +1,105 @@
+verb: includir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - includisqui
+    - includisses
+    - includís
+    - includim
+    - includitz
+    - includissen
+    passat compausat:
+    - è includit
+    - as includit
+    - a includit
+    - auem includit
+    - auetz includit
+    - an includit
+    imperfècte:
+    - includia o includiva
+    - includies o includives
+    - includie o includive
+    - includíem o includívem
+    - includíetz o includívetz
+    - includien o includiven
+    plus-que-perfècte:
+    - auia includit
+    - auies includit
+    - auie includit
+    - auíem includit
+    - auíetz includit
+    - auien includit
+    preterit:
+    - includí
+    - includís o includires
+    - includic
+    - includírem
+    - includíretz
+    - includiren
+    preterit anterior:
+    - auí includit
+    - auís includit
+    - auec includit
+    - auérem includit
+    - auéretz includit
+    - auren includit
+    futur:
+    - includirè
+    - includiràs
+    - includirà
+    - includiram
+    - includiratz
+    - includiràn
+    futur anterior:
+    - aurè includit
+    - auràs includit
+    - aurà includit
+    - aurem includit
+    - auretz includit
+    - auràn includit
+  subjunctiu:
+    present:
+    - includiria
+    - includiries
+    - includirie
+    - includiríem
+    - includiríetz
+    - includirien
+    passat compausat:
+    - auria includit
+    - auries includit
+    - aurie includit
+    - auríem includit
+    - auríetz includit
+    - aurien includit
+  imperatiu:
+    present:
+    - includisca
+    - includisques
+    - includisque
+    - includigam
+    - includigatz
+    - includisquen
+    passat compausat:
+    - aja includit
+    - ages includit
+    - age includit
+    - ajam includit
+    - ajatz includit
+    - agen includit
+    imperfècte:
+    - includissa
+    - includisses
+    - includisse
+    - includíssem
+    - includíssetz
+    - includissen
+    plus-que-perfècte:
+    - auessa includit
+    - auesses includit
+    - auesse includit
+    - auéssem includit
+    - auéssetz includit
+    - auessen includit
+notes: ''

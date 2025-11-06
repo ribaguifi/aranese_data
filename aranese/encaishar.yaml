@@ -1,0 +1,105 @@
+verb: encaishar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - encaishi
+    - encaishes
+    - encaishe
+    - encaisham
+    - encaishatz
+    - encaishen
+    passat compausat:
+    - è encaishat
+    - as encaishat
+    - a encaishat
+    - auem encaishat
+    - auetz encaishat
+    - an encaishat
+    imperfècte:
+    - encaishaua o encaishava
+    - encaishaues o encaishaves
+    - encaishaue o encaishave
+    - encaishàuem o encaishàvem
+    - encaishàuetz o encaishàvetz
+    - encaishauen o encaishaven
+    plus-que-perfècte:
+    - auia encaishat
+    - auies encaishat
+    - auie encaishat
+    - auíem encaishat
+    - auíetz encaishat
+    - auien encaishat
+    preterit:
+    - encaishè
+    - encaishès o encaishères
+    - encaishèc
+    - encaishèrem
+    - encaishèretz
+    - encaishèren
+    preterit anterior:
+    - auí encaishat
+    - auís encaishat
+    - auec encaishat
+    - auérem encaishat
+    - auéretz encaishat
+    - auren encaishat
+    futur:
+    - encaisharè
+    - encaisharàs
+    - encaisharà
+    - encaisharam
+    - encaisharatz
+    - encaisharàn
+    futur anterior:
+    - aurè encaishat
+    - auràs encaishat
+    - aurà encaishat
+    - aurem encaishat
+    - auretz encaishat
+    - auràn encaishat
+  subjunctiu:
+    present:
+    - encaisharia
+    - encaisharies
+    - encaisharie
+    - encaisharíem
+    - encaisharíetz
+    - encaisharien
+    passat compausat:
+    - auria encaishat
+    - auries encaishat
+    - aurie encaishat
+    - auríem encaishat
+    - auríetz encaishat
+    - aurien encaishat
+  imperatiu:
+    present:
+    - encaisha
+    - encaishes
+    - encaishe
+    - encaishem
+    - encaishetz
+    - encaishen
+    passat compausat:
+    - aja encaishat
+    - ages encaishat
+    - age encaishat
+    - ajam encaishat
+    - ajatz encaishat
+    - agen encaishat
+    imperfècte:
+    - encaishèssa
+    - encaishèsses
+    - encaishèsse
+    - encaishèssem
+    - encaishèssetz
+    - encaishèssen
+    plus-que-perfècte:
+    - auessa encaishat
+    - auesses encaishat
+    - auesse encaishat
+    - auéssem encaishat
+    - auéssetz encaishat
+    - auessen encaishat
+notes: ''

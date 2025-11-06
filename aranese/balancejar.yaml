@@ -1,0 +1,105 @@
+verb: balancejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - balancegi
+    - balanceges
+    - balancege
+    - balancejam
+    - balancejatz
+    - balancegen
+    passat compausat:
+    - è balancejat
+    - as balancejat
+    - a balancejat
+    - auem balancejat
+    - auetz balancejat
+    - an balancejat
+    imperfècte:
+    - balancejaua o balancejava
+    - balancejaues o balancejaves
+    - balancejaue o balancejave
+    - balancejàuem o balancejàvem
+    - balancejàuetz o balancejàvetz
+    - balancejauen o balancejaven
+    plus-que-perfècte:
+    - auia balancejat
+    - auies balancejat
+    - auie balancejat
+    - auíem balancejat
+    - auíetz balancejat
+    - auien balancejat
+    preterit:
+    - balancegè
+    - balancegès o balancegères
+    - balancegèc
+    - balancegèrem
+    - balancegèretz
+    - balancegèren
+    preterit anterior:
+    - auí balancejat
+    - auís balancejat
+    - auec balancejat
+    - auérem balancejat
+    - auéretz balancejat
+    - auren balancejat
+    futur:
+    - balancejarè
+    - balancejaràs
+    - balancejarà
+    - balancejaram
+    - balancejaratz
+    - balancejaràn
+    futur anterior:
+    - aurè balancejat
+    - auràs balancejat
+    - aurà balancejat
+    - aurem balancejat
+    - auretz balancejat
+    - auràn balancejat
+  subjunctiu:
+    present:
+    - balancejaria
+    - balancejaries
+    - balancejarie
+    - balancejaríem
+    - balancejaríetz
+    - balancejarien
+    passat compausat:
+    - auria balancejat
+    - auries balancejat
+    - aurie balancejat
+    - auríem balancejat
+    - auríetz balancejat
+    - aurien balancejat
+  imperatiu:
+    present:
+    - balanceja
+    - balanceges
+    - balancege
+    - balancegem
+    - balancegetz
+    - balancegen
+    passat compausat:
+    - aja balancejat
+    - ages balancejat
+    - age balancejat
+    - ajam balancejat
+    - ajatz balancejat
+    - agen balancejat
+    imperfècte:
+    - balancegèssa
+    - balancegèsses
+    - balancegèsse
+    - balancegèssem
+    - balancegèssetz
+    - balancegèssen
+    plus-que-perfècte:
+    - auessa balancejat
+    - auesses balancejat
+    - auesse balancejat
+    - auéssem balancejat
+    - auéssetz balancejat
+    - auessen balancejat
+notes: ''

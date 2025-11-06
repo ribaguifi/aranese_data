@@ -1,0 +1,105 @@
+verb: umejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - umegi
+    - umeges
+    - umege
+    - umejam
+    - umejatz
+    - umegen
+    passat compausat:
+    - è umejat
+    - as umejat
+    - a umejat
+    - auem umejat
+    - auetz umejat
+    - an umejat
+    imperfècte:
+    - umejaua o umejava
+    - umejaues o umejaves
+    - umejaue o umejave
+    - umejàuem o umejàvem
+    - umejàuetz o umejàvetz
+    - umejauen o umejaven
+    plus-que-perfècte:
+    - auia umejat
+    - auies umejat
+    - auie umejat
+    - auíem umejat
+    - auíetz umejat
+    - auien umejat
+    preterit:
+    - umegè
+    - umegès o umegères
+    - umegèc
+    - umegèrem
+    - umegèretz
+    - umegèren
+    preterit anterior:
+    - auí umejat
+    - auís umejat
+    - auec umejat
+    - auérem umejat
+    - auéretz umejat
+    - auren umejat
+    futur:
+    - umejarè
+    - umejaràs
+    - umejarà
+    - umejaram
+    - umejaratz
+    - umejaràn
+    futur anterior:
+    - aurè umejat
+    - auràs umejat
+    - aurà umejat
+    - aurem umejat
+    - auretz umejat
+    - auràn umejat
+  subjunctiu:
+    present:
+    - umejaria
+    - umejaries
+    - umejarie
+    - umejaríem
+    - umejaríetz
+    - umejarien
+    passat compausat:
+    - auria umejat
+    - auries umejat
+    - aurie umejat
+    - auríem umejat
+    - auríetz umejat
+    - aurien umejat
+  imperatiu:
+    present:
+    - umeja
+    - umeges
+    - umege
+    - umegem
+    - umegetz
+    - umegen
+    passat compausat:
+    - aja umejat
+    - ages umejat
+    - age umejat
+    - ajam umejat
+    - ajatz umejat
+    - agen umejat
+    imperfècte:
+    - umegèssa
+    - umegèsses
+    - umegèsse
+    - umegèssem
+    - umegèssetz
+    - umegèssen
+    plus-que-perfècte:
+    - auessa umejat
+    - auesses umejat
+    - auesse umejat
+    - auéssem umejat
+    - auéssetz umejat
+    - auessen umejat
+notes: ''

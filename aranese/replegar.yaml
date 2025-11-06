@@ -1,0 +1,105 @@
+verb: replegar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - replegui
+    - replegues
+    - replegue
+    - replegam
+    - replegatz
+    - repleguen
+    passat compausat:
+    - è replegat
+    - as replegat
+    - a replegat
+    - auem replegat
+    - auetz replegat
+    - an replegat
+    imperfècte:
+    - replegaua o replegava
+    - replegaues o replegaves
+    - replegaue o replegave
+    - replegàuem o replegàvem
+    - replegàuetz o replegàvetz
+    - replegauen o replegaven
+    plus-que-perfècte:
+    - auia replegat
+    - auies replegat
+    - auie replegat
+    - auíem replegat
+    - auíetz replegat
+    - auien replegat
+    preterit:
+    - repleguè
+    - repleguès o repleguères
+    - repleguèc
+    - repleguèrem
+    - repleguèretz
+    - repleguèren
+    preterit anterior:
+    - auí replegat
+    - auís replegat
+    - auec replegat
+    - auérem replegat
+    - auéretz replegat
+    - auren replegat
+    futur:
+    - replegarè
+    - replegaràs
+    - replegarà
+    - replegaram
+    - replegaratz
+    - replegaràn
+    futur anterior:
+    - aurè replegat
+    - auràs replegat
+    - aurà replegat
+    - aurem replegat
+    - auretz replegat
+    - auràn replegat
+  subjunctiu:
+    present:
+    - replegaria
+    - replegaries
+    - replegarie
+    - replegaríem
+    - replegaríetz
+    - replegarien
+    passat compausat:
+    - auria replegat
+    - auries replegat
+    - aurie replegat
+    - auríem replegat
+    - auríetz replegat
+    - aurien replegat
+  imperatiu:
+    present:
+    - replega
+    - replegues
+    - replegue
+    - repleguem
+    - repleguetz
+    - repleguen
+    passat compausat:
+    - aja replegat
+    - ages replegat
+    - age replegat
+    - ajam replegat
+    - ajatz replegat
+    - agen replegat
+    imperfècte:
+    - repleguèssa
+    - repleguèsses
+    - repleguèsse
+    - repleguèssem
+    - repleguèssetz
+    - repleguèssen
+    plus-que-perfècte:
+    - auessa replegat
+    - auesses replegat
+    - auesse replegat
+    - auéssem replegat
+    - auéssetz replegat
+    - auessen replegat
+notes: ''

@@ -1,0 +1,105 @@
+verb: operar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - opèri
+    - opères
+    - opère
+    - operam
+    - operatz
+    - opèren
+    passat compausat:
+    - è operat
+    - as operat
+    - a operat
+    - auem operat
+    - auetz operat
+    - an operat
+    imperfècte:
+    - operaua o operava
+    - operaues o operaves
+    - operaue o operave
+    - operàuem o operàvem
+    - operàuetz o operàvetz
+    - operauen o operaven
+    plus-que-perfècte:
+    - auia operat
+    - auies operat
+    - auie operat
+    - auíem operat
+    - auíetz operat
+    - auien operat
+    preterit:
+    - operè
+    - operès o operères
+    - operèc
+    - operèrem
+    - operèretz
+    - operèren
+    preterit anterior:
+    - auí operat
+    - auís operat
+    - auec operat
+    - auérem operat
+    - auéretz operat
+    - auren operat
+    futur:
+    - operarè
+    - operaràs
+    - operarà
+    - operaram
+    - operaratz
+    - operaràn
+    futur anterior:
+    - aurè operat
+    - auràs operat
+    - aurà operat
+    - aurem operat
+    - auretz operat
+    - auràn operat
+  subjunctiu:
+    present:
+    - operaria
+    - operaries
+    - operarie
+    - operaríem
+    - operaríetz
+    - operarien
+    passat compausat:
+    - auria operat
+    - auries operat
+    - aurie operat
+    - auríem operat
+    - auríetz operat
+    - aurien operat
+  imperatiu:
+    present:
+    - opèra
+    - opères
+    - opère
+    - operem
+    - operetz
+    - opèren
+    passat compausat:
+    - aja operat
+    - ages operat
+    - age operat
+    - ajam operat
+    - ajatz operat
+    - agen operat
+    imperfècte:
+    - operèssa
+    - operèsses
+    - operèsse
+    - operèssem
+    - operèssetz
+    - operèssen
+    plus-que-perfècte:
+    - auessa operat
+    - auesses operat
+    - auesse operat
+    - auéssem operat
+    - auéssetz operat
+    - auessen operat
+notes: ''

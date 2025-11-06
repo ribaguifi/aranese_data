@@ -1,0 +1,105 @@
+verb: anticipar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - anticipi
+    - anticipes
+    - anticipe
+    - anticipam
+    - anticipatz
+    - anticipen
+    passat compausat:
+    - è anticipat
+    - as anticipat
+    - a anticipat
+    - auem anticipat
+    - auetz anticipat
+    - an anticipat
+    imperfècte:
+    - anticipaua o anticipava
+    - anticipaues o anticipaves
+    - anticipaue o anticipave
+    - anticipàuem o anticipàvem
+    - anticipàuetz o anticipàvetz
+    - anticipauen o anticipaven
+    plus-que-perfècte:
+    - auia anticipat
+    - auies anticipat
+    - auie anticipat
+    - auíem anticipat
+    - auíetz anticipat
+    - auien anticipat
+    preterit:
+    - anticipè
+    - anticipès o anticipères
+    - anticipèc
+    - anticipèrem
+    - anticipèretz
+    - anticipèren
+    preterit anterior:
+    - auí anticipat
+    - auís anticipat
+    - auec anticipat
+    - auérem anticipat
+    - auéretz anticipat
+    - auren anticipat
+    futur:
+    - anticiparè
+    - anticiparàs
+    - anticiparà
+    - anticiparam
+    - anticiparatz
+    - anticiparàn
+    futur anterior:
+    - aurè anticipat
+    - auràs anticipat
+    - aurà anticipat
+    - aurem anticipat
+    - auretz anticipat
+    - auràn anticipat
+  subjunctiu:
+    present:
+    - anticiparia
+    - anticiparies
+    - anticiparie
+    - anticiparíem
+    - anticiparíetz
+    - anticiparien
+    passat compausat:
+    - auria anticipat
+    - auries anticipat
+    - aurie anticipat
+    - auríem anticipat
+    - auríetz anticipat
+    - aurien anticipat
+  imperatiu:
+    present:
+    - anticipa
+    - anticipes
+    - anticipe
+    - anticipem
+    - anticipetz
+    - anticipen
+    passat compausat:
+    - aja anticipat
+    - ages anticipat
+    - age anticipat
+    - ajam anticipat
+    - ajatz anticipat
+    - agen anticipat
+    imperfècte:
+    - anticipèssa
+    - anticipèsses
+    - anticipèsse
+    - anticipèssem
+    - anticipèssetz
+    - anticipèssen
+    plus-que-perfècte:
+    - auessa anticipat
+    - auesses anticipat
+    - auesse anticipat
+    - auéssem anticipat
+    - auéssetz anticipat
+    - auessen anticipat
+notes: ''

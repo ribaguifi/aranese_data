@@ -1,0 +1,105 @@
+verb: amassar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - amassi
+    - amasses
+    - amasse
+    - amassam
+    - amassatz
+    - amassen
+    passat compausat:
+    - è amassat
+    - as amassat
+    - a amassat
+    - auem amassat
+    - auetz amassat
+    - an amassat
+    imperfècte:
+    - amassaua o amassava
+    - amassaues o amassaves
+    - amassaue o amassave
+    - amassàuem o amassàvem
+    - amassàuetz o amassàvetz
+    - amassauen o amassaven
+    plus-que-perfècte:
+    - auia amassat
+    - auies amassat
+    - auie amassat
+    - auíem amassat
+    - auíetz amassat
+    - auien amassat
+    preterit:
+    - amassè
+    - amassès o amassères
+    - amassèc
+    - amassèrem
+    - amassèretz
+    - amassèren
+    preterit anterior:
+    - auí amassat
+    - auís amassat
+    - auec amassat
+    - auérem amassat
+    - auéretz amassat
+    - auren amassat
+    futur:
+    - amassarè
+    - amassaràs
+    - amassarà
+    - amassaram
+    - amassaratz
+    - amassaràn
+    futur anterior:
+    - aurè amassat
+    - auràs amassat
+    - aurà amassat
+    - aurem amassat
+    - auretz amassat
+    - auràn amassat
+  subjunctiu:
+    present:
+    - amassaria
+    - amassaries
+    - amassarie
+    - amassaríem
+    - amassaríetz
+    - amassarien
+    passat compausat:
+    - auria amassat
+    - auries amassat
+    - aurie amassat
+    - auríem amassat
+    - auríetz amassat
+    - aurien amassat
+  imperatiu:
+    present:
+    - amassa
+    - amasses
+    - amasse
+    - amassem
+    - amassetz
+    - amassen
+    passat compausat:
+    - aja amassat
+    - ages amassat
+    - age amassat
+    - ajam amassat
+    - ajatz amassat
+    - agen amassat
+    imperfècte:
+    - amassèssa
+    - amassèsses
+    - amassèsse
+    - amassèssem
+    - amassèssetz
+    - amassèssen
+    plus-que-perfècte:
+    - auessa amassat
+    - auesses amassat
+    - auesse amassat
+    - auéssem amassat
+    - auéssetz amassat
+    - auessen amassat
+notes: ''

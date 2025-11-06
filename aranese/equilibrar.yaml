@@ -1,0 +1,105 @@
+verb: equilibrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - equilibri
+    - equilibres
+    - equilibre
+    - equilibram
+    - equilibratz
+    - equilibren
+    passat compausat:
+    - è equilibrat
+    - as equilibrat
+    - a equilibrat
+    - auem equilibrat
+    - auetz equilibrat
+    - an equilibrat
+    imperfècte:
+    - equilibraua o equilibrava
+    - equilibraues o equilibraves
+    - equilibraue o equilibrave
+    - equilibràuem o equilibràvem
+    - equilibràuetz o equilibràvetz
+    - equilibrauen o equilibraven
+    plus-que-perfècte:
+    - auia equilibrat
+    - auies equilibrat
+    - auie equilibrat
+    - auíem equilibrat
+    - auíetz equilibrat
+    - auien equilibrat
+    preterit:
+    - equilibrè
+    - equilibrès o equilibrères
+    - equilibrèc
+    - equilibrèrem
+    - equilibrèretz
+    - equilibrèren
+    preterit anterior:
+    - auí equilibrat
+    - auís equilibrat
+    - auec equilibrat
+    - auérem equilibrat
+    - auéretz equilibrat
+    - auren equilibrat
+    futur:
+    - equilibrarè
+    - equilibraràs
+    - equilibrarà
+    - equilibraram
+    - equilibraratz
+    - equilibraràn
+    futur anterior:
+    - aurè equilibrat
+    - auràs equilibrat
+    - aurà equilibrat
+    - aurem equilibrat
+    - auretz equilibrat
+    - auràn equilibrat
+  subjunctiu:
+    present:
+    - equilibraria
+    - equilibraries
+    - equilibrarie
+    - equilibraríem
+    - equilibraríetz
+    - equilibrarien
+    passat compausat:
+    - auria equilibrat
+    - auries equilibrat
+    - aurie equilibrat
+    - auríem equilibrat
+    - auríetz equilibrat
+    - aurien equilibrat
+  imperatiu:
+    present:
+    - equilibra
+    - equilibres
+    - equilibre
+    - equilibrem
+    - equilibretz
+    - equilibren
+    passat compausat:
+    - aja equilibrat
+    - ages equilibrat
+    - age equilibrat
+    - ajam equilibrat
+    - ajatz equilibrat
+    - agen equilibrat
+    imperfècte:
+    - equilibrèssa
+    - equilibrèsses
+    - equilibrèsse
+    - equilibrèssem
+    - equilibrèssetz
+    - equilibrèssen
+    plus-que-perfècte:
+    - auessa equilibrat
+    - auesses equilibrat
+    - auesse equilibrat
+    - auéssem equilibrat
+    - auéssetz equilibrat
+    - auessen equilibrat
+notes: ''

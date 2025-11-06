@@ -1,0 +1,105 @@
+verb: endonviar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - endónvii
+    - endónvies
+    - endónvie
+    - endonviam
+    - endonviatz
+    - endónvien
+    passat compausat:
+    - è endonviat
+    - as endonviat
+    - a endonviat
+    - auem endonviat
+    - auetz endonviat
+    - an endonviat
+    imperfècte:
+    - endonviaua o endonviava
+    - endonviaues o endonviaves
+    - endonviaue o endonviave
+    - endonviàuem o endonviàvem
+    - endonviàuetz o endonviàvetz
+    - endonviauen o endonviaven
+    plus-que-perfècte:
+    - auia endonviat
+    - auies endonviat
+    - auie endonviat
+    - auíem endonviat
+    - auíetz endonviat
+    - auien endonviat
+    preterit:
+    - endonviè
+    - endonviès o endonvières
+    - endonvièc
+    - endonvièrem
+    - endonvièretz
+    - endonvièren
+    preterit anterior:
+    - auí endonviat
+    - auís endonviat
+    - auec endonviat
+    - auérem endonviat
+    - auéretz endonviat
+    - auren endonviat
+    futur:
+    - endonviarè
+    - endonviaràs
+    - endonviarà
+    - endonviaram
+    - endonviaratz
+    - endonviaràn
+    futur anterior:
+    - aurè endonviat
+    - auràs endonviat
+    - aurà endonviat
+    - aurem endonviat
+    - auretz endonviat
+    - auràn endonviat
+  subjunctiu:
+    present:
+    - endonviaria
+    - endonviaries
+    - endonviarie
+    - endonviaríem
+    - endonviaríetz
+    - endonviarien
+    passat compausat:
+    - auria endonviat
+    - auries endonviat
+    - aurie endonviat
+    - auríem endonviat
+    - auríetz endonviat
+    - aurien endonviat
+  imperatiu:
+    present:
+    - endónvia
+    - endónvies
+    - endónvie
+    - endonviem
+    - endonvietz
+    - endónvien
+    passat compausat:
+    - aja endonviat
+    - ages endonviat
+    - age endonviat
+    - ajam endonviat
+    - ajatz endonviat
+    - agen endonviat
+    imperfècte:
+    - endonvièssa
+    - endonvièsses
+    - endonvièsse
+    - endonvièssem
+    - endonvièssetz
+    - endonvièssen
+    plus-que-perfècte:
+    - auessa endonviat
+    - auesses endonviat
+    - auesse endonviat
+    - auéssem endonviat
+    - auéssetz endonviat
+    - auessen endonviat
+notes: ''

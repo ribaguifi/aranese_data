@@ -1,0 +1,105 @@
+verb: abjurar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - abjuri
+    - abjures
+    - abjure
+    - abjuram
+    - abjuratz
+    - abjuren
+    passat compausat:
+    - è abjurat
+    - as abjurat
+    - a abjurat
+    - auem abjurat
+    - auetz abjurat
+    - an abjurat
+    imperfècte:
+    - abjuraua o abjurava
+    - abjuraues o abjuraves
+    - abjuraue o abjurave
+    - abjuràuem o abjuràvem
+    - abjuràuetz o abjuràvetz
+    - abjurauen o abjuraven
+    plus-que-perfècte:
+    - auia abjurat
+    - auies abjurat
+    - auie abjurat
+    - auíem abjurat
+    - auíetz abjurat
+    - auien abjurat
+    preterit:
+    - abjurè
+    - abjurès o abjurères
+    - abjurèc
+    - abjurèrem
+    - abjurèretz
+    - abjurèren
+    preterit anterior:
+    - auí abjurat
+    - auís abjurat
+    - auec abjurat
+    - auérem abjurat
+    - auéretz abjurat
+    - auren abjurat
+    futur:
+    - abjurarè
+    - abjuraràs
+    - abjurarà
+    - abjuraram
+    - abjuraratz
+    - abjuraràn
+    futur anterior:
+    - aurè abjurat
+    - auràs abjurat
+    - aurà abjurat
+    - aurem abjurat
+    - auretz abjurat
+    - auràn abjurat
+  subjunctiu:
+    present:
+    - abjuraria
+    - abjuraries
+    - abjurarie
+    - abjuraríem
+    - abjuraríetz
+    - abjurarien
+    passat compausat:
+    - auria abjurat
+    - auries abjurat
+    - aurie abjurat
+    - auríem abjurat
+    - auríetz abjurat
+    - aurien abjurat
+  imperatiu:
+    present:
+    - abjura
+    - abjures
+    - abjure
+    - abjurem
+    - abjuretz
+    - abjuren
+    passat compausat:
+    - aja abjurat
+    - ages abjurat
+    - age abjurat
+    - ajam abjurat
+    - ajatz abjurat
+    - agen abjurat
+    imperfècte:
+    - abjurèssa
+    - abjurèsses
+    - abjurèsse
+    - abjurèssem
+    - abjurèssetz
+    - abjurèssen
+    plus-que-perfècte:
+    - auessa abjurat
+    - auesses abjurat
+    - auesse abjurat
+    - auéssem abjurat
+    - auéssetz abjurat
+    - auessen abjurat
+notes: ''

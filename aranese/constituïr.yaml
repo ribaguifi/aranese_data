@@ -1,0 +1,105 @@
+verb: constituïr
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - constituïsqui
+    - constituïsses
+    - constituís
+    - constituïm
+    - constituïtz
+    - constituïssen
+    passat compausat:
+    - è constituït
+    - as constituït
+    - a constituït
+    - auem constituït
+    - auetz constituït
+    - an constituït
+    imperfècte:
+    - constituïa o constituïva
+    - constituïes o constituïves
+    - constituïe o constituïve
+    - constituíem o constituívem
+    - constituíetz o constituívetz
+    - constituïen o constituïven
+    plus-que-perfècte:
+    - auia constituït
+    - auies constituït
+    - auie constituït
+    - auíem constituït
+    - auíetz constituït
+    - auien constituït
+    preterit:
+    - constituí
+    - constituís o constituïres
+    - constituïc
+    - constituírem
+    - constituíretz
+    - constituïren
+    preterit anterior:
+    - auí constituït
+    - auís constituït
+    - auec constituït
+    - auérem constituït
+    - auéretz constituït
+    - auren constituït
+    futur:
+    - constituïré
+    - constituïràs
+    - constituïrà
+    - constituïram
+    - constituïratz
+    - constituïràn
+    futur anterior:
+    - aurè constituït
+    - auràs constituït
+    - aurà constituït
+    - aurem constituït
+    - auretz constituït
+    - auràn constituït
+  subjunctiu:
+    present:
+    - constituïria
+    - constituïries
+    - constituïrie
+    - constituïríem
+    - constituïríetz
+    - constituïrien
+    passat compausat:
+    - auria constituït
+    - auries constituït
+    - aurie constituït
+    - auríem constituït
+    - auríetz constituït
+    - aurien constituït
+  imperatiu:
+    present:
+    - constituïsca
+    - constituïsques
+    - constituïsque
+    - constituïsgam
+    - constituïsgatz
+    - constituïsquen
+    passat compausat:
+    - aja constituït
+    - ages constituït
+    - age constituït
+    - ajam constituït
+    - ajatz constituït
+    - agen constituït
+    imperfècte:
+    - constituïssa
+    - constituïsses
+    - constituïsse
+    - constituíssem
+    - constituíssetz
+    - constituïssen
+    plus-que-perfècte:
+    - auessa constituït
+    - auesses constituït
+    - auesse constituït
+    - auéssem constituït
+    - auéssetz constituït
+    - auessen constituït
+notes: ''

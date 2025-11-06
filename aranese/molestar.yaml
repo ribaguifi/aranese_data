@@ -1,0 +1,105 @@
+verb: molestar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - molèsti
+    - molèstes
+    - molèste
+    - molestam
+    - molestatz
+    - molèsten
+    passat compausat:
+    - è molestat
+    - as molestat
+    - a molestat
+    - auem molestat
+    - auetz molestat
+    - an molestat
+    imperfècte:
+    - molestaua o molestava
+    - molestaues o molestaves
+    - molestaue o molestave
+    - molestàuem o molestàvem
+    - molestàuetz o molestàvetz
+    - molestauen o molestaven
+    plus-que-perfècte:
+    - auia molestat
+    - auies molestat
+    - auie molestat
+    - auíem molestat
+    - auíetz molestat
+    - auien molestat
+    preterit:
+    - molestè
+    - molestès o molestères
+    - molestèc
+    - molestèrem
+    - molestèretz
+    - molestèren
+    preterit anterior:
+    - auí molestat
+    - auís molestat
+    - auec molestat
+    - auérem molestat
+    - auéretz molestat
+    - auren molestat
+    futur:
+    - molestarè
+    - molestaràs
+    - molestarà
+    - molestaram
+    - molestaratz
+    - molestaràn
+    futur anterior:
+    - aurè molestat
+    - auràs molestat
+    - aurà molestat
+    - aurem molestat
+    - auretz molestat
+    - auràn molestat
+  subjunctiu:
+    present:
+    - molestaria
+    - molestaries
+    - molestarie
+    - molestaríem
+    - molestaríetz
+    - molestarien
+    passat compausat:
+    - auria molestat
+    - auries molestat
+    - aurie molestat
+    - auríem molestat
+    - auríetz molestat
+    - aurien molestat
+  imperatiu:
+    present:
+    - molèsta
+    - molèstes
+    - molèste
+    - molestem
+    - molestetz
+    - molèsten
+    passat compausat:
+    - aja molestat
+    - ages molestat
+    - age molestat
+    - ajam molestat
+    - ajatz molestat
+    - agen molestat
+    imperfècte:
+    - molestèssa
+    - molestèsses
+    - molestèsse
+    - molestèssem
+    - molestèssetz
+    - molestèssen
+    plus-que-perfècte:
+    - auessa molestat
+    - auesses molestat
+    - auesse molestat
+    - auéssem molestat
+    - auéssetz molestat
+    - auessen molestat
+notes: ''

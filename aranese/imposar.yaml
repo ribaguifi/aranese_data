@@ -1,0 +1,105 @@
+verb: imposar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - impòsi
+    - impòses
+    - impòse
+    - imposam
+    - imposatz
+    - impòsen
+    passat compausat:
+    - è imposat
+    - as imposat
+    - a imposat
+    - auem imposat
+    - auetz imposat
+    - an imposat
+    imperfècte:
+    - imposaua o imposava
+    - imposaues o imposaves
+    - imposaue o imposave
+    - imposàuem o imposàvem
+    - imposàuetz o imposàvetz
+    - imposauen o imposaven
+    plus-que-perfècte:
+    - auia imposat
+    - auies imposat
+    - auie imposat
+    - auíem imposat
+    - auíetz imposat
+    - auien imposat
+    preterit:
+    - imposè
+    - imposès o imposères
+    - imposèc
+    - imposèrem
+    - imposèretz
+    - imposèren
+    preterit anterior:
+    - auí imposat
+    - auís imposat
+    - auec imposat
+    - auérem imposat
+    - auéretz imposat
+    - auren imposat
+    futur:
+    - imposarè
+    - imposaràs
+    - imposarà
+    - imposaram
+    - imposaratz
+    - imposaràn
+    futur anterior:
+    - aurè imposat
+    - auràs imposat
+    - aurà imposat
+    - aurem imposat
+    - auretz imposat
+    - auràn imposat
+  subjunctiu:
+    present:
+    - imposaria
+    - imposaries
+    - imposarie
+    - imposaríem
+    - imposaríetz
+    - imposarien
+    passat compausat:
+    - auria imposat
+    - auries imposat
+    - aurie imposat
+    - auríem imposat
+    - auríetz imposat
+    - aurien imposat
+  imperatiu:
+    present:
+    - impòsa
+    - impòses
+    - impòse
+    - imposem
+    - imposetz
+    - impòsen
+    passat compausat:
+    - aja imposat
+    - ages imposat
+    - age imposat
+    - ajam imposat
+    - ajatz imposat
+    - agen imposat
+    imperfècte:
+    - imposèssa
+    - imposèsses
+    - imposèsse
+    - imposèssem
+    - imposèssetz
+    - imposèssen
+    plus-que-perfècte:
+    - auessa imposat
+    - auesses imposat
+    - auesse imposat
+    - auéssem imposat
+    - auéssetz imposat
+    - auessen imposat
+notes: ''

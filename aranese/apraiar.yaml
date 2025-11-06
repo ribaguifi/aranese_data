@@ -1,0 +1,105 @@
+verb: apraiar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - apraii
+    - apraies
+    - apraie
+    - apraiam
+    - apraiatz
+    - apraien
+    passat compausat:
+    - è apraiat
+    - as apraiat
+    - a apraiat
+    - auem apraiat
+    - auetz apraiat
+    - an apraiat
+    imperfècte:
+    - apraiaua o apraiava
+    - apraiaues o apraiaves
+    - apraiaue o apraiave
+    - apraiàuem o apraiàvem
+    - apraiàuetz o apraiàvetz
+    - apraiauen o apraiaven
+    plus-que-perfècte:
+    - auia apraiat
+    - auies apraiat
+    - auie apraiat
+    - auíem apraiat
+    - auíetz apraiat
+    - auien apraiat
+    preterit:
+    - apraiè
+    - apraiès o apraières
+    - apraièc
+    - apraièrem
+    - apraièretz
+    - apraièren
+    preterit anterior:
+    - auí apraiat
+    - auís apraiat
+    - auec apraiat
+    - auérem apraiat
+    - auéretz apraiat
+    - auren apraiat
+    futur:
+    - apraiarè
+    - apraiaràs
+    - apraiarà
+    - apraiaram
+    - apraiaratz
+    - apraiaràn
+    futur anterior:
+    - aurè apraiat
+    - auràs apraiat
+    - aurà apraiat
+    - aurem apraiat
+    - auretz apraiat
+    - auràn apraiat
+  subjunctiu:
+    present:
+    - apraiaria
+    - apraiaries
+    - apraiarie
+    - apraiaríem
+    - apraiaríetz
+    - apraiarien
+    passat compausat:
+    - auria apraiat
+    - auries apraiat
+    - aurie apraiat
+    - auríem apraiat
+    - auríetz apraiat
+    - aurien apraiat
+  imperatiu:
+    present:
+    - apraia
+    - apraies
+    - apraie
+    - apraiem
+    - apraietz
+    - apraien
+    passat compausat:
+    - aja apraiat
+    - ages apraiat
+    - age apraiat
+    - ajam apraiat
+    - ajatz apraiat
+    - agen apraiat
+    imperfècte:
+    - apraièssa
+    - apraièsses
+    - apraièsse
+    - apraièssem
+    - apraièssetz
+    - apraièssen
+    plus-que-perfècte:
+    - auessa apraiat
+    - auesses apraiat
+    - auesse apraiat
+    - auéssem apraiat
+    - auéssetz apraiat
+    - auessen apraiat
+notes: ''

@@ -1,0 +1,105 @@
+verb: fascinar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - fascini
+    - fascines
+    - fascine
+    - fascinam
+    - fascinatz
+    - fascinen
+    passat compausat:
+    - è fascinat
+    - as fascinat
+    - a fascinat
+    - auem fascinat
+    - auetz fascinat
+    - an fascinat
+    imperfècte:
+    - fascinaua o fascinava
+    - fascinaues o fascinaves
+    - fascinaue o fascinave
+    - fascinàuem o fascinàvem
+    - fascinàuetz o fascinàvetz
+    - fascinauen o fascinaven
+    plus-que-perfècte:
+    - auia fascinat
+    - auies fascinat
+    - auie fascinat
+    - auíem fascinat
+    - auíetz fascinat
+    - auien fascinat
+    preterit:
+    - fascinè
+    - fascinès o fascinères
+    - fascinèc
+    - fascinèrem
+    - fascinèretz
+    - fascinèren
+    preterit anterior:
+    - auí fascinat
+    - auís fascinat
+    - auec fascinat
+    - auérem fascinat
+    - auéretz fascinat
+    - auren fascinat
+    futur:
+    - fascinarè
+    - fascinaràs
+    - fascinarà
+    - fascinaram
+    - fascinaratz
+    - fascinaràn
+    futur anterior:
+    - aurè fascinat
+    - auràs fascinat
+    - aurà fascinat
+    - aurem fascinat
+    - auretz fascinat
+    - auràn fascinat
+  subjunctiu:
+    present:
+    - fascinaria
+    - fascinaries
+    - fascinarie
+    - fascinaríem
+    - fascinaríetz
+    - fascinarien
+    passat compausat:
+    - auria fascinat
+    - auries fascinat
+    - aurie fascinat
+    - auríem fascinat
+    - auríetz fascinat
+    - aurien fascinat
+  imperatiu:
+    present:
+    - fascina
+    - fascines
+    - fascine
+    - fascinem
+    - fascinetz
+    - fascinen
+    passat compausat:
+    - aja fascinat
+    - ages fascinat
+    - age fascinat
+    - ajam fascinat
+    - ajatz fascinat
+    - agen fascinat
+    imperfècte:
+    - fascinèssa
+    - fascinèsses
+    - fascinèsse
+    - fascinèssem
+    - fascinèssetz
+    - fascinèssen
+    plus-que-perfècte:
+    - auessa fascinat
+    - auesses fascinat
+    - auesse fascinat
+    - auéssem fascinat
+    - auéssetz fascinat
+    - auessen fascinat
+notes: ''

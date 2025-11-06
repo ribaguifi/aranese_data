@@ -1,0 +1,105 @@
+verb: bàter
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - bati
+    - bates
+    - bat
+    - batem
+    - batetz
+    - baten
+    passat compausat:
+    - è batut
+    - as batut
+    - a batut
+    - auem batut
+    - auetz batut
+    - an batut
+    imperfècte:
+    - batia o bateva
+    - baties o bateves
+    - batie o bateve
+    - batíem o batévem
+    - batíetz o batévetz
+    - batien o bateven
+    plus-que-perfècte:
+    - auia batut
+    - auies batut
+    - auie batut
+    - auíem batut
+    - auíetz batut
+    - auien batut
+    preterit:
+    - batí
+    - batís o bateres
+    - batec
+    - batérem
+    - batéretz
+    - bateren
+    preterit anterior:
+    - auí batut
+    - auís batut
+    - auec batut
+    - auérem batut
+    - auéretz batut
+    - auren batut
+    futur:
+    - baterè
+    - bateràs
+    - baterà
+    - bateram
+    - bateratz
+    - bateràn
+    futur anterior:
+    - aurè batut
+    - auràs batut
+    - aurà batut
+    - aurem batut
+    - auretz batut
+    - auràn batut
+  subjunctiu:
+    present:
+    - bateria
+    - bateries
+    - baterie
+    - bateríem
+    - bateríetz
+    - baterien
+    passat compausat:
+    - auria batut
+    - auries batut
+    - aurie batut
+    - auríem batut
+    - auríetz batut
+    - aurien batut
+  imperatiu:
+    present:
+    - bata
+    - bates
+    - bate
+    - batam
+    - batatz
+    - baten
+    passat compausat:
+    - aja batut
+    - ages batut
+    - age batut
+    - ajam batut
+    - ajatz batut
+    - agen batut
+    imperfècte:
+    - batessa
+    - batesses
+    - batesse
+    - batéssem
+    - batéssetz
+    - batessen
+    plus-que-perfècte:
+    - auessa batut
+    - auesses batut
+    - auesse batut
+    - auéssem batut
+    - auéssetz batut
+    - auessen batut
+notes: ''

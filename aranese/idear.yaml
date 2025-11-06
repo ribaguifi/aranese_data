@@ -1,0 +1,105 @@
+verb: idear
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ideï
+    - idees
+    - idee
+    - ideam
+    - ideatz
+    - ideen
+    passat compausat:
+    - è ideat
+    - as ideat
+    - a ideat
+    - auem ideat
+    - auetz ideat
+    - an ideat
+    imperfècte:
+    - ideaua o ideava
+    - ideaues o ideaves
+    - ideaue o ideave
+    - ideàuem o ideàvem
+    - ideàuetz o ideàvetz
+    - ideauen o ideaven
+    plus-que-perfècte:
+    - auia ideat
+    - auies ideat
+    - auie ideat
+    - auíem ideat
+    - auíetz ideat
+    - auien ideat
+    preterit:
+    - ideè
+    - ideès o ideères
+    - ideèc
+    - ideèrem
+    - ideèretz
+    - ideèren
+    preterit anterior:
+    - auí ideat
+    - auís ideat
+    - auec ideat
+    - auérem ideat
+    - auéretz ideat
+    - auren ideat
+    futur:
+    - idearè
+    - idearàs
+    - idearà
+    - idearam
+    - idearatz
+    - idearàn
+    futur anterior:
+    - aurè ideat
+    - auràs ideat
+    - aurà ideat
+    - aurem ideat
+    - auretz ideat
+    - auràn ideat
+  subjunctiu:
+    present:
+    - idearia
+    - idearies
+    - idearie
+    - idearíem
+    - idearíetz
+    - idearien
+    passat compausat:
+    - auria ideat
+    - auries ideat
+    - aurie ideat
+    - auríem ideat
+    - auríetz ideat
+    - aurien ideat
+  imperatiu:
+    present:
+    - idea
+    - idees
+    - idee
+    - ideem
+    - ideetz
+    - ideen
+    passat compausat:
+    - aja ideat
+    - ages ideat
+    - age ideat
+    - ajam ideat
+    - ajatz ideat
+    - agen ideat
+    imperfècte:
+    - ideèssa
+    - ideèsses
+    - ideèsse
+    - ideèssem
+    - ideèssetz
+    - ideèssen
+    plus-que-perfècte:
+    - auessa ideat
+    - auesses ideat
+    - auesse ideat
+    - auéssem ideat
+    - auéssetz ideat
+    - auessen ideat
+notes: ''

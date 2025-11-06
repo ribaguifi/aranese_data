@@ -1,0 +1,105 @@
+verb: manhagar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - manhagui
+    - manhagues
+    - manhague
+    - manhagam
+    - manhagatz
+    - manhaguen
+    passat compausat:
+    - è manhagat
+    - as manhagat
+    - a manhagat
+    - auem manhagat
+    - auetz manhagat
+    - an manhagat
+    imperfècte:
+    - manhagaua o manhagava
+    - manhagaues o manhagaves
+    - manhagaue o manhagave
+    - manhagàuem o manhagàvem
+    - manhagàuetz o manhagàvetz
+    - manhagauen o manhagaven
+    plus-que-perfècte:
+    - auia manhagat
+    - auies manhagat
+    - auie manhagat
+    - auíem manhagat
+    - auíetz manhagat
+    - auien manhagat
+    preterit:
+    - manhaguè
+    - manhaguès o manhaguères
+    - manhaguèc
+    - manhaguèm
+    - manhaguètz
+    - manhaguèren
+    preterit anterior:
+    - auí manhagat
+    - auís manhagat
+    - auec manhagat
+    - auérem manhagat
+    - auéretz manhagat
+    - auren manhagat
+    futur:
+    - manhagarè
+    - manhagaràs
+    - manhagarà
+    - manhagaram
+    - manhagaratz
+    - manhagaràn
+    futur anterior:
+    - aurè manhagat
+    - auràs manhagat
+    - aurà manhagat
+    - aurem manhagat
+    - auretz manhagat
+    - auràn manhagat
+  subjunctiu:
+    present:
+    - manhagaria
+    - manhagaries
+    - manhagarie
+    - manhagaríem
+    - manhagaríetz
+    - manhagarien
+    passat compausat:
+    - auria manhagat
+    - auries manhagat
+    - aurie manhagat
+    - auríem manhagat
+    - auríetz manhagat
+    - aurien manhagat
+  imperatiu:
+    present:
+    - manhaga
+    - manhagues
+    - manhague
+    - manhaguem
+    - manhaguetz
+    - manhaguen
+    passat compausat:
+    - aja manhagat
+    - ages manhagat
+    - age manhagat
+    - ajam manhagat
+    - ajatz manhagat
+    - agen manhagat
+    imperfècte:
+    - manhaguèssa
+    - manhaguèsses
+    - manhaguèsse
+    - manhaguèssem
+    - manhaguèssetz
+    - manhaguèssen
+    plus-que-perfècte:
+    - auessa manhagat
+    - auesses manhagat
+    - auesse manhagat
+    - auéssem manhagat
+    - auéssetz manhagat
+    - auessen manhagat
+notes: ''

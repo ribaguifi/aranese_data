@@ -1,0 +1,105 @@
+verb: amagar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - amagui
+    - amagues
+    - amague
+    - amagam
+    - amagatz
+    - amaguen
+    passat compausat:
+    - è amagat
+    - as amagat
+    - a amagat
+    - auem amagat
+    - auetz amagat
+    - an amagat
+    imperfècte:
+    - amagaua o amagava
+    - amagaues o amagaves
+    - amagaue o amagave
+    - amagàuem o amagàvem
+    - amagàuetz o amagàvetz
+    - amagauen o amagaven
+    plus-que-perfècte:
+    - auia amagat
+    - auies amagat
+    - auie amagat
+    - auíem amagat
+    - auíetz amagat
+    - auien amagat
+    preterit:
+    - amaguè
+    - amaguès o amaguères
+    - amaguèc
+    - amaguèm
+    - amaguètz
+    - amaguèren
+    preterit anterior:
+    - auí amagat
+    - auís amagat
+    - auec amagat
+    - auérem amagat
+    - auéretz amagat
+    - auren amagat
+    futur:
+    - amagarè
+    - amagaràs
+    - amagarà
+    - amagaram
+    - amagaratz
+    - amagaràn
+    futur anterior:
+    - aurè amagat
+    - auràs amagat
+    - aurà amagat
+    - aurem amagat
+    - auretz amagat
+    - auràn amagat
+  subjunctiu:
+    present:
+    - amagaria
+    - amagaries
+    - amagarie
+    - amagaríem
+    - amagaríetz
+    - amagarien
+    passat compausat:
+    - auria amagat
+    - auries amagat
+    - aurie amagat
+    - auríem amagat
+    - auríetz amagat
+    - aurien amagat
+  imperatiu:
+    present:
+    - amaga
+    - amagues
+    - amague
+    - amaguem
+    - amaguetz
+    - amaguen
+    passat compausat:
+    - aja amagat
+    - ages amagat
+    - age amagat
+    - ajam amagat
+    - ajatz amagat
+    - agen amagat
+    imperfècte:
+    - amaguèssa
+    - amaguèsses
+    - amaguèsse
+    - amaguèssem
+    - amaguèssetz
+    - amaguèssen
+    plus-que-perfècte:
+    - auessa amagat
+    - auesses amagat
+    - auesse amagat
+    - auéssem amagat
+    - auéssetz amagat
+    - auessen amagat
+notes: ''

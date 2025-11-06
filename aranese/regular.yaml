@@ -1,0 +1,105 @@
+verb: regular
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - reguli
+    - regules
+    - regule
+    - regulam
+    - regulatz
+    - regulen
+    passat compausat:
+    - è regulat
+    - as regulat
+    - a regulat
+    - auem regulat
+    - auetz regulat
+    - an regulat
+    imperfècte:
+    - regulaua o regulava
+    - regulaues o regulaves
+    - regulaue o regulave
+    - regulàuem o regulàvem
+    - regulàuetz o regulàvetz
+    - regulauen o regulaven
+    plus-que-perfècte:
+    - auia regulat
+    - auies regulat
+    - auie regulat
+    - auíem regulat
+    - auíetz regulat
+    - auien regulat
+    preterit:
+    - regulè
+    - regulès o regulères
+    - regulèc
+    - regulèrem
+    - regulèretz
+    - regulèren
+    preterit anterior:
+    - auí regulat
+    - auís regulat
+    - auec regulat
+    - auérem regulat
+    - auéretz regulat
+    - auren regulat
+    futur:
+    - regularè
+    - regularàs
+    - regularà
+    - regularam
+    - regularatz
+    - regularàn
+    futur anterior:
+    - aurè regulat
+    - auràs regulat
+    - aurà regulat
+    - aurem regulat
+    - auretz regulat
+    - auràn regulat
+  subjunctiu:
+    present:
+    - regularia
+    - regularies
+    - regularie
+    - regularíem
+    - regularíetz
+    - regularien
+    passat compausat:
+    - auria regulat
+    - auries regulat
+    - aurie regulat
+    - auríem regulat
+    - auríetz regulat
+    - aurien regulat
+  imperatiu:
+    present:
+    - regula
+    - regules
+    - regule
+    - regulem
+    - reguletz
+    - regulen
+    passat compausat:
+    - aja regulat
+    - ages regulat
+    - age regulat
+    - ajam regulat
+    - ajatz regulat
+    - agen regulat
+    imperfècte:
+    - regulèssa
+    - regulèsses
+    - regulèsse
+    - regulèssem
+    - regulèssetz
+    - regulèssen
+    plus-que-perfècte:
+    - auessa regulat
+    - auesses regulat
+    - auesse regulat
+    - auéssem regulat
+    - auéssetz regulat
+    - auessen regulat
+notes: ''

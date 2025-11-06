@@ -1,0 +1,105 @@
+verb: perhumar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - perhumi
+    - perhumes
+    - perhume
+    - perhumam
+    - perhumatz
+    - perhumen
+    passat compausat:
+    - è perhumat
+    - as perhumat
+    - a perhumat
+    - auem perhumat
+    - auetz perhumat
+    - an perhumat
+    imperfècte:
+    - perhumaua o perhumava
+    - perhumaues o perhumaves
+    - perhumaue o perhumave
+    - perhumàuem o perhumàvem
+    - perhumàuetz o perhumàvetz
+    - perhumauen o perhumaven
+    plus-que-perfècte:
+    - auia perhumat
+    - auies perhumat
+    - auie perhumat
+    - auíem perhumat
+    - auíetz perhumat
+    - auien perhumat
+    preterit:
+    - perhumè
+    - perhumès o perhumères
+    - perhumèc
+    - perhumèrem
+    - perhumèretz
+    - perhumèren
+    preterit anterior:
+    - auí perhumat
+    - auís perhumat
+    - auec perhumat
+    - auérem perhumat
+    - auéretz perhumat
+    - auren perhumat
+    futur:
+    - perhumarè
+    - perhumaràs
+    - perhumarà
+    - perhumaram
+    - perhumaratz
+    - perhumaràn
+    futur anterior:
+    - aurè perhumat
+    - auràs perhumat
+    - aurà perhumat
+    - aurem perhumat
+    - auretz perhumat
+    - auràn perhumat
+  subjunctiu:
+    present:
+    - perhumaria
+    - perhumaries
+    - perhumarie
+    - perhumaríem
+    - perhumaríetz
+    - perhumarien
+    passat compausat:
+    - auria perhumat
+    - auries perhumat
+    - aurie perhumat
+    - auríem perhumat
+    - auríetz perhumat
+    - aurien perhumat
+  imperatiu:
+    present:
+    - perhuma
+    - perhumes
+    - perhume
+    - perhumem
+    - perhumetz
+    - perhumen
+    passat compausat:
+    - aja perhumat
+    - ages perhumat
+    - age perhumat
+    - ajam perhumat
+    - ajatz perhumat
+    - agen perhumat
+    imperfècte:
+    - perhumèssa
+    - perhumèsses
+    - perhumèsse
+    - perhumèssem
+    - perhumèssetz
+    - perhumèssen
+    plus-que-perfècte:
+    - auessa perhumat
+    - auesses perhumat
+    - auesse perhumat
+    - auéssem perhumat
+    - auéssetz perhumat
+    - auessen perhumat
+notes: ''

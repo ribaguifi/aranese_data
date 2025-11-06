@@ -1,0 +1,105 @@
+verb: certificar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - certifiqui
+    - certifiques
+    - certifique
+    - certificam
+    - certificatz
+    - certifiquen
+    passat compausat:
+    - è certificat
+    - as certificat
+    - a certificat
+    - auem certificat
+    - auetz certificat
+    - an certificat
+    imperfècte:
+    - certificaua o certificava
+    - certificaues o certificaves
+    - certificaue o certificave
+    - certificàuem o certificàvem
+    - certificàuetz o certificàvetz
+    - certificauen o certificaven
+    plus-que-perfècte:
+    - auia certificat
+    - auies certificat
+    - auie certificat
+    - auíem certificat
+    - auíetz certificat
+    - auien certificat
+    preterit:
+    - certifiquè
+    - certifiquès o certifiquères
+    - certifiquèc
+    - certifiquèrem
+    - certifiquèretz
+    - certifiquèren
+    preterit anterior:
+    - auí certificat
+    - auís certificat
+    - auec certificat
+    - auérem certificat
+    - auéretz certificat
+    - auren certificat
+    futur:
+    - certificarè
+    - certificaràs
+    - certificarà
+    - certificaram
+    - certificaratz
+    - certificaràn
+    futur anterior:
+    - aurè certificat
+    - auràs certificat
+    - aurà certificat
+    - aurem certificat
+    - auretz certificat
+    - auràn certificat
+  subjunctiu:
+    present:
+    - certificaria
+    - certificaries
+    - certificarie
+    - certificaríem
+    - certificaríetz
+    - certificarien
+    passat compausat:
+    - auria certificat
+    - auries certificat
+    - aurie certificat
+    - auríem certificat
+    - auríetz certificat
+    - aurien certificat
+  imperatiu:
+    present:
+    - certifica
+    - certifiques
+    - certifique
+    - certifiquem
+    - certifiquetz
+    - certifiquen
+    passat compausat:
+    - aja certificat
+    - ages certificat
+    - age certificat
+    - ajam certificat
+    - ajatz certificat
+    - agen certificat
+    imperfècte:
+    - certifiquèssa
+    - certifiquèsses
+    - certifiquèsse
+    - certifiquèssem
+    - certifiquèssetz
+    - certifiquèssen
+    plus-que-perfècte:
+    - auessa certificat
+    - auesses certificat
+    - auesse certificat
+    - auéssem certificat
+    - auéssetz certificat
+    - auessen certificat
+notes: ''

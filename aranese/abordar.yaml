@@ -1,0 +1,105 @@
+verb: abordar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - abòrdi
+    - abòrdes
+    - abòrde
+    - abordam
+    - abordatz
+    - abòrden
+    passat compausat:
+    - è abordat
+    - as abordat
+    - a abordat
+    - auem abordat
+    - auetz abordat
+    - an abordat
+    imperfècte:
+    - abordaua o abordava
+    - abordaues o abordaves
+    - abordaue o abordave
+    - abordàuem o abordàvem
+    - abordàuetz o abordàvetz
+    - abordauen o abordaven
+    plus-que-perfècte:
+    - auia abordat
+    - auies abordat
+    - auie abordat
+    - auíem abordat
+    - auíetz abordat
+    - auien abordat
+    preterit:
+    - abordè
+    - abordès o abordères
+    - abordèc
+    - abordèrem
+    - abordèretz
+    - abordèren
+    preterit anterior:
+    - auí abordat
+    - auís abordat
+    - auec abordat
+    - auérem abordat
+    - auéretz abordat
+    - auren abordat
+    futur:
+    - abordarè
+    - abordaràs
+    - abordarà
+    - abordaram
+    - abordaratz
+    - abordaràn
+    futur anterior:
+    - aurè abordat
+    - auràs abordat
+    - aurà abordat
+    - aurem abordat
+    - auretz abordat
+    - auràn abordat
+  subjunctiu:
+    present:
+    - abordaria
+    - abordaries
+    - abordarie
+    - abordaríem
+    - abordaríetz
+    - abordarien
+    passat compausat:
+    - auria abordat
+    - auries abordat
+    - aurie abordat
+    - auríem abordat
+    - auríetz abordat
+    - aurien abordat
+  imperatiu:
+    present:
+    - abòrda
+    - abòrdes
+    - abòrde
+    - abordem
+    - abordetz
+    - abòrden
+    passat compausat:
+    - aja abordat
+    - ages abordat
+    - age abordat
+    - ajam abordat
+    - ajatz abordat
+    - agen abordat
+    imperfècte:
+    - abordèssa
+    - abordèsses
+    - abordèsse
+    - abordèssem
+    - abordèssetz
+    - abordèssen
+    plus-que-perfècte:
+    - auessa abordat
+    - auesses abordat
+    - auesse abordat
+    - auéssem abordat
+    - auéssetz abordat
+    - auessen abordat
+notes: ''

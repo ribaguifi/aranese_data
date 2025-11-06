@@ -1,0 +1,105 @@
+verb: examinar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - examini
+    - examines
+    - examine
+    - examinam
+    - examinatz
+    - examinen
+    passat compausat:
+    - è examinat
+    - as examinat
+    - a examinat
+    - auem examinat
+    - auetz examinat
+    - an examinat
+    imperfècte:
+    - examinaua o examinava
+    - examinaues o examinaves
+    - examinaue o examinave
+    - examinàuem o examinàvem
+    - examinàuetz o examinàvetz
+    - examinauen o examinaven
+    plus-que-perfècte:
+    - auia examinat
+    - auies examinat
+    - auie examinat
+    - auíem examinat
+    - auíetz examinat
+    - auien examinat
+    preterit:
+    - examinè
+    - examinès o examinères
+    - examinèc
+    - examinèrem
+    - examinèretz
+    - examinèren
+    preterit anterior:
+    - auí examinat
+    - auís examinat
+    - auec examinat
+    - auérem examinat
+    - auéretz examinat
+    - auren examinat
+    futur:
+    - examinarè
+    - examinaràs
+    - examinarà
+    - examinaram
+    - examinaratz
+    - examinaràn
+    futur anterior:
+    - aurè examinat
+    - auràs examinat
+    - aurà examinat
+    - aurem examinat
+    - auretz examinat
+    - auràn examinat
+  subjunctiu:
+    present:
+    - examinaria
+    - examinaries
+    - examinarie
+    - examinaríem
+    - examinaríetz
+    - examinarien
+    passat compausat:
+    - auria examinat
+    - auries examinat
+    - aurie examinat
+    - auríem examinat
+    - auríetz examinat
+    - aurien examinat
+  imperatiu:
+    present:
+    - examina
+    - examines
+    - examine
+    - examinem
+    - examinetz
+    - examinen
+    passat compausat:
+    - aja examinat
+    - ages examinat
+    - age examinat
+    - ajam examinat
+    - ajatz examinat
+    - agen examinat
+    imperfècte:
+    - examinèssa
+    - examinèsses
+    - examinèsse
+    - examinèssem
+    - examinèssetz
+    - examinèssen
+    plus-que-perfècte:
+    - auessa examinat
+    - auesses examinat
+    - auesse examinat
+    - auéssem examinat
+    - auéssetz examinat
+    - auessen examinat
+notes: ''

@@ -1,0 +1,105 @@
+verb: omologar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - omològui
+    - omològues
+    - omològue
+    - omologam
+    - omologatz
+    - omològuen
+    passat compausat:
+    - è omologat
+    - as omologat
+    - a omologat
+    - auem omologat
+    - auetz omologat
+    - an omologat
+    imperfècte:
+    - omologaua o omologava
+    - omologaues o omologaves
+    - omologaue o omologave
+    - omologàuem o omologàvem
+    - omologàuetz o omologàvetz
+    - omologauen o omologaven
+    plus-que-perfècte:
+    - auia omologat
+    - auies omologat
+    - auie omologat
+    - auíem omologat
+    - auíetz omologat
+    - auien omologat
+    preterit:
+    - omologuè
+    - omologuès o omologuères
+    - omologuèc
+    - omologuèm
+    - omologuètz
+    - omologuèren
+    preterit anterior:
+    - auí omologat
+    - auís omologat
+    - auec omologat
+    - auérem omologat
+    - auéretz omologat
+    - auren omologat
+    futur:
+    - omologarè
+    - omologaràs
+    - omologarà
+    - omologaram
+    - omologaratz
+    - omologaràn
+    futur anterior:
+    - aurè omologat
+    - auràs omologat
+    - aurà omologat
+    - aurem omologat
+    - auretz omologat
+    - auràn omologat
+  subjunctiu:
+    present:
+    - omologaria
+    - omologaries
+    - omologarie
+    - omologaríem
+    - omologaríetz
+    - omologarien
+    passat compausat:
+    - auria omologat
+    - auries omologat
+    - aurie omologat
+    - auríem omologat
+    - auríetz omologat
+    - aurien omologat
+  imperatiu:
+    present:
+    - omològa
+    - omològues
+    - omològue
+    - omologuem
+    - omologuetz
+    - omològuen
+    passat compausat:
+    - aja omologat
+    - ages omologat
+    - age omologat
+    - ajam omologat
+    - ajatz omologat
+    - agen omologat
+    imperfècte:
+    - omologuèssa
+    - omologuèsses
+    - omologuèsse
+    - omologuèssem
+    - omologuèssetz
+    - omologuèssen
+    plus-que-perfècte:
+    - auessa omologat
+    - auesses omologat
+    - auesse omologat
+    - auéssem omologat
+    - auéssetz omologat
+    - auessen omologat
+notes: ''

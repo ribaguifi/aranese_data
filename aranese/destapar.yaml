@@ -1,0 +1,105 @@
+verb: destapar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - destapi
+    - destapes
+    - destape
+    - destapam
+    - destapatz
+    - destapen
+    passat compausat:
+    - è destapat
+    - as destapat
+    - a destapat
+    - auem destapat
+    - auetz destapat
+    - an destapat
+    imperfècte:
+    - destapaua o destapava
+    - destapaues o destapaves
+    - destapaue o destapave
+    - destapàuem o destapàvem
+    - destapàuetz o destapàvetz
+    - destapauen o destapaven
+    plus-que-perfècte:
+    - auia destapat
+    - auies destapat
+    - auie destapat
+    - auíem destapat
+    - auíetz destapat
+    - auien destapat
+    preterit:
+    - destapè
+    - destapès o destapères
+    - destapèc
+    - destapèrem
+    - destapèretz
+    - destapèren
+    preterit anterior:
+    - auí destapat
+    - auís destapat
+    - auec destapat
+    - auérem destapat
+    - auéretz destapat
+    - auren destapat
+    futur:
+    - destaparè
+    - destaparàs
+    - destaparà
+    - destaparam
+    - destaparatz
+    - destaparàn
+    futur anterior:
+    - aurè destapat
+    - auràs destapat
+    - aurà destapat
+    - aurem destapat
+    - auretz destapat
+    - auràn destapat
+  subjunctiu:
+    present:
+    - destaparia
+    - destaparies
+    - destaparie
+    - destaparíem
+    - destaparíetz
+    - destaparien
+    passat compausat:
+    - auria destapat
+    - auries destapat
+    - aurie destapat
+    - auríem destapat
+    - auríetz destapat
+    - aurien destapat
+  imperatiu:
+    present:
+    - destapa
+    - destapes
+    - destape
+    - destapem
+    - destapetz
+    - destapen
+    passat compausat:
+    - aja destapat
+    - ages destapat
+    - age destapat
+    - ajam destapat
+    - ajatz destapat
+    - agen destapat
+    imperfècte:
+    - destapèssa
+    - destapèsses
+    - destapèsse
+    - destapèssem
+    - destapèssetz
+    - destapèssen
+    plus-que-perfècte:
+    - auessa destapat
+    - auesses destapat
+    - auesse destapat
+    - auéssem destapat
+    - auéssetz destapat
+    - auessen destapat
+notes: ''

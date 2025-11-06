@@ -1,0 +1,105 @@
+verb: ahumar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ahumi
+    - ahumes
+    - ahume
+    - ahumam
+    - ahumatz
+    - ahumen
+    passat compausat:
+    - è ahumat
+    - as ahumat
+    - a ahumat
+    - auem ahumat
+    - auetz ahumat
+    - an ahumat
+    imperfècte:
+    - ahumaua o ahumava
+    - ahumaues o ahumaves
+    - ahumaue o ahumave
+    - ahumàuem o ahumàvem
+    - ahumàuetz o ahumàvetz
+    - ahumauen o ahumaven
+    plus-que-perfècte:
+    - auia ahumat
+    - auies ahumat
+    - auie ahumat
+    - auíem ahumat
+    - auíetz ahumat
+    - auien ahumat
+    preterit:
+    - ahumè
+    - ahumès o ahumères
+    - ahumèc
+    - ahumèrem
+    - ahumèretz
+    - ahumèren
+    preterit anterior:
+    - auí ahumat
+    - auís ahumat
+    - auec ahumat
+    - auérem ahumat
+    - auéretz ahumat
+    - auren ahumat
+    futur:
+    - ahumarè
+    - ahumaràs
+    - ahumarà
+    - ahumaram
+    - ahumaratz
+    - ahumaràn
+    futur anterior:
+    - aurè ahumat
+    - auràs ahumat
+    - aurà ahumat
+    - aurem ahumat
+    - auretz ahumat
+    - auràn ahumat
+  subjunctiu:
+    present:
+    - ahumaria
+    - ahumaries
+    - ahumarie
+    - ahumaríem
+    - ahumaríetz
+    - ahumarien
+    passat compausat:
+    - auria ahumat
+    - auries ahumat
+    - aurie ahumat
+    - auríem ahumat
+    - auríetz ahumat
+    - aurien ahumat
+  imperatiu:
+    present:
+    - ahuma
+    - ahumes
+    - ahume
+    - ahumem
+    - ahumetz
+    - ahumen
+    passat compausat:
+    - aja ahumat
+    - ages ahumat
+    - age ahumat
+    - ajam ahumat
+    - ajatz ahumat
+    - agen ahumat
+    imperfècte:
+    - ahumèssa
+    - ahumèsses
+    - ahumèsse
+    - ahumèssem
+    - ahumèssetz
+    - ahumèssen
+    plus-que-perfècte:
+    - auessa ahumat
+    - auesses ahumat
+    - auesse ahumat
+    - auéssem ahumat
+    - auéssetz ahumat
+    - auessen ahumat
+notes: ''

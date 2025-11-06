@@ -1,0 +1,105 @@
+verb: cercar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - cerqui
+    - cerques
+    - cerque
+    - cercam
+    - cercatz
+    - cerquen
+    passat compausat:
+    - è cercat
+    - as cercat
+    - a cercat
+    - auem cercat
+    - auetz cercat
+    - an cercat
+    imperfècte:
+    - cercaua o cercava
+    - cercaues o cercaves
+    - cercaue o cercave
+    - cercàuem o cercàvem
+    - cercàuetz o cercàvetz
+    - cercauen o cercaven
+    plus-que-perfècte:
+    - auia cercat
+    - auies cercat
+    - auie cercat
+    - auíem cercat
+    - auíetz cercat
+    - auien cercat
+    preterit:
+    - cerquè
+    - cerquès o cerquères
+    - cerquèc
+    - cerquèrem
+    - cerquèretz
+    - cerquèren
+    preterit anterior:
+    - auí cercat
+    - auís cercat
+    - auec cercat
+    - auérem cercat
+    - auéretz cercat
+    - auren cercat
+    futur:
+    - cercarè
+    - cercaràs
+    - cercarà
+    - cercaram
+    - cercaratz
+    - cercaràn
+    futur anterior:
+    - aurè cercat
+    - auràs cercat
+    - aurà cercat
+    - aurem cercat
+    - auretz cercat
+    - auràn cercat
+  subjunctiu:
+    present:
+    - cercaria
+    - cercaries
+    - cercarie
+    - cercaríem
+    - cercaríetz
+    - cercarien
+    passat compausat:
+    - auria cercat
+    - auries cercat
+    - aurie cercat
+    - auríem cercat
+    - auríetz cercat
+    - aurien cercat
+  imperatiu:
+    present:
+    - cerca
+    - cerques
+    - cerque
+    - cerquem
+    - cerquetz
+    - cerquen
+    passat compausat:
+    - aja cercat
+    - ages cercat
+    - age cercat
+    - ajam cercat
+    - ajatz cercat
+    - agen cercat
+    imperfècte:
+    - cerquèssa
+    - cerquèsses
+    - cerquèsse
+    - cerquèssem
+    - cerquèssetz
+    - cerquèssen
+    plus-que-perfècte:
+    - auessa cercat
+    - auesses cercat
+    - auesse cercat
+    - auéssem cercat
+    - auéssetz cercat
+    - auessen cercat
+notes: ''

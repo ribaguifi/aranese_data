@@ -1,0 +1,105 @@
+verb: complànher
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - complanhi
+    - complanhes
+    - complanh
+    - complanhem
+    - complanhetz
+    - complanhen
+    passat compausat:
+    - è complanhut
+    - as complanhut
+    - a complanhut
+    - auem complanhut
+    - auetz complanhut
+    - an complanhut
+    imperfècte:
+    - complanhia o complanheva
+    - complanhies o complanheves
+    - complanhie o complanheve
+    - complanhíem o complanhévem
+    - complanhíetz o complanhévetz
+    - complanhien o complanheven
+    plus-que-perfècte:
+    - auia complanhut
+    - auies complanhut
+    - auie complanhut
+    - auíem complanhut
+    - auíetz complanhut
+    - auien complanhut
+    preterit:
+    - complanhí
+    - complanhís o complanheres
+    - complanhec
+    - complanhérem
+    - complanhéretz
+    - complanhéren
+    preterit anterior:
+    - auí complanhut
+    - auís complanhut
+    - auec complanhut
+    - auérem complanhut
+    - auéretz complanhut
+    - auren complanhut
+    futur:
+    - complanherè
+    - complanheràs
+    - complanherà
+    - complanheram
+    - complanheratz
+    - complanheràn
+    futur anterior:
+    - aurè complanhut
+    - auràs complanhut
+    - aurà complanhut
+    - aurem complanhut
+    - auretz complanhut
+    - auràn complanhut
+  subjunctiu:
+    present:
+    - complanheria
+    - complanheries
+    - complanherie
+    - complanheríem
+    - complanheríetz
+    - complanherien
+    passat compausat:
+    - auria complanhut
+    - auries complanhut
+    - aurie complanhut
+    - auríem complanhut
+    - auríetz complanhut
+    - aurien complanhut
+  imperatiu:
+    present:
+    - complanha
+    - complanhes
+    - complanhe
+    - complanham
+    - complanhatz
+    - complanhen
+    passat compausat:
+    - aja complanhut
+    - ages complanhut
+    - age complanhut
+    - ajam complanhut
+    - ajatz complanhut
+    - agen complanhut
+    imperfècte:
+    - complanhessa
+    - complanhesses
+    - complanhesse
+    - complanhéssem
+    - complanhéssetz
+    - complanhessen
+    plus-que-perfècte:
+    - auessa complanhut
+    - auesses complanhut
+    - auesse complanhut
+    - auéssem complanhut
+    - auéssetz complanhut
+    - auessen complanhut
+notes: ''

@@ -1,0 +1,105 @@
+verb: trenar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - treni
+    - trenes
+    - trene
+    - trenam
+    - trenatz
+    - trenen
+    passat compausat:
+    - è trenat
+    - as trenat
+    - a trenat
+    - auem trenat
+    - auetz trenat
+    - an trenat
+    imperfècte:
+    - trenaua o trenava
+    - trenaues o trenaves
+    - trenaue o trenave
+    - trenàuem o trenàvem
+    - trenàuetz o trenàvetz
+    - trenauen o trenaven
+    plus-que-perfècte:
+    - auia trenat
+    - auies trenat
+    - auie trenat
+    - auíem trenat
+    - auíetz trenat
+    - auien trenat
+    preterit:
+    - trenè
+    - trenès o trenères
+    - trenèc
+    - trenèrem
+    - trenèretz
+    - trenèren
+    preterit anterior:
+    - auí trenat
+    - auís trenat
+    - auec trenat
+    - auérem trenat
+    - auéretz trenat
+    - auren trenat
+    futur:
+    - trenarè
+    - trenaràs
+    - trenarà
+    - trenaram
+    - trenaratz
+    - trenaràn
+    futur anterior:
+    - aurè trenat
+    - auràs trenat
+    - aurà trenat
+    - aurem trenat
+    - auretz trenat
+    - auràn trenat
+  subjunctiu:
+    present:
+    - trenaria
+    - trenaries
+    - trenarie
+    - trenaríem
+    - trenaríetz
+    - trenarien
+    passat compausat:
+    - auria trenat
+    - auries trenat
+    - aurie trenat
+    - auríem trenat
+    - auríetz trenat
+    - aurien trenat
+  imperatiu:
+    present:
+    - trena
+    - trenes
+    - trene
+    - trenem
+    - trenetz
+    - trenen
+    passat compausat:
+    - aja trenat
+    - ages trenat
+    - age trenat
+    - ajam trenat
+    - ajatz trenat
+    - agen trenat
+    imperfècte:
+    - trenèssa
+    - trenèsses
+    - trenèsse
+    - trenèssem
+    - trenèssetz
+    - trenèssen
+    plus-que-perfècte:
+    - auessa trenat
+    - auesses trenat
+    - auesse trenat
+    - auéssem trenat
+    - auéssetz trenat
+    - auessen trenat
+notes: ''

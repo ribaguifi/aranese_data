@@ -1,0 +1,105 @@
+verb: esquintar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - esquinti
+    - esquintes
+    - esquinte
+    - esquintam
+    - esquintatz
+    - esquinten
+    passat compausat:
+    - è esquintat
+    - as esquintat
+    - a esquintat
+    - auem esquintat
+    - auetz esquintat
+    - an esquintat
+    imperfècte:
+    - esquintaua o esquintava
+    - esquintaues o esquintaves
+    - esquintaue o esquintave
+    - esquintàuem o esquintàvem
+    - esquintàuetz o esquintàvetz
+    - esquintauen o esquintaven
+    plus-que-perfècte:
+    - auia esquintat
+    - auies esquintat
+    - auie esquintat
+    - auíem esquintat
+    - auíetz esquintat
+    - auien esquintat
+    preterit:
+    - esquintè
+    - esquintès o esquintères
+    - esquintèc
+    - esquintèrem
+    - esquintèretz
+    - esquintèren
+    preterit anterior:
+    - auí esquintat
+    - auís esquintat
+    - auec esquintat
+    - auérem esquintat
+    - auéretz esquintat
+    - auren esquintat
+    futur:
+    - esquintarè
+    - esquintaràs
+    - esquintarà
+    - esquintaram
+    - esquintaratz
+    - esquintaràn
+    futur anterior:
+    - aurè esquintat
+    - auràs esquintat
+    - aurà esquintat
+    - aurem esquintat
+    - auretz esquintat
+    - auràn esquintat
+  subjunctiu:
+    present:
+    - esquintaria
+    - esquintaries
+    - esquintarie
+    - esquintaríem
+    - esquintaríetz
+    - esquintarien
+    passat compausat:
+    - auria esquintat
+    - auries esquintat
+    - aurie esquintat
+    - auríem esquintat
+    - auríetz esquintat
+    - aurien esquintat
+  imperatiu:
+    present:
+    - esquinta
+    - esquintes
+    - esquinte
+    - esquintem
+    - esquintetz
+    - esquinten
+    passat compausat:
+    - aja esquintat
+    - ages esquintat
+    - age esquintat
+    - ajam esquintat
+    - ajatz esquintat
+    - agen esquintat
+    imperfècte:
+    - esquintèssa
+    - esquintèsses
+    - esquintèsse
+    - esquintèssem
+    - esquintèssetz
+    - esquintèssen
+    plus-que-perfècte:
+    - auessa esquintat
+    - auesses esquintat
+    - auesse esquintat
+    - auéssem esquintat
+    - auéssetz esquintat
+    - auessen esquintat
+notes: ''

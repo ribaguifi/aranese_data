@@ -1,0 +1,105 @@
+verb: regnar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - règni
+    - règnes
+    - règne
+    - regnam
+    - regnatz
+    - règnen
+    passat compausat:
+    - è regnat
+    - as regnat
+    - a regnat
+    - auem regnat
+    - auetz regnat
+    - an regnat
+    imperfècte:
+    - regnaua o regnava
+    - regnaues o regnaves
+    - regnaue o regnave
+    - regnàuem o regnàvem
+    - regnàuetz o regnàvetz
+    - regnauen o regnaven
+    plus-que-perfècte:
+    - auia regnat
+    - auies regnat
+    - auie regnat
+    - auíem regnat
+    - auíetz regnat
+    - auien regnat
+    preterit:
+    - regnè
+    - regnès o regnères
+    - regnèc
+    - regnèrem
+    - regnèretz
+    - regnèren
+    preterit anterior:
+    - auí regnat
+    - auís regnat
+    - auec regnat
+    - auérem regnat
+    - auéretz regnat
+    - auren regnat
+    futur:
+    - regnarè
+    - regnaràs
+    - regnarà
+    - regnaram
+    - regnaratz
+    - regnaràn
+    futur anterior:
+    - aurè regnat
+    - auràs regnat
+    - aurà regnat
+    - aurem regnat
+    - auretz regnat
+    - auràn regnat
+  subjunctiu:
+    present:
+    - regnaria
+    - regnaries
+    - regnarie
+    - regnaríem
+    - regnaríetz
+    - regnarien
+    passat compausat:
+    - auria regnat
+    - auries regnat
+    - aurie regnat
+    - auríem regnat
+    - auríetz regnat
+    - aurien regnat
+  imperatiu:
+    present:
+    - règna
+    - règnes
+    - règne
+    - regnem
+    - regnetz
+    - règnen
+    passat compausat:
+    - aja regnat
+    - ages regnat
+    - age regnat
+    - ajam regnat
+    - ajatz regnat
+    - agen regnat
+    imperfècte:
+    - regnèssa
+    - regnèsses
+    - regnèsse
+    - regnèssem
+    - regnèssetz
+    - regnèssen
+    plus-que-perfècte:
+    - auessa regnat
+    - auesses regnat
+    - auesse regnat
+    - auéssem regnat
+    - auéssetz regnat
+    - auessen regnat
+notes: ''

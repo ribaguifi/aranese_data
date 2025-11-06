@@ -1,0 +1,105 @@
+verb: travar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - travi
+    - traves
+    - trave
+    - travam
+    - travatz
+    - traven
+    passat compausat:
+    - è travat
+    - as travat
+    - a travat
+    - auem travat
+    - auetz travat
+    - an travat
+    imperfècte:
+    - travaua o travava
+    - travaues o travaves
+    - travaue o travave
+    - travàuem o travàvem
+    - travàuetz o travàvetz
+    - travauen o travaven
+    plus-que-perfècte:
+    - auia travat
+    - auies travat
+    - auie travat
+    - auíem travat
+    - auíetz travat
+    - auien travat
+    preterit:
+    - travè
+    - travès o travères
+    - travèc
+    - travèrem
+    - travèretz
+    - travèren
+    preterit anterior:
+    - auí travat
+    - auís travat
+    - auec travat
+    - auérem travat
+    - auéretz travat
+    - auren travat
+    futur:
+    - travarè
+    - travaràs
+    - travarà
+    - travaram
+    - travaratz
+    - travaràn
+    futur anterior:
+    - aurè travat
+    - auràs travat
+    - aurà travat
+    - aurem travat
+    - auretz travat
+    - auràn travat
+  subjunctiu:
+    present:
+    - travaria
+    - travaries
+    - travarie
+    - travaríem
+    - travaríetz
+    - travarien
+    passat compausat:
+    - auria travat
+    - auries travat
+    - aurie travat
+    - auríem travat
+    - auríetz travat
+    - aurien travat
+  imperatiu:
+    present:
+    - trava
+    - traves
+    - trave
+    - travem
+    - travetz
+    - traven
+    passat compausat:
+    - aja travat
+    - ages travat
+    - age travat
+    - ajam travat
+    - ajatz travat
+    - agen travat
+    imperfècte:
+    - travèssa
+    - travèsses
+    - travèsse
+    - travèssem
+    - travèssetz
+    - travèssen
+    plus-que-perfècte:
+    - auessa travat
+    - auesses travat
+    - auesse travat
+    - auéssem travat
+    - auéssetz travat
+    - auessen travat
+notes: ''

@@ -1,0 +1,105 @@
+verb: agarrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - agarri
+    - agarres
+    - agarre
+    - agarram
+    - agarratz
+    - agarren
+    passat compausat:
+    - è agarrat
+    - as agarrat
+    - a agarrat
+    - auem agarrat
+    - auetz agarrat
+    - an agarrat
+    imperfècte:
+    - agarraua o agarrava
+    - agarraues o agarraves
+    - agarraue o agarrave
+    - agarràuem o agarràvem
+    - agarràuetz o agarràvetz
+    - agarrauen o agarraven
+    plus-que-perfècte:
+    - auia agarrat
+    - auies agarrat
+    - auie agarrat
+    - auíem agarrat
+    - auíetz agarrat
+    - auien agarrat
+    preterit:
+    - agarrè
+    - agarrès o agarrères
+    - agarrèc
+    - agarrèrem
+    - agarrèretz
+    - agarrèren
+    preterit anterior:
+    - auí agarrat
+    - auís agarrat
+    - auec agarrat
+    - auérem agarrat
+    - auéretz agarrat
+    - auren agarrat
+    futur:
+    - agarrarè
+    - agarraràs
+    - agarrarà
+    - agarraram
+    - agarraratz
+    - agarraràn
+    futur anterior:
+    - aurè agarrat
+    - auràs agarrat
+    - aurà agarrat
+    - aurem agarrat
+    - auretz agarrat
+    - auràn agarrat
+  subjunctiu:
+    present:
+    - agarraria
+    - agarraries
+    - agarrarie
+    - agarraríem
+    - agarraríetz
+    - agarrarien
+    passat compausat:
+    - auria agarrat
+    - auries agarrat
+    - aurie agarrat
+    - auríem agarrat
+    - auríetz agarrat
+    - aurien agarrat
+  imperatiu:
+    present:
+    - agarra
+    - agarres
+    - agarre
+    - agarrem
+    - agarretz
+    - agarren
+    passat compausat:
+    - aja agarrat
+    - ages agarrat
+    - age agarrat
+    - ajam agarrat
+    - ajatz agarrat
+    - agen agarrat
+    imperfècte:
+    - agarrèssa
+    - agarrèsses
+    - agarrèsse
+    - agarrèssem
+    - agarrèssetz
+    - agarrèssen
+    plus-que-perfècte:
+    - auessa agarrat
+    - auesses agarrat
+    - auesse agarrat
+    - auéssem agarrat
+    - auéssetz agarrat
+    - auessen agarrat
+notes: ''

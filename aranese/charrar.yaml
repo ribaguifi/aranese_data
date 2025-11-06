@@ -1,0 +1,105 @@
+verb: charrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - charri
+    - charres
+    - charre
+    - charram
+    - charratz
+    - charren
+    passat compausat:
+    - è charrat
+    - as charrat
+    - a charrat
+    - auem charrat
+    - auetz charrat
+    - an charrat
+    imperfècte:
+    - charraua o charrava
+    - charraues o charraves
+    - charraue o charrave
+    - charràuem o charràvem
+    - charràuetz o charràvetz
+    - charrauen o charraven
+    plus-que-perfècte:
+    - auia charrat
+    - auies charrat
+    - auie charrat
+    - auíem charrat
+    - auíetz charrat
+    - auien charrat
+    preterit:
+    - charrè
+    - charrès o charrères
+    - charrèc
+    - charrèrem
+    - charrèretz
+    - charrèren
+    preterit anterior:
+    - auí charrat
+    - auís charrat
+    - auec charrat
+    - auérem charrat
+    - auéretz charrat
+    - auren charrat
+    futur:
+    - charrarè
+    - charraràs
+    - charrarà
+    - charraram
+    - charraratz
+    - charraràn
+    futur anterior:
+    - aurè charrat
+    - auràs charrat
+    - aurà charrat
+    - aurem charrat
+    - auretz charrat
+    - auràn charrat
+  subjunctiu:
+    present:
+    - charraria
+    - charraries
+    - charrarie
+    - charraríem
+    - charraríetz
+    - charrarien
+    passat compausat:
+    - auria charrat
+    - auries charrat
+    - aurie charrat
+    - auríem charrat
+    - auríetz charrat
+    - aurien charrat
+  imperatiu:
+    present:
+    - charra
+    - charres
+    - charre
+    - charrem
+    - charretz
+    - charren
+    passat compausat:
+    - aja charrat
+    - ages charrat
+    - age charrat
+    - ajam charrat
+    - ajatz charrat
+    - agen charrat
+    imperfècte:
+    - charrèssa
+    - charrèsses
+    - charrèsse
+    - charrèssem
+    - charrèssetz
+    - charrèssen
+    plus-que-perfècte:
+    - auessa charrat
+    - auesses charrat
+    - auesse charrat
+    - auéssem charrat
+    - auéssetz charrat
+    - auessen charrat
+notes: ''

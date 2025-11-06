@@ -1,0 +1,105 @@
+verb: mautar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - mauti
+    - mautes
+    - maute
+    - mautam
+    - mautatz
+    - mauten
+    passat compausat:
+    - è mautat
+    - as mautat
+    - a mautat
+    - auem mautat
+    - auetz mautat
+    - an mautat
+    imperfècte:
+    - mautaua o mautava
+    - mautaues o mautaves
+    - mautaue o mautave
+    - mautàuem o mautàvem
+    - mautàuetz o mautàvetz
+    - mautauen o mautaven
+    plus-que-perfècte:
+    - auia mautat
+    - auies mautat
+    - auie mautat
+    - auíem mautat
+    - auíetz mautat
+    - auien mautat
+    preterit:
+    - mautè
+    - mautès o mautères
+    - mautèc
+    - mautèrem
+    - mautèretz
+    - mautèren
+    preterit anterior:
+    - auí mautat
+    - auís mautat
+    - auec mautat
+    - auérem mautat
+    - auéretz mautat
+    - auren mautat
+    futur:
+    - mautarè
+    - mautaràs
+    - mautarà
+    - mautaram
+    - mautaratz
+    - mautaràn
+    futur anterior:
+    - aurè mautat
+    - auràs mautat
+    - aurà mautat
+    - aurem mautat
+    - auretz mautat
+    - auràn mautat
+  subjunctiu:
+    present:
+    - mautaria
+    - mautaries
+    - mautarie
+    - mautaríem
+    - mautaríetz
+    - mautarien
+    passat compausat:
+    - auria mautat
+    - auries mautat
+    - aurie mautat
+    - auríem mautat
+    - auríetz mautat
+    - aurien mautat
+  imperatiu:
+    present:
+    - mauta
+    - mautes
+    - maute
+    - mautem
+    - mautetz
+    - mauten
+    passat compausat:
+    - aja mautat
+    - ages mautat
+    - age mautat
+    - ajam mautat
+    - ajatz mautat
+    - agen mautat
+    imperfècte:
+    - mautèssa
+    - mautèsses
+    - mautèsse
+    - mautèssem
+    - mautèssetz
+    - mautèssen
+    plus-que-perfècte:
+    - auessa mautat
+    - auesses mautat
+    - auesse mautat
+    - auéssem mautat
+    - auéssetz mautat
+    - auessen mautat
+notes: ''

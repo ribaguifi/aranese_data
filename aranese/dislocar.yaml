@@ -1,0 +1,105 @@
+verb: dislocar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - dislòqui
+    - dislòques
+    - dislòque
+    - dislocam
+    - dislocatz
+    - dislòquen
+    passat compausat:
+    - è dislocat
+    - as dislocat
+    - a dislocat
+    - auem dislocat
+    - auetz dislocat
+    - an dislocat
+    imperfècte:
+    - dislocaua o dislocava
+    - dislocaues o dislocaves
+    - dislocaue o dislocave
+    - dislocàuem o dislocàvem
+    - dislocàuetz o dislocàvetz
+    - dislocauen o dislocaven
+    plus-que-perfècte:
+    - auia dislocat
+    - auies dislocat
+    - auie dislocat
+    - auíem dislocat
+    - auíetz dislocat
+    - auien dislocat
+    preterit:
+    - disloquè
+    - disloquès o disloquères
+    - disloquèc
+    - disloquèrem
+    - disloquèretz
+    - disloquèren
+    preterit anterior:
+    - auí dislocat
+    - auís dislocat
+    - auec dislocat
+    - auérem dislocat
+    - auéretz dislocat
+    - auren dislocat
+    futur:
+    - dislocarè
+    - dislocaràs
+    - dislocarà
+    - dislocaram
+    - dislocaratz
+    - dislocaràn
+    futur anterior:
+    - aurè dislocat
+    - auràs dislocat
+    - aurà dislocat
+    - aurem dislocat
+    - auretz dislocat
+    - auràn dislocat
+  subjunctiu:
+    present:
+    - dislocaria
+    - dislocaries
+    - dislocarie
+    - dislocaríem
+    - dislocaríetz
+    - dislocarien
+    passat compausat:
+    - auria dislocat
+    - auries dislocat
+    - aurie dislocat
+    - auríem dislocat
+    - auríetz dislocat
+    - aurien dislocat
+  imperatiu:
+    present:
+    - dislòca
+    - dislòques
+    - dislòque
+    - disloquem
+    - disloquetz
+    - dislòquen
+    passat compausat:
+    - aja dislocat
+    - ages dislocat
+    - age dislocat
+    - ajam dislocat
+    - ajatz dislocat
+    - agen dislocat
+    imperfècte:
+    - disloquèssa
+    - disloquèsses
+    - disloquèsse
+    - disloquèssem
+    - disloquèssetz
+    - disloquèssen
+    plus-que-perfècte:
+    - auessa dislocat
+    - auesses dislocat
+    - auesse dislocat
+    - auéssem dislocat
+    - auéssetz dislocat
+    - auessen dislocat
+notes: ''

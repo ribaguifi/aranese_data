@@ -1,0 +1,105 @@
+verb: escòder
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - escòdi
+    - escòdes
+    - escòtz
+    - escodem
+    - escodetz
+    - escòden
+    passat compausat:
+    - è escodut
+    - as escodut
+    - a escodut
+    - auem escodut
+    - auetz escodut
+    - an escodut
+    imperfècte:
+    - escodia o escodeva
+    - escodies o escodeves
+    - escodie o escodeve
+    - escodíem o escodévem
+    - escodíetz o escodévetz
+    - escodien o escodeven
+    plus-que-perfècte:
+    - auia escodut
+    - auies escodut
+    - auie escodut
+    - auíem escodut
+    - auíetz escodut
+    - auien escodut
+    preterit:
+    - escodí
+    - escodís o escoderes
+    - escodec
+    - escodérem
+    - escodéretz
+    - escoderen
+    preterit anterior:
+    - auí escodut
+    - auís escodut
+    - auec escodut
+    - auérem escodut
+    - auéretz escodut
+    - auren escodut
+    futur:
+    - escoderè
+    - escoderàs
+    - escoderà
+    - escoderam
+    - escoderatz
+    - escoderàn
+    futur anterior:
+    - aurè escodut
+    - auràs escodut
+    - aurà escodut
+    - aurem escodut
+    - auretz escodut
+    - auràn escodut
+  subjunctiu:
+    present:
+    - escoderia
+    - escoderies
+    - escoderie
+    - escoderíem
+    - escoderíetz
+    - escoderien
+    passat compausat:
+    - auria escodut
+    - auries escodut
+    - aurie escodut
+    - auríem escodut
+    - auríetz escodut
+    - aurien escodut
+  imperatiu:
+    present:
+    - escòda
+    - escòdes
+    - escòde
+    - escodam
+    - escodatz
+    - escòden
+    passat compausat:
+    - aja escodut
+    - ages escodut
+    - age escodut
+    - ajam escodut
+    - ajatz escodut
+    - agen escodut
+    imperfècte:
+    - escodessa
+    - escodesses
+    - escodesse
+    - escodéssem
+    - escodéssetz
+    - escodessen
+    plus-que-perfècte:
+    - auessa escodut
+    - auesses escodut
+    - auesse escodut
+    - auéssem escodut
+    - auéssetz escodut
+    - auessen escodut
+notes: ''

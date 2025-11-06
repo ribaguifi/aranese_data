@@ -1,0 +1,105 @@
+verb: correspóner
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - corresponi
+    - correspones
+    - correspon
+    - corresponem
+    - corresponetz
+    - corresponen
+    passat compausat:
+    - è corresponut
+    - as corresponut
+    - a corresponut
+    - auem corresponut
+    - auetz corresponut
+    - an corresponut
+    imperfècte:
+    - corresponia o corresponeva
+    - corresponies o corresponeves
+    - corresponie o corresponeve
+    - corresponíem o corresponévem
+    - corresponíetz o corresponévetz
+    - corresponien o corresponeven
+    plus-que-perfècte:
+    - auia corresponut
+    - auies corresponut
+    - auie corresponut
+    - auíem corresponut
+    - auíetz corresponut
+    - auien corresponut
+    preterit:
+    - corresponí
+    - corresponís o corresponeres
+    - corresponec
+    - corresponérem
+    - corresponéretz
+    - corresponéren
+    preterit anterior:
+    - auí corresponut
+    - auís corresponut
+    - auec corresponut
+    - auérem corresponut
+    - auéretz corresponut
+    - auren corresponut
+    futur:
+    - corresponerè
+    - corresponeràs
+    - corresponerà
+    - corresponeram
+    - corresponeratz
+    - corresponeràn
+    futur anterior:
+    - aurè corresponut
+    - auràs corresponut
+    - aurà corresponut
+    - aurem corresponut
+    - auretz corresponut
+    - auràn corresponut
+  subjunctiu:
+    present:
+    - corresponeria
+    - corresponeries
+    - corresponerie
+    - corresponeríem
+    - corresponeríetz
+    - corresponerien
+    passat compausat:
+    - auria corresponut
+    - auries corresponut
+    - aurie corresponut
+    - auríem corresponut
+    - auríetz corresponut
+    - aurien corresponut
+  imperatiu:
+    present:
+    - correspona
+    - correspones
+    - correspone
+    - corresponam
+    - corresponatz
+    - corresponen
+    passat compausat:
+    - aja corresponut
+    - ages corresponut
+    - age corresponut
+    - ajam corresponut
+    - ajatz corresponut
+    - agen corresponut
+    imperfècte:
+    - corresponessa
+    - corresponesses
+    - corresponesse
+    - corresponéssem
+    - corresponéssetz
+    - corresponessen
+    plus-que-perfècte:
+    - auessa corresponut
+    - auesses corresponut
+    - auesse corresponut
+    - auéssem corresponut
+    - auéssetz corresponut
+    - auessen corresponut
+notes: ''

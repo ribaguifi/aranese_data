@@ -1,0 +1,105 @@
+verb: installar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - installi
+    - installes
+    - installe
+    - installam
+    - installatz
+    - installen
+    passat compausat:
+    - è installat
+    - as installat
+    - a installat
+    - auem installat
+    - auetz installat
+    - an installat
+    imperfècte:
+    - installaua o installava
+    - installaues o installaves
+    - installaue o installave
+    - installàuem o installàvem
+    - installàuetz o installàvetz
+    - installauen o installaven
+    plus-que-perfècte:
+    - auia installat
+    - auies installat
+    - auie installat
+    - auíem installat
+    - auíetz installat
+    - auien installat
+    preterit:
+    - installè
+    - installès o installères
+    - installèc
+    - installèrem
+    - installèretz
+    - installèren
+    preterit anterior:
+    - auí installat
+    - auís installat
+    - auec installat
+    - auérem installat
+    - auéretz installat
+    - auren installat
+    futur:
+    - installarè
+    - installaràs
+    - installarà
+    - installaram
+    - installaratz
+    - installaràn
+    futur anterior:
+    - aurè installat
+    - auràs installat
+    - aurà installat
+    - aurem installat
+    - auretz installat
+    - auràn installat
+  subjunctiu:
+    present:
+    - installaria
+    - installaries
+    - installarie
+    - installaríem
+    - installaríetz
+    - installarien
+    passat compausat:
+    - auria installat
+    - auries installat
+    - aurie installat
+    - auríem installat
+    - auríetz installat
+    - aurien installat
+  imperatiu:
+    present:
+    - installa
+    - installes
+    - installe
+    - installem
+    - installetz
+    - installen
+    passat compausat:
+    - aja installat
+    - ages installat
+    - age installat
+    - ajam installat
+    - ajatz installat
+    - agen installat
+    imperfècte:
+    - installèssa
+    - installèsses
+    - installèsse
+    - installèssem
+    - installèssetz
+    - installèssen
+    plus-que-perfècte:
+    - auessa installat
+    - auesses installat
+    - auesse installat
+    - auéssem installat
+    - auéssetz installat
+    - auessen installat
+notes: ''

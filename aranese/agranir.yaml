@@ -1,0 +1,105 @@
+verb: agranir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - agranisqui
+    - agranisses
+    - agranís
+    - agranim
+    - agranitz
+    - agranissen
+    passat compausat:
+    - è agranit
+    - as agranit
+    - a agranit
+    - auem agranit
+    - auetz agranit
+    - an agranit
+    imperfècte:
+    - agrania o agraniva
+    - agranies o agranives
+    - agranie o agranive
+    - agraníem o agranívem
+    - agraníetz o agranívetz
+    - agranien o agraniven
+    plus-que-perfècte:
+    - auia agranit
+    - auies agranit
+    - auie agranit
+    - auíem agranit
+    - auíetz agranit
+    - auien agranit
+    preterit:
+    - agraní
+    - agranís o agranires
+    - agranic
+    - agranírem
+    - agraníretz
+    - agraniren
+    preterit anterior:
+    - auí agranit
+    - auís agranit
+    - auec agranit
+    - auérem agranit
+    - auéretz agranit
+    - auren agranit
+    futur:
+    - agranirè
+    - agraniràs
+    - agranirà
+    - agraniram
+    - agraniratz
+    - agraniràn
+    futur anterior:
+    - aurè agranit
+    - auràs agranit
+    - aurà agranit
+    - aurem agranit
+    - auretz agranit
+    - auràn agranit
+  subjunctiu:
+    present:
+    - agraniria
+    - agraniries
+    - agranirie
+    - agraniríem
+    - agraniríetz
+    - agranirien
+    passat compausat:
+    - auria agranit
+    - auries agranit
+    - aurie agranit
+    - auríem agranit
+    - auríetz agranit
+    - aurien agranit
+  imperatiu:
+    present:
+    - agranisca
+    - agranisques
+    - agranisque
+    - agranigam
+    - agranigatz
+    - agranisquen
+    passat compausat:
+    - aja agranit
+    - ages agranit
+    - age agranit
+    - ajam agranit
+    - ajatz agranit
+    - agen agranit
+    imperfècte:
+    - agranissa
+    - agranisses
+    - agranisse
+    - agraníssem
+    - agraníssetz
+    - agranissen
+    plus-que-perfècte:
+    - auessa agranit
+    - auesses agranit
+    - auesse agranit
+    - auéssem agranit
+    - auéssetz agranit
+    - auessen agranit
+notes: ''

@@ -1,0 +1,105 @@
+verb: umanizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - umanizi
+    - umanizes
+    - umanize
+    - umanizam
+    - umanizatz
+    - umanizen
+    passat compausat:
+    - è umanizat
+    - as umanizat
+    - a umanizat
+    - auem umanizat
+    - auetz umanizat
+    - an umanizat
+    imperfècte:
+    - umanizaua o umanizava
+    - umanizaues o umanizaves
+    - umanizaue o umanizave
+    - umanizàuem o umanizàvem
+    - umanizàuetz o umanizàvetz
+    - umanizauen o umanizaven
+    plus-que-perfècte:
+    - auia umanizat
+    - auies umanizat
+    - auie umanizat
+    - auíem umanizat
+    - auíetz umanizat
+    - auien umanizat
+    preterit:
+    - umanizè
+    - umanizès o umanizères
+    - umanizèc
+    - umanizèrem
+    - umanizèretz
+    - umanizèren
+    preterit anterior:
+    - auí umanizat
+    - auís umanizat
+    - auec umanizat
+    - auérem umanizat
+    - auéretz umanizat
+    - auren umanizat
+    futur:
+    - umanizarè
+    - umanizaràs
+    - umanizarà
+    - umanizaram
+    - umanizaratz
+    - umanizaràn
+    futur anterior:
+    - aurè umanizat
+    - auràs umanizat
+    - aurà umanizat
+    - aurem umanizat
+    - auretz umanizat
+    - auràn umanizat
+  subjunctiu:
+    present:
+    - umanizaria
+    - umanizaries
+    - umanizarie
+    - umanizaríem
+    - umanizaríetz
+    - umanizarien
+    passat compausat:
+    - auria umanizat
+    - auries umanizat
+    - aurie umanizat
+    - auríem umanizat
+    - auríetz umanizat
+    - aurien umanizat
+  imperatiu:
+    present:
+    - umaniza
+    - umanizes
+    - umanize
+    - umanizem
+    - umanizetz
+    - umanizen
+    passat compausat:
+    - aja umanizat
+    - ages umanizat
+    - age umanizat
+    - ajam umanizat
+    - ajatz umanizat
+    - agen umanizat
+    imperfècte:
+    - umanizèssa
+    - umanizèsses
+    - umanizèsse
+    - umanizèssem
+    - umanizèssetz
+    - umanizèssen
+    plus-que-perfècte:
+    - auessa umanizat
+    - auesses umanizat
+    - auesse umanizat
+    - auéssem umanizat
+    - auéssetz umanizat
+    - auessen umanizat
+notes: ''

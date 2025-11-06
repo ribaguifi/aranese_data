@@ -1,0 +1,105 @@
+verb: desbocar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desboqui
+    - desboques
+    - desboque
+    - desbocam
+    - desbocatz
+    - desboquen
+    passat compausat:
+    - è desbocat
+    - as desbocat
+    - a desbocat
+    - auem desbocat
+    - auetz desbocat
+    - an desbocat
+    imperfècte:
+    - desbocaua o desbocava
+    - desbocaues o desbocaves
+    - desbocaue o desbocave
+    - desbocàuem o desbocàvem
+    - desbocàuetz o desbocàvetz
+    - desbocauen o desbocaven
+    plus-que-perfècte:
+    - auia desbocat
+    - auies desbocat
+    - auie desbocat
+    - auíem desbocat
+    - auíetz desbocat
+    - auien desbocat
+    preterit:
+    - desboquè
+    - desboquès o desboquères
+    - desboquèc
+    - desboquèrem
+    - desboquèretz
+    - desboquèren
+    preterit anterior:
+    - auí desbocat
+    - auís desbocat
+    - auec desbocat
+    - auérem desbocat
+    - auéretz desbocat
+    - auren desbocat
+    futur:
+    - desbocarè
+    - desbocaràs
+    - desbocarà
+    - desbocaram
+    - desbocaratz
+    - desbocaràn
+    futur anterior:
+    - aurè desbocat
+    - auràs desbocat
+    - aurà desbocat
+    - aurem desbocat
+    - auretz desbocat
+    - auràn desbocat
+  subjunctiu:
+    present:
+    - desbocaria
+    - desbocaries
+    - desbocarie
+    - desbocaríem
+    - desbocaríetz
+    - desbocarien
+    passat compausat:
+    - auria desbocat
+    - auries desbocat
+    - aurie desbocat
+    - auríem desbocat
+    - auríetz desbocat
+    - aurien desbocat
+  imperatiu:
+    present:
+    - desboca
+    - desboques
+    - desboque
+    - desboquem
+    - desboquetz
+    - desboquen
+    passat compausat:
+    - aja desbocat
+    - ages desbocat
+    - age desbocat
+    - ajam desbocat
+    - ajatz desbocat
+    - agen desbocat
+    imperfècte:
+    - desboquèssa
+    - desboquèsses
+    - desboquèsse
+    - desboquèssem
+    - desboquèssetz
+    - desboquèssen
+    plus-que-perfècte:
+    - auessa desbocat
+    - auesses desbocat
+    - auesse desbocat
+    - auéssem desbocat
+    - auéssetz desbocat
+    - auessen desbocat
+notes: ''

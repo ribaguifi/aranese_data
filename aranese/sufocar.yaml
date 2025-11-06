@@ -1,0 +1,105 @@
+verb: sufocar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - sufòqui
+    - sufòques
+    - sufòque
+    - sufocam
+    - sufocatz
+    - sufòquen
+    passat compausat:
+    - è sufocat
+    - as sufocat
+    - a sufocat
+    - auem sufocat
+    - auetz sufocat
+    - an sufocat
+    imperfècte:
+    - sufocaua o sufocava
+    - sufocaues o sufocaves
+    - sufocaue o sufocave
+    - sufocàuem o sufocàvem
+    - sufocàuetz o sufocàvetz
+    - sufocauen o sufocaven
+    plus-que-perfècte:
+    - auia sufocat
+    - auies sufocat
+    - auie sufocat
+    - auíem sufocat
+    - auíetz sufocat
+    - auien sufocat
+    preterit:
+    - sufoquè
+    - sufoquès o sufoquères
+    - sufoquèc
+    - sufoquèrem
+    - sufoquèretz
+    - sufoquèren
+    preterit anterior:
+    - auí sufocat
+    - auís sufocat
+    - auec sufocat
+    - auérem sufocat
+    - auéretz sufocat
+    - auren sufocat
+    futur:
+    - sufocarè
+    - sufocaràs
+    - sufocarà
+    - sufocaram
+    - sufocaratz
+    - sufocaràn
+    futur anterior:
+    - aurè sufocat
+    - auràs sufocat
+    - aurà sufocat
+    - aurem sufocat
+    - auretz sufocat
+    - auràn sufocat
+  subjunctiu:
+    present:
+    - sufocaria
+    - sufocaries
+    - sufocarie
+    - sufocaríem
+    - sufocaríetz
+    - sufocarien
+    passat compausat:
+    - auria sufocat
+    - auries sufocat
+    - aurie sufocat
+    - auríem sufocat
+    - auríetz sufocat
+    - aurien sufocat
+  imperatiu:
+    present:
+    - sufòca
+    - sufòques
+    - sufòque
+    - sufoquem
+    - sufoquetz
+    - sufòquen
+    passat compausat:
+    - aja sufocat
+    - ages sufocat
+    - age sufocat
+    - ajam sufocat
+    - ajatz sufocat
+    - agen sufocat
+    imperfècte:
+    - sufoquèssa
+    - sufoquèsses
+    - sufoquèsse
+    - sufoquèssem
+    - sufoquèssetz
+    - sufoquèssen
+    plus-que-perfècte:
+    - auessa sufocat
+    - auesses sufocat
+    - auesse sufocat
+    - auéssem sufocat
+    - auéssetz sufocat
+    - auessen sufocat
+notes: ''

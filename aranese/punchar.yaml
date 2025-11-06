@@ -1,0 +1,105 @@
+verb: punchar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - punchi
+    - punches
+    - punche
+    - puncham
+    - punchatz
+    - punchen
+    passat compausat:
+    - è punchat
+    - as punchat
+    - a punchat
+    - auem punchat
+    - auetz punchat
+    - an punchat
+    imperfècte:
+    - punchaua o punchava
+    - punchaues o punchaves
+    - punchaue o punchave
+    - punchàuem o punchàvem
+    - punchàuetz o punchàvetz
+    - punchauen o punchaven
+    plus-que-perfècte:
+    - auia punchat
+    - auies punchat
+    - auie punchat
+    - auíem punchat
+    - auíetz punchat
+    - auien punchat
+    preterit:
+    - punchè
+    - punchès o punchères
+    - punchèc
+    - punchèrem
+    - punchèretz
+    - punchèren
+    preterit anterior:
+    - auí punchat
+    - auís punchat
+    - auec punchat
+    - auérem punchat
+    - auéretz punchat
+    - auren punchat
+    futur:
+    - puncharè
+    - puncharàs
+    - puncharà
+    - puncharam
+    - puncharatz
+    - puncharàn
+    futur anterior:
+    - aurè punchat
+    - auràs punchat
+    - aurà punchat
+    - aurem punchat
+    - auretz punchat
+    - auràn punchat
+  subjunctiu:
+    present:
+    - puncharia
+    - puncharies
+    - puncharie
+    - puncharíem
+    - puncharíetz
+    - puncharien
+    passat compausat:
+    - auria punchat
+    - auries punchat
+    - aurie punchat
+    - auríem punchat
+    - auríetz punchat
+    - aurien punchat
+  imperatiu:
+    present:
+    - puncha
+    - punches
+    - punche
+    - punchem
+    - punchetz
+    - punchen
+    passat compausat:
+    - aja punchat
+    - ages punchat
+    - age punchat
+    - ajam punchat
+    - ajatz punchat
+    - agen punchat
+    imperfècte:
+    - punchèssa
+    - punchèsses
+    - punchèsse
+    - punchèssem
+    - punchèssetz
+    - punchèssen
+    plus-que-perfècte:
+    - auessa punchat
+    - auesses punchat
+    - auesse punchat
+    - auéssem punchat
+    - auéssetz punchat
+    - auessen punchat
+notes: ''

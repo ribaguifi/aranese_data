@@ -1,0 +1,105 @@
+verb: volatejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - volategi
+    - volateges
+    - volatege
+    - volatejam
+    - volatejatz
+    - volategen
+    passat compausat:
+    - è volatejat
+    - as volatejat
+    - a volatejat
+    - auem volatejat
+    - auetz volatejat
+    - an volatejat
+    imperfècte:
+    - volatejaua o volatejava
+    - volatejaues o volatejaves
+    - volatejaue o volatejave
+    - volatejàuem o volatejàvem
+    - volatejàuetz o volatejàvetz
+    - volatejauen o volatejaven
+    plus-que-perfècte:
+    - auia volatejat
+    - auies volatejat
+    - auie volatejat
+    - auíem volatejat
+    - auíetz volatejat
+    - auien volatejat
+    preterit:
+    - volategè
+    - volategès o volategères
+    - volategèc
+    - volategèrem
+    - volategèretz
+    - volategèren
+    preterit anterior:
+    - auí volatejat
+    - auís volatejat
+    - auec volatejat
+    - auérem volatejat
+    - auéretz volatejat
+    - auren volatejat
+    futur:
+    - volatejarè
+    - volatejaràs
+    - volatejarà
+    - volatejaram
+    - volatejaratz
+    - volatejaràn
+    futur anterior:
+    - aurè volatejat
+    - auràs volatejat
+    - aurà volatejat
+    - aurem volatejat
+    - auretz volatejat
+    - auràn volatejat
+  subjunctiu:
+    present:
+    - volatejaria
+    - volatejaries
+    - volatejarie
+    - volatejaríem
+    - volatejaríetz
+    - volatejarien
+    passat compausat:
+    - auria volatejat
+    - auries volatejat
+    - aurie volatejat
+    - auríem volatejat
+    - auríetz volatejat
+    - aurien volatejat
+  imperatiu:
+    present:
+    - volateja
+    - volateges
+    - volatege
+    - volategem
+    - volategetz
+    - volategen
+    passat compausat:
+    - aja volatejat
+    - ages volatejat
+    - age volatejat
+    - ajam volatejat
+    - ajatz volatejat
+    - agen volatejat
+    imperfècte:
+    - volategèssa
+    - volategèsses
+    - volategèsse
+    - volategèssem
+    - volategèssetz
+    - volategèssen
+    plus-que-perfècte:
+    - auessa volatejat
+    - auesses volatejat
+    - auesse volatejat
+    - auéssem volatejat
+    - auéssetz volatejat
+    - auessen volatejat
+notes: ''

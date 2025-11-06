@@ -1,0 +1,105 @@
+verb: espetar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - espeti
+    - espetes
+    - espete
+    - espetam
+    - espetatz
+    - espeten
+    passat compausat:
+    - è espetat
+    - as espetat
+    - a espetat
+    - auem espetat
+    - auetz espetat
+    - an espetat
+    imperfècte:
+    - espetaua o espetava
+    - espetaues o espetaves
+    - espetaue o espetave
+    - espetàuem o espetàvem
+    - espetàuetz o espetàvetz
+    - espetauen o espetaven
+    plus-que-perfècte:
+    - auia espetat
+    - auies espetat
+    - auie espetat
+    - auíem espetat
+    - auíetz espetat
+    - auien espetat
+    preterit:
+    - espetè
+    - espetès o espetères
+    - espetèc
+    - espetèrem
+    - espetèretz
+    - espetèren
+    preterit anterior:
+    - auí espetat
+    - auís espetat
+    - auec espetat
+    - auérem espetat
+    - auéretz espetat
+    - auren espetat
+    futur:
+    - espetarè
+    - espetaràs
+    - espetarà
+    - espetaram
+    - espetaratz
+    - espetaràn
+    futur anterior:
+    - aurè espetat
+    - auràs espetat
+    - aurà espetat
+    - aurem espetat
+    - auretz espetat
+    - auràn espetat
+  subjunctiu:
+    present:
+    - espetaria
+    - espetaries
+    - espetarie
+    - espetaríem
+    - espetaríetz
+    - espetarien
+    passat compausat:
+    - auria espetat
+    - auries espetat
+    - aurie espetat
+    - auríem espetat
+    - auríetz espetat
+    - aurien espetat
+  imperatiu:
+    present:
+    - espeta
+    - espetes
+    - espete
+    - espetem
+    - espetetz
+    - espeten
+    passat compausat:
+    - aja espetat
+    - ages espetat
+    - age espetat
+    - ajam espetat
+    - ajatz espetat
+    - agen espetat
+    imperfècte:
+    - espetèssa
+    - espetèsses
+    - espetèsse
+    - espetèssem
+    - espetèssetz
+    - espetèssen
+    plus-que-perfècte:
+    - auessa espetat
+    - auesses espetat
+    - auesse espetat
+    - auéssem espetat
+    - auéssetz espetat
+    - auessen espetat
+notes: ''

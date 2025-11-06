@@ -1,0 +1,105 @@
+verb: excusar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - excusi
+    - excuses
+    - excuse
+    - excusam
+    - excusatz
+    - excusen
+    passat compausat:
+    - è excusat
+    - as excusat
+    - a excusat
+    - auem excusat
+    - auetz excusat
+    - an excusat
+    imperfècte:
+    - excusaua o excusava
+    - excusaues o excusaves
+    - excusaue o excusave
+    - excusàuem o excusàvem
+    - excusàuetz o excusàvetz
+    - excusauen o excusaven
+    plus-que-perfècte:
+    - auia excusat
+    - auies excusat
+    - auie excusat
+    - auíem excusat
+    - auíetz excusat
+    - auien excusat
+    preterit:
+    - excusè
+    - excusès o excusères
+    - excusèc
+    - excusèrem
+    - excusèretz
+    - excusèren
+    preterit anterior:
+    - auí excusat
+    - auís excusat
+    - auec excusat
+    - auérem excusat
+    - auéretz excusat
+    - auren excusat
+    futur:
+    - excusarè
+    - excusaràs
+    - excusarà
+    - excusaram
+    - excusaratz
+    - excusaràn
+    futur anterior:
+    - aurè excusat
+    - auràs excusat
+    - aurà excusat
+    - aurem excusat
+    - auretz excusat
+    - auràn excusat
+  subjunctiu:
+    present:
+    - excusaria
+    - excusaries
+    - excusarie
+    - excusaríem
+    - excusaríetz
+    - excusarien
+    passat compausat:
+    - auria excusat
+    - auries excusat
+    - aurie excusat
+    - auríem excusat
+    - auríetz excusat
+    - aurien excusat
+  imperatiu:
+    present:
+    - excusa
+    - excuses
+    - excuse
+    - excusem
+    - excusetz
+    - excusen
+    passat compausat:
+    - aja excusat
+    - ages excusat
+    - age excusat
+    - ajam excusat
+    - ajatz excusat
+    - agen excusat
+    imperfècte:
+    - excusèssa
+    - excusèsses
+    - excusèsse
+    - excusèssem
+    - excusèssetz
+    - excusèssen
+    plus-que-perfècte:
+    - auessa excusat
+    - auesses excusat
+    - auesse excusat
+    - auéssem excusat
+    - auéssetz excusat
+    - auessen excusat
+notes: ''

@@ -1,0 +1,105 @@
+verb: decidir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - decidisqui
+    - decidisses
+    - decidís
+    - decidim
+    - deciditz
+    - decidissen
+    passat compausat:
+    - è decidit
+    - as decidit
+    - a decidit
+    - auem decidit
+    - auetz decidit
+    - an decidit
+    imperfècte:
+    - decidia o decidiva
+    - decidies o decidives
+    - decidie o decidive
+    - decidíem o decidívem
+    - decidíetz o decidívetz
+    - decidien o decidiven
+    plus-que-perfècte:
+    - auia decidit
+    - auies decidit
+    - auie decidit
+    - auíem decidit
+    - auíetz decidit
+    - auien decidit
+    preterit:
+    - decidí
+    - decidís o decidires
+    - decidic
+    - decidírem
+    - decidíretz
+    - decidiren
+    preterit anterior:
+    - auí decidit
+    - auís decidit
+    - auec decidit
+    - auérem decidit
+    - auéretz decidit
+    - auren decidit
+    futur:
+    - decidirè
+    - decidiràs
+    - decidirà
+    - decidiram
+    - decidiratz
+    - decidiràn
+    futur anterior:
+    - aurè decidit
+    - auràs decidit
+    - aurà decidit
+    - aurem decidit
+    - auretz decidit
+    - auràn decidit
+  subjunctiu:
+    present:
+    - decidiria
+    - decidiries
+    - decidirie
+    - decidiríem
+    - decidiríetz
+    - decidirien
+    passat compausat:
+    - auria decidit
+    - auries decidit
+    - aurie decidit
+    - auríem decidit
+    - auríetz decidit
+    - aurien decidit
+  imperatiu:
+    present:
+    - decidisca
+    - decidisques
+    - decidisque
+    - decidigam
+    - decidigatz
+    - decidisquen
+    passat compausat:
+    - aja decidit
+    - ages decidit
+    - age decidit
+    - ajam decidit
+    - ajatz decidit
+    - agen decidit
+    imperfècte:
+    - decidissa
+    - decidisses
+    - decidisse
+    - decidíssem
+    - decidíssetz
+    - decidissen
+    plus-que-perfècte:
+    - auessa decidit
+    - auesses decidit
+    - auesse decidit
+    - auéssem decidit
+    - auéssetz decidit
+    - auessen decidit
+notes: ''

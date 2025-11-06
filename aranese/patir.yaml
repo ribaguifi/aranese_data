@@ -1,0 +1,105 @@
+verb: patir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - patisqui
+    - patisses
+    - patís
+    - patim
+    - patitz
+    - patissen
+    passat compausat:
+    - è patit
+    - as patit
+    - a patit
+    - auem patit
+    - auetz patit
+    - an patit
+    imperfècte:
+    - patia o pativa
+    - paties o patives
+    - patie o pative
+    - patíem o patívem
+    - patíetz o patívetz
+    - patien o pativen
+    plus-que-perfècte:
+    - auia patit
+    - auies patit
+    - auie patit
+    - auíem patit
+    - auíetz patit
+    - auien patit
+    preterit:
+    - patí
+    - patís o patires
+    - patic
+    - patírem
+    - patíretz
+    - patiren
+    preterit anterior:
+    - auí patit
+    - auís patit
+    - auec patit
+    - auérem patit
+    - auéretz patit
+    - auren patit
+    futur:
+    - patirè
+    - patiràs
+    - patirà
+    - patiram
+    - patiratz
+    - patiràn
+    futur anterior:
+    - aurè patit
+    - auràs patit
+    - aurà patit
+    - aurem patit
+    - auretz patit
+    - auràn patit
+  subjunctiu:
+    present:
+    - patiria
+    - patiries
+    - patirie
+    - patiríem
+    - patiríetz
+    - patirien
+    passat compausat:
+    - auria patit
+    - auries patit
+    - aurie patit
+    - auríem patit
+    - auríetz patit
+    - aurien patit
+  imperatiu:
+    present:
+    - patisca
+    - patisques
+    - patisque
+    - patigam
+    - patigatz
+    - patisquen
+    passat compausat:
+    - aja patit
+    - ages patit
+    - age patit
+    - ajam patit
+    - ajatz patit
+    - agen patit
+    imperfècte:
+    - patissa
+    - patisses
+    - patisse
+    - patíssem
+    - patíssetz
+    - patissen
+    plus-que-perfècte:
+    - auessa patit
+    - auesses patit
+    - auesse patit
+    - auéssem patit
+    - auéssetz patit
+    - auessen patit
+notes: ''

@@ -1,0 +1,105 @@
+verb: ludrejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ludregi
+    - ludreges
+    - ludrege
+    - ludrejam
+    - ludrejatz
+    - ludregen
+    passat compausat:
+    - è ludrejat
+    - as ludrejat
+    - a ludrejat
+    - auem ludrejat
+    - auetz ludrejat
+    - an ludrejat
+    imperfècte:
+    - ludrejaua o ludrejava
+    - ludrejaues o ludrejaves
+    - ludrejaue o ludrejave
+    - ludrejàuem o ludrejàvem
+    - ludrejàuetz o ludrejàvetz
+    - ludrejauen o ludrejaven
+    plus-que-perfècte:
+    - auia ludrejat
+    - auies ludrejat
+    - auie ludrejat
+    - auíem ludrejat
+    - auíetz ludrejat
+    - auien ludrejat
+    preterit:
+    - ludregè
+    - ludregès o ludregères
+    - ludregèc
+    - ludregèrem
+    - ludregèretz
+    - ludregèren
+    preterit anterior:
+    - auí ludrejat
+    - auís ludrejat
+    - auec ludrejat
+    - auérem ludrejat
+    - auéretz ludrejat
+    - auren ludrejat
+    futur:
+    - ludrejarè
+    - ludrejaràs
+    - ludrejarà
+    - ludrejaram
+    - ludrejaratz
+    - ludrejaràn
+    futur anterior:
+    - aurè ludrejat
+    - auràs ludrejat
+    - aurà ludrejat
+    - aurem ludrejat
+    - auretz ludrejat
+    - auràn ludrejat
+  subjunctiu:
+    present:
+    - ludrejaria
+    - ludrejaries
+    - ludrejarie
+    - ludrejaríem
+    - ludrejaríetz
+    - ludrejarien
+    passat compausat:
+    - auria ludrejat
+    - auries ludrejat
+    - aurie ludrejat
+    - auríem ludrejat
+    - auríetz ludrejat
+    - aurien ludrejat
+  imperatiu:
+    present:
+    - ludreja
+    - ludreges
+    - ludrege
+    - ludregem
+    - ludregetz
+    - ludregen
+    passat compausat:
+    - aja ludrejat
+    - ages ludrejat
+    - age ludrejat
+    - ajam ludrejat
+    - ajatz ludrejat
+    - agen ludrejat
+    imperfècte:
+    - ludregèssa
+    - ludregèsses
+    - ludregèsse
+    - ludregèssem
+    - ludregèssetz
+    - ludregèssen
+    plus-que-perfècte:
+    - auessa ludrejat
+    - auesses ludrejat
+    - auesse ludrejat
+    - auéssem ludrejat
+    - auéssetz ludrejat
+    - auessen ludrejat
+notes: ''

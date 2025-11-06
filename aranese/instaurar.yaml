@@ -1,0 +1,105 @@
+verb: instaurar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - instauri
+    - instaures
+    - instaure
+    - instauram
+    - instauratz
+    - instauren
+    passat compausat:
+    - è instaurat
+    - as instaurat
+    - a instaurat
+    - auem instaurat
+    - auetz instaurat
+    - an instaurat
+    imperfècte:
+    - instauraua o instaurava
+    - instauraues o instauraves
+    - instauraue o instaurave
+    - instauràuem o instauràvem
+    - instauràuetz o instauràvetz
+    - instaurauen o instauraven
+    plus-que-perfècte:
+    - auia instaurat
+    - auies instaurat
+    - auie instaurat
+    - auíem instaurat
+    - auíetz instaurat
+    - auien instaurat
+    preterit:
+    - instaurè
+    - instaurès o instaurères
+    - instaurèc
+    - instaurèrem
+    - instaurèretz
+    - instaurèren
+    preterit anterior:
+    - auí instaurat
+    - auís instaurat
+    - auec instaurat
+    - auérem instaurat
+    - auéretz instaurat
+    - auren instaurat
+    futur:
+    - instaurarè
+    - instauraràs
+    - instaurarà
+    - instauraram
+    - instauraratz
+    - instauraràn
+    futur anterior:
+    - aurè instaurat
+    - auràs instaurat
+    - aurà instaurat
+    - aurem instaurat
+    - auretz instaurat
+    - auràn instaurat
+  subjunctiu:
+    present:
+    - instauraria
+    - instauraries
+    - instaurarie
+    - instauraríem
+    - instauraríetz
+    - instaurarien
+    passat compausat:
+    - auria instaurat
+    - auries instaurat
+    - aurie instaurat
+    - auríem instaurat
+    - auríetz instaurat
+    - aurien instaurat
+  imperatiu:
+    present:
+    - instaura
+    - instaures
+    - instaure
+    - instaurem
+    - instauretz
+    - instauren
+    passat compausat:
+    - aja instaurat
+    - ages instaurat
+    - age instaurat
+    - ajam instaurat
+    - ajatz instaurat
+    - agen instaurat
+    imperfècte:
+    - instaurèssa
+    - instaurèsses
+    - instaurèsse
+    - instaurèssem
+    - instaurèssetz
+    - instaurèssen
+    plus-que-perfècte:
+    - auessa instaurat
+    - auesses instaurat
+    - auesse instaurat
+    - auéssem instaurat
+    - auéssetz instaurat
+    - auessen instaurat
+notes: ''

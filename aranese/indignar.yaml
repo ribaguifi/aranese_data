@@ -1,0 +1,105 @@
+verb: indignar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - indigni
+    - indignes
+    - indigne
+    - indignam
+    - indignatz
+    - indignen
+    passat compausat:
+    - è indignat
+    - as indignat
+    - a indignat
+    - auem indignat
+    - auetz indignat
+    - an indignat
+    imperfècte:
+    - indignaua o indignava
+    - indignaues o indignaves
+    - indignaue o indignave
+    - indignàuem o indignàvem
+    - indignàuetz o indignàvetz
+    - indignauen o indignaven
+    plus-que-perfècte:
+    - auia indignat
+    - auies indignat
+    - auie indignat
+    - auíem indignat
+    - auíetz indignat
+    - auien indignat
+    preterit:
+    - indignè
+    - indignès o indignères
+    - indignèc
+    - indignèrem
+    - indignèretz
+    - indignèren
+    preterit anterior:
+    - auí indignat
+    - auís indignat
+    - auec indignat
+    - auérem indignat
+    - auéretz indignat
+    - auren indignat
+    futur:
+    - indignarè
+    - indignaràs
+    - indignarà
+    - indignaram
+    - indignaratz
+    - indignaràn
+    futur anterior:
+    - aurè indignat
+    - auràs indignat
+    - aurà indignat
+    - aurem indignat
+    - auretz indignat
+    - auràn indignat
+  subjunctiu:
+    present:
+    - indignaria
+    - indignaries
+    - indignarie
+    - indignaríem
+    - indignaríetz
+    - indignarien
+    passat compausat:
+    - auria indignat
+    - auries indignat
+    - aurie indignat
+    - auríem indignat
+    - auríetz indignat
+    - aurien indignat
+  imperatiu:
+    present:
+    - indigna
+    - indignes
+    - indigne
+    - indignem
+    - indignetz
+    - indignen
+    passat compausat:
+    - aja indignat
+    - ages indignat
+    - age indignat
+    - ajam indignat
+    - ajatz indignat
+    - agen indignat
+    imperfècte:
+    - indignèssa
+    - indignèsses
+    - indignèsse
+    - indignèssem
+    - indignèssetz
+    - indignèssen
+    plus-que-perfècte:
+    - auessa indignat
+    - auesses indignat
+    - auesse indignat
+    - auéssem indignat
+    - auéssetz indignat
+    - auessen indignat
+notes: ''

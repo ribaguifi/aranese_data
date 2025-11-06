@@ -1,0 +1,105 @@
+verb: realizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - realizi
+    - realizes
+    - realize
+    - realizam
+    - realizatz
+    - realizen
+    passat compausat:
+    - è realizat
+    - as realizat
+    - a realizat
+    - auem realizat
+    - auetz realizat
+    - an realizat
+    imperfècte:
+    - realizaua o realizava
+    - realizaues o realizaves
+    - realizaue o realizave
+    - realizàuem o realizàvem
+    - realizàuetz o realizàvetz
+    - realizauen o realizaven
+    plus-que-perfècte:
+    - auia realizat
+    - auies realizat
+    - auie realizat
+    - auíem realizat
+    - auíetz realizat
+    - auien realizat
+    preterit:
+    - realizè
+    - realizès o realizères
+    - realizèc
+    - realizèrem
+    - realizèretz
+    - realizèren
+    preterit anterior:
+    - auí realizat
+    - auís realizat
+    - auec realizat
+    - auérem realizat
+    - auéretz realizat
+    - auren realizat
+    futur:
+    - realizarè
+    - realizaràs
+    - realizarà
+    - realizaram
+    - realizaratz
+    - realizaràn
+    futur anterior:
+    - aurè realizat
+    - auràs realizat
+    - aurà realizat
+    - aurem realizat
+    - auretz realizat
+    - auràn realizat
+  subjunctiu:
+    present:
+    - realizaria
+    - realizaries
+    - realizarie
+    - realizaríem
+    - realizaríetz
+    - realizarien
+    passat compausat:
+    - auria realizat
+    - auries realizat
+    - aurie realizat
+    - auríem realizat
+    - auríetz realizat
+    - aurien realizat
+  imperatiu:
+    present:
+    - realiza
+    - realizes
+    - realize
+    - realizem
+    - realizetz
+    - realizen
+    passat compausat:
+    - aja realizat
+    - ages realizat
+    - age realizat
+    - ajam realizat
+    - ajatz realizat
+    - agen realizat
+    imperfècte:
+    - realizèssa
+    - realizèsses
+    - realizèsse
+    - realizèssem
+    - realizèssetz
+    - realizèssen
+    plus-que-perfècte:
+    - auessa realizat
+    - auesses realizat
+    - auesse realizat
+    - auéssem realizat
+    - auéssetz realizat
+    - auessen realizat
+notes: ''

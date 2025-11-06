@@ -1,0 +1,105 @@
+verb: ressonar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ressoni
+    - ressones
+    - ressone
+    - ressonam
+    - ressonatz
+    - ressonen
+    passat compausat:
+    - è ressonat
+    - as ressonat
+    - a ressonat
+    - auem ressonat
+    - auetz ressonat
+    - an ressonat
+    imperfècte:
+    - ressonaua o ressonava
+    - ressonaues o ressonaves
+    - ressonaue o ressonave
+    - ressonàuem o ressonàvem
+    - ressonàuetz o ressonàvetz
+    - ressonauen o ressonaven
+    plus-que-perfècte:
+    - auia ressonat
+    - auies ressonat
+    - auie ressonat
+    - auíem ressonat
+    - auíetz ressonat
+    - auien ressonat
+    preterit:
+    - ressonè
+    - ressonès o ressonères
+    - ressonèc
+    - ressonèrem
+    - ressonèretz
+    - ressonèren
+    preterit anterior:
+    - auí ressonat
+    - auís ressonat
+    - auec ressonat
+    - auérem ressonat
+    - auéretz ressonat
+    - auren ressonat
+    futur:
+    - ressonarè
+    - ressonaràs
+    - ressonarà
+    - ressonaram
+    - ressonaratz
+    - ressonaràn
+    futur anterior:
+    - aurè ressonat
+    - auràs ressonat
+    - aurà ressonat
+    - aurem ressonat
+    - auretz ressonat
+    - auràn ressonat
+  subjunctiu:
+    present:
+    - ressonaria
+    - ressonaries
+    - ressonarie
+    - ressonaríem
+    - ressonaríetz
+    - ressonarien
+    passat compausat:
+    - auria ressonat
+    - auries ressonat
+    - aurie ressonat
+    - auríem ressonat
+    - auríetz ressonat
+    - aurien ressonat
+  imperatiu:
+    present:
+    - ressona
+    - ressones
+    - ressone
+    - ressonem
+    - ressonetz
+    - ressonen
+    passat compausat:
+    - aja ressonat
+    - ages ressonat
+    - age ressonat
+    - ajam ressonat
+    - ajatz ressonat
+    - agen ressonat
+    imperfècte:
+    - ressonèssa
+    - ressonèsses
+    - ressonèsse
+    - ressonèssem
+    - ressonèssetz
+    - ressonèssen
+    plus-que-perfècte:
+    - auessa ressonat
+    - auesses ressonat
+    - auesse ressonat
+    - auéssem ressonat
+    - auéssetz ressonat
+    - auessen ressonat
+notes: ''

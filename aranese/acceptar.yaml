@@ -1,0 +1,105 @@
+verb: acceptar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - accèpti
+    - accèptes
+    - accèpte
+    - acceptam
+    - acceptatz
+    - accèpten
+    passat compausat:
+    - è acceptat
+    - as acceptat
+    - a acceptat
+    - auem acceptat
+    - auetz acceptat
+    - an acceptat
+    imperfècte:
+    - acceptaua o acceptava
+    - acceptaues o acceptaves
+    - acceptaue o acceptave
+    - acceptàuem o acceptàvem
+    - acceptàuetz o acceptàvetz
+    - acceptauen o acceptaven
+    plus-que-perfècte:
+    - auia acceptat
+    - auies acceptat
+    - auie acceptat
+    - auíem acceptat
+    - auíetz acceptat
+    - auien acceptat
+    preterit:
+    - acceptè
+    - acceptès o acceptères
+    - acceptèc
+    - acceptèrem
+    - acceptèretz
+    - acceptèren
+    preterit anterior:
+    - auí acceptat
+    - auís acceptat
+    - auec acceptat
+    - auérem acceptat
+    - auéretz acceptat
+    - auren acceptat
+    futur:
+    - acceptarè
+    - acceptaràs
+    - acceptarà
+    - acceptaram
+    - acceptaratz
+    - acceptaràn
+    futur anterior:
+    - aurè acceptat
+    - auràs acceptat
+    - aurà acceptat
+    - aurem acceptat
+    - auretz acceptat
+    - auràn acceptat
+  subjunctiu:
+    present:
+    - acceptaria
+    - acceptaries
+    - acceptarie
+    - acceptaríem
+    - acceptaríetz
+    - acceptarien
+    passat compausat:
+    - auria acceptat
+    - auries acceptat
+    - aurie acceptat
+    - auríem acceptat
+    - auríetz acceptat
+    - aurien acceptat
+  imperatiu:
+    present:
+    - accèpta
+    - accèptes
+    - accèpte
+    - acceptem
+    - acceptetz
+    - accèpten
+    passat compausat:
+    - aja acceptat
+    - ages acceptat
+    - age acceptat
+    - ajam acceptat
+    - ajatz acceptat
+    - agen acceptat
+    imperfècte:
+    - acceptèssa
+    - acceptèsses
+    - acceptèsse
+    - acceptèssem
+    - acceptèssetz
+    - acceptèssen
+    plus-que-perfècte:
+    - auessa acceptat
+    - auesses acceptat
+    - auesse acceptat
+    - auéssem acceptat
+    - auéssetz acceptat
+    - auessen acceptat
+notes: ''

@@ -1,0 +1,105 @@
+verb: camerar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - camèri
+    - camères
+    - camère
+    - cameram
+    - cameratz
+    - camèren
+    passat compausat:
+    - è camerat
+    - as camerat
+    - a camerat
+    - auem camerat
+    - auetz camerat
+    - an camerat
+    imperfècte:
+    - cameraua o camerava
+    - cameraues o cameraves
+    - cameraue o camerave
+    - cameràuem o cameràvem
+    - cameràuetz o cameràvetz
+    - camerauen o cameraven
+    plus-que-perfècte:
+    - auia camerat
+    - auies camerat
+    - auie camerat
+    - auíem camerat
+    - auíetz camerat
+    - auien camerat
+    preterit:
+    - camerè
+    - camerès o camerères
+    - camerèc
+    - camerèrem
+    - camerèretz
+    - camerèren
+    preterit anterior:
+    - auí camerat
+    - auís camerat
+    - auec camerat
+    - auérem camerat
+    - auéretz camerat
+    - auren camerat
+    futur:
+    - camerarè
+    - cameraràs
+    - camerarà
+    - cameraram
+    - cameraratz
+    - cameraràn
+    futur anterior:
+    - aurè camerat
+    - auràs camerat
+    - aurà camerat
+    - aurem camerat
+    - auretz camerat
+    - auràn camerat
+  subjunctiu:
+    present:
+    - cameraria
+    - cameraries
+    - camerarie
+    - cameraríem
+    - cameraríetz
+    - camerarien
+    passat compausat:
+    - auria camerat
+    - auries camerat
+    - aurie camerat
+    - auríem camerat
+    - auríetz camerat
+    - aurien camerat
+  imperatiu:
+    present:
+    - camèra
+    - camères
+    - camère
+    - camerem
+    - cameretz
+    - camèren
+    passat compausat:
+    - aja camerat
+    - ages camerat
+    - age camerat
+    - ajam camerat
+    - ajatz camerat
+    - agen camerat
+    imperfècte:
+    - camerèssa
+    - camerèsses
+    - camerèsse
+    - camerèssem
+    - camerèssetz
+    - camerèssen
+    plus-que-perfècte:
+    - auessa camerat
+    - auesses camerat
+    - auesse camerat
+    - auéssem camerat
+    - auéssetz camerat
+    - auessen camerat
+notes: ''

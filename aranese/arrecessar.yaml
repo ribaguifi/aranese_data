@@ -1,0 +1,105 @@
+verb: arrecessar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - arrecèssi
+    - arrecèsses
+    - arrecèsse
+    - arrecessam
+    - arrecessatz
+    - arrecèssen
+    passat compausat:
+    - è arrecessat
+    - as arrecessat
+    - a arrecessat
+    - auem arrecessat
+    - auetz arrecessat
+    - an arrecessat
+    imperfècte:
+    - arrecessaua o arrecessava
+    - arrecessaues o arrecessaves
+    - arrecessaue o arrecessave
+    - arrecessàuem o arrecessàvem
+    - arrecessàuetz o arrecessàvetz
+    - arrecessauen o arrecessaven
+    plus-que-perfècte:
+    - auia arrecessat
+    - auies arrecessat
+    - auie arrecessat
+    - auíem arrecessat
+    - auíetz arrecessat
+    - auien arrecessat
+    preterit:
+    - arrecessè
+    - arrecessès o arrecessères
+    - arrecessèc
+    - arrecessèrem
+    - arrecessèretz
+    - arrecessèren
+    preterit anterior:
+    - auí arrecessat
+    - auís arrecessat
+    - auec arrecessat
+    - auérem arrecessat
+    - auéretz arrecessat
+    - auren arrecessat
+    futur:
+    - arrecessarè
+    - arrecessaràs
+    - arrecessarà
+    - arrecessaram
+    - arrecessaratz
+    - arrecessaràn
+    futur anterior:
+    - aurè arrecessat
+    - auràs arrecessat
+    - aurà arrecessat
+    - aurem arrecessat
+    - auretz arrecessat
+    - auràn arrecessat
+  subjunctiu:
+    present:
+    - arrecessaria
+    - arrecessaries
+    - arrecessarie
+    - arrecessaríem
+    - arrecessaríetz
+    - arrecessarien
+    passat compausat:
+    - auria arrecessat
+    - auries arrecessat
+    - aurie arrecessat
+    - auríem arrecessat
+    - auríetz arrecessat
+    - aurien arrecessat
+  imperatiu:
+    present:
+    - arrecèssa
+    - arrecèsses
+    - arrecèsse
+    - arrecessem
+    - arrecessetz
+    - arrecèssen
+    passat compausat:
+    - aja arrecessat
+    - ages arrecessat
+    - age arrecessat
+    - ajam arrecessat
+    - ajatz arrecessat
+    - agen arrecessat
+    imperfècte:
+    - arrecessèssa
+    - arrecessèsses
+    - arrecessèsse
+    - arrecessèssem
+    - arrecessèssetz
+    - arrecessèssen
+    plus-que-perfècte:
+    - auessa arrecessat
+    - auesses arrecessat
+    - auesse arrecessat
+    - auéssem arrecessat
+    - auéssetz arrecessat
+    - auessen arrecessat
+notes: ''

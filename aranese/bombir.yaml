@@ -1,0 +1,105 @@
+verb: bombir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - bombisqui
+    - bombisses
+    - bombís
+    - bombim
+    - bombitz
+    - bombissen
+    passat compausat:
+    - è bombit
+    - as bombit
+    - a bombit
+    - auem bombit
+    - auetz bombit
+    - an bombit
+    imperfècte:
+    - bombia o bombiva
+    - bombies o bombives
+    - bombie o bombive
+    - bombíem o bombívem
+    - bombíetz o bombívetz
+    - bombien o bombiven
+    plus-que-perfècte:
+    - auia bombit
+    - auies bombit
+    - auie bombit
+    - auíem bombit
+    - auíetz bombit
+    - auien bombit
+    preterit:
+    - bombí
+    - bombís o bombires
+    - bombic
+    - bombírem
+    - bombíretz
+    - bombiren
+    preterit anterior:
+    - auí bombit
+    - auís bombit
+    - auec bombit
+    - auérem bombit
+    - auéretz bombit
+    - auren bombit
+    futur:
+    - bombirè
+    - bombiràs
+    - bombirà
+    - bombiram
+    - bombiratz
+    - bombiràn
+    futur anterior:
+    - aurè bombit
+    - auràs bombit
+    - aurà bombit
+    - aurem bombit
+    - auretz bombit
+    - auràn bombit
+  subjunctiu:
+    present:
+    - bombiria
+    - bombiries
+    - bombirie
+    - bombiríem
+    - bombiríetz
+    - bombirien
+    passat compausat:
+    - auria bombit
+    - auries bombit
+    - aurie bombit
+    - auríem bombit
+    - auríetz bombit
+    - aurien bombit
+  imperatiu:
+    present:
+    - bombisca
+    - bombisques
+    - bombisque
+    - bombigam
+    - bombigatz
+    - bombisquen
+    passat compausat:
+    - aja bombit
+    - ages bombit
+    - age bombit
+    - ajam bombit
+    - ajatz bombit
+    - agen bombit
+    imperfècte:
+    - bombissa
+    - bombisses
+    - bombisse
+    - bombíssem
+    - bombíssetz
+    - bombissen
+    plus-que-perfècte:
+    - auessa bombit
+    - auesses bombit
+    - auesse bombit
+    - auéssem bombit
+    - auéssetz bombit
+    - auessen bombit
+notes: ''

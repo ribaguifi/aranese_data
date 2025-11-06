@@ -1,0 +1,105 @@
+verb: verbalizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - verbalizi
+    - verbalizes
+    - verbalize
+    - verbalizam
+    - verbalizatz
+    - verbalizen
+    passat compausat:
+    - è verbalizat
+    - as verbalizat
+    - a verbalizat
+    - auem verbalizat
+    - auetz verbalizat
+    - an verbalizat
+    imperfècte:
+    - verbalizaua o verbalizava
+    - verbalizaues o verbalizaves
+    - verbalizaue o verbalizave
+    - verbalizàuem o verbalizàvem
+    - verbalizàuetz o verbalizàvetz
+    - verbalizauen o verbalizaven
+    plus-que-perfècte:
+    - auia verbalizat
+    - auies verbalizat
+    - auie verbalizat
+    - auíem verbalizat
+    - auíetz verbalizat
+    - auien verbalizat
+    preterit:
+    - verbalizè
+    - verbalizès o verbalizères
+    - verbalizèc
+    - verbalizèrem
+    - verbalizèretz
+    - verbalizèren
+    preterit anterior:
+    - auí verbalizat
+    - auís verbalizat
+    - auec verbalizat
+    - auérem verbalizat
+    - auéretz verbalizat
+    - auren verbalizat
+    futur:
+    - verbalizarè
+    - verbalizaràs
+    - verbalizarà
+    - verbalizaram
+    - verbalizaratz
+    - verbalizaràn
+    futur anterior:
+    - aurè verbalizat
+    - auràs verbalizat
+    - aurà verbalizat
+    - aurem verbalizat
+    - auretz verbalizat
+    - auràn verbalizat
+  subjunctiu:
+    present:
+    - verbalizaria
+    - verbalizaries
+    - verbalizarie
+    - verbalizaríem
+    - verbalizaríetz
+    - verbalizarien
+    passat compausat:
+    - auria verbalizat
+    - auries verbalizat
+    - aurie verbalizat
+    - auríem verbalizat
+    - auríetz verbalizat
+    - aurien verbalizat
+  imperatiu:
+    present:
+    - verbaliza
+    - verbalizes
+    - verbalize
+    - verbalizem
+    - verbalizetz
+    - verbalizen
+    passat compausat:
+    - aja verbalizat
+    - ages verbalizat
+    - age verbalizat
+    - ajam verbalizat
+    - ajatz verbalizat
+    - agen verbalizat
+    imperfècte:
+    - verbalizèssa
+    - verbalizèsses
+    - verbalizèsse
+    - verbalizèssem
+    - verbalizèssetz
+    - verbalizèssen
+    plus-que-perfècte:
+    - auessa verbalizat
+    - auesses verbalizat
+    - auesse verbalizat
+    - auéssem verbalizat
+    - auéssetz verbalizat
+    - auessen verbalizat
+notes: ''

@@ -1,0 +1,105 @@
+verb: televisar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - televisi
+    - televises
+    - televise
+    - televisam
+    - televisatz
+    - televisen
+    passat compausat:
+    - è televisat
+    - as televisat
+    - a televisat
+    - auem televisat
+    - auetz televisat
+    - an televisat
+    imperfècte:
+    - televisaua o televisava
+    - televisaues o televisaves
+    - televisaue o televisave
+    - televisàuem o televisàvem
+    - televisàuetz o televisàvetz
+    - televisauen o televisaven
+    plus-que-perfècte:
+    - auia televisat
+    - auies televisat
+    - auie televisat
+    - auíem televisat
+    - auíetz televisat
+    - auien televisat
+    preterit:
+    - televisè
+    - televisès o televisères
+    - televisèc
+    - televisèrem
+    - televisèretz
+    - televisèren
+    preterit anterior:
+    - auí televisat
+    - auís televisat
+    - auec televisat
+    - auérem televisat
+    - auéretz televisat
+    - auren televisat
+    futur:
+    - televisarè
+    - televisaràs
+    - televisarà
+    - televisaram
+    - televisaratz
+    - televisaràn
+    futur anterior:
+    - aurè televisat
+    - auràs televisat
+    - aurà televisat
+    - aurem televisat
+    - auretz televisat
+    - auràn televisat
+  subjunctiu:
+    present:
+    - televisaria
+    - televisaries
+    - televisarie
+    - televisaríem
+    - televisaríetz
+    - televisarien
+    passat compausat:
+    - auria televisat
+    - auries televisat
+    - aurie televisat
+    - auríem televisat
+    - auríetz televisat
+    - aurien televisat
+  imperatiu:
+    present:
+    - televisa
+    - televises
+    - televise
+    - televisem
+    - televisetz
+    - televisen
+    passat compausat:
+    - aja televisat
+    - ages televisat
+    - age televisat
+    - ajam televisat
+    - ajatz televisat
+    - agen televisat
+    imperfècte:
+    - televisèssa
+    - televisèsses
+    - televisèsse
+    - televisèssem
+    - televisèssetz
+    - televisèssen
+    plus-que-perfècte:
+    - auessa televisat
+    - auesses televisat
+    - auesse televisat
+    - auéssem televisat
+    - auéssetz televisat
+    - auessen televisat
+notes: ''

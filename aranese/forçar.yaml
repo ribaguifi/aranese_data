@@ -1,0 +1,105 @@
+verb: forçar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - fòci
+    - fòces
+    - fòce
+    - foçam
+    - foçatz
+    - fòcen
+    passat compausat:
+    - è foçat
+    - as foçat
+    - a foçat
+    - auem foçat
+    - auetz foçat
+    - an foçat
+    imperfècte:
+    - foçaua o foçava
+    - foçaues o foçaves
+    - foçaue o foçave
+    - foçàuem o foçàvem
+    - foçàuetz o foçàvetz
+    - foçauen o foçaven
+    plus-que-perfècte:
+    - auia foçat
+    - auies foçat
+    - auie foçat
+    - auíem foçat
+    - auíetz foçat
+    - auien foçat
+    preterit:
+    - focè
+    - focès o focères
+    - focèoc
+    - focèrem
+    - focèretz
+    - focèren
+    preterit anterior:
+    - auí foçat
+    - auís foçat
+    - auec foçat
+    - auérem foçat
+    - auéretz foçat
+    - auren foçat
+    futur:
+    - foçarè
+    - foçaràs
+    - foçarà
+    - foçaram
+    - foçaratz
+    - foçaràn
+    futur anterior:
+    - aurè foçat
+    - auràs foçat
+    - aurà foçat
+    - aurem foçat
+    - auretz foçat
+    - auràn foçat
+  subjunctiu:
+    present:
+    - foçaria
+    - foçaries
+    - foçarie
+    - foçaríem
+    - foçaríetz
+    - foçarien
+    passat compausat:
+    - auria foçat
+    - auries foçat
+    - aurie foçat
+    - auríem foçat
+    - auríetz foçat
+    - aurien foçat
+  imperatiu:
+    present:
+    - fòça
+    - fòces
+    - fòce
+    - focem
+    - focetz
+    - fòcen
+    passat compausat:
+    - aja foçat
+    - ages foçat
+    - age foçat
+    - ajam foçat
+    - ajatz foçat
+    - agen foçat
+    imperfècte:
+    - focèssa
+    - focèsses
+    - focèsse
+    - focèssem
+    - focèssetz
+    - focèssen
+    plus-que-perfècte:
+    - auessa foçat
+    - auesses foçat
+    - auesse foçat
+    - auéssem foçat
+    - auéssetz foçat
+    - auessen foçat
+notes: ''

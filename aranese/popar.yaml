@@ -1,0 +1,105 @@
+verb: popar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - popi
+    - popes
+    - pope
+    - popam
+    - popatz
+    - popen
+    passat compausat:
+    - è popat
+    - as popat
+    - a popat
+    - auem popat
+    - auetz popat
+    - an popat
+    imperfècte:
+    - popaua o popava
+    - popaues o popaves
+    - popaue o popave
+    - popàuem o popàvem
+    - popàuetz o popàvetz
+    - popauen o popaven
+    plus-que-perfècte:
+    - auia popat
+    - auies popat
+    - auie popat
+    - auíem popat
+    - auíetz popat
+    - auien popat
+    preterit:
+    - popè
+    - popès o popères
+    - popèc
+    - popèrem
+    - popèretz
+    - popèren
+    preterit anterior:
+    - auí popat
+    - auís popat
+    - auec popat
+    - auérem popat
+    - auéretz popat
+    - auren popat
+    futur:
+    - poparè
+    - poparàs
+    - poparà
+    - poparam
+    - poparatz
+    - poparàn
+    futur anterior:
+    - aurè popat
+    - auràs popat
+    - aurà popat
+    - aurem popat
+    - auretz popat
+    - auràn popat
+  subjunctiu:
+    present:
+    - poparia
+    - poparies
+    - poparie
+    - poparíem
+    - poparíetz
+    - poparien
+    passat compausat:
+    - auria popat
+    - auries popat
+    - aurie popat
+    - auríem popat
+    - auríetz popat
+    - aurien popat
+  imperatiu:
+    present:
+    - popa
+    - popes
+    - pope
+    - popem
+    - popetz
+    - popen
+    passat compausat:
+    - aja popat
+    - ages popat
+    - age popat
+    - ajam popat
+    - ajatz popat
+    - agen popat
+    imperfècte:
+    - popèssa
+    - popèsses
+    - popèsse
+    - popèssem
+    - popèssetz
+    - popèssen
+    plus-que-perfècte:
+    - auessa popat
+    - auesses popat
+    - auesse popat
+    - auéssem popat
+    - auéssetz popat
+    - auessen popat
+notes: ''

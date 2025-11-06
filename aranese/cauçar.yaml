@@ -1,0 +1,105 @@
+verb: cauçar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - cauci
+    - cauces
+    - cauce
+    - cauçam
+    - cauçatz
+    - caucen
+    passat compausat:
+    - è cauçat
+    - as cauçat
+    - a cauçat
+    - auem cauçat
+    - auetz cauçat
+    - an cauçat
+    imperfècte:
+    - cauçaua o cauçava
+    - cauçaues o cauçaves
+    - cauçaue o cauçave
+    - cauçàuem o cauçàvem
+    - cauçàuetz o cauçàvetz
+    - cauçauen o cauçaven
+    plus-que-perfècte:
+    - auia cauçat
+    - auies cauçat
+    - auie cauçat
+    - auíem cauçat
+    - auíetz cauçat
+    - auien cauçat
+    preterit:
+    - caucè
+    - caucès o caucères
+    - caucèc
+    - caucèrem
+    - caucèretz
+    - caucèren
+    preterit anterior:
+    - auí cauçat
+    - auís cauçat
+    - auec cauçat
+    - auérem cauçat
+    - auéretz cauçat
+    - auren cauçat
+    futur:
+    - cauçarè
+    - cauçaràs
+    - cauçarà
+    - cauçaram
+    - cauçaratz
+    - cauçaràn
+    futur anterior:
+    - aurè cauçat
+    - auràs cauçat
+    - aurà cauçat
+    - aurem cauçat
+    - auretz cauçat
+    - auràn cauçat
+  subjunctiu:
+    present:
+    - cauçaria
+    - cauçaries
+    - cauçarie
+    - cauçaríem
+    - cauçaríetz
+    - cauçarien
+    passat compausat:
+    - auria cauçat
+    - auries cauçat
+    - aurie cauçat
+    - auríem cauçat
+    - auríetz cauçat
+    - aurien cauçat
+  imperatiu:
+    present:
+    - cauça
+    - cauces
+    - cauce
+    - caucem
+    - caucetz
+    - caucen
+    passat compausat:
+    - aja cauçat
+    - ages cauçat
+    - age cauçat
+    - ajam cauçat
+    - ajatz cauçat
+    - agen cauçat
+    imperfècte:
+    - caucèssa
+    - caucèsses
+    - caucèsse
+    - caucèssem
+    - caucèssetz
+    - caucèssen
+    plus-que-perfècte:
+    - auessa cauçat
+    - auesses cauçat
+    - auesse cauçat
+    - auéssem cauçat
+    - auéssetz cauçat
+    - auessen cauçat
+notes: ''

@@ -1,0 +1,105 @@
+verb: sulfatar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - sulfati
+    - sulfates
+    - sulfate
+    - sulfatam
+    - sulfatatz
+    - sulfaten
+    passat compausat:
+    - è sulfatat
+    - as sulfatat
+    - a sulfatat
+    - auem sulfatat
+    - auetz sulfatat
+    - an sulfatat
+    imperfècte:
+    - sulfataua o sulfatava
+    - sulfataues o sulfataves
+    - sulfataue o sulfatave
+    - sulfatàuem o sulfatàvem
+    - sulfatàuetz o sulfatàvetz
+    - sulfatauen o sulfataven
+    plus-que-perfècte:
+    - auia sulfatat
+    - auies sulfatat
+    - auie sulfatat
+    - auíem sulfatat
+    - auíetz sulfatat
+    - auien sulfatat
+    preterit:
+    - sulfatè
+    - sulfatès o sulfatères
+    - sulfatèc
+    - sulfatèrem
+    - sulfatèretz
+    - sulfatèren
+    preterit anterior:
+    - auí sulfatat
+    - auís sulfatat
+    - auec sulfatat
+    - auérem sulfatat
+    - auéretz sulfatat
+    - auren sulfatat
+    futur:
+    - sulfatarè
+    - sulfataràs
+    - sulfatarà
+    - sulfataram
+    - sulfataratz
+    - sulfataràn
+    futur anterior:
+    - aurè sulfatat
+    - auràs sulfatat
+    - aurà sulfatat
+    - aurem sulfatat
+    - auretz sulfatat
+    - auràn sulfatat
+  subjunctiu:
+    present:
+    - sulfataria
+    - sulfataries
+    - sulfatarie
+    - sulfataríem
+    - sulfataríetz
+    - sulfatarien
+    passat compausat:
+    - auria sulfatat
+    - auries sulfatat
+    - aurie sulfatat
+    - auríem sulfatat
+    - auríetz sulfatat
+    - aurien sulfatat
+  imperatiu:
+    present:
+    - sulfata
+    - sulfates
+    - sulfate
+    - sulfatem
+    - sulfatetz
+    - sulfaten
+    passat compausat:
+    - aja sulfatat
+    - ages sulfatat
+    - age sulfatat
+    - ajam sulfatat
+    - ajatz sulfatat
+    - agen sulfatat
+    imperfècte:
+    - sulfatèssa
+    - sulfatèsses
+    - sulfatèsse
+    - sulfatèssem
+    - sulfatèssetz
+    - sulfatèssen
+    plus-que-perfècte:
+    - auessa sulfatat
+    - auesses sulfatat
+    - auesse sulfatat
+    - auéssem sulfatat
+    - auéssetz sulfatat
+    - auessen sulfatat
+notes: ''

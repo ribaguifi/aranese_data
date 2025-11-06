@@ -1,0 +1,105 @@
+verb: apilar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - apili
+    - apiles
+    - apile
+    - apilam
+    - apilatz
+    - apilen
+    passat compausat:
+    - è apilat
+    - as apilat
+    - a apilat
+    - auem apilat
+    - auetz apilat
+    - an apilat
+    imperfècte:
+    - apilaua o apilava
+    - apilaues o apilaves
+    - apilaue o apilave
+    - apilàuem o apilàvem
+    - apilàuetz o apilàvetz
+    - apilauen o apilaven
+    plus-que-perfècte:
+    - auia apilat
+    - auies apilat
+    - auie apilat
+    - auíem apilat
+    - auíetz apilat
+    - auien apilat
+    preterit:
+    - apilè
+    - apilès o apilères
+    - apilèc
+    - apilèrem
+    - apilèretz
+    - apilèren
+    preterit anterior:
+    - auí apilat
+    - auís apilat
+    - auec apilat
+    - auérem apilat
+    - auéretz apilat
+    - auren apilat
+    futur:
+    - apilarè
+    - apilaràs
+    - apilarà
+    - apilaram
+    - apilaratz
+    - apilaràn
+    futur anterior:
+    - aurè apilat
+    - auràs apilat
+    - aurà apilat
+    - aurem apilat
+    - auretz apilat
+    - auràn apilat
+  subjunctiu:
+    present:
+    - apilaria
+    - apilaries
+    - apilarie
+    - apilaríem
+    - apilaríetz
+    - apilarien
+    passat compausat:
+    - auria apilat
+    - auries apilat
+    - aurie apilat
+    - auríem apilat
+    - auríetz apilat
+    - aurien apilat
+  imperatiu:
+    present:
+    - apila
+    - apiles
+    - apile
+    - apilem
+    - apiletz
+    - apilen
+    passat compausat:
+    - aja apilat
+    - ages apilat
+    - age apilat
+    - ajam apilat
+    - ajatz apilat
+    - agen apilat
+    imperfècte:
+    - apilèssa
+    - apilèsses
+    - apilèsse
+    - apilèssem
+    - apilèssetz
+    - apilèssen
+    plus-que-perfècte:
+    - auessa apilat
+    - auesses apilat
+    - auesse apilat
+    - auéssem apilat
+    - auéssetz apilat
+    - auessen apilat
+notes: ''

@@ -1,0 +1,105 @@
+verb: segar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - sègui
+    - sègues
+    - sègue
+    - segam
+    - segatz
+    - sèguen
+    passat compausat:
+    - è segat
+    - as segat
+    - a segat
+    - auem segat
+    - auetz segat
+    - an segat
+    imperfècte:
+    - segaua o segava
+    - segaues o segaves
+    - segaue o segave
+    - segàuem o segàvem
+    - segàuetz o segàvetz
+    - segauen o segaven
+    plus-que-perfècte:
+    - auia segat
+    - auies segat
+    - auie segat
+    - auíem segat
+    - auíetz segat
+    - auien segat
+    preterit:
+    - seguè
+    - seguès o seguères
+    - seguèc
+    - seguèm
+    - seguètz
+    - seguèren
+    preterit anterior:
+    - auí segat
+    - auís segat
+    - auec segat
+    - auérem segat
+    - auéretz segat
+    - auren segat
+    futur:
+    - segarè
+    - segaràs
+    - segarà
+    - segaram
+    - segaratz
+    - segaràn
+    futur anterior:
+    - aurè segat
+    - auràs segat
+    - aurà segat
+    - aurem segat
+    - auretz segat
+    - auràn segat
+  subjunctiu:
+    present:
+    - segaria
+    - segaries
+    - segarie
+    - segaríem
+    - segaríetz
+    - segarien
+    passat compausat:
+    - auria segat
+    - auries segat
+    - aurie segat
+    - auríem segat
+    - auríetz segat
+    - aurien segat
+  imperatiu:
+    present:
+    - sèga
+    - sègues
+    - sègue
+    - seguem
+    - seguetz
+    - sèguen
+    passat compausat:
+    - aja segat
+    - ages segat
+    - age segat
+    - ajam segat
+    - ajatz segat
+    - agen segat
+    imperfècte:
+    - seguèssa
+    - seguèsses
+    - seguèsse
+    - seguèssem
+    - seguèssetz
+    - seguèssen
+    plus-que-perfècte:
+    - auessa segat
+    - auesses segat
+    - auesse segat
+    - auéssem segat
+    - auéssetz segat
+    - auessen segat
+notes: ''

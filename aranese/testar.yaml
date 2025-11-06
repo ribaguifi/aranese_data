@@ -1,0 +1,105 @@
+verb: testar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - tèsti
+    - tèstes
+    - tèste
+    - testam
+    - testatz
+    - tèsten
+    passat compausat:
+    - è testat
+    - as testat
+    - a testat
+    - auem testat
+    - auetz testat
+    - an testat
+    imperfècte:
+    - testaua o testava
+    - testaues o testaves
+    - testaue o testave
+    - testàuem o testàvem
+    - testàuetz o testàvetz
+    - testauen o testaven
+    plus-que-perfècte:
+    - auia testat
+    - auies testat
+    - auie testat
+    - auíem testat
+    - auíetz testat
+    - auien testat
+    preterit:
+    - testè
+    - testès o testères
+    - testèc
+    - testèrem
+    - testèretz
+    - testèren
+    preterit anterior:
+    - auí testat
+    - auís testat
+    - auec testat
+    - auérem testat
+    - auéretz testat
+    - auren testat
+    futur:
+    - testarè
+    - testaràs
+    - testarà
+    - testaram
+    - testaratz
+    - testaràn
+    futur anterior:
+    - aurè testat
+    - auràs testat
+    - aurà testat
+    - aurem testat
+    - auretz testat
+    - auràn testat
+  subjunctiu:
+    present:
+    - testaria
+    - testaries
+    - testarie
+    - testaríem
+    - testaríetz
+    - testarien
+    passat compausat:
+    - auria testat
+    - auries testat
+    - aurie testat
+    - auríem testat
+    - auríetz testat
+    - aurien testat
+  imperatiu:
+    present:
+    - tèsta
+    - tèstes
+    - tèste
+    - testem
+    - testetz
+    - tèsten
+    passat compausat:
+    - aja testat
+    - ages testat
+    - age testat
+    - ajam testat
+    - ajatz testat
+    - agen testat
+    imperfècte:
+    - testèssa
+    - testèsses
+    - testèsse
+    - testèssem
+    - testèssetz
+    - testèssen
+    plus-que-perfècte:
+    - auessa testat
+    - auesses testat
+    - auesse testat
+    - auéssem testat
+    - auéssetz testat
+    - auessen testat
+notes: ''

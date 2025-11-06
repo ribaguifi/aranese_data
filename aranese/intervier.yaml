@@ -1,0 +1,105 @@
+verb: intervier
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - intervengui
+    - intervies
+    - interven o intervie
+    - interviem o intervenguem
+    - intervietz o intervenguetz
+    - intervien
+    passat compausat:
+    - è intervengut
+    - as intervengut
+    - a intervengut
+    - auem intervengut
+    - auetz intervengut
+    - an intervengut
+    imperfècte:
+    - intervieja o intervenguia o intervieva
+    - intervieges o intervenguies o intervieves
+    - interviege o intervenguie o intervieve
+    - interviégem o intervenguíem o interviévem
+    - interviégetz o intervenguíetz o interviévetz
+    - interviegen o intervenguien o intervieven
+    plus-que-perfècte:
+    - auia intervengut
+    - auies intervengut
+    - auie intervengut
+    - auíem intervengut
+    - auíetz intervengut
+    - auien intervengut
+    preterit:
+    - intervenguí
+    - intervenguís o intervengueres
+    - intervenguec
+    - intervenguérem
+    - intervenguéretz
+    - intervengueren
+    preterit anterior:
+    - auí intervengut
+    - auís intervengut
+    - auec intervengut
+    - auérem intervengut
+    - auéretz intervengut
+    - auren intervengut
+    futur:
+    - intervierè
+    - intervieràs
+    - intervierà
+    - intervieram
+    - intervieratz
+    - intervieràn
+    futur anterior:
+    - aurè intervengut
+    - auràs intervengut
+    - aurà intervengut
+    - aurem intervengut
+    - auretz intervengut
+    - auràn intervengut
+  subjunctiu:
+    present:
+    - intervieria
+    - intervieries
+    - intervierie
+    - intervieríem
+    - intervieríetz
+    - intervierien
+    passat compausat:
+    - auria intervengut
+    - auries intervengut
+    - aurie intervengut
+    - auríem intervengut
+    - auríetz intervengut
+    - aurien intervengut
+  imperatiu:
+    present:
+    - intervenga
+    - intervengues
+    - intervengue
+    - intervengam o intervenguésquem
+    - intervengatz o intervenguésquetz
+    - intervenguen
+    passat compausat:
+    - aja intervengut
+    - ages intervengut
+    - age intervengut
+    - ajam intervengut
+    - ajatz intervengut
+    - agen intervengut
+    imperfècte:
+    - intervenguessa
+    - intervenguesses
+    - intervenguesse
+    - intervenguéssem
+    - intervenguéssetz
+    - intervenguessen
+    plus-que-perfècte:
+    - auessa intervengut
+    - auesses intervengut
+    - auesse intervengut
+    - auéssem intervengut
+    - auéssetz intervengut
+    - auessen intervengut
+notes: ''

@@ -1,0 +1,105 @@
+verb: rambalhejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - rambalhegi
+    - rambalheges
+    - rambalhege
+    - rambalhejam
+    - rambalhejatz
+    - rambalhegen
+    passat compausat:
+    - è rambalhejat
+    - as rambalhejat
+    - a rambalhejat
+    - auem rambalhejat
+    - auetz rambalhejat
+    - an rambalhejat
+    imperfècte:
+    - rambalhejaua o rambalhejava
+    - rambalhejaues o rambalhejaves
+    - rambalhejaue o rambalhejave
+    - rambalhejàuem o rambalhejàvem
+    - rambalhejàuetz o rambalhejàvetz
+    - rambalhejauen o rambalhejaven
+    plus-que-perfècte:
+    - auia rambalhejat
+    - auies rambalhejat
+    - auie rambalhejat
+    - auíem rambalhejat
+    - auíetz rambalhejat
+    - auien rambalhejat
+    preterit:
+    - rambalhegè
+    - rambalhegès o rambalhegères
+    - rambalhegèc
+    - rambalhegèrem
+    - rambalhegèretz
+    - rambalhegèren
+    preterit anterior:
+    - auí rambalhejat
+    - auís rambalhejat
+    - auec rambalhejat
+    - auérem rambalhejat
+    - auéretz rambalhejat
+    - auren rambalhejat
+    futur:
+    - rambalhejarè
+    - rambalhejaràs
+    - rambalhejarà
+    - rambalhejaram
+    - rambalhejaratz
+    - rambalhejaràn
+    futur anterior:
+    - aurè rambalhejat
+    - auràs rambalhejat
+    - aurà rambalhejat
+    - aurem rambalhejat
+    - auretz rambalhejat
+    - auràn rambalhejat
+  subjunctiu:
+    present:
+    - rambalhejaria
+    - rambalhejaries
+    - rambalhejarie
+    - rambalhejaríem
+    - rambalhejaríetz
+    - rambalhejarien
+    passat compausat:
+    - auria rambalhejat
+    - auries rambalhejat
+    - aurie rambalhejat
+    - auríem rambalhejat
+    - auríetz rambalhejat
+    - aurien rambalhejat
+  imperatiu:
+    present:
+    - rambalheja
+    - rambalheges
+    - rambalhege
+    - rambalhegem
+    - rambalhegetz
+    - rambalhegen
+    passat compausat:
+    - aja rambalhejat
+    - ages rambalhejat
+    - age rambalhejat
+    - ajam rambalhejat
+    - ajatz rambalhejat
+    - agen rambalhejat
+    imperfècte:
+    - rambalhegèssa
+    - rambalhegèsses
+    - rambalhegèsse
+    - rambalhegèssem
+    - rambalhegèssetz
+    - rambalhegèssen
+    plus-que-perfècte:
+    - auessa rambalhejat
+    - auesses rambalhejat
+    - auesse rambalhejat
+    - auéssem rambalhejat
+    - auéssetz rambalhejat
+    - auessen rambalhejat
+notes: ''

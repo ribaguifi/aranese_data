@@ -1,0 +1,105 @@
+verb: instruïr
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - instruïsqui
+    - instruïsses
+    - instruís
+    - instruïm
+    - instruïtz
+    - instruïssen
+    passat compausat:
+    - è instruït
+    - as instruït
+    - a instruït
+    - auem instruït
+    - auetz instruït
+    - an instruït
+    imperfècte:
+    - instruïa o instruïva
+    - instruïes o instruïves
+    - instruïe o instruïve
+    - instruíem o instruívem
+    - instruíetz o instruívetz
+    - instruïen o instruïven
+    plus-que-perfècte:
+    - auia instruït
+    - auies instruït
+    - auie instruït
+    - auíem instruït
+    - auíetz instruït
+    - auien instruït
+    preterit:
+    - instruí
+    - instruís o instruïres
+    - instruïc
+    - instruírem
+    - instruíretz
+    - instruïren
+    preterit anterior:
+    - auí instruït
+    - auís instruït
+    - auec instruït
+    - auérem instruït
+    - auéretz instruït
+    - auren instruït
+    futur:
+    - instruïré
+    - instruïràs
+    - instruïrà
+    - instruïram
+    - instruïratz
+    - instruïràn
+    futur anterior:
+    - aurè instruït
+    - auràs instruït
+    - aurà instruït
+    - aurem instruït
+    - auretz instruït
+    - auràn instruït
+  subjunctiu:
+    present:
+    - instruïria
+    - instruïries
+    - instruïrie
+    - instruïríem
+    - instruïríetz
+    - instruïrien
+    passat compausat:
+    - auria instruït
+    - auries instruït
+    - aurie instruït
+    - auríem instruït
+    - auríetz instruït
+    - aurien instruït
+  imperatiu:
+    present:
+    - instruïsca
+    - instruïsques
+    - instruïsque
+    - instruïsgam
+    - instruïsgatz
+    - instruïsquen
+    passat compausat:
+    - aja instruït
+    - ages instruït
+    - age instruït
+    - ajam instruït
+    - ajatz instruït
+    - agen instruït
+    imperfècte:
+    - instruïssa
+    - instruïsses
+    - instruïsse
+    - instruíssem
+    - instruíssetz
+    - instruïssen
+    plus-que-perfècte:
+    - auessa instruït
+    - auesses instruït
+    - auesse instruït
+    - auéssem instruït
+    - auéssetz instruït
+    - auessen instruït
+notes: ''

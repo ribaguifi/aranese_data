@@ -1,0 +1,105 @@
+verb: embotelhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - embotelhi
+    - embotelhes
+    - embotelhe
+    - embotelham
+    - embotelhatz
+    - embotelhen
+    passat compausat:
+    - è embotelhat
+    - as embotelhat
+    - a embotelhat
+    - auem embotelhat
+    - auetz embotelhat
+    - an embotelhat
+    imperfècte:
+    - embotelhaua o embotelhava
+    - embotelhaues o embotelhaves
+    - embotelhaue o embotelhave
+    - embotelhàuem o embotelhàvem
+    - embotelhàuetz o embotelhàvetz
+    - embotelhauen o embotelhaven
+    plus-que-perfècte:
+    - auia embotelhat
+    - auies embotelhat
+    - auie embotelhat
+    - auíem embotelhat
+    - auíetz embotelhat
+    - auien embotelhat
+    preterit:
+    - embotelhè
+    - embotelhès o embotelhères
+    - embotelhèc
+    - embotelhèrem
+    - embotelhèretz
+    - embotelhèren
+    preterit anterior:
+    - auí embotelhat
+    - auís embotelhat
+    - auec embotelhat
+    - auérem embotelhat
+    - auéretz embotelhat
+    - auren embotelhat
+    futur:
+    - embotelharè
+    - embotelharàs
+    - embotelharà
+    - embotelharam
+    - embotelharatz
+    - embotelharàn
+    futur anterior:
+    - aurè embotelhat
+    - auràs embotelhat
+    - aurà embotelhat
+    - aurem embotelhat
+    - auretz embotelhat
+    - auràn embotelhat
+  subjunctiu:
+    present:
+    - embotelharia
+    - embotelharies
+    - embotelharie
+    - embotelharíem
+    - embotelharíetz
+    - embotelharien
+    passat compausat:
+    - auria embotelhat
+    - auries embotelhat
+    - aurie embotelhat
+    - auríem embotelhat
+    - auríetz embotelhat
+    - aurien embotelhat
+  imperatiu:
+    present:
+    - embotelha
+    - embotelhes
+    - embotelhe
+    - embotelhem
+    - embotelhetz
+    - embotelhen
+    passat compausat:
+    - aja embotelhat
+    - ages embotelhat
+    - age embotelhat
+    - ajam embotelhat
+    - ajatz embotelhat
+    - agen embotelhat
+    imperfècte:
+    - embotelhèssa
+    - embotelhèsses
+    - embotelhèsse
+    - embotelhèssem
+    - embotelhèssetz
+    - embotelhèssen
+    plus-que-perfècte:
+    - auessa embotelhat
+    - auesses embotelhat
+    - auesse embotelhat
+    - auéssem embotelhat
+    - auéssetz embotelhat
+    - auessen embotelhat
+notes: ''

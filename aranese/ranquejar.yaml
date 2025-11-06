@@ -1,0 +1,105 @@
+verb: ranquejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ranquegi
+    - ranqueges
+    - ranquege
+    - ranquejam
+    - ranquejatz
+    - ranquegen
+    passat compausat:
+    - è ranquejat
+    - as ranquejat
+    - a ranquejat
+    - auem ranquejat
+    - auetz ranquejat
+    - an ranquejat
+    imperfècte:
+    - ranquejaua o ranquejava
+    - ranquejaues o ranquejaves
+    - ranquejaue o ranquejave
+    - ranquejàuem o ranquejàvem
+    - ranquejàuetz o ranquejàvetz
+    - ranquejauen o ranquejaven
+    plus-que-perfècte:
+    - auia ranquejat
+    - auies ranquejat
+    - auie ranquejat
+    - auíem ranquejat
+    - auíetz ranquejat
+    - auien ranquejat
+    preterit:
+    - ranquegè
+    - ranquegès o ranquegères
+    - ranquegèc
+    - ranquegèrem
+    - ranquegèretz
+    - ranquegèren
+    preterit anterior:
+    - auí ranquejat
+    - auís ranquejat
+    - auec ranquejat
+    - auérem ranquejat
+    - auéretz ranquejat
+    - auren ranquejat
+    futur:
+    - ranquejarè
+    - ranquejaràs
+    - ranquejarà
+    - ranquejaram
+    - ranquejaratz
+    - ranquejaràn
+    futur anterior:
+    - aurè ranquejat
+    - auràs ranquejat
+    - aurà ranquejat
+    - aurem ranquejat
+    - auretz ranquejat
+    - auràn ranquejat
+  subjunctiu:
+    present:
+    - ranquejaria
+    - ranquejaries
+    - ranquejarie
+    - ranquejaríem
+    - ranquejaríetz
+    - ranquejarien
+    passat compausat:
+    - auria ranquejat
+    - auries ranquejat
+    - aurie ranquejat
+    - auríem ranquejat
+    - auríetz ranquejat
+    - aurien ranquejat
+  imperatiu:
+    present:
+    - ranqueja
+    - ranqueges
+    - ranquege
+    - ranquegem
+    - ranquegetz
+    - ranquegen
+    passat compausat:
+    - aja ranquejat
+    - ages ranquejat
+    - age ranquejat
+    - ajam ranquejat
+    - ajatz ranquejat
+    - agen ranquejat
+    imperfècte:
+    - ranquegèssa
+    - ranquegèsses
+    - ranquegèsse
+    - ranquegèssem
+    - ranquegèssetz
+    - ranquegèssen
+    plus-que-perfècte:
+    - auessa ranquejat
+    - auesses ranquejat
+    - auesse ranquejat
+    - auéssem ranquejat
+    - auéssetz ranquejat
+    - auessen ranquejat
+notes: ''

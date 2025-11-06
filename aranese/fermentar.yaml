@@ -1,0 +1,105 @@
+verb: fermentar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - fermenti
+    - fermentes
+    - fermente
+    - fermentam
+    - fermentatz
+    - fermenten
+    passat compausat:
+    - è fermentat
+    - as fermentat
+    - a fermentat
+    - auem fermentat
+    - auetz fermentat
+    - an fermentat
+    imperfècte:
+    - fermentaua o fermentava
+    - fermentaues o fermentaves
+    - fermentaue o fermentave
+    - fermentàuem o fermentàvem
+    - fermentàuetz o fermentàvetz
+    - fermentauen o fermentaven
+    plus-que-perfècte:
+    - auia fermentat
+    - auies fermentat
+    - auie fermentat
+    - auíem fermentat
+    - auíetz fermentat
+    - auien fermentat
+    preterit:
+    - fermentè
+    - fermentès o fermentères
+    - fermentèc
+    - fermentèrem
+    - fermentèretz
+    - fermentèren
+    preterit anterior:
+    - auí fermentat
+    - auís fermentat
+    - auec fermentat
+    - auérem fermentat
+    - auéretz fermentat
+    - auren fermentat
+    futur:
+    - fermentarè
+    - fermentaràs
+    - fermentarà
+    - fermentaram
+    - fermentaratz
+    - fermentaràn
+    futur anterior:
+    - aurè fermentat
+    - auràs fermentat
+    - aurà fermentat
+    - aurem fermentat
+    - auretz fermentat
+    - auràn fermentat
+  subjunctiu:
+    present:
+    - fermentaria
+    - fermentaries
+    - fermentarie
+    - fermentaríem
+    - fermentaríetz
+    - fermentarien
+    passat compausat:
+    - auria fermentat
+    - auries fermentat
+    - aurie fermentat
+    - auríem fermentat
+    - auríetz fermentat
+    - aurien fermentat
+  imperatiu:
+    present:
+    - fermenta
+    - fermentes
+    - fermente
+    - fermentem
+    - fermentetz
+    - fermenten
+    passat compausat:
+    - aja fermentat
+    - ages fermentat
+    - age fermentat
+    - ajam fermentat
+    - ajatz fermentat
+    - agen fermentat
+    imperfècte:
+    - fermentèssa
+    - fermentèsses
+    - fermentèsse
+    - fermentèssem
+    - fermentèssetz
+    - fermentèssen
+    plus-que-perfècte:
+    - auessa fermentat
+    - auesses fermentat
+    - auesse fermentat
+    - auéssem fermentat
+    - auéssetz fermentat
+    - auessen fermentat
+notes: ''

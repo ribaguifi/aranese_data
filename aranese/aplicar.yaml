@@ -1,0 +1,105 @@
+verb: aplicar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - apliqui
+    - apliques
+    - aplique
+    - aplicam
+    - aplicatz
+    - apliquen
+    passat compausat:
+    - è aplicat
+    - as aplicat
+    - a aplicat
+    - auem aplicat
+    - auetz aplicat
+    - an aplicat
+    imperfècte:
+    - aplicaua o aplicava
+    - aplicaues o aplicaves
+    - aplicaue o aplicave
+    - aplicàuem o aplicàvem
+    - aplicàuetz o aplicàvetz
+    - aplicauen o aplicaven
+    plus-que-perfècte:
+    - auia aplicat
+    - auies aplicat
+    - auie aplicat
+    - auíem aplicat
+    - auíetz aplicat
+    - auien aplicat
+    preterit:
+    - apliquè
+    - apliquès o apliquères
+    - apliquèc
+    - apliquèrem
+    - apliquèretz
+    - apliquèren
+    preterit anterior:
+    - auí aplicat
+    - auís aplicat
+    - auec aplicat
+    - auérem aplicat
+    - auéretz aplicat
+    - auren aplicat
+    futur:
+    - aplicarè
+    - aplicaràs
+    - aplicarà
+    - aplicaram
+    - aplicaratz
+    - aplicaràn
+    futur anterior:
+    - aurè aplicat
+    - auràs aplicat
+    - aurà aplicat
+    - aurem aplicat
+    - auretz aplicat
+    - auràn aplicat
+  subjunctiu:
+    present:
+    - aplicaria
+    - aplicaries
+    - aplicarie
+    - aplicaríem
+    - aplicaríetz
+    - aplicarien
+    passat compausat:
+    - auria aplicat
+    - auries aplicat
+    - aurie aplicat
+    - auríem aplicat
+    - auríetz aplicat
+    - aurien aplicat
+  imperatiu:
+    present:
+    - aplica
+    - apliques
+    - aplique
+    - apliquem
+    - apliquetz
+    - apliquen
+    passat compausat:
+    - aja aplicat
+    - ages aplicat
+    - age aplicat
+    - ajam aplicat
+    - ajatz aplicat
+    - agen aplicat
+    imperfècte:
+    - apliquèssa
+    - apliquèsses
+    - apliquèsse
+    - apliquèssem
+    - apliquèssetz
+    - apliquèssen
+    plus-que-perfècte:
+    - auessa aplicat
+    - auesses aplicat
+    - auesse aplicat
+    - auéssem aplicat
+    - auéssetz aplicat
+    - auessen aplicat
+notes: ''

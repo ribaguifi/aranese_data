@@ -1,0 +1,105 @@
+verb: concéber
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - concebi
+    - concebes
+    - concep
+    - concebem
+    - concebetz
+    - conceben
+    passat compausat:
+    - è concebut
+    - as concebut
+    - a concebut
+    - auem concebut
+    - auetz concebut
+    - an concebut
+    imperfècte:
+    - concebia o concebeva
+    - concebies o concebeves
+    - concebie o concebeve
+    - concebíem o concebévem
+    - concebíetz o concebévetz
+    - concebien o concebeven
+    plus-que-perfècte:
+    - auia concebut
+    - auies concebut
+    - auie concebut
+    - auíem concebut
+    - auíetz concebut
+    - auien concebut
+    preterit:
+    - concebí
+    - concebís o conceberes
+    - concebec
+    - concebérem
+    - concebéretz
+    - concebéren
+    preterit anterior:
+    - auí concebut
+    - auís concebut
+    - auec concebut
+    - auérem concebut
+    - auéretz concebut
+    - auren concebut
+    futur:
+    - conceberè
+    - conceberàs
+    - conceberà
+    - conceberam
+    - conceberatz
+    - conceberàn
+    futur anterior:
+    - aurè concebut
+    - auràs concebut
+    - aurà concebut
+    - aurem concebut
+    - auretz concebut
+    - auràn concebut
+  subjunctiu:
+    present:
+    - conceberia
+    - conceberies
+    - conceberie
+    - conceberíem
+    - conceberíetz
+    - conceberien
+    passat compausat:
+    - auria concebut
+    - auries concebut
+    - aurie concebut
+    - auríem concebut
+    - auríetz concebut
+    - aurien concebut
+  imperatiu:
+    present:
+    - conceba
+    - concebes
+    - concebe
+    - concebam
+    - concebatz
+    - conceben
+    passat compausat:
+    - aja concebut
+    - ages concebut
+    - age concebut
+    - ajam concebut
+    - ajatz concebut
+    - agen concebut
+    imperfècte:
+    - concebessa
+    - concebesses
+    - concebesse
+    - concebéssem
+    - concebéssetz
+    - concebessen
+    plus-que-perfècte:
+    - auessa concebut
+    - auesses concebut
+    - auesse concebut
+    - auéssem concebut
+    - auéssetz concebut
+    - auessen concebut
+notes: ''

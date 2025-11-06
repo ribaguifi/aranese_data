@@ -1,0 +1,105 @@
+verb: pishar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pishi
+    - pishes
+    - pishe
+    - pisham
+    - pishatz
+    - pishen
+    passat compausat:
+    - è pishat
+    - as pishat
+    - a pishat
+    - auem pishat
+    - auetz pishat
+    - an pishat
+    imperfècte:
+    - pishaua o pishava
+    - pishaues o pishaves
+    - pishaue o pishave
+    - pishàuem o pishàvem
+    - pishàuetz o pishàvetz
+    - pishauen o pishaven
+    plus-que-perfècte:
+    - auia pishat
+    - auies pishat
+    - auie pishat
+    - auíem pishat
+    - auíetz pishat
+    - auien pishat
+    preterit:
+    - pishè
+    - pishès o pishères
+    - pishèc
+    - pishèrem
+    - pishèretz
+    - pishèren
+    preterit anterior:
+    - auí pishat
+    - auís pishat
+    - auec pishat
+    - auérem pishat
+    - auéretz pishat
+    - auren pishat
+    futur:
+    - pisharè
+    - pisharàs
+    - pisharà
+    - pisharam
+    - pisharatz
+    - pisharàn
+    futur anterior:
+    - aurè pishat
+    - auràs pishat
+    - aurà pishat
+    - aurem pishat
+    - auretz pishat
+    - auràn pishat
+  subjunctiu:
+    present:
+    - pisharia
+    - pisharies
+    - pisharie
+    - pisharíem
+    - pisharíetz
+    - pisharien
+    passat compausat:
+    - auria pishat
+    - auries pishat
+    - aurie pishat
+    - auríem pishat
+    - auríetz pishat
+    - aurien pishat
+  imperatiu:
+    present:
+    - pisha
+    - pishes
+    - pishe
+    - pishem
+    - pishetz
+    - pishen
+    passat compausat:
+    - aja pishat
+    - ages pishat
+    - age pishat
+    - ajam pishat
+    - ajatz pishat
+    - agen pishat
+    imperfècte:
+    - pishèssa
+    - pishèsses
+    - pishèsse
+    - pishèssem
+    - pishèssetz
+    - pishèssen
+    plus-que-perfècte:
+    - auessa pishat
+    - auesses pishat
+    - auesse pishat
+    - auéssem pishat
+    - auéssetz pishat
+    - auessen pishat
+notes: ''

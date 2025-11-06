@@ -1,0 +1,105 @@
+verb: enganar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - engani
+    - enganes
+    - engane
+    - enganam
+    - enganatz
+    - enganen
+    passat compausat:
+    - è enganat
+    - as enganat
+    - a enganat
+    - auem enganat
+    - auetz enganat
+    - an enganat
+    imperfècte:
+    - enganaua o enganava
+    - enganaues o enganaves
+    - enganaue o enganave
+    - enganàuem o enganàvem
+    - enganàuetz o enganàvetz
+    - enganauen o enganaven
+    plus-que-perfècte:
+    - auia enganat
+    - auies enganat
+    - auie enganat
+    - auíem enganat
+    - auíetz enganat
+    - auien enganat
+    preterit:
+    - enganè
+    - enganès o enganères
+    - enganèc
+    - enganèrem
+    - enganèretz
+    - enganèren
+    preterit anterior:
+    - auí enganat
+    - auís enganat
+    - auec enganat
+    - auérem enganat
+    - auéretz enganat
+    - auren enganat
+    futur:
+    - enganarè
+    - enganaràs
+    - enganarà
+    - enganaram
+    - enganaratz
+    - enganaràn
+    futur anterior:
+    - aurè enganat
+    - auràs enganat
+    - aurà enganat
+    - aurem enganat
+    - auretz enganat
+    - auràn enganat
+  subjunctiu:
+    present:
+    - enganaria
+    - enganaries
+    - enganarie
+    - enganaríem
+    - enganaríetz
+    - enganarien
+    passat compausat:
+    - auria enganat
+    - auries enganat
+    - aurie enganat
+    - auríem enganat
+    - auríetz enganat
+    - aurien enganat
+  imperatiu:
+    present:
+    - engana
+    - enganes
+    - engane
+    - enganem
+    - enganetz
+    - enganen
+    passat compausat:
+    - aja enganat
+    - ages enganat
+    - age enganat
+    - ajam enganat
+    - ajatz enganat
+    - agen enganat
+    imperfècte:
+    - enganèssa
+    - enganèsses
+    - enganèsse
+    - enganèssem
+    - enganèssetz
+    - enganèssen
+    plus-que-perfècte:
+    - auessa enganat
+    - auesses enganat
+    - auesse enganat
+    - auéssem enganat
+    - auéssetz enganat
+    - auessen enganat
+notes: ''

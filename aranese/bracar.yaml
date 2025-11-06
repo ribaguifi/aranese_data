@@ -1,0 +1,105 @@
+verb: bracar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - braqui
+    - braques
+    - braque
+    - bracam
+    - bracatz
+    - braquen
+    passat compausat:
+    - è bracat
+    - as bracat
+    - a bracat
+    - auem bracat
+    - auetz bracat
+    - an bracat
+    imperfècte:
+    - bracaua o bracava
+    - bracaues o bracaves
+    - bracaue o bracave
+    - bracàuem o bracàvem
+    - bracàuetz o bracàvetz
+    - bracauen o bracaven
+    plus-que-perfècte:
+    - auia bracat
+    - auies bracat
+    - auie bracat
+    - auíem bracat
+    - auíetz bracat
+    - auien bracat
+    preterit:
+    - braquè
+    - braquès o braquères
+    - braquèc
+    - braquèrem
+    - braquèretz
+    - braquèren
+    preterit anterior:
+    - auí bracat
+    - auís bracat
+    - auec bracat
+    - auérem bracat
+    - auéretz bracat
+    - auren bracat
+    futur:
+    - bracarè
+    - bracaràs
+    - bracarà
+    - bracaram
+    - bracaratz
+    - bracaràn
+    futur anterior:
+    - aurè bracat
+    - auràs bracat
+    - aurà bracat
+    - aurem bracat
+    - auretz bracat
+    - auràn bracat
+  subjunctiu:
+    present:
+    - bracaria
+    - bracaries
+    - bracarie
+    - bracaríem
+    - bracaríetz
+    - bracarien
+    passat compausat:
+    - auria bracat
+    - auries bracat
+    - aurie bracat
+    - auríem bracat
+    - auríetz bracat
+    - aurien bracat
+  imperatiu:
+    present:
+    - braca
+    - braques
+    - braque
+    - braquem
+    - braquetz
+    - braquen
+    passat compausat:
+    - aja bracat
+    - ages bracat
+    - age bracat
+    - ajam bracat
+    - ajatz bracat
+    - agen bracat
+    imperfècte:
+    - braquèssa
+    - braquèsses
+    - braquèsse
+    - braquèssem
+    - braquèssetz
+    - braquèssen
+    plus-que-perfècte:
+    - auessa bracat
+    - auesses bracat
+    - auesse bracat
+    - auéssem bracat
+    - auéssetz bracat
+    - auessen bracat
+notes: ''

@@ -1,0 +1,105 @@
+verb: injuriar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - injúrii
+    - injúries
+    - injúrie
+    - injuriam
+    - injuriatz
+    - injúrien
+    passat compausat:
+    - è injuriat
+    - as injuriat
+    - a injuriat
+    - auem injuriat
+    - auetz injuriat
+    - an injuriat
+    imperfècte:
+    - injuriaua o injuriava
+    - injuriaes o injuriaves
+    - injuriae o injuriave
+    - injuriàuem o injuriàvem
+    - injuriàuetz o injuriàvetz
+    - injuriauen o injuriaven
+    plus-que-perfècte:
+    - auia injuriat
+    - auies injuriat
+    - auie injuriat
+    - auíem injuriat
+    - auíetz injuriat
+    - auien injuriat
+    preterit:
+    - injuriè
+    - injuriès o injurières
+    - injurièc
+    - injurièrem
+    - injurièretz
+    - injurièren
+    preterit anterior:
+    - auí injuriat
+    - auís injuriat
+    - auec injuriat
+    - auérem injuriat
+    - auéretz injuriat
+    - auren injuriat
+    futur:
+    - injuriarè
+    - injuriaràs
+    - injuriarà
+    - injuriaram
+    - injuriaratz
+    - injuriaràn
+    futur anterior:
+    - aurè injuriat
+    - auràs injuriat
+    - aurà injuriat
+    - aurem injuriat
+    - auretz injuriat
+    - auràn injuriat
+  subjunctiu:
+    present:
+    - injuriaria
+    - injuriaries
+    - injuriarie
+    - injuriaríem
+    - injuriaríetz
+    - injuriarien
+    passat compausat:
+    - auria injuriat
+    - auries injuriat
+    - aurie injuriat
+    - auríem injuriat
+    - auríetz injuriat
+    - aurien injuriat
+  imperatiu:
+    present:
+    - injúria
+    - injúries
+    - injúrie
+    - injuriem
+    - injurietz
+    - injúrien
+    passat compausat:
+    - aja injuriat
+    - ages injuriat
+    - age injuriat
+    - ajam injuriat
+    - ajatz injuriat
+    - agen injuriat
+    imperfècte:
+    - injurièssa
+    - injurièsses
+    - injurièsse
+    - injurièssem
+    - injurièssetz
+    - injurièssen
+    plus-que-perfècte:
+    - auessa injuriat
+    - auesses injuriat
+    - auesse injuriat
+    - auéssem injuriat
+    - auéssetz injuriat
+    - auessen injuriat
+notes: ''

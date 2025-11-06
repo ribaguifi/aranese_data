@@ -1,0 +1,105 @@
+verb: dinamitar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - dinamiti
+    - dinamites
+    - dinamite
+    - dinamitam
+    - dinamitatz
+    - dinamiten
+    passat compausat:
+    - è dinamitat
+    - as dinamitat
+    - a dinamitat
+    - auem dinamitat
+    - auetz dinamitat
+    - an dinamitat
+    imperfècte:
+    - dinamitaua o dinamitava
+    - dinamitaues o dinamitaves
+    - dinamitaue o dinamitave
+    - dinamitàuem o dinamitàvem
+    - dinamitàuetz o dinamitàvetz
+    - dinamitauen o dinamitaven
+    plus-que-perfècte:
+    - auia dinamitat
+    - auies dinamitat
+    - auie dinamitat
+    - auíem dinamitat
+    - auíetz dinamitat
+    - auien dinamitat
+    preterit:
+    - dinamitè
+    - dinamitès o dinamitères
+    - dinamitèc
+    - dinamitèrem
+    - dinamitèretz
+    - dinamitèren
+    preterit anterior:
+    - auí dinamitat
+    - auís dinamitat
+    - auec dinamitat
+    - auérem dinamitat
+    - auéretz dinamitat
+    - auren dinamitat
+    futur:
+    - dinamitarè
+    - dinamitaràs
+    - dinamitarà
+    - dinamitaram
+    - dinamitaratz
+    - dinamitaràn
+    futur anterior:
+    - aurè dinamitat
+    - auràs dinamitat
+    - aurà dinamitat
+    - aurem dinamitat
+    - auretz dinamitat
+    - auràn dinamitat
+  subjunctiu:
+    present:
+    - dinamitaria
+    - dinamitaries
+    - dinamitarie
+    - dinamitaríem
+    - dinamitaríetz
+    - dinamitarien
+    passat compausat:
+    - auria dinamitat
+    - auries dinamitat
+    - aurie dinamitat
+    - auríem dinamitat
+    - auríetz dinamitat
+    - aurien dinamitat
+  imperatiu:
+    present:
+    - dinamita
+    - dinamites
+    - dinamite
+    - dinamitem
+    - dinamitetz
+    - dinamiten
+    passat compausat:
+    - aja dinamitat
+    - ages dinamitat
+    - age dinamitat
+    - ajam dinamitat
+    - ajatz dinamitat
+    - agen dinamitat
+    imperfècte:
+    - dinamitèssa
+    - dinamitèsses
+    - dinamitèsse
+    - dinamitèssem
+    - dinamitèssetz
+    - dinamitèssen
+    plus-que-perfècte:
+    - auessa dinamitat
+    - auesses dinamitat
+    - auesse dinamitat
+    - auéssem dinamitat
+    - auéssetz dinamitat
+    - auessen dinamitat
+notes: ''

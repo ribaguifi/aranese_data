@@ -1,0 +1,105 @@
+verb: recórrer
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - recorri
+    - recorres
+    - recor
+    - recorrem
+    - recorretz
+    - recorren
+    passat compausat:
+    - è recorrut o recorgut
+    - as recorrut o recorgut
+    - a recorrut o recorgut
+    - auem recorrut o recorgut
+    - auetz recorrut o recorgut
+    - an recorrut o recorgut
+    imperfècte:
+    - recorria o recorreva
+    - recorries o recorreves
+    - recorrie o recorreve
+    - recorríem o recorrévem
+    - recorríetz o recorrévetz
+    - recorrien o recorreven
+    plus-que-perfècte:
+    - auia recorrut o recorgut
+    - auies recorrut o recorgut
+    - auie recorrut o recorgut
+    - auíem recorrut o recorgut
+    - auíetz recorrut o recorgut
+    - auien recorrut o recorgut
+    preterit:
+    - recorrí
+    - recorrís o recorreres
+    - recorrec
+    - recorrérem
+    - recorréretz
+    - recorreren
+    preterit anterior:
+    - auí recorrut o recorgut
+    - auís recorrut o recorgut
+    - auec recorrut o recorgut
+    - auérem recorrut o recorgut
+    - auéretz recorrut o recorgut
+    - auren recorrut o recorgut
+    futur:
+    - recorrerè
+    - recorreràs
+    - recorrerà
+    - recorreram
+    - recorreratz
+    - recorreràn
+    futur anterior:
+    - aurè recorrut o recorgut
+    - auràs recorrut o recorgut
+    - aurà recorrut o recorgut
+    - aurem recorrut o recorgut
+    - auretz recorrut o recorgut
+    - auràn recorrut o recorgut
+  subjunctiu:
+    present:
+    - recorreria
+    - recorreries
+    - recorrerie
+    - recorreríem
+    - recorreríetz
+    - recorrerien
+    passat compausat:
+    - auria recorrut o recorgut
+    - auries recorrut o recorgut
+    - aurie recorrut o recorgut
+    - auríem recorrut o recorgut
+    - auríetz recorrut o recorgut
+    - aurien recorrut o recorgut
+  imperatiu:
+    present:
+    - recorra o recorga
+    - recorres o recorgues
+    - recorre o recorgue
+    - recorram o recorgam
+    - recorratz o recorgatz
+    - recorren o recorguen
+    passat compausat:
+    - aja recorrut o recorgut
+    - ages recorrut o recorgut
+    - age recorrut o recorgut
+    - ajam recorrut o recorgut
+    - ajatz recorrut o recorgut
+    - agen recorrut o recorgut
+    imperfècte:
+    - recorressa
+    - recorresses
+    - recorresse
+    - recorréssem
+    - recorréssetz
+    - recorressen
+    plus-que-perfècte:
+    - auessa recorrut o recorgut
+    - auesses recorrut o recorgut
+    - auesse recorrut o recorgut
+    - auéssem recorrut o recorgut
+    - auéssetz recorrut o recorgut
+    - auessen recorrut o recorgut
+notes: ''

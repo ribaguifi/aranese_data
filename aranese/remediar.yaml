@@ -1,0 +1,105 @@
+verb: remediar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - remèdii
+    - remèdies
+    - remèdie
+    - remediam
+    - remediatz
+    - remèdien
+    passat compausat:
+    - è remediat
+    - as remediat
+    - a remediat
+    - auem remediat
+    - auetz remediat
+    - an remediat
+    imperfècte:
+    - remediaua o remediava
+    - remediaues o remediaves
+    - remediaue o remediave
+    - remediàuem o remediàvem
+    - remediàuetz o remediàvetz
+    - remediauen o remediaven
+    plus-que-perfècte:
+    - auia remediat
+    - auies remediat
+    - auie remediat
+    - auíem remediat
+    - auíetz remediat
+    - auien remediat
+    preterit:
+    - remediè
+    - remediès o remedières
+    - remedièc
+    - remedièrem
+    - remedièretz
+    - remedièren
+    preterit anterior:
+    - auí remediat
+    - auís remediat
+    - auec remediat
+    - auérem remediat
+    - auéretz remediat
+    - auren remediat
+    futur:
+    - remediarè
+    - remediaràs
+    - remediarà
+    - remediaram
+    - remediaratz
+    - remediaràn
+    futur anterior:
+    - aurè remediat
+    - auràs remediat
+    - aurà remediat
+    - aurem remediat
+    - auretz remediat
+    - auràn remediat
+  subjunctiu:
+    present:
+    - remediaria
+    - remediaries
+    - remediarie
+    - remediaríem
+    - remediaríetz
+    - remediarien
+    passat compausat:
+    - auria remediat
+    - auries remediat
+    - aurie remediat
+    - auríem remediat
+    - auríetz remediat
+    - aurien remediat
+  imperatiu:
+    present:
+    - remèdia
+    - remèdies
+    - remèdie
+    - remediem
+    - remedietz
+    - remèdien
+    passat compausat:
+    - aja remediat
+    - ages remediat
+    - age remediat
+    - ajam remediat
+    - ajatz remediat
+    - agen remediat
+    imperfècte:
+    - remedièssa
+    - remedièsses
+    - remedièsse
+    - remedièssem
+    - remedièssetz
+    - remedièssen
+    plus-que-perfècte:
+    - auessa remediat
+    - auesses remediat
+    - auesse remediat
+    - auéssem remediat
+    - auéssetz remediat
+    - auessen remediat
+notes: ''

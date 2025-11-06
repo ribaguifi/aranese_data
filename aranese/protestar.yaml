@@ -1,0 +1,105 @@
+verb: protestar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - protèsti
+    - protèstes
+    - protèste
+    - protestam
+    - protestatz
+    - protèsten
+    passat compausat:
+    - è protestat
+    - as protestat
+    - a protestat
+    - auem protestat
+    - auetz protestat
+    - an protestat
+    imperfècte:
+    - protestaua o protestava
+    - protestaues o protestaves
+    - protestaue o protestave
+    - protestàuem o protestàvem
+    - protestàuetz o protestàvetz
+    - protestauen o protestaven
+    plus-que-perfècte:
+    - auia protestat
+    - auies protestat
+    - auie protestat
+    - auíem protestat
+    - auíetz protestat
+    - auien protestat
+    preterit:
+    - protestè
+    - protestès o protestères
+    - protestèc
+    - protestèrem
+    - protestèretz
+    - protestèren
+    preterit anterior:
+    - auí protestat
+    - auís protestat
+    - auec protestat
+    - auérem protestat
+    - auéretz protestat
+    - auren protestat
+    futur:
+    - protestarè
+    - protestaràs
+    - protestarà
+    - protestaram
+    - protestaratz
+    - protestaràn
+    futur anterior:
+    - aurè protestat
+    - auràs protestat
+    - aurà protestat
+    - aurem protestat
+    - auretz protestat
+    - auràn protestat
+  subjunctiu:
+    present:
+    - protestaria
+    - protestaries
+    - protestarie
+    - protestaríem
+    - protestaríetz
+    - protestarien
+    passat compausat:
+    - auria protestat
+    - auries protestat
+    - aurie protestat
+    - auríem protestat
+    - auríetz protestat
+    - aurien protestat
+  imperatiu:
+    present:
+    - protèsta
+    - protèstes
+    - protèste
+    - protestem
+    - protestetz
+    - protèsten
+    passat compausat:
+    - aja protestat
+    - ages protestat
+    - age protestat
+    - ajam protestat
+    - ajatz protestat
+    - agen protestat
+    imperfècte:
+    - protestèssa
+    - protestèsses
+    - protestèsse
+    - protestèssem
+    - protestèssetz
+    - protestèssen
+    plus-que-perfècte:
+    - auessa protestat
+    - auesses protestat
+    - auesse protestat
+    - auéssem protestat
+    - auéssetz protestat
+    - auessen protestat
+notes: ''

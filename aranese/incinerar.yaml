@@ -1,0 +1,105 @@
+verb: incinerar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - incinèri
+    - incinères
+    - incinère
+    - incineram
+    - incineratz
+    - incinèren
+    passat compausat:
+    - è incinerat
+    - as incinerat
+    - a incinerat
+    - auem incinerat
+    - auetz incinerat
+    - an incinerat
+    imperfècte:
+    - incineraua o incinerava
+    - incineraues o incineraves
+    - incineraue o incinerave
+    - incineràuem o incineràvem
+    - incineràuetz o incineràvetz
+    - incinerauen o incineraven
+    plus-que-perfècte:
+    - auia incinerat
+    - auies incinerat
+    - auie incinerat
+    - auíem incinerat
+    - auíetz incinerat
+    - auien incinerat
+    preterit:
+    - incinerè
+    - incinerès o incinerères
+    - incinerèc
+    - incinerèrem
+    - incinerèretz
+    - incinerèren
+    preterit anterior:
+    - auí incinerat
+    - auís incinerat
+    - auec incinerat
+    - auérem incinerat
+    - auéretz incinerat
+    - auren incinerat
+    futur:
+    - incinerarè
+    - incineraràs
+    - incinerarà
+    - incineraram
+    - incineraratz
+    - incineraràn
+    futur anterior:
+    - aurè incinerat
+    - auràs incinerat
+    - aurà incinerat
+    - aurem incinerat
+    - auretz incinerat
+    - auràn incinerat
+  subjunctiu:
+    present:
+    - incineraria
+    - incineraries
+    - incinerarie
+    - incineraríem
+    - incineraríetz
+    - incinerarien
+    passat compausat:
+    - auria incinerat
+    - auries incinerat
+    - aurie incinerat
+    - auríem incinerat
+    - auríetz incinerat
+    - aurien incinerat
+  imperatiu:
+    present:
+    - incinèra
+    - incinères
+    - incinère
+    - incinerem
+    - incineretz
+    - incinèren
+    passat compausat:
+    - aja incinerat
+    - ages incinerat
+    - age incinerat
+    - ajam incinerat
+    - ajatz incinerat
+    - agen incinerat
+    imperfècte:
+    - incinerèssa
+    - incinerèsses
+    - incinerèsse
+    - incinerèssem
+    - incinerèssetz
+    - incinerèssen
+    plus-que-perfècte:
+    - auessa incinerat
+    - auesses incinerat
+    - auesse incinerat
+    - auéssem incinerat
+    - auéssetz incinerat
+    - auessen incinerat
+notes: ''

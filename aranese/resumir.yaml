@@ -1,0 +1,105 @@
+verb: resumir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - resumisqui
+    - resumisses
+    - resumís
+    - resumim
+    - resumitz
+    - resumissen
+    passat compausat:
+    - è resumit
+    - as resumit
+    - a resumit
+    - auem resumit
+    - auetz resumit
+    - an resumit
+    imperfècte:
+    - resumia o resumiva
+    - resumies o resumives
+    - resumie o resumive
+    - resumíem o resumívem
+    - resumíetz o resumívetz
+    - resumien o resumiven
+    plus-que-perfècte:
+    - auia resumit
+    - auies resumit
+    - auie resumit
+    - auíem resumit
+    - auíetz resumit
+    - auien resumit
+    preterit:
+    - resumí
+    - resumís o resumires
+    - resumic
+    - resumírem
+    - resumíretz
+    - resumiren
+    preterit anterior:
+    - auí resumit
+    - auís resumit
+    - auec resumit
+    - auérem resumit
+    - auéretz resumit
+    - auren resumit
+    futur:
+    - resumirè
+    - resumiràs
+    - resumirà
+    - resumiram
+    - resumiratz
+    - resumiràn
+    futur anterior:
+    - aurè resumit
+    - auràs resumit
+    - aurà resumit
+    - aurem resumit
+    - auretz resumit
+    - auràn resumit
+  subjunctiu:
+    present:
+    - resumiria
+    - resumiries
+    - resumirie
+    - resumiríem
+    - resumiríetz
+    - resumirien
+    passat compausat:
+    - auria resumit
+    - auries resumit
+    - aurie resumit
+    - auríem resumit
+    - auríetz resumit
+    - aurien resumit
+  imperatiu:
+    present:
+    - resumisca
+    - resumisques
+    - resumisque
+    - resumigam
+    - resumigatz
+    - resumisquen
+    passat compausat:
+    - aja resumit
+    - ages resumit
+    - age resumit
+    - ajam resumit
+    - ajatz resumit
+    - agen resumit
+    imperfècte:
+    - resumissa
+    - resumisses
+    - resumisse
+    - resumíssem
+    - resumíssetz
+    - resumissen
+    plus-que-perfècte:
+    - auessa resumit
+    - auesses resumit
+    - auesse resumit
+    - auéssem resumit
+    - auéssetz resumit
+    - auessen resumit
+notes: ''

@@ -1,0 +1,105 @@
+verb: modelar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - modèli
+    - modèles
+    - modèle
+    - modelam
+    - modelatz
+    - modèlen
+    passat compausat:
+    - è modelat
+    - as modelat
+    - a modelat
+    - auem modelat
+    - auetz modelat
+    - an modelat
+    imperfècte:
+    - modelaua o modelava
+    - modelaues o modelaves
+    - modelaue o modelave
+    - modelàuem o modelàvem
+    - modelàuetz o modelàvetz
+    - modelauen o modelaven
+    plus-que-perfècte:
+    - auia modelat
+    - auies modelat
+    - auie modelat
+    - auíem modelat
+    - auíetz modelat
+    - auien modelat
+    preterit:
+    - modelè
+    - modelès o modelères
+    - modelèc
+    - modelèrem
+    - modelèretz
+    - modelèren
+    preterit anterior:
+    - auí modelat
+    - auís modelat
+    - auec modelat
+    - auérem modelat
+    - auéretz modelat
+    - auren modelat
+    futur:
+    - modelarè
+    - modelaràs
+    - modelarà
+    - modelaram
+    - modelaratz
+    - modelaràn
+    futur anterior:
+    - aurè modelat
+    - auràs modelat
+    - aurà modelat
+    - aurem modelat
+    - auretz modelat
+    - auràn modelat
+  subjunctiu:
+    present:
+    - modelaria
+    - modelaries
+    - modelarie
+    - modelaríem
+    - modelaríetz
+    - modelarien
+    passat compausat:
+    - auria modelat
+    - auries modelat
+    - aurie modelat
+    - auríem modelat
+    - auríetz modelat
+    - aurien modelat
+  imperatiu:
+    present:
+    - modèla
+    - modèles
+    - modèle
+    - modelem
+    - modeletz
+    - modèlen
+    passat compausat:
+    - aja modelat
+    - ages modelat
+    - age modelat
+    - ajam modelat
+    - ajatz modelat
+    - agen modelat
+    imperfècte:
+    - modelèssa
+    - modelèsses
+    - modelèsse
+    - modelèssem
+    - modelèssetz
+    - modelèssen
+    plus-que-perfècte:
+    - auessa modelat
+    - auesses modelat
+    - auesse modelat
+    - auéssem modelat
+    - auéssetz modelat
+    - auessen modelat
+notes: ''

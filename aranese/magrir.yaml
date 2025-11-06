@@ -1,0 +1,105 @@
+verb: magrir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - magrisqui
+    - magrisses
+    - magrís
+    - magrim
+    - magritz
+    - magrissen
+    passat compausat:
+    - è magrit
+    - as magrit
+    - a magrit
+    - auem magrit
+    - auetz magrit
+    - an magrit
+    imperfècte:
+    - magria o magriva
+    - magries o magrives
+    - magrie o magrive
+    - magríem o magrívem
+    - magríetz o magrívetz
+    - magrien o magriven
+    plus-que-perfècte:
+    - auia magrit
+    - auies magrit
+    - auie magrit
+    - auíem magrit
+    - auíetz magrit
+    - auien magrit
+    preterit:
+    - magrí
+    - magrís o magrires
+    - magric
+    - magrírem
+    - magríretz
+    - magriren
+    preterit anterior:
+    - auí magrit
+    - auís magrit
+    - auec magrit
+    - auérem magrit
+    - auéretz magrit
+    - auren magrit
+    futur:
+    - magrirè
+    - magriràs
+    - magrirà
+    - magriram
+    - magriratz
+    - magriràn
+    futur anterior:
+    - aurè magrit
+    - auràs magrit
+    - aurà magrit
+    - aurem magrit
+    - auretz magrit
+    - auràn magrit
+  subjunctiu:
+    present:
+    - magriria
+    - magriries
+    - magririe
+    - magriríem
+    - magriríetz
+    - magririen
+    passat compausat:
+    - auria magrit
+    - auries magrit
+    - aurie magrit
+    - auríem magrit
+    - auríetz magrit
+    - aurien magrit
+  imperatiu:
+    present:
+    - magrisca
+    - magrisques
+    - magrisque
+    - magrigam
+    - magrigatz
+    - magrisquen
+    passat compausat:
+    - aja magrit
+    - ages magrit
+    - age magrit
+    - ajam magrit
+    - ajatz magrit
+    - agen magrit
+    imperfècte:
+    - magrissa
+    - magrisses
+    - magrisse
+    - magríssem
+    - magríssetz
+    - magrissen
+    plus-que-perfècte:
+    - auessa magrit
+    - auesses magrit
+    - auesse magrit
+    - auéssem magrit
+    - auéssetz magrit
+    - auessen magrit
+notes: ''

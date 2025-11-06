@@ -1,0 +1,105 @@
+verb: beurar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - beuri
+    - beures
+    - beure
+    - beuram
+    - beuratz
+    - beuren
+    passat compausat:
+    - è beurat
+    - as beurat
+    - a beurat
+    - auem beurat
+    - auetz beurat
+    - an beurat
+    imperfècte:
+    - beuraua o beurava
+    - beuraues o beuraves
+    - beuraue o beurave
+    - beuràuem o beuràvem
+    - beuràuetz o beuràvetz
+    - beurauen o beuraven
+    plus-que-perfècte:
+    - auia beurat
+    - auies beurat
+    - auie beurat
+    - auíem beurat
+    - auíetz beurat
+    - auien beurat
+    preterit:
+    - beurè
+    - beurès o beurères
+    - beurèc
+    - beurèrem
+    - beurèretz
+    - beurèren
+    preterit anterior:
+    - auí beurat
+    - auís beurat
+    - auec beurat
+    - auérem beurat
+    - auéretz beurat
+    - auren beurat
+    futur:
+    - beurarè
+    - beuraràs
+    - beurarà
+    - beuraram
+    - beuraratz
+    - beuraràn
+    futur anterior:
+    - aurè beurat
+    - auràs beurat
+    - aurà beurat
+    - aurem beurat
+    - auretz beurat
+    - auràn beurat
+  subjunctiu:
+    present:
+    - beuraria
+    - beuraries
+    - beurarie
+    - beuraríem
+    - beuraríetz
+    - beurarien
+    passat compausat:
+    - auria beurat
+    - auries beurat
+    - aurie beurat
+    - auríem beurat
+    - auríetz beurat
+    - aurien beurat
+  imperatiu:
+    present:
+    - beura
+    - beures
+    - beure
+    - beurem
+    - beuretz
+    - beuren
+    passat compausat:
+    - aja beurat
+    - ages beurat
+    - age beurat
+    - ajam beurat
+    - ajatz beurat
+    - agen beurat
+    imperfècte:
+    - beurèssa
+    - beurèsses
+    - beurèsse
+    - beurèssem
+    - beurèssetz
+    - beurèssen
+    plus-que-perfècte:
+    - auessa beurat
+    - auesses beurat
+    - auesse beurat
+    - auéssem beurat
+    - auéssetz beurat
+    - auessen beurat
+notes: ''

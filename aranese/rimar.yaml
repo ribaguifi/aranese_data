@@ -1,0 +1,105 @@
+verb: rimar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - rimi
+    - rimes
+    - rime
+    - rimam
+    - rimatz
+    - rimen
+    passat compausat:
+    - è rimat
+    - as rimat
+    - a rimat
+    - auem rimat
+    - auetz rimat
+    - an rimat
+    imperfècte:
+    - rimaua o rimava
+    - rimaues o rimaves
+    - rimaue o rimave
+    - rimàuem o rimàvem
+    - rimàuetz o rimàvetz
+    - rimauen o rimaven
+    plus-que-perfècte:
+    - auia rimat
+    - auies rimat
+    - auie rimat
+    - auíem rimat
+    - auíetz rimat
+    - auien rimat
+    preterit:
+    - rimè
+    - rimès o rimères
+    - rimèc
+    - rimèrem
+    - rimèretz
+    - rimèren
+    preterit anterior:
+    - auí rimat
+    - auís rimat
+    - auec rimat
+    - auérem rimat
+    - auéretz rimat
+    - auren rimat
+    futur:
+    - rimarè
+    - rimaràs
+    - rimarà
+    - rimaram
+    - rimaratz
+    - rimaràn
+    futur anterior:
+    - aurè rimat
+    - auràs rimat
+    - aurà rimat
+    - aurem rimat
+    - auretz rimat
+    - auràn rimat
+  subjunctiu:
+    present:
+    - rimaria
+    - rimaries
+    - rimarie
+    - rimaríem
+    - rimaríetz
+    - rimarien
+    passat compausat:
+    - auria rimat
+    - auries rimat
+    - aurie rimat
+    - auríem rimat
+    - auríetz rimat
+    - aurien rimat
+  imperatiu:
+    present:
+    - rima
+    - rimes
+    - rime
+    - rimem
+    - rimetz
+    - rimen
+    passat compausat:
+    - aja rimat
+    - ages rimat
+    - age rimat
+    - ajam rimat
+    - ajatz rimat
+    - agen rimat
+    imperfècte:
+    - rimèssa
+    - rimèsses
+    - rimèsse
+    - rimèssem
+    - rimèssetz
+    - rimèssen
+    plus-que-perfècte:
+    - auessa rimat
+    - auesses rimat
+    - auesse rimat
+    - auéssem rimat
+    - auéssetz rimat
+    - auessen rimat
+notes: ''

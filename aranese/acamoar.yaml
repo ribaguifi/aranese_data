@@ -1,0 +1,105 @@
+verb: acamoar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - acamoï
+    - acamoes
+    - acamoe
+    - acamoam
+    - acamoatz
+    - acamoen
+    passat compausat:
+    - è acamoat
+    - as acamoat
+    - a acamoat
+    - auem acamoat
+    - auetz acamoat
+    - an acamoat
+    imperfècte:
+    - acamoaua o acamoava
+    - acamoaues o acamoaves
+    - acamoaue o acamoave
+    - acamoàuem o acamoàvem
+    - acamoàuetz o acamoàvetz
+    - acamoauen o acamoaven
+    plus-que-perfècte:
+    - auia acamoat
+    - auies acamoat
+    - auie acamoat
+    - auíem acamoat
+    - auíetz acamoat
+    - auien acamoat
+    preterit:
+    - acamoè
+    - acamoès o acamoères
+    - acamoèc
+    - acamoèrem
+    - acamoèretz
+    - acamoèren
+    preterit anterior:
+    - auí acamoat
+    - auís acamoat
+    - auec acamoat
+    - auérem acamoat
+    - auéretz acamoat
+    - auren acamoat
+    futur:
+    - acamoarè
+    - acamoaràs
+    - acamoarà
+    - acamoaram
+    - acamoaratz
+    - acamoaràn
+    futur anterior:
+    - aurè acamoat
+    - auràs acamoat
+    - aurà acamoat
+    - aurem acamoat
+    - auretz acamoat
+    - auràn acamoat
+  subjunctiu:
+    present:
+    - acamoaria
+    - acamoaries
+    - acamoarie
+    - acamoaríem
+    - acamoaríetz
+    - acamoarien
+    passat compausat:
+    - auria acamoat
+    - auries acamoat
+    - aurie acamoat
+    - auríem acamoat
+    - auríetz acamoat
+    - aurien acamoat
+  imperatiu:
+    present:
+    - acamoa
+    - acamoes
+    - acamoe
+    - acamoem
+    - acamoetz
+    - acamoen
+    passat compausat:
+    - aja acamoat
+    - ages acamoat
+    - age acamoat
+    - ajam acamoat
+    - ajatz acamoat
+    - agen acamoat
+    imperfècte:
+    - acamoèssa
+    - acamoèsses
+    - acamoèsse
+    - acamoèssem
+    - acamoèssetz
+    - acamoèssen
+    plus-que-perfècte:
+    - auessa acamoat
+    - auesses acamoat
+    - auesse acamoat
+    - auéssem acamoat
+    - auéssetz acamoat
+    - auessen acamoat
+notes: ''

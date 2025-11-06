@@ -1,0 +1,105 @@
+verb: catar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - cati
+    - cates
+    - cate
+    - catam
+    - catatz
+    - caten
+    passat compausat:
+    - è catat
+    - as catat
+    - a catat
+    - auem catat
+    - auetz catat
+    - an catat
+    imperfècte:
+    - cataua o catava
+    - cataues o cataves
+    - cataue o catave
+    - catàuem o catàvem
+    - catàuetz o catàvetz
+    - catauen o cataven
+    plus-que-perfècte:
+    - auia catat
+    - auies catat
+    - auie catat
+    - auíem catat
+    - auíetz catat
+    - auien catat
+    preterit:
+    - catè
+    - catès o catères
+    - catèc
+    - catèrem
+    - catèretz
+    - catèren
+    preterit anterior:
+    - auí catat
+    - auís catat
+    - auec catat
+    - auérem catat
+    - auéretz catat
+    - auren catat
+    futur:
+    - catarè
+    - cataràs
+    - catarà
+    - cataram
+    - cataratz
+    - cataràn
+    futur anterior:
+    - aurè catat
+    - auràs catat
+    - aurà catat
+    - aurem catat
+    - auretz catat
+    - auràn catat
+  subjunctiu:
+    present:
+    - cataria
+    - cataries
+    - catarie
+    - cataríem
+    - cataríetz
+    - catarien
+    passat compausat:
+    - auria catat
+    - auries catat
+    - aurie catat
+    - auríem catat
+    - auríetz catat
+    - aurien catat
+  imperatiu:
+    present:
+    - cata
+    - cates
+    - cate
+    - catem
+    - catetz
+    - caten
+    passat compausat:
+    - aja catat
+    - ages catat
+    - age catat
+    - ajam catat
+    - ajatz catat
+    - agen catat
+    imperfècte:
+    - catèssa
+    - catèsses
+    - catèsse
+    - catèssem
+    - catèssetz
+    - catèssen
+    plus-que-perfècte:
+    - auessa catat
+    - auesses catat
+    - auesse catat
+    - auéssem catat
+    - auéssetz catat
+    - auessen catat
+notes: ''

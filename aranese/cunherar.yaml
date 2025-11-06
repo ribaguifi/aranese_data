@@ -1,0 +1,105 @@
+verb: cunherar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - cunhèri
+    - cunhères
+    - cunhère
+    - cunheram
+    - cunheratz
+    - cunhèren
+    passat compausat:
+    - è cunherat
+    - as cunherat
+    - a cunherat
+    - auem cunherat
+    - auetz cunherat
+    - an cunherat
+    imperfècte:
+    - cunheraua o cunherava
+    - cunheraues o cunheraves
+    - cunheraue o cunherave
+    - cunheràuem o cunheràvem
+    - cunheràuetz o cunheràvetz
+    - cunherauen o cunheraven
+    plus-que-perfècte:
+    - auia cunherat
+    - auies cunherat
+    - auie cunherat
+    - auíem cunherat
+    - auíetz cunherat
+    - auien cunherat
+    preterit:
+    - cunherè
+    - cunherès o cunherères
+    - cunherèc
+    - cunherèrem
+    - cunherèretz
+    - cunherèren
+    preterit anterior:
+    - auí cunherat
+    - auís cunherat
+    - auec cunherat
+    - auérem cunherat
+    - auéretz cunherat
+    - auren cunherat
+    futur:
+    - cunherarè
+    - cunheraràs
+    - cunherarà
+    - cunheraram
+    - cunheraratz
+    - cunheraràn
+    futur anterior:
+    - aurè cunherat
+    - auràs cunherat
+    - aurà cunherat
+    - aurem cunherat
+    - auretz cunherat
+    - auràn cunherat
+  subjunctiu:
+    present:
+    - cunheraria
+    - cunheraries
+    - cunherarie
+    - cunheraríem
+    - cunheraríetz
+    - cunherarien
+    passat compausat:
+    - auria cunherat
+    - auries cunherat
+    - aurie cunherat
+    - auríem cunherat
+    - auríetz cunherat
+    - aurien cunherat
+  imperatiu:
+    present:
+    - cunhèra
+    - cunhères
+    - cunhère
+    - cunherem
+    - cunheretz
+    - cunhèren
+    passat compausat:
+    - aja cunherat
+    - ages cunherat
+    - age cunherat
+    - ajam cunherat
+    - ajatz cunherat
+    - agen cunherat
+    imperfècte:
+    - cunherèssa
+    - cunherèsses
+    - cunherèsse
+    - cunherèssem
+    - cunherèssetz
+    - cunherèssen
+    plus-que-perfècte:
+    - auessa cunherat
+    - auesses cunherat
+    - auesse cunherat
+    - auéssem cunherat
+    - auéssetz cunherat
+    - auessen cunherat
+notes: ''

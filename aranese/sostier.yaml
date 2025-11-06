@@ -1,0 +1,105 @@
+verb: sostier
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - sostengui
+    - sosties
+    - sosten o sostie
+    - sostiem o sostenguem
+    - sostietz o sostenguetz
+    - sostien
+    passat compausat:
+    - è sostengut
+    - as sostengut
+    - a sostengut
+    - auem sostengut
+    - auetz sostengut
+    - an sostengut
+    imperfècte:
+    - sostieja o sostenguia o sostieva
+    - sostieges o sostenguies o sostieves
+    - sostiege o sostenguie o sostieve
+    - sostiégem o sostenguíem o sostiévem
+    - sostiégetz o sostenguíetz o sostiévetz
+    - sostiegen o sostenguien o sostieven
+    plus-que-perfècte:
+    - auia sostengut
+    - auies sostengut
+    - auie sostengut
+    - auíem sostengut
+    - auíetz sostengut
+    - auien sostengut
+    preterit:
+    - sostenguí
+    - sostenguís o sostengueres
+    - sostenguec
+    - sostenguérem
+    - sostenguéretz
+    - sostengueren
+    preterit anterior:
+    - auí sostengut
+    - auís sostengut
+    - auec sostengut
+    - auérem sostengut
+    - auéretz sostengut
+    - auren sostengut
+    futur:
+    - sostierè
+    - sostieràs
+    - sostierà
+    - sostieram
+    - sostieratz
+    - sostieràn
+    futur anterior:
+    - aurè sostengut
+    - auràs sostengut
+    - aurà sostengut
+    - aurem sostengut
+    - auretz sostengut
+    - auràn sostengut
+  subjunctiu:
+    present:
+    - sostieria
+    - sostieries
+    - sostierie
+    - sostieríem
+    - sostieríetz
+    - sostierien
+    passat compausat:
+    - auria sostengut
+    - auries sostengut
+    - aurie sostengut
+    - auríem sostengut
+    - auríetz sostengut
+    - aurien sostengut
+  imperatiu:
+    present:
+    - sostenga
+    - sostengues
+    - sostengue
+    - sostengam o sostenguésquem
+    - sostengatz o sostenguésquetz
+    - sostenguen
+    passat compausat:
+    - aja sostengut
+    - ages sostengut
+    - age sostengut
+    - ajam sostengut
+    - ajatz sostengut
+    - agen sostengut
+    imperfècte:
+    - sostenguessa
+    - sostenguesses
+    - sostenguesse
+    - sostenguéssem
+    - sostenguéssetz
+    - sostenguessen
+    plus-que-perfècte:
+    - auessa sostengut
+    - auesses sostengut
+    - auesse sostengut
+    - auéssem sostengut
+    - auéssetz sostengut
+    - auessen sostengut
+notes: ''

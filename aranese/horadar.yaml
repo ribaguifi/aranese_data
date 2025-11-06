@@ -1,0 +1,105 @@
+verb: horadar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - horadi
+    - horades
+    - horade
+    - horadam
+    - horadatz
+    - horaden
+    passat compausat:
+    - è horadat
+    - as horadat
+    - a horadat
+    - auem horadat
+    - auetz horadat
+    - an horadat
+    imperfècte:
+    - horadaua o horadava
+    - horadaues o horadaves
+    - horadaue o horadave
+    - horadàuem o horadàvem
+    - horadàuetz o horadàvetz
+    - horadauen o horadaven
+    plus-que-perfècte:
+    - auia horadat
+    - auies horadat
+    - auie horadat
+    - auíem horadat
+    - auíetz horadat
+    - auien horadat
+    preterit:
+    - horadè
+    - horadès o horadères
+    - horadèc
+    - horadèrem
+    - horadèretz
+    - horadèren
+    preterit anterior:
+    - auí horadat
+    - auís horadat
+    - auec horadat
+    - auérem horadat
+    - auéretz horadat
+    - auren horadat
+    futur:
+    - horadarè
+    - horadaràs
+    - horadarà
+    - horadaram
+    - horadaratz
+    - horadaràn
+    futur anterior:
+    - aurè horadat
+    - auràs horadat
+    - aurà horadat
+    - aurem horadat
+    - auretz horadat
+    - auràn horadat
+  subjunctiu:
+    present:
+    - horadaria
+    - horadaries
+    - horadarie
+    - horadaríem
+    - horadaríetz
+    - horadarien
+    passat compausat:
+    - auria horadat
+    - auries horadat
+    - aurie horadat
+    - auríem horadat
+    - auríetz horadat
+    - aurien horadat
+  imperatiu:
+    present:
+    - horada
+    - horades
+    - horade
+    - horadem
+    - horadetz
+    - horaden
+    passat compausat:
+    - aja horadat
+    - ages horadat
+    - age horadat
+    - ajam horadat
+    - ajatz horadat
+    - agen horadat
+    imperfècte:
+    - horadèssa
+    - horadèsses
+    - horadèsse
+    - horadèssem
+    - horadèssetz
+    - horadèssen
+    plus-que-perfècte:
+    - auessa horadat
+    - auesses horadat
+    - auesse horadat
+    - auéssem horadat
+    - auéssetz horadat
+    - auessen horadat
+notes: ''

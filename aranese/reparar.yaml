@@ -1,0 +1,105 @@
+verb: reparar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - repari
+    - repares
+    - repare
+    - reparam
+    - reparatz
+    - reparen
+    passat compausat:
+    - è reparat
+    - as reparat
+    - a reparat
+    - auem reparat
+    - auetz reparat
+    - an reparat
+    imperfècte:
+    - reparaua o reparava
+    - reparaues o reparaves
+    - reparaue o reparave
+    - reparàuem o reparàvem
+    - reparàuetz o reparàvetz
+    - reparauen o reparaven
+    plus-que-perfècte:
+    - auia reparat
+    - auies reparat
+    - auie reparat
+    - auíem reparat
+    - auíetz reparat
+    - auien reparat
+    preterit:
+    - reparè
+    - reparès o reparères
+    - reparèc
+    - reparèrem
+    - reparèretz
+    - reparèren
+    preterit anterior:
+    - auí reparat
+    - auís reparat
+    - auec reparat
+    - auérem reparat
+    - auéretz reparat
+    - auren reparat
+    futur:
+    - repararè
+    - repararàs
+    - repararà
+    - repararam
+    - repararatz
+    - repararàn
+    futur anterior:
+    - aurè reparat
+    - auràs reparat
+    - aurà reparat
+    - aurem reparat
+    - auretz reparat
+    - auràn reparat
+  subjunctiu:
+    present:
+    - repararia
+    - repararies
+    - repararie
+    - repararíem
+    - repararíetz
+    - repararien
+    passat compausat:
+    - auria reparat
+    - auries reparat
+    - aurie reparat
+    - auríem reparat
+    - auríetz reparat
+    - aurien reparat
+  imperatiu:
+    present:
+    - repara
+    - repares
+    - repare
+    - reparem
+    - reparetz
+    - reparen
+    passat compausat:
+    - aja reparat
+    - ages reparat
+    - age reparat
+    - ajam reparat
+    - ajatz reparat
+    - agen reparat
+    imperfècte:
+    - reparèssa
+    - reparèsses
+    - reparèsse
+    - reparèssem
+    - reparèssetz
+    - reparèssen
+    plus-que-perfècte:
+    - auessa reparat
+    - auesses reparat
+    - auesse reparat
+    - auéssem reparat
+    - auéssetz reparat
+    - auessen reparat
+notes: ''

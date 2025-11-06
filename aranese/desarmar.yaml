@@ -1,0 +1,105 @@
+verb: desarmar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desarmi
+    - desarmes
+    - desarme
+    - desarmam
+    - desarmatz
+    - desarmen
+    passat compausat:
+    - è desarmat
+    - as desarmat
+    - a desarmat
+    - auem desarmat
+    - auetz desarmat
+    - an desarmat
+    imperfècte:
+    - desarmaua o desarmava
+    - desarmaues o desarmaves
+    - desarmaue o desarmave
+    - desarmàuem o desarmàvem
+    - desarmàuetz o desarmàvetz
+    - desarmauen o desarmaven
+    plus-que-perfècte:
+    - auia desarmat
+    - auies desarmat
+    - auie desarmat
+    - auíem desarmat
+    - auíetz desarmat
+    - auien desarmat
+    preterit:
+    - desarmè
+    - desarmès o desarmères
+    - desarmèc
+    - desarmèrem
+    - desarmèretz
+    - desarmèren
+    preterit anterior:
+    - auí desarmat
+    - auís desarmat
+    - auec desarmat
+    - auérem desarmat
+    - auéretz desarmat
+    - auren desarmat
+    futur:
+    - desarmarè
+    - desarmaràs
+    - desarmarà
+    - desarmaram
+    - desarmaratz
+    - desarmaràn
+    futur anterior:
+    - aurè desarmat
+    - auràs desarmat
+    - aurà desarmat
+    - aurem desarmat
+    - auretz desarmat
+    - auràn desarmat
+  subjunctiu:
+    present:
+    - desarmaria
+    - desarmaries
+    - desarmarie
+    - desarmaríem
+    - desarmaríetz
+    - desarmarien
+    passat compausat:
+    - auria desarmat
+    - auries desarmat
+    - aurie desarmat
+    - auríem desarmat
+    - auríetz desarmat
+    - aurien desarmat
+  imperatiu:
+    present:
+    - desarma
+    - desarmes
+    - desarme
+    - desarmem
+    - desarmetz
+    - desarmen
+    passat compausat:
+    - aja desarmat
+    - ages desarmat
+    - age desarmat
+    - ajam desarmat
+    - ajatz desarmat
+    - agen desarmat
+    imperfècte:
+    - desarmèssa
+    - desarmèsses
+    - desarmèsse
+    - desarmèssem
+    - desarmèssetz
+    - desarmèssen
+    plus-que-perfècte:
+    - auessa desarmat
+    - auesses desarmat
+    - auesse desarmat
+    - auéssem desarmat
+    - auéssetz desarmat
+    - auessen desarmat
+notes: ''

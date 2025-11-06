@@ -1,0 +1,105 @@
+verb: replantar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - replanti
+    - replantes
+    - replante
+    - replantam
+    - replantatz
+    - replanten
+    passat compausat:
+    - è replantat
+    - as replantat
+    - a replantat
+    - auem replantat
+    - auetz replantat
+    - an replantat
+    imperfècte:
+    - replantaua o replantava
+    - replantaues o replantaves
+    - replantaue o replantave
+    - replantàuem o replantàvem
+    - replantàuetz o replantàvetz
+    - replantauen o replantaven
+    plus-que-perfècte:
+    - auia replantat
+    - auies replantat
+    - auie replantat
+    - auíem replantat
+    - auíetz replantat
+    - auien replantat
+    preterit:
+    - replantè
+    - replantès o replantères
+    - replantèc
+    - replantèrem
+    - replantèretz
+    - replantèren
+    preterit anterior:
+    - auí replantat
+    - auís replantat
+    - auec replantat
+    - auérem replantat
+    - auéretz replantat
+    - auren replantat
+    futur:
+    - replantarè
+    - replantaràs
+    - replantarà
+    - replantaram
+    - replantaratz
+    - replantaràn
+    futur anterior:
+    - aurè replantat
+    - auràs replantat
+    - aurà replantat
+    - aurem replantat
+    - auretz replantat
+    - auràn replantat
+  subjunctiu:
+    present:
+    - replantaria
+    - replantaries
+    - replantarie
+    - replantaríem
+    - replantaríetz
+    - replantarien
+    passat compausat:
+    - auria replantat
+    - auries replantat
+    - aurie replantat
+    - auríem replantat
+    - auríetz replantat
+    - aurien replantat
+  imperatiu:
+    present:
+    - replanta
+    - replantes
+    - replante
+    - replantem
+    - replantetz
+    - replanten
+    passat compausat:
+    - aja replantat
+    - ages replantat
+    - age replantat
+    - ajam replantat
+    - ajatz replantat
+    - agen replantat
+    imperfècte:
+    - replantèssa
+    - replantèsses
+    - replantèsse
+    - replantèssem
+    - replantèssetz
+    - replantèssen
+    plus-que-perfècte:
+    - auessa replantat
+    - auesses replantat
+    - auesse replantat
+    - auéssem replantat
+    - auéssetz replantat
+    - auessen replantat
+notes: ''

@@ -1,0 +1,105 @@
+verb: laçar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - laci
+    - laces
+    - lace
+    - laçam
+    - laçatz
+    - lacen
+    passat compausat:
+    - è laçat
+    - as laçat
+    - a laçat
+    - auem laçat
+    - auetz laçat
+    - an laçat
+    imperfècte:
+    - laçaua o laçava
+    - laçaues o laçaves
+    - laçaue o laçave
+    - laçàuem o laçàvem
+    - laçàuetz o laçàvetz
+    - laçauen o laçaven
+    plus-que-perfècte:
+    - auia laçat
+    - auies laçat
+    - auie laçat
+    - auíem laçat
+    - auíetz laçat
+    - auien laçat
+    preterit:
+    - lacè
+    - lacès o lacères
+    - lacèc
+    - lacèrem
+    - lacèretz
+    - lacèren
+    preterit anterior:
+    - auí laçat
+    - auís laçat
+    - auec laçat
+    - auérem laçat
+    - auéretz laçat
+    - auren laçat
+    futur:
+    - laçarè
+    - laçaràs
+    - laçarà
+    - laçaram
+    - laçaratz
+    - laçaràn
+    futur anterior:
+    - aurè laçat
+    - auràs laçat
+    - aurà laçat
+    - aurem laçat
+    - auretz laçat
+    - auràn laçat
+  subjunctiu:
+    present:
+    - laçaria
+    - laçaries
+    - laçarie
+    - laçaríem
+    - laçaríetz
+    - laçarien
+    passat compausat:
+    - auria laçat
+    - auries laçat
+    - aurie laçat
+    - auríem laçat
+    - auríetz laçat
+    - aurien laçat
+  imperatiu:
+    present:
+    - laça
+    - laces
+    - lace
+    - lacem
+    - lacetz
+    - lacen
+    passat compausat:
+    - aja laçat
+    - ages laçat
+    - age laçat
+    - ajam laçat
+    - ajatz laçat
+    - agen laçat
+    imperfècte:
+    - lacèssa
+    - lacèsses
+    - lacèsse
+    - lacèssem
+    - lacèssetz
+    - lacèssen
+    plus-que-perfècte:
+    - auessa laçat
+    - auesses laçat
+    - auesse laçat
+    - auéssem laçat
+    - auéssetz laçat
+    - auessen laçat
+notes: ''

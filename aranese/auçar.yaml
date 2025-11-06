@@ -1,0 +1,105 @@
+verb: auçar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - auci
+    - auces
+    - auce
+    - auçam
+    - auçatz
+    - aucen
+    passat compausat:
+    - è auçat
+    - as auçat
+    - a auçat
+    - auem auçat
+    - auetz auçat
+    - an auçat
+    imperfècte:
+    - auçaua o auçava
+    - auçaues o auçaves
+    - auçaue o auçave
+    - auçàuem o auçàvem
+    - auçàuetz o auçàvetz
+    - auçauen o auçaven
+    plus-que-perfècte:
+    - auia auçat
+    - auies auçat
+    - auie auçat
+    - auíem auçat
+    - auíetz auçat
+    - auien auçat
+    preterit:
+    - aucè
+    - aucès o aucères
+    - aucèc
+    - aucèrem
+    - aucèretz
+    - aucèren
+    preterit anterior:
+    - auí auçat
+    - auís auçat
+    - auec auçat
+    - auérem auçat
+    - auéretz auçat
+    - auren auçat
+    futur:
+    - auçarè
+    - auçaràs
+    - auçarà
+    - auçaram
+    - auçaratz
+    - auçaràn
+    futur anterior:
+    - aurè auçat
+    - auràs auçat
+    - aurà auçat
+    - aurem auçat
+    - auretz auçat
+    - auràn auçat
+  subjunctiu:
+    present:
+    - auçaria
+    - auçaries
+    - auçarie
+    - auçaríem
+    - auçaríetz
+    - auçarien
+    passat compausat:
+    - auria auçat
+    - auries auçat
+    - aurie auçat
+    - auríem auçat
+    - auríetz auçat
+    - aurien auçat
+  imperatiu:
+    present:
+    - auça
+    - auces
+    - auce
+    - aucem
+    - aucetz
+    - aucen
+    passat compausat:
+    - aja auçat
+    - ages auçat
+    - age auçat
+    - ajam auçat
+    - ajatz auçat
+    - agen auçat
+    imperfècte:
+    - aucèssa
+    - aucèsses
+    - aucèsse
+    - aucèssem
+    - aucèssetz
+    - aucèssen
+    plus-que-perfècte:
+    - auessa auçat
+    - auesses auçat
+    - auesse auçat
+    - auéssem auçat
+    - auéssetz auçat
+    - auessen auçat
+notes: ''

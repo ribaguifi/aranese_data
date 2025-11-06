@@ -1,0 +1,105 @@
+verb: negar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - nègui
+    - nègues
+    - nègue
+    - negam
+    - negatz
+    - nèguen
+    passat compausat:
+    - è negat
+    - as negat
+    - a negat
+    - auem negat
+    - auetz negat
+    - an negat
+    imperfècte:
+    - negaua o negava
+    - negaues o negaves
+    - negaue o negave
+    - negàuem o negàvem
+    - negàuetz o negàvetz
+    - negauen o negaven
+    plus-que-perfècte:
+    - auia negat
+    - auies negat
+    - auie negat
+    - auíem negat
+    - auíetz negat
+    - auien negat
+    preterit:
+    - neguè
+    - neguès o neguères
+    - neguèc
+    - neguèm
+    - neguètz
+    - neguèren
+    preterit anterior:
+    - auí negat
+    - auís negat
+    - auec negat
+    - auérem negat
+    - auéretz negat
+    - auren negat
+    futur:
+    - negarè
+    - negaràs
+    - negarà
+    - negaram
+    - negaratz
+    - negaràn
+    futur anterior:
+    - aurè negat
+    - auràs negat
+    - aurà negat
+    - aurem negat
+    - auretz negat
+    - auràn negat
+  subjunctiu:
+    present:
+    - negaria
+    - negaries
+    - negarie
+    - negaríem
+    - negaríetz
+    - negarien
+    passat compausat:
+    - auria negat
+    - auries negat
+    - aurie negat
+    - auríem negat
+    - auríetz negat
+    - aurien negat
+  imperatiu:
+    present:
+    - nèga
+    - nègues
+    - nègue
+    - neguem
+    - neguetz
+    - nèguen
+    passat compausat:
+    - aja negat
+    - ages negat
+    - age negat
+    - ajam negat
+    - ajatz negat
+    - agen negat
+    imperfècte:
+    - neguèssa
+    - neguèsses
+    - neguèsse
+    - neguèssem
+    - neguèssetz
+    - neguèssen
+    plus-que-perfècte:
+    - auessa negat
+    - auesses negat
+    - auesse negat
+    - auéssem negat
+    - auéssetz negat
+    - auessen negat
+notes: ''

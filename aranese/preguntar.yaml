@@ -1,0 +1,105 @@
+verb: preguntar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pregunti
+    - preguntes
+    - pregunte
+    - preguntam
+    - preguntatz
+    - pregunten
+    passat compausat:
+    - è preguntat
+    - as preguntat
+    - a preguntat
+    - auem preguntat
+    - auetz preguntat
+    - an preguntat
+    imperfècte:
+    - preguntaua o preguntava
+    - preguntaues o preguntaves
+    - preguntaue o preguntave
+    - preguntàuem o preguntàvem
+    - preguntàuetz o preguntàvetz
+    - preguntauen o preguntaven
+    plus-que-perfècte:
+    - auia preguntat
+    - auies preguntat
+    - auie preguntat
+    - auíem preguntat
+    - auíetz preguntat
+    - auien preguntat
+    preterit:
+    - preguntè
+    - preguntès o preguntères
+    - preguntèc
+    - preguntèrem
+    - preguntèretz
+    - preguntèren
+    preterit anterior:
+    - auí preguntat
+    - auís preguntat
+    - auec preguntat
+    - auérem preguntat
+    - auéretz preguntat
+    - auren preguntat
+    futur:
+    - preguntarè
+    - preguntaràs
+    - preguntarà
+    - preguntaram
+    - preguntaratz
+    - preguntaràn
+    futur anterior:
+    - aurè preguntat
+    - auràs preguntat
+    - aurà preguntat
+    - aurem preguntat
+    - auretz preguntat
+    - auràn preguntat
+  subjunctiu:
+    present:
+    - preguntaria
+    - preguntaries
+    - preguntarie
+    - preguntaríem
+    - preguntaríetz
+    - preguntarien
+    passat compausat:
+    - auria preguntat
+    - auries preguntat
+    - aurie preguntat
+    - auríem preguntat
+    - auríetz preguntat
+    - aurien preguntat
+  imperatiu:
+    present:
+    - pregunta
+    - preguntes
+    - pregunte
+    - preguntem
+    - preguntetz
+    - pregunten
+    passat compausat:
+    - aja preguntat
+    - ages preguntat
+    - age preguntat
+    - ajam preguntat
+    - ajatz preguntat
+    - agen preguntat
+    imperfècte:
+    - preguntèssa
+    - preguntèsses
+    - preguntèsse
+    - preguntèssem
+    - preguntèssetz
+    - preguntèssen
+    plus-que-perfècte:
+    - auessa preguntat
+    - auesses preguntat
+    - auesse preguntat
+    - auéssem preguntat
+    - auéssetz preguntat
+    - auessen preguntat
+notes: ''

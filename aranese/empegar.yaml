@@ -1,0 +1,105 @@
+verb: empegar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - empegui
+    - empegues
+    - empegue
+    - empegam
+    - empegatz
+    - empeguen
+    passat compausat:
+    - è empegat
+    - as empegat
+    - a empegat
+    - auem empegat
+    - auetz empegat
+    - an empegat
+    imperfècte:
+    - empegaua o empegava
+    - empegaues o empegaves
+    - empegaue o empegave
+    - empegàuem o empegàvem
+    - empegàuetz o empegàvetz
+    - empegauen o empegaven
+    plus-que-perfècte:
+    - auia empegat
+    - auies empegat
+    - auie empegat
+    - auíem empegat
+    - auíetz empegat
+    - auien empegat
+    preterit:
+    - empeguè
+    - empeguès o empeguères
+    - empeguèc
+    - empeguèrem
+    - empeguèretz
+    - empeguèren
+    preterit anterior:
+    - auí empegat
+    - auís empegat
+    - auec empegat
+    - auérem empegat
+    - auéretz empegat
+    - auren empegat
+    futur:
+    - empegarè
+    - empegaràs
+    - empegarà
+    - empegaram
+    - empegaratz
+    - empegaràn
+    futur anterior:
+    - aurè empegat
+    - auràs empegat
+    - aurà empegat
+    - aurem empegat
+    - auretz empegat
+    - auràn empegat
+  subjunctiu:
+    present:
+    - empegaria
+    - empegaries
+    - empegarie
+    - empegaríem
+    - empegaríetz
+    - empegarien
+    passat compausat:
+    - auria empegat
+    - auries empegat
+    - aurie empegat
+    - auríem empegat
+    - auríetz empegat
+    - aurien empegat
+  imperatiu:
+    present:
+    - empega
+    - empegues
+    - empegue
+    - empeguem
+    - empeguetz
+    - empeguen
+    passat compausat:
+    - aja empegat
+    - ages empegat
+    - age empegat
+    - ajam empegat
+    - ajatz empegat
+    - agen empegat
+    imperfècte:
+    - empeguèssa
+    - empeguèsses
+    - empeguèsse
+    - empeguèssem
+    - empeguèssetz
+    - empeguèssen
+    plus-que-perfècte:
+    - auessa empegat
+    - auesses empegat
+    - auesse empegat
+    - auéssem empegat
+    - auéssetz empegat
+    - auessen empegat
+notes: ''

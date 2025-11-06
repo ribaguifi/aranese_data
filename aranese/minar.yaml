@@ -1,0 +1,105 @@
+verb: minar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - mini
+    - mines
+    - mine
+    - minam
+    - minatz
+    - minen
+    passat compausat:
+    - è minat
+    - as minat
+    - a minat
+    - auem minat
+    - auetz minat
+    - an minat
+    imperfècte:
+    - minaua o minava
+    - minaues o minaves
+    - minaue o minave
+    - minàuem o minàvem
+    - minàuetz o minàvetz
+    - minauen o minaven
+    plus-que-perfècte:
+    - auia minat
+    - auies minat
+    - auie minat
+    - auíem minat
+    - auíetz minat
+    - auien minat
+    preterit:
+    - minè
+    - minès o minères
+    - minèc
+    - minèrem
+    - minèretz
+    - minèren
+    preterit anterior:
+    - auí minat
+    - auís minat
+    - auec minat
+    - auérem minat
+    - auéretz minat
+    - auren minat
+    futur:
+    - minarè
+    - minaràs
+    - minarà
+    - minaram
+    - minaratz
+    - minaràn
+    futur anterior:
+    - aurè minat
+    - auràs minat
+    - aurà minat
+    - aurem minat
+    - auretz minat
+    - auràn minat
+  subjunctiu:
+    present:
+    - minaria
+    - minaries
+    - minarie
+    - minaríem
+    - minaríetz
+    - minarien
+    passat compausat:
+    - auria minat
+    - auries minat
+    - aurie minat
+    - auríem minat
+    - auríetz minat
+    - aurien minat
+  imperatiu:
+    present:
+    - mina
+    - mines
+    - mine
+    - minem
+    - minetz
+    - minen
+    passat compausat:
+    - aja minat
+    - ages minat
+    - age minat
+    - ajam minat
+    - ajatz minat
+    - agen minat
+    imperfècte:
+    - minèssa
+    - minèsses
+    - minèsse
+    - minèssem
+    - minèssetz
+    - minèssen
+    plus-que-perfècte:
+    - auessa minat
+    - auesses minat
+    - auesse minat
+    - auéssem minat
+    - auéssetz minat
+    - auessen minat
+notes: ''

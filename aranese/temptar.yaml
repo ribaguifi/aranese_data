@@ -1,0 +1,105 @@
+verb: temptar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - tempti
+    - temptes
+    - tempte
+    - temptam
+    - temptatz
+    - tempten
+    passat compausat:
+    - è temptat
+    - as temptat
+    - a temptat
+    - auem temptat
+    - auetz temptat
+    - an temptat
+    imperfècte:
+    - temptaua o temptava
+    - temptaues o temptaves
+    - temptaue o temptave
+    - temptàuem o temptàvem
+    - temptàuetz o temptàvetz
+    - temptauen o temptaven
+    plus-que-perfècte:
+    - auia temptat
+    - auies temptat
+    - auie temptat
+    - auíem temptat
+    - auíetz temptat
+    - auien temptat
+    preterit:
+    - temptè
+    - temptès o temptères
+    - temptèc
+    - temptèrem
+    - temptèretz
+    - temptèren
+    preterit anterior:
+    - auí temptat
+    - auís temptat
+    - auec temptat
+    - auérem temptat
+    - auéretz temptat
+    - auren temptat
+    futur:
+    - temptarè
+    - temptaràs
+    - temptarà
+    - temptaram
+    - temptaratz
+    - temptaràn
+    futur anterior:
+    - aurè temptat
+    - auràs temptat
+    - aurà temptat
+    - aurem temptat
+    - auretz temptat
+    - auràn temptat
+  subjunctiu:
+    present:
+    - temptaria
+    - temptaries
+    - temptarie
+    - temptaríem
+    - temptaríetz
+    - temptarien
+    passat compausat:
+    - auria temptat
+    - auries temptat
+    - aurie temptat
+    - auríem temptat
+    - auríetz temptat
+    - aurien temptat
+  imperatiu:
+    present:
+    - tempta
+    - temptes
+    - tempte
+    - temptem
+    - temptetz
+    - tempten
+    passat compausat:
+    - aja temptat
+    - ages temptat
+    - age temptat
+    - ajam temptat
+    - ajatz temptat
+    - agen temptat
+    imperfècte:
+    - temptèssa
+    - temptèsses
+    - temptèsse
+    - temptèssem
+    - temptèssetz
+    - temptèssen
+    plus-que-perfècte:
+    - auessa temptat
+    - auesses temptat
+    - auesse temptat
+    - auéssem temptat
+    - auéssetz temptat
+    - auessen temptat
+notes: ''

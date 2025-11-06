@@ -1,0 +1,105 @@
+verb: sospirar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - sospiri
+    - sospires
+    - sospire
+    - sospiram
+    - sospiratz
+    - sospiren
+    passat compausat:
+    - è sospirat
+    - as sospirat
+    - a sospirat
+    - auem sospirat
+    - auetz sospirat
+    - an sospirat
+    imperfècte:
+    - sospiraua o sospirava
+    - sospiraues o sospiraves
+    - sospiraue o sospirave
+    - sospiràuem o sospiràvem
+    - sospiràuetz o sospiràvetz
+    - sospirauen o sospiraven
+    plus-que-perfècte:
+    - auia sospirat
+    - auies sospirat
+    - auie sospirat
+    - auíem sospirat
+    - auíetz sospirat
+    - auien sospirat
+    preterit:
+    - sospirè
+    - sospirès o sospirères
+    - sospirèc
+    - sospirèrem
+    - sospirèretz
+    - sospirèren
+    preterit anterior:
+    - auí sospirat
+    - auís sospirat
+    - auec sospirat
+    - auérem sospirat
+    - auéretz sospirat
+    - auren sospirat
+    futur:
+    - sospirarè
+    - sospiraràs
+    - sospirarà
+    - sospiraram
+    - sospiraratz
+    - sospiraràn
+    futur anterior:
+    - aurè sospirat
+    - auràs sospirat
+    - aurà sospirat
+    - aurem sospirat
+    - auretz sospirat
+    - auràn sospirat
+  subjunctiu:
+    present:
+    - sospiraria
+    - sospiraries
+    - sospirarie
+    - sospiraríem
+    - sospiraríetz
+    - sospirarien
+    passat compausat:
+    - auria sospirat
+    - auries sospirat
+    - aurie sospirat
+    - auríem sospirat
+    - auríetz sospirat
+    - aurien sospirat
+  imperatiu:
+    present:
+    - sospira
+    - sospires
+    - sospire
+    - sospirem
+    - sospiretz
+    - sospiren
+    passat compausat:
+    - aja sospirat
+    - ages sospirat
+    - age sospirat
+    - ajam sospirat
+    - ajatz sospirat
+    - agen sospirat
+    imperfècte:
+    - sospirèssa
+    - sospirèsses
+    - sospirèsse
+    - sospirèssem
+    - sospirèssetz
+    - sospirèssen
+    plus-que-perfècte:
+    - auessa sospirat
+    - auesses sospirat
+    - auesse sospirat
+    - auéssem sospirat
+    - auéssetz sospirat
+    - auessen sospirat
+notes: ''

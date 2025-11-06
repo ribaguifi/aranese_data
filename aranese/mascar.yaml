@@ -1,0 +1,105 @@
+verb: mascar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - masqui
+    - masques
+    - masque
+    - mascam
+    - mascatz
+    - masquen
+    passat compausat:
+    - è mascat
+    - as mascat
+    - a mascat
+    - auem mascat
+    - auetz mascat
+    - an mascat
+    imperfècte:
+    - mascaua o mascava
+    - mascaues o mascaves
+    - mascaue o mascave
+    - mascàuem o mascàvem
+    - mascàuetz o mascàvetz
+    - mascauen o mascaven
+    plus-que-perfècte:
+    - auia mascat
+    - auies mascat
+    - auie mascat
+    - auíem mascat
+    - auíetz mascat
+    - auien mascat
+    preterit:
+    - masquè
+    - masquès o masquères
+    - masquèc
+    - masquèrem
+    - masquèretz
+    - masquèren
+    preterit anterior:
+    - auí mascat
+    - auís mascat
+    - auec mascat
+    - auérem mascat
+    - auéretz mascat
+    - auren mascat
+    futur:
+    - mascarè
+    - mascaràs
+    - mascarà
+    - mascaram
+    - mascaratz
+    - mascaràn
+    futur anterior:
+    - aurè mascat
+    - auràs mascat
+    - aurà mascat
+    - aurem mascat
+    - auretz mascat
+    - auràn mascat
+  subjunctiu:
+    present:
+    - mascaria
+    - mascaries
+    - mascarie
+    - mascaríem
+    - mascaríetz
+    - mascarien
+    passat compausat:
+    - auria mascat
+    - auries mascat
+    - aurie mascat
+    - auríem mascat
+    - auríetz mascat
+    - aurien mascat
+  imperatiu:
+    present:
+    - masca
+    - masques
+    - masque
+    - masquem
+    - masquetz
+    - masquen
+    passat compausat:
+    - aja mascat
+    - ages mascat
+    - age mascat
+    - ajam mascat
+    - ajatz mascat
+    - agen mascat
+    imperfècte:
+    - masquèssa
+    - masquèsses
+    - masquèsse
+    - masquèssem
+    - masquèssetz
+    - masquèssen
+    plus-que-perfècte:
+    - auessa mascat
+    - auesses mascat
+    - auesse mascat
+    - auéssem mascat
+    - auéssetz mascat
+    - auessen mascat
+notes: ''

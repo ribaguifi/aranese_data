@@ -1,0 +1,105 @@
+verb: pivotar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pivòti
+    - pivòtes
+    - pivòte
+    - pivotam
+    - pivotatz
+    - pivòten
+    passat compausat:
+    - è pivotat
+    - as pivotat
+    - a pivotat
+    - auem pivotat
+    - auetz pivotat
+    - an pivotat
+    imperfècte:
+    - pivotaua o pivotava
+    - pivotaues o pivotaves
+    - pivotaue o pivotave
+    - pivotàuem o pivotàvem
+    - pivotàuetz o pivotàvetz
+    - pivotauen o pivotaven
+    plus-que-perfècte:
+    - auia pivotat
+    - auies pivotat
+    - auie pivotat
+    - auíem pivotat
+    - auíetz pivotat
+    - auien pivotat
+    preterit:
+    - pivotè
+    - pivotès o pivotères
+    - pivotèc
+    - pivotèrem
+    - pivotèretz
+    - pivotèren
+    preterit anterior:
+    - auí pivotat
+    - auís pivotat
+    - auec pivotat
+    - auérem pivotat
+    - auéretz pivotat
+    - auren pivotat
+    futur:
+    - pivotarè
+    - pivotaràs
+    - pivotarà
+    - pivotaram
+    - pivotaratz
+    - pivotaràn
+    futur anterior:
+    - aurè pivotat
+    - auràs pivotat
+    - aurà pivotat
+    - aurem pivotat
+    - auretz pivotat
+    - auràn pivotat
+  subjunctiu:
+    present:
+    - pivotaria
+    - pivotaries
+    - pivotarie
+    - pivotaríem
+    - pivotaríetz
+    - pivotarien
+    passat compausat:
+    - auria pivotat
+    - auries pivotat
+    - aurie pivotat
+    - auríem pivotat
+    - auríetz pivotat
+    - aurien pivotat
+  imperatiu:
+    present:
+    - pivòta
+    - pivòtes
+    - pivòte
+    - pivotem
+    - pivotetz
+    - pivòten
+    passat compausat:
+    - aja pivotat
+    - ages pivotat
+    - age pivotat
+    - ajam pivotat
+    - ajatz pivotat
+    - agen pivotat
+    imperfècte:
+    - pivotèssa
+    - pivotèsses
+    - pivotèsse
+    - pivotèssem
+    - pivotèssetz
+    - pivotèssen
+    plus-que-perfècte:
+    - auessa pivotat
+    - auesses pivotat
+    - auesse pivotat
+    - auéssem pivotat
+    - auéssetz pivotat
+    - auessen pivotat
+notes: ''

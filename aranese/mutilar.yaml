@@ -1,0 +1,105 @@
+verb: mutilar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - mutili
+    - mutiles
+    - mutile
+    - mutilam
+    - mutilatz
+    - mutilen
+    passat compausat:
+    - è mutilat
+    - as mutilat
+    - a mutilat
+    - auem mutilat
+    - auetz mutilat
+    - an mutilat
+    imperfècte:
+    - mutilaua o mutilava
+    - mutilaues o mutilaves
+    - mutilaue o mutilave
+    - mutilàuem o mutilàvem
+    - mutilàuetz o mutilàvetz
+    - mutilauen o mutilaven
+    plus-que-perfècte:
+    - auia mutilat
+    - auies mutilat
+    - auie mutilat
+    - auíem mutilat
+    - auíetz mutilat
+    - auien mutilat
+    preterit:
+    - mutilè
+    - mutilès o mutilères
+    - mutilèc
+    - mutilèrem
+    - mutilèretz
+    - mutilèren
+    preterit anterior:
+    - auí mutilat
+    - auís mutilat
+    - auec mutilat
+    - auérem mutilat
+    - auéretz mutilat
+    - auren mutilat
+    futur:
+    - mutilarè
+    - mutilaràs
+    - mutilarà
+    - mutilaram
+    - mutilaratz
+    - mutilaràn
+    futur anterior:
+    - aurè mutilat
+    - auràs mutilat
+    - aurà mutilat
+    - aurem mutilat
+    - auretz mutilat
+    - auràn mutilat
+  subjunctiu:
+    present:
+    - mutilaria
+    - mutilaries
+    - mutilarie
+    - mutilaríem
+    - mutilaríetz
+    - mutilarien
+    passat compausat:
+    - auria mutilat
+    - auries mutilat
+    - aurie mutilat
+    - auríem mutilat
+    - auríetz mutilat
+    - aurien mutilat
+  imperatiu:
+    present:
+    - mutila
+    - mutiles
+    - mutile
+    - mutilem
+    - mutiletz
+    - mutilen
+    passat compausat:
+    - aja mutilat
+    - ages mutilat
+    - age mutilat
+    - ajam mutilat
+    - ajatz mutilat
+    - agen mutilat
+    imperfècte:
+    - mutilèssa
+    - mutilèsses
+    - mutilèsse
+    - mutilèssem
+    - mutilèssetz
+    - mutilèssen
+    plus-que-perfècte:
+    - auessa mutilat
+    - auesses mutilat
+    - auesse mutilat
+    - auéssem mutilat
+    - auéssetz mutilat
+    - auessen mutilat
+notes: ''

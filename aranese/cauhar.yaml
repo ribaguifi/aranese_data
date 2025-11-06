@@ -1,0 +1,105 @@
+verb: cauhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - cauhi
+    - cauhes
+    - cauhe
+    - cauham
+    - cauhatz
+    - cauhen
+    passat compausat:
+    - è cauhat
+    - as cauhat
+    - a cauhat
+    - auem cauhat
+    - auetz cauhat
+    - an cauhat
+    imperfècte:
+    - cauhaua o cauhava
+    - cauhaues o cauhaves
+    - cauhaue o cauhave
+    - cauhàuem o cauhàvem
+    - cauhàuetz o cauhàvetz
+    - cauhauen o cauhaven
+    plus-que-perfècte:
+    - auia cauhat
+    - auies cauhat
+    - auie cauhat
+    - auíem cauhat
+    - auíetz cauhat
+    - auien cauhat
+    preterit:
+    - cauhè
+    - cauhès o cauhères
+    - cauhèc
+    - cauhèrem
+    - cauhèretz
+    - cauhèren
+    preterit anterior:
+    - auí cauhat
+    - auís cauhat
+    - auec cauhat
+    - auérem cauhat
+    - auéretz cauhat
+    - auren cauhat
+    futur:
+    - cauharè
+    - cauharàs
+    - cauharà
+    - cauharam
+    - cauharatz
+    - cauharàn
+    futur anterior:
+    - aurè cauhat
+    - auràs cauhat
+    - aurà cauhat
+    - aurem cauhat
+    - auretz cauhat
+    - auràn cauhat
+  subjunctiu:
+    present:
+    - cauharia
+    - cauharies
+    - cauharie
+    - cauharíem
+    - cauharíetz
+    - cauharien
+    passat compausat:
+    - auria cauhat
+    - auries cauhat
+    - aurie cauhat
+    - auríem cauhat
+    - auríetz cauhat
+    - aurien cauhat
+  imperatiu:
+    present:
+    - cauha
+    - cauhes
+    - cauhe
+    - cauhem
+    - cauhetz
+    - cauhen
+    passat compausat:
+    - aja cauhat
+    - ages cauhat
+    - age cauhat
+    - ajam cauhat
+    - ajatz cauhat
+    - agen cauhat
+    imperfècte:
+    - cauhèssa
+    - cauhèsses
+    - cauhèsse
+    - cauhèssem
+    - cauhèssetz
+    - cauhèssen
+    plus-que-perfècte:
+    - auessa cauhat
+    - auesses cauhat
+    - auesse cauhat
+    - auéssem cauhat
+    - auéssetz cauhat
+    - auessen cauhat
+notes: ''

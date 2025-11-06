@@ -1,0 +1,105 @@
+verb: indispausar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - indispausi
+    - indispauses
+    - indispause
+    - indispausam
+    - indispausatz
+    - indispausen
+    passat compausat:
+    - è indispausat
+    - as indispausat
+    - a indispausat
+    - auem indispausat
+    - auetz indispausat
+    - an indispausat
+    imperfècte:
+    - indispausaua o indispausava
+    - indispausaues o indispausaves
+    - indispausaue o indispausave
+    - indispausàuem o indispausàvem
+    - indispausàuetz o indispausàvetz
+    - indispausauen o indispausaven
+    plus-que-perfècte:
+    - auia indispausat
+    - auies indispausat
+    - auie indispausat
+    - auíem indispausat
+    - auíetz indispausat
+    - auien indispausat
+    preterit:
+    - indispausè
+    - indispausès o indispausères
+    - indispausèc
+    - indispausèrem
+    - indispausèretz
+    - indispausèren
+    preterit anterior:
+    - auí indispausat
+    - auís indispausat
+    - auec indispausat
+    - auérem indispausat
+    - auéretz indispausat
+    - auren indispausat
+    futur:
+    - indispausarè
+    - indispausaràs
+    - indispausarà
+    - indispausaram
+    - indispausaratz
+    - indispausaràn
+    futur anterior:
+    - aurè indispausat
+    - auràs indispausat
+    - aurà indispausat
+    - aurem indispausat
+    - auretz indispausat
+    - auràn indispausat
+  subjunctiu:
+    present:
+    - indispausaria
+    - indispausaries
+    - indispausarie
+    - indispausaríem
+    - indispausaríetz
+    - indispausarien
+    passat compausat:
+    - auria indispausat
+    - auries indispausat
+    - aurie indispausat
+    - auríem indispausat
+    - auríetz indispausat
+    - aurien indispausat
+  imperatiu:
+    present:
+    - indispausa
+    - indispauses
+    - indispause
+    - indispausem
+    - indispausetz
+    - indispausen
+    passat compausat:
+    - aja indispausat
+    - ages indispausat
+    - age indispausat
+    - ajam indispausat
+    - ajatz indispausat
+    - agen indispausat
+    imperfècte:
+    - indispausèssa
+    - indispausèsses
+    - indispausèsse
+    - indispausèssem
+    - indispausèssetz
+    - indispausèssen
+    plus-que-perfècte:
+    - auessa indispausat
+    - auesses indispausat
+    - auesse indispausat
+    - auéssem indispausat
+    - auéssetz indispausat
+    - auessen indispausat
+notes: ''

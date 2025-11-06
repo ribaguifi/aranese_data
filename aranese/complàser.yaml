@@ -1,0 +1,105 @@
+verb: complàser
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - complasi
+    - complases
+    - complatz
+    - complasem
+    - complasetz
+    - complasen
+    passat compausat:
+    - è complasut o complascut
+    - as complasut o complascut
+    - a complasut o complascut
+    - auem complasut o complascut
+    - auetz complasut o complascut
+    - an complasut o complascut
+    imperfècte:
+    - complasia o complaseva
+    - complasies o complaseves
+    - complasie o complaseve
+    - complasíem o complasévem
+    - complasíetz o complasévetz
+    - complasien o complaseven
+    plus-que-perfècte:
+    - auia complasut o complascut
+    - auies complasut o complascut
+    - auie complasut o complascut
+    - auíem complasut o complascut
+    - auíetz complasut o complascut
+    - auien complasut o complascut
+    preterit:
+    - complasí
+    - complasís o complaseres
+    - complasec
+    - complasérem
+    - complaséretz
+    - complaséren
+    preterit anterior:
+    - auí complasut o complascut
+    - auís complasut o complascut
+    - auec complasut o complascut
+    - auérem complasut o complascut
+    - auéretz complasut o complascut
+    - auren complasut o complascut
+    futur:
+    - complaserè
+    - complaseràs
+    - complaserà
+    - complaseram
+    - complaseratz
+    - complaseràn
+    futur anterior:
+    - aurè complasut o complascut
+    - auràs complasut o complascut
+    - aurà complasut o complascut
+    - aurem complasut o complascut
+    - auretz complasut o complascut
+    - auràn complasut o complascut
+  subjunctiu:
+    present:
+    - complaseria
+    - complaseries
+    - complaserie
+    - complaseríem
+    - complaseríetz
+    - complaserien
+    passat compausat:
+    - auria complasut o complascut
+    - auries complasut o complascut
+    - aurie complasut o complascut
+    - auríem complasut o complascut
+    - auríetz complasut o complascut
+    - aurien complasut o complascut
+  imperatiu:
+    present:
+    - complasa
+    - complases
+    - complase
+    - complasam
+    - complasatz
+    - complasen
+    passat compausat:
+    - aja complasut o complascut
+    - ages complasut o complascut
+    - age complasut o complascut
+    - ajam complasut o complascut
+    - ajatz complasut o complascut
+    - agen complasut o complascut
+    imperfècte:
+    - complasessa
+    - complasesses
+    - complasesse
+    - complaséssem
+    - complaséssetz
+    - complasessen
+    plus-que-perfècte:
+    - auessa complasut o complascut
+    - auesses complasut o complascut
+    - auesse complasut o complascut
+    - auéssem complasut o complascut
+    - auéssetz complasut o complascut
+    - auessen complasut o complascut
+notes: ''

@@ -1,0 +1,105 @@
+verb: abocinar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - abocini
+    - abocines
+    - abocine
+    - abocinam
+    - abocinatz
+    - abocinen
+    passat compausat:
+    - è abocinat
+    - as abocinat
+    - a abocinat
+    - auem abocinat
+    - auetz abocinat
+    - an abocinat
+    imperfècte:
+    - abocinaua o abocinava
+    - abocinaues o abocinaves
+    - abocinaue o abocinave
+    - abocinàuem o abocinàvem
+    - abocinàuetz o abocinàvetz
+    - abocinauen o abocinaven
+    plus-que-perfècte:
+    - auia abocinat
+    - auies abocinat
+    - auie abocinat
+    - auíem abocinat
+    - auíetz abocinat
+    - auien abocinat
+    preterit:
+    - abocinè
+    - abocinès o abocinères
+    - abocinèc
+    - abocinèrem
+    - abocinèretz
+    - abocinèren
+    preterit anterior:
+    - auí abocinat
+    - auís abocinat
+    - auec abocinat
+    - auérem abocinat
+    - auéretz abocinat
+    - auren abocinat
+    futur:
+    - abocinarè
+    - abocinaràs
+    - abocinarà
+    - abocinaram
+    - abocinaratz
+    - abocinaràn
+    futur anterior:
+    - aurè abocinat
+    - auràs abocinat
+    - aurà abocinat
+    - aurem abocinat
+    - auretz abocinat
+    - auràn abocinat
+  subjunctiu:
+    present:
+    - abocinaria
+    - abocinaries
+    - abocinarie
+    - abocinaríem
+    - abocinaríetz
+    - abocinarien
+    passat compausat:
+    - auria abocinat
+    - auries abocinat
+    - aurie abocinat
+    - auríem abocinat
+    - auríetz abocinat
+    - aurien abocinat
+  imperatiu:
+    present:
+    - abocina
+    - abocines
+    - abocine
+    - abocinem
+    - abocinetz
+    - abocinen
+    passat compausat:
+    - aja abocinat
+    - ages abocinat
+    - age abocinat
+    - ajam abocinat
+    - ajatz abocinat
+    - agen abocinat
+    imperfècte:
+    - abocinèssa
+    - abocinèsses
+    - abocinèsse
+    - abocinèssem
+    - abocinèssetz
+    - abocinèssen
+    plus-que-perfècte:
+    - auessa abocinat
+    - auesses abocinat
+    - auesse abocinat
+    - auéssem abocinat
+    - auéssetz abocinat
+    - auessen abocinat
+notes: ''

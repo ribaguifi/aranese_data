@@ -1,0 +1,105 @@
+verb: afortir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - afortisqui
+    - afortisses
+    - afortís
+    - afortim
+    - afortitz
+    - afortissen
+    passat compausat:
+    - è afortit
+    - as afortit
+    - a afortit
+    - auem afortit
+    - auetz afortit
+    - an afortit
+    imperfècte:
+    - afortia o afortiva
+    - aforties o afortives
+    - afortie o afortive
+    - afortíem o afortívem
+    - afortíetz o afortívetz
+    - afortien o afortiven
+    plus-que-perfècte:
+    - auia afortit
+    - auies afortit
+    - auie afortit
+    - auíem afortit
+    - auíetz afortit
+    - auien afortit
+    preterit:
+    - afortí
+    - afortís o afortires
+    - afortic
+    - afortírem
+    - afortíretz
+    - afortiren
+    preterit anterior:
+    - auí afortit
+    - auís afortit
+    - auec afortit
+    - auérem afortit
+    - auéretz afortit
+    - auren afortit
+    futur:
+    - afortirè
+    - afortiràs
+    - afortirà
+    - afortiram
+    - afortiratz
+    - afortiràn
+    futur anterior:
+    - aurè afortit
+    - auràs afortit
+    - aurà afortit
+    - aurem afortit
+    - auretz afortit
+    - auràn afortit
+  subjunctiu:
+    present:
+    - afortiria
+    - afortiries
+    - afortirie
+    - afortiríem
+    - afortiríetz
+    - afortirien
+    passat compausat:
+    - auria afortit
+    - auries afortit
+    - aurie afortit
+    - auríem afortit
+    - auríetz afortit
+    - aurien afortit
+  imperatiu:
+    present:
+    - afortisca
+    - afortisques
+    - afortisque
+    - afortigam
+    - afortigatz
+    - afortisquen
+    passat compausat:
+    - aja afortit
+    - ages afortit
+    - age afortit
+    - ajam afortit
+    - ajatz afortit
+    - agen afortit
+    imperfècte:
+    - afortissa
+    - afortisses
+    - afortisse
+    - afortíssem
+    - afortíssetz
+    - afortissen
+    plus-que-perfècte:
+    - auessa afortit
+    - auesses afortit
+    - auesse afortit
+    - auéssem afortit
+    - auéssetz afortit
+    - auessen afortit
+notes: ''

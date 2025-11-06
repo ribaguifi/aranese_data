@@ -1,0 +1,105 @@
+verb: grossir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - grossisqui
+    - grossisses
+    - grossís
+    - grossim
+    - grossitz
+    - grossissen
+    passat compausat:
+    - è grossit
+    - as grossit
+    - a grossit
+    - auem grossit
+    - auetz grossit
+    - an grossit
+    imperfècte:
+    - grossia o grossiva
+    - grossies o grossives
+    - grossie o grossive
+    - grossíem o grossívem
+    - grossíetz o grossívetz
+    - grossien o grossiven
+    plus-que-perfècte:
+    - auia grossit
+    - auies grossit
+    - auie grossit
+    - auíem grossit
+    - auíetz grossit
+    - auien grossit
+    preterit:
+    - grossí
+    - grossís o grossires
+    - grossic
+    - grossírem
+    - grossíretz
+    - grossiren
+    preterit anterior:
+    - auí grossit
+    - auís grossit
+    - auec grossit
+    - auérem grossit
+    - auéretz grossit
+    - auren grossit
+    futur:
+    - grossirè
+    - grossiràs
+    - grossirà
+    - grossiram
+    - grossiratz
+    - grossiràn
+    futur anterior:
+    - aurè grossit
+    - auràs grossit
+    - aurà grossit
+    - aurem grossit
+    - auretz grossit
+    - auràn grossit
+  subjunctiu:
+    present:
+    - grossiria
+    - grossiries
+    - grossirie
+    - grossiríem
+    - grossiríetz
+    - grossirien
+    passat compausat:
+    - auria grossit
+    - auries grossit
+    - aurie grossit
+    - auríem grossit
+    - auríetz grossit
+    - aurien grossit
+  imperatiu:
+    present:
+    - grossisca
+    - grossisques
+    - grossisque
+    - grossigam
+    - grossigatz
+    - grossisquen
+    passat compausat:
+    - aja grossit
+    - ages grossit
+    - age grossit
+    - ajam grossit
+    - ajatz grossit
+    - agen grossit
+    imperfècte:
+    - grossissa
+    - grossisses
+    - grossisse
+    - grossíssem
+    - grossíssetz
+    - grossissen
+    plus-que-perfècte:
+    - auessa grossit
+    - auesses grossit
+    - auesse grossit
+    - auéssem grossit
+    - auéssetz grossit
+    - auessen grossit
+notes: ''

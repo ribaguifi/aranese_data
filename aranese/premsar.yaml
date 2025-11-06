@@ -1,0 +1,105 @@
+verb: premsar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - premsi
+    - premses
+    - premse
+    - premsam
+    - premsatz
+    - premsen
+    passat compausat:
+    - è premsat
+    - as premsat
+    - a premsat
+    - auem premsat
+    - auetz premsat
+    - an premsat
+    imperfècte:
+    - premsaua o premsava
+    - premsaues o premsaves
+    - premsaue o premsave
+    - premsàuem o premsàvem
+    - premsàuetz o premsàvetz
+    - premsauen o premsaven
+    plus-que-perfècte:
+    - auia premsat
+    - auies premsat
+    - auie premsat
+    - auíem premsat
+    - auíetz premsat
+    - auien premsat
+    preterit:
+    - premsè
+    - premsès o premsères
+    - premsèc
+    - premsèrem
+    - premsèretz
+    - premsèren
+    preterit anterior:
+    - auí premsat
+    - auís premsat
+    - auec premsat
+    - auérem premsat
+    - auéretz premsat
+    - auren premsat
+    futur:
+    - premsarè
+    - premsaràs
+    - premsarà
+    - premsaram
+    - premsaratz
+    - premsaràn
+    futur anterior:
+    - aurè premsat
+    - auràs premsat
+    - aurà premsat
+    - aurem premsat
+    - auretz premsat
+    - auràn premsat
+  subjunctiu:
+    present:
+    - premsaria
+    - premsaries
+    - premsarie
+    - premsaríem
+    - premsaríetz
+    - premsarien
+    passat compausat:
+    - auria premsat
+    - auries premsat
+    - aurie premsat
+    - auríem premsat
+    - auríetz premsat
+    - aurien premsat
+  imperatiu:
+    present:
+    - premsa
+    - premses
+    - premse
+    - premsem
+    - premsetz
+    - premsen
+    passat compausat:
+    - aja premsat
+    - ages premsat
+    - age premsat
+    - ajam premsat
+    - ajatz premsat
+    - agen premsat
+    imperfècte:
+    - premsèssa
+    - premsèsses
+    - premsèsse
+    - premsèssem
+    - premsèssetz
+    - premsèssen
+    plus-que-perfècte:
+    - auessa premsat
+    - auesses premsat
+    - auesse premsat
+    - auéssem premsat
+    - auéssetz premsat
+    - auessen premsat
+notes: ''

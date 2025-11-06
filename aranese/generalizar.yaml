@@ -1,0 +1,105 @@
+verb: generalizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - generalizi
+    - generalizes
+    - generalize
+    - generalizam
+    - generalizatz
+    - generalizen
+    passat compausat:
+    - è generalizat
+    - as generalizat
+    - a generalizat
+    - auem generalizat
+    - auetz generalizat
+    - an generalizat
+    imperfècte:
+    - generalizaua o generalizava
+    - generalizaues o generalizaves
+    - generalizaue o generalizave
+    - generalizàuem o generalizàvem
+    - generalizàuetz o generalizàvetz
+    - generalizauen o generalizaven
+    plus-que-perfècte:
+    - auia generalizat
+    - auies generalizat
+    - auie generalizat
+    - auíem generalizat
+    - auíetz generalizat
+    - auien generalizat
+    preterit:
+    - generalizè
+    - generalizès o generalizères
+    - generalizèc
+    - generalizèrem
+    - generalizèretz
+    - generalizèren
+    preterit anterior:
+    - auí generalizat
+    - auís generalizat
+    - auec generalizat
+    - auérem generalizat
+    - auéretz generalizat
+    - auren generalizat
+    futur:
+    - generalizarè
+    - generalizaràs
+    - generalizarà
+    - generalizaram
+    - generalizaratz
+    - generalizaràn
+    futur anterior:
+    - aurè generalizat
+    - auràs generalizat
+    - aurà generalizat
+    - aurem generalizat
+    - auretz generalizat
+    - auràn generalizat
+  subjunctiu:
+    present:
+    - generalizaria
+    - generalizaries
+    - generalizarie
+    - generalizaríem
+    - generalizaríetz
+    - generalizarien
+    passat compausat:
+    - auria generalizat
+    - auries generalizat
+    - aurie generalizat
+    - auríem generalizat
+    - auríetz generalizat
+    - aurien generalizat
+  imperatiu:
+    present:
+    - generaliza
+    - generalizes
+    - generalize
+    - generalizem
+    - generalizetz
+    - generalizen
+    passat compausat:
+    - aja generalizat
+    - ages generalizat
+    - age generalizat
+    - ajam generalizat
+    - ajatz generalizat
+    - agen generalizat
+    imperfècte:
+    - generalizèssa
+    - generalizèsses
+    - generalizèsse
+    - generalizèssem
+    - generalizèssetz
+    - generalizèssen
+    plus-que-perfècte:
+    - auessa generalizat
+    - auesses generalizat
+    - auesse generalizat
+    - auéssem generalizat
+    - auéssetz generalizat
+    - auessen generalizat
+notes: ''

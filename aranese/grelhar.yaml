@@ -1,0 +1,105 @@
+verb: grelhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - grelhi
+    - grelhes
+    - grelhe
+    - grelham
+    - grelhatz
+    - grelhen
+    passat compausat:
+    - è grelhat
+    - as grelhat
+    - a grelhat
+    - auem grelhat
+    - auetz grelhat
+    - an grelhat
+    imperfècte:
+    - grelhaua o grelhava
+    - grelhaues o grelhaves
+    - grelhaue o grelhave
+    - grelhàuem o grelhàvem
+    - grelhàuetz o grelhàvetz
+    - grelhauen o grelhaven
+    plus-que-perfècte:
+    - auia grelhat
+    - auies grelhat
+    - auie grelhat
+    - auíem grelhat
+    - auíetz grelhat
+    - auien grelhat
+    preterit:
+    - grelhè
+    - grelhès o grelhères
+    - grelhèc
+    - grelhèrem
+    - grelhèretz
+    - grelhèren
+    preterit anterior:
+    - auí grelhat
+    - auís grelhat
+    - auec grelhat
+    - auérem grelhat
+    - auéretz grelhat
+    - auren grelhat
+    futur:
+    - grelharè
+    - grelharàs
+    - grelharà
+    - grelharam
+    - grelharatz
+    - grelharàn
+    futur anterior:
+    - aurè grelhat
+    - auràs grelhat
+    - aurà grelhat
+    - aurem grelhat
+    - auretz grelhat
+    - auràn grelhat
+  subjunctiu:
+    present:
+    - grelharia
+    - grelharies
+    - grelharie
+    - grelharíem
+    - grelharíetz
+    - grelharien
+    passat compausat:
+    - auria grelhat
+    - auries grelhat
+    - aurie grelhat
+    - auríem grelhat
+    - auríetz grelhat
+    - aurien grelhat
+  imperatiu:
+    present:
+    - grelha
+    - grelhes
+    - grelhe
+    - grelhem
+    - grelhetz
+    - grelhen
+    passat compausat:
+    - aja grelhat
+    - ages grelhat
+    - age grelhat
+    - ajam grelhat
+    - ajatz grelhat
+    - agen grelhat
+    imperfècte:
+    - grelhèssa
+    - grelhèsses
+    - grelhèsse
+    - grelhèssem
+    - grelhèssetz
+    - grelhèssen
+    plus-que-perfècte:
+    - auessa grelhat
+    - auesses grelhat
+    - auesse grelhat
+    - auéssem grelhat
+    - auéssetz grelhat
+    - auessen grelhat
+notes: ''

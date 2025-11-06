@@ -1,0 +1,105 @@
+verb: esclatar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - esclati
+    - esclates
+    - esclate
+    - esclatam
+    - esclatatz
+    - esclaten
+    passat compausat:
+    - è esclatat
+    - as esclatat
+    - a esclatat
+    - auem esclatat
+    - auetz esclatat
+    - an esclatat
+    imperfècte:
+    - esclataua o esclatava
+    - esclataues o esclataves
+    - esclataue o esclatave
+    - esclatàuem o esclatàvem
+    - esclatàuetz o esclatàvetz
+    - esclatauen o esclataven
+    plus-que-perfècte:
+    - auia esclatat
+    - auies esclatat
+    - auie esclatat
+    - auíem esclatat
+    - auíetz esclatat
+    - auien esclatat
+    preterit:
+    - esclatè
+    - esclatès o esclatères
+    - esclatèc
+    - esclatèrem
+    - esclatèretz
+    - esclatèren
+    preterit anterior:
+    - auí esclatat
+    - auís esclatat
+    - auec esclatat
+    - auérem esclatat
+    - auéretz esclatat
+    - auren esclatat
+    futur:
+    - esclatarè
+    - esclataràs
+    - esclatarà
+    - esclataram
+    - esclataratz
+    - esclataràn
+    futur anterior:
+    - aurè esclatat
+    - auràs esclatat
+    - aurà esclatat
+    - aurem esclatat
+    - auretz esclatat
+    - auràn esclatat
+  subjunctiu:
+    present:
+    - esclataria
+    - esclataries
+    - esclatarie
+    - esclataríem
+    - esclataríetz
+    - esclatarien
+    passat compausat:
+    - auria esclatat
+    - auries esclatat
+    - aurie esclatat
+    - auríem esclatat
+    - auríetz esclatat
+    - aurien esclatat
+  imperatiu:
+    present:
+    - esclata
+    - esclates
+    - esclate
+    - esclatem
+    - esclatetz
+    - esclaten
+    passat compausat:
+    - aja esclatat
+    - ages esclatat
+    - age esclatat
+    - ajam esclatat
+    - ajatz esclatat
+    - agen esclatat
+    imperfècte:
+    - esclatèssa
+    - esclatèsses
+    - esclatèsse
+    - esclatèssem
+    - esclatèssetz
+    - esclatèssen
+    plus-que-perfècte:
+    - auessa esclatat
+    - auesses esclatat
+    - auesse esclatat
+    - auéssem esclatat
+    - auéssetz esclatat
+    - auessen esclatat
+notes: ''

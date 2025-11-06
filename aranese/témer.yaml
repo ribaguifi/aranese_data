@@ -1,0 +1,105 @@
+verb: témer
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - temi
+    - temes
+    - tem
+    - temem
+    - temetz
+    - temen
+    passat compausat:
+    - è temut
+    - as temut
+    - a temut
+    - auem temut
+    - auetz temut
+    - an temut
+    imperfècte:
+    - temia o temeva
+    - temies o temeves
+    - temie o temeve
+    - temíem o temévem
+    - temíetz o temévetz
+    - temien o temeven
+    plus-que-perfècte:
+    - auia temut
+    - auies temut
+    - auie temut
+    - auíem temut
+    - auíetz temut
+    - auien temut
+    preterit:
+    - temí
+    - temís o temeres
+    - temec
+    - temérem
+    - teméretz
+    - teméren
+    preterit anterior:
+    - auí temut
+    - auís temut
+    - auec temut
+    - auérem temut
+    - auéretz temut
+    - auren temut
+    futur:
+    - temerè
+    - temeràs
+    - temerà
+    - temeram
+    - temeratz
+    - temeràn
+    futur anterior:
+    - aurè temut
+    - auràs temut
+    - aurà temut
+    - aurem temut
+    - auretz temut
+    - auràn temut
+  subjunctiu:
+    present:
+    - temeria
+    - temeries
+    - temerie
+    - temeríem
+    - temeríetz
+    - temerien
+    passat compausat:
+    - auria temut
+    - auries temut
+    - aurie temut
+    - auríem temut
+    - auríetz temut
+    - aurien temut
+  imperatiu:
+    present:
+    - tema
+    - temes
+    - teme
+    - temam
+    - tematz
+    - temen
+    passat compausat:
+    - aja temut
+    - ages temut
+    - age temut
+    - ajam temut
+    - ajatz temut
+    - agen temut
+    imperfècte:
+    - temessa
+    - temesses
+    - temesse
+    - teméssem
+    - teméssetz
+    - temessen
+    plus-que-perfècte:
+    - auessa temut
+    - auesses temut
+    - auesse temut
+    - auéssem temut
+    - auéssetz temut
+    - auessen temut
+notes: ''

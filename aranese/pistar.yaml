@@ -1,0 +1,105 @@
+verb: pistar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pisti
+    - pistes
+    - piste
+    - pistam
+    - pistatz
+    - pisten
+    passat compausat:
+    - è pistat
+    - as pistat
+    - a pistat
+    - auem pistat
+    - auetz pistat
+    - an pistat
+    imperfècte:
+    - pistaua o pistava
+    - pistaues o pistaves
+    - pistaue o pistave
+    - pistàuem o pistàvem
+    - pistàuetz o pistàvetz
+    - pistauen o pistaven
+    plus-que-perfècte:
+    - auia pistat
+    - auies pistat
+    - auie pistat
+    - auíem pistat
+    - auíetz pistat
+    - auien pistat
+    preterit:
+    - pistè
+    - pistès o pistères
+    - pistèc
+    - pistèrem
+    - pistèretz
+    - pistèren
+    preterit anterior:
+    - auí pistat
+    - auís pistat
+    - auec pistat
+    - auérem pistat
+    - auéretz pistat
+    - auren pistat
+    futur:
+    - pistarè
+    - pistaràs
+    - pistarà
+    - pistaram
+    - pistaratz
+    - pistaràn
+    futur anterior:
+    - aurè pistat
+    - auràs pistat
+    - aurà pistat
+    - aurem pistat
+    - auretz pistat
+    - auràn pistat
+  subjunctiu:
+    present:
+    - pistaria
+    - pistaries
+    - pistarie
+    - pistaríem
+    - pistaríetz
+    - pistarien
+    passat compausat:
+    - auria pistat
+    - auries pistat
+    - aurie pistat
+    - auríem pistat
+    - auríetz pistat
+    - aurien pistat
+  imperatiu:
+    present:
+    - pista
+    - pistes
+    - piste
+    - pistem
+    - pistetz
+    - pisten
+    passat compausat:
+    - aja pistat
+    - ages pistat
+    - age pistat
+    - ajam pistat
+    - ajatz pistat
+    - agen pistat
+    imperfècte:
+    - pistèssa
+    - pistèsses
+    - pistèsse
+    - pistèssem
+    - pistèssetz
+    - pistèssen
+    plus-que-perfècte:
+    - auessa pistat
+    - auesses pistat
+    - auesse pistat
+    - auéssem pistat
+    - auéssetz pistat
+    - auessen pistat
+notes: ''

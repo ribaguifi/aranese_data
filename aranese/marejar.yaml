@@ -1,0 +1,105 @@
+verb: marejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - maregi
+    - mareges
+    - marege
+    - marejam
+    - marejatz
+    - maregen
+    passat compausat:
+    - è marejat
+    - as marejat
+    - a marejat
+    - auem marejat
+    - auetz marejat
+    - an marejat
+    imperfècte:
+    - marejaua o marejava
+    - marejaues o marejaves
+    - marejaue o marejave
+    - marejàuem o marejàvem
+    - marejàuetz o marejàvetz
+    - marejauen o marejaven
+    plus-que-perfècte:
+    - auia marejat
+    - auies marejat
+    - auie marejat
+    - auíem marejat
+    - auíetz marejat
+    - auien marejat
+    preterit:
+    - maregè
+    - maregès o maregères
+    - maregèc
+    - maregèrem
+    - maregèretz
+    - maregèren
+    preterit anterior:
+    - auí marejat
+    - auís marejat
+    - auec marejat
+    - auérem marejat
+    - auéretz marejat
+    - auren marejat
+    futur:
+    - marejarè
+    - marejaràs
+    - marejarà
+    - marejaram
+    - marejaratz
+    - marejaràn
+    futur anterior:
+    - aurè marejat
+    - auràs marejat
+    - aurà marejat
+    - aurem marejat
+    - auretz marejat
+    - auràn marejat
+  subjunctiu:
+    present:
+    - marejaria
+    - marejaries
+    - marejarie
+    - marejaríem
+    - marejaríetz
+    - marejarien
+    passat compausat:
+    - auria marejat
+    - auries marejat
+    - aurie marejat
+    - auríem marejat
+    - auríetz marejat
+    - aurien marejat
+  imperatiu:
+    present:
+    - mareja
+    - mareges
+    - marege
+    - maregem
+    - maregetz
+    - maregen
+    passat compausat:
+    - aja marejat
+    - ages marejat
+    - age marejat
+    - ajam marejat
+    - ajatz marejat
+    - agen marejat
+    imperfècte:
+    - maregèssa
+    - maregèsses
+    - maregèsse
+    - maregèssem
+    - maregèssetz
+    - maregèssen
+    plus-que-perfècte:
+    - auessa marejat
+    - auesses marejat
+    - auesse marejat
+    - auéssem marejat
+    - auéssetz marejat
+    - auessen marejat
+notes: ''

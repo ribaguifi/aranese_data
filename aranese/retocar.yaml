@@ -1,0 +1,105 @@
+verb: retocar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - retòqui
+    - retòques
+    - retòque
+    - retocam
+    - retocatz
+    - retòquen
+    passat compausat:
+    - è retocat
+    - as retocat
+    - a retocat
+    - auem retocat
+    - auetz retocat
+    - an retocat
+    imperfècte:
+    - retocaua o retocava
+    - retocaues o retocaves
+    - retocaue o retocave
+    - retocàuem o retocàvem
+    - retocàuetz o retocàvetz
+    - retocauen o retocaven
+    plus-que-perfècte:
+    - auia retocat
+    - auies retocat
+    - auie retocat
+    - auíem retocat
+    - auíetz retocat
+    - auien retocat
+    preterit:
+    - retoquè
+    - retoquès o retoquères
+    - retoquèc
+    - retoquèrem
+    - retoquèretz
+    - retoquèren
+    preterit anterior:
+    - auí retocat
+    - auís retocat
+    - auec retocat
+    - auérem retocat
+    - auéretz retocat
+    - auren retocat
+    futur:
+    - retocarè
+    - retocaràs
+    - retocarà
+    - retocaram
+    - retocaratz
+    - retocaràn
+    futur anterior:
+    - aurè retocat
+    - auràs retocat
+    - aurà retocat
+    - aurem retocat
+    - auretz retocat
+    - auràn retocat
+  subjunctiu:
+    present:
+    - retocaria
+    - retocaries
+    - retocarie
+    - retocaríem
+    - retocaríetz
+    - retocarien
+    passat compausat:
+    - auria retocat
+    - auries retocat
+    - aurie retocat
+    - auríem retocat
+    - auríetz retocat
+    - aurien retocat
+  imperatiu:
+    present:
+    - retòca
+    - retòques
+    - retòque
+    - retoquem
+    - retoquetz
+    - retòquen
+    passat compausat:
+    - aja retocat
+    - ages retocat
+    - age retocat
+    - ajam retocat
+    - ajatz retocat
+    - agen retocat
+    imperfècte:
+    - retoquèssa
+    - retoquèsses
+    - retoquèsse
+    - retoquèssem
+    - retoquèssetz
+    - retoquèssen
+    plus-que-perfècte:
+    - auessa retocat
+    - auesses retocat
+    - auesse retocat
+    - auéssem retocat
+    - auéssetz retocat
+    - auessen retocat
+notes: ''

@@ -1,0 +1,105 @@
+verb: codinar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - codini
+    - codines
+    - codine
+    - codinam
+    - codinatz
+    - codinen
+    passat compausat:
+    - è codinat
+    - as codinat
+    - a codinat
+    - auem codinat
+    - auetz codinat
+    - an codinat
+    imperfècte:
+    - codinaua o codinava
+    - codinaues o codinaves
+    - codinaue o codinave
+    - codinàuem o codinàvem
+    - codinàuetz o codinàvetz
+    - codinauen o codinaven
+    plus-que-perfècte:
+    - auia codinat
+    - auies codinat
+    - auie codinat
+    - auíem codinat
+    - auíetz codinat
+    - auien codinat
+    preterit:
+    - codinè
+    - codinès o codinères
+    - codinèc
+    - codinèrem
+    - codinèretz
+    - codinèren
+    preterit anterior:
+    - auí codinat
+    - auís codinat
+    - auec codinat
+    - auérem codinat
+    - auéretz codinat
+    - auren codinat
+    futur:
+    - codinarè
+    - codinaràs
+    - codinarà
+    - codinaram
+    - codinaratz
+    - codinaràn
+    futur anterior:
+    - aurè codinat
+    - auràs codinat
+    - aurà codinat
+    - aurem codinat
+    - auretz codinat
+    - auràn codinat
+  subjunctiu:
+    present:
+    - codinaria
+    - codinaries
+    - codinarie
+    - codinaríem
+    - codinaríetz
+    - codinarien
+    passat compausat:
+    - auria codinat
+    - auries codinat
+    - aurie codinat
+    - auríem codinat
+    - auríetz codinat
+    - aurien codinat
+  imperatiu:
+    present:
+    - codina
+    - codines
+    - codine
+    - codinem
+    - codinetz
+    - codinen
+    passat compausat:
+    - aja codinat
+    - ages codinat
+    - age codinat
+    - ajam codinat
+    - ajatz codinat
+    - agen codinat
+    imperfècte:
+    - codinèssa
+    - codinèsses
+    - codinèsse
+    - codinèssem
+    - codinèssetz
+    - codinèssen
+    plus-que-perfècte:
+    - auessa codinat
+    - auesses codinat
+    - auesse codinat
+    - auéssem codinat
+    - auéssetz codinat
+    - auessen codinat
+notes: ''

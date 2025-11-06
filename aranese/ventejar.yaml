@@ -1,0 +1,105 @@
+verb: ventejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ventegi
+    - venteges
+    - ventege
+    - ventejam
+    - ventejatz
+    - ventegen
+    passat compausat:
+    - è ventejat
+    - as ventejat
+    - a ventejat
+    - auem ventejat
+    - auetz ventejat
+    - an ventejat
+    imperfècte:
+    - ventejaua o ventejava
+    - ventejaues o ventejaves
+    - ventejaue o ventejave
+    - ventejàuem o ventejàvem
+    - ventejàuetz o ventejàvetz
+    - ventejauen o ventejaven
+    plus-que-perfècte:
+    - auia ventejat
+    - auies ventejat
+    - auie ventejat
+    - auíem ventejat
+    - auíetz ventejat
+    - auien ventejat
+    preterit:
+    - ventegè
+    - ventegès o ventegères
+    - ventegèc
+    - ventegèrem
+    - ventegèretz
+    - ventegèren
+    preterit anterior:
+    - auí ventejat
+    - auís ventejat
+    - auec ventejat
+    - auérem ventejat
+    - auéretz ventejat
+    - auren ventejat
+    futur:
+    - ventejarè
+    - ventejaràs
+    - ventejarà
+    - ventejaram
+    - ventejaratz
+    - ventejaràn
+    futur anterior:
+    - aurè ventejat
+    - auràs ventejat
+    - aurà ventejat
+    - aurem ventejat
+    - auretz ventejat
+    - auràn ventejat
+  subjunctiu:
+    present:
+    - ventejaria
+    - ventejaries
+    - ventejarie
+    - ventejaríem
+    - ventejaríetz
+    - ventejarien
+    passat compausat:
+    - auria ventejat
+    - auries ventejat
+    - aurie ventejat
+    - auríem ventejat
+    - auríetz ventejat
+    - aurien ventejat
+  imperatiu:
+    present:
+    - venteja
+    - venteges
+    - ventege
+    - ventegem
+    - ventegetz
+    - ventegen
+    passat compausat:
+    - aja ventejat
+    - ages ventejat
+    - age ventejat
+    - ajam ventejat
+    - ajatz ventejat
+    - agen ventejat
+    imperfècte:
+    - ventegèssa
+    - ventegèsses
+    - ventegèsse
+    - ventegèssem
+    - ventegèssetz
+    - ventegèssen
+    plus-que-perfècte:
+    - auessa ventejat
+    - auesses ventejat
+    - auesse ventejat
+    - auéssem ventejat
+    - auéssetz ventejat
+    - auessen ventejat
+notes: ''

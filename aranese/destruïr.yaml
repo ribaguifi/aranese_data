@@ -1,0 +1,105 @@
+verb: destruïr
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - destruïsqui
+    - destruïsses
+    - destruís
+    - destruïm
+    - destruïtz
+    - destruïssen
+    passat compausat:
+    - è destruït
+    - as destruït
+    - a destruït
+    - auem destruït
+    - auetz destruït
+    - an destruït
+    imperfècte:
+    - destruïa o destruïva
+    - destruïes o destruïves
+    - destruïe o destruïve
+    - destruíem o destruívem
+    - destruíetz o destruívetz
+    - destruïen o destruïven
+    plus-que-perfècte:
+    - auia destruït
+    - auies destruït
+    - auie destruït
+    - auíem destruït
+    - auíetz destruït
+    - auien destruït
+    preterit:
+    - destruí
+    - destruís o destruïres
+    - destruïc
+    - destruírem
+    - destruíretz
+    - destruïren
+    preterit anterior:
+    - auí destruït
+    - auís destruït
+    - auec destruït
+    - auérem destruït
+    - auéretz destruït
+    - auren destruït
+    futur:
+    - destruïré
+    - destruïràs
+    - destruïrà
+    - destruïram
+    - destruïratz
+    - destruïràn
+    futur anterior:
+    - aurè destruït
+    - auràs destruït
+    - aurà destruït
+    - aurem destruït
+    - auretz destruït
+    - auràn destruït
+  subjunctiu:
+    present:
+    - destruïria
+    - destruïries
+    - destruïrie
+    - destruïríem
+    - destruïríetz
+    - destruïrien
+    passat compausat:
+    - auria destruït
+    - auries destruït
+    - aurie destruït
+    - auríem destruït
+    - auríetz destruït
+    - aurien destruït
+  imperatiu:
+    present:
+    - destruïsca
+    - destruïsques
+    - destruïsque
+    - destruïsgam
+    - destruïsgatz
+    - destruïsquen
+    passat compausat:
+    - aja destruït
+    - ages destruït
+    - age destruït
+    - ajam destruït
+    - ajatz destruït
+    - agen destruït
+    imperfècte:
+    - destruïssa
+    - destruïsses
+    - destruïsse
+    - destruíssem
+    - destruíssetz
+    - destruïssen
+    plus-que-perfècte:
+    - auessa destruït
+    - auesses destruït
+    - auesse destruït
+    - auéssem destruït
+    - auéssetz destruït
+    - auessen destruït
+notes: ''

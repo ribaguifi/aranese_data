@@ -1,0 +1,105 @@
+verb: destrigar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - destrigui
+    - destrigues
+    - destrigue
+    - destrigam
+    - destrigatz
+    - destriguen
+    passat compausat:
+    - è destrigat
+    - as destrigat
+    - a destrigat
+    - auem destrigat
+    - auetz destrigat
+    - an destrigat
+    imperfècte:
+    - destrigaua o destrigava
+    - destrigaues o destrigaves
+    - destrigaue o destrigave
+    - destrigàuem o destrigàvem
+    - destrigàuetz o destrigàvetz
+    - destrigauen o destrigaven
+    plus-que-perfècte:
+    - auia destrigat
+    - auies destrigat
+    - auie destrigat
+    - auíem destrigat
+    - auíetz destrigat
+    - auien destrigat
+    preterit:
+    - destriguè
+    - destriguès o destriguères
+    - destriguèc
+    - destriguèm
+    - destriguètz
+    - destriguèren
+    preterit anterior:
+    - auí destrigat
+    - auís destrigat
+    - auec destrigat
+    - auérem destrigat
+    - auéretz destrigat
+    - auren destrigat
+    futur:
+    - destrigarè
+    - destrigaràs
+    - destrigarà
+    - destrigaram
+    - destrigaratz
+    - destrigaràn
+    futur anterior:
+    - aurè destrigat
+    - auràs destrigat
+    - aurà destrigat
+    - aurem destrigat
+    - auretz destrigat
+    - auràn destrigat
+  subjunctiu:
+    present:
+    - destrigaria
+    - destrigaries
+    - destrigarie
+    - destrigaríem
+    - destrigaríetz
+    - destrigarien
+    passat compausat:
+    - auria destrigat
+    - auries destrigat
+    - aurie destrigat
+    - auríem destrigat
+    - auríetz destrigat
+    - aurien destrigat
+  imperatiu:
+    present:
+    - destriga
+    - destrigues
+    - destrigue
+    - destriguem
+    - destriguetz
+    - destriguen
+    passat compausat:
+    - aja destrigat
+    - ages destrigat
+    - age destrigat
+    - ajam destrigat
+    - ajatz destrigat
+    - agen destrigat
+    imperfècte:
+    - destriguèssa
+    - destriguèsses
+    - destriguèsse
+    - destriguèssem
+    - destriguèssetz
+    - destriguèssen
+    plus-que-perfècte:
+    - auessa destrigat
+    - auesses destrigat
+    - auesse destrigat
+    - auéssem destrigat
+    - auéssetz destrigat
+    - auessen destrigat
+notes: ''

@@ -1,0 +1,105 @@
+verb: bequejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - bequegi
+    - bequeges
+    - bequege
+    - bequejam
+    - bequejatz
+    - bequegen
+    passat compausat:
+    - è bequejat
+    - as bequejat
+    - a bequejat
+    - auem bequejat
+    - auetz bequejat
+    - an bequejat
+    imperfècte:
+    - bequejaua o bequejava
+    - bequejaues o bequejaves
+    - bequejaue o bequejave
+    - bequejàuem o bequejàvem
+    - bequejàuetz o bequejàvetz
+    - bequejauen o bequejaven
+    plus-que-perfècte:
+    - auia bequejat
+    - auies bequejat
+    - auie bequejat
+    - auíem bequejat
+    - auíetz bequejat
+    - auien bequejat
+    preterit:
+    - bequegè
+    - bequegès o bequegères
+    - bequegèc
+    - bequegèrem
+    - bequegèretz
+    - bequegèren
+    preterit anterior:
+    - auí bequejat
+    - auís bequejat
+    - auec bequejat
+    - auérem bequejat
+    - auéretz bequejat
+    - auren bequejat
+    futur:
+    - bequejarè
+    - bequejaràs
+    - bequejarà
+    - bequejaram
+    - bequejaratz
+    - bequejaràn
+    futur anterior:
+    - aurè bequejat
+    - auràs bequejat
+    - aurà bequejat
+    - aurem bequejat
+    - auretz bequejat
+    - auràn bequejat
+  subjunctiu:
+    present:
+    - bequejaria
+    - bequejaries
+    - bequejarie
+    - bequejaríem
+    - bequejaríetz
+    - bequejarien
+    passat compausat:
+    - auria bequejat
+    - auries bequejat
+    - aurie bequejat
+    - auríem bequejat
+    - auríetz bequejat
+    - aurien bequejat
+  imperatiu:
+    present:
+    - bequeja
+    - bequeges
+    - bequege
+    - bequegem
+    - bequegetz
+    - bequegen
+    passat compausat:
+    - aja bequejat
+    - ages bequejat
+    - age bequejat
+    - ajam bequejat
+    - ajatz bequejat
+    - agen bequejat
+    imperfècte:
+    - bequegèssa
+    - bequegèsses
+    - bequegèsse
+    - bequegèssem
+    - bequegèssetz
+    - bequegèssen
+    plus-que-perfècte:
+    - auessa bequejat
+    - auesses bequejat
+    - auesse bequejat
+    - auéssem bequejat
+    - auéssetz bequejat
+    - auessen bequejat
+notes: ''

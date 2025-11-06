@@ -1,0 +1,105 @@
+verb: acolorir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - acolorisqui
+    - acolorisses
+    - acolorís
+    - acolorim
+    - acoloritz
+    - acolorissen
+    passat compausat:
+    - è acolorit
+    - as acolorit
+    - a acolorit
+    - auem acolorit
+    - auetz acolorit
+    - an acolorit
+    imperfècte:
+    - acoloria o acoloriva
+    - acolories o acolorives
+    - acolorie o acolorive
+    - acoloríem o acolorívem
+    - acoloríetz o acolorívetz
+    - acolorien o acoloriven
+    plus-que-perfècte:
+    - auia acolorit
+    - auies acolorit
+    - auie acolorit
+    - auíem acolorit
+    - auíetz acolorit
+    - auien acolorit
+    preterit:
+    - acolorí
+    - acolorís o acolorires
+    - acoloric
+    - acolorírem
+    - acoloríretz
+    - acoloriren
+    preterit anterior:
+    - auí acolorit
+    - auís acolorit
+    - auec acolorit
+    - auérem acolorit
+    - auéretz acolorit
+    - auren acolorit
+    futur:
+    - acolorirè
+    - acoloriràs
+    - acolorirà
+    - acoloriram
+    - acoloriratz
+    - acoloriràn
+    futur anterior:
+    - aurè acolorit
+    - auràs acolorit
+    - aurà acolorit
+    - aurem acolorit
+    - auretz acolorit
+    - auràn acolorit
+  subjunctiu:
+    present:
+    - acoloriria
+    - acoloriries
+    - acoloririe
+    - acoloriríem
+    - acoloriríetz
+    - acoloririen
+    passat compausat:
+    - auria acolorit
+    - auries acolorit
+    - aurie acolorit
+    - auríem acolorit
+    - auríetz acolorit
+    - aurien acolorit
+  imperatiu:
+    present:
+    - acolorisca
+    - acolorisques
+    - acolorisque
+    - acolorigam
+    - acolorigatz
+    - acolorisquen
+    passat compausat:
+    - aja acolorit
+    - ages acolorit
+    - age acolorit
+    - ajam acolorit
+    - ajatz acolorit
+    - agen acolorit
+    imperfècte:
+    - acolorissa
+    - acolorisses
+    - acolorisse
+    - acoloríssem
+    - acoloríssetz
+    - acolorissen
+    plus-que-perfècte:
+    - auessa acolorit
+    - auesses acolorit
+    - auesse acolorit
+    - auéssem acolorit
+    - auéssetz acolorit
+    - auessen acolorit
+notes: ''

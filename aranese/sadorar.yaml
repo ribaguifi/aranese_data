@@ -1,0 +1,105 @@
+verb: sadorar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - sadori
+    - sadores
+    - sadore
+    - sadoram
+    - sadoratz
+    - sadoren
+    passat compausat:
+    - è sadorat
+    - as sadorat
+    - a sadorat
+    - auem sadorat
+    - auetz sadorat
+    - an sadorat
+    imperfècte:
+    - sadoraua o sadorava
+    - sadoraues o sadoraves
+    - sadoraue o sadorave
+    - sadoràuem o sadoràvem
+    - sadoràuetz o sadoràvetz
+    - sadorauen o sadoraven
+    plus-que-perfècte:
+    - auia sadorat
+    - auies sadorat
+    - auie sadorat
+    - auíem sadorat
+    - auíetz sadorat
+    - auien sadorat
+    preterit:
+    - sadorè
+    - sadorès o sadorères
+    - sadorèc
+    - sadorèrem
+    - sadorèretz
+    - sadorèren
+    preterit anterior:
+    - auí sadorat
+    - auís sadorat
+    - auec sadorat
+    - auérem sadorat
+    - auéretz sadorat
+    - auren sadorat
+    futur:
+    - sadorarè
+    - sadoraràs
+    - sadorarà
+    - sadoraram
+    - sadoraratz
+    - sadoraràn
+    futur anterior:
+    - aurè sadorat
+    - auràs sadorat
+    - aurà sadorat
+    - aurem sadorat
+    - auretz sadorat
+    - auràn sadorat
+  subjunctiu:
+    present:
+    - sadoraria
+    - sadoraries
+    - sadorarie
+    - sadoraríem
+    - sadoraríetz
+    - sadorarien
+    passat compausat:
+    - auria sadorat
+    - auries sadorat
+    - aurie sadorat
+    - auríem sadorat
+    - auríetz sadorat
+    - aurien sadorat
+  imperatiu:
+    present:
+    - sadora
+    - sadores
+    - sadore
+    - sadorem
+    - sadoretz
+    - sadoren
+    passat compausat:
+    - aja sadorat
+    - ages sadorat
+    - age sadorat
+    - ajam sadorat
+    - ajatz sadorat
+    - agen sadorat
+    imperfècte:
+    - sadorèssa
+    - sadorèsses
+    - sadorèsse
+    - sadorèssem
+    - sadorèssetz
+    - sadorèssen
+    plus-que-perfècte:
+    - auessa sadorat
+    - auesses sadorat
+    - auesse sadorat
+    - auéssem sadorat
+    - auéssetz sadorat
+    - auessen sadorat
+notes: ''

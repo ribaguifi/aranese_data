@@ -1,0 +1,105 @@
+verb: interposar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - interpòsi
+    - interpòses
+    - interpòse
+    - interposam
+    - interposatz
+    - interpòsen
+    passat compausat:
+    - è interposat
+    - as interposat
+    - a interposat
+    - auem interposat
+    - auetz interposat
+    - an interposat
+    imperfècte:
+    - interposaua o interposava
+    - interposaues o interposaves
+    - interposaue o interposave
+    - interposàuem o interposàvem
+    - interposàuetz o interposàvetz
+    - interposauen o interposaven
+    plus-que-perfècte:
+    - auia interposat
+    - auies interposat
+    - auie interposat
+    - auíem interposat
+    - auíetz interposat
+    - auien interposat
+    preterit:
+    - interposè
+    - interposès o interposères
+    - interposèc
+    - interposèrem
+    - interposèretz
+    - interposèren
+    preterit anterior:
+    - auí interposat
+    - auís interposat
+    - auec interposat
+    - auérem interposat
+    - auéretz interposat
+    - auren interposat
+    futur:
+    - interposarè
+    - interposaràs
+    - interposarà
+    - interposaram
+    - interposaratz
+    - interposaràn
+    futur anterior:
+    - aurè interposat
+    - auràs interposat
+    - aurà interposat
+    - aurem interposat
+    - auretz interposat
+    - auràn interposat
+  subjunctiu:
+    present:
+    - interposaria
+    - interposaries
+    - interposarie
+    - interposaríem
+    - interposaríetz
+    - interposarien
+    passat compausat:
+    - auria interposat
+    - auries interposat
+    - aurie interposat
+    - auríem interposat
+    - auríetz interposat
+    - aurien interposat
+  imperatiu:
+    present:
+    - interpòsa
+    - interpòses
+    - interpòse
+    - interposem
+    - interposetz
+    - interpòsen
+    passat compausat:
+    - aja interposat
+    - ages interposat
+    - age interposat
+    - ajam interposat
+    - ajatz interposat
+    - agen interposat
+    imperfècte:
+    - interposèssa
+    - interposèsses
+    - interposèsse
+    - interposèssem
+    - interposèssetz
+    - interposèssen
+    plus-que-perfècte:
+    - auessa interposat
+    - auesses interposat
+    - auesse interposat
+    - auéssem interposat
+    - auéssetz interposat
+    - auessen interposat
+notes: ''

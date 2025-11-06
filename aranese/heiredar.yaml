@@ -1,0 +1,105 @@
+verb: heiredar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - heiredi
+    - heiredes
+    - heirede
+    - heiredam
+    - heiredatz
+    - heireden
+    passat compausat:
+    - è heiredat
+    - as heiredat
+    - a heiredat
+    - auem heiredat
+    - auetz heiredat
+    - an heiredat
+    imperfècte:
+    - heiredaua o heiredava
+    - heiredaues o heiredaves
+    - heiredaue o heiredave
+    - heiredàuem o heiredàvem
+    - heiredàuetz o heiredàvetz
+    - heiredauen o heiredaven
+    plus-que-perfècte:
+    - auia heiredat
+    - auies heiredat
+    - auie heiredat
+    - auíem heiredat
+    - auíetz heiredat
+    - auien heiredat
+    preterit:
+    - heiredè
+    - heiredès o heiredères
+    - heiredèc
+    - heiredèrem
+    - heiredèretz
+    - heiredèren
+    preterit anterior:
+    - auí heiredat
+    - auís heiredat
+    - auec heiredat
+    - auérem heiredat
+    - auéretz heiredat
+    - auren heiredat
+    futur:
+    - heiredarè
+    - heiredaràs
+    - heiredarà
+    - heiredaram
+    - heiredaratz
+    - heiredaràn
+    futur anterior:
+    - aurè heiredat
+    - auràs heiredat
+    - aurà heiredat
+    - aurem heiredat
+    - auretz heiredat
+    - auràn heiredat
+  subjunctiu:
+    present:
+    - heiredaria
+    - heiredaries
+    - heiredarie
+    - heiredaríem
+    - heiredaríetz
+    - heiredarien
+    passat compausat:
+    - auria heiredat
+    - auries heiredat
+    - aurie heiredat
+    - auríem heiredat
+    - auríetz heiredat
+    - aurien heiredat
+  imperatiu:
+    present:
+    - heireda
+    - heiredes
+    - heirede
+    - heiredem
+    - heiredetz
+    - heireden
+    passat compausat:
+    - aja heiredat
+    - ages heiredat
+    - age heiredat
+    - ajam heiredat
+    - ajatz heiredat
+    - agen heiredat
+    imperfècte:
+    - heiredèssa
+    - heiredèsses
+    - heiredèsse
+    - heiredèssem
+    - heiredèssetz
+    - heiredèssen
+    plus-que-perfècte:
+    - auessa heiredat
+    - auesses heiredat
+    - auesse heiredat
+    - auéssem heiredat
+    - auéssetz heiredat
+    - auessen heiredat
+notes: ''

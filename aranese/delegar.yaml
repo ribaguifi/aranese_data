@@ -1,0 +1,105 @@
+verb: delegar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - delègui
+    - delègues
+    - delègue
+    - delegam
+    - delegatz
+    - delèguen
+    passat compausat:
+    - è delegat
+    - as delegat
+    - a delegat
+    - auem delegat
+    - auetz delegat
+    - an delegat
+    imperfècte:
+    - delegaua o delegava
+    - delegaues o delegaves
+    - delegaue o delegave
+    - delegàuem o delegàvem
+    - delegàuetz o delegàvetz
+    - delegauen o delegaven
+    plus-que-perfècte:
+    - auia delegat
+    - auies delegat
+    - auie delegat
+    - auíem delegat
+    - auíetz delegat
+    - auien delegat
+    preterit:
+    - deleguè
+    - deleguès o deleguères
+    - deleguèc
+    - deleguèm
+    - deleguètz
+    - deleguèren
+    preterit anterior:
+    - auí delegat
+    - auís delegat
+    - auec delegat
+    - auérem delegat
+    - auéretz delegat
+    - auren delegat
+    futur:
+    - delegarè
+    - delegaràs
+    - delegarà
+    - delegaram
+    - delegaratz
+    - delegaràn
+    futur anterior:
+    - aurè delegat
+    - auràs delegat
+    - aurà delegat
+    - aurem delegat
+    - auretz delegat
+    - auràn delegat
+  subjunctiu:
+    present:
+    - delegaria
+    - delegaries
+    - delegarie
+    - delegaríem
+    - delegaríetz
+    - delegarien
+    passat compausat:
+    - auria delegat
+    - auries delegat
+    - aurie delegat
+    - auríem delegat
+    - auríetz delegat
+    - aurien delegat
+  imperatiu:
+    present:
+    - delèga
+    - delègues
+    - delègue
+    - deleguem
+    - deleguetz
+    - delèguen
+    passat compausat:
+    - aja delegat
+    - ages delegat
+    - age delegat
+    - ajam delegat
+    - ajatz delegat
+    - agen delegat
+    imperfècte:
+    - deleguèssa
+    - deleguèsses
+    - deleguèsse
+    - deleguèssem
+    - deleguèssetz
+    - deleguèssen
+    plus-que-perfècte:
+    - auessa delegat
+    - auesses delegat
+    - auesse delegat
+    - auéssem delegat
+    - auéssetz delegat
+    - auessen delegat
+notes: ''

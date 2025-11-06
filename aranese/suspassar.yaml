@@ -1,0 +1,105 @@
+verb: suspassar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - suspassi
+    - suspasses
+    - suspasse
+    - suspassam
+    - suspassatz
+    - suspassen
+    passat compausat:
+    - è suspassat
+    - as suspassat
+    - a suspassat
+    - auem suspassat
+    - auetz suspassat
+    - an suspassat
+    imperfècte:
+    - suspassaua o suspassava
+    - suspassaues o suspassaves
+    - suspassaue o suspassave
+    - suspassàuem o suspassàvem
+    - suspassàuetz o suspassàvetz
+    - suspassauen o suspassaven
+    plus-que-perfècte:
+    - auia suspassat
+    - auies suspassat
+    - auie suspassat
+    - auíem suspassat
+    - auíetz suspassat
+    - auien suspassat
+    preterit:
+    - suspassè
+    - suspassès o suspassères
+    - suspassèc
+    - suspassèrem
+    - suspassèretz
+    - suspassèren
+    preterit anterior:
+    - auí suspassat
+    - auís suspassat
+    - auec suspassat
+    - auérem suspassat
+    - auéretz suspassat
+    - auren suspassat
+    futur:
+    - suspassarè
+    - suspassaràs
+    - suspassarà
+    - suspassaram
+    - suspassaratz
+    - suspassaràn
+    futur anterior:
+    - aurè suspassat
+    - auràs suspassat
+    - aurà suspassat
+    - aurem suspassat
+    - auretz suspassat
+    - auràn suspassat
+  subjunctiu:
+    present:
+    - suspassaria
+    - suspassaries
+    - suspassarie
+    - suspassaríem
+    - suspassaríetz
+    - suspassarien
+    passat compausat:
+    - auria suspassat
+    - auries suspassat
+    - aurie suspassat
+    - auríem suspassat
+    - auríetz suspassat
+    - aurien suspassat
+  imperatiu:
+    present:
+    - suspassa
+    - suspasses
+    - suspasse
+    - suspassem
+    - suspassetz
+    - suspassen
+    passat compausat:
+    - aja suspassat
+    - ages suspassat
+    - age suspassat
+    - ajam suspassat
+    - ajatz suspassat
+    - agen suspassat
+    imperfècte:
+    - suspassèssa
+    - suspassèsses
+    - suspassèsse
+    - suspassèssem
+    - suspassèssetz
+    - suspassèssen
+    plus-que-perfècte:
+    - auessa suspassat
+    - auesses suspassat
+    - auesse suspassat
+    - auéssem suspassat
+    - auéssetz suspassat
+    - auessen suspassat
+notes: ''

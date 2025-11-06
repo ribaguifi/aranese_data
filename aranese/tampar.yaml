@@ -1,0 +1,105 @@
+verb: tampar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - tampi
+    - tampes
+    - tampe
+    - tampam
+    - tampatz
+    - tampen
+    passat compausat:
+    - è tampat
+    - as tampat
+    - a tampat
+    - auem tampat
+    - auetz tampat
+    - an tampat
+    imperfècte:
+    - tampaua o tampava
+    - tampaues o tampaves
+    - tampaue o tampave
+    - tampàuem o tampàvem
+    - tampàuetz o tampàvetz
+    - tampauen o tampaven
+    plus-que-perfècte:
+    - auia tampat
+    - auies tampat
+    - auie tampat
+    - auíem tampat
+    - auíetz tampat
+    - auien tampat
+    preterit:
+    - tampè
+    - tampès o tampères
+    - tampèc
+    - tampèrem
+    - tampèretz
+    - tampèren
+    preterit anterior:
+    - auí tampat
+    - auís tampat
+    - auec tampat
+    - auérem tampat
+    - auéretz tampat
+    - auren tampat
+    futur:
+    - tamparè
+    - tamparàs
+    - tamparà
+    - tamparam
+    - tamparatz
+    - tamparàn
+    futur anterior:
+    - aurè tampat
+    - auràs tampat
+    - aurà tampat
+    - aurem tampat
+    - auretz tampat
+    - auràn tampat
+  subjunctiu:
+    present:
+    - tamparia
+    - tamparies
+    - tamparie
+    - tamparíem
+    - tamparíetz
+    - tamparien
+    passat compausat:
+    - auria tampat
+    - auries tampat
+    - aurie tampat
+    - auríem tampat
+    - auríetz tampat
+    - aurien tampat
+  imperatiu:
+    present:
+    - tampa
+    - tampes
+    - tampe
+    - tampem
+    - tampetz
+    - tampen
+    passat compausat:
+    - aja tampat
+    - ages tampat
+    - age tampat
+    - ajam tampat
+    - ajatz tampat
+    - agen tampat
+    imperfècte:
+    - tampèssa
+    - tampèsses
+    - tampèsse
+    - tampèssem
+    - tampèssetz
+    - tampèssen
+    plus-que-perfècte:
+    - auessa tampat
+    - auesses tampat
+    - auesse tampat
+    - auéssem tampat
+    - auéssetz tampat
+    - auessen tampat
+notes: ''

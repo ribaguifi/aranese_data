@@ -1,0 +1,105 @@
+verb: modificar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - modifiqui
+    - modifiques
+    - modifique
+    - modificam
+    - modificatz
+    - modifiquen
+    passat compausat:
+    - è modificat
+    - as modificat
+    - a modificat
+    - auem modificat
+    - auetz modificat
+    - an modificat
+    imperfècte:
+    - modificaua o modificava
+    - modificaues o modificaves
+    - modificaue o modificave
+    - modificàuem o modificàvem
+    - modificàuetz o modificàvetz
+    - modificauen o modificaven
+    plus-que-perfècte:
+    - auia modificat
+    - auies modificat
+    - auie modificat
+    - auíem modificat
+    - auíetz modificat
+    - auien modificat
+    preterit:
+    - modifiquè
+    - modifiquès o modifiquères
+    - modifiquèc
+    - modifiquèrem
+    - modifiquèretz
+    - modifiquèren
+    preterit anterior:
+    - auí modificat
+    - auís modificat
+    - auec modificat
+    - auérem modificat
+    - auéretz modificat
+    - auren modificat
+    futur:
+    - modificarè
+    - modificaràs
+    - modificarà
+    - modificaram
+    - modificaratz
+    - modificaràn
+    futur anterior:
+    - aurè modificat
+    - auràs modificat
+    - aurà modificat
+    - aurem modificat
+    - auretz modificat
+    - auràn modificat
+  subjunctiu:
+    present:
+    - modificaria
+    - modificaries
+    - modificarie
+    - modificaríem
+    - modificaríetz
+    - modificarien
+    passat compausat:
+    - auria modificat
+    - auries modificat
+    - aurie modificat
+    - auríem modificat
+    - auríetz modificat
+    - aurien modificat
+  imperatiu:
+    present:
+    - modifica
+    - modifiques
+    - modifique
+    - modifiquem
+    - modifiquetz
+    - modifiquen
+    passat compausat:
+    - aja modificat
+    - ages modificat
+    - age modificat
+    - ajam modificat
+    - ajatz modificat
+    - agen modificat
+    imperfècte:
+    - modifiquèssa
+    - modifiquèsses
+    - modifiquèsse
+    - modifiquèssem
+    - modifiquèssetz
+    - modifiquèssen
+    plus-que-perfècte:
+    - auessa modificat
+    - auesses modificat
+    - auesse modificat
+    - auéssem modificat
+    - auéssetz modificat
+    - auessen modificat
+notes: ''

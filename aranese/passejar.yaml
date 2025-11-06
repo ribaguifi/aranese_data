@@ -1,0 +1,105 @@
+verb: passejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - passegi
+    - passeges
+    - passege
+    - passejam
+    - passejatz
+    - passegen
+    passat compausat:
+    - è passejat
+    - as passejat
+    - a passejat
+    - auem passejat
+    - auetz passejat
+    - an passejat
+    imperfècte:
+    - passejaua o passejava
+    - passejaues o passejaves
+    - passejaue o passejave
+    - passejàuem o passejàvem
+    - passejàuetz o passejàvetz
+    - passejauen o passejaven
+    plus-que-perfècte:
+    - auia passejat
+    - auies passejat
+    - auie passejat
+    - auíem passejat
+    - auíetz passejat
+    - auien passejat
+    preterit:
+    - passegè
+    - passegès o passegères
+    - passegèc
+    - passegèrem
+    - passegèretz
+    - passegèren
+    preterit anterior:
+    - auí passejat
+    - auís passejat
+    - auec passejat
+    - auérem passejat
+    - auéretz passejat
+    - auren passejat
+    futur:
+    - passejarè
+    - passejaràs
+    - passejarà
+    - passejaram
+    - passejaratz
+    - passejaràn
+    futur anterior:
+    - aurè passejat
+    - auràs passejat
+    - aurà passejat
+    - aurem passejat
+    - auretz passejat
+    - auràn passejat
+  subjunctiu:
+    present:
+    - passejaria
+    - passejaries
+    - passejarie
+    - passejaríem
+    - passejaríetz
+    - passejarien
+    passat compausat:
+    - auria passejat
+    - auries passejat
+    - aurie passejat
+    - auríem passejat
+    - auríetz passejat
+    - aurien passejat
+  imperatiu:
+    present:
+    - passeja
+    - passeges
+    - passege
+    - passegem
+    - passegetz
+    - passegen
+    passat compausat:
+    - aja passejat
+    - ages passejat
+    - age passejat
+    - ajam passejat
+    - ajatz passejat
+    - agen passejat
+    imperfècte:
+    - passegèssa
+    - passegèsses
+    - passegèsse
+    - passegèssem
+    - passegèssetz
+    - passegèssen
+    plus-que-perfècte:
+    - auessa passejat
+    - auesses passejat
+    - auesse passejat
+    - auéssem passejat
+    - auéssetz passejat
+    - auessen passejat
+notes: ''

@@ -1,0 +1,105 @@
+verb: regir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - regisqui
+    - regisses
+    - regís
+    - regim
+    - regitz
+    - regissen
+    passat compausat:
+    - è regit
+    - as regit
+    - a regit
+    - auem regit
+    - auetz regit
+    - an regit
+    imperfècte:
+    - regia o regiva
+    - regies o regives
+    - regie o regive
+    - regíem o regívem
+    - regíetz o regívetz
+    - regien o regiven
+    plus-que-perfècte:
+    - auia regit
+    - auies regit
+    - auie regit
+    - auíem regit
+    - auíetz regit
+    - auien regit
+    preterit:
+    - regí
+    - regís o regires
+    - regic
+    - regírem
+    - regíretz
+    - regiren
+    preterit anterior:
+    - auí regit
+    - auís regit
+    - auec regit
+    - auérem regit
+    - auéretz regit
+    - auren regit
+    futur:
+    - regirè
+    - regiràs
+    - regirà
+    - regiram
+    - regiratz
+    - regiràn
+    futur anterior:
+    - aurè regit
+    - auràs regit
+    - aurà regit
+    - aurem regit
+    - auretz regit
+    - auràn regit
+  subjunctiu:
+    present:
+    - regiria
+    - regiries
+    - regirie
+    - regiríem
+    - regiríetz
+    - regirien
+    passat compausat:
+    - auria regit
+    - auries regit
+    - aurie regit
+    - auríem regit
+    - auríetz regit
+    - aurien regit
+  imperatiu:
+    present:
+    - regisca
+    - regisques
+    - regisque
+    - regigam
+    - regigatz
+    - regisquen
+    passat compausat:
+    - aja regit
+    - ages regit
+    - age regit
+    - ajam regit
+    - ajatz regit
+    - agen regit
+    imperfècte:
+    - regissa
+    - regisses
+    - regisse
+    - regíssem
+    - regíssetz
+    - regissen
+    plus-que-perfècte:
+    - auessa regit
+    - auesses regit
+    - auesse regit
+    - auéssem regit
+    - auéssetz regit
+    - auessen regit
+notes: ''

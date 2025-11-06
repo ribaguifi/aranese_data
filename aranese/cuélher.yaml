@@ -1,0 +1,105 @@
+verb: cuélher
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - cuelhi
+    - cuelhes
+    - cuelh
+    - cuelhem
+    - cuelhetz
+    - cuelhen
+    passat compausat:
+    - è cuelhut
+    - as cuelhut
+    - a cuelhut
+    - auem cuelhut
+    - auetz cuelhut
+    - an cuelhut
+    imperfècte:
+    - cuelhia o cuelheva
+    - cuelhies o cuelheves
+    - cuelhie o cuelheve
+    - cuelhíem o cuelhévem
+    - cuelhíetz o cuelhévetz
+    - cuelhien o cuelheven
+    plus-que-perfècte:
+    - auia cuelhut
+    - auies cuelhut
+    - auie cuelhut
+    - auíem cuelhut
+    - auíetz cuelhut
+    - auien cuelhut
+    preterit:
+    - cuelhí
+    - cuelhís o cuelheres
+    - cuelhec
+    - cuelhérem
+    - cuelhéretz
+    - cuelhéren
+    preterit anterior:
+    - auí cuelhut
+    - auís cuelhut
+    - auec cuelhut
+    - auérem cuelhut
+    - auéretz cuelhut
+    - auren cuelhut
+    futur:
+    - cuelherè
+    - cuelheràs
+    - cuelherà
+    - cuelheram
+    - cuelheratz
+    - cuelheràn
+    futur anterior:
+    - aurè cuelhut
+    - auràs cuelhut
+    - aurà cuelhut
+    - aurem cuelhut
+    - auretz cuelhut
+    - auràn cuelhut
+  subjunctiu:
+    present:
+    - cuelheria
+    - cuelheries
+    - cuelherie
+    - cuelheríem
+    - cuelheríetz
+    - cuelherien
+    passat compausat:
+    - auria cuelhut
+    - auries cuelhut
+    - aurie cuelhut
+    - auríem cuelhut
+    - auríetz cuelhut
+    - aurien cuelhut
+  imperatiu:
+    present:
+    - cuelha
+    - cuelhes
+    - cuelhe
+    - cuelham
+    - cuelhatz
+    - cuelhen
+    passat compausat:
+    - aja cuelhut
+    - ages cuelhut
+    - age cuelhut
+    - ajam cuelhut
+    - ajatz cuelhut
+    - agen cuelhut
+    imperfècte:
+    - cuelhessa
+    - cuelhesses
+    - cuelhesse
+    - cuelhéssem
+    - cuelhéssetz
+    - cuelhessen
+    plus-que-perfècte:
+    - auessa cuelhut
+    - auesses cuelhut
+    - auesse cuelhut
+    - auéssem cuelhut
+    - auéssetz cuelhut
+    - auessen cuelhut
+notes: ''

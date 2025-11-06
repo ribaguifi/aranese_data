@@ -1,0 +1,105 @@
+verb: encalamiar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - encalàmii
+    - encalàmies
+    - encalàmie
+    - encalamiam
+    - encalamiatz
+    - encalàmien
+    passat compausat:
+    - è encalamiat
+    - as encalamiat
+    - a encalamiat
+    - auem encalamiat
+    - auetz encalamiat
+    - an encalamiat
+    imperfècte:
+    - encalamiaua o encalamiava
+    - encalamiaes o encalamiaves
+    - encalamiae o encalamiave
+    - encalamiàuem o encalamiàvem
+    - encalamiàuetz o encalamiàvetz
+    - encalamiauen o encalamiaven
+    plus-que-perfècte:
+    - auia encalamiat
+    - auies encalamiat
+    - auie encalamiat
+    - auíem encalamiat
+    - auíetz encalamiat
+    - auien encalamiat
+    preterit:
+    - encalamiè
+    - encalamiès o encalamières
+    - encalamièc
+    - encalamièrem
+    - encalamièretz
+    - encalamièren
+    preterit anterior:
+    - auí encalamiat
+    - auís encalamiat
+    - auec encalamiat
+    - auérem encalamiat
+    - auéretz encalamiat
+    - auren encalamiat
+    futur:
+    - encalamiarè
+    - encalamiaràs
+    - encalamiarà
+    - encalamiaram
+    - encalamiaratz
+    - encalamiaràn
+    futur anterior:
+    - aurè encalamiat
+    - auràs encalamiat
+    - aurà encalamiat
+    - aurem encalamiat
+    - auretz encalamiat
+    - auràn encalamiat
+  subjunctiu:
+    present:
+    - encalamiaria
+    - encalamiaries
+    - encalamiarie
+    - encalamiaríem
+    - encalamiaríetz
+    - encalamiarien
+    passat compausat:
+    - auria encalamiat
+    - auries encalamiat
+    - aurie encalamiat
+    - auríem encalamiat
+    - auríetz encalamiat
+    - aurien encalamiat
+  imperatiu:
+    present:
+    - encalàmia
+    - encalàmies
+    - encalàmie
+    - encalamiem
+    - encalamietz
+    - encalàmien
+    passat compausat:
+    - aja encalamiat
+    - ages encalamiat
+    - age encalamiat
+    - ajam encalamiat
+    - ajatz encalamiat
+    - agen encalamiat
+    imperfècte:
+    - encalamièssa
+    - encalamièsses
+    - encalamièsse
+    - encalamièssem
+    - encalamièssetz
+    - encalamièssen
+    plus-que-perfècte:
+    - auessa encalamiat
+    - auesses encalamiat
+    - auesse encalamiat
+    - auéssem encalamiat
+    - auéssetz encalamiat
+    - auessen encalamiat
+notes: ''

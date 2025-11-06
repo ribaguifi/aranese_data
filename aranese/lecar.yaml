@@ -1,0 +1,105 @@
+verb: lecar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - lequi
+    - leques
+    - leque
+    - lecam
+    - lecatz
+    - lequen
+    passat compausat:
+    - è lecat
+    - as lecat
+    - a lecat
+    - auem lecat
+    - auetz lecat
+    - an lecat
+    imperfècte:
+    - lecaua o lecava
+    - lecaues o lecaves
+    - lecaue o lecave
+    - lecàuem o lecàvem
+    - lecàuetz o lecàvetz
+    - lecauen o lecaven
+    plus-que-perfècte:
+    - auia lecat
+    - auies lecat
+    - auie lecat
+    - auíem lecat
+    - auíetz lecat
+    - auien lecat
+    preterit:
+    - lequè
+    - lequès o lequères
+    - lequèc
+    - lequèrem
+    - lequèretz
+    - lequèren
+    preterit anterior:
+    - auí lecat
+    - auís lecat
+    - auec lecat
+    - auérem lecat
+    - auéretz lecat
+    - auren lecat
+    futur:
+    - lecarè
+    - lecaràs
+    - lecarà
+    - lecaram
+    - lecaratz
+    - lecaràn
+    futur anterior:
+    - aurè lecat
+    - auràs lecat
+    - aurà lecat
+    - aurem lecat
+    - auretz lecat
+    - auràn lecat
+  subjunctiu:
+    present:
+    - lecaria
+    - lecaries
+    - lecarie
+    - lecaríem
+    - lecaríetz
+    - lecarien
+    passat compausat:
+    - auria lecat
+    - auries lecat
+    - aurie lecat
+    - auríem lecat
+    - auríetz lecat
+    - aurien lecat
+  imperatiu:
+    present:
+    - leca
+    - leques
+    - leque
+    - lequem
+    - lequetz
+    - lequen
+    passat compausat:
+    - aja lecat
+    - ages lecat
+    - age lecat
+    - ajam lecat
+    - ajatz lecat
+    - agen lecat
+    imperfècte:
+    - lequèssa
+    - lequèsses
+    - lequèsse
+    - lequèssem
+    - lequèssetz
+    - lequèssen
+    plus-que-perfècte:
+    - auessa lecat
+    - auesses lecat
+    - auesse lecat
+    - auéssem lecat
+    - auéssetz lecat
+    - auessen lecat
+notes: ''

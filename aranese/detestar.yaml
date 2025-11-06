@@ -1,0 +1,105 @@
+verb: detestar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - detèsti
+    - detèstes
+    - detèste
+    - detestam
+    - detestatz
+    - detèsten
+    passat compausat:
+    - è detestat
+    - as detestat
+    - a detestat
+    - auem detestat
+    - auetz detestat
+    - an detestat
+    imperfècte:
+    - detestaua o detestava
+    - detestaues o detestaves
+    - detestaue o detestave
+    - detestàuem o detestàvem
+    - detestàuetz o detestàvetz
+    - detestauen o detestaven
+    plus-que-perfècte:
+    - auia detestat
+    - auies detestat
+    - auie detestat
+    - auíem detestat
+    - auíetz detestat
+    - auien detestat
+    preterit:
+    - detestè
+    - detestès o detestères
+    - detestèc
+    - detestèrem
+    - detestèretz
+    - detestèren
+    preterit anterior:
+    - auí detestat
+    - auís detestat
+    - auec detestat
+    - auérem detestat
+    - auéretz detestat
+    - auren detestat
+    futur:
+    - detestarè
+    - detestaràs
+    - detestarà
+    - detestaram
+    - detestaratz
+    - detestaràn
+    futur anterior:
+    - aurè detestat
+    - auràs detestat
+    - aurà detestat
+    - aurem detestat
+    - auretz detestat
+    - auràn detestat
+  subjunctiu:
+    present:
+    - detestaria
+    - detestaries
+    - detestarie
+    - detestaríem
+    - detestaríetz
+    - detestarien
+    passat compausat:
+    - auria detestat
+    - auries detestat
+    - aurie detestat
+    - auríem detestat
+    - auríetz detestat
+    - aurien detestat
+  imperatiu:
+    present:
+    - detèsta
+    - detèstes
+    - detèste
+    - detestem
+    - detestetz
+    - detèsten
+    passat compausat:
+    - aja detestat
+    - ages detestat
+    - age detestat
+    - ajam detestat
+    - ajatz detestat
+    - agen detestat
+    imperfècte:
+    - detestèssa
+    - detestèsses
+    - detestèsse
+    - detestèssem
+    - detestèssetz
+    - detestèssen
+    plus-que-perfècte:
+    - auessa detestat
+    - auesses detestat
+    - auesse detestat
+    - auéssem detestat
+    - auéssetz detestat
+    - auessen detestat
+notes: ''

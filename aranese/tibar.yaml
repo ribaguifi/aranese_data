@@ -1,0 +1,105 @@
+verb: tibar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - tibi
+    - tibes
+    - tibe
+    - tibam
+    - tibatz
+    - tiben
+    passat compausat:
+    - è tibat
+    - as tibat
+    - a tibat
+    - auem tibat
+    - auetz tibat
+    - an tibat
+    imperfècte:
+    - tibaua o tibava
+    - tibaues o tibaves
+    - tibaue o tibave
+    - tibàuem o tibàvem
+    - tibàuetz o tibàvetz
+    - tibauen o tibaven
+    plus-que-perfècte:
+    - auia tibat
+    - auies tibat
+    - auie tibat
+    - auíem tibat
+    - auíetz tibat
+    - auien tibat
+    preterit:
+    - tibè
+    - tibès o tibères
+    - tibèc
+    - tibèrem
+    - tibèretz
+    - tibèren
+    preterit anterior:
+    - auí tibat
+    - auís tibat
+    - auec tibat
+    - auérem tibat
+    - auéretz tibat
+    - auren tibat
+    futur:
+    - tibarè
+    - tibaràs
+    - tibarà
+    - tibaram
+    - tibaratz
+    - tibaràn
+    futur anterior:
+    - aurè tibat
+    - auràs tibat
+    - aurà tibat
+    - aurem tibat
+    - auretz tibat
+    - auràn tibat
+  subjunctiu:
+    present:
+    - tibaria
+    - tibaries
+    - tibarie
+    - tibaríem
+    - tibaríetz
+    - tibarien
+    passat compausat:
+    - auria tibat
+    - auries tibat
+    - aurie tibat
+    - auríem tibat
+    - auríetz tibat
+    - aurien tibat
+  imperatiu:
+    present:
+    - tiba
+    - tibes
+    - tibe
+    - tibem
+    - tibetz
+    - tiben
+    passat compausat:
+    - aja tibat
+    - ages tibat
+    - age tibat
+    - ajam tibat
+    - ajatz tibat
+    - agen tibat
+    imperfècte:
+    - tibèssa
+    - tibèsses
+    - tibèsse
+    - tibèssem
+    - tibèssetz
+    - tibèssen
+    plus-que-perfècte:
+    - auessa tibat
+    - auesses tibat
+    - auesse tibat
+    - auéssem tibat
+    - auéssetz tibat
+    - auessen tibat
+notes: ''

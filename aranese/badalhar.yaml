@@ -1,0 +1,105 @@
+verb: badalhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - badalhi
+    - badalhes
+    - badalhe
+    - badalham
+    - badalhatz
+    - badalhen
+    passat compausat:
+    - è badalhat
+    - as badalhat
+    - a badalhat
+    - auem badalhat
+    - auetz badalhat
+    - an badalhat
+    imperfècte:
+    - badalhaua o badalhava
+    - badalhaues o badalhaves
+    - badalhaue o badalhave
+    - badalhàuem o badalhàvem
+    - badalhàuetz o badalhàvetz
+    - badalhauen o badalhaven
+    plus-que-perfècte:
+    - auia badalhat
+    - auies badalhat
+    - auie badalhat
+    - auíem badalhat
+    - auíetz badalhat
+    - auien badalhat
+    preterit:
+    - badalhè
+    - badalhès o badalhères
+    - badalhèc
+    - badalhèrem
+    - badalhèretz
+    - badalhèren
+    preterit anterior:
+    - auí badalhat
+    - auís badalhat
+    - auec badalhat
+    - auérem badalhat
+    - auéretz badalhat
+    - auren badalhat
+    futur:
+    - badalharè
+    - badalharàs
+    - badalharà
+    - badalharam
+    - badalharatz
+    - badalharàn
+    futur anterior:
+    - aurè badalhat
+    - auràs badalhat
+    - aurà badalhat
+    - aurem badalhat
+    - auretz badalhat
+    - auràn badalhat
+  subjunctiu:
+    present:
+    - badalharia
+    - badalharies
+    - badalharie
+    - badalharíem
+    - badalharíetz
+    - badalharien
+    passat compausat:
+    - auria badalhat
+    - auries badalhat
+    - aurie badalhat
+    - auríem badalhat
+    - auríetz badalhat
+    - aurien badalhat
+  imperatiu:
+    present:
+    - badalha
+    - badalhes
+    - badalhe
+    - badalhem
+    - badalhetz
+    - badalhen
+    passat compausat:
+    - aja badalhat
+    - ages badalhat
+    - age badalhat
+    - ajam badalhat
+    - ajatz badalhat
+    - agen badalhat
+    imperfècte:
+    - badalhèssa
+    - badalhèsses
+    - badalhèsse
+    - badalhèssem
+    - badalhèssetz
+    - badalhèssen
+    plus-que-perfècte:
+    - auessa badalhat
+    - auesses badalhat
+    - auesse badalhat
+    - auéssem badalhat
+    - auéssetz badalhat
+    - auessen badalhat
+notes: ''

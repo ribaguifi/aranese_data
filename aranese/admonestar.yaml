@@ -1,0 +1,105 @@
+verb: admonestar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - admonèsti
+    - admonèstes
+    - admonèste
+    - admonestam
+    - admonestatz
+    - admonèsten
+    passat compausat:
+    - è admonestat
+    - as admonestat
+    - a admonestat
+    - auem admonestat
+    - auetz admonestat
+    - an admonestat
+    imperfècte:
+    - admonestaua o admonestava
+    - admonestaues o admonestaves
+    - admonestaue o admonestave
+    - admonestàuem o admonestàvem
+    - admonestàuetz o admonestàvetz
+    - admonestauen o admonestaven
+    plus-que-perfècte:
+    - auia admonestat
+    - auies admonestat
+    - auie admonestat
+    - auíem admonestat
+    - auíetz admonestat
+    - auien admonestat
+    preterit:
+    - admonestè
+    - admonestès o admonestères
+    - admonestèc
+    - admonestèrem
+    - admonestèretz
+    - admonestèren
+    preterit anterior:
+    - auí admonestat
+    - auís admonestat
+    - auec admonestat
+    - auérem admonestat
+    - auéretz admonestat
+    - auren admonestat
+    futur:
+    - admonestarè
+    - admonestaràs
+    - admonestarà
+    - admonestaram
+    - admonestaratz
+    - admonestaràn
+    futur anterior:
+    - aurè admonestat
+    - auràs admonestat
+    - aurà admonestat
+    - aurem admonestat
+    - auretz admonestat
+    - auràn admonestat
+  subjunctiu:
+    present:
+    - admonestaria
+    - admonestaries
+    - admonestarie
+    - admonestaríem
+    - admonestaríetz
+    - admonestarien
+    passat compausat:
+    - auria admonestat
+    - auries admonestat
+    - aurie admonestat
+    - auríem admonestat
+    - auríetz admonestat
+    - aurien admonestat
+  imperatiu:
+    present:
+    - admonèsta
+    - admonèstes
+    - admonèste
+    - admonestem
+    - admonestetz
+    - admonèsten
+    passat compausat:
+    - aja admonestat
+    - ages admonestat
+    - age admonestat
+    - ajam admonestat
+    - ajatz admonestat
+    - agen admonestat
+    imperfècte:
+    - admonestèssa
+    - admonestèsses
+    - admonestèsse
+    - admonestèssem
+    - admonestèssetz
+    - admonestèssen
+    plus-que-perfècte:
+    - auessa admonestat
+    - auesses admonestat
+    - auesse admonestat
+    - auéssem admonestat
+    - auéssetz admonestat
+    - auessen admonestat
+notes: ''

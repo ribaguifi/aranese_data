@@ -1,0 +1,105 @@
+verb: empresoar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - empresoï
+    - empresoes
+    - empresoe
+    - empresoam
+    - empresoatz
+    - empresoen
+    passat compausat:
+    - è empresoat
+    - as empresoat
+    - a empresoat
+    - auem empresoat
+    - auetz empresoat
+    - an empresoat
+    imperfècte:
+    - empresoaua o empresoava
+    - empresoaues o empresoaves
+    - empresoaue o empresoave
+    - empresoàuem o empresoàvem
+    - empresoàuetz o empresoàvetz
+    - empresoauen o empresoaven
+    plus-que-perfècte:
+    - auia empresoat
+    - auies empresoat
+    - auie empresoat
+    - auíem empresoat
+    - auíetz empresoat
+    - auien empresoat
+    preterit:
+    - empresoè
+    - empresoès o empresoères
+    - empresoèc
+    - empresoèrem
+    - empresoèretz
+    - empresoèren
+    preterit anterior:
+    - auí empresoat
+    - auís empresoat
+    - auec empresoat
+    - auérem empresoat
+    - auéretz empresoat
+    - auren empresoat
+    futur:
+    - empresoarè
+    - empresoaràs
+    - empresoarà
+    - empresoaram
+    - empresoaratz
+    - empresoaràn
+    futur anterior:
+    - aurè empresoat
+    - auràs empresoat
+    - aurà empresoat
+    - aurem empresoat
+    - auretz empresoat
+    - auràn empresoat
+  subjunctiu:
+    present:
+    - empresoaria
+    - empresoaries
+    - empresoarie
+    - empresoaríem
+    - empresoaríetz
+    - empresoarien
+    passat compausat:
+    - auria empresoat
+    - auries empresoat
+    - aurie empresoat
+    - auríem empresoat
+    - auríetz empresoat
+    - aurien empresoat
+  imperatiu:
+    present:
+    - empresoa
+    - empresoes
+    - empresoe
+    - empresoem
+    - empresoetz
+    - empresoen
+    passat compausat:
+    - aja empresoat
+    - ages empresoat
+    - age empresoat
+    - ajam empresoat
+    - ajatz empresoat
+    - agen empresoat
+    imperfècte:
+    - empresoèssa
+    - empresoèsses
+    - empresoèsse
+    - empresoèssem
+    - empresoèssetz
+    - empresoèssen
+    plus-que-perfècte:
+    - auessa empresoat
+    - auesses empresoat
+    - auesse empresoat
+    - auéssem empresoat
+    - auéssetz empresoat
+    - auessen empresoat
+notes: ''

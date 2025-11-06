@@ -1,0 +1,105 @@
+verb: badar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - badi
+    - bades
+    - bade
+    - badam
+    - badatz
+    - baden
+    passat compausat:
+    - è badat
+    - as badat
+    - a badat
+    - auem badat
+    - auetz badat
+    - an badat
+    imperfècte:
+    - badaua o badava
+    - badaues o badaves
+    - badaue o badave
+    - badàuem o badàvem
+    - badàuetz o badàvetz
+    - badauen o badaven
+    plus-que-perfècte:
+    - auia badat
+    - auies badat
+    - auie badat
+    - auíem badat
+    - auíetz badat
+    - auien badat
+    preterit:
+    - badè
+    - badès o badères
+    - badèc
+    - badèrem
+    - badèretz
+    - badèren
+    preterit anterior:
+    - auí badat
+    - auís badat
+    - auec badat
+    - auérem badat
+    - auéretz badat
+    - auren badat
+    futur:
+    - badarè
+    - badaràs
+    - badarà
+    - badaram
+    - badaratz
+    - badaràn
+    futur anterior:
+    - aurè badat
+    - auràs badat
+    - aurà badat
+    - aurem badat
+    - auretz badat
+    - auràn badat
+  subjunctiu:
+    present:
+    - badaria
+    - badaries
+    - badarie
+    - badaríem
+    - badaríetz
+    - badarien
+    passat compausat:
+    - auria badat
+    - auries badat
+    - aurie badat
+    - auríem badat
+    - auríetz badat
+    - aurien badat
+  imperatiu:
+    present:
+    - bada
+    - bades
+    - bade
+    - badem
+    - badetz
+    - baden
+    passat compausat:
+    - aja badat
+    - ages badat
+    - age badat
+    - ajam badat
+    - ajatz badat
+    - agen badat
+    imperfècte:
+    - badèssa
+    - badèsses
+    - badèsse
+    - badèssem
+    - badèssetz
+    - badèssen
+    plus-que-perfècte:
+    - auessa badat
+    - auesses badat
+    - auesse badat
+    - auéssem badat
+    - auéssetz badat
+    - auessen badat
+notes: ''

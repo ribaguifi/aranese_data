@@ -1,0 +1,105 @@
+verb: construïr
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - construïsqui
+    - construïsses
+    - construís
+    - construïm
+    - construïtz
+    - construïssen
+    passat compausat:
+    - è construït
+    - as construït
+    - a construït
+    - auem construït
+    - auetz construït
+    - an construït
+    imperfècte:
+    - construïa o construïva
+    - construïes o construïves
+    - construïe o construïve
+    - construíem o construívem
+    - construíetz o construívetz
+    - construïen o construïven
+    plus-que-perfècte:
+    - auia construït
+    - auies construït
+    - auie construït
+    - auíem construït
+    - auíetz construït
+    - auien construït
+    preterit:
+    - construí
+    - construís o construïres
+    - construïc
+    - construírem
+    - construíretz
+    - construïren
+    preterit anterior:
+    - auí construït
+    - auís construït
+    - auec construït
+    - auérem construït
+    - auéretz construït
+    - auren construït
+    futur:
+    - construïré
+    - construïràs
+    - construïrà
+    - construïram
+    - construïratz
+    - construïràn
+    futur anterior:
+    - aurè construït
+    - auràs construït
+    - aurà construït
+    - aurem construït
+    - auretz construït
+    - auràn construït
+  subjunctiu:
+    present:
+    - construïria
+    - construïries
+    - construïrie
+    - construïríem
+    - construïríetz
+    - construïrien
+    passat compausat:
+    - auria construït
+    - auries construït
+    - aurie construït
+    - auríem construït
+    - auríetz construït
+    - aurien construït
+  imperatiu:
+    present:
+    - construïsca
+    - construïsques
+    - construïsque
+    - construïsgam
+    - construïsgatz
+    - construïsquen
+    passat compausat:
+    - aja construït
+    - ages construït
+    - age construït
+    - ajam construït
+    - ajatz construït
+    - agen construït
+    imperfècte:
+    - construïssa
+    - construïsses
+    - construïsse
+    - construíssem
+    - construíssetz
+    - construïssen
+    plus-que-perfècte:
+    - auessa construït
+    - auesses construït
+    - auesse construït
+    - auéssem construït
+    - auéssetz construït
+    - auessen construït
+notes: ''

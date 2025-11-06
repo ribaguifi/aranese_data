@@ -1,0 +1,105 @@
+verb: engrassir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - engrassisqui
+    - engrassisses
+    - engrassís
+    - engrassim
+    - engrassitz
+    - engrassissen
+    passat compausat:
+    - è engrassit
+    - as engrassit
+    - a engrassit
+    - auem engrassit
+    - auetz engrassit
+    - an engrassit
+    imperfècte:
+    - engrassia o engrassiva
+    - engrassies o engrassives
+    - engrassie o engrassive
+    - engrassíem o engrassívem
+    - engrassíetz o engrassívetz
+    - engrassien o engrassiven
+    plus-que-perfècte:
+    - auia engrassit
+    - auies engrassit
+    - auie engrassit
+    - auíem engrassit
+    - auíetz engrassit
+    - auien engrassit
+    preterit:
+    - engrassí
+    - engrassís o engrassires
+    - engrassic
+    - engrassírem
+    - engrassíretz
+    - engrassiren
+    preterit anterior:
+    - auí engrassit
+    - auís engrassit
+    - auec engrassit
+    - auérem engrassit
+    - auéretz engrassit
+    - auren engrassit
+    futur:
+    - engrassirè
+    - engrassiràs
+    - engrassirà
+    - engrassiram
+    - engrassiratz
+    - engrassiràn
+    futur anterior:
+    - aurè engrassit
+    - auràs engrassit
+    - aurà engrassit
+    - aurem engrassit
+    - auretz engrassit
+    - auràn engrassit
+  subjunctiu:
+    present:
+    - engrassiria
+    - engrassiries
+    - engrassirie
+    - engrassiríem
+    - engrassiríetz
+    - engrassirien
+    passat compausat:
+    - auria engrassit
+    - auries engrassit
+    - aurie engrassit
+    - auríem engrassit
+    - auríetz engrassit
+    - aurien engrassit
+  imperatiu:
+    present:
+    - engrassisca
+    - engrassisques
+    - engrassisque
+    - engrassigam
+    - engrassigatz
+    - engrassisquen
+    passat compausat:
+    - aja engrassit
+    - ages engrassit
+    - age engrassit
+    - ajam engrassit
+    - ajatz engrassit
+    - agen engrassit
+    imperfècte:
+    - engrassissa
+    - engrassisses
+    - engrassisse
+    - engrassíssem
+    - engrassíssetz
+    - engrassissen
+    plus-que-perfècte:
+    - auessa engrassit
+    - auesses engrassit
+    - auesse engrassit
+    - auéssem engrassit
+    - auéssetz engrassit
+    - auessen engrassit
+notes: ''

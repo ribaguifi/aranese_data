@@ -1,0 +1,105 @@
+verb: debanar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - debani
+    - debanes
+    - debane
+    - debanam
+    - debanatz
+    - debanen
+    passat compausat:
+    - è debanat
+    - as debanat
+    - a debanat
+    - auem debanat
+    - auetz debanat
+    - an debanat
+    imperfècte:
+    - debanaua o debanava
+    - debanaues o debanaves
+    - debanaue o debanave
+    - debanàuem o debanàvem
+    - debanàuetz o debanàvetz
+    - debanauen o debanaven
+    plus-que-perfècte:
+    - auia debanat
+    - auies debanat
+    - auie debanat
+    - auíem debanat
+    - auíetz debanat
+    - auien debanat
+    preterit:
+    - debanè
+    - debanès o debanères
+    - debanèc
+    - debanèrem
+    - debanèretz
+    - debanèren
+    preterit anterior:
+    - auí debanat
+    - auís debanat
+    - auec debanat
+    - auérem debanat
+    - auéretz debanat
+    - auren debanat
+    futur:
+    - debanarè
+    - debanaràs
+    - debanarà
+    - debanaram
+    - debanaratz
+    - debanaràn
+    futur anterior:
+    - aurè debanat
+    - auràs debanat
+    - aurà debanat
+    - aurem debanat
+    - auretz debanat
+    - auràn debanat
+  subjunctiu:
+    present:
+    - debanaria
+    - debanaries
+    - debanarie
+    - debanaríem
+    - debanaríetz
+    - debanarien
+    passat compausat:
+    - auria debanat
+    - auries debanat
+    - aurie debanat
+    - auríem debanat
+    - auríetz debanat
+    - aurien debanat
+  imperatiu:
+    present:
+    - debana
+    - debanes
+    - debane
+    - debanem
+    - debanetz
+    - debanen
+    passat compausat:
+    - aja debanat
+    - ages debanat
+    - age debanat
+    - ajam debanat
+    - ajatz debanat
+    - agen debanat
+    imperfècte:
+    - debanèssa
+    - debanèsses
+    - debanèsse
+    - debanèssem
+    - debanèssetz
+    - debanèssen
+    plus-que-perfècte:
+    - auessa debanat
+    - auesses debanat
+    - auesse debanat
+    - auéssem debanat
+    - auéssetz debanat
+    - auessen debanat
+notes: ''

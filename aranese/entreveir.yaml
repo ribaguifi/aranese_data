@@ -1,0 +1,105 @@
+verb: entreveir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - entreveigui
+    - entreves
+    - entreve
+    - entrevedem o entreveiguem
+    - entrevedetz o entreveiguetz
+    - entreven
+    passat compausat:
+    - è entrevist
+    - as entrevist
+    - a entrevist
+    - auem entrevist
+    - auetz entrevist
+    - an entrevist
+    imperfècte:
+    - entrevedia o entrevedeva
+    - entrevedies o entrevedeves
+    - entrevedie o entrevedeve
+    - entrevedíem o entrevedévem
+    - entrevedíetz o entrevedévetz
+    - entrevedien o entrevedeven
+    plus-que-perfècte:
+    - auia entrevist
+    - auies entrevist
+    - auie entrevist
+    - auíem entrevist
+    - auíetz entrevist
+    - auien entrevist
+    preterit:
+    - entrevedí
+    - entrevedís o entrevederes
+    - entrevedec
+    - entrevedérem
+    - entrevedéretz
+    - entrevederen
+    preterit anterior:
+    - auí entrevist
+    - auís entrevist
+    - auec entrevist
+    - auérem entrevist
+    - auéretz entrevist
+    - auren entrevist
+    futur:
+    - entreveirè
+    - entreveiràs
+    - entreveirà
+    - entreveiram
+    - entreveiratz
+    - entreveiràn
+    futur anterior:
+    - aurè entrevist
+    - auràs entrevist
+    - aurà entrevist
+    - aurem entrevist
+    - auretz entrevist
+    - auràn entrevist
+  subjunctiu:
+    present:
+    - entreveiria
+    - entreveiries
+    - entreveirie
+    - entreveiríem
+    - entreveiríetz
+    - entreveirien
+    passat compausat:
+    - auria entrevist
+    - auries entrevist
+    - aurie entrevist
+    - auríem entrevist
+    - auríetz entrevist
+    - aurien entrevist
+  imperatiu:
+    present:
+    - entreveiga
+    - entreveigues
+    - entreveigue
+    - entreveigam o entreveiguésquem
+    - entreveigatz o entreveiguésquetz
+    - entreveiguen
+    passat compausat:
+    - aja entrevist
+    - ages entrevist
+    - age entrevist
+    - ajam entrevist
+    - ajatz entrevist
+    - agen entrevist
+    imperfècte:
+    - entrevedessa
+    - entrevedesses
+    - entrevedesse
+    - entrevedéssem
+    - entrevedéssetz
+    - entrevedessen
+    plus-que-perfècte:
+    - auessa entrevist
+    - auesses entrevist
+    - auesse entrevist
+    - auéssem entrevist
+    - auéssetz entrevist
+    - auessen entrevist
+notes: ''

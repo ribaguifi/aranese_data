@@ -1,0 +1,105 @@
+verb: desrocar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desròqui
+    - desròques
+    - desròque
+    - desrocam
+    - desrocatz
+    - desròquen
+    passat compausat:
+    - è desrocat
+    - as desrocat
+    - a desrocat
+    - auem desrocat
+    - auetz desrocat
+    - an desrocat
+    imperfècte:
+    - desrocaua o desrocava
+    - desrocaues o desrocaves
+    - desrocaue o desrocave
+    - desrocàuem o desrocàvem
+    - desrocàuetz o desrocàvetz
+    - desrocauen o desrocaven
+    plus-que-perfècte:
+    - auia desrocat
+    - auies desrocat
+    - auie desrocat
+    - auíem desrocat
+    - auíetz desrocat
+    - auien desrocat
+    preterit:
+    - desroquè
+    - desroquès o desroquères
+    - desroquèc
+    - desroquèrem
+    - desroquèretz
+    - desroquèren
+    preterit anterior:
+    - auí desrocat
+    - auís desrocat
+    - auec desrocat
+    - auérem desrocat
+    - auéretz desrocat
+    - auren desrocat
+    futur:
+    - desrocarè
+    - desrocaràs
+    - desrocarà
+    - desrocaram
+    - desrocaratz
+    - desrocaràn
+    futur anterior:
+    - aurè desrocat
+    - auràs desrocat
+    - aurà desrocat
+    - aurem desrocat
+    - auretz desrocat
+    - auràn desrocat
+  subjunctiu:
+    present:
+    - desrocaria
+    - desrocaries
+    - desrocarie
+    - desrocaríem
+    - desrocaríetz
+    - desrocarien
+    passat compausat:
+    - auria desrocat
+    - auries desrocat
+    - aurie desrocat
+    - auríem desrocat
+    - auríetz desrocat
+    - aurien desrocat
+  imperatiu:
+    present:
+    - desròca
+    - desròques
+    - desròque
+    - desroquem
+    - desroquetz
+    - desròquen
+    passat compausat:
+    - aja desrocat
+    - ages desrocat
+    - age desrocat
+    - ajam desrocat
+    - ajatz desrocat
+    - agen desrocat
+    imperfècte:
+    - desroquèssa
+    - desroquèsses
+    - desroquèsse
+    - desroquèssem
+    - desroquèssetz
+    - desroquèssen
+    plus-que-perfècte:
+    - auessa desrocat
+    - auesses desrocat
+    - auesse desrocat
+    - auéssem desrocat
+    - auéssetz desrocat
+    - auessen desrocat
+notes: ''

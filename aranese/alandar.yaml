@@ -1,0 +1,105 @@
+verb: alandar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - alandi
+    - alandes
+    - alande
+    - alandam
+    - alandatz
+    - alanden
+    passat compausat:
+    - è alandat
+    - as alandat
+    - a alandat
+    - auem alandat
+    - auetz alandat
+    - an alandat
+    imperfècte:
+    - alandaua o alandava
+    - alandaues o alandaves
+    - alandaue o alandave
+    - alandàuem o alandàvem
+    - alandàuetz o alandàvetz
+    - alandauen o alandaven
+    plus-que-perfècte:
+    - auia alandat
+    - auies alandat
+    - auie alandat
+    - auíem alandat
+    - auíetz alandat
+    - auien alandat
+    preterit:
+    - alandè
+    - alandès o alandères
+    - alandèc
+    - alandèrem
+    - alandèretz
+    - alandèren
+    preterit anterior:
+    - auí alandat
+    - auís alandat
+    - auec alandat
+    - auérem alandat
+    - auéretz alandat
+    - auren alandat
+    futur:
+    - alandarè
+    - alandaràs
+    - alandarà
+    - alandaram
+    - alandaratz
+    - alandaràn
+    futur anterior:
+    - aurè alandat
+    - auràs alandat
+    - aurà alandat
+    - aurem alandat
+    - auretz alandat
+    - auràn alandat
+  subjunctiu:
+    present:
+    - alandaria
+    - alandaries
+    - alandarie
+    - alandaríem
+    - alandaríetz
+    - alandarien
+    passat compausat:
+    - auria alandat
+    - auries alandat
+    - aurie alandat
+    - auríem alandat
+    - auríetz alandat
+    - aurien alandat
+  imperatiu:
+    present:
+    - alanda
+    - alandes
+    - alande
+    - alandem
+    - alandetz
+    - alanden
+    passat compausat:
+    - aja alandat
+    - ages alandat
+    - age alandat
+    - ajam alandat
+    - ajatz alandat
+    - agen alandat
+    imperfècte:
+    - alandèssa
+    - alandèsses
+    - alandèsse
+    - alandèssem
+    - alandèssetz
+    - alandèssen
+    plus-que-perfècte:
+    - auessa alandat
+    - auesses alandat
+    - auesse alandat
+    - auéssem alandat
+    - auéssetz alandat
+    - auessen alandat
+notes: ''

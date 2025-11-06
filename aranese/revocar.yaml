@@ -1,0 +1,105 @@
+verb: revocar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - revòqui
+    - revòques
+    - revòque
+    - revocam
+    - revocatz
+    - revòquen
+    passat compausat:
+    - è revocat
+    - as revocat
+    - a revocat
+    - auem revocat
+    - auetz revocat
+    - an revocat
+    imperfècte:
+    - revocaua o revocava
+    - revocaues o revocaves
+    - revocaue o revocave
+    - revocàuem o revocàvem
+    - revocàuetz o revocàvetz
+    - revocauen o revocaven
+    plus-que-perfècte:
+    - auia revocat
+    - auies revocat
+    - auie revocat
+    - auíem revocat
+    - auíetz revocat
+    - auien revocat
+    preterit:
+    - revoquè
+    - revoquès o revoquères
+    - revoquèc
+    - revoquèrem
+    - revoquèretz
+    - revoquèren
+    preterit anterior:
+    - auí revocat
+    - auís revocat
+    - auec revocat
+    - auérem revocat
+    - auéretz revocat
+    - auren revocat
+    futur:
+    - revocarè
+    - revocaràs
+    - revocarà
+    - revocaram
+    - revocaratz
+    - revocaràn
+    futur anterior:
+    - aurè revocat
+    - auràs revocat
+    - aurà revocat
+    - aurem revocat
+    - auretz revocat
+    - auràn revocat
+  subjunctiu:
+    present:
+    - revocaria
+    - revocaries
+    - revocarie
+    - revocaríem
+    - revocaríetz
+    - revocarien
+    passat compausat:
+    - auria revocat
+    - auries revocat
+    - aurie revocat
+    - auríem revocat
+    - auríetz revocat
+    - aurien revocat
+  imperatiu:
+    present:
+    - revòca
+    - revòques
+    - revòque
+    - revoquem
+    - revoquetz
+    - revòquen
+    passat compausat:
+    - aja revocat
+    - ages revocat
+    - age revocat
+    - ajam revocat
+    - ajatz revocat
+    - agen revocat
+    imperfècte:
+    - revoquèssa
+    - revoquèsses
+    - revoquèsse
+    - revoquèssem
+    - revoquèssetz
+    - revoquèssen
+    plus-que-perfècte:
+    - auessa revocat
+    - auesses revocat
+    - auesse revocat
+    - auéssem revocat
+    - auéssetz revocat
+    - auessen revocat
+notes: ''

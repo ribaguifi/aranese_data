@@ -1,0 +1,105 @@
+verb: deteriorar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - deteriori
+    - deteriores
+    - deteriore
+    - deterioram
+    - deterioratz
+    - deterioren
+    passat compausat:
+    - è deteriorat
+    - as deteriorat
+    - a deteriorat
+    - auem deteriorat
+    - auetz deteriorat
+    - an deteriorat
+    imperfècte:
+    - deterioraua o deteriorava
+    - deterioraues o deterioraves
+    - deterioraue o deteriorave
+    - deterioràuem o deterioràvem
+    - deterioràuetz o deterioràvetz
+    - deteriorauen o deterioraven
+    plus-que-perfècte:
+    - auia deteriorat
+    - auies deteriorat
+    - auie deteriorat
+    - auíem deteriorat
+    - auíetz deteriorat
+    - auien deteriorat
+    preterit:
+    - deteriorè
+    - deteriorès o deteriorères
+    - deteriorèc
+    - deteriorèrem
+    - deteriorèretz
+    - deteriorèren
+    preterit anterior:
+    - auí deteriorat
+    - auís deteriorat
+    - auec deteriorat
+    - auérem deteriorat
+    - auéretz deteriorat
+    - auren deteriorat
+    futur:
+    - deteriorarè
+    - deterioraràs
+    - deteriorarà
+    - deterioraram
+    - deterioraratz
+    - deterioraràn
+    futur anterior:
+    - aurè deteriorat
+    - auràs deteriorat
+    - aurà deteriorat
+    - aurem deteriorat
+    - auretz deteriorat
+    - auràn deteriorat
+  subjunctiu:
+    present:
+    - deterioraria
+    - deterioraries
+    - deteriorarie
+    - deterioraríem
+    - deterioraríetz
+    - deteriorarien
+    passat compausat:
+    - auria deteriorat
+    - auries deteriorat
+    - aurie deteriorat
+    - auríem deteriorat
+    - auríetz deteriorat
+    - aurien deteriorat
+  imperatiu:
+    present:
+    - deteriora
+    - deteriores
+    - deteriore
+    - deteriorem
+    - deterioretz
+    - deterioren
+    passat compausat:
+    - aja deteriorat
+    - ages deteriorat
+    - age deteriorat
+    - ajam deteriorat
+    - ajatz deteriorat
+    - agen deteriorat
+    imperfècte:
+    - deteriorèssa
+    - deteriorèsses
+    - deteriorèsse
+    - deteriorèssem
+    - deteriorèssetz
+    - deteriorèssen
+    plus-que-perfècte:
+    - auessa deteriorat
+    - auesses deteriorat
+    - auesse deteriorat
+    - auéssem deteriorat
+    - auéssetz deteriorat
+    - auessen deteriorat
+notes: ''

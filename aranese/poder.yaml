@@ -1,0 +1,105 @@
+verb: poder
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pogui o posqui o pòdi
+    - pòs o pòdes
+    - pòt
+    - podem
+    - podetz
+    - pòden
+    passat compausat:
+    - è pogut o podut
+    - as pogut o podut
+    - a pogut o podut
+    - auem pogut o podut
+    - auetz pogut o podut
+    - an pogut o podut
+    imperfècte:
+    - podia
+    - podies
+    - podie
+    - podíem
+    - podíetz
+    - podien
+    plus-que-perfècte:
+    - auia pogut o podut
+    - auies pogut o podut
+    - auie pogut o podut
+    - auíem pogut o podut
+    - auíetz pogut o podut
+    - auien pogut o podut
+    preterit:
+    - podí
+    - podís o poderes
+    - podec
+    - podérem
+    - podéretz
+    - poderen
+    preterit anterior:
+    - auí pogut o podut
+    - auís pogut o podut
+    - auec pogut o podut
+    - auérem pogut o podut
+    - auéretz pogut o podut
+    - auren pogut o podut
+    futur:
+    - poderè o poirè
+    - poderàs o poiràs
+    - poderà o poirà
+    - poderam o poiram
+    - poderatz o poiratz
+    - poderàn o poiràn
+    futur anterior:
+    - aurè pogut o podut
+    - auràs pogut o podut
+    - aurà pogut o podut
+    - aurem pogut o podut
+    - auretz pogut o podut
+    - auràn pogut o podut
+  imperatiu:
+    present:
+    - poga o posca
+    - pogues o posques
+    - pogue o posque
+    - pogam o poscam
+    - pogatz o poscatz
+    - poguen o posquen
+    passat compausat:
+    - aja pogut o podut
+    - ages pogut o podut
+    - age pogut o podut
+    - ajam pogut o podut
+    - ajatz pogut o podut
+    - agen pogut o podut
+    imperfècte:
+    - podessa
+    - podesses
+    - podesse
+    - podéssem
+    - podéssetz
+    - podessen
+    plus-que-perfècte:
+    - auessa pogut o podut
+    - auesses pogut o podut
+    - auesse pogut o podut
+    - auéssem pogut o podut
+    - auéssetz pogut o podut
+    - auessen pogut o podut
+  subjunctiu:
+    present:
+    - poderia o poiria
+    - poderies o poiries
+    - poderie o poirie
+    - poderíem o poiríem
+    - poderíetz o poiríetz
+    - poderien o poirien
+    passat compausat:
+    - auria pogut o podut
+    - auries pogut o podut
+    - aurie pogut o podut
+    - auríem pogut o podut
+    - auríetz pogut o podut
+    - aurien pogut o podut
+notes: ''

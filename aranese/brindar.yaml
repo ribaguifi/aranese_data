@@ -1,0 +1,105 @@
+verb: brindar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - brindi
+    - brindes
+    - brinde
+    - brindam
+    - brindatz
+    - brinden
+    passat compausat:
+    - è brindat
+    - as brindat
+    - a brindat
+    - auem brindat
+    - auetz brindat
+    - an brindat
+    imperfècte:
+    - brindaua o brindava
+    - brindaues o brindaves
+    - brindaue o brindave
+    - brindàuem o brindàvem
+    - brindàuetz o brindàvetz
+    - brindauen o brindaven
+    plus-que-perfècte:
+    - auia brindat
+    - auies brindat
+    - auie brindat
+    - auíem brindat
+    - auíetz brindat
+    - auien brindat
+    preterit:
+    - brindè
+    - brindès o brindères
+    - brindèc
+    - brindèrem
+    - brindèretz
+    - brindèren
+    preterit anterior:
+    - auí brindat
+    - auís brindat
+    - auec brindat
+    - auérem brindat
+    - auéretz brindat
+    - auren brindat
+    futur:
+    - brindarè
+    - brindaràs
+    - brindarà
+    - brindaram
+    - brindaratz
+    - brindaràn
+    futur anterior:
+    - aurè brindat
+    - auràs brindat
+    - aurà brindat
+    - aurem brindat
+    - auretz brindat
+    - auràn brindat
+  subjunctiu:
+    present:
+    - brindaria
+    - brindaries
+    - brindarie
+    - brindaríem
+    - brindaríetz
+    - brindarien
+    passat compausat:
+    - auria brindat
+    - auries brindat
+    - aurie brindat
+    - auríem brindat
+    - auríetz brindat
+    - aurien brindat
+  imperatiu:
+    present:
+    - brinda
+    - brindes
+    - brinde
+    - brindem
+    - brindetz
+    - brinden
+    passat compausat:
+    - aja brindat
+    - ages brindat
+    - age brindat
+    - ajam brindat
+    - ajatz brindat
+    - agen brindat
+    imperfècte:
+    - brindèssa
+    - brindèsses
+    - brindèsse
+    - brindèssem
+    - brindèssetz
+    - brindèssen
+    plus-que-perfècte:
+    - auessa brindat
+    - auesses brindat
+    - auesse brindat
+    - auéssem brindat
+    - auéssetz brindat
+    - auessen brindat
+notes: ''

@@ -1,0 +1,105 @@
+verb: embarrassar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - embarrassi
+    - embarrasses
+    - embarrasse
+    - embarrassam
+    - embarrassatz
+    - embarrassen
+    passat compausat:
+    - è embarrassat
+    - as embarrassat
+    - a embarrassat
+    - auem embarrassat
+    - auetz embarrassat
+    - an embarrassat
+    imperfècte:
+    - embarrassaua o embarrassava
+    - embarrassaues o embarrassaves
+    - embarrassaue o embarrassave
+    - embarrassàuem o embarrassàvem
+    - embarrassàuetz o embarrassàvetz
+    - embarrassauen o embarrassaven
+    plus-que-perfècte:
+    - auia embarrassat
+    - auies embarrassat
+    - auie embarrassat
+    - auíem embarrassat
+    - auíetz embarrassat
+    - auien embarrassat
+    preterit:
+    - embarrassè
+    - embarrassès o embarrassères
+    - embarrassèc
+    - embarrassèrem
+    - embarrassèretz
+    - embarrassèren
+    preterit anterior:
+    - auí embarrassat
+    - auís embarrassat
+    - auec embarrassat
+    - auérem embarrassat
+    - auéretz embarrassat
+    - auren embarrassat
+    futur:
+    - embarrassarè
+    - embarrassaràs
+    - embarrassarà
+    - embarrassaram
+    - embarrassaratz
+    - embarrassaràn
+    futur anterior:
+    - aurè embarrassat
+    - auràs embarrassat
+    - aurà embarrassat
+    - aurem embarrassat
+    - auretz embarrassat
+    - auràn embarrassat
+  subjunctiu:
+    present:
+    - embarrassaria
+    - embarrassaries
+    - embarrassarie
+    - embarrassaríem
+    - embarrassaríetz
+    - embarrassarien
+    passat compausat:
+    - auria embarrassat
+    - auries embarrassat
+    - aurie embarrassat
+    - auríem embarrassat
+    - auríetz embarrassat
+    - aurien embarrassat
+  imperatiu:
+    present:
+    - embarrassa
+    - embarrasses
+    - embarrasse
+    - embarrassem
+    - embarrassetz
+    - embarrassen
+    passat compausat:
+    - aja embarrassat
+    - ages embarrassat
+    - age embarrassat
+    - ajam embarrassat
+    - ajatz embarrassat
+    - agen embarrassat
+    imperfècte:
+    - embarrassèssa
+    - embarrassèsses
+    - embarrassèsse
+    - embarrassèssem
+    - embarrassèssetz
+    - embarrassèssen
+    plus-que-perfècte:
+    - auessa embarrassat
+    - auesses embarrassat
+    - auesse embarrassat
+    - auéssem embarrassat
+    - auéssetz embarrassat
+    - auessen embarrassat
+notes: ''

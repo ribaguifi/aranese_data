@@ -1,0 +1,105 @@
+verb: purgar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - purgui
+    - purgues
+    - purgue
+    - purgam
+    - purgatz
+    - purguen
+    passat compausat:
+    - è purgat
+    - as purgat
+    - a purgat
+    - auem purgat
+    - auetz purgat
+    - an purgat
+    imperfècte:
+    - purgaua o purgava
+    - purgaues o purgaves
+    - purgaue o purgave
+    - purgàuem o purgàvem
+    - purgàuetz o purgàvetz
+    - purgauen o purgaven
+    plus-que-perfècte:
+    - auia purgat
+    - auies purgat
+    - auie purgat
+    - auíem purgat
+    - auíetz purgat
+    - auien purgat
+    preterit:
+    - purguè
+    - purguès o purguères
+    - purguèc
+    - purguèm
+    - purguètz
+    - purguèren
+    preterit anterior:
+    - auí purgat
+    - auís purgat
+    - auec purgat
+    - auérem purgat
+    - auéretz purgat
+    - auren purgat
+    futur:
+    - purgarè
+    - purgaràs
+    - purgarà
+    - purgaram
+    - purgaratz
+    - purgaràn
+    futur anterior:
+    - aurè purgat
+    - auràs purgat
+    - aurà purgat
+    - aurem purgat
+    - auretz purgat
+    - auràn purgat
+  subjunctiu:
+    present:
+    - purgaria
+    - purgaries
+    - purgarie
+    - purgaríem
+    - purgaríetz
+    - purgarien
+    passat compausat:
+    - auria purgat
+    - auries purgat
+    - aurie purgat
+    - auríem purgat
+    - auríetz purgat
+    - aurien purgat
+  imperatiu:
+    present:
+    - purga
+    - purgues
+    - purgue
+    - purguem
+    - purguetz
+    - purguen
+    passat compausat:
+    - aja purgat
+    - ages purgat
+    - age purgat
+    - ajam purgat
+    - ajatz purgat
+    - agen purgat
+    imperfècte:
+    - purguèssa
+    - purguèsses
+    - purguèsse
+    - purguèssem
+    - purguèssetz
+    - purguèssen
+    plus-que-perfècte:
+    - auessa purgat
+    - auesses purgat
+    - auesse purgat
+    - auéssem purgat
+    - auéssetz purgat
+    - auessen purgat
+notes: ''

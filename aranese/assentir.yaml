@@ -1,0 +1,105 @@
+verb: assentir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - assentisqui
+    - assentisses
+    - assentís
+    - assentim
+    - assentitz
+    - assentissen
+    passat compausat:
+    - è assentit
+    - as assentit
+    - a assentit
+    - auem assentit
+    - auetz assentit
+    - an assentit
+    imperfècte:
+    - assentia o assentiva
+    - assenties o assentives
+    - assentie o assentive
+    - assentíem o assentívem
+    - assentíetz o assentívetz
+    - assentien o assentiven
+    plus-que-perfècte:
+    - auia assentit
+    - auies assentit
+    - auie assentit
+    - auíem assentit
+    - auíetz assentit
+    - auien assentit
+    preterit:
+    - assentí
+    - assentís o assentires
+    - assentic
+    - assentírem
+    - assentíretz
+    - assentiren
+    preterit anterior:
+    - auí assentit
+    - auís assentit
+    - auec assentit
+    - auérem assentit
+    - auéretz assentit
+    - auren assentit
+    futur:
+    - assentirè
+    - assentiràs
+    - assentirà
+    - assentiram
+    - assentiratz
+    - assentiràn
+    futur anterior:
+    - aurè assentit
+    - auràs assentit
+    - aurà assentit
+    - aurem assentit
+    - auretz assentit
+    - auràn assentit
+  subjunctiu:
+    present:
+    - assentiria
+    - assentiries
+    - assentirie
+    - assentiríem
+    - assentiríetz
+    - assentirien
+    passat compausat:
+    - auria assentit
+    - auries assentit
+    - aurie assentit
+    - auríem assentit
+    - auríetz assentit
+    - aurien assentit
+  imperatiu:
+    present:
+    - assentisca
+    - assentisques
+    - assentisque
+    - assentigam
+    - assentigatz
+    - assentisquen
+    passat compausat:
+    - aja assentit
+    - ages assentit
+    - age assentit
+    - ajam assentit
+    - ajatz assentit
+    - agen assentit
+    imperfècte:
+    - assentissa
+    - assentisses
+    - assentisse
+    - assentíssem
+    - assentíssetz
+    - assentissen
+    plus-que-perfècte:
+    - auessa assentit
+    - auesses assentit
+    - auesse assentit
+    - auéssem assentit
+    - auéssetz assentit
+    - auessen assentit
+notes: ''

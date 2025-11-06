@@ -1,0 +1,105 @@
+verb: remorcar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - remòrqui
+    - remòrques
+    - remòrque
+    - remorcam
+    - remorcatz
+    - remòrquen
+    passat compausat:
+    - è remorcat
+    - as remorcat
+    - a remorcat
+    - auem remorcat
+    - auetz remorcat
+    - an remorcat
+    imperfècte:
+    - remorcaua o remorcava
+    - remorcaues o remorcaves
+    - remorcaue o remorcave
+    - remorcàuem o remorcàvem
+    - remorcàuetz o remorcàvetz
+    - remorcauen o remorcaven
+    plus-que-perfècte:
+    - auia remorcat
+    - auies remorcat
+    - auie remorcat
+    - auíem remorcat
+    - auíetz remorcat
+    - auien remorcat
+    preterit:
+    - remorquè
+    - remorquès o remorquères
+    - remorquèc
+    - remorquèrem
+    - remorquèretz
+    - remorquèren
+    preterit anterior:
+    - auí remorcat
+    - auís remorcat
+    - auec remorcat
+    - auérem remorcat
+    - auéretz remorcat
+    - auren remorcat
+    futur:
+    - remorcarè
+    - remorcaràs
+    - remorcarà
+    - remorcaram
+    - remorcaratz
+    - remorcaràn
+    futur anterior:
+    - aurè remorcat
+    - auràs remorcat
+    - aurà remorcat
+    - aurem remorcat
+    - auretz remorcat
+    - auràn remorcat
+  subjunctiu:
+    present:
+    - remorcaria
+    - remorcaries
+    - remorcarie
+    - remorcaríem
+    - remorcaríetz
+    - remorcarien
+    passat compausat:
+    - auria remorcat
+    - auries remorcat
+    - aurie remorcat
+    - auríem remorcat
+    - auríetz remorcat
+    - aurien remorcat
+  imperatiu:
+    present:
+    - remòrca
+    - remòrques
+    - remòrque
+    - remorquem
+    - remorquetz
+    - remòrquen
+    passat compausat:
+    - aja remorcat
+    - ages remorcat
+    - age remorcat
+    - ajam remorcat
+    - ajatz remorcat
+    - agen remorcat
+    imperfècte:
+    - remorquèssa
+    - remorquèsses
+    - remorquèsse
+    - remorquèssem
+    - remorquèssetz
+    - remorquèssen
+    plus-que-perfècte:
+    - auessa remorcat
+    - auesses remorcat
+    - auesse remorcat
+    - auéssem remorcat
+    - auéssetz remorcat
+    - auessen remorcat
+notes: ''

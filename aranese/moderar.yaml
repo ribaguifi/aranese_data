@@ -1,0 +1,105 @@
+verb: moderar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - modèri
+    - modères
+    - modère
+    - moderam
+    - moderatz
+    - modèren
+    passat compausat:
+    - è moderat
+    - as moderat
+    - a moderat
+    - auem moderat
+    - auetz moderat
+    - an moderat
+    imperfècte:
+    - moderaua o moderava
+    - moderaues o moderaves
+    - moderaue o moderave
+    - moderàuem o moderàvem
+    - moderàuetz o moderàvetz
+    - moderauen o moderaven
+    plus-que-perfècte:
+    - auia moderat
+    - auies moderat
+    - auie moderat
+    - auíem moderat
+    - auíetz moderat
+    - auien moderat
+    preterit:
+    - moderè
+    - moderès o moderères
+    - moderèc
+    - moderèrem
+    - moderèretz
+    - moderèren
+    preterit anterior:
+    - auí moderat
+    - auís moderat
+    - auec moderat
+    - auérem moderat
+    - auéretz moderat
+    - auren moderat
+    futur:
+    - moderarè
+    - moderaràs
+    - moderarà
+    - moderaram
+    - moderaratz
+    - moderaràn
+    futur anterior:
+    - aurè moderat
+    - auràs moderat
+    - aurà moderat
+    - aurem moderat
+    - auretz moderat
+    - auràn moderat
+  subjunctiu:
+    present:
+    - moderaria
+    - moderaries
+    - moderarie
+    - moderaríem
+    - moderaríetz
+    - moderarien
+    passat compausat:
+    - auria moderat
+    - auries moderat
+    - aurie moderat
+    - auríem moderat
+    - auríetz moderat
+    - aurien moderat
+  imperatiu:
+    present:
+    - modèra
+    - modères
+    - modère
+    - moderem
+    - moderetz
+    - modèren
+    passat compausat:
+    - aja moderat
+    - ages moderat
+    - age moderat
+    - ajam moderat
+    - ajatz moderat
+    - agen moderat
+    imperfècte:
+    - moderèssa
+    - moderèsses
+    - moderèsse
+    - moderèssem
+    - moderèssetz
+    - moderèssen
+    plus-que-perfècte:
+    - auessa moderat
+    - auesses moderat
+    - auesse moderat
+    - auéssem moderat
+    - auéssetz moderat
+    - auessen moderat
+notes: ''

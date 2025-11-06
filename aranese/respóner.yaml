@@ -1,0 +1,105 @@
+verb: respóner
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - responi
+    - respones
+    - respon
+    - responem
+    - responetz
+    - responen
+    passat compausat:
+    - è responut
+    - as responut
+    - a responut
+    - auem responut
+    - auetz responut
+    - an responut
+    imperfècte:
+    - responia o responeva
+    - responies o responeves
+    - responie o responeve
+    - responíem o responévem
+    - responíetz o responévetz
+    - responien o responeven
+    plus-que-perfècte:
+    - auia responut
+    - auies responut
+    - auie responut
+    - auíem responut
+    - auíetz responut
+    - auien responut
+    preterit:
+    - responí
+    - responís o responeres
+    - responec
+    - responérem
+    - responéretz
+    - responéren
+    preterit anterior:
+    - auí responut
+    - auís responut
+    - auec responut
+    - auérem responut
+    - auéretz responut
+    - auren responut
+    futur:
+    - responerè
+    - responeràs
+    - responerà
+    - responeram
+    - responeratz
+    - responeràn
+    futur anterior:
+    - aurè responut
+    - auràs responut
+    - aurà responut
+    - aurem responut
+    - auretz responut
+    - auràn responut
+  subjunctiu:
+    present:
+    - responeria
+    - responeries
+    - responerie
+    - responeríem
+    - responeríetz
+    - responerien
+    passat compausat:
+    - auria responut
+    - auries responut
+    - aurie responut
+    - auríem responut
+    - auríetz responut
+    - aurien responut
+  imperatiu:
+    present:
+    - respona
+    - respones
+    - respone
+    - responam
+    - responatz
+    - responen
+    passat compausat:
+    - aja responut
+    - ages responut
+    - age responut
+    - ajam responut
+    - ajatz responut
+    - agen responut
+    imperfècte:
+    - responessa
+    - responesses
+    - responesse
+    - responéssem
+    - responéssetz
+    - responessen
+    plus-que-perfècte:
+    - auessa responut
+    - auesses responut
+    - auesse responut
+    - auéssem responut
+    - auéssetz responut
+    - auessen responut
+notes: ''

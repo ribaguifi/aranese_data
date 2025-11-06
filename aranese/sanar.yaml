@@ -1,0 +1,105 @@
+verb: sanar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - sani
+    - sanes
+    - sane
+    - sanam
+    - sanatz
+    - sanen
+    passat compausat:
+    - è sanat
+    - as sanat
+    - a sanat
+    - auem sanat
+    - auetz sanat
+    - an sanat
+    imperfècte:
+    - sanaua o sanava
+    - sanaues o sanaves
+    - sanaue o sanave
+    - sanàuem o sanàvem
+    - sanàuetz o sanàvetz
+    - sanauen o sanaven
+    plus-que-perfècte:
+    - auia sanat
+    - auies sanat
+    - auie sanat
+    - auíem sanat
+    - auíetz sanat
+    - auien sanat
+    preterit:
+    - sanè
+    - sanès o sanères
+    - sanèc
+    - sanèrem
+    - sanèretz
+    - sanèren
+    preterit anterior:
+    - auí sanat
+    - auís sanat
+    - auec sanat
+    - auérem sanat
+    - auéretz sanat
+    - auren sanat
+    futur:
+    - sanarè
+    - sanaràs
+    - sanarà
+    - sanaram
+    - sanaratz
+    - sanaràn
+    futur anterior:
+    - aurè sanat
+    - auràs sanat
+    - aurà sanat
+    - aurem sanat
+    - auretz sanat
+    - auràn sanat
+  subjunctiu:
+    present:
+    - sanaria
+    - sanaries
+    - sanarie
+    - sanaríem
+    - sanaríetz
+    - sanarien
+    passat compausat:
+    - auria sanat
+    - auries sanat
+    - aurie sanat
+    - auríem sanat
+    - auríetz sanat
+    - aurien sanat
+  imperatiu:
+    present:
+    - sana
+    - sanes
+    - sane
+    - sanem
+    - sanetz
+    - sanen
+    passat compausat:
+    - aja sanat
+    - ages sanat
+    - age sanat
+    - ajam sanat
+    - ajatz sanat
+    - agen sanat
+    imperfècte:
+    - sanèssa
+    - sanèsses
+    - sanèsse
+    - sanèssem
+    - sanèssetz
+    - sanèssen
+    plus-que-perfècte:
+    - auessa sanat
+    - auesses sanat
+    - auesse sanat
+    - auéssem sanat
+    - auéssetz sanat
+    - auessen sanat
+notes: ''

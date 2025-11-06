@@ -1,0 +1,105 @@
+verb: madurar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - maduri
+    - madures
+    - madure
+    - maduram
+    - maduratz
+    - maduren
+    passat compausat:
+    - è madurat
+    - as madurat
+    - a madurat
+    - auem madurat
+    - auetz madurat
+    - an madurat
+    imperfècte:
+    - maduraua o madurava
+    - maduraues o maduraves
+    - maduraue o madurave
+    - maduràuem o maduràvem
+    - maduràuetz o maduràvetz
+    - madurauen o maduraven
+    plus-que-perfècte:
+    - auia madurat
+    - auies madurat
+    - auie madurat
+    - auíem madurat
+    - auíetz madurat
+    - auien madurat
+    preterit:
+    - madurè
+    - madurès o madurères
+    - madurèc
+    - madurèrem
+    - madurèretz
+    - madurèren
+    preterit anterior:
+    - auí madurat
+    - auís madurat
+    - auec madurat
+    - auérem madurat
+    - auéretz madurat
+    - auren madurat
+    futur:
+    - madurarè
+    - maduraràs
+    - madurarà
+    - maduraram
+    - maduraratz
+    - maduraràn
+    futur anterior:
+    - aurè madurat
+    - auràs madurat
+    - aurà madurat
+    - aurem madurat
+    - auretz madurat
+    - auràn madurat
+  subjunctiu:
+    present:
+    - maduraria
+    - maduraries
+    - madurarie
+    - maduraríem
+    - maduraríetz
+    - madurarien
+    passat compausat:
+    - auria madurat
+    - auries madurat
+    - aurie madurat
+    - auríem madurat
+    - auríetz madurat
+    - aurien madurat
+  imperatiu:
+    present:
+    - madura
+    - madures
+    - madure
+    - madurem
+    - maduretz
+    - maduren
+    passat compausat:
+    - aja madurat
+    - ages madurat
+    - age madurat
+    - ajam madurat
+    - ajatz madurat
+    - agen madurat
+    imperfècte:
+    - madurèssa
+    - madurèsses
+    - madurèsse
+    - madurèssem
+    - madurèssetz
+    - madurèssen
+    plus-que-perfècte:
+    - auessa madurat
+    - auesses madurat
+    - auesse madurat
+    - auéssem madurat
+    - auéssetz madurat
+    - auessen madurat
+notes: ''

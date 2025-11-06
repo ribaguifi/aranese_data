@@ -1,0 +1,105 @@
+verb: aclarir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aclarisqui
+    - aclarisses
+    - aclarís
+    - aclarim
+    - aclaritz
+    - aclarissen
+    passat compausat:
+    - è aclarit
+    - as aclarit
+    - a aclarit
+    - auem aclarit
+    - auetz aclarit
+    - an aclarit
+    imperfècte:
+    - aclaria o aclariva
+    - aclaries o aclarives
+    - aclarie o aclarive
+    - aclaríem o aclarívem
+    - aclaríetz o aclarívetz
+    - aclarien o aclariven
+    plus-que-perfècte:
+    - auia aclarit
+    - auies aclarit
+    - auie aclarit
+    - auíem aclarit
+    - auíetz aclarit
+    - auien aclarit
+    preterit:
+    - aclarí
+    - aclarís o aclarires
+    - aclaric
+    - aclarírem
+    - aclaríretz
+    - aclariren
+    preterit anterior:
+    - auí aclarit
+    - auís aclarit
+    - auec aclarit
+    - auérem aclarit
+    - auéretz aclarit
+    - auren aclarit
+    futur:
+    - aclarirè
+    - aclariràs
+    - aclarirà
+    - aclariram
+    - aclariratz
+    - aclariràn
+    futur anterior:
+    - aurè aclarit
+    - auràs aclarit
+    - aurà aclarit
+    - aurem aclarit
+    - auretz aclarit
+    - auràn aclarit
+  subjunctiu:
+    present:
+    - aclariria
+    - aclariries
+    - aclaririe
+    - aclariríem
+    - aclariríetz
+    - aclaririen
+    passat compausat:
+    - auria aclarit
+    - auries aclarit
+    - aurie aclarit
+    - auríem aclarit
+    - auríetz aclarit
+    - aurien aclarit
+  imperatiu:
+    present:
+    - aclarisca
+    - aclarisques
+    - aclarisque
+    - aclarigam
+    - aclarigatz
+    - aclarisquen
+    passat compausat:
+    - aja aclarit
+    - ages aclarit
+    - age aclarit
+    - ajam aclarit
+    - ajatz aclarit
+    - agen aclarit
+    imperfècte:
+    - aclarissa
+    - aclarisses
+    - aclarisse
+    - aclaríssem
+    - aclaríssetz
+    - aclarissen
+    plus-que-perfècte:
+    - auessa aclarit
+    - auesses aclarit
+    - auesse aclarit
+    - auéssem aclarit
+    - auéssetz aclarit
+    - auessen aclarit
+notes: ''

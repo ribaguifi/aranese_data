@@ -1,0 +1,105 @@
+verb: tirar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - tiri
+    - tires
+    - tire
+    - tiram
+    - tiratz
+    - tiren
+    passat compausat:
+    - è tirat
+    - as tirat
+    - a tirat
+    - auem tirat
+    - auetz tirat
+    - an tirat
+    imperfècte:
+    - tiraua o tirava
+    - tiraues o tiraves
+    - tiraue o tirave
+    - tiràuem o tiràvem
+    - tiràuetz o tiràvetz
+    - tirauen o tiraven
+    plus-que-perfècte:
+    - auia tirat
+    - auies tirat
+    - auie tirat
+    - auíem tirat
+    - auíetz tirat
+    - auien tirat
+    preterit:
+    - tirè
+    - tirès o tirères
+    - tirèc
+    - tirèrem
+    - tirèretz
+    - tirèren
+    preterit anterior:
+    - auí tirat
+    - auís tirat
+    - auec tirat
+    - auérem tirat
+    - auéretz tirat
+    - auren tirat
+    futur:
+    - tirarè
+    - tiraràs
+    - tirarà
+    - tiraram
+    - tiraratz
+    - tiraràn
+    futur anterior:
+    - aurè tirat
+    - auràs tirat
+    - aurà tirat
+    - aurem tirat
+    - auretz tirat
+    - auràn tirat
+  subjunctiu:
+    present:
+    - tiraria
+    - tiraries
+    - tirarie
+    - tiraríem
+    - tiraríetz
+    - tirarien
+    passat compausat:
+    - auria tirat
+    - auries tirat
+    - aurie tirat
+    - auríem tirat
+    - auríetz tirat
+    - aurien tirat
+  imperatiu:
+    present:
+    - tira
+    - tires
+    - tire
+    - tirem
+    - tiretz
+    - tiren
+    passat compausat:
+    - aja tirat
+    - ages tirat
+    - age tirat
+    - ajam tirat
+    - ajatz tirat
+    - agen tirat
+    imperfècte:
+    - tirèssa
+    - tirèsses
+    - tirèsse
+    - tirèssem
+    - tirèssetz
+    - tirèssen
+    plus-que-perfècte:
+    - auessa tirat
+    - auesses tirat
+    - auesse tirat
+    - auéssem tirat
+    - auéssetz tirat
+    - auessen tirat
+notes: ''

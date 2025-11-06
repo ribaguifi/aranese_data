@@ -1,0 +1,105 @@
+verb: allucinar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - allucini
+    - allucines
+    - allucine
+    - allucinam
+    - allucinatz
+    - allucinen
+    passat compausat:
+    - è allucinat
+    - as allucinat
+    - a allucinat
+    - auem allucinat
+    - auetz allucinat
+    - an allucinat
+    imperfècte:
+    - allucinaua o allucinava
+    - allucinaues o allucinaves
+    - allucinaue o allucinave
+    - allucinàuem o allucinàvem
+    - allucinàuetz o allucinàvetz
+    - allucinauen o allucinaven
+    plus-que-perfècte:
+    - auia allucinat
+    - auies allucinat
+    - auie allucinat
+    - auíem allucinat
+    - auíetz allucinat
+    - auien allucinat
+    preterit:
+    - allucinè
+    - allucinès o allucinères
+    - allucinèc
+    - allucinèrem
+    - allucinèretz
+    - allucinèren
+    preterit anterior:
+    - auí allucinat
+    - auís allucinat
+    - auec allucinat
+    - auérem allucinat
+    - auéretz allucinat
+    - auren allucinat
+    futur:
+    - allucinarè
+    - allucinaràs
+    - allucinarà
+    - allucinaram
+    - allucinaratz
+    - allucinaràn
+    futur anterior:
+    - aurè allucinat
+    - auràs allucinat
+    - aurà allucinat
+    - aurem allucinat
+    - auretz allucinat
+    - auràn allucinat
+  subjunctiu:
+    present:
+    - allucinaria
+    - allucinaries
+    - allucinarie
+    - allucinaríem
+    - allucinaríetz
+    - allucinarien
+    passat compausat:
+    - auria allucinat
+    - auries allucinat
+    - aurie allucinat
+    - auríem allucinat
+    - auríetz allucinat
+    - aurien allucinat
+  imperatiu:
+    present:
+    - allucina
+    - allucines
+    - allucine
+    - allucinem
+    - allucinetz
+    - allucinen
+    passat compausat:
+    - aja allucinat
+    - ages allucinat
+    - age allucinat
+    - ajam allucinat
+    - ajatz allucinat
+    - agen allucinat
+    imperfècte:
+    - allucinèssa
+    - allucinèsses
+    - allucinèsse
+    - allucinèssem
+    - allucinèssetz
+    - allucinèssen
+    plus-que-perfècte:
+    - auessa allucinat
+    - auesses allucinat
+    - auesse allucinat
+    - auéssem allucinat
+    - auéssetz allucinat
+    - auessen allucinat
+notes: ''

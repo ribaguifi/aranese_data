@@ -1,0 +1,105 @@
+verb: arrestar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - arrèsti
+    - arrèstes
+    - arrèste
+    - arrestam
+    - arrestatz
+    - arrèsten
+    passat compausat:
+    - è arrestat
+    - as arrestat
+    - a arrestat
+    - auem arrestat
+    - auetz arrestat
+    - an arrestat
+    imperfècte:
+    - arrestaua o arrestava
+    - arrestaues o arrestaves
+    - arrestaue o arrestave
+    - arrestàuem o arrestàvem
+    - arrestàuetz o arrestàvetz
+    - arrestauen o arrestaven
+    plus-que-perfècte:
+    - auia arrestat
+    - auies arrestat
+    - auie arrestat
+    - auíem arrestat
+    - auíetz arrestat
+    - auien arrestat
+    preterit:
+    - arrestè
+    - arrestès o arrestères
+    - arrestèc
+    - arrestèrem
+    - arrestèretz
+    - arrestèren
+    preterit anterior:
+    - auí arrestat
+    - auís arrestat
+    - auec arrestat
+    - auérem arrestat
+    - auéretz arrestat
+    - auren arrestat
+    futur:
+    - arrestarè
+    - arrestaràs
+    - arrestarà
+    - arrestaram
+    - arrestaratz
+    - arrestaràn
+    futur anterior:
+    - aurè arrestat
+    - auràs arrestat
+    - aurà arrestat
+    - aurem arrestat
+    - auretz arrestat
+    - auràn arrestat
+  subjunctiu:
+    present:
+    - arrestaria
+    - arrestaries
+    - arrestarie
+    - arrestaríem
+    - arrestaríetz
+    - arrestarien
+    passat compausat:
+    - auria arrestat
+    - auries arrestat
+    - aurie arrestat
+    - auríem arrestat
+    - auríetz arrestat
+    - aurien arrestat
+  imperatiu:
+    present:
+    - arrèsta
+    - arrèstes
+    - arrèste
+    - arrestem
+    - arrestetz
+    - arrèsten
+    passat compausat:
+    - aja arrestat
+    - ages arrestat
+    - age arrestat
+    - ajam arrestat
+    - ajatz arrestat
+    - agen arrestat
+    imperfècte:
+    - arrestèssa
+    - arrestèsses
+    - arrestèsse
+    - arrestèssem
+    - arrestèssetz
+    - arrestèssen
+    plus-que-perfècte:
+    - auessa arrestat
+    - auesses arrestat
+    - auesse arrestat
+    - auéssem arrestat
+    - auéssetz arrestat
+    - auessen arrestat
+notes: ''

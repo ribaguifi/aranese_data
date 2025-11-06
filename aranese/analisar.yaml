@@ -1,0 +1,105 @@
+verb: analisar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - analisi
+    - analises
+    - analise
+    - analisam
+    - analisatz
+    - analisen
+    passat compausat:
+    - è analisat
+    - as analisat
+    - a analisat
+    - auem analisat
+    - auetz analisat
+    - an analisat
+    imperfècte:
+    - analisaua o analisava
+    - analisaues o analisaves
+    - analisaue o analisave
+    - analisàuem o analisàvem
+    - analisàuetz o analisàvetz
+    - analisauen o analisaven
+    plus-que-perfècte:
+    - auia analisat
+    - auies analisat
+    - auie analisat
+    - auíem analisat
+    - auíetz analisat
+    - auien analisat
+    preterit:
+    - analisè
+    - analisès o analisères
+    - analisèc
+    - analisèrem
+    - analisèretz
+    - analisèren
+    preterit anterior:
+    - auí analisat
+    - auís analisat
+    - auec analisat
+    - auérem analisat
+    - auéretz analisat
+    - auren analisat
+    futur:
+    - analisarè
+    - analisaràs
+    - analisarà
+    - analisaram
+    - analisaratz
+    - analisaràn
+    futur anterior:
+    - aurè analisat
+    - auràs analisat
+    - aurà analisat
+    - aurem analisat
+    - auretz analisat
+    - auràn analisat
+  subjunctiu:
+    present:
+    - analisaria
+    - analisaries
+    - analisarie
+    - analisaríem
+    - analisaríetz
+    - analisarien
+    passat compausat:
+    - auria analisat
+    - auries analisat
+    - aurie analisat
+    - auríem analisat
+    - auríetz analisat
+    - aurien analisat
+  imperatiu:
+    present:
+    - analisa
+    - analises
+    - analise
+    - analisem
+    - analisetz
+    - analisen
+    passat compausat:
+    - aja analisat
+    - ages analisat
+    - age analisat
+    - ajam analisat
+    - ajatz analisat
+    - agen analisat
+    imperfècte:
+    - analisèssa
+    - analisèsses
+    - analisèsse
+    - analisèssem
+    - analisèssetz
+    - analisèssen
+    plus-que-perfècte:
+    - auessa analisat
+    - auesses analisat
+    - auesse analisat
+    - auéssem analisat
+    - auéssetz analisat
+    - auessen analisat
+notes: ''

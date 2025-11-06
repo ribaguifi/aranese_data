@@ -1,0 +1,105 @@
+verb: acorar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - acòri
+    - acòres
+    - acòre
+    - acoram
+    - acoratz
+    - acòren
+    passat compausat:
+    - è acorat
+    - as acorat
+    - a acorat
+    - auem acorat
+    - auetz acorat
+    - an acorat
+    imperfècte:
+    - acoraua o acorava
+    - acoraues o acoraves
+    - acoraue o acorave
+    - acoràuem o acoràvem
+    - acoràuetz o acoràvetz
+    - acorauen o acoraven
+    plus-que-perfècte:
+    - auia acorat
+    - auies acorat
+    - auie acorat
+    - auíem acorat
+    - auíetz acorat
+    - auien acorat
+    preterit:
+    - acorè
+    - acorès o acorères
+    - acorèc
+    - acorèrem
+    - acorèretz
+    - acorèren
+    preterit anterior:
+    - auí acorat
+    - auís acorat
+    - auec acorat
+    - auérem acorat
+    - auéretz acorat
+    - auren acorat
+    futur:
+    - acorarè
+    - acoraràs
+    - acorarà
+    - acoraram
+    - acoraratz
+    - acoraràn
+    futur anterior:
+    - aurè acorat
+    - auràs acorat
+    - aurà acorat
+    - aurem acorat
+    - auretz acorat
+    - auràn acorat
+  subjunctiu:
+    present:
+    - acoraria
+    - acoraries
+    - acorarie
+    - acoraríem
+    - acoraríetz
+    - acorarien
+    passat compausat:
+    - auria acorat
+    - auries acorat
+    - aurie acorat
+    - auríem acorat
+    - auríetz acorat
+    - aurien acorat
+  imperatiu:
+    present:
+    - acòra
+    - acòres
+    - acòre
+    - acorem
+    - acoretz
+    - acòren
+    passat compausat:
+    - aja acorat
+    - ages acorat
+    - age acorat
+    - ajam acorat
+    - ajatz acorat
+    - agen acorat
+    imperfècte:
+    - acorèssa
+    - acorèsses
+    - acorèsse
+    - acorèssem
+    - acorèssetz
+    - acorèssen
+    plus-que-perfècte:
+    - auessa acorat
+    - auesses acorat
+    - auesse acorat
+    - auéssem acorat
+    - auéssetz acorat
+    - auessen acorat
+notes: ''

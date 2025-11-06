@@ -1,0 +1,105 @@
+verb: brodar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - bròdi
+    - bròdes
+    - bròde
+    - brodam
+    - brodatz
+    - bròden
+    passat compausat:
+    - è brodat
+    - as brodat
+    - a brodat
+    - auem brodat
+    - auetz brodat
+    - an brodat
+    imperfècte:
+    - brodaua o brodava
+    - brodaues o brodaves
+    - brodaue o brodave
+    - brodàuem o brodàvem
+    - brodàuetz o brodàvetz
+    - brodauen o brodaven
+    plus-que-perfècte:
+    - auia brodat
+    - auies brodat
+    - auie brodat
+    - auíem brodat
+    - auíetz brodat
+    - auien brodat
+    preterit:
+    - brodè
+    - brodès o brodères
+    - brodèc
+    - brodèrem
+    - brodèretz
+    - brodèren
+    preterit anterior:
+    - auí brodat
+    - auís brodat
+    - auec brodat
+    - auérem brodat
+    - auéretz brodat
+    - auren brodat
+    futur:
+    - brodarè
+    - brodaràs
+    - brodarà
+    - brodaram
+    - brodaratz
+    - brodaràn
+    futur anterior:
+    - aurè brodat
+    - auràs brodat
+    - aurà brodat
+    - aurem brodat
+    - auretz brodat
+    - auràn brodat
+  subjunctiu:
+    present:
+    - brodaria
+    - brodaries
+    - brodarie
+    - brodaríem
+    - brodaríetz
+    - brodarien
+    passat compausat:
+    - auria brodat
+    - auries brodat
+    - aurie brodat
+    - auríem brodat
+    - auríetz brodat
+    - aurien brodat
+  imperatiu:
+    present:
+    - bròda
+    - bròdes
+    - bròde
+    - brodem
+    - brodetz
+    - bròden
+    passat compausat:
+    - aja brodat
+    - ages brodat
+    - age brodat
+    - ajam brodat
+    - ajatz brodat
+    - agen brodat
+    imperfècte:
+    - brodèssa
+    - brodèsses
+    - brodèsse
+    - brodèssem
+    - brodèssetz
+    - brodèssen
+    plus-que-perfècte:
+    - auessa brodat
+    - auesses brodat
+    - auesse brodat
+    - auéssem brodat
+    - auéssetz brodat
+    - auessen brodat
+notes: ''

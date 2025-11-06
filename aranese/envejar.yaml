@@ -1,0 +1,105 @@
+verb: envejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - envegi
+    - enveges
+    - envege
+    - envejam
+    - envejatz
+    - envegen
+    passat compausat:
+    - è envejat
+    - as envejat
+    - a envejat
+    - auem envejat
+    - auetz envejat
+    - an envejat
+    imperfècte:
+    - envejaua o envejava
+    - envejaues o envejaves
+    - envejaue o envejave
+    - envejàuem o envejàvem
+    - envejàuetz o envejàvetz
+    - envejauen o envejaven
+    plus-que-perfècte:
+    - auia envejat
+    - auies envejat
+    - auie envejat
+    - auíem envejat
+    - auíetz envejat
+    - auien envejat
+    preterit:
+    - envegè
+    - envegès o envegères
+    - envegèc
+    - envegèrem
+    - envegèretz
+    - envegèren
+    preterit anterior:
+    - auí envejat
+    - auís envejat
+    - auec envejat
+    - auérem envejat
+    - auéretz envejat
+    - auren envejat
+    futur:
+    - envejarè
+    - envejaràs
+    - envejarà
+    - envejaram
+    - envejaratz
+    - envejaràn
+    futur anterior:
+    - aurè envejat
+    - auràs envejat
+    - aurà envejat
+    - aurem envejat
+    - auretz envejat
+    - auràn envejat
+  subjunctiu:
+    present:
+    - envejaria
+    - envejaries
+    - envejarie
+    - envejaríem
+    - envejaríetz
+    - envejarien
+    passat compausat:
+    - auria envejat
+    - auries envejat
+    - aurie envejat
+    - auríem envejat
+    - auríetz envejat
+    - aurien envejat
+  imperatiu:
+    present:
+    - enveja
+    - enveges
+    - envege
+    - envegem
+    - envegetz
+    - envegen
+    passat compausat:
+    - aja envejat
+    - ages envejat
+    - age envejat
+    - ajam envejat
+    - ajatz envejat
+    - agen envejat
+    imperfècte:
+    - envegèssa
+    - envegèsses
+    - envegèsse
+    - envegèssem
+    - envegèssetz
+    - envegèssen
+    plus-que-perfècte:
+    - auessa envejat
+    - auesses envejat
+    - auesse envejat
+    - auéssem envejat
+    - auéssetz envejat
+    - auessen envejat
+notes: ''

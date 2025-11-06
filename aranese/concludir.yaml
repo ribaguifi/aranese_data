@@ -1,0 +1,105 @@
+verb: concludir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - concludisqui
+    - concludisses
+    - concludís
+    - concludim
+    - concluditz
+    - concludissen
+    passat compausat:
+    - è concludit
+    - as concludit
+    - a concludit
+    - auem concludit
+    - auetz concludit
+    - an concludit
+    imperfècte:
+    - concludia o concludiva
+    - concludies o concludives
+    - concludie o concludive
+    - concludíem o concludívem
+    - concludíetz o concludívetz
+    - concludien o concludiven
+    plus-que-perfècte:
+    - auia concludit
+    - auies concludit
+    - auie concludit
+    - auíem concludit
+    - auíetz concludit
+    - auien concludit
+    preterit:
+    - concludí
+    - concludís o concludires
+    - concludic
+    - concludírem
+    - concludíretz
+    - concludiren
+    preterit anterior:
+    - auí concludit
+    - auís concludit
+    - auec concludit
+    - auérem concludit
+    - auéretz concludit
+    - auren concludit
+    futur:
+    - concludirè
+    - concludiràs
+    - concludirà
+    - concludiram
+    - concludiratz
+    - concludiràn
+    futur anterior:
+    - aurè concludit
+    - auràs concludit
+    - aurà concludit
+    - aurem concludit
+    - auretz concludit
+    - auràn concludit
+  subjunctiu:
+    present:
+    - concludiria
+    - concludiries
+    - concludirie
+    - concludiríem
+    - concludiríetz
+    - concludirien
+    passat compausat:
+    - auria concludit
+    - auries concludit
+    - aurie concludit
+    - auríem concludit
+    - auríetz concludit
+    - aurien concludit
+  imperatiu:
+    present:
+    - concludisca
+    - concludisques
+    - concludisque
+    - concludigam
+    - concludigatz
+    - concludisquen
+    passat compausat:
+    - aja concludit
+    - ages concludit
+    - age concludit
+    - ajam concludit
+    - ajatz concludit
+    - agen concludit
+    imperfècte:
+    - concludissa
+    - concludisses
+    - concludisse
+    - concludíssem
+    - concludíssetz
+    - concludissen
+    plus-que-perfècte:
+    - auessa concludit
+    - auesses concludit
+    - auesse concludit
+    - auéssem concludit
+    - auéssetz concludit
+    - auessen concludit
+notes: ''

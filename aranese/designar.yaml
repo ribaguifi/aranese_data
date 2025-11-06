@@ -1,0 +1,105 @@
+verb: designar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - designi
+    - designes
+    - designe
+    - designam
+    - designatz
+    - designen
+    passat compausat:
+    - è designat
+    - as designat
+    - a designat
+    - auem designat
+    - auetz designat
+    - an designat
+    imperfècte:
+    - designaua o designava
+    - designaues o designaves
+    - designaue o designave
+    - designàuem o designàvem
+    - designàuetz o designàvetz
+    - designauen o designaven
+    plus-que-perfècte:
+    - auia designat
+    - auies designat
+    - auie designat
+    - auíem designat
+    - auíetz designat
+    - auien designat
+    preterit:
+    - designè
+    - designès o designères
+    - designèc
+    - designèrem
+    - designèretz
+    - designèren
+    preterit anterior:
+    - auí designat
+    - auís designat
+    - auec designat
+    - auérem designat
+    - auéretz designat
+    - auren designat
+    futur:
+    - designarè
+    - designaràs
+    - designarà
+    - designaram
+    - designaratz
+    - designaràn
+    futur anterior:
+    - aurè designat
+    - auràs designat
+    - aurà designat
+    - aurem designat
+    - auretz designat
+    - auràn designat
+  subjunctiu:
+    present:
+    - designaria
+    - designaries
+    - designarie
+    - designaríem
+    - designaríetz
+    - designarien
+    passat compausat:
+    - auria designat
+    - auries designat
+    - aurie designat
+    - auríem designat
+    - auríetz designat
+    - aurien designat
+  imperatiu:
+    present:
+    - designa
+    - designes
+    - designe
+    - designem
+    - designetz
+    - designen
+    passat compausat:
+    - aja designat
+    - ages designat
+    - age designat
+    - ajam designat
+    - ajatz designat
+    - agen designat
+    imperfècte:
+    - designèssa
+    - designèsses
+    - designèsse
+    - designèssem
+    - designèssetz
+    - designèssen
+    plus-que-perfècte:
+    - auessa designat
+    - auesses designat
+    - auesse designat
+    - auéssem designat
+    - auéssetz designat
+    - auessen designat
+notes: ''

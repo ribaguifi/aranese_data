@@ -1,0 +1,105 @@
+verb: boscalhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - boscalhi
+    - boscalhes
+    - boscalhe
+    - boscalham
+    - boscalhatz
+    - boscalhen
+    passat compausat:
+    - è boscalhat
+    - as boscalhat
+    - a boscalhat
+    - auem boscalhat
+    - auetz boscalhat
+    - an boscalhat
+    imperfècte:
+    - boscalhaua o boscalhava
+    - boscalhaues o boscalhaves
+    - boscalhaue o boscalhave
+    - boscalhàuem o boscalhàvem
+    - boscalhàuetz o boscalhàvetz
+    - boscalhauen o boscalhaven
+    plus-que-perfècte:
+    - auia boscalhat
+    - auies boscalhat
+    - auie boscalhat
+    - auíem boscalhat
+    - auíetz boscalhat
+    - auien boscalhat
+    preterit:
+    - boscalhè
+    - boscalhès o boscalhères
+    - boscalhèc
+    - boscalhèrem
+    - boscalhèretz
+    - boscalhèren
+    preterit anterior:
+    - auí boscalhat
+    - auís boscalhat
+    - auec boscalhat
+    - auérem boscalhat
+    - auéretz boscalhat
+    - auren boscalhat
+    futur:
+    - boscalharè
+    - boscalharàs
+    - boscalharà
+    - boscalharam
+    - boscalharatz
+    - boscalharàn
+    futur anterior:
+    - aurè boscalhat
+    - auràs boscalhat
+    - aurà boscalhat
+    - aurem boscalhat
+    - auretz boscalhat
+    - auràn boscalhat
+  subjunctiu:
+    present:
+    - boscalharia
+    - boscalharies
+    - boscalharie
+    - boscalharíem
+    - boscalharíetz
+    - boscalharien
+    passat compausat:
+    - auria boscalhat
+    - auries boscalhat
+    - aurie boscalhat
+    - auríem boscalhat
+    - auríetz boscalhat
+    - aurien boscalhat
+  imperatiu:
+    present:
+    - boscalha
+    - boscalhes
+    - boscalhe
+    - boscalhem
+    - boscalhetz
+    - boscalhen
+    passat compausat:
+    - aja boscalhat
+    - ages boscalhat
+    - age boscalhat
+    - ajam boscalhat
+    - ajatz boscalhat
+    - agen boscalhat
+    imperfècte:
+    - boscalhèssa
+    - boscalhèsses
+    - boscalhèsse
+    - boscalhèssem
+    - boscalhèssetz
+    - boscalhèssen
+    plus-que-perfècte:
+    - auessa boscalhat
+    - auesses boscalhat
+    - auesse boscalhat
+    - auéssem boscalhat
+    - auéssetz boscalhat
+    - auessen boscalhat
+notes: ''

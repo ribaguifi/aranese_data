@@ -1,0 +1,105 @@
+verb: lutar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - luti
+    - lutes
+    - lute
+    - lutam
+    - lutatz
+    - luten
+    passat compausat:
+    - è lutat
+    - as lutat
+    - a lutat
+    - auem lutat
+    - auetz lutat
+    - an lutat
+    imperfècte:
+    - lutaua o lutava
+    - lutaues o lutaves
+    - lutaue o lutave
+    - lutàuem o lutàvem
+    - lutàuetz o lutàvetz
+    - lutauen o lutaven
+    plus-que-perfècte:
+    - auia lutat
+    - auies lutat
+    - auie lutat
+    - auíem lutat
+    - auíetz lutat
+    - auien lutat
+    preterit:
+    - lutè
+    - lutès o lutères
+    - lutèc
+    - lutèrem
+    - lutèretz
+    - lutèren
+    preterit anterior:
+    - auí lutat
+    - auís lutat
+    - auec lutat
+    - auérem lutat
+    - auéretz lutat
+    - auren lutat
+    futur:
+    - lutarè
+    - lutaràs
+    - lutarà
+    - lutaram
+    - lutaratz
+    - lutaràn
+    futur anterior:
+    - aurè lutat
+    - auràs lutat
+    - aurà lutat
+    - aurem lutat
+    - auretz lutat
+    - auràn lutat
+  subjunctiu:
+    present:
+    - lutaria
+    - lutaries
+    - lutarie
+    - lutaríem
+    - lutaríetz
+    - lutarien
+    passat compausat:
+    - auria lutat
+    - auries lutat
+    - aurie lutat
+    - auríem lutat
+    - auríetz lutat
+    - aurien lutat
+  imperatiu:
+    present:
+    - luta
+    - lutes
+    - lute
+    - lutem
+    - lutetz
+    - luten
+    passat compausat:
+    - aja lutat
+    - ages lutat
+    - age lutat
+    - ajam lutat
+    - ajatz lutat
+    - agen lutat
+    imperfècte:
+    - lutèssa
+    - lutèsses
+    - lutèsse
+    - lutèssem
+    - lutèssetz
+    - lutèssen
+    plus-que-perfècte:
+    - auessa lutat
+    - auesses lutat
+    - auesse lutat
+    - auéssem lutat
+    - auéssetz lutat
+    - auessen lutat
+notes: ''

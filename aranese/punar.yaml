@@ -1,0 +1,105 @@
+verb: punar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - puni
+    - punes
+    - pune
+    - punam
+    - punatz
+    - punen
+    passat compausat:
+    - è punat
+    - as punat
+    - a punat
+    - auem punat
+    - auetz punat
+    - an punat
+    imperfècte:
+    - punaua o punava
+    - punaues o punaves
+    - punaue o punave
+    - punàuem o punàvem
+    - punàuetz o punàvetz
+    - punauen o punaven
+    plus-que-perfècte:
+    - auia punat
+    - auies punat
+    - auie punat
+    - auíem punat
+    - auíetz punat
+    - auien punat
+    preterit:
+    - punè
+    - punès o punères
+    - punèc
+    - punèrem
+    - punèretz
+    - punèren
+    preterit anterior:
+    - auí punat
+    - auís punat
+    - auec punat
+    - auérem punat
+    - auéretz punat
+    - auren punat
+    futur:
+    - punarè
+    - punaràs
+    - punarà
+    - punaram
+    - punaratz
+    - punaràn
+    futur anterior:
+    - aurè punat
+    - auràs punat
+    - aurà punat
+    - aurem punat
+    - auretz punat
+    - auràn punat
+  subjunctiu:
+    present:
+    - punaria
+    - punaries
+    - punarie
+    - punaríem
+    - punaríetz
+    - punarien
+    passat compausat:
+    - auria punat
+    - auries punat
+    - aurie punat
+    - auríem punat
+    - auríetz punat
+    - aurien punat
+  imperatiu:
+    present:
+    - puna
+    - punes
+    - pune
+    - punem
+    - punetz
+    - punen
+    passat compausat:
+    - aja punat
+    - ages punat
+    - age punat
+    - ajam punat
+    - ajatz punat
+    - agen punat
+    imperfècte:
+    - punèssa
+    - punèsses
+    - punèsse
+    - punèssem
+    - punèssetz
+    - punèssen
+    plus-que-perfècte:
+    - auessa punat
+    - auesses punat
+    - auesse punat
+    - auéssem punat
+    - auéssetz punat
+    - auessen punat
+notes: ''

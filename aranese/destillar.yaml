@@ -1,0 +1,105 @@
+verb: destillar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - destilli
+    - destilles
+    - destille
+    - destillam
+    - destillatz
+    - destillen
+    passat compausat:
+    - è destillat
+    - as destillat
+    - a destillat
+    - auem destillat
+    - auetz destillat
+    - an destillat
+    imperfècte:
+    - destillaua o destillava
+    - destillaues o destillaves
+    - destillaue o destillave
+    - destillàuem o destillàvem
+    - destillàuetz o destillàvetz
+    - destillauen o destillaven
+    plus-que-perfècte:
+    - auia destillat
+    - auies destillat
+    - auie destillat
+    - auíem destillat
+    - auíetz destillat
+    - auien destillat
+    preterit:
+    - destillè
+    - destillès o destillères
+    - destillèc
+    - destillèrem
+    - destillèretz
+    - destillèren
+    preterit anterior:
+    - auí destillat
+    - auís destillat
+    - auec destillat
+    - auérem destillat
+    - auéretz destillat
+    - auren destillat
+    futur:
+    - destillarè
+    - destillaràs
+    - destillarà
+    - destillaram
+    - destillaratz
+    - destillaràn
+    futur anterior:
+    - aurè destillat
+    - auràs destillat
+    - aurà destillat
+    - aurem destillat
+    - auretz destillat
+    - auràn destillat
+  subjunctiu:
+    present:
+    - destillaria
+    - destillaries
+    - destillarie
+    - destillaríem
+    - destillaríetz
+    - destillarien
+    passat compausat:
+    - auria destillat
+    - auries destillat
+    - aurie destillat
+    - auríem destillat
+    - auríetz destillat
+    - aurien destillat
+  imperatiu:
+    present:
+    - destilla
+    - destilles
+    - destille
+    - destillem
+    - destilletz
+    - destillen
+    passat compausat:
+    - aja destillat
+    - ages destillat
+    - age destillat
+    - ajam destillat
+    - ajatz destillat
+    - agen destillat
+    imperfècte:
+    - destillèssa
+    - destillèsses
+    - destillèsse
+    - destillèssem
+    - destillèssetz
+    - destillèssen
+    plus-que-perfècte:
+    - auessa destillat
+    - auesses destillat
+    - auesse destillat
+    - auéssem destillat
+    - auéssetz destillat
+    - auessen destillat
+notes: ''

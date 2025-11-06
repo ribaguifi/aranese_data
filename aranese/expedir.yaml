@@ -1,0 +1,105 @@
+verb: expedir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - expedisqui
+    - expedisses
+    - expedís
+    - expedim
+    - expeditz
+    - expedissen
+    passat compausat:
+    - è expedit
+    - as expedit
+    - a expedit
+    - auem expedit
+    - auetz expedit
+    - an expedit
+    imperfècte:
+    - expedia o expediva
+    - expedies o expedives
+    - expedie o expedive
+    - expedíem o expedívem
+    - expedíetz o expedívetz
+    - expedien o expediven
+    plus-que-perfècte:
+    - auia expedit
+    - auies expedit
+    - auie expedit
+    - auíem expedit
+    - auíetz expedit
+    - auien expedit
+    preterit:
+    - expedí
+    - expedís o expedires
+    - expedic
+    - expedírem
+    - expedíretz
+    - expediren
+    preterit anterior:
+    - auí expedit
+    - auís expedit
+    - auec expedit
+    - auérem expedit
+    - auéretz expedit
+    - auren expedit
+    futur:
+    - expedirè
+    - expediràs
+    - expedirà
+    - expediram
+    - expediratz
+    - expediràn
+    futur anterior:
+    - aurè expedit
+    - auràs expedit
+    - aurà expedit
+    - aurem expedit
+    - auretz expedit
+    - auràn expedit
+  subjunctiu:
+    present:
+    - expediria
+    - expediries
+    - expedirie
+    - expediríem
+    - expediríetz
+    - expedirien
+    passat compausat:
+    - auria expedit
+    - auries expedit
+    - aurie expedit
+    - auríem expedit
+    - auríetz expedit
+    - aurien expedit
+  imperatiu:
+    present:
+    - expedisca
+    - expedisques
+    - expedisque
+    - expedigam
+    - expedigatz
+    - expedisquen
+    passat compausat:
+    - aja expedit
+    - ages expedit
+    - age expedit
+    - ajam expedit
+    - ajatz expedit
+    - agen expedit
+    imperfècte:
+    - expedissa
+    - expedisses
+    - expedisse
+    - expedíssem
+    - expedíssetz
+    - expedissen
+    plus-que-perfècte:
+    - auessa expedit
+    - auesses expedit
+    - auesse expedit
+    - auéssem expedit
+    - auéssetz expedit
+    - auessen expedit
+notes: ''

@@ -1,0 +1,105 @@
+verb: allegar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - allègui
+    - allègues
+    - allègue
+    - allegam
+    - allegatz
+    - allèguen
+    passat compausat:
+    - è allegat
+    - as allegat
+    - a allegat
+    - auem allegat
+    - auetz allegat
+    - an allegat
+    imperfècte:
+    - allegaua o allegava
+    - allegaues o allegaves
+    - allegaue o allegave
+    - allegàuem o allegàvem
+    - allegàuetz o allegàvetz
+    - allegauen o allegaven
+    plus-que-perfècte:
+    - auia allegat
+    - auies allegat
+    - auie allegat
+    - auíem allegat
+    - auíetz allegat
+    - auien allegat
+    preterit:
+    - alleguè
+    - alleguès o alleguères
+    - alleguèc
+    - alleguèm
+    - alleguètz
+    - alleguèren
+    preterit anterior:
+    - auí allegat
+    - auís allegat
+    - auec allegat
+    - auérem allegat
+    - auéretz allegat
+    - auren allegat
+    futur:
+    - allegarè
+    - allegaràs
+    - allegarà
+    - allegaram
+    - allegaratz
+    - allegaràn
+    futur anterior:
+    - aurè allegat
+    - auràs allegat
+    - aurà allegat
+    - aurem allegat
+    - auretz allegat
+    - auràn allegat
+  subjunctiu:
+    present:
+    - allegaria
+    - allegaries
+    - allegarie
+    - allegaríem
+    - allegaríetz
+    - allegarien
+    passat compausat:
+    - auria allegat
+    - auries allegat
+    - aurie allegat
+    - auríem allegat
+    - auríetz allegat
+    - aurien allegat
+  imperatiu:
+    present:
+    - allèga
+    - allègues
+    - allègue
+    - alleguem
+    - alleguetz
+    - allèguen
+    passat compausat:
+    - aja allegat
+    - ages allegat
+    - age allegat
+    - ajam allegat
+    - ajatz allegat
+    - agen allegat
+    imperfècte:
+    - alleguèssa
+    - alleguèsses
+    - alleguèsse
+    - alleguèssem
+    - alleguèssetz
+    - alleguèssen
+    plus-que-perfècte:
+    - auessa allegat
+    - auesses allegat
+    - auesse allegat
+    - auéssem allegat
+    - auéssetz allegat
+    - auessen allegat
+notes: ''

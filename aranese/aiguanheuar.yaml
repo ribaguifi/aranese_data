@@ -1,0 +1,105 @@
+verb: aiguanheuar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aiguanhèui
+    - aiguanhèues
+    - aiguanhèue
+    - aiguanheuam
+    - aiguanheuatz
+    - aiguanhèuen
+    passat compausat:
+    - è aiguanheuat
+    - as aiguanheuat
+    - a aiguanheuat
+    - auem aiguanheuat
+    - auetz aiguanheuat
+    - an aiguanheuat
+    imperfècte:
+    - aiguanheuaua o aiguanheuava
+    - aiguanheuaues o aiguanheuaves
+    - aiguanheuaue o aiguanheuave
+    - aiguanheuàuem o aiguanheuàvem
+    - aiguanheuàuetz o aiguanheuàvetz
+    - aiguanheuauen o aiguanheuaven
+    plus-que-perfècte:
+    - auia aiguanheuat
+    - auies aiguanheuat
+    - auie aiguanheuat
+    - auíem aiguanheuat
+    - auíetz aiguanheuat
+    - auien aiguanheuat
+    preterit:
+    - aiguanheuè
+    - aiguanheuès o aiguanheuères
+    - aiguanheuèc
+    - aiguanheuèrem
+    - aiguanheuèretz
+    - aiguanheuèren
+    preterit anterior:
+    - auí aiguanheuat
+    - auís aiguanheuat
+    - auec aiguanheuat
+    - auérem aiguanheuat
+    - auéretz aiguanheuat
+    - auren aiguanheuat
+    futur:
+    - aiguanheuarè
+    - aiguanheuaràs
+    - aiguanheuarà
+    - aiguanheuaram
+    - aiguanheuaratz
+    - aiguanheuaràn
+    futur anterior:
+    - aurè aiguanheuat
+    - auràs aiguanheuat
+    - aurà aiguanheuat
+    - aurem aiguanheuat
+    - auretz aiguanheuat
+    - auràn aiguanheuat
+  subjunctiu:
+    present:
+    - aiguanheuaria
+    - aiguanheuaries
+    - aiguanheuarie
+    - aiguanheuaríem
+    - aiguanheuaríetz
+    - aiguanheuarien
+    passat compausat:
+    - auria aiguanheuat
+    - auries aiguanheuat
+    - aurie aiguanheuat
+    - auríem aiguanheuat
+    - auríetz aiguanheuat
+    - aurien aiguanheuat
+  imperatiu:
+    present:
+    - aiguanhèua
+    - aiguanhèues
+    - aiguanhèue
+    - aiguanheuem
+    - aiguanheuetz
+    - aiguanhèuen
+    passat compausat:
+    - aja aiguanheuat
+    - ages aiguanheuat
+    - age aiguanheuat
+    - ajam aiguanheuat
+    - ajatz aiguanheuat
+    - agen aiguanheuat
+    imperfècte:
+    - aiguanheuèssa
+    - aiguanheuèsses
+    - aiguanheuèsse
+    - aiguanheuèssem
+    - aiguanheuèssetz
+    - aiguanheuèssen
+    plus-que-perfècte:
+    - auessa aiguanheuat
+    - auesses aiguanheuat
+    - auesse aiguanheuat
+    - auéssem aiguanheuat
+    - auéssetz aiguanheuat
+    - auessen aiguanheuat
+notes: ''

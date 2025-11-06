@@ -1,0 +1,105 @@
+verb: escaudar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - escaudi
+    - escaudes
+    - escaude
+    - escaudam
+    - escaudatz
+    - escauden
+    passat compausat:
+    - è escaudat
+    - as escaudat
+    - a escaudat
+    - auem escaudat
+    - auetz escaudat
+    - an escaudat
+    imperfècte:
+    - escaudaua o escaudava
+    - escaudaues o escaudaves
+    - escaudaue o escaudave
+    - escaudàuem o escaudàvem
+    - escaudàuetz o escaudàvetz
+    - escaudauen o escaudaven
+    plus-que-perfècte:
+    - auia escaudat
+    - auies escaudat
+    - auie escaudat
+    - auíem escaudat
+    - auíetz escaudat
+    - auien escaudat
+    preterit:
+    - escaudè
+    - escaudès o escaudères
+    - escaudèc
+    - escaudèrem
+    - escaudèretz
+    - escaudèren
+    preterit anterior:
+    - auí escaudat
+    - auís escaudat
+    - auec escaudat
+    - auérem escaudat
+    - auéretz escaudat
+    - auren escaudat
+    futur:
+    - escaudarè
+    - escaudaràs
+    - escaudarà
+    - escaudaram
+    - escaudaratz
+    - escaudaràn
+    futur anterior:
+    - aurè escaudat
+    - auràs escaudat
+    - aurà escaudat
+    - aurem escaudat
+    - auretz escaudat
+    - auràn escaudat
+  subjunctiu:
+    present:
+    - escaudaria
+    - escaudaries
+    - escaudarie
+    - escaudaríem
+    - escaudaríetz
+    - escaudarien
+    passat compausat:
+    - auria escaudat
+    - auries escaudat
+    - aurie escaudat
+    - auríem escaudat
+    - auríetz escaudat
+    - aurien escaudat
+  imperatiu:
+    present:
+    - escauda
+    - escaudes
+    - escaude
+    - escaudem
+    - escaudetz
+    - escauden
+    passat compausat:
+    - aja escaudat
+    - ages escaudat
+    - age escaudat
+    - ajam escaudat
+    - ajatz escaudat
+    - agen escaudat
+    imperfècte:
+    - escaudèssa
+    - escaudèsses
+    - escaudèsse
+    - escaudèssem
+    - escaudèssetz
+    - escaudèssen
+    plus-que-perfècte:
+    - auessa escaudat
+    - auesses escaudat
+    - auesse escaudat
+    - auéssem escaudat
+    - auéssetz escaudat
+    - auessen escaudat
+notes: ''

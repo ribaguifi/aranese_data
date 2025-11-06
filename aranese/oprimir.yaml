@@ -1,0 +1,105 @@
+verb: oprimir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - oprimisqui
+    - oprimisses
+    - oprimís
+    - oprimim
+    - oprimitz
+    - oprimissen
+    passat compausat:
+    - è oprimit
+    - as oprimit
+    - a oprimit
+    - auem oprimit
+    - auetz oprimit
+    - an oprimit
+    imperfècte:
+    - oprimia o oprimiva
+    - oprimies o oprimives
+    - oprimie o oprimive
+    - oprimíem o oprimívem
+    - oprimíetz o oprimívetz
+    - oprimien o oprimiven
+    plus-que-perfècte:
+    - auia oprimit
+    - auies oprimit
+    - auie oprimit
+    - auíem oprimit
+    - auíetz oprimit
+    - auien oprimit
+    preterit:
+    - oprimí
+    - oprimís o oprimires
+    - oprimic
+    - oprimírem
+    - oprimíretz
+    - oprimiren
+    preterit anterior:
+    - auí oprimit
+    - auís oprimit
+    - auec oprimit
+    - auérem oprimit
+    - auéretz oprimit
+    - auren oprimit
+    futur:
+    - oprimirè
+    - oprimiràs
+    - oprimirà
+    - oprimiram
+    - oprimiratz
+    - oprimiràn
+    futur anterior:
+    - aurè oprimit
+    - auràs oprimit
+    - aurà oprimit
+    - aurem oprimit
+    - auretz oprimit
+    - auràn oprimit
+  subjunctiu:
+    present:
+    - oprimiria
+    - oprimiries
+    - oprimirie
+    - oprimiríem
+    - oprimiríetz
+    - oprimirien
+    passat compausat:
+    - auria oprimit
+    - auries oprimit
+    - aurie oprimit
+    - auríem oprimit
+    - auríetz oprimit
+    - aurien oprimit
+  imperatiu:
+    present:
+    - oprimisca
+    - oprimisques
+    - oprimisque
+    - oprimigam
+    - oprimigatz
+    - oprimisquen
+    passat compausat:
+    - aja oprimit
+    - ages oprimit
+    - age oprimit
+    - ajam oprimit
+    - ajatz oprimit
+    - agen oprimit
+    imperfècte:
+    - oprimissa
+    - oprimisses
+    - oprimisse
+    - oprimíssem
+    - oprimíssetz
+    - oprimissen
+    plus-que-perfècte:
+    - auessa oprimit
+    - auesses oprimit
+    - auesse oprimit
+    - auéssem oprimit
+    - auéssetz oprimit
+    - auessen oprimit
+notes: ''

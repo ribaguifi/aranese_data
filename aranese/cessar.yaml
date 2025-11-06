@@ -1,0 +1,105 @@
+verb: cessar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - cessi
+    - cesses
+    - cesse
+    - cessam
+    - cessatz
+    - cessen
+    passat compausat:
+    - è cessat
+    - as cessat
+    - a cessat
+    - auem cessat
+    - auetz cessat
+    - an cessat
+    imperfècte:
+    - cessaua o cessava
+    - cessaues o cessaves
+    - cessaue o cessave
+    - cessàuem o cessàvem
+    - cessàuetz o cessàvetz
+    - cessauen o cessaven
+    plus-que-perfècte:
+    - auia cessat
+    - auies cessat
+    - auie cessat
+    - auíem cessat
+    - auíetz cessat
+    - auien cessat
+    preterit:
+    - cessè
+    - cessès o cessères
+    - cessèc
+    - cessèrem
+    - cessèretz
+    - cessèren
+    preterit anterior:
+    - auí cessat
+    - auís cessat
+    - auec cessat
+    - auérem cessat
+    - auéretz cessat
+    - auren cessat
+    futur:
+    - cessarè
+    - cessaràs
+    - cessarà
+    - cessaram
+    - cessaratz
+    - cessaràn
+    futur anterior:
+    - aurè cessat
+    - auràs cessat
+    - aurà cessat
+    - aurem cessat
+    - auretz cessat
+    - auràn cessat
+  subjunctiu:
+    present:
+    - cessaria
+    - cessaries
+    - cessarie
+    - cessaríem
+    - cessaríetz
+    - cessarien
+    passat compausat:
+    - auria cessat
+    - auries cessat
+    - aurie cessat
+    - auríem cessat
+    - auríetz cessat
+    - aurien cessat
+  imperatiu:
+    present:
+    - cessa
+    - cesses
+    - cesse
+    - cessem
+    - cessetz
+    - cessen
+    passat compausat:
+    - aja cessat
+    - ages cessat
+    - age cessat
+    - ajam cessat
+    - ajatz cessat
+    - agen cessat
+    imperfècte:
+    - cessèssa
+    - cessèsses
+    - cessèsse
+    - cessèssem
+    - cessèssetz
+    - cessèssen
+    plus-que-perfècte:
+    - auessa cessat
+    - auesses cessat
+    - auesse cessat
+    - auéssem cessat
+    - auéssetz cessat
+    - auessen cessat
+notes: ''

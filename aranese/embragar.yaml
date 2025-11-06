@@ -1,0 +1,105 @@
+verb: embragar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - embragui
+    - embragues
+    - embrague
+    - embragam
+    - embragatz
+    - embraguen
+    passat compausat:
+    - è embragat
+    - as embragat
+    - a embragat
+    - auem embragat
+    - auetz embragat
+    - an embragat
+    imperfècte:
+    - embragaua o embragava
+    - embragaues o embragaves
+    - embragaue o embragave
+    - embragàuem o embragàvem
+    - embragàuetz o embragàvetz
+    - embragauen o embragaven
+    plus-que-perfècte:
+    - auia embragat
+    - auies embragat
+    - auie embragat
+    - auíem embragat
+    - auíetz embragat
+    - auien embragat
+    preterit:
+    - embraguè
+    - embraguès o embraguères
+    - embraguèc
+    - embraguèm
+    - embraguètz
+    - embraguèren
+    preterit anterior:
+    - auí embragat
+    - auís embragat
+    - auec embragat
+    - auérem embragat
+    - auéretz embragat
+    - auren embragat
+    futur:
+    - embragarè
+    - embragaràs
+    - embragarà
+    - embragaram
+    - embragaratz
+    - embragaràn
+    futur anterior:
+    - aurè embragat
+    - auràs embragat
+    - aurà embragat
+    - aurem embragat
+    - auretz embragat
+    - auràn embragat
+  subjunctiu:
+    present:
+    - embragaria
+    - embragaries
+    - embragarie
+    - embragaríem
+    - embragaríetz
+    - embragarien
+    passat compausat:
+    - auria embragat
+    - auries embragat
+    - aurie embragat
+    - auríem embragat
+    - auríetz embragat
+    - aurien embragat
+  imperatiu:
+    present:
+    - embraga
+    - embragues
+    - embrague
+    - embraguem
+    - embraguetz
+    - embraguen
+    passat compausat:
+    - aja embragat
+    - ages embragat
+    - age embragat
+    - ajam embragat
+    - ajatz embragat
+    - agen embragat
+    imperfècte:
+    - embraguèssa
+    - embraguèsses
+    - embraguèsse
+    - embraguèssem
+    - embraguèssetz
+    - embraguèssen
+    plus-que-perfècte:
+    - auessa embragat
+    - auesses embragat
+    - auesse embragat
+    - auéssem embragat
+    - auéssetz embragat
+    - auessen embragat
+notes: ''

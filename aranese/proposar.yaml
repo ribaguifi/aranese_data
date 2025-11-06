@@ -1,0 +1,105 @@
+verb: proposar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - propòsi
+    - propòses
+    - propòse
+    - proposam
+    - proposatz
+    - propòsen
+    passat compausat:
+    - è proposat
+    - as proposat
+    - a proposat
+    - auem proposat
+    - auetz proposat
+    - an proposat
+    imperfècte:
+    - proposaua o proposava
+    - proposaues o proposaves
+    - proposaue o proposave
+    - proposàuem o proposàvem
+    - proposàuetz o proposàvetz
+    - proposauen o proposaven
+    plus-que-perfècte:
+    - auia proposat
+    - auies proposat
+    - auie proposat
+    - auíem proposat
+    - auíetz proposat
+    - auien proposat
+    preterit:
+    - proposè
+    - proposès o proposères
+    - proposèc
+    - proposèrem
+    - proposèretz
+    - proposèren
+    preterit anterior:
+    - auí proposat
+    - auís proposat
+    - auec proposat
+    - auérem proposat
+    - auéretz proposat
+    - auren proposat
+    futur:
+    - proposarè
+    - proposaràs
+    - proposarà
+    - proposaram
+    - proposaratz
+    - proposaràn
+    futur anterior:
+    - aurè proposat
+    - auràs proposat
+    - aurà proposat
+    - aurem proposat
+    - auretz proposat
+    - auràn proposat
+  subjunctiu:
+    present:
+    - proposaria
+    - proposaries
+    - proposarie
+    - proposaríem
+    - proposaríetz
+    - proposarien
+    passat compausat:
+    - auria proposat
+    - auries proposat
+    - aurie proposat
+    - auríem proposat
+    - auríetz proposat
+    - aurien proposat
+  imperatiu:
+    present:
+    - propòsa
+    - propòses
+    - propòse
+    - proposem
+    - proposetz
+    - propòsen
+    passat compausat:
+    - aja proposat
+    - ages proposat
+    - age proposat
+    - ajam proposat
+    - ajatz proposat
+    - agen proposat
+    imperfècte:
+    - proposèssa
+    - proposèsses
+    - proposèsse
+    - proposèssem
+    - proposèssetz
+    - proposèssen
+    plus-que-perfècte:
+    - auessa proposat
+    - auesses proposat
+    - auesse proposat
+    - auéssem proposat
+    - auéssetz proposat
+    - auessen proposat
+notes: ''

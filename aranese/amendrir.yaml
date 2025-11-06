@@ -1,0 +1,105 @@
+verb: amendrir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - amendrisqui
+    - amendrisses
+    - amendrís
+    - amendrim
+    - amendritz
+    - amendrissen
+    passat compausat:
+    - è amendrit
+    - as amendrit
+    - a amendrit
+    - auem amendrit
+    - auetz amendrit
+    - an amendrit
+    imperfècte:
+    - amendria o amendriva
+    - amendries o amendrives
+    - amendrie o amendrive
+    - amendríem o amendrívem
+    - amendríetz o amendrívetz
+    - amendrien o amendriven
+    plus-que-perfècte:
+    - auia amendrit
+    - auies amendrit
+    - auie amendrit
+    - auíem amendrit
+    - auíetz amendrit
+    - auien amendrit
+    preterit:
+    - amendrí
+    - amendrís o amendrires
+    - amendric
+    - amendrírem
+    - amendríretz
+    - amendriren
+    preterit anterior:
+    - auí amendrit
+    - auís amendrit
+    - auec amendrit
+    - auérem amendrit
+    - auéretz amendrit
+    - auren amendrit
+    futur:
+    - amendrirè
+    - amendriràs
+    - amendrirà
+    - amendriram
+    - amendriratz
+    - amendriràn
+    futur anterior:
+    - aurè amendrit
+    - auràs amendrit
+    - aurà amendrit
+    - aurem amendrit
+    - auretz amendrit
+    - auràn amendrit
+  subjunctiu:
+    present:
+    - amendriria
+    - amendriries
+    - amendririe
+    - amendriríem
+    - amendriríetz
+    - amendririen
+    passat compausat:
+    - auria amendrit
+    - auries amendrit
+    - aurie amendrit
+    - auríem amendrit
+    - auríetz amendrit
+    - aurien amendrit
+  imperatiu:
+    present:
+    - amendrisca
+    - amendrisques
+    - amendrisque
+    - amendrigam
+    - amendrigatz
+    - amendrisquen
+    passat compausat:
+    - aja amendrit
+    - ages amendrit
+    - age amendrit
+    - ajam amendrit
+    - ajatz amendrit
+    - agen amendrit
+    imperfècte:
+    - amendrissa
+    - amendrisses
+    - amendrisse
+    - amendríssem
+    - amendríssetz
+    - amendrissen
+    plus-que-perfècte:
+    - auessa amendrit
+    - auesses amendrit
+    - auesse amendrit
+    - auéssem amendrit
+    - auéssetz amendrit
+    - auessen amendrit
+notes: ''

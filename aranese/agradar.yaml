@@ -1,0 +1,105 @@
+verb: agradar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - agradi
+    - agrades
+    - agrade
+    - agradam
+    - agradatz
+    - agraden
+    passat compausat:
+    - è agradat
+    - as agradat
+    - a agradat
+    - auem agradat
+    - auetz agradat
+    - an agradat
+    imperfècte:
+    - agradaua o agradava
+    - agradaues o agradaves
+    - agradaue o agradave
+    - agradàuem o agradàvem
+    - agradàuetz o agradàvetz
+    - agradauen o agradaven
+    plus-que-perfècte:
+    - auia agradat
+    - auies agradat
+    - auie agradat
+    - auíem agradat
+    - auíetz agradat
+    - auien agradat
+    preterit:
+    - agradè
+    - agradès o agradères
+    - agradèc
+    - agradèrem
+    - agradèretz
+    - agradèren
+    preterit anterior:
+    - auí agradat
+    - auís agradat
+    - auec agradat
+    - auérem agradat
+    - auéretz agradat
+    - auren agradat
+    futur:
+    - agradarè
+    - agradaràs
+    - agradarà
+    - agradaram
+    - agradaratz
+    - agradaràn
+    futur anterior:
+    - aurè agradat
+    - auràs agradat
+    - aurà agradat
+    - aurem agradat
+    - auretz agradat
+    - auràn agradat
+  subjunctiu:
+    present:
+    - agradaria
+    - agradaries
+    - agradarie
+    - agradaríem
+    - agradaríetz
+    - agradarien
+    passat compausat:
+    - auria agradat
+    - auries agradat
+    - aurie agradat
+    - auríem agradat
+    - auríetz agradat
+    - aurien agradat
+  imperatiu:
+    present:
+    - agrada
+    - agrades
+    - agrade
+    - agradem
+    - agradetz
+    - agraden
+    passat compausat:
+    - aja agradat
+    - ages agradat
+    - age agradat
+    - ajam agradat
+    - ajatz agradat
+    - agen agradat
+    imperfècte:
+    - agradèssa
+    - agradèsses
+    - agradèsse
+    - agradèssem
+    - agradèssetz
+    - agradèssen
+    plus-que-perfècte:
+    - auessa agradat
+    - auesses agradat
+    - auesse agradat
+    - auéssem agradat
+    - auéssetz agradat
+    - auessen agradat
+notes: ''

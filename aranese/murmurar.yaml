@@ -1,0 +1,105 @@
+verb: murmurar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - murmuri
+    - murmures
+    - murmure
+    - murmuram
+    - murmuratz
+    - murmuren
+    passat compausat:
+    - è murmurat
+    - as murmurat
+    - a murmurat
+    - auem murmurat
+    - auetz murmurat
+    - an murmurat
+    imperfècte:
+    - murmuraua o murmurava
+    - murmuraues o murmuraves
+    - murmuraue o murmurave
+    - murmuràuem o murmuràvem
+    - murmuràuetz o murmuràvetz
+    - murmurauen o murmuraven
+    plus-que-perfècte:
+    - auia murmurat
+    - auies murmurat
+    - auie murmurat
+    - auíem murmurat
+    - auíetz murmurat
+    - auien murmurat
+    preterit:
+    - murmurè
+    - murmurès o murmurères
+    - murmurèc
+    - murmurèrem
+    - murmurèretz
+    - murmurèren
+    preterit anterior:
+    - auí murmurat
+    - auís murmurat
+    - auec murmurat
+    - auérem murmurat
+    - auéretz murmurat
+    - auren murmurat
+    futur:
+    - murmurarè
+    - murmuraràs
+    - murmurarà
+    - murmuraram
+    - murmuraratz
+    - murmuraràn
+    futur anterior:
+    - aurè murmurat
+    - auràs murmurat
+    - aurà murmurat
+    - aurem murmurat
+    - auretz murmurat
+    - auràn murmurat
+  subjunctiu:
+    present:
+    - murmuraria
+    - murmuraries
+    - murmurarie
+    - murmuraríem
+    - murmuraríetz
+    - murmurarien
+    passat compausat:
+    - auria murmurat
+    - auries murmurat
+    - aurie murmurat
+    - auríem murmurat
+    - auríetz murmurat
+    - aurien murmurat
+  imperatiu:
+    present:
+    - murmura
+    - murmures
+    - murmure
+    - murmurem
+    - murmuretz
+    - murmuren
+    passat compausat:
+    - aja murmurat
+    - ages murmurat
+    - age murmurat
+    - ajam murmurat
+    - ajatz murmurat
+    - agen murmurat
+    imperfècte:
+    - murmurèssa
+    - murmurèsses
+    - murmurèsse
+    - murmurèssem
+    - murmurèssetz
+    - murmurèssen
+    plus-que-perfècte:
+    - auessa murmurat
+    - auesses murmurat
+    - auesse murmurat
+    - auéssem murmurat
+    - auéssetz murmurat
+    - auessen murmurat
+notes: ''

@@ -1,0 +1,105 @@
+verb: gratar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - grati
+    - grates
+    - grate
+    - gratam
+    - gratatz
+    - graten
+    passat compausat:
+    - è gratat
+    - as gratat
+    - a gratat
+    - auem gratat
+    - auetz gratat
+    - an gratat
+    imperfècte:
+    - grataua o gratava
+    - grataues o grataves
+    - grataue o gratave
+    - gratàuem o gratàvem
+    - gratàuetz o gratàvetz
+    - gratauen o grataven
+    plus-que-perfècte:
+    - auia gratat
+    - auies gratat
+    - auie gratat
+    - auíem gratat
+    - auíetz gratat
+    - auien gratat
+    preterit:
+    - gratè
+    - gratès o gratères
+    - gratèc
+    - gratèrem
+    - gratèretz
+    - gratèren
+    preterit anterior:
+    - auí gratat
+    - auís gratat
+    - auec gratat
+    - auérem gratat
+    - auéretz gratat
+    - auren gratat
+    futur:
+    - gratarè
+    - grataràs
+    - gratarà
+    - grataram
+    - grataratz
+    - grataràn
+    futur anterior:
+    - aurè gratat
+    - auràs gratat
+    - aurà gratat
+    - aurem gratat
+    - auretz gratat
+    - auràn gratat
+  subjunctiu:
+    present:
+    - grataria
+    - grataries
+    - gratarie
+    - grataríem
+    - grataríetz
+    - gratarien
+    passat compausat:
+    - auria gratat
+    - auries gratat
+    - aurie gratat
+    - auríem gratat
+    - auríetz gratat
+    - aurien gratat
+  imperatiu:
+    present:
+    - grata
+    - grates
+    - grate
+    - gratem
+    - gratetz
+    - graten
+    passat compausat:
+    - aja gratat
+    - ages gratat
+    - age gratat
+    - ajam gratat
+    - ajatz gratat
+    - agen gratat
+    imperfècte:
+    - gratèssa
+    - gratèsses
+    - gratèsse
+    - gratèssem
+    - gratèssetz
+    - gratèssen
+    plus-que-perfècte:
+    - auessa gratat
+    - auesses gratat
+    - auesse gratat
+    - auéssem gratat
+    - auéssetz gratat
+    - auessen gratat
+notes: ''

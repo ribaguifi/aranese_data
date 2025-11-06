@@ -1,0 +1,105 @@
+verb: fraudar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - fraudi
+    - fraudes
+    - fraude
+    - fraudam
+    - fraudatz
+    - frauden
+    passat compausat:
+    - è fraudat
+    - as fraudat
+    - a fraudat
+    - auem fraudat
+    - auetz fraudat
+    - an fraudat
+    imperfècte:
+    - fraudaua o fraudava
+    - fraudaues o fraudaves
+    - fraudaue o fraudave
+    - fraudàuem o fraudàvem
+    - fraudàuetz o fraudàvetz
+    - fraudauen o fraudaven
+    plus-que-perfècte:
+    - auia fraudat
+    - auies fraudat
+    - auie fraudat
+    - auíem fraudat
+    - auíetz fraudat
+    - auien fraudat
+    preterit:
+    - fraudè
+    - fraudès o fraudères
+    - fraudèc
+    - fraudèrem
+    - fraudèretz
+    - fraudèren
+    preterit anterior:
+    - auí fraudat
+    - auís fraudat
+    - auec fraudat
+    - auérem fraudat
+    - auéretz fraudat
+    - auren fraudat
+    futur:
+    - fraudarè
+    - fraudaràs
+    - fraudarà
+    - fraudaram
+    - fraudaratz
+    - fraudaràn
+    futur anterior:
+    - aurè fraudat
+    - auràs fraudat
+    - aurà fraudat
+    - aurem fraudat
+    - auretz fraudat
+    - auràn fraudat
+  subjunctiu:
+    present:
+    - fraudaria
+    - fraudaries
+    - fraudarie
+    - fraudaríem
+    - fraudaríetz
+    - fraudarien
+    passat compausat:
+    - auria fraudat
+    - auries fraudat
+    - aurie fraudat
+    - auríem fraudat
+    - auríetz fraudat
+    - aurien fraudat
+  imperatiu:
+    present:
+    - frauda
+    - fraudes
+    - fraude
+    - fraudem
+    - fraudetz
+    - frauden
+    passat compausat:
+    - aja fraudat
+    - ages fraudat
+    - age fraudat
+    - ajam fraudat
+    - ajatz fraudat
+    - agen fraudat
+    imperfècte:
+    - fraudèssa
+    - fraudèsses
+    - fraudèsse
+    - fraudèssem
+    - fraudèssetz
+    - fraudèssen
+    plus-que-perfècte:
+    - auessa fraudat
+    - auesses fraudat
+    - auesse fraudat
+    - auéssem fraudat
+    - auéssetz fraudat
+    - auessen fraudat
+notes: ''

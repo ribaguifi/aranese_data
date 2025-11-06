@@ -1,0 +1,105 @@
+verb: matisar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - matisi
+    - matises
+    - matise
+    - matisam
+    - matisatz
+    - matisen
+    passat compausat:
+    - è matisat
+    - as matisat
+    - a matisat
+    - auem matisat
+    - auetz matisat
+    - an matisat
+    imperfècte:
+    - matisaua o matisava
+    - matisaues o matisaves
+    - matisaue o matisave
+    - matisàuem o matisàvem
+    - matisàuetz o matisàvetz
+    - matisauen o matisaven
+    plus-que-perfècte:
+    - auia matisat
+    - auies matisat
+    - auie matisat
+    - auíem matisat
+    - auíetz matisat
+    - auien matisat
+    preterit:
+    - matisè
+    - matisès o matisères
+    - matisèc
+    - matisèrem
+    - matisèretz
+    - matisèren
+    preterit anterior:
+    - auí matisat
+    - auís matisat
+    - auec matisat
+    - auérem matisat
+    - auéretz matisat
+    - auren matisat
+    futur:
+    - matisarè
+    - matisaràs
+    - matisarà
+    - matisaram
+    - matisaratz
+    - matisaràn
+    futur anterior:
+    - aurè matisat
+    - auràs matisat
+    - aurà matisat
+    - aurem matisat
+    - auretz matisat
+    - auràn matisat
+  subjunctiu:
+    present:
+    - matisaria
+    - matisaries
+    - matisarie
+    - matisaríem
+    - matisaríetz
+    - matisarien
+    passat compausat:
+    - auria matisat
+    - auries matisat
+    - aurie matisat
+    - auríem matisat
+    - auríetz matisat
+    - aurien matisat
+  imperatiu:
+    present:
+    - matisa
+    - matises
+    - matise
+    - matisem
+    - matisetz
+    - matisen
+    passat compausat:
+    - aja matisat
+    - ages matisat
+    - age matisat
+    - ajam matisat
+    - ajatz matisat
+    - agen matisat
+    imperfècte:
+    - matisèssa
+    - matisèsses
+    - matisèsse
+    - matisèssem
+    - matisèssetz
+    - matisèssen
+    plus-que-perfècte:
+    - auessa matisat
+    - auesses matisat
+    - auesse matisat
+    - auéssem matisat
+    - auéssetz matisat
+    - auessen matisat
+notes: ''

@@ -1,0 +1,105 @@
+verb: amermar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - amermi
+    - amermes
+    - amerme
+    - amermam
+    - amermatz
+    - amermen
+    passat compausat:
+    - è amermat
+    - as amermat
+    - a amermat
+    - auem amermat
+    - auetz amermat
+    - an amermat
+    imperfècte:
+    - amermaua o amermava
+    - amermaues o amermaves
+    - amermaue o amermave
+    - amermàuem o amermàvem
+    - amermàuetz o amermàvetz
+    - amermauen o amermaven
+    plus-que-perfècte:
+    - auia amermat
+    - auies amermat
+    - auie amermat
+    - auíem amermat
+    - auíetz amermat
+    - auien amermat
+    preterit:
+    - amermè
+    - amermès o amermères
+    - amermèc
+    - amermèrem
+    - amermèretz
+    - amermèren
+    preterit anterior:
+    - auí amermat
+    - auís amermat
+    - auec amermat
+    - auérem amermat
+    - auéretz amermat
+    - auren amermat
+    futur:
+    - amermarè
+    - amermaràs
+    - amermarà
+    - amermaram
+    - amermaratz
+    - amermaràn
+    futur anterior:
+    - aurè amermat
+    - auràs amermat
+    - aurà amermat
+    - aurem amermat
+    - auretz amermat
+    - auràn amermat
+  subjunctiu:
+    present:
+    - amermaria
+    - amermaries
+    - amermarie
+    - amermaríem
+    - amermaríetz
+    - amermarien
+    passat compausat:
+    - auria amermat
+    - auries amermat
+    - aurie amermat
+    - auríem amermat
+    - auríetz amermat
+    - aurien amermat
+  imperatiu:
+    present:
+    - amerma
+    - amermes
+    - amerme
+    - amermem
+    - amermetz
+    - amermen
+    passat compausat:
+    - aja amermat
+    - ages amermat
+    - age amermat
+    - ajam amermat
+    - ajatz amermat
+    - agen amermat
+    imperfècte:
+    - amermèssa
+    - amermèsses
+    - amermèsse
+    - amermèssem
+    - amermèssetz
+    - amermèssen
+    plus-que-perfècte:
+    - auessa amermat
+    - auesses amermat
+    - auesse amermat
+    - auéssem amermat
+    - auéssetz amermat
+    - auessen amermat
+notes: ''

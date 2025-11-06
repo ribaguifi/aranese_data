@@ -1,0 +1,105 @@
+verb: suspéner
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - suspeni
+    - suspenes
+    - suspen
+    - suspenem
+    - suspenetz
+    - suspenen
+    passat compausat:
+    - è suspenut
+    - as suspenut
+    - a suspenut
+    - auem suspenut
+    - auetz suspenut
+    - an suspenut
+    imperfècte:
+    - suspenia o suspeneva
+    - suspenies o suspeneves
+    - suspenie o suspeneve
+    - suspeníem o suspenévem
+    - suspeníetz o suspenévetz
+    - suspenien o suspeneven
+    plus-que-perfècte:
+    - auia suspenut
+    - auies suspenut
+    - auie suspenut
+    - auíem suspenut
+    - auíetz suspenut
+    - auien suspenut
+    preterit:
+    - suspení
+    - suspenís o suspeneres
+    - suspenec
+    - suspenérem
+    - suspenéretz
+    - suspenéren
+    preterit anterior:
+    - auí suspenut
+    - auís suspenut
+    - auec suspenut
+    - auérem suspenut
+    - auéretz suspenut
+    - auren suspenut
+    futur:
+    - suspenerè
+    - suspeneràs
+    - suspenerà
+    - suspeneram
+    - suspeneratz
+    - suspeneràn
+    futur anterior:
+    - aurè suspenut
+    - auràs suspenut
+    - aurà suspenut
+    - aurem suspenut
+    - auretz suspenut
+    - auràn suspenut
+  subjunctiu:
+    present:
+    - suspeneria
+    - suspeneries
+    - suspenerie
+    - suspeneríem
+    - suspeneríetz
+    - suspenerien
+    passat compausat:
+    - auria suspenut
+    - auries suspenut
+    - aurie suspenut
+    - auríem suspenut
+    - auríetz suspenut
+    - aurien suspenut
+  imperatiu:
+    present:
+    - suspena
+    - suspenes
+    - suspene
+    - suspenam
+    - suspenatz
+    - suspenen
+    passat compausat:
+    - aja suspenut
+    - ages suspenut
+    - age suspenut
+    - ajam suspenut
+    - ajatz suspenut
+    - agen suspenut
+    imperfècte:
+    - suspenessa
+    - suspenesses
+    - suspenesse
+    - suspenéssem
+    - suspenéssetz
+    - suspenessen
+    plus-que-perfècte:
+    - auessa suspenut
+    - auesses suspenut
+    - auesse suspenut
+    - auéssem suspenut
+    - auéssetz suspenut
+    - auessen suspenut
+notes: ''

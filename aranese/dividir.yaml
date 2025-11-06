@@ -1,0 +1,105 @@
+verb: dividir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - dividisqui
+    - dividisses
+    - dividís
+    - dividim
+    - dividitz
+    - dividissen
+    passat compausat:
+    - è dividit
+    - as dividit
+    - a dividit
+    - auem dividit
+    - auetz dividit
+    - an dividit
+    imperfècte:
+    - dividia o dividiva
+    - dividies o dividives
+    - dividie o dividive
+    - dividíem o dividívem
+    - dividíetz o dividívetz
+    - dividien o dividiven
+    plus-que-perfècte:
+    - auia dividit
+    - auies dividit
+    - auie dividit
+    - auíem dividit
+    - auíetz dividit
+    - auien dividit
+    preterit:
+    - dividí
+    - dividís o dividires
+    - dividic
+    - dividírem
+    - dividíretz
+    - dividiren
+    preterit anterior:
+    - auí dividit
+    - auís dividit
+    - auec dividit
+    - auérem dividit
+    - auéretz dividit
+    - auren dividit
+    futur:
+    - dividirè
+    - dividiràs
+    - dividirà
+    - dividiram
+    - dividiratz
+    - dividiràn
+    futur anterior:
+    - aurè dividit
+    - auràs dividit
+    - aurà dividit
+    - aurem dividit
+    - auretz dividit
+    - auràn dividit
+  subjunctiu:
+    present:
+    - dividiria
+    - dividiries
+    - dividirie
+    - dividiríem
+    - dividiríetz
+    - dividirien
+    passat compausat:
+    - auria dividit
+    - auries dividit
+    - aurie dividit
+    - auríem dividit
+    - auríetz dividit
+    - aurien dividit
+  imperatiu:
+    present:
+    - dividisca
+    - dividisques
+    - dividisque
+    - dividigam
+    - dividigatz
+    - dividisquen
+    passat compausat:
+    - aja dividit
+    - ages dividit
+    - age dividit
+    - ajam dividit
+    - ajatz dividit
+    - agen dividit
+    imperfècte:
+    - dividissa
+    - dividisses
+    - dividisse
+    - dividíssem
+    - dividíssetz
+    - dividissen
+    plus-que-perfècte:
+    - auessa dividit
+    - auesses dividit
+    - auesse dividit
+    - auéssem dividit
+    - auéssetz dividit
+    - auessen dividit
+notes: ''

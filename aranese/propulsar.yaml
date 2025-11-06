@@ -1,0 +1,105 @@
+verb: propulsar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - propulsi
+    - propulses
+    - propulse
+    - propulsam
+    - propulsatz
+    - propulsen
+    passat compausat:
+    - è propulsat
+    - as propulsat
+    - a propulsat
+    - auem propulsat
+    - auetz propulsat
+    - an propulsat
+    imperfècte:
+    - propulsaua o propulsava
+    - propulsaues o propulsaves
+    - propulsaue o propulsave
+    - propulsàuem o propulsàvem
+    - propulsàuetz o propulsàvetz
+    - propulsauen o propulsaven
+    plus-que-perfècte:
+    - auia propulsat
+    - auies propulsat
+    - auie propulsat
+    - auíem propulsat
+    - auíetz propulsat
+    - auien propulsat
+    preterit:
+    - propulsè
+    - propulsès o propulsères
+    - propulsèc
+    - propulsèrem
+    - propulsèretz
+    - propulsèren
+    preterit anterior:
+    - auí propulsat
+    - auís propulsat
+    - auec propulsat
+    - auérem propulsat
+    - auéretz propulsat
+    - auren propulsat
+    futur:
+    - propulsarè
+    - propulsaràs
+    - propulsarà
+    - propulsaram
+    - propulsaratz
+    - propulsaràn
+    futur anterior:
+    - aurè propulsat
+    - auràs propulsat
+    - aurà propulsat
+    - aurem propulsat
+    - auretz propulsat
+    - auràn propulsat
+  subjunctiu:
+    present:
+    - propulsaria
+    - propulsaries
+    - propulsarie
+    - propulsaríem
+    - propulsaríetz
+    - propulsarien
+    passat compausat:
+    - auria propulsat
+    - auries propulsat
+    - aurie propulsat
+    - auríem propulsat
+    - auríetz propulsat
+    - aurien propulsat
+  imperatiu:
+    present:
+    - propulsa
+    - propulses
+    - propulse
+    - propulsem
+    - propulsetz
+    - propulsen
+    passat compausat:
+    - aja propulsat
+    - ages propulsat
+    - age propulsat
+    - ajam propulsat
+    - ajatz propulsat
+    - agen propulsat
+    imperfècte:
+    - propulsèssa
+    - propulsèsses
+    - propulsèsse
+    - propulsèssem
+    - propulsèssetz
+    - propulsèssen
+    plus-que-perfècte:
+    - auessa propulsat
+    - auesses propulsat
+    - auesse propulsat
+    - auéssem propulsat
+    - auéssetz propulsat
+    - auessen propulsat
+notes: ''

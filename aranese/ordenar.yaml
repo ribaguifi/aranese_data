@@ -1,0 +1,105 @@
+verb: ordenar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ordeni
+    - ordenes
+    - ordene
+    - ordenam
+    - ordenatz
+    - ordenen
+    passat compausat:
+    - è ordenat
+    - as ordenat
+    - a ordenat
+    - auem ordenat
+    - auetz ordenat
+    - an ordenat
+    imperfècte:
+    - ordenaua o ordenava
+    - ordenaues o ordenaves
+    - ordenaue o ordenave
+    - ordenàuem o ordenàvem
+    - ordenàuetz o ordenàvetz
+    - ordenauen o ordenaven
+    plus-que-perfècte:
+    - auia ordenat
+    - auies ordenat
+    - auie ordenat
+    - auíem ordenat
+    - auíetz ordenat
+    - auien ordenat
+    preterit:
+    - ordenè
+    - ordenès o ordenères
+    - ordenèc
+    - ordenèrem
+    - ordenèretz
+    - ordenèren
+    preterit anterior:
+    - auí ordenat
+    - auís ordenat
+    - auec ordenat
+    - auérem ordenat
+    - auéretz ordenat
+    - auren ordenat
+    futur:
+    - ordenarè
+    - ordenaràs
+    - ordenarà
+    - ordenaram
+    - ordenaratz
+    - ordenaràn
+    futur anterior:
+    - aurè ordenat
+    - auràs ordenat
+    - aurà ordenat
+    - aurem ordenat
+    - auretz ordenat
+    - auràn ordenat
+  subjunctiu:
+    present:
+    - ordenaria
+    - ordenaries
+    - ordenarie
+    - ordenaríem
+    - ordenaríetz
+    - ordenarien
+    passat compausat:
+    - auria ordenat
+    - auries ordenat
+    - aurie ordenat
+    - auríem ordenat
+    - auríetz ordenat
+    - aurien ordenat
+  imperatiu:
+    present:
+    - ordena
+    - ordenes
+    - ordene
+    - ordenem
+    - ordenetz
+    - ordenen
+    passat compausat:
+    - aja ordenat
+    - ages ordenat
+    - age ordenat
+    - ajam ordenat
+    - ajatz ordenat
+    - agen ordenat
+    imperfècte:
+    - ordenèssa
+    - ordenèsses
+    - ordenèsse
+    - ordenèssem
+    - ordenèssetz
+    - ordenèssen
+    plus-que-perfècte:
+    - auessa ordenat
+    - auesses ordenat
+    - auesse ordenat
+    - auéssem ordenat
+    - auéssetz ordenat
+    - auessen ordenat
+notes: ''

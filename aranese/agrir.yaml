@@ -1,0 +1,105 @@
+verb: agrir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - agrisqui
+    - agrisses
+    - agrís
+    - agrim
+    - agritz
+    - agrissen
+    passat compausat:
+    - è agrit
+    - as agrit
+    - a agrit
+    - auem agrit
+    - auetz agrit
+    - an agrit
+    imperfècte:
+    - agria o agriva
+    - agries o agrives
+    - agrie o agrive
+    - agríem o agrívem
+    - agríetz o agrívetz
+    - agrien o agriven
+    plus-que-perfècte:
+    - auia agrit
+    - auies agrit
+    - auie agrit
+    - auíem agrit
+    - auíetz agrit
+    - auien agrit
+    preterit:
+    - agrí
+    - agrís o agrires
+    - agric
+    - agrírem
+    - agríretz
+    - agriren
+    preterit anterior:
+    - auí agrit
+    - auís agrit
+    - auec agrit
+    - auérem agrit
+    - auéretz agrit
+    - auren agrit
+    futur:
+    - agrirè
+    - agriràs
+    - agrirà
+    - agriram
+    - agriratz
+    - agriràn
+    futur anterior:
+    - aurè agrit
+    - auràs agrit
+    - aurà agrit
+    - aurem agrit
+    - auretz agrit
+    - auràn agrit
+  subjunctiu:
+    present:
+    - agriria
+    - agriries
+    - agririe
+    - agriríem
+    - agriríetz
+    - agririen
+    passat compausat:
+    - auria agrit
+    - auries agrit
+    - aurie agrit
+    - auríem agrit
+    - auríetz agrit
+    - aurien agrit
+  imperatiu:
+    present:
+    - agrisca
+    - agrisques
+    - agrisque
+    - agrigam
+    - agrigatz
+    - agrisquen
+    passat compausat:
+    - aja agrit
+    - ages agrit
+    - age agrit
+    - ajam agrit
+    - ajatz agrit
+    - agen agrit
+    imperfècte:
+    - agrissa
+    - agrisses
+    - agrisse
+    - agríssem
+    - agríssetz
+    - agrissen
+    plus-que-perfècte:
+    - auessa agrit
+    - auesses agrit
+    - auesse agrit
+    - auéssem agrit
+    - auéssetz agrit
+    - auessen agrit
+notes: ''

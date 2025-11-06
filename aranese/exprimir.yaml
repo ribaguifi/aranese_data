@@ -1,0 +1,105 @@
+verb: exprimir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - exprimisqui
+    - exprimisses
+    - exprimís
+    - exprimim
+    - exprimitz
+    - exprimissen
+    passat compausat:
+    - è exprimit
+    - as exprimit
+    - a exprimit
+    - auem exprimit
+    - auetz exprimit
+    - an exprimit
+    imperfècte:
+    - exprimia o exprimiva
+    - exprimies o exprimives
+    - exprimie o exprimive
+    - exprimíem o exprimívem
+    - exprimíetz o exprimívetz
+    - exprimien o exprimiven
+    plus-que-perfècte:
+    - auia exprimit
+    - auies exprimit
+    - auie exprimit
+    - auíem exprimit
+    - auíetz exprimit
+    - auien exprimit
+    preterit:
+    - exprimí
+    - exprimís o exprimires
+    - exprimic
+    - exprimírem
+    - exprimíretz
+    - exprimiren
+    preterit anterior:
+    - auí exprimit
+    - auís exprimit
+    - auec exprimit
+    - auérem exprimit
+    - auéretz exprimit
+    - auren exprimit
+    futur:
+    - exprimirè
+    - exprimiràs
+    - exprimirà
+    - exprimiram
+    - exprimiratz
+    - exprimiràn
+    futur anterior:
+    - aurè exprimit
+    - auràs exprimit
+    - aurà exprimit
+    - aurem exprimit
+    - auretz exprimit
+    - auràn exprimit
+  subjunctiu:
+    present:
+    - exprimiria
+    - exprimiries
+    - exprimirie
+    - exprimiríem
+    - exprimiríetz
+    - exprimirien
+    passat compausat:
+    - auria exprimit
+    - auries exprimit
+    - aurie exprimit
+    - auríem exprimit
+    - auríetz exprimit
+    - aurien exprimit
+  imperatiu:
+    present:
+    - exprimisca
+    - exprimisques
+    - exprimisque
+    - exprimigam
+    - exprimigatz
+    - exprimisquen
+    passat compausat:
+    - aja exprimit
+    - ages exprimit
+    - age exprimit
+    - ajam exprimit
+    - ajatz exprimit
+    - agen exprimit
+    imperfècte:
+    - exprimissa
+    - exprimisses
+    - exprimisse
+    - exprimíssem
+    - exprimíssetz
+    - exprimissen
+    plus-que-perfècte:
+    - auessa exprimit
+    - auesses exprimit
+    - auesse exprimit
+    - auéssem exprimit
+    - auéssetz exprimit
+    - auessen exprimit
+notes: ''

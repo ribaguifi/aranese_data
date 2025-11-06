@@ -1,0 +1,105 @@
+verb: expropiar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - expròpii
+    - expròpies
+    - expròpie
+    - expropiam
+    - expropiatz
+    - expròpien
+    passat compausat:
+    - è expropiat
+    - as expropiat
+    - a expropiat
+    - auem expropiat
+    - auetz expropiat
+    - an expropiat
+    imperfècte:
+    - expropiaua o expropiava
+    - expropiaues o expropiaves
+    - expropiaue o expropiave
+    - expropiàuem o expropiàvem
+    - expropiàuetz o expropiàvetz
+    - expropiauen o expropiaven
+    plus-que-perfècte:
+    - auia expropiat
+    - auies expropiat
+    - auie expropiat
+    - auíem expropiat
+    - auíetz expropiat
+    - auien expropiat
+    preterit:
+    - expropiè
+    - expropiès o expropières
+    - expropièc
+    - expropièrem
+    - expropièretz
+    - expropièren
+    preterit anterior:
+    - auí expropiat
+    - auís expropiat
+    - auec expropiat
+    - auérem expropiat
+    - auéretz expropiat
+    - auren expropiat
+    futur:
+    - expropiarè
+    - expropiaràs
+    - expropiarà
+    - expropiaram
+    - expropiaratz
+    - expropiaràn
+    futur anterior:
+    - aurè expropiat
+    - auràs expropiat
+    - aurà expropiat
+    - aurem expropiat
+    - auretz expropiat
+    - auràn expropiat
+  subjunctiu:
+    present:
+    - expropiaria
+    - expropiaries
+    - expropiarie
+    - expropiaríem
+    - expropiaríetz
+    - expropiarien
+    passat compausat:
+    - auria expropiat
+    - auries expropiat
+    - aurie expropiat
+    - auríem expropiat
+    - auríetz expropiat
+    - aurien expropiat
+  imperatiu:
+    present:
+    - expròpia
+    - expròpies
+    - expròpie
+    - expropiem
+    - expropietz
+    - expròpien
+    passat compausat:
+    - aja expropiat
+    - ages expropiat
+    - age expropiat
+    - ajam expropiat
+    - ajatz expropiat
+    - agen expropiat
+    imperfècte:
+    - expropièssa
+    - expropièsses
+    - expropièsse
+    - expropièssem
+    - expropièssetz
+    - expropièssen
+    plus-que-perfècte:
+    - auessa expropiat
+    - auesses expropiat
+    - auesse expropiat
+    - auéssem expropiat
+    - auéssetz expropiat
+    - auessen expropiat
+notes: ''

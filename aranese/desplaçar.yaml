@@ -1,0 +1,105 @@
+verb: desplaçar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desplaci
+    - desplaces
+    - desplace
+    - desplaçam
+    - desplaçatz
+    - desplacen
+    passat compausat:
+    - è desplaçat
+    - as desplaçat
+    - a desplaçat
+    - auem desplaçat
+    - auetz desplaçat
+    - an desplaçat
+    imperfècte:
+    - desplaçaua o desplaçava
+    - desplaçaues o desplaçaves
+    - desplaçaue o desplaçave
+    - desplaçàuem o desplaçàvem
+    - desplaçàuetz o desplaçàvetz
+    - desplaçauen o desplaçaven
+    plus-que-perfècte:
+    - auia desplaçat
+    - auies desplaçat
+    - auie desplaçat
+    - auíem desplaçat
+    - auíetz desplaçat
+    - auien desplaçat
+    preterit:
+    - desplacè
+    - desplacès o desplacères
+    - desplacèc
+    - desplacèrem
+    - desplacèretz
+    - desplacèren
+    preterit anterior:
+    - auí desplaçat
+    - auís desplaçat
+    - auec desplaçat
+    - auérem desplaçat
+    - auéretz desplaçat
+    - auren desplaçat
+    futur:
+    - desplaçarè
+    - desplaçaràs
+    - desplaçarà
+    - desplaçaram
+    - desplaçaratz
+    - desplaçaràn
+    futur anterior:
+    - aurè desplaçat
+    - auràs desplaçat
+    - aurà desplaçat
+    - aurem desplaçat
+    - auretz desplaçat
+    - auràn desplaçat
+  subjunctiu:
+    present:
+    - desplaçaria
+    - desplaçaries
+    - desplaçarie
+    - desplaçaríem
+    - desplaçaríetz
+    - desplaçarien
+    passat compausat:
+    - auria desplaçat
+    - auries desplaçat
+    - aurie desplaçat
+    - auríem desplaçat
+    - auríetz desplaçat
+    - aurien desplaçat
+  imperatiu:
+    present:
+    - desplaça
+    - desplaces
+    - desplace
+    - desplacem
+    - desplacetz
+    - desplacen
+    passat compausat:
+    - aja desplaçat
+    - ages desplaçat
+    - age desplaçat
+    - ajam desplaçat
+    - ajatz desplaçat
+    - agen desplaçat
+    imperfècte:
+    - desplacèssa
+    - desplacèsses
+    - desplacèsse
+    - desplacèssem
+    - desplacèssetz
+    - desplacèssen
+    plus-que-perfècte:
+    - auessa desplaçat
+    - auesses desplaçat
+    - auesse desplaçat
+    - auéssem desplaçat
+    - auéssetz desplaçat
+    - auessen desplaçat
+notes: ''

@@ -1,0 +1,105 @@
+verb: devastar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - devasti
+    - devastes
+    - devaste
+    - devastam
+    - devastatz
+    - devasten
+    passat compausat:
+    - è devastat
+    - as devastat
+    - a devastat
+    - auem devastat
+    - auetz devastat
+    - an devastat
+    imperfècte:
+    - devastaua o devastava
+    - devastaues o devastaves
+    - devastaue o devastave
+    - devastàuem o devastàvem
+    - devastàuetz o devastàvetz
+    - devastauen o devastaven
+    plus-que-perfècte:
+    - auia devastat
+    - auies devastat
+    - auie devastat
+    - auíem devastat
+    - auíetz devastat
+    - auien devastat
+    preterit:
+    - devastè
+    - devastès o devastères
+    - devastèc
+    - devastèrem
+    - devastèretz
+    - devastèren
+    preterit anterior:
+    - auí devastat
+    - auís devastat
+    - auec devastat
+    - auérem devastat
+    - auéretz devastat
+    - auren devastat
+    futur:
+    - devastarè
+    - devastaràs
+    - devastarà
+    - devastaram
+    - devastaratz
+    - devastaràn
+    futur anterior:
+    - aurè devastat
+    - auràs devastat
+    - aurà devastat
+    - aurem devastat
+    - auretz devastat
+    - auràn devastat
+  subjunctiu:
+    present:
+    - devastaria
+    - devastaries
+    - devastarie
+    - devastaríem
+    - devastaríetz
+    - devastarien
+    passat compausat:
+    - auria devastat
+    - auries devastat
+    - aurie devastat
+    - auríem devastat
+    - auríetz devastat
+    - aurien devastat
+  imperatiu:
+    present:
+    - devasta
+    - devastes
+    - devaste
+    - devastem
+    - devastetz
+    - devasten
+    passat compausat:
+    - aja devastat
+    - ages devastat
+    - age devastat
+    - ajam devastat
+    - ajatz devastat
+    - agen devastat
+    imperfècte:
+    - devastèssa
+    - devastèsses
+    - devastèsse
+    - devastèssem
+    - devastèssetz
+    - devastèssen
+    plus-que-perfècte:
+    - auessa devastat
+    - auesses devastat
+    - auesse devastat
+    - auéssem devastat
+    - auéssetz devastat
+    - auessen devastat
+notes: ''

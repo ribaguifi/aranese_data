@@ -1,0 +1,105 @@
+verb: flairejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - flairegi
+    - flaireges
+    - flairege
+    - flairejam
+    - flairejatz
+    - flairegen
+    passat compausat:
+    - è flairejat
+    - as flairejat
+    - a flairejat
+    - auem flairejat
+    - auetz flairejat
+    - an flairejat
+    imperfècte:
+    - flairejaua o flairejava
+    - flairejaues o flairejaves
+    - flairejaue o flairejave
+    - flairejàuem o flairejàvem
+    - flairejàuetz o flairejàvetz
+    - flairejauen o flairejaven
+    plus-que-perfècte:
+    - auia flairejat
+    - auies flairejat
+    - auie flairejat
+    - auíem flairejat
+    - auíetz flairejat
+    - auien flairejat
+    preterit:
+    - flairegè
+    - flairegès o flairegères
+    - flairegèc
+    - flairegèrem
+    - flairegèretz
+    - flairegèren
+    preterit anterior:
+    - auí flairejat
+    - auís flairejat
+    - auec flairejat
+    - auérem flairejat
+    - auéretz flairejat
+    - auren flairejat
+    futur:
+    - flairejarè
+    - flairejaràs
+    - flairejarà
+    - flairejaram
+    - flairejaratz
+    - flairejaràn
+    futur anterior:
+    - aurè flairejat
+    - auràs flairejat
+    - aurà flairejat
+    - aurem flairejat
+    - auretz flairejat
+    - auràn flairejat
+  subjunctiu:
+    present:
+    - flairejaria
+    - flairejaries
+    - flairejarie
+    - flairejaríem
+    - flairejaríetz
+    - flairejarien
+    passat compausat:
+    - auria flairejat
+    - auries flairejat
+    - aurie flairejat
+    - auríem flairejat
+    - auríetz flairejat
+    - aurien flairejat
+  imperatiu:
+    present:
+    - flaireja
+    - flaireges
+    - flairege
+    - flairegem
+    - flairegetz
+    - flairegen
+    passat compausat:
+    - aja flairejat
+    - ages flairejat
+    - age flairejat
+    - ajam flairejat
+    - ajatz flairejat
+    - agen flairejat
+    imperfècte:
+    - flairegèssa
+    - flairegèsses
+    - flairegèsse
+    - flairegèssem
+    - flairegèssetz
+    - flairegèssen
+    plus-que-perfècte:
+    - auessa flairejat
+    - auesses flairejat
+    - auesse flairejat
+    - auéssem flairejat
+    - auéssetz flairejat
+    - auessen flairejat
+notes: ''

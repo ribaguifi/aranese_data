@@ -1,0 +1,105 @@
+verb: federar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - fedèri
+    - fedères
+    - fedère
+    - federam
+    - federatz
+    - fedèren
+    passat compausat:
+    - è federat
+    - as federat
+    - a federat
+    - auem federat
+    - auetz federat
+    - an federat
+    imperfècte:
+    - federaua o federava
+    - federaues o federaves
+    - federaue o federave
+    - federàuem o federàvem
+    - federàuetz o federàvetz
+    - federauen o federaven
+    plus-que-perfècte:
+    - auia federat
+    - auies federat
+    - auie federat
+    - auíem federat
+    - auíetz federat
+    - auien federat
+    preterit:
+    - federè
+    - federès o federères
+    - federèc
+    - federèrem
+    - federèretz
+    - federèren
+    preterit anterior:
+    - auí federat
+    - auís federat
+    - auec federat
+    - auérem federat
+    - auéretz federat
+    - auren federat
+    futur:
+    - federarè
+    - federaràs
+    - federarà
+    - federaram
+    - federaratz
+    - federaràn
+    futur anterior:
+    - aurè federat
+    - auràs federat
+    - aurà federat
+    - aurem federat
+    - auretz federat
+    - auràn federat
+  subjunctiu:
+    present:
+    - federaria
+    - federaries
+    - federarie
+    - federaríem
+    - federaríetz
+    - federarien
+    passat compausat:
+    - auria federat
+    - auries federat
+    - aurie federat
+    - auríem federat
+    - auríetz federat
+    - aurien federat
+  imperatiu:
+    present:
+    - fedèra
+    - fedères
+    - fedère
+    - federem
+    - federetz
+    - fedèren
+    passat compausat:
+    - aja federat
+    - ages federat
+    - age federat
+    - ajam federat
+    - ajatz federat
+    - agen federat
+    imperfècte:
+    - federèssa
+    - federèsses
+    - federèsse
+    - federèssem
+    - federèssetz
+    - federèssen
+    plus-que-perfècte:
+    - auessa federat
+    - auesses federat
+    - auesse federat
+    - auéssem federat
+    - auéssetz federat
+    - auessen federat
+notes: ''

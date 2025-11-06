@@ -1,0 +1,105 @@
+verb: consultar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - consulti
+    - consultes
+    - consulte
+    - consultam
+    - consultatz
+    - consulten
+    passat compausat:
+    - è consultat
+    - as consultat
+    - a consultat
+    - auem consultat
+    - auetz consultat
+    - an consultat
+    imperfècte:
+    - consultaua o consultava
+    - consultaues o consultaves
+    - consultaue o consultave
+    - consultàuem o consultàvem
+    - consultàuetz o consultàvetz
+    - consultauen o consultaven
+    plus-que-perfècte:
+    - auia consultat
+    - auies consultat
+    - auie consultat
+    - auíem consultat
+    - auíetz consultat
+    - auien consultat
+    preterit:
+    - consultè
+    - consultès o consultères
+    - consultèc
+    - consultèrem
+    - consultèretz
+    - consultèren
+    preterit anterior:
+    - auí consultat
+    - auís consultat
+    - auec consultat
+    - auérem consultat
+    - auéretz consultat
+    - auren consultat
+    futur:
+    - consultarè
+    - consultaràs
+    - consultarà
+    - consultaram
+    - consultaratz
+    - consultaràn
+    futur anterior:
+    - aurè consultat
+    - auràs consultat
+    - aurà consultat
+    - aurem consultat
+    - auretz consultat
+    - auràn consultat
+  subjunctiu:
+    present:
+    - consultaria
+    - consultaries
+    - consultarie
+    - consultaríem
+    - consultaríetz
+    - consultarien
+    passat compausat:
+    - auria consultat
+    - auries consultat
+    - aurie consultat
+    - auríem consultat
+    - auríetz consultat
+    - aurien consultat
+  imperatiu:
+    present:
+    - consulta
+    - consultes
+    - consulte
+    - consultem
+    - consultetz
+    - consulten
+    passat compausat:
+    - aja consultat
+    - ages consultat
+    - age consultat
+    - ajam consultat
+    - ajatz consultat
+    - agen consultat
+    imperfècte:
+    - consultèssa
+    - consultèsses
+    - consultèsse
+    - consultèssem
+    - consultèssetz
+    - consultèssen
+    plus-que-perfècte:
+    - auessa consultat
+    - auesses consultat
+    - auesse consultat
+    - auéssem consultat
+    - auéssetz consultat
+    - auessen consultat
+notes: ''

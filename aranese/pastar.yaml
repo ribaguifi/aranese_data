@@ -1,0 +1,105 @@
+verb: pastar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pasti
+    - pastes
+    - paste
+    - pastam
+    - pastatz
+    - pasten
+    passat compausat:
+    - è pastat
+    - as pastat
+    - a pastat
+    - auem pastat
+    - auetz pastat
+    - an pastat
+    imperfècte:
+    - pastaua o pastava
+    - pastaues o pastaves
+    - pastaue o pastave
+    - pastàuem o pastàvem
+    - pastàuetz o pastàvetz
+    - pastauen o pastaven
+    plus-que-perfècte:
+    - auia pastat
+    - auies pastat
+    - auie pastat
+    - auíem pastat
+    - auíetz pastat
+    - auien pastat
+    preterit:
+    - pastè
+    - pastès o pastères
+    - pastèc
+    - pastèrem
+    - pastèretz
+    - pastèren
+    preterit anterior:
+    - auí pastat
+    - auís pastat
+    - auec pastat
+    - auérem pastat
+    - auéretz pastat
+    - auren pastat
+    futur:
+    - pastarè
+    - pastaràs
+    - pastarà
+    - pastaram
+    - pastaratz
+    - pastaràn
+    futur anterior:
+    - aurè pastat
+    - auràs pastat
+    - aurà pastat
+    - aurem pastat
+    - auretz pastat
+    - auràn pastat
+  subjunctiu:
+    present:
+    - pastaria
+    - pastaries
+    - pastarie
+    - pastaríem
+    - pastaríetz
+    - pastarien
+    passat compausat:
+    - auria pastat
+    - auries pastat
+    - aurie pastat
+    - auríem pastat
+    - auríetz pastat
+    - aurien pastat
+  imperatiu:
+    present:
+    - pasta
+    - pastes
+    - paste
+    - pastem
+    - pastetz
+    - pasten
+    passat compausat:
+    - aja pastat
+    - ages pastat
+    - age pastat
+    - ajam pastat
+    - ajatz pastat
+    - agen pastat
+    imperfècte:
+    - pastèssa
+    - pastèsses
+    - pastèsse
+    - pastèssem
+    - pastèssetz
+    - pastèssen
+    plus-que-perfècte:
+    - auessa pastat
+    - auesses pastat
+    - auesse pastat
+    - auéssem pastat
+    - auéssetz pastat
+    - auessen pastat
+notes: ''

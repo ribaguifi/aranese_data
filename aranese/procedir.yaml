@@ -1,0 +1,105 @@
+verb: procedir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - procedisqui
+    - procedisses
+    - procedís
+    - procedim
+    - proceditz
+    - procedissen
+    passat compausat:
+    - è procedit
+    - as procedit
+    - a procedit
+    - auem procedit
+    - auetz procedit
+    - an procedit
+    imperfècte:
+    - procedia o procediva
+    - procedies o procedives
+    - procedie o procedive
+    - procedíem o procedívem
+    - procedíetz o procedívetz
+    - procedien o procediven
+    plus-que-perfècte:
+    - auia procedit
+    - auies procedit
+    - auie procedit
+    - auíem procedit
+    - auíetz procedit
+    - auien procedit
+    preterit:
+    - procedí
+    - procedís o procedires
+    - procedic
+    - procedírem
+    - procedíretz
+    - procediren
+    preterit anterior:
+    - auí procedit
+    - auís procedit
+    - auec procedit
+    - auérem procedit
+    - auéretz procedit
+    - auren procedit
+    futur:
+    - procedirè
+    - procediràs
+    - procedirà
+    - procediram
+    - procediratz
+    - procediràn
+    futur anterior:
+    - aurè procedit
+    - auràs procedit
+    - aurà procedit
+    - aurem procedit
+    - auretz procedit
+    - auràn procedit
+  subjunctiu:
+    present:
+    - procediria
+    - procediries
+    - procedirie
+    - procediríem
+    - procediríetz
+    - procedirien
+    passat compausat:
+    - auria procedit
+    - auries procedit
+    - aurie procedit
+    - auríem procedit
+    - auríetz procedit
+    - aurien procedit
+  imperatiu:
+    present:
+    - procedisca
+    - procedisques
+    - procedisque
+    - procedigam
+    - procedigatz
+    - procedisquen
+    passat compausat:
+    - aja procedit
+    - ages procedit
+    - age procedit
+    - ajam procedit
+    - ajatz procedit
+    - agen procedit
+    imperfècte:
+    - procedissa
+    - procedisses
+    - procedisse
+    - procedíssem
+    - procedíssetz
+    - procedissen
+    plus-que-perfècte:
+    - auessa procedit
+    - auesses procedit
+    - auesse procedit
+    - auéssem procedit
+    - auéssetz procedit
+    - auessen procedit
+notes: ''

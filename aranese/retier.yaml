@@ -1,0 +1,105 @@
+verb: retier
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - retengui
+    - reties
+    - reten o retie
+    - retiem o retenguem
+    - retietz o retenguetz
+    - retien
+    passat compausat:
+    - è retengut
+    - as retengut
+    - a retengut
+    - auem retengut
+    - auetz retengut
+    - an retengut
+    imperfècte:
+    - retieja o retenguia o retieva
+    - retieges o retenguies o retieves
+    - retiege o retenguie o retieve
+    - retiégem o retenguíem o retiévem
+    - retiégetz o retenguíetz o retiévetz
+    - retiegen o retenguien o retieven
+    plus-que-perfècte:
+    - auia retengut
+    - auies retengut
+    - auie retengut
+    - auíem retengut
+    - auíetz retengut
+    - auien retengut
+    preterit:
+    - retenguí
+    - retenguís o retengueres
+    - retenguec
+    - retenguérem
+    - retenguéretz
+    - retengueren
+    preterit anterior:
+    - auí retengut
+    - auís retengut
+    - auec retengut
+    - auérem retengut
+    - auéretz retengut
+    - auren retengut
+    futur:
+    - retierè
+    - retieràs
+    - retierà
+    - retieram
+    - retieratz
+    - retieràn
+    futur anterior:
+    - aurè retengut
+    - auràs retengut
+    - aurà retengut
+    - aurem retengut
+    - auretz retengut
+    - auràn retengut
+  subjunctiu:
+    present:
+    - retieria
+    - retieries
+    - retierie
+    - retieríem
+    - retieríetz
+    - retierien
+    passat compausat:
+    - auria retengut
+    - auries retengut
+    - aurie retengut
+    - auríem retengut
+    - auríetz retengut
+    - aurien retengut
+  imperatiu:
+    present:
+    - retenga
+    - retengues
+    - retengue
+    - retengam o retenguésquem
+    - retengatz o retenguésquetz
+    - retenguen
+    passat compausat:
+    - aja retengut
+    - ages retengut
+    - age retengut
+    - ajam retengut
+    - ajatz retengut
+    - agen retengut
+    imperfècte:
+    - retenguessa
+    - retenguesses
+    - retenguesse
+    - retenguéssem
+    - retenguéssetz
+    - retenguessen
+    plus-que-perfècte:
+    - auessa retengut
+    - auesses retengut
+    - auesse retengut
+    - auéssem retengut
+    - auéssetz retengut
+    - auessen retengut
+notes: ''

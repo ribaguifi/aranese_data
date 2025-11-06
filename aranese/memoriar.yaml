@@ -1,0 +1,105 @@
+verb: memoriar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - memòrii
+    - memòries
+    - memòrie
+    - memoriam
+    - memoriatz
+    - memòrien
+    passat compausat:
+    - è memoriat
+    - as memoriat
+    - a memoriat
+    - auem memoriat
+    - auetz memoriat
+    - an memoriat
+    imperfècte:
+    - memoriaua o memoriava
+    - memoriaues o memoriaves
+    - memoriaue o memoriave
+    - memoriàuem o memoriàvem
+    - memoriàuetz o memoriàvetz
+    - memoriauen o memoriaven
+    plus-que-perfècte:
+    - auia memoriat
+    - auies memoriat
+    - auie memoriat
+    - auíem memoriat
+    - auíetz memoriat
+    - auien memoriat
+    preterit:
+    - memoriè
+    - memoriès o memorières
+    - memorièc
+    - memorièrem
+    - memorièretz
+    - memorièren
+    preterit anterior:
+    - auí memoriat
+    - auís memoriat
+    - auec memoriat
+    - auérem memoriat
+    - auéretz memoriat
+    - auren memoriat
+    futur:
+    - memoriarè
+    - memoriaràs
+    - memoriarà
+    - memoriaram
+    - memoriaratz
+    - memoriaràn
+    futur anterior:
+    - aurè memoriat
+    - auràs memoriat
+    - aurà memoriat
+    - aurem memoriat
+    - auretz memoriat
+    - auràn memoriat
+  subjunctiu:
+    present:
+    - memoriaria
+    - memoriaries
+    - memoriarie
+    - memoriaríem
+    - memoriaríetz
+    - memoriarien
+    passat compausat:
+    - auria memoriat
+    - auries memoriat
+    - aurie memoriat
+    - auríem memoriat
+    - auríetz memoriat
+    - aurien memoriat
+  imperatiu:
+    present:
+    - memòria
+    - memòries
+    - memòrie
+    - memoriem
+    - memorietz
+    - memòrien
+    passat compausat:
+    - aja memoriat
+    - ages memoriat
+    - age memoriat
+    - ajam memoriat
+    - ajatz memoriat
+    - agen memoriat
+    imperfècte:
+    - memorièssa
+    - memorièsses
+    - memorièsse
+    - memorièssem
+    - memorièssetz
+    - memorièssen
+    plus-que-perfècte:
+    - auessa memoriat
+    - auesses memoriat
+    - auesse memoriat
+    - auéssem memoriat
+    - auéssetz memoriat
+    - auessen memoriat
+notes: ''

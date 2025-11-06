@@ -1,0 +1,105 @@
+verb: retrocedir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - retrocedisqui
+    - retrocedisses
+    - retrocedís
+    - retrocedim
+    - retroceditz
+    - retrocedissen
+    passat compausat:
+    - è retrocedit
+    - as retrocedit
+    - a retrocedit
+    - auem retrocedit
+    - auetz retrocedit
+    - an retrocedit
+    imperfècte:
+    - retrocedia o retrocediva
+    - retrocedies o retrocedives
+    - retrocedie o retrocedive
+    - retrocedíem o retrocedívem
+    - retrocedíetz o retrocedívetz
+    - retrocedien o retrocediven
+    plus-que-perfècte:
+    - auia retrocedit
+    - auies retrocedit
+    - auie retrocedit
+    - auíem retrocedit
+    - auíetz retrocedit
+    - auien retrocedit
+    preterit:
+    - retrocedí
+    - retrocedís o retrocedires
+    - retrocedic
+    - retrocedírem
+    - retrocedíretz
+    - retrocediren
+    preterit anterior:
+    - auí retrocedit
+    - auís retrocedit
+    - auec retrocedit
+    - auérem retrocedit
+    - auéretz retrocedit
+    - auren retrocedit
+    futur:
+    - retrocedirè
+    - retrocediràs
+    - retrocedirà
+    - retrocediram
+    - retrocediratz
+    - retrocediràn
+    futur anterior:
+    - aurè retrocedit
+    - auràs retrocedit
+    - aurà retrocedit
+    - aurem retrocedit
+    - auretz retrocedit
+    - auràn retrocedit
+  subjunctiu:
+    present:
+    - retrocediria
+    - retrocediries
+    - retrocedirie
+    - retrocediríem
+    - retrocediríetz
+    - retrocedirien
+    passat compausat:
+    - auria retrocedit
+    - auries retrocedit
+    - aurie retrocedit
+    - auríem retrocedit
+    - auríetz retrocedit
+    - aurien retrocedit
+  imperatiu:
+    present:
+    - retrocedisca
+    - retrocedisques
+    - retrocedisque
+    - retrocedigam
+    - retrocedigatz
+    - retrocedisquen
+    passat compausat:
+    - aja retrocedit
+    - ages retrocedit
+    - age retrocedit
+    - ajam retrocedit
+    - ajatz retrocedit
+    - agen retrocedit
+    imperfècte:
+    - retrocedissa
+    - retrocedisses
+    - retrocedisse
+    - retrocedíssem
+    - retrocedíssetz
+    - retrocedissen
+    plus-que-perfècte:
+    - auessa retrocedit
+    - auesses retrocedit
+    - auesse retrocedit
+    - auéssem retrocedit
+    - auéssetz retrocedit
+    - auessen retrocedit
+notes: ''

@@ -1,0 +1,105 @@
+verb: ampliar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - amplii
+    - amplies
+    - amplie
+    - ampliam
+    - ampliatz
+    - amplien
+    passat compausat:
+    - è ampliat
+    - as ampliat
+    - a ampliat
+    - auem ampliat
+    - auetz ampliat
+    - an ampliat
+    imperfècte:
+    - ampliaua o ampliava
+    - ampliaues o ampliaves
+    - ampliaue o ampliave
+    - ampliàuem o ampliàvem
+    - ampliàuetz o ampliàvetz
+    - ampliauen o ampliaven
+    plus-que-perfècte:
+    - auia ampliat
+    - auies ampliat
+    - auie ampliat
+    - auíem ampliat
+    - auíetz ampliat
+    - auien ampliat
+    preterit:
+    - ampliè
+    - ampliès o amplières
+    - amplièc
+    - amplièrem
+    - amplièretz
+    - amplièren
+    preterit anterior:
+    - auí ampliat
+    - auís ampliat
+    - auec ampliat
+    - auérem ampliat
+    - auéretz ampliat
+    - auren ampliat
+    futur:
+    - ampliarè
+    - ampliaràs
+    - ampliarà
+    - ampliaram
+    - ampliaratz
+    - ampliaràn
+    futur anterior:
+    - aurè ampliat
+    - auràs ampliat
+    - aurà ampliat
+    - aurem ampliat
+    - auretz ampliat
+    - auràn ampliat
+  subjunctiu:
+    present:
+    - ampliaria
+    - ampliaries
+    - ampliarie
+    - ampliaríem
+    - ampliaríetz
+    - ampliarien
+    passat compausat:
+    - auria ampliat
+    - auries ampliat
+    - aurie ampliat
+    - auríem ampliat
+    - auríetz ampliat
+    - aurien ampliat
+  imperatiu:
+    present:
+    - amplia
+    - amplies
+    - amplie
+    - ampliem
+    - amplietz
+    - amplien
+    passat compausat:
+    - aja ampliat
+    - ages ampliat
+    - age ampliat
+    - ajam ampliat
+    - ajatz ampliat
+    - agen ampliat
+    imperfècte:
+    - amplièssa
+    - amplièsses
+    - amplièsse
+    - amplièssem
+    - amplièssetz
+    - amplièssen
+    plus-que-perfècte:
+    - auessa ampliat
+    - auesses ampliat
+    - auesse ampliat
+    - auéssem ampliat
+    - auéssetz ampliat
+    - auessen ampliat
+notes: ''

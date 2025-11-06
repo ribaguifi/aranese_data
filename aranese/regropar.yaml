@@ -1,0 +1,105 @@
+verb: regropar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - regropi
+    - regropes
+    - regrope
+    - regropam
+    - regropatz
+    - regropen
+    passat compausat:
+    - è regropat
+    - as regropat
+    - a regropat
+    - auem regropat
+    - auetz regropat
+    - an regropat
+    imperfècte:
+    - regropaua o regropava
+    - regropaues o regropaves
+    - regropaue o regropave
+    - regropàuem o regropàvem
+    - regropàuetz o regropàvetz
+    - regropauen o regropaven
+    plus-que-perfècte:
+    - auia regropat
+    - auies regropat
+    - auie regropat
+    - auíem regropat
+    - auíetz regropat
+    - auien regropat
+    preterit:
+    - regropè
+    - regropès o regropères
+    - regropèc
+    - regropèrem
+    - regropèretz
+    - regropèren
+    preterit anterior:
+    - auí regropat
+    - auís regropat
+    - auec regropat
+    - auérem regropat
+    - auéretz regropat
+    - auren regropat
+    futur:
+    - regroparè
+    - regroparàs
+    - regroparà
+    - regroparam
+    - regroparatz
+    - regroparàn
+    futur anterior:
+    - aurè regropat
+    - auràs regropat
+    - aurà regropat
+    - aurem regropat
+    - auretz regropat
+    - auràn regropat
+  subjunctiu:
+    present:
+    - regroparia
+    - regroparies
+    - regroparie
+    - regroparíem
+    - regroparíetz
+    - regroparien
+    passat compausat:
+    - auria regropat
+    - auries regropat
+    - aurie regropat
+    - auríem regropat
+    - auríetz regropat
+    - aurien regropat
+  imperatiu:
+    present:
+    - regropa
+    - regropes
+    - regrope
+    - regropem
+    - regropetz
+    - regropen
+    passat compausat:
+    - aja regropat
+    - ages regropat
+    - age regropat
+    - ajam regropat
+    - ajatz regropat
+    - agen regropat
+    imperfècte:
+    - regropèssa
+    - regropèsses
+    - regropèsse
+    - regropèssem
+    - regropèssetz
+    - regropèssen
+    plus-que-perfècte:
+    - auessa regropat
+    - auesses regropat
+    - auesse regropat
+    - auéssem regropat
+    - auéssetz regropat
+    - auessen regropat
+notes: ''

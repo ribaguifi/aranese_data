@@ -1,0 +1,105 @@
+verb: carrejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - carregi
+    - carreges
+    - carrege
+    - carrejam
+    - carrejatz
+    - carregen
+    passat compausat:
+    - è carrejat
+    - as carrejat
+    - a carrejat
+    - auem carrejat
+    - auetz carrejat
+    - an carrejat
+    imperfècte:
+    - carrejaua o carrejava
+    - carrejaues o carrejaves
+    - carrejaue o carrejave
+    - carrejàuem o carrejàvem
+    - carrejàuetz o carrejàvetz
+    - carrejauen o carrejaven
+    plus-que-perfècte:
+    - auia carrejat
+    - auies carrejat
+    - auie carrejat
+    - auíem carrejat
+    - auíetz carrejat
+    - auien carrejat
+    preterit:
+    - carregè
+    - carregès o carregères
+    - carregèc
+    - carregèrem
+    - carregèretz
+    - carregèren
+    preterit anterior:
+    - auí carrejat
+    - auís carrejat
+    - auec carrejat
+    - auérem carrejat
+    - auéretz carrejat
+    - auren carrejat
+    futur:
+    - carrejarè
+    - carrejaràs
+    - carrejarà
+    - carrejaram
+    - carrejaratz
+    - carrejaràn
+    futur anterior:
+    - aurè carrejat
+    - auràs carrejat
+    - aurà carrejat
+    - aurem carrejat
+    - auretz carrejat
+    - auràn carrejat
+  subjunctiu:
+    present:
+    - carrejaria
+    - carrejaries
+    - carrejarie
+    - carrejaríem
+    - carrejaríetz
+    - carrejarien
+    passat compausat:
+    - auria carrejat
+    - auries carrejat
+    - aurie carrejat
+    - auríem carrejat
+    - auríetz carrejat
+    - aurien carrejat
+  imperatiu:
+    present:
+    - carreja
+    - carreges
+    - carrege
+    - carregem
+    - carregetz
+    - carregen
+    passat compausat:
+    - aja carrejat
+    - ages carrejat
+    - age carrejat
+    - ajam carrejat
+    - ajatz carrejat
+    - agen carrejat
+    imperfècte:
+    - carregèssa
+    - carregèsses
+    - carregèsse
+    - carregèssem
+    - carregèssetz
+    - carregèssen
+    plus-que-perfècte:
+    - auessa carrejat
+    - auesses carrejat
+    - auesse carrejat
+    - auéssem carrejat
+    - auéssetz carrejat
+    - auessen carrejat
+notes: ''

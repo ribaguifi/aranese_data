@@ -1,0 +1,105 @@
+verb: intercedir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - intercedisqui
+    - intercedisses
+    - intercedís
+    - intercedim
+    - interceditz
+    - intercedissen
+    passat compausat:
+    - è intercedit
+    - as intercedit
+    - a intercedit
+    - auem intercedit
+    - auetz intercedit
+    - an intercedit
+    imperfècte:
+    - intercedia o intercediva
+    - intercedies o intercedives
+    - intercedie o intercedive
+    - intercedíem o intercedívem
+    - intercedíetz o intercedívetz
+    - intercedien o intercediven
+    plus-que-perfècte:
+    - auia intercedit
+    - auies intercedit
+    - auie intercedit
+    - auíem intercedit
+    - auíetz intercedit
+    - auien intercedit
+    preterit:
+    - intercedí
+    - intercedís o intercedires
+    - intercedic
+    - intercedírem
+    - intercedíretz
+    - intercediren
+    preterit anterior:
+    - auí intercedit
+    - auís intercedit
+    - auec intercedit
+    - auérem intercedit
+    - auéretz intercedit
+    - auren intercedit
+    futur:
+    - intercedirè
+    - intercediràs
+    - intercedirà
+    - intercediram
+    - intercediratz
+    - intercediràn
+    futur anterior:
+    - aurè intercedit
+    - auràs intercedit
+    - aurà intercedit
+    - aurem intercedit
+    - auretz intercedit
+    - auràn intercedit
+  subjunctiu:
+    present:
+    - intercediria
+    - intercediries
+    - intercedirie
+    - intercediríem
+    - intercediríetz
+    - intercedirien
+    passat compausat:
+    - auria intercedit
+    - auries intercedit
+    - aurie intercedit
+    - auríem intercedit
+    - auríetz intercedit
+    - aurien intercedit
+  imperatiu:
+    present:
+    - intercedisca
+    - intercedisques
+    - intercedisque
+    - intercedigam
+    - intercedigatz
+    - intercedisquen
+    passat compausat:
+    - aja intercedit
+    - ages intercedit
+    - age intercedit
+    - ajam intercedit
+    - ajatz intercedit
+    - agen intercedit
+    imperfècte:
+    - intercedissa
+    - intercedisses
+    - intercedisse
+    - intercedíssem
+    - intercedíssetz
+    - intercedissen
+    plus-que-perfècte:
+    - auessa intercedit
+    - auesses intercedit
+    - auesse intercedit
+    - auéssem intercedit
+    - auéssetz intercedit
+    - auessen intercedit
+notes: ''

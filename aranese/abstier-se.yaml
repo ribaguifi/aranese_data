@@ -1,0 +1,105 @@
+verb: abstier-se
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - m' abstengui
+    - t' absties
+    - s' absten o abstie
+    - mos abstiem o abstenguem
+    - vos abstietz o abstenguetz
+    - s' abstien
+    passat compausat:
+    - m' è abstengut
+    - t' as abstengut
+    - s' a abstengut
+    - mos auem abstengut
+    - vos auetz abstengut
+    - s' an abstengut
+    imperfècte:
+    - m' abstieja o abstenguia o abstieva
+    - t' abstieges o abstenguies o abstieves
+    - s' abstiege o abstenguie o abstieve
+    - mos abstiégem o abstenguíem o abstiévem
+    - vos abstiégetz o abstenguíetz o abstiévetz
+    - s' abstiegen o abstenguien o abstieven
+    plus-que-perfècte:
+    - m' auia abstengut
+    - t' auies abstengut
+    - s' auie abstengut
+    - mos auíem abstengut
+    - vos auíetz abstengut
+    - s' auien abstengut
+    preterit:
+    - m' abstenguí
+    - t' abstenguís o abstengueres
+    - s' abstenguec
+    - mos abstenguérem
+    - vos abstenguéretz
+    - s' abstengueren
+    preterit anterior:
+    - m' auí abstengut
+    - t' auís abstengut
+    - s' auec abstengut
+    - mos auérem abstengut
+    - vos auéretz abstengut
+    - s' auren abstengut
+    futur:
+    - m' abstierè
+    - t' abstieràs
+    - s' abstierà
+    - mos abstieram
+    - vos abstieratz
+    - s' abstieràn
+    futur anterior:
+    - m' aurè abstengut
+    - t' auràs abstengut
+    - s' aurà abstengut
+    - mos aurem abstengut
+    - vos auretz abstengut
+    - s' auràn abstengut
+  subjunctiu:
+    present:
+    - m' abstieria
+    - t' abstieries
+    - s' abstierie
+    - mos abstieríem
+    - vos abstieríetz
+    - s' abstierien
+    passat compausat:
+    - m' auria abstengut
+    - t' auries abstengut
+    - s' aurie abstengut
+    - mos auríem abstengut
+    - vos auríetz abstengut
+    - s' aurien abstengut
+  imperatiu:
+    present:
+    - m' abstenga
+    - t' abstengues
+    - s' abstengue
+    - mos abstengam o abstenguésquem
+    - vos abstengatz o abstenguésquetz
+    - s' abstenguen
+    passat compausat:
+    - m' aja abstengut
+    - t' ages abstengut
+    - s' age abstengut
+    - mos ajam abstengut
+    - vos ajatz abstengut
+    - s' agen abstengut
+    imperfècte:
+    - m' abstenguessa
+    - t' abstenguesses
+    - s' abstenguesse
+    - mos abstenguéssem
+    - vos abstenguéssetz
+    - s' abstenguessen
+    plus-que-perfècte:
+    - m' auessa abstengut
+    - t' auesses abstengut
+    - s' auesse abstengut
+    - mos auéssem abstengut
+    - vos auéssetz abstengut
+    - s' auessen abstengut
+notes: ''

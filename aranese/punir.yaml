@@ -1,0 +1,105 @@
+verb: punir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - punisqui
+    - punisses
+    - punís
+    - punim
+    - punitz
+    - punissen
+    passat compausat:
+    - è punit
+    - as punit
+    - a punit
+    - auem punit
+    - auetz punit
+    - an punit
+    imperfècte:
+    - punia o puniva
+    - punies o punives
+    - punie o punive
+    - puníem o punívem
+    - puníetz o punívetz
+    - punien o puniven
+    plus-que-perfècte:
+    - auia punit
+    - auies punit
+    - auie punit
+    - auíem punit
+    - auíetz punit
+    - auien punit
+    preterit:
+    - puní
+    - punís o punires
+    - punic
+    - punírem
+    - puníretz
+    - puniren
+    preterit anterior:
+    - auí punit
+    - auís punit
+    - auec punit
+    - auérem punit
+    - auéretz punit
+    - auren punit
+    futur:
+    - punirè
+    - puniràs
+    - punirà
+    - puniram
+    - puniratz
+    - puniràn
+    futur anterior:
+    - aurè punit
+    - auràs punit
+    - aurà punit
+    - aurem punit
+    - auretz punit
+    - auràn punit
+  subjunctiu:
+    present:
+    - puniria
+    - puniries
+    - punirie
+    - puniríem
+    - puniríetz
+    - punirien
+    passat compausat:
+    - auria punit
+    - auries punit
+    - aurie punit
+    - auríem punit
+    - auríetz punit
+    - aurien punit
+  imperatiu:
+    present:
+    - punisca
+    - punisques
+    - punisque
+    - punigam
+    - punigatz
+    - punisquen
+    passat compausat:
+    - aja punit
+    - ages punit
+    - age punit
+    - ajam punit
+    - ajatz punit
+    - agen punit
+    imperfècte:
+    - punissa
+    - punisses
+    - punisse
+    - puníssem
+    - puníssetz
+    - punissen
+    plus-que-perfècte:
+    - auessa punit
+    - auesses punit
+    - auesse punit
+    - auéssem punit
+    - auéssetz punit
+    - auessen punit
+notes: ''

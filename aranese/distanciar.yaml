@@ -1,0 +1,105 @@
+verb: distanciar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - distàncii
+    - distàncies
+    - distàncie
+    - distanciam
+    - distanciatz
+    - distàncien
+    passat compausat:
+    - è distanciat
+    - as distanciat
+    - a distanciat
+    - auem distanciat
+    - auetz distanciat
+    - an distanciat
+    imperfècte:
+    - distanciaua o distanciava
+    - distanciaes o distanciaves
+    - distanciae o distanciave
+    - distanciàuem o distanciàvem
+    - distanciàuetz o distanciàvetz
+    - distanciauen o distanciaven
+    plus-que-perfècte:
+    - auia distanciat
+    - auies distanciat
+    - auie distanciat
+    - auíem distanciat
+    - auíetz distanciat
+    - auien distanciat
+    preterit:
+    - distanciè
+    - distanciès o distancières
+    - distancièc
+    - distancièrem
+    - distancièretz
+    - distancièren
+    preterit anterior:
+    - auí distanciat
+    - auís distanciat
+    - auec distanciat
+    - auérem distanciat
+    - auéretz distanciat
+    - auren distanciat
+    futur:
+    - distanciarè
+    - distanciaràs
+    - distanciarà
+    - distanciaram
+    - distanciaratz
+    - distanciaràn
+    futur anterior:
+    - aurè distanciat
+    - auràs distanciat
+    - aurà distanciat
+    - aurem distanciat
+    - auretz distanciat
+    - auràn distanciat
+  subjunctiu:
+    present:
+    - distanciaria
+    - distanciaries
+    - distanciarie
+    - distanciaríem
+    - distanciaríetz
+    - distanciarien
+    passat compausat:
+    - auria distanciat
+    - auries distanciat
+    - aurie distanciat
+    - auríem distanciat
+    - auríetz distanciat
+    - aurien distanciat
+  imperatiu:
+    present:
+    - distància
+    - distàncies
+    - distàncie
+    - distanciem
+    - distancietz
+    - distàncien
+    passat compausat:
+    - aja distanciat
+    - ages distanciat
+    - age distanciat
+    - ajam distanciat
+    - ajatz distanciat
+    - agen distanciat
+    imperfècte:
+    - distancièssa
+    - distancièsses
+    - distancièsse
+    - distancièssem
+    - distancièssetz
+    - distancièssen
+    plus-que-perfècte:
+    - auessa distanciat
+    - auesses distanciat
+    - auesse distanciat
+    - auéssem distanciat
+    - auéssetz distanciat
+    - auessen distanciat
+notes: ''

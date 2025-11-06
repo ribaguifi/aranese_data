@@ -1,0 +1,105 @@
+verb: bronir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - bronisqui
+    - bronisses
+    - bronís
+    - bronim
+    - bronitz
+    - bronissen
+    passat compausat:
+    - è bronit
+    - as bronit
+    - a bronit
+    - auem bronit
+    - auetz bronit
+    - an bronit
+    imperfècte:
+    - bronia o broniva
+    - bronies o bronives
+    - bronie o bronive
+    - broníem o bronívem
+    - broníetz o bronívetz
+    - bronien o broniven
+    plus-que-perfècte:
+    - auia bronit
+    - auies bronit
+    - auie bronit
+    - auíem bronit
+    - auíetz bronit
+    - auien bronit
+    preterit:
+    - broní
+    - bronís o bronires
+    - bronic
+    - bronírem
+    - broníretz
+    - broniren
+    preterit anterior:
+    - auí bronit
+    - auís bronit
+    - auec bronit
+    - auérem bronit
+    - auéretz bronit
+    - auren bronit
+    futur:
+    - bronirè
+    - broniràs
+    - bronirà
+    - broniram
+    - broniratz
+    - broniràn
+    futur anterior:
+    - aurè bronit
+    - auràs bronit
+    - aurà bronit
+    - aurem bronit
+    - auretz bronit
+    - auràn bronit
+  subjunctiu:
+    present:
+    - broniria
+    - broniries
+    - bronirie
+    - broniríem
+    - broniríetz
+    - bronirien
+    passat compausat:
+    - auria bronit
+    - auries bronit
+    - aurie bronit
+    - auríem bronit
+    - auríetz bronit
+    - aurien bronit
+  imperatiu:
+    present:
+    - bronisca
+    - bronisques
+    - bronisque
+    - bronigam
+    - bronigatz
+    - bronisquen
+    passat compausat:
+    - aja bronit
+    - ages bronit
+    - age bronit
+    - ajam bronit
+    - ajatz bronit
+    - agen bronit
+    imperfècte:
+    - bronissa
+    - bronisses
+    - bronisse
+    - broníssem
+    - broníssetz
+    - bronissen
+    plus-que-perfècte:
+    - auessa bronit
+    - auesses bronit
+    - auesse bronit
+    - auéssem bronit
+    - auéssetz bronit
+    - auessen bronit
+notes: ''

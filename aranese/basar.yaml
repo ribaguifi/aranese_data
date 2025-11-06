@@ -1,0 +1,105 @@
+verb: basar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - basi
+    - bases
+    - base
+    - basam
+    - basatz
+    - basen
+    passat compausat:
+    - è basat
+    - as basat
+    - a basat
+    - auem basat
+    - auetz basat
+    - an basat
+    imperfècte:
+    - basaua o basava
+    - basaues o basaves
+    - basaue o basave
+    - basàuem o basàvem
+    - basàuetz o basàvetz
+    - basauen o basaven
+    plus-que-perfècte:
+    - auia basat
+    - auies basat
+    - auie basat
+    - auíem basat
+    - auíetz basat
+    - auien basat
+    preterit:
+    - basè
+    - basès o basères
+    - basèc
+    - basèrem
+    - basèretz
+    - basèren
+    preterit anterior:
+    - auí basat
+    - auís basat
+    - auec basat
+    - auérem basat
+    - auéretz basat
+    - auren basat
+    futur:
+    - basarè
+    - basaràs
+    - basarà
+    - basaram
+    - basaratz
+    - basaràn
+    futur anterior:
+    - aurè basat
+    - auràs basat
+    - aurà basat
+    - aurem basat
+    - auretz basat
+    - auràn basat
+  subjunctiu:
+    present:
+    - basaria
+    - basaries
+    - basarie
+    - basaríem
+    - basaríetz
+    - basarien
+    passat compausat:
+    - auria basat
+    - auries basat
+    - aurie basat
+    - auríem basat
+    - auríetz basat
+    - aurien basat
+  imperatiu:
+    present:
+    - basa
+    - bases
+    - base
+    - basem
+    - basetz
+    - basen
+    passat compausat:
+    - aja basat
+    - ages basat
+    - age basat
+    - ajam basat
+    - ajatz basat
+    - agen basat
+    imperfècte:
+    - basèssa
+    - basèsses
+    - basèsse
+    - basèssem
+    - basèssetz
+    - basèssen
+    plus-que-perfècte:
+    - auessa basat
+    - auesses basat
+    - auesse basat
+    - auéssem basat
+    - auéssetz basat
+    - auessen basat
+notes: ''

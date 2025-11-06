@@ -1,0 +1,105 @@
+verb: zonzonar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - zonzoni
+    - zonzones
+    - zonzone
+    - zonzonam
+    - zonzonatz
+    - zonzonen
+    passat compausat:
+    - è zonzonat
+    - as zonzonat
+    - a zonzonat
+    - auem zonzonat
+    - auetz zonzonat
+    - an zonzonat
+    imperfècte:
+    - zonzonaua o zonzonava
+    - zonzonaues o zonzonaves
+    - zonzonaue o zonzonave
+    - zonzonàuem o zonzonàvem
+    - zonzonàuetz o zonzonàvetz
+    - zonzonauen o zonzonaven
+    plus-que-perfècte:
+    - auia zonzonat
+    - auies zonzonat
+    - auie zonzonat
+    - auíem zonzonat
+    - auíetz zonzonat
+    - auien zonzonat
+    preterit:
+    - zonzonè
+    - zonzonès o zonzonères
+    - zonzonèc
+    - zonzonèrem
+    - zonzonèretz
+    - zonzonèren
+    preterit anterior:
+    - auí zonzonat
+    - auís zonzonat
+    - auec zonzonat
+    - auérem zonzonat
+    - auéretz zonzonat
+    - auren zonzonat
+    futur:
+    - zonzonarè
+    - zonzonaràs
+    - zonzonarà
+    - zonzonaram
+    - zonzonaratz
+    - zonzonaràn
+    futur anterior:
+    - aurè zonzonat
+    - auràs zonzonat
+    - aurà zonzonat
+    - aurem zonzonat
+    - auretz zonzonat
+    - auràn zonzonat
+  subjunctiu:
+    present:
+    - zonzonaria
+    - zonzonaries
+    - zonzonarie
+    - zonzonaríem
+    - zonzonaríetz
+    - zonzonarien
+    passat compausat:
+    - auria zonzonat
+    - auries zonzonat
+    - aurie zonzonat
+    - auríem zonzonat
+    - auríetz zonzonat
+    - aurien zonzonat
+  imperatiu:
+    present:
+    - zonzona
+    - zonzones
+    - zonzone
+    - zonzonem
+    - zonzonetz
+    - zonzonen
+    passat compausat:
+    - aja zonzonat
+    - ages zonzonat
+    - age zonzonat
+    - ajam zonzonat
+    - ajatz zonzonat
+    - agen zonzonat
+    imperfècte:
+    - zonzonèssa
+    - zonzonèsses
+    - zonzonèsse
+    - zonzonèssem
+    - zonzonèssetz
+    - zonzonèssen
+    plus-que-perfècte:
+    - auessa zonzonat
+    - auesses zonzonat
+    - auesse zonzonat
+    - auéssem zonzonat
+    - auéssetz zonzonat
+    - auessen zonzonat
+notes: ''

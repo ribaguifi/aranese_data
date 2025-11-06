@@ -1,0 +1,105 @@
+verb: jutjar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - jutgi
+    - jutges
+    - jutge
+    - jutjam
+    - jutjatz
+    - jutgen
+    passat compausat:
+    - è jutjat
+    - as jutjat
+    - a jutjat
+    - auem jutjat
+    - auetz jutjat
+    - an jutjat
+    imperfècte:
+    - jutjaua o jutjava
+    - jutjaues o jutjaves
+    - jutjaue o jutjave
+    - jutjàuem o jutjàvem
+    - jutjàuetz o jutjàvetz
+    - jutjauen o jutjaven
+    plus-que-perfècte:
+    - auia jutjat
+    - auies jutjat
+    - auie jutjat
+    - auíem jutjat
+    - auíetz jutjat
+    - auien jutjat
+    preterit:
+    - jutgè
+    - jutgès o jutgères
+    - jutgèc
+    - jutgèrem
+    - jutgèretz
+    - jutgèren
+    preterit anterior:
+    - auí jutjat
+    - auís jutjat
+    - auec jutjat
+    - auérem jutjat
+    - auéretz jutjat
+    - auren jutjat
+    futur:
+    - jutjarè
+    - jutjaràs
+    - jutjarà
+    - jutjaram
+    - jutjaratz
+    - jutjaràn
+    futur anterior:
+    - aurè jutjat
+    - auràs jutjat
+    - aurà jutjat
+    - aurem jutjat
+    - auretz jutjat
+    - auràn jutjat
+  subjunctiu:
+    present:
+    - jutjaria
+    - jutjaries
+    - jutjarie
+    - jutjaríem
+    - jutjaríetz
+    - jutjarien
+    passat compausat:
+    - auria jutjat
+    - auries jutjat
+    - aurie jutjat
+    - auríem jutjat
+    - auríetz jutjat
+    - aurien jutjat
+  imperatiu:
+    present:
+    - jutja
+    - jutges
+    - jutge
+    - jutgem
+    - jutgetz
+    - jutgen
+    passat compausat:
+    - aja jutjat
+    - ages jutjat
+    - age jutjat
+    - ajam jutjat
+    - ajatz jutjat
+    - agen jutjat
+    imperfècte:
+    - jutgèssa
+    - jutgèsses
+    - jutgèsse
+    - jutgèssem
+    - jutgèssetz
+    - jutgèssen
+    plus-que-perfècte:
+    - auessa jutjat
+    - auesses jutjat
+    - auesse jutjat
+    - auéssem jutjat
+    - auéssetz jutjat
+    - auessen jutjat
+notes: ''

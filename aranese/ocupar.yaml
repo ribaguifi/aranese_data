@@ -1,0 +1,105 @@
+verb: ocupar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ocupi
+    - ocupes
+    - ocupe
+    - ocupam
+    - ocupatz
+    - ocupen
+    passat compausat:
+    - è ocupat
+    - as ocupat
+    - a ocupat
+    - auem ocupat
+    - auetz ocupat
+    - an ocupat
+    imperfècte:
+    - ocupaua o ocupava
+    - ocupaues o ocupaves
+    - ocupaue o ocupave
+    - ocupàuem o ocupàvem
+    - ocupàuetz o ocupàvetz
+    - ocupauen o ocupaven
+    plus-que-perfècte:
+    - auia ocupat
+    - auies ocupat
+    - auie ocupat
+    - auíem ocupat
+    - auíetz ocupat
+    - auien ocupat
+    preterit:
+    - ocupè
+    - ocupès o ocupères
+    - ocupèc
+    - ocupèrem
+    - ocupèretz
+    - ocupèren
+    preterit anterior:
+    - auí ocupat
+    - auís ocupat
+    - auec ocupat
+    - auérem ocupat
+    - auéretz ocupat
+    - auren ocupat
+    futur:
+    - ocuparè
+    - ocuparàs
+    - ocuparà
+    - ocuparam
+    - ocuparatz
+    - ocuparàn
+    futur anterior:
+    - aurè ocupat
+    - auràs ocupat
+    - aurà ocupat
+    - aurem ocupat
+    - auretz ocupat
+    - auràn ocupat
+  subjunctiu:
+    present:
+    - ocuparia
+    - ocuparies
+    - ocuparie
+    - ocuparíem
+    - ocuparíetz
+    - ocuparien
+    passat compausat:
+    - auria ocupat
+    - auries ocupat
+    - aurie ocupat
+    - auríem ocupat
+    - auríetz ocupat
+    - aurien ocupat
+  imperatiu:
+    present:
+    - ocupa
+    - ocupes
+    - ocupe
+    - ocupem
+    - ocupetz
+    - ocupen
+    passat compausat:
+    - aja ocupat
+    - ages ocupat
+    - age ocupat
+    - ajam ocupat
+    - ajatz ocupat
+    - agen ocupat
+    imperfècte:
+    - ocupèssa
+    - ocupèsses
+    - ocupèsse
+    - ocupèssem
+    - ocupèssetz
+    - ocupèssen
+    plus-que-perfècte:
+    - auessa ocupat
+    - auesses ocupat
+    - auesse ocupat
+    - auéssem ocupat
+    - auéssetz ocupat
+    - auessen ocupat
+notes: ''

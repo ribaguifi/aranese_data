@@ -1,0 +1,105 @@
+verb: bricolar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - bricòli
+    - bricòles
+    - bricòle
+    - bricolam
+    - bricolatz
+    - bricòlen
+    passat compausat:
+    - è bricolat
+    - as bricolat
+    - a bricolat
+    - auem bricolat
+    - auetz bricolat
+    - an bricolat
+    imperfècte:
+    - bricolaua o bricolava
+    - bricolaues o bricolaves
+    - bricolaue o bricolave
+    - bricolàuem o bricolàvem
+    - bricolàuetz o bricolàvetz
+    - bricolauen o bricolaven
+    plus-que-perfècte:
+    - auia bricolat
+    - auies bricolat
+    - auie bricolat
+    - auíem bricolat
+    - auíetz bricolat
+    - auien bricolat
+    preterit:
+    - bricolè
+    - bricolès o bricolères
+    - bricolèc
+    - bricolèrem
+    - bricolèretz
+    - bricolèren
+    preterit anterior:
+    - auí bricolat
+    - auís bricolat
+    - auec bricolat
+    - auérem bricolat
+    - auéretz bricolat
+    - auren bricolat
+    futur:
+    - bricolarè
+    - bricolaràs
+    - bricolarà
+    - bricolaram
+    - bricolaratz
+    - bricolaràn
+    futur anterior:
+    - aurè bricolat
+    - auràs bricolat
+    - aurà bricolat
+    - aurem bricolat
+    - auretz bricolat
+    - auràn bricolat
+  subjunctiu:
+    present:
+    - bricolaria
+    - bricolaries
+    - bricolarie
+    - bricolaríem
+    - bricolaríetz
+    - bricolarien
+    passat compausat:
+    - auria bricolat
+    - auries bricolat
+    - aurie bricolat
+    - auríem bricolat
+    - auríetz bricolat
+    - aurien bricolat
+  imperatiu:
+    present:
+    - bricòla
+    - bricòles
+    - bricòle
+    - bricolem
+    - bricoletz
+    - bricòlen
+    passat compausat:
+    - aja bricolat
+    - ages bricolat
+    - age bricolat
+    - ajam bricolat
+    - ajatz bricolat
+    - agen bricolat
+    imperfècte:
+    - bricolèssa
+    - bricolèsses
+    - bricolèsse
+    - bricolèssem
+    - bricolèssetz
+    - bricolèssen
+    plus-que-perfècte:
+    - auessa bricolat
+    - auesses bricolat
+    - auesse bricolat
+    - auéssem bricolat
+    - auéssetz bricolat
+    - auessen bricolat
+notes: ''

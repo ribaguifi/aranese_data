@@ -1,0 +1,105 @@
+verb: possedir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - possedisqui
+    - possedisses
+    - possedís
+    - possedim
+    - posseditz
+    - possedissen
+    passat compausat:
+    - è possedit
+    - as possedit
+    - a possedit
+    - auem possedit
+    - auetz possedit
+    - an possedit
+    imperfècte:
+    - possedia o possediva
+    - possedies o possedives
+    - possedie o possedive
+    - possedíem o possedívem
+    - possedíetz o possedívetz
+    - possedien o possediven
+    plus-que-perfècte:
+    - auia possedit
+    - auies possedit
+    - auie possedit
+    - auíem possedit
+    - auíetz possedit
+    - auien possedit
+    preterit:
+    - possedí
+    - possedís o possedires
+    - possedic
+    - possedírem
+    - possedíretz
+    - possediren
+    preterit anterior:
+    - auí possedit
+    - auís possedit
+    - auec possedit
+    - auérem possedit
+    - auéretz possedit
+    - auren possedit
+    futur:
+    - possedirè
+    - possediràs
+    - possedirà
+    - possediram
+    - possediratz
+    - possediràn
+    futur anterior:
+    - aurè possedit
+    - auràs possedit
+    - aurà possedit
+    - aurem possedit
+    - auretz possedit
+    - auràn possedit
+  subjunctiu:
+    present:
+    - possediria
+    - possediries
+    - possedirie
+    - possediríem
+    - possediríetz
+    - possedirien
+    passat compausat:
+    - auria possedit
+    - auries possedit
+    - aurie possedit
+    - auríem possedit
+    - auríetz possedit
+    - aurien possedit
+  imperatiu:
+    present:
+    - possedisca
+    - possedisques
+    - possedisque
+    - possedigam
+    - possedigatz
+    - possedisquen
+    passat compausat:
+    - aja possedit
+    - ages possedit
+    - age possedit
+    - ajam possedit
+    - ajatz possedit
+    - agen possedit
+    imperfècte:
+    - possedissa
+    - possedisses
+    - possedisse
+    - possedíssem
+    - possedíssetz
+    - possedissen
+    plus-que-perfècte:
+    - auessa possedit
+    - auesses possedit
+    - auesse possedit
+    - auéssem possedit
+    - auéssetz possedit
+    - auessen possedit
+notes: ''

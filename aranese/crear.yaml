@@ -1,0 +1,105 @@
+verb: crear
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - creï
+    - crees
+    - cree
+    - cream
+    - creatz
+    - creen
+    passat compausat:
+    - è creat
+    - as creat
+    - a creat
+    - auem creat
+    - auetz creat
+    - an creat
+    imperfècte:
+    - creaua o creava
+    - creaues o creaves
+    - creaue o creave
+    - creàuem o creàvem
+    - creàuetz o creàvetz
+    - creauen o creaven
+    plus-que-perfècte:
+    - auia creat
+    - auies creat
+    - auie creat
+    - auíem creat
+    - auíetz creat
+    - auien creat
+    preterit:
+    - creè
+    - creès o creères
+    - creèc
+    - creèrem
+    - creèretz
+    - creèren
+    preterit anterior:
+    - auí creat
+    - auís creat
+    - auec creat
+    - auérem creat
+    - auéretz creat
+    - auren creat
+    futur:
+    - crearè
+    - crearàs
+    - crearà
+    - crearam
+    - crearatz
+    - crearàn
+    futur anterior:
+    - aurè creat
+    - auràs creat
+    - aurà creat
+    - aurem creat
+    - auretz creat
+    - auràn creat
+  subjunctiu:
+    present:
+    - crearia
+    - crearies
+    - crearie
+    - crearíem
+    - crearíetz
+    - crearien
+    passat compausat:
+    - auria creat
+    - auries creat
+    - aurie creat
+    - auríem creat
+    - auríetz creat
+    - aurien creat
+  imperatiu:
+    present:
+    - crea
+    - crees
+    - cree
+    - creem
+    - creetz
+    - creen
+    passat compausat:
+    - aja creat
+    - ages creat
+    - age creat
+    - ajam creat
+    - ajatz creat
+    - agen creat
+    imperfècte:
+    - creèssa
+    - creèsses
+    - creèsse
+    - creèssem
+    - creèssetz
+    - creèssen
+    plus-que-perfècte:
+    - auessa creat
+    - auesses creat
+    - auesse creat
+    - auéssem creat
+    - auéssetz creat
+    - auessen creat
+notes: ''

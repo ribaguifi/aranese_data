@@ -1,0 +1,105 @@
+verb: plaçar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - placi
+    - places
+    - place
+    - plaçam
+    - plaçatz
+    - placen
+    passat compausat:
+    - è plaçat
+    - as plaçat
+    - a plaçat
+    - auem plaçat
+    - auetz plaçat
+    - an plaçat
+    imperfècte:
+    - plaçaua o plaçava
+    - plaçaues o plaçaves
+    - plaçaue o plaçave
+    - plaçàuem o plaçàvem
+    - plaçàuetz o plaçàvetz
+    - plaçauen o plaçaven
+    plus-que-perfècte:
+    - auia plaçat
+    - auies plaçat
+    - auie plaçat
+    - auíem plaçat
+    - auíetz plaçat
+    - auien plaçat
+    preterit:
+    - placè
+    - placès o placères
+    - placèc
+    - placèrem
+    - placèretz
+    - placèren
+    preterit anterior:
+    - auí plaçat
+    - auís plaçat
+    - auec plaçat
+    - auérem plaçat
+    - auéretz plaçat
+    - auren plaçat
+    futur:
+    - plaçarè
+    - plaçaràs
+    - plaçarà
+    - plaçaram
+    - plaçaratz
+    - plaçaràn
+    futur anterior:
+    - aurè plaçat
+    - auràs plaçat
+    - aurà plaçat
+    - aurem plaçat
+    - auretz plaçat
+    - auràn plaçat
+  subjunctiu:
+    present:
+    - plaçaria
+    - plaçaries
+    - plaçarie
+    - plaçaríem
+    - plaçaríetz
+    - plaçarien
+    passat compausat:
+    - auria plaçat
+    - auries plaçat
+    - aurie plaçat
+    - auríem plaçat
+    - auríetz plaçat
+    - aurien plaçat
+  imperatiu:
+    present:
+    - plaça
+    - places
+    - place
+    - placem
+    - placetz
+    - placen
+    passat compausat:
+    - aja plaçat
+    - ages plaçat
+    - age plaçat
+    - ajam plaçat
+    - ajatz plaçat
+    - agen plaçat
+    imperfècte:
+    - placèssa
+    - placèsses
+    - placèsse
+    - placèssem
+    - placèssetz
+    - placèssen
+    plus-que-perfècte:
+    - auessa plaçat
+    - auesses plaçat
+    - auesse plaçat
+    - auéssem plaçat
+    - auéssetz plaçat
+    - auessen plaçat
+notes: ''

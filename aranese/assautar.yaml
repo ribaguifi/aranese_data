@@ -1,0 +1,105 @@
+verb: assautar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - assauti
+    - assautes
+    - assaute
+    - assautam
+    - assautatz
+    - assauten
+    passat compausat:
+    - è assautat
+    - as assautat
+    - a assautat
+    - auem assautat
+    - auetz assautat
+    - an assautat
+    imperfècte:
+    - assautaua o assautava
+    - assautaues o assautaves
+    - assautaue o assautave
+    - assautàuem o assautàvem
+    - assautàuetz o assautàvetz
+    - assautauen o assautaven
+    plus-que-perfècte:
+    - auia assautat
+    - auies assautat
+    - auie assautat
+    - auíem assautat
+    - auíetz assautat
+    - auien assautat
+    preterit:
+    - assautè
+    - assautès o assautères
+    - assautèc
+    - assautèrem
+    - assautèretz
+    - assautèren
+    preterit anterior:
+    - auí assautat
+    - auís assautat
+    - auec assautat
+    - auérem assautat
+    - auéretz assautat
+    - auren assautat
+    futur:
+    - assautarè
+    - assautaràs
+    - assautarà
+    - assautaram
+    - assautaratz
+    - assautaràn
+    futur anterior:
+    - aurè assautat
+    - auràs assautat
+    - aurà assautat
+    - aurem assautat
+    - auretz assautat
+    - auràn assautat
+  subjunctiu:
+    present:
+    - assautaria
+    - assautaries
+    - assautarie
+    - assautaríem
+    - assautaríetz
+    - assautarien
+    passat compausat:
+    - auria assautat
+    - auries assautat
+    - aurie assautat
+    - auríem assautat
+    - auríetz assautat
+    - aurien assautat
+  imperatiu:
+    present:
+    - assauta
+    - assautes
+    - assaute
+    - assautem
+    - assautetz
+    - assauten
+    passat compausat:
+    - aja assautat
+    - ages assautat
+    - age assautat
+    - ajam assautat
+    - ajatz assautat
+    - agen assautat
+    imperfècte:
+    - assautèssa
+    - assautèsses
+    - assautèsse
+    - assautèssem
+    - assautèssetz
+    - assautèssen
+    plus-que-perfècte:
+    - auessa assautat
+    - auesses assautat
+    - auesse assautat
+    - auéssem assautat
+    - auéssetz assautat
+    - auessen assautat
+notes: ''

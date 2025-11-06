@@ -1,0 +1,105 @@
+verb: destituïr
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - destituïsqui
+    - destituïsses
+    - destituís
+    - destituïm
+    - destituïtz
+    - destituïssen
+    passat compausat:
+    - è destituït
+    - as destituït
+    - a destituït
+    - auem destituït
+    - auetz destituït
+    - an destituït
+    imperfècte:
+    - destituïa o destituïva
+    - destituïes o destituïves
+    - destituïe o destituïve
+    - destituíem o destituívem
+    - destituíetz o destituívetz
+    - destituïen o destituïven
+    plus-que-perfècte:
+    - auia destituït
+    - auies destituït
+    - auie destituït
+    - auíem destituït
+    - auíetz destituït
+    - auien destituït
+    preterit:
+    - destituí
+    - destituís o destituïres
+    - destituïc
+    - destituírem
+    - destituíretz
+    - destituïren
+    preterit anterior:
+    - auí destituït
+    - auís destituït
+    - auec destituït
+    - auérem destituït
+    - auéretz destituït
+    - auren destituït
+    futur:
+    - destituïré
+    - destituïràs
+    - destituïrà
+    - destituïram
+    - destituïratz
+    - destituïràn
+    futur anterior:
+    - aurè destituït
+    - auràs destituït
+    - aurà destituït
+    - aurem destituït
+    - auretz destituït
+    - auràn destituït
+  subjunctiu:
+    present:
+    - destituïria
+    - destituïries
+    - destituïrie
+    - destituïríem
+    - destituïríetz
+    - destituïrien
+    passat compausat:
+    - auria destituït
+    - auries destituït
+    - aurie destituït
+    - auríem destituït
+    - auríetz destituït
+    - aurien destituït
+  imperatiu:
+    present:
+    - destituïsca
+    - destituïsques
+    - destituïsque
+    - destituïsgam
+    - destituïsgatz
+    - destituïsquen
+    passat compausat:
+    - aja destituït
+    - ages destituït
+    - age destituït
+    - ajam destituït
+    - ajatz destituït
+    - agen destituït
+    imperfècte:
+    - destituïssa
+    - destituïsses
+    - destituïsse
+    - destituíssem
+    - destituíssetz
+    - destituïssen
+    plus-que-perfècte:
+    - auessa destituït
+    - auesses destituït
+    - auesse destituït
+    - auéssem destituït
+    - auéssetz destituït
+    - auessen destituït
+notes: ''

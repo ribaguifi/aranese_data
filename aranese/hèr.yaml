@@ -1,0 +1,105 @@
+verb: hèr
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - hèsqui
+    - hès
+    - hè
+    - hèm
+    - hètz
+    - hèn
+    passat compausat:
+    - è hèt
+    - as hèt
+    - a hèt
+    - auem hèt
+    - auetz hèt
+    - an hèt
+    imperfècte:
+    - hèja o hèva
+    - hèges o hèves
+    - hège o hève
+    - hègem o hèvem
+    - hègetz o hèvetz
+    - hègen o hèven
+    plus-que-perfècte:
+    - auia hèt
+    - auies hèt
+    - auie hèt
+    - auíem hèt
+    - auíetz hèt
+    - auien hèt
+    preterit:
+    - hi
+    - his o heres
+    - hec
+    - hérem
+    - héretz
+    - heren
+    preterit anterior:
+    - auí hèt
+    - auís hèt
+    - auec hèt
+    - auérem hèt
+    - auéretz hèt
+    - auren hèt
+    futur:
+    - harè
+    - haràs
+    - harà
+    - haram
+    - haratz
+    - haràn
+    futur anterior:
+    - aurè hèt
+    - auràs hèt
+    - aurà hèt
+    - aurem hèt
+    - auretz hèt
+    - auràn hèt
+  imperatiu:
+    present:
+    - hèsca
+    - hèsques
+    - hèsque
+    - hem o hescam
+    - hetz o hescatz
+    - hèsquen
+    passat compausat:
+    - aja hèt
+    - ages hèt
+    - age hèt
+    - ajam hèt
+    - ajatz hèt
+    - agen hèt
+    imperfècte:
+    - hessa
+    - hesses
+    - hesse
+    - héssem
+    - héssetz
+    - hessen
+    plus-que-perfècte:
+    - auessa hèt
+    - auesses hèt
+    - auesse hèt
+    - auéssem hèt
+    - auéssetz hèt
+    - auessen hèt
+  subjunctiu:
+    present:
+    - haria
+    - haries
+    - harie
+    - haríem
+    - haríetz
+    - harien
+    passat compausat:
+    - auria hèt
+    - auries hèt
+    - aurie hèt
+    - auríem hèt
+    - auríetz hèt
+    - aurien hèt
+notes: ''

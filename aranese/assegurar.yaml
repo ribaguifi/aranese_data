@@ -1,0 +1,105 @@
+verb: assegurar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - asseguri
+    - assegures
+    - assegure
+    - asseguram
+    - asseguratz
+    - asseguren
+    passat compausat:
+    - è assegurat
+    - as assegurat
+    - a assegurat
+    - auem assegurat
+    - auetz assegurat
+    - an assegurat
+    imperfècte:
+    - asseguraua o assegurava
+    - asseguraues o asseguraves
+    - asseguraue o assegurave
+    - asseguràuem o asseguràvem
+    - asseguràuetz o asseguràvetz
+    - assegurauen o asseguraven
+    plus-que-perfècte:
+    - auia assegurat
+    - auies assegurat
+    - auie assegurat
+    - auíem assegurat
+    - auíetz assegurat
+    - auien assegurat
+    preterit:
+    - assegurè
+    - assegurès o assegurères
+    - assegurèc
+    - assegurèrem
+    - assegurèretz
+    - assegurèren
+    preterit anterior:
+    - auí assegurat
+    - auís assegurat
+    - auec assegurat
+    - auérem assegurat
+    - auéretz assegurat
+    - auren assegurat
+    futur:
+    - assegurarè
+    - asseguraràs
+    - assegurarà
+    - asseguraram
+    - asseguraratz
+    - asseguraràn
+    futur anterior:
+    - aurè assegurat
+    - auràs assegurat
+    - aurà assegurat
+    - aurem assegurat
+    - auretz assegurat
+    - auràn assegurat
+  subjunctiu:
+    present:
+    - asseguraria
+    - asseguraries
+    - assegurarie
+    - asseguraríem
+    - asseguraríetz
+    - assegurarien
+    passat compausat:
+    - auria assegurat
+    - auries assegurat
+    - aurie assegurat
+    - auríem assegurat
+    - auríetz assegurat
+    - aurien assegurat
+  imperatiu:
+    present:
+    - assegura
+    - assegures
+    - assegure
+    - assegurem
+    - asseguretz
+    - asseguren
+    passat compausat:
+    - aja assegurat
+    - ages assegurat
+    - age assegurat
+    - ajam assegurat
+    - ajatz assegurat
+    - agen assegurat
+    imperfècte:
+    - assegurèssa
+    - assegurèsses
+    - assegurèsse
+    - assegurèssem
+    - assegurèssetz
+    - assegurèssen
+    plus-que-perfècte:
+    - auessa assegurat
+    - auesses assegurat
+    - auesse assegurat
+    - auéssem assegurat
+    - auéssetz assegurat
+    - auessen assegurat
+notes: ''

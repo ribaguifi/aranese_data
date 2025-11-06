@@ -1,0 +1,105 @@
+verb: escornar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - escòrni
+    - escòrnes
+    - escòrne
+    - escornam
+    - escornatz
+    - escòrnen
+    passat compausat:
+    - è escornat
+    - as escornat
+    - a escornat
+    - auem escornat
+    - auetz escornat
+    - an escornat
+    imperfècte:
+    - escornaua o escornava
+    - escornaues o escornaves
+    - escornaue o escornave
+    - escornàuem o escornàvem
+    - escornàuetz o escornàvetz
+    - escornauen o escornaven
+    plus-que-perfècte:
+    - auia escornat
+    - auies escornat
+    - auie escornat
+    - auíem escornat
+    - auíetz escornat
+    - auien escornat
+    preterit:
+    - escornè
+    - escornès o escornères
+    - escornèc
+    - escornèrem
+    - escornèretz
+    - escornèren
+    preterit anterior:
+    - auí escornat
+    - auís escornat
+    - auec escornat
+    - auérem escornat
+    - auéretz escornat
+    - auren escornat
+    futur:
+    - escornarè
+    - escornaràs
+    - escornarà
+    - escornaram
+    - escornaratz
+    - escornaràn
+    futur anterior:
+    - aurè escornat
+    - auràs escornat
+    - aurà escornat
+    - aurem escornat
+    - auretz escornat
+    - auràn escornat
+  subjunctiu:
+    present:
+    - escornaria
+    - escornaries
+    - escornarie
+    - escornaríem
+    - escornaríetz
+    - escornarien
+    passat compausat:
+    - auria escornat
+    - auries escornat
+    - aurie escornat
+    - auríem escornat
+    - auríetz escornat
+    - aurien escornat
+  imperatiu:
+    present:
+    - escòrna
+    - escòrnes
+    - escòrne
+    - escornem
+    - escornetz
+    - escòrnen
+    passat compausat:
+    - aja escornat
+    - ages escornat
+    - age escornat
+    - ajam escornat
+    - ajatz escornat
+    - agen escornat
+    imperfècte:
+    - escornèssa
+    - escornèsses
+    - escornèsse
+    - escornèssem
+    - escornèssetz
+    - escornèssen
+    plus-que-perfècte:
+    - auessa escornat
+    - auesses escornat
+    - auesse escornat
+    - auéssem escornat
+    - auéssetz escornat
+    - auessen escornat
+notes: ''

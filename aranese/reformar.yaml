@@ -1,0 +1,105 @@
+verb: reformar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - reformi
+    - reformes
+    - reforme
+    - reformam
+    - reformatz
+    - reformen
+    passat compausat:
+    - è reformat
+    - as reformat
+    - a reformat
+    - auem reformat
+    - auetz reformat
+    - an reformat
+    imperfècte:
+    - reformaua o reformava
+    - reformaues o reformaves
+    - reformaue o reformave
+    - reformàuem o reformàvem
+    - reformàuetz o reformàvetz
+    - reformauen o reformaven
+    plus-que-perfècte:
+    - auia reformat
+    - auies reformat
+    - auie reformat
+    - auíem reformat
+    - auíetz reformat
+    - auien reformat
+    preterit:
+    - reformè
+    - reformès o reformères
+    - reformèc
+    - reformèrem
+    - reformèretz
+    - reformèren
+    preterit anterior:
+    - auí reformat
+    - auís reformat
+    - auec reformat
+    - auérem reformat
+    - auéretz reformat
+    - auren reformat
+    futur:
+    - reformarè
+    - reformaràs
+    - reformarà
+    - reformaram
+    - reformaratz
+    - reformaràn
+    futur anterior:
+    - aurè reformat
+    - auràs reformat
+    - aurà reformat
+    - aurem reformat
+    - auretz reformat
+    - auràn reformat
+  subjunctiu:
+    present:
+    - reformaria
+    - reformaries
+    - reformarie
+    - reformaríem
+    - reformaríetz
+    - reformarien
+    passat compausat:
+    - auria reformat
+    - auries reformat
+    - aurie reformat
+    - auríem reformat
+    - auríetz reformat
+    - aurien reformat
+  imperatiu:
+    present:
+    - reforma
+    - reformes
+    - reforme
+    - reformem
+    - reformetz
+    - reformen
+    passat compausat:
+    - aja reformat
+    - ages reformat
+    - age reformat
+    - ajam reformat
+    - ajatz reformat
+    - agen reformat
+    imperfècte:
+    - reformèssa
+    - reformèsses
+    - reformèsse
+    - reformèssem
+    - reformèssetz
+    - reformèssen
+    plus-que-perfècte:
+    - auessa reformat
+    - auesses reformat
+    - auesse reformat
+    - auéssem reformat
+    - auéssetz reformat
+    - auessen reformat
+notes: ''

@@ -1,0 +1,105 @@
+verb: peguejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - peguegi
+    - pegueges
+    - peguege
+    - peguejam
+    - peguejatz
+    - peguegen
+    passat compausat:
+    - è peguejat
+    - as peguejat
+    - a peguejat
+    - auem peguejat
+    - auetz peguejat
+    - an peguejat
+    imperfècte:
+    - peguejaua o peguejava
+    - peguejaues o peguejaves
+    - peguejaue o peguejave
+    - peguejàuem o peguejàvem
+    - peguejàuetz o peguejàvetz
+    - peguejauen o peguejaven
+    plus-que-perfècte:
+    - auia peguejat
+    - auies peguejat
+    - auie peguejat
+    - auíem peguejat
+    - auíetz peguejat
+    - auien peguejat
+    preterit:
+    - peguegè
+    - peguegès o peguegères
+    - peguegèc
+    - peguegèrem
+    - peguegèretz
+    - peguegèren
+    preterit anterior:
+    - auí peguejat
+    - auís peguejat
+    - auec peguejat
+    - auérem peguejat
+    - auéretz peguejat
+    - auren peguejat
+    futur:
+    - peguejarè
+    - peguejaràs
+    - peguejarà
+    - peguejaram
+    - peguejaratz
+    - peguejaràn
+    futur anterior:
+    - aurè peguejat
+    - auràs peguejat
+    - aurà peguejat
+    - aurem peguejat
+    - auretz peguejat
+    - auràn peguejat
+  subjunctiu:
+    present:
+    - peguejaria
+    - peguejaries
+    - peguejarie
+    - peguejaríem
+    - peguejaríetz
+    - peguejarien
+    passat compausat:
+    - auria peguejat
+    - auries peguejat
+    - aurie peguejat
+    - auríem peguejat
+    - auríetz peguejat
+    - aurien peguejat
+  imperatiu:
+    present:
+    - pegueja
+    - pegueges
+    - peguege
+    - peguegem
+    - peguegetz
+    - peguegen
+    passat compausat:
+    - aja peguejat
+    - ages peguejat
+    - age peguejat
+    - ajam peguejat
+    - ajatz peguejat
+    - agen peguejat
+    imperfècte:
+    - peguegèssa
+    - peguegèsses
+    - peguegèsse
+    - peguegèssem
+    - peguegèssetz
+    - peguegèssen
+    plus-que-perfècte:
+    - auessa peguejat
+    - auesses peguejat
+    - auesse peguejat
+    - auéssem peguejat
+    - auéssetz peguejat
+    - auessen peguejat
+notes: ''

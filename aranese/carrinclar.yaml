@@ -1,0 +1,105 @@
+verb: carrinclar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - carrincli
+    - carrincles
+    - carrincle
+    - carrinclam
+    - carrinclatz
+    - carrinclen
+    passat compausat:
+    - è carrinclat
+    - as carrinclat
+    - a carrinclat
+    - auem carrinclat
+    - auetz carrinclat
+    - an carrinclat
+    imperfècte:
+    - carrinclaua o carrinclava
+    - carrinclaues o carrinclaves
+    - carrinclaue o carrinclave
+    - carrinclàuem o carrinclàvem
+    - carrinclàuetz o carrinclàvetz
+    - carrinclauen o carrinclaven
+    plus-que-perfècte:
+    - auia carrinclat
+    - auies carrinclat
+    - auie carrinclat
+    - auíem carrinclat
+    - auíetz carrinclat
+    - auien carrinclat
+    preterit:
+    - carrinclè
+    - carrinclès o carrinclères
+    - carrinclèc
+    - carrinclèrem
+    - carrinclèretz
+    - carrinclèren
+    preterit anterior:
+    - auí carrinclat
+    - auís carrinclat
+    - auec carrinclat
+    - auérem carrinclat
+    - auéretz carrinclat
+    - auren carrinclat
+    futur:
+    - carrinclarè
+    - carrinclaràs
+    - carrinclarà
+    - carrinclaram
+    - carrinclaratz
+    - carrinclaràn
+    futur anterior:
+    - aurè carrinclat
+    - auràs carrinclat
+    - aurà carrinclat
+    - aurem carrinclat
+    - auretz carrinclat
+    - auràn carrinclat
+  subjunctiu:
+    present:
+    - carrinclaria
+    - carrinclaries
+    - carrinclarie
+    - carrinclaríem
+    - carrinclaríetz
+    - carrinclarien
+    passat compausat:
+    - auria carrinclat
+    - auries carrinclat
+    - aurie carrinclat
+    - auríem carrinclat
+    - auríetz carrinclat
+    - aurien carrinclat
+  imperatiu:
+    present:
+    - carrincla
+    - carrincles
+    - carrincle
+    - carrinclem
+    - carrincletz
+    - carrinclen
+    passat compausat:
+    - aja carrinclat
+    - ages carrinclat
+    - age carrinclat
+    - ajam carrinclat
+    - ajatz carrinclat
+    - agen carrinclat
+    imperfècte:
+    - carrinclèssa
+    - carrinclèsses
+    - carrinclèsse
+    - carrinclèssem
+    - carrinclèssetz
+    - carrinclèssen
+    plus-que-perfècte:
+    - auessa carrinclat
+    - auesses carrinclat
+    - auesse carrinclat
+    - auéssem carrinclat
+    - auéssetz carrinclat
+    - auessen carrinclat
+notes: ''

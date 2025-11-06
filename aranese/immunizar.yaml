@@ -1,0 +1,105 @@
+verb: immunizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - immunizi
+    - immunizes
+    - immunize
+    - immunizam
+    - immunizatz
+    - immunizen
+    passat compausat:
+    - è immunizat
+    - as immunizat
+    - a immunizat
+    - auem immunizat
+    - auetz immunizat
+    - an immunizat
+    imperfècte:
+    - immunizaua o immunizava
+    - immunizaues o immunizaves
+    - immunizaue o immunizave
+    - immunizàuem o immunizàvem
+    - immunizàuetz o immunizàvetz
+    - immunizauen o immunizaven
+    plus-que-perfècte:
+    - auia immunizat
+    - auies immunizat
+    - auie immunizat
+    - auíem immunizat
+    - auíetz immunizat
+    - auien immunizat
+    preterit:
+    - immunizè
+    - immunizès o immunizères
+    - immunizèc
+    - immunizèrem
+    - immunizèretz
+    - immunizèren
+    preterit anterior:
+    - auí immunizat
+    - auís immunizat
+    - auec immunizat
+    - auérem immunizat
+    - auéretz immunizat
+    - auren immunizat
+    futur:
+    - immunizarè
+    - immunizaràs
+    - immunizarà
+    - immunizaram
+    - immunizaratz
+    - immunizaràn
+    futur anterior:
+    - aurè immunizat
+    - auràs immunizat
+    - aurà immunizat
+    - aurem immunizat
+    - auretz immunizat
+    - auràn immunizat
+  subjunctiu:
+    present:
+    - immunizaria
+    - immunizaries
+    - immunizarie
+    - immunizaríem
+    - immunizaríetz
+    - immunizarien
+    passat compausat:
+    - auria immunizat
+    - auries immunizat
+    - aurie immunizat
+    - auríem immunizat
+    - auríetz immunizat
+    - aurien immunizat
+  imperatiu:
+    present:
+    - immuniza
+    - immunizes
+    - immunize
+    - immunizem
+    - immunizetz
+    - immunizen
+    passat compausat:
+    - aja immunizat
+    - ages immunizat
+    - age immunizat
+    - ajam immunizat
+    - ajatz immunizat
+    - agen immunizat
+    imperfècte:
+    - immunizèssa
+    - immunizèsses
+    - immunizèsse
+    - immunizèssem
+    - immunizèssetz
+    - immunizèssen
+    plus-que-perfècte:
+    - auessa immunizat
+    - auesses immunizat
+    - auesse immunizat
+    - auéssem immunizat
+    - auéssetz immunizat
+    - auessen immunizat
+notes: ''

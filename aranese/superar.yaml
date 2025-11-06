@@ -1,0 +1,105 @@
+verb: superar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - supèri
+    - supères
+    - supère
+    - superam
+    - superatz
+    - supèren
+    passat compausat:
+    - è superat
+    - as superat
+    - a superat
+    - auem superat
+    - auetz superat
+    - an superat
+    imperfècte:
+    - superaua o superava
+    - superaues o superaves
+    - superaue o superave
+    - superàuem o superàvem
+    - superàuetz o superàvetz
+    - superauen o superaven
+    plus-que-perfècte:
+    - auia superat
+    - auies superat
+    - auie superat
+    - auíem superat
+    - auíetz superat
+    - auien superat
+    preterit:
+    - superè
+    - superès o superères
+    - superèc
+    - superèrem
+    - superèretz
+    - superèren
+    preterit anterior:
+    - auí superat
+    - auís superat
+    - auec superat
+    - auérem superat
+    - auéretz superat
+    - auren superat
+    futur:
+    - superarè
+    - superaràs
+    - superarà
+    - superaram
+    - superaratz
+    - superaràn
+    futur anterior:
+    - aurè superat
+    - auràs superat
+    - aurà superat
+    - aurem superat
+    - auretz superat
+    - auràn superat
+  subjunctiu:
+    present:
+    - superaria
+    - superaries
+    - superarie
+    - superaríem
+    - superaríetz
+    - superarien
+    passat compausat:
+    - auria superat
+    - auries superat
+    - aurie superat
+    - auríem superat
+    - auríetz superat
+    - aurien superat
+  imperatiu:
+    present:
+    - supèra
+    - supères
+    - supère
+    - superem
+    - superetz
+    - supèren
+    passat compausat:
+    - aja superat
+    - ages superat
+    - age superat
+    - ajam superat
+    - ajatz superat
+    - agen superat
+    imperfècte:
+    - superèssa
+    - superèsses
+    - superèsse
+    - superèssem
+    - superèssetz
+    - superèssen
+    plus-que-perfècte:
+    - auessa superat
+    - auesses superat
+    - auesse superat
+    - auéssem superat
+    - auéssetz superat
+    - auessen superat
+notes: ''

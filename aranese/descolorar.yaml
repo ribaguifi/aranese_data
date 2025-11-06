@@ -1,0 +1,105 @@
+verb: descolorar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - descolori
+    - descolores
+    - descolore
+    - descoloram
+    - descoloratz
+    - descoloren
+    passat compausat:
+    - è descolorat
+    - as descolorat
+    - a descolorat
+    - auem descolorat
+    - auetz descolorat
+    - an descolorat
+    imperfècte:
+    - descoloraua o descolorava
+    - descoloraues o descoloraves
+    - descoloraue o descolorave
+    - descoloràuem o descoloràvem
+    - descoloràuetz o descoloràvetz
+    - descolorauen o descoloraven
+    plus-que-perfècte:
+    - auia descolorat
+    - auies descolorat
+    - auie descolorat
+    - auíem descolorat
+    - auíetz descolorat
+    - auien descolorat
+    preterit:
+    - descolorè
+    - descolorès o descolorères
+    - descolorèc
+    - descolorèrem
+    - descolorèretz
+    - descolorèren
+    preterit anterior:
+    - auí descolorat
+    - auís descolorat
+    - auec descolorat
+    - auérem descolorat
+    - auéretz descolorat
+    - auren descolorat
+    futur:
+    - descolorarè
+    - descoloraràs
+    - descolorarà
+    - descoloraram
+    - descoloraratz
+    - descoloraràn
+    futur anterior:
+    - aurè descolorat
+    - auràs descolorat
+    - aurà descolorat
+    - aurem descolorat
+    - auretz descolorat
+    - auràn descolorat
+  subjunctiu:
+    present:
+    - descoloraria
+    - descoloraries
+    - descolorarie
+    - descoloraríem
+    - descoloraríetz
+    - descolorarien
+    passat compausat:
+    - auria descolorat
+    - auries descolorat
+    - aurie descolorat
+    - auríem descolorat
+    - auríetz descolorat
+    - aurien descolorat
+  imperatiu:
+    present:
+    - descolora
+    - descolores
+    - descolore
+    - descolorem
+    - descoloretz
+    - descoloren
+    passat compausat:
+    - aja descolorat
+    - ages descolorat
+    - age descolorat
+    - ajam descolorat
+    - ajatz descolorat
+    - agen descolorat
+    imperfècte:
+    - descolorèssa
+    - descolorèsses
+    - descolorèsse
+    - descolorèssem
+    - descolorèssetz
+    - descolorèssen
+    plus-que-perfècte:
+    - auessa descolorat
+    - auesses descolorat
+    - auesse descolorat
+    - auéssem descolorat
+    - auéssetz descolorat
+    - auessen descolorat
+notes: ''

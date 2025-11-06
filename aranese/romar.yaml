@@ -1,0 +1,105 @@
+verb: romar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - romi
+    - romes
+    - rome
+    - romam
+    - romatz
+    - romen
+    passat compausat:
+    - è romat
+    - as romat
+    - a romat
+    - auem romat
+    - auetz romat
+    - an romat
+    imperfècte:
+    - romaua o romava
+    - romaues o romaves
+    - romaue o romave
+    - romàuem o romàvem
+    - romàuetz o romàvetz
+    - romauen o romaven
+    plus-que-perfècte:
+    - auia romat
+    - auies romat
+    - auie romat
+    - auíem romat
+    - auíetz romat
+    - auien romat
+    preterit:
+    - romè
+    - romès o romères
+    - romèc
+    - romèrem
+    - romèretz
+    - romèren
+    preterit anterior:
+    - auí romat
+    - auís romat
+    - auec romat
+    - auérem romat
+    - auéretz romat
+    - auren romat
+    futur:
+    - romarè
+    - romaràs
+    - romarà
+    - romaram
+    - romaratz
+    - romaràn
+    futur anterior:
+    - aurè romat
+    - auràs romat
+    - aurà romat
+    - aurem romat
+    - auretz romat
+    - auràn romat
+  subjunctiu:
+    present:
+    - romaria
+    - romaries
+    - romarie
+    - romaríem
+    - romaríetz
+    - romarien
+    passat compausat:
+    - auria romat
+    - auries romat
+    - aurie romat
+    - auríem romat
+    - auríetz romat
+    - aurien romat
+  imperatiu:
+    present:
+    - roma
+    - romes
+    - rome
+    - romem
+    - rometz
+    - romen
+    passat compausat:
+    - aja romat
+    - ages romat
+    - age romat
+    - ajam romat
+    - ajatz romat
+    - agen romat
+    imperfècte:
+    - romèssa
+    - romèsses
+    - romèsse
+    - romèssem
+    - romèssetz
+    - romèssen
+    plus-que-perfècte:
+    - auessa romat
+    - auesses romat
+    - auesse romat
+    - auéssem romat
+    - auéssetz romat
+    - auessen romat
+notes: ''

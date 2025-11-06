@@ -1,0 +1,105 @@
+verb: liquidar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - liquidi
+    - liquides
+    - liquide
+    - liquidam
+    - liquidatz
+    - liquiden
+    passat compausat:
+    - è liquidat
+    - as liquidat
+    - a liquidat
+    - auem liquidat
+    - auetz liquidat
+    - an liquidat
+    imperfècte:
+    - liquidaua o liquidava
+    - liquidaues o liquidaves
+    - liquidaue o liquidave
+    - liquidàuem o liquidàvem
+    - liquidàuetz o liquidàvetz
+    - liquidauen o liquidaven
+    plus-que-perfècte:
+    - auia liquidat
+    - auies liquidat
+    - auie liquidat
+    - auíem liquidat
+    - auíetz liquidat
+    - auien liquidat
+    preterit:
+    - liquidè
+    - liquidès o liquidères
+    - liquidèc
+    - liquidèrem
+    - liquidèretz
+    - liquidèren
+    preterit anterior:
+    - auí liquidat
+    - auís liquidat
+    - auec liquidat
+    - auérem liquidat
+    - auéretz liquidat
+    - auren liquidat
+    futur:
+    - liquidarè
+    - liquidaràs
+    - liquidarà
+    - liquidaram
+    - liquidaratz
+    - liquidaràn
+    futur anterior:
+    - aurè liquidat
+    - auràs liquidat
+    - aurà liquidat
+    - aurem liquidat
+    - auretz liquidat
+    - auràn liquidat
+  subjunctiu:
+    present:
+    - liquidaria
+    - liquidaries
+    - liquidarie
+    - liquidaríem
+    - liquidaríetz
+    - liquidarien
+    passat compausat:
+    - auria liquidat
+    - auries liquidat
+    - aurie liquidat
+    - auríem liquidat
+    - auríetz liquidat
+    - aurien liquidat
+  imperatiu:
+    present:
+    - liquida
+    - liquides
+    - liquide
+    - liquidem
+    - liquidetz
+    - liquiden
+    passat compausat:
+    - aja liquidat
+    - ages liquidat
+    - age liquidat
+    - ajam liquidat
+    - ajatz liquidat
+    - agen liquidat
+    imperfècte:
+    - liquidèssa
+    - liquidèsses
+    - liquidèsse
+    - liquidèssem
+    - liquidèssetz
+    - liquidèssen
+    plus-que-perfècte:
+    - auessa liquidat
+    - auesses liquidat
+    - auesse liquidat
+    - auéssem liquidat
+    - auéssetz liquidat
+    - auessen liquidat
+notes: ''

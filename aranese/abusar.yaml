@@ -1,0 +1,105 @@
+verb: abusar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - abusi
+    - abuses
+    - abuse
+    - abusam
+    - abusatz
+    - abusen
+    passat compausat:
+    - è abusat
+    - as abusat
+    - a abusat
+    - auem abusat
+    - auetz abusat
+    - an abusat
+    imperfècte:
+    - abusaua o abusava
+    - abusaues o abusaves
+    - abusaue o abusave
+    - abusàuem o abusàvem
+    - abusàuetz o abusàvetz
+    - abusauen o abusaven
+    plus-que-perfècte:
+    - auia abusat
+    - auies abusat
+    - auie abusat
+    - auíem abusat
+    - auíetz abusat
+    - auien abusat
+    preterit:
+    - abusè
+    - abusès o abusères
+    - abusèc
+    - abusèrem
+    - abusèretz
+    - abusèren
+    preterit anterior:
+    - auí abusat
+    - auís abusat
+    - auec abusat
+    - auérem abusat
+    - auéretz abusat
+    - auren abusat
+    futur:
+    - abusarè
+    - abusaràs
+    - abusarà
+    - abusaram
+    - abusaratz
+    - abusaràn
+    futur anterior:
+    - aurè abusat
+    - auràs abusat
+    - aurà abusat
+    - aurem abusat
+    - auretz abusat
+    - auràn abusat
+  subjunctiu:
+    present:
+    - abusaria
+    - abusaries
+    - abusarie
+    - abusaríem
+    - abusaríetz
+    - abusarien
+    passat compausat:
+    - auria abusat
+    - auries abusat
+    - aurie abusat
+    - auríem abusat
+    - auríetz abusat
+    - aurien abusat
+  imperatiu:
+    present:
+    - abusa
+    - abuses
+    - abuse
+    - abusem
+    - abusetz
+    - abusen
+    passat compausat:
+    - aja abusat
+    - ages abusat
+    - age abusat
+    - ajam abusat
+    - ajatz abusat
+    - agen abusat
+    imperfècte:
+    - abusèssa
+    - abusèsses
+    - abusèsse
+    - abusèssem
+    - abusèssetz
+    - abusèssen
+    plus-que-perfècte:
+    - auessa abusat
+    - auesses abusat
+    - auesse abusat
+    - auéssem abusat
+    - auéssetz abusat
+    - auessen abusat
+notes: ''

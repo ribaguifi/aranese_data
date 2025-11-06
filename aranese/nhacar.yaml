@@ -1,0 +1,105 @@
+verb: nhacar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - nhaqui
+    - nhaques
+    - nhaque
+    - nhacam
+    - nhacatz
+    - nhaquen
+    passat compausat:
+    - è nhacat
+    - as nhacat
+    - a nhacat
+    - auem nhacat
+    - auetz nhacat
+    - an nhacat
+    imperfècte:
+    - nhacaua o nhacava
+    - nhacaues o nhacaves
+    - nhacaue o nhacave
+    - nhacàuem o nhacàvem
+    - nhacàuetz o nhacàvetz
+    - nhacauen o nhacaven
+    plus-que-perfècte:
+    - auia nhacat
+    - auies nhacat
+    - auie nhacat
+    - auíem nhacat
+    - auíetz nhacat
+    - auien nhacat
+    preterit:
+    - nhaquè
+    - nhaquès o nhaquères
+    - nhaquèc
+    - nhaquèrem
+    - nhaquèretz
+    - nhaquèren
+    preterit anterior:
+    - auí nhacat
+    - auís nhacat
+    - auec nhacat
+    - auérem nhacat
+    - auéretz nhacat
+    - auren nhacat
+    futur:
+    - nhacarè
+    - nhacaràs
+    - nhacarà
+    - nhacaram
+    - nhacaratz
+    - nhacaràn
+    futur anterior:
+    - aurè nhacat
+    - auràs nhacat
+    - aurà nhacat
+    - aurem nhacat
+    - auretz nhacat
+    - auràn nhacat
+  subjunctiu:
+    present:
+    - nhacaria
+    - nhacaries
+    - nhacarie
+    - nhacaríem
+    - nhacaríetz
+    - nhacarien
+    passat compausat:
+    - auria nhacat
+    - auries nhacat
+    - aurie nhacat
+    - auríem nhacat
+    - auríetz nhacat
+    - aurien nhacat
+  imperatiu:
+    present:
+    - nhaca
+    - nhaques
+    - nhaque
+    - nhaquem
+    - nhaquetz
+    - nhaquen
+    passat compausat:
+    - aja nhacat
+    - ages nhacat
+    - age nhacat
+    - ajam nhacat
+    - ajatz nhacat
+    - agen nhacat
+    imperfècte:
+    - nhaquèssa
+    - nhaquèsses
+    - nhaquèsse
+    - nhaquèssem
+    - nhaquèssetz
+    - nhaquèssen
+    plus-que-perfècte:
+    - auessa nhacat
+    - auesses nhacat
+    - auesse nhacat
+    - auéssem nhacat
+    - auéssetz nhacat
+    - auessen nhacat
+notes: ''

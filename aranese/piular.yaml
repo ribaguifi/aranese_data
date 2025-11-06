@@ -1,0 +1,105 @@
+verb: piular
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - piuli
+    - piules
+    - piule
+    - piulam
+    - piulatz
+    - piulen
+    passat compausat:
+    - è piulat
+    - as piulat
+    - a piulat
+    - auem piulat
+    - auetz piulat
+    - an piulat
+    imperfècte:
+    - piulaua o piulava
+    - piulaues o piulaves
+    - piulaue o piulave
+    - piulàuem o piulàvem
+    - piulàuetz o piulàvetz
+    - piulauen o piulaven
+    plus-que-perfècte:
+    - auia piulat
+    - auies piulat
+    - auie piulat
+    - auíem piulat
+    - auíetz piulat
+    - auien piulat
+    preterit:
+    - piulè
+    - piulès o piulères
+    - piulèc
+    - piulèrem
+    - piulèretz
+    - piulèren
+    preterit anterior:
+    - auí piulat
+    - auís piulat
+    - auec piulat
+    - auérem piulat
+    - auéretz piulat
+    - auren piulat
+    futur:
+    - piularè
+    - piularàs
+    - piularà
+    - piularam
+    - piularatz
+    - piularàn
+    futur anterior:
+    - aurè piulat
+    - auràs piulat
+    - aurà piulat
+    - aurem piulat
+    - auretz piulat
+    - auràn piulat
+  subjunctiu:
+    present:
+    - piularia
+    - piularies
+    - piularie
+    - piularíem
+    - piularíetz
+    - piularien
+    passat compausat:
+    - auria piulat
+    - auries piulat
+    - aurie piulat
+    - auríem piulat
+    - auríetz piulat
+    - aurien piulat
+  imperatiu:
+    present:
+    - piula
+    - piules
+    - piule
+    - piulem
+    - piuletz
+    - piulen
+    passat compausat:
+    - aja piulat
+    - ages piulat
+    - age piulat
+    - ajam piulat
+    - ajatz piulat
+    - agen piulat
+    imperfècte:
+    - piulèssa
+    - piulèsses
+    - piulèsse
+    - piulèssem
+    - piulèssetz
+    - piulèssen
+    plus-que-perfècte:
+    - auessa piulat
+    - auesses piulat
+    - auesse piulat
+    - auéssem piulat
+    - auéssetz piulat
+    - auessen piulat
+notes: ''

@@ -1,0 +1,105 @@
+verb: salar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - sali
+    - sales
+    - sale
+    - salam
+    - salatz
+    - salen
+    passat compausat:
+    - è salat
+    - as salat
+    - a salat
+    - auem salat
+    - auetz salat
+    - an salat
+    imperfècte:
+    - salaua o salava
+    - salaues o salaves
+    - salaue o salave
+    - salàuem o salàvem
+    - salàuetz o salàvetz
+    - salauen o salaven
+    plus-que-perfècte:
+    - auia salat
+    - auies salat
+    - auie salat
+    - auíem salat
+    - auíetz salat
+    - auien salat
+    preterit:
+    - salè
+    - salès o salères
+    - salèc
+    - salèrem
+    - salèretz
+    - salèren
+    preterit anterior:
+    - auí salat
+    - auís salat
+    - auec salat
+    - auérem salat
+    - auéretz salat
+    - auren salat
+    futur:
+    - salarè
+    - salaràs
+    - salarà
+    - salaram
+    - salaratz
+    - salaràn
+    futur anterior:
+    - aurè salat
+    - auràs salat
+    - aurà salat
+    - aurem salat
+    - auretz salat
+    - auràn salat
+  subjunctiu:
+    present:
+    - salaria
+    - salaries
+    - salarie
+    - salaríem
+    - salaríetz
+    - salarien
+    passat compausat:
+    - auria salat
+    - auries salat
+    - aurie salat
+    - auríem salat
+    - auríetz salat
+    - aurien salat
+  imperatiu:
+    present:
+    - sala
+    - sales
+    - sale
+    - salem
+    - saletz
+    - salen
+    passat compausat:
+    - aja salat
+    - ages salat
+    - age salat
+    - ajam salat
+    - ajatz salat
+    - agen salat
+    imperfècte:
+    - salèssa
+    - salèsses
+    - salèsse
+    - salèssem
+    - salèssetz
+    - salèssen
+    plus-que-perfècte:
+    - auessa salat
+    - auesses salat
+    - auesse salat
+    - auéssem salat
+    - auéssetz salat
+    - auessen salat
+notes: ''

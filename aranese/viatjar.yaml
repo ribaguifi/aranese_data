@@ -1,0 +1,105 @@
+verb: viatjar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - viatgi
+    - viatges
+    - viatge
+    - viatjam
+    - viatjatz
+    - viatgen
+    passat compausat:
+    - è viatjat
+    - as viatjat
+    - a viatjat
+    - auem viatjat
+    - auetz viatjat
+    - an viatjat
+    imperfècte:
+    - viatjaua o viatjava
+    - viatjaues o viatjaves
+    - viatjaue o viatjave
+    - viatjàuem o viatjàvem
+    - viatjàuetz o viatjàvetz
+    - viatjauen o viatjaven
+    plus-que-perfècte:
+    - auia viatjat
+    - auies viatjat
+    - auie viatjat
+    - auíem viatjat
+    - auíetz viatjat
+    - auien viatjat
+    preterit:
+    - viatgè
+    - viatgès o viatgères
+    - viatgèc
+    - viatgèrem
+    - viatgèretz
+    - viatgèren
+    preterit anterior:
+    - auí viatjat
+    - auís viatjat
+    - auec viatjat
+    - auérem viatjat
+    - auéretz viatjat
+    - auren viatjat
+    futur:
+    - viatjarè
+    - viatjaràs
+    - viatjarà
+    - viatjaram
+    - viatjaratz
+    - viatjaràn
+    futur anterior:
+    - aurè viatjat
+    - auràs viatjat
+    - aurà viatjat
+    - aurem viatjat
+    - auretz viatjat
+    - auràn viatjat
+  subjunctiu:
+    present:
+    - viatjaria
+    - viatjaries
+    - viatjarie
+    - viatjaríem
+    - viatjaríetz
+    - viatjarien
+    passat compausat:
+    - auria viatjat
+    - auries viatjat
+    - aurie viatjat
+    - auríem viatjat
+    - auríetz viatjat
+    - aurien viatjat
+  imperatiu:
+    present:
+    - viatja
+    - viatges
+    - viatge
+    - viatgem
+    - viatgetz
+    - viatgen
+    passat compausat:
+    - aja viatjat
+    - ages viatjat
+    - age viatjat
+    - ajam viatjat
+    - ajatz viatjat
+    - agen viatjat
+    imperfècte:
+    - viatgèssa
+    - viatgèsses
+    - viatgèsse
+    - viatgèssem
+    - viatgèssetz
+    - viatgèssen
+    plus-que-perfècte:
+    - auessa viatjat
+    - auesses viatjat
+    - auesse viatjat
+    - auéssem viatjat
+    - auéssetz viatjat
+    - auessen viatjat
+notes: ''

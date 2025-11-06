@@ -1,0 +1,105 @@
+verb: aglomerar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aglomèri
+    - aglomères
+    - aglomère
+    - aglomeram
+    - aglomeratz
+    - aglomèren
+    passat compausat:
+    - è aglomerat
+    - as aglomerat
+    - a aglomerat
+    - auem aglomerat
+    - auetz aglomerat
+    - an aglomerat
+    imperfècte:
+    - aglomeraua o aglomerava
+    - aglomeraues o aglomeraves
+    - aglomeraue o aglomerave
+    - aglomeràuem o aglomeràvem
+    - aglomeràuetz o aglomeràvetz
+    - aglomerauen o aglomeraven
+    plus-que-perfècte:
+    - auia aglomerat
+    - auies aglomerat
+    - auie aglomerat
+    - auíem aglomerat
+    - auíetz aglomerat
+    - auien aglomerat
+    preterit:
+    - aglomerè
+    - aglomerès o aglomerères
+    - aglomerèc
+    - aglomerèrem
+    - aglomerèretz
+    - aglomerèren
+    preterit anterior:
+    - auí aglomerat
+    - auís aglomerat
+    - auec aglomerat
+    - auérem aglomerat
+    - auéretz aglomerat
+    - auren aglomerat
+    futur:
+    - aglomerarè
+    - aglomeraràs
+    - aglomerarà
+    - aglomeraram
+    - aglomeraratz
+    - aglomeraràn
+    futur anterior:
+    - aurè aglomerat
+    - auràs aglomerat
+    - aurà aglomerat
+    - aurem aglomerat
+    - auretz aglomerat
+    - auràn aglomerat
+  subjunctiu:
+    present:
+    - aglomeraria
+    - aglomeraries
+    - aglomerarie
+    - aglomeraríem
+    - aglomeraríetz
+    - aglomerarien
+    passat compausat:
+    - auria aglomerat
+    - auries aglomerat
+    - aurie aglomerat
+    - auríem aglomerat
+    - auríetz aglomerat
+    - aurien aglomerat
+  imperatiu:
+    present:
+    - aglomèra
+    - aglomères
+    - aglomère
+    - aglomerem
+    - aglomeretz
+    - aglomèren
+    passat compausat:
+    - aja aglomerat
+    - ages aglomerat
+    - age aglomerat
+    - ajam aglomerat
+    - ajatz aglomerat
+    - agen aglomerat
+    imperfècte:
+    - aglomerèssa
+    - aglomerèsses
+    - aglomerèsse
+    - aglomerèssem
+    - aglomerèssetz
+    - aglomerèssen
+    plus-que-perfècte:
+    - auessa aglomerat
+    - auesses aglomerat
+    - auesse aglomerat
+    - auéssem aglomerat
+    - auéssetz aglomerat
+    - auessen aglomerat
+notes: ''

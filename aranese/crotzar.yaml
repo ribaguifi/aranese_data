@@ -1,0 +1,105 @@
+verb: crotzar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - crotzi
+    - crotzes
+    - crotze
+    - crotzam
+    - crotzatz
+    - crotzen
+    passat compausat:
+    - è crotzat
+    - as crotzat
+    - a crotzat
+    - auem crotzat
+    - auetz crotzat
+    - an crotzat
+    imperfècte:
+    - crotzaua o crotzava
+    - crotzaues o crotzaves
+    - crotzaue o crotzave
+    - crotzàuem o crotzàvem
+    - crotzàuetz o crotzàvetz
+    - crotzauen o crotzaven
+    plus-que-perfècte:
+    - auia crotzat
+    - auies crotzat
+    - auie crotzat
+    - auíem crotzat
+    - auíetz crotzat
+    - auien crotzat
+    preterit:
+    - crotzè
+    - crotzès o crotzères
+    - crotzèc
+    - crotzèrem
+    - crotzèretz
+    - crotzèren
+    preterit anterior:
+    - auí crotzat
+    - auís crotzat
+    - auec crotzat
+    - auérem crotzat
+    - auéretz crotzat
+    - auren crotzat
+    futur:
+    - crotzarè
+    - crotzaràs
+    - crotzarà
+    - crotzaram
+    - crotzaratz
+    - crotzaràn
+    futur anterior:
+    - aurè crotzat
+    - auràs crotzat
+    - aurà crotzat
+    - aurem crotzat
+    - auretz crotzat
+    - auràn crotzat
+  subjunctiu:
+    present:
+    - crotzaria
+    - crotzaries
+    - crotzarie
+    - crotzaríem
+    - crotzaríetz
+    - crotzarien
+    passat compausat:
+    - auria crotzat
+    - auries crotzat
+    - aurie crotzat
+    - auríem crotzat
+    - auríetz crotzat
+    - aurien crotzat
+  imperatiu:
+    present:
+    - crotza
+    - crotzes
+    - crotze
+    - crotzem
+    - crotzetz
+    - crotzen
+    passat compausat:
+    - aja crotzat
+    - ages crotzat
+    - age crotzat
+    - ajam crotzat
+    - ajatz crotzat
+    - agen crotzat
+    imperfècte:
+    - crotzèssa
+    - crotzèsses
+    - crotzèsse
+    - crotzèssem
+    - crotzèssetz
+    - crotzèssen
+    plus-que-perfècte:
+    - auessa crotzat
+    - auesses crotzat
+    - auesse crotzat
+    - auéssem crotzat
+    - auéssetz crotzat
+    - auessen crotzat
+notes: ''

@@ -1,0 +1,105 @@
+verb: informar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - informi
+    - informes
+    - informe
+    - informam
+    - informatz
+    - informen
+    passat compausat:
+    - è informat
+    - as informat
+    - a informat
+    - auem informat
+    - auetz informat
+    - an informat
+    imperfècte:
+    - informaua o informava
+    - informaues o informaves
+    - informaue o informave
+    - informàuem o informàvem
+    - informàuetz o informàvetz
+    - informauen o informaven
+    plus-que-perfècte:
+    - auia informat
+    - auies informat
+    - auie informat
+    - auíem informat
+    - auíetz informat
+    - auien informat
+    preterit:
+    - informè
+    - informès o informères
+    - informèc
+    - informèrem
+    - informèretz
+    - informèren
+    preterit anterior:
+    - auí informat
+    - auís informat
+    - auec informat
+    - auérem informat
+    - auéretz informat
+    - auren informat
+    futur:
+    - informarè
+    - informaràs
+    - informarà
+    - informaram
+    - informaratz
+    - informaràn
+    futur anterior:
+    - aurè informat
+    - auràs informat
+    - aurà informat
+    - aurem informat
+    - auretz informat
+    - auràn informat
+  subjunctiu:
+    present:
+    - informaria
+    - informaries
+    - informarie
+    - informaríem
+    - informaríetz
+    - informarien
+    passat compausat:
+    - auria informat
+    - auries informat
+    - aurie informat
+    - auríem informat
+    - auríetz informat
+    - aurien informat
+  imperatiu:
+    present:
+    - informa
+    - informes
+    - informe
+    - informem
+    - informetz
+    - informen
+    passat compausat:
+    - aja informat
+    - ages informat
+    - age informat
+    - ajam informat
+    - ajatz informat
+    - agen informat
+    imperfècte:
+    - informèssa
+    - informèsses
+    - informèsse
+    - informèssem
+    - informèssetz
+    - informèssen
+    plus-que-perfècte:
+    - auessa informat
+    - auesses informat
+    - auesse informat
+    - auéssem informat
+    - auéssetz informat
+    - auessen informat
+notes: ''

@@ -1,0 +1,105 @@
+verb: lançar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - lanci
+    - lances
+    - lance
+    - lançam
+    - lançatz
+    - lancen
+    passat compausat:
+    - è lançat
+    - as lançat
+    - a lançat
+    - auem lançat
+    - auetz lançat
+    - an lançat
+    imperfècte:
+    - lançaua o lançava
+    - lançaues o lançaves
+    - lançaue o lançave
+    - lançàuem o lançàvem
+    - lançàuetz o lançàvetz
+    - lançauen o lançaven
+    plus-que-perfècte:
+    - auia lançat
+    - auies lançat
+    - auie lançat
+    - auíem lançat
+    - auíetz lançat
+    - auien lançat
+    preterit:
+    - lancè
+    - lancès o lancères
+    - lancèc
+    - lancèrem
+    - lancèretz
+    - lancèren
+    preterit anterior:
+    - auí lançat
+    - auís lançat
+    - auec lançat
+    - auérem lançat
+    - auéretz lançat
+    - auren lançat
+    futur:
+    - lançarè
+    - lançaràs
+    - lançarà
+    - lançaram
+    - lançaratz
+    - lançaràn
+    futur anterior:
+    - aurè lançat
+    - auràs lançat
+    - aurà lançat
+    - aurem lançat
+    - auretz lançat
+    - auràn lançat
+  subjunctiu:
+    present:
+    - lançaria
+    - lançaries
+    - lançarie
+    - lançaríem
+    - lançaríetz
+    - lançarien
+    passat compausat:
+    - auria lançat
+    - auries lançat
+    - aurie lançat
+    - auríem lançat
+    - auríetz lançat
+    - aurien lançat
+  imperatiu:
+    present:
+    - lança
+    - lances
+    - lance
+    - lancem
+    - lancetz
+    - lancen
+    passat compausat:
+    - aja lançat
+    - ages lançat
+    - age lançat
+    - ajam lançat
+    - ajatz lançat
+    - agen lançat
+    imperfècte:
+    - lancèssa
+    - lancèsses
+    - lancèsse
+    - lancèssem
+    - lancèssetz
+    - lancèssen
+    plus-que-perfècte:
+    - auessa lançat
+    - auesses lançat
+    - auesse lançat
+    - auéssem lançat
+    - auéssetz lançat
+    - auessen lançat
+notes: ''

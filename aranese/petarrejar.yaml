@@ -1,0 +1,105 @@
+verb: petarrejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - petarregi
+    - petarreges
+    - petarrege
+    - petarrejam
+    - petarrejatz
+    - petarregen
+    passat compausat:
+    - è petarrejat
+    - as petarrejat
+    - a petarrejat
+    - auem petarrejat
+    - auetz petarrejat
+    - an petarrejat
+    imperfècte:
+    - petarrejaua o petarrejava
+    - petarrejaues o petarrejaves
+    - petarrejaue o petarrejave
+    - petarrejàuem o petarrejàvem
+    - petarrejàuetz o petarrejàvetz
+    - petarrejauen o petarrejaven
+    plus-que-perfècte:
+    - auia petarrejat
+    - auies petarrejat
+    - auie petarrejat
+    - auíem petarrejat
+    - auíetz petarrejat
+    - auien petarrejat
+    preterit:
+    - petarregè
+    - petarregès o petarregères
+    - petarregèc
+    - petarregèrem
+    - petarregèretz
+    - petarregèren
+    preterit anterior:
+    - auí petarrejat
+    - auís petarrejat
+    - auec petarrejat
+    - auérem petarrejat
+    - auéretz petarrejat
+    - auren petarrejat
+    futur:
+    - petarrejarè
+    - petarrejaràs
+    - petarrejarà
+    - petarrejaram
+    - petarrejaratz
+    - petarrejaràn
+    futur anterior:
+    - aurè petarrejat
+    - auràs petarrejat
+    - aurà petarrejat
+    - aurem petarrejat
+    - auretz petarrejat
+    - auràn petarrejat
+  subjunctiu:
+    present:
+    - petarrejaria
+    - petarrejaries
+    - petarrejarie
+    - petarrejaríem
+    - petarrejaríetz
+    - petarrejarien
+    passat compausat:
+    - auria petarrejat
+    - auries petarrejat
+    - aurie petarrejat
+    - auríem petarrejat
+    - auríetz petarrejat
+    - aurien petarrejat
+  imperatiu:
+    present:
+    - petarreja
+    - petarreges
+    - petarrege
+    - petarregem
+    - petarregetz
+    - petarregen
+    passat compausat:
+    - aja petarrejat
+    - ages petarrejat
+    - age petarrejat
+    - ajam petarrejat
+    - ajatz petarrejat
+    - agen petarrejat
+    imperfècte:
+    - petarregèssa
+    - petarregèsses
+    - petarregèsse
+    - petarregèssem
+    - petarregèssetz
+    - petarregèssen
+    plus-que-perfècte:
+    - auessa petarrejat
+    - auesses petarrejat
+    - auesse petarrejat
+    - auéssem petarrejat
+    - auéssetz petarrejat
+    - auessen petarrejat
+notes: ''

@@ -1,0 +1,105 @@
+verb: clauar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - claui
+    - claues
+    - claue
+    - clauam
+    - clauatz
+    - clauen
+    passat compausat:
+    - è clauat
+    - as clauat
+    - a clauat
+    - auem clauat
+    - auetz clauat
+    - an clauat
+    imperfècte:
+    - clauaua o clauava
+    - clauaues o clauaves
+    - clauaue o clauave
+    - clauàuem o clauàvem
+    - clauàuetz o clauàvetz
+    - clauauen o clauaven
+    plus-que-perfècte:
+    - auia clauat
+    - auies clauat
+    - auie clauat
+    - auíem clauat
+    - auíetz clauat
+    - auien clauat
+    preterit:
+    - clauè
+    - clauès o clauères
+    - clauèc
+    - clauèrem
+    - clauèretz
+    - clauèren
+    preterit anterior:
+    - auí clauat
+    - auís clauat
+    - auec clauat
+    - auérem clauat
+    - auéretz clauat
+    - auren clauat
+    futur:
+    - clauarè
+    - clauaràs
+    - clauarà
+    - clauaram
+    - clauaratz
+    - clauaràn
+    futur anterior:
+    - aurè clauat
+    - auràs clauat
+    - aurà clauat
+    - aurem clauat
+    - auretz clauat
+    - auràn clauat
+  subjunctiu:
+    present:
+    - clauaria
+    - clauaries
+    - clauarie
+    - clauaríem
+    - clauaríetz
+    - clauarien
+    passat compausat:
+    - auria clauat
+    - auries clauat
+    - aurie clauat
+    - auríem clauat
+    - auríetz clauat
+    - aurien clauat
+  imperatiu:
+    present:
+    - claua
+    - claues
+    - claue
+    - clauem
+    - clauetz
+    - clauen
+    passat compausat:
+    - aja clauat
+    - ages clauat
+    - age clauat
+    - ajam clauat
+    - ajatz clauat
+    - agen clauat
+    imperfècte:
+    - clauèssa
+    - clauèsses
+    - clauèsse
+    - clauèssem
+    - clauèssetz
+    - clauèssen
+    plus-que-perfècte:
+    - auessa clauat
+    - auesses clauat
+    - auesse clauat
+    - auéssem clauat
+    - auéssetz clauat
+    - auessen clauat
+notes: ''

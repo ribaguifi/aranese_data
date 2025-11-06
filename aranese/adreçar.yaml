@@ -1,0 +1,105 @@
+verb: adreçar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - adreci
+    - adreces
+    - adrece
+    - adreçam
+    - adreçatz
+    - adrecen
+    passat compausat:
+    - è adreçat
+    - as adreçat
+    - a adreçat
+    - auem adreçat
+    - auetz adreçat
+    - an adreçat
+    imperfècte:
+    - adreçaua o adreçava
+    - adreçaues o adreçaves
+    - adreçaue o adreçave
+    - adreçàuem o adreçàvem
+    - adreçàuetz o adreçàvetz
+    - adreçauen o adreçaven
+    plus-que-perfècte:
+    - auia adreçat
+    - auies adreçat
+    - auie adreçat
+    - auíem adreçat
+    - auíetz adreçat
+    - auien adreçat
+    preterit:
+    - adrecè
+    - adrecès o adrecères
+    - adrecèc
+    - adrecèrem
+    - adrecèretz
+    - adrecèren
+    preterit anterior:
+    - auí adreçat
+    - auís adreçat
+    - auec adreçat
+    - auérem adreçat
+    - auéretz adreçat
+    - auren adreçat
+    futur:
+    - adreçarè
+    - adreçaràs
+    - adreçarà
+    - adreçaram
+    - adreçaratz
+    - adreçaràn
+    futur anterior:
+    - aurè adreçat
+    - auràs adreçat
+    - aurà adreçat
+    - aurem adreçat
+    - auretz adreçat
+    - auràn adreçat
+  subjunctiu:
+    present:
+    - adreçaria
+    - adreçaries
+    - adreçarie
+    - adreçaríem
+    - adreçaríetz
+    - adreçarien
+    passat compausat:
+    - auria adreçat
+    - auries adreçat
+    - aurie adreçat
+    - auríem adreçat
+    - auríetz adreçat
+    - aurien adreçat
+  imperatiu:
+    present:
+    - adreça
+    - adreces
+    - adrece
+    - adrecem
+    - adrecetz
+    - adrecen
+    passat compausat:
+    - aja adreçat
+    - ages adreçat
+    - age adreçat
+    - ajam adreçat
+    - ajatz adreçat
+    - agen adreçat
+    imperfècte:
+    - adrecèssa
+    - adrecèsses
+    - adrecèsse
+    - adrecèssem
+    - adrecèssetz
+    - adrecèssen
+    plus-que-perfècte:
+    - auessa adreçat
+    - auesses adreçat
+    - auesse adreçat
+    - auéssem adreçat
+    - auéssetz adreçat
+    - auessen adreçat
+notes: ''

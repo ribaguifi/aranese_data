@@ -1,0 +1,105 @@
+verb: pertànher
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pertanhi
+    - pertanhes
+    - pertanh
+    - pertanhem
+    - pertanhetz
+    - pertanhen
+    passat compausat:
+    - è pertanhut
+    - as pertanhut
+    - a pertanhut
+    - auem pertanhut
+    - auetz pertanhut
+    - an pertanhut
+    imperfècte:
+    - pertanhia o pertanheva
+    - pertanhies o pertanheves
+    - pertanhie o pertanheve
+    - pertanhíem o pertanhévem
+    - pertanhíetz o pertanhévetz
+    - pertanhien o pertanheven
+    plus-que-perfècte:
+    - auia pertanhut
+    - auies pertanhut
+    - auie pertanhut
+    - auíem pertanhut
+    - auíetz pertanhut
+    - auien pertanhut
+    preterit:
+    - pertanhí
+    - pertanhís o pertanheres
+    - pertanhec
+    - pertanhérem
+    - pertanhéretz
+    - pertanhéren
+    preterit anterior:
+    - auí pertanhut
+    - auís pertanhut
+    - auec pertanhut
+    - auérem pertanhut
+    - auéretz pertanhut
+    - auren pertanhut
+    futur:
+    - pertanherè
+    - pertanheràs
+    - pertanherà
+    - pertanheram
+    - pertanheratz
+    - pertanheràn
+    futur anterior:
+    - aurè pertanhut
+    - auràs pertanhut
+    - aurà pertanhut
+    - aurem pertanhut
+    - auretz pertanhut
+    - auràn pertanhut
+  subjunctiu:
+    present:
+    - pertanheria
+    - pertanheries
+    - pertanherie
+    - pertanheríem
+    - pertanheríetz
+    - pertanherien
+    passat compausat:
+    - auria pertanhut
+    - auries pertanhut
+    - aurie pertanhut
+    - auríem pertanhut
+    - auríetz pertanhut
+    - aurien pertanhut
+  imperatiu:
+    present:
+    - pertanha
+    - pertanhes
+    - pertanhe
+    - pertanham
+    - pertanhatz
+    - pertanhen
+    passat compausat:
+    - aja pertanhut
+    - ages pertanhut
+    - age pertanhut
+    - ajam pertanhut
+    - ajatz pertanhut
+    - agen pertanhut
+    imperfècte:
+    - pertanhessa
+    - pertanhesses
+    - pertanhesse
+    - pertanhéssem
+    - pertanhéssetz
+    - pertanhessen
+    plus-que-perfècte:
+    - auessa pertanhut
+    - auesses pertanhut
+    - auesse pertanhut
+    - auéssem pertanhut
+    - auéssetz pertanhut
+    - auessen pertanhut
+notes: ''

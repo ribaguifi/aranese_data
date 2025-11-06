@@ -1,0 +1,105 @@
+verb: orientar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - orienti
+    - orientes
+    - oriente
+    - orientam
+    - orientatz
+    - orienten
+    passat compausat:
+    - è orientat
+    - as orientat
+    - a orientat
+    - auem orientat
+    - auetz orientat
+    - an orientat
+    imperfècte:
+    - orientaua o orientava
+    - orientaues o orientaves
+    - orientaue o orientave
+    - orientàuem o orientàvem
+    - orientàuetz o orientàvetz
+    - orientauen o orientaven
+    plus-que-perfècte:
+    - auia orientat
+    - auies orientat
+    - auie orientat
+    - auíem orientat
+    - auíetz orientat
+    - auien orientat
+    preterit:
+    - orientè
+    - orientès o orientères
+    - orientèc
+    - orientèrem
+    - orientèretz
+    - orientèren
+    preterit anterior:
+    - auí orientat
+    - auís orientat
+    - auec orientat
+    - auérem orientat
+    - auéretz orientat
+    - auren orientat
+    futur:
+    - orientarè
+    - orientaràs
+    - orientarà
+    - orientaram
+    - orientaratz
+    - orientaràn
+    futur anterior:
+    - aurè orientat
+    - auràs orientat
+    - aurà orientat
+    - aurem orientat
+    - auretz orientat
+    - auràn orientat
+  subjunctiu:
+    present:
+    - orientaria
+    - orientaries
+    - orientarie
+    - orientaríem
+    - orientaríetz
+    - orientarien
+    passat compausat:
+    - auria orientat
+    - auries orientat
+    - aurie orientat
+    - auríem orientat
+    - auríetz orientat
+    - aurien orientat
+  imperatiu:
+    present:
+    - orienta
+    - orientes
+    - oriente
+    - orientem
+    - orientetz
+    - orienten
+    passat compausat:
+    - aja orientat
+    - ages orientat
+    - age orientat
+    - ajam orientat
+    - ajatz orientat
+    - agen orientat
+    imperfècte:
+    - orientèssa
+    - orientèsses
+    - orientèsse
+    - orientèssem
+    - orientèssetz
+    - orientèssen
+    plus-que-perfècte:
+    - auessa orientat
+    - auesses orientat
+    - auesse orientat
+    - auéssem orientat
+    - auéssetz orientat
+    - auessen orientat
+notes: ''

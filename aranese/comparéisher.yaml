@@ -1,0 +1,105 @@
+verb: comparéisher
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - compareishi
+    - compareishes
+    - compareish
+    - compareishem
+    - compareishetz
+    - compareishen
+    passat compausat:
+    - è compareishut o comparescut
+    - as compareishut o comparescut
+    - a compareishut o comparescut
+    - auem compareishut o comparescut
+    - auetz compareishut o comparescut
+    - an compareishut o comparescut
+    imperfècte:
+    - compareishia o compareisheva
+    - compareishies o compareisheves
+    - compareishie o compareisheve
+    - compareishíem o compareishévem
+    - compareishíetz o compareishévetz
+    - compareishien o compareisheven
+    plus-que-perfècte:
+    - auia compareishut o comparescut
+    - auies compareishut o comparescut
+    - auie compareishut o comparescut
+    - auíem compareishut o comparescut
+    - auíetz compareishut o comparescut
+    - auien compareishut o comparescut
+    preterit:
+    - compareishí
+    - compareishís o compareisheres
+    - compareishec
+    - compareishérem
+    - compareishéretz
+    - compareisheren
+    preterit anterior:
+    - auí compareishut o comparescut
+    - auís compareishut o comparescut
+    - auec compareishut o comparescut
+    - auérem compareishut o comparescut
+    - auéretz compareishut o comparescut
+    - auren compareishut o comparescut
+    futur:
+    - compareisherè
+    - compareisheràs
+    - compareisherà
+    - compareisheram
+    - compareisheratz
+    - compareisheràn
+    futur anterior:
+    - aurè compareishut o comparescut
+    - auràs compareishut o comparescut
+    - aurà compareishut o comparescut
+    - aurem compareishut o comparescut
+    - auretz compareishut o comparescut
+    - auràn compareishut o comparescut
+  subjunctiu:
+    present:
+    - compareisheria
+    - compareisheries
+    - compareisherie
+    - compareisheríem
+    - compareisheríetz
+    - compareisherien
+    passat compausat:
+    - auria compareishut o comparescut
+    - auries compareishut o comparescut
+    - aurie compareishut o comparescut
+    - auríem compareishut o comparescut
+    - auríetz compareishut o comparescut
+    - aurien compareishut o comparescut
+  imperatiu:
+    present:
+    - compareisha o comparesca
+    - compareishes o comparesques
+    - compareishe o comparesque
+    - compareisham o comparescam
+    - compareishatz o comparescatz
+    - compareishen o comparesquen
+    passat compausat:
+    - aja compareishut o comparescut
+    - ages compareishut o comparescut
+    - age compareishut o comparescut
+    - ajam compareishut o comparescut
+    - ajatz compareishut o comparescut
+    - agen compareishut o comparescut
+    imperfècte:
+    - compareishessa
+    - compareishesses
+    - compareishesse
+    - compareishéssem
+    - compareishéssetz
+    - compareishessen
+    plus-que-perfècte:
+    - auessa compareishut o comparescut
+    - auesses compareishut o comparescut
+    - auesse compareishut o comparescut
+    - auéssem compareishut o comparescut
+    - auéssetz compareishut o comparescut
+    - auessen compareishut o comparescut
+notes: ''

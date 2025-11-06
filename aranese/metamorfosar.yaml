@@ -1,0 +1,105 @@
+verb: metamorfosar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - metamòsi
+    - metamòses
+    - metamòse
+    - metamosam
+    - metamosatz
+    - metamòsen
+    passat compausat:
+    - è metamosat
+    - as metamosat
+    - a metamosat
+    - auem metamosat
+    - auetz metamosat
+    - an metamosat
+    imperfècte:
+    - metamosaua o metamosava
+    - metamosaues o metamosaves
+    - metamosaue o metamosave
+    - metamosàuem o metamosàvem
+    - metamosàuetz o metamosàvetz
+    - metamosauen o metamosaven
+    plus-que-perfècte:
+    - auia metamosat
+    - auies metamosat
+    - auie metamosat
+    - auíem metamosat
+    - auíetz metamosat
+    - auien metamosat
+    preterit:
+    - metamosè
+    - metamosès o metamosères
+    - metamosèc
+    - metamosèrem
+    - metamosèretz
+    - metamosèren
+    preterit anterior:
+    - auí metamosat
+    - auís metamosat
+    - auec metamosat
+    - auérem metamosat
+    - auéretz metamosat
+    - auren metamosat
+    futur:
+    - metamosarè
+    - metamosaràs
+    - metamosarà
+    - metamosaram
+    - metamosaratz
+    - metamosaràn
+    futur anterior:
+    - aurè metamosat
+    - auràs metamosat
+    - aurà metamosat
+    - aurem metamosat
+    - auretz metamosat
+    - auràn metamosat
+  subjunctiu:
+    present:
+    - metamosaria
+    - metamosaries
+    - metamosarie
+    - metamosaríem
+    - metamosaríetz
+    - metamosarien
+    passat compausat:
+    - auria metamosat
+    - auries metamosat
+    - aurie metamosat
+    - auríem metamosat
+    - auríetz metamosat
+    - aurien metamosat
+  imperatiu:
+    present:
+    - metamòsa
+    - metamòses
+    - metamòse
+    - metamosem
+    - metamosetz
+    - metamòsen
+    passat compausat:
+    - aja metamosat
+    - ages metamosat
+    - age metamosat
+    - ajam metamosat
+    - ajatz metamosat
+    - agen metamosat
+    imperfècte:
+    - metamosèssa
+    - metamosèsses
+    - metamosèsse
+    - metamosèssem
+    - metamosèssetz
+    - metamosèssen
+    plus-que-perfècte:
+    - auessa metamosat
+    - auesses metamosat
+    - auesse metamosat
+    - auéssem metamosat
+    - auéssetz metamosat
+    - auessen metamosat
+notes: ''

@@ -1,0 +1,105 @@
+verb: ingerir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ingerisqui
+    - ingerisses
+    - ingerís
+    - ingerim
+    - ingeritz
+    - ingerissen
+    passat compausat:
+    - è ingerit
+    - as ingerit
+    - a ingerit
+    - auem ingerit
+    - auetz ingerit
+    - an ingerit
+    imperfècte:
+    - ingeria o ingeriva
+    - ingeries o ingerives
+    - ingerie o ingerive
+    - ingeríem o ingerívem
+    - ingeríetz o ingerívetz
+    - ingerien o ingeriven
+    plus-que-perfècte:
+    - auia ingerit
+    - auies ingerit
+    - auie ingerit
+    - auíem ingerit
+    - auíetz ingerit
+    - auien ingerit
+    preterit:
+    - ingerí
+    - ingerís o ingerires
+    - ingeric
+    - ingerírem
+    - ingeríretz
+    - ingeriren
+    preterit anterior:
+    - auí ingerit
+    - auís ingerit
+    - auec ingerit
+    - auérem ingerit
+    - auéretz ingerit
+    - auren ingerit
+    futur:
+    - ingerirè
+    - ingeriràs
+    - ingerirà
+    - ingeriram
+    - ingeriratz
+    - ingeriràn
+    futur anterior:
+    - aurè ingerit
+    - auràs ingerit
+    - aurà ingerit
+    - aurem ingerit
+    - auretz ingerit
+    - auràn ingerit
+  subjunctiu:
+    present:
+    - ingeriria
+    - ingeriries
+    - ingeririe
+    - ingeriríem
+    - ingeriríetz
+    - ingeririen
+    passat compausat:
+    - auria ingerit
+    - auries ingerit
+    - aurie ingerit
+    - auríem ingerit
+    - auríetz ingerit
+    - aurien ingerit
+  imperatiu:
+    present:
+    - ingerisca
+    - ingerisques
+    - ingerisque
+    - ingerigam
+    - ingerigatz
+    - ingerisquen
+    passat compausat:
+    - aja ingerit
+    - ages ingerit
+    - age ingerit
+    - ajam ingerit
+    - ajatz ingerit
+    - agen ingerit
+    imperfècte:
+    - ingerissa
+    - ingerisses
+    - ingerisse
+    - ingeríssem
+    - ingeríssetz
+    - ingerissen
+    plus-que-perfècte:
+    - auessa ingerit
+    - auesses ingerit
+    - auesse ingerit
+    - auéssem ingerit
+    - auéssetz ingerit
+    - auessen ingerit
+notes: ''

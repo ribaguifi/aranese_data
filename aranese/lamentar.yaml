@@ -1,0 +1,105 @@
+verb: lamentar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - lamenti
+    - lamentes
+    - lamente
+    - lamentam
+    - lamentatz
+    - lamenten
+    passat compausat:
+    - è lamentat
+    - as lamentat
+    - a lamentat
+    - auem lamentat
+    - auetz lamentat
+    - an lamentat
+    imperfècte:
+    - lamentaua o lamentava
+    - lamentaues o lamentaves
+    - lamentaue o lamentave
+    - lamentàuem o lamentàvem
+    - lamentàuetz o lamentàvetz
+    - lamentauen o lamentaven
+    plus-que-perfècte:
+    - auia lamentat
+    - auies lamentat
+    - auie lamentat
+    - auíem lamentat
+    - auíetz lamentat
+    - auien lamentat
+    preterit:
+    - lamentè
+    - lamentès o lamentères
+    - lamentèc
+    - lamentèrem
+    - lamentèretz
+    - lamentèren
+    preterit anterior:
+    - auí lamentat
+    - auís lamentat
+    - auec lamentat
+    - auérem lamentat
+    - auéretz lamentat
+    - auren lamentat
+    futur:
+    - lamentarè
+    - lamentaràs
+    - lamentarà
+    - lamentaram
+    - lamentaratz
+    - lamentaràn
+    futur anterior:
+    - aurè lamentat
+    - auràs lamentat
+    - aurà lamentat
+    - aurem lamentat
+    - auretz lamentat
+    - auràn lamentat
+  subjunctiu:
+    present:
+    - lamentaria
+    - lamentaries
+    - lamentarie
+    - lamentaríem
+    - lamentaríetz
+    - lamentarien
+    passat compausat:
+    - auria lamentat
+    - auries lamentat
+    - aurie lamentat
+    - auríem lamentat
+    - auríetz lamentat
+    - aurien lamentat
+  imperatiu:
+    present:
+    - lamenta
+    - lamentes
+    - lamente
+    - lamentem
+    - lamentetz
+    - lamenten
+    passat compausat:
+    - aja lamentat
+    - ages lamentat
+    - age lamentat
+    - ajam lamentat
+    - ajatz lamentat
+    - agen lamentat
+    imperfècte:
+    - lamentèssa
+    - lamentèsses
+    - lamentèsse
+    - lamentèssem
+    - lamentèssetz
+    - lamentèssen
+    plus-que-perfècte:
+    - auessa lamentat
+    - auesses lamentat
+    - auesse lamentat
+    - auéssem lamentat
+    - auéssetz lamentat
+    - auessen lamentat
+notes: ''

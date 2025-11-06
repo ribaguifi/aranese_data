@@ -1,0 +1,105 @@
+verb: vomegar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - vomègui
+    - vomègues
+    - vomègue
+    - vomegam
+    - vomegatz
+    - vomèguen
+    passat compausat:
+    - è vomegat
+    - as vomegat
+    - a vomegat
+    - auem vomegat
+    - auetz vomegat
+    - an vomegat
+    imperfècte:
+    - vomegaua o vomegava
+    - vomegaues o vomegaves
+    - vomegaue o vomegave
+    - vomegàuem o vomegàvem
+    - vomegàuetz o vomegàvetz
+    - vomegauen o vomegaven
+    plus-que-perfècte:
+    - auia vomegat
+    - auies vomegat
+    - auie vomegat
+    - auíem vomegat
+    - auíetz vomegat
+    - auien vomegat
+    preterit:
+    - vomeguè
+    - vomeguès o vomeguères
+    - vomeguèc
+    - vomeguèm
+    - vomeguètz
+    - vomeguèren
+    preterit anterior:
+    - auí vomegat
+    - auís vomegat
+    - auec vomegat
+    - auérem vomegat
+    - auéretz vomegat
+    - auren vomegat
+    futur:
+    - vomegarè
+    - vomegaràs
+    - vomegarà
+    - vomegaram
+    - vomegaratz
+    - vomegaràn
+    futur anterior:
+    - aurè vomegat
+    - auràs vomegat
+    - aurà vomegat
+    - aurem vomegat
+    - auretz vomegat
+    - auràn vomegat
+  subjunctiu:
+    present:
+    - vomegaria
+    - vomegaries
+    - vomegarie
+    - vomegaríem
+    - vomegaríetz
+    - vomegarien
+    passat compausat:
+    - auria vomegat
+    - auries vomegat
+    - aurie vomegat
+    - auríem vomegat
+    - auríetz vomegat
+    - aurien vomegat
+  imperatiu:
+    present:
+    - vomèga
+    - vomègues
+    - vomègue
+    - vomeguem
+    - vomeguetz
+    - vomèguen
+    passat compausat:
+    - aja vomegat
+    - ages vomegat
+    - age vomegat
+    - ajam vomegat
+    - ajatz vomegat
+    - agen vomegat
+    imperfècte:
+    - vomeguèssa
+    - vomeguèsses
+    - vomeguèsse
+    - vomeguèssem
+    - vomeguèssetz
+    - vomeguèssen
+    plus-que-perfècte:
+    - auessa vomegat
+    - auesses vomegat
+    - auesse vomegat
+    - auéssem vomegat
+    - auéssetz vomegat
+    - auessen vomegat
+notes: ''

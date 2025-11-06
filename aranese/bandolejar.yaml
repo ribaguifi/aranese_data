@@ -1,0 +1,105 @@
+verb: bandolejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - bandolegi
+    - bandoleges
+    - bandolege
+    - bandolejam
+    - bandolejatz
+    - bandolegen
+    passat compausat:
+    - è bandolejat
+    - as bandolejat
+    - a bandolejat
+    - auem bandolejat
+    - auetz bandolejat
+    - an bandolejat
+    imperfècte:
+    - bandolejaua o bandolejava
+    - bandolejaues o bandolejaves
+    - bandolejaue o bandolejave
+    - bandolejàuem o bandolejàvem
+    - bandolejàuetz o bandolejàvetz
+    - bandolejauen o bandolejaven
+    plus-que-perfècte:
+    - auia bandolejat
+    - auies bandolejat
+    - auie bandolejat
+    - auíem bandolejat
+    - auíetz bandolejat
+    - auien bandolejat
+    preterit:
+    - bandolegè
+    - bandolegès o bandolegères
+    - bandolegèc
+    - bandolegèrem
+    - bandolegèretz
+    - bandolegèren
+    preterit anterior:
+    - auí bandolejat
+    - auís bandolejat
+    - auec bandolejat
+    - auérem bandolejat
+    - auéretz bandolejat
+    - auren bandolejat
+    futur:
+    - bandolejarè
+    - bandolejaràs
+    - bandolejarà
+    - bandolejaram
+    - bandolejaratz
+    - bandolejaràn
+    futur anterior:
+    - aurè bandolejat
+    - auràs bandolejat
+    - aurà bandolejat
+    - aurem bandolejat
+    - auretz bandolejat
+    - auràn bandolejat
+  subjunctiu:
+    present:
+    - bandolejaria
+    - bandolejaries
+    - bandolejarie
+    - bandolejaríem
+    - bandolejaríetz
+    - bandolejarien
+    passat compausat:
+    - auria bandolejat
+    - auries bandolejat
+    - aurie bandolejat
+    - auríem bandolejat
+    - auríetz bandolejat
+    - aurien bandolejat
+  imperatiu:
+    present:
+    - bandoleja
+    - bandoleges
+    - bandolege
+    - bandolegem
+    - bandolegetz
+    - bandolegen
+    passat compausat:
+    - aja bandolejat
+    - ages bandolejat
+    - age bandolejat
+    - ajam bandolejat
+    - ajatz bandolejat
+    - agen bandolejat
+    imperfècte:
+    - bandolegèssa
+    - bandolegèsses
+    - bandolegèsse
+    - bandolegèssem
+    - bandolegèssetz
+    - bandolegèssen
+    plus-que-perfècte:
+    - auessa bandolejat
+    - auesses bandolejat
+    - auesse bandolejat
+    - auéssem bandolejat
+    - auéssetz bandolejat
+    - auessen bandolejat
+notes: ''

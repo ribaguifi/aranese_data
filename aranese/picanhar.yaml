@@ -1,0 +1,105 @@
+verb: picanhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - picanhi
+    - picanhes
+    - picanhe
+    - picanham
+    - picanhatz
+    - picanhen
+    passat compausat:
+    - è picanhat
+    - as picanhat
+    - a picanhat
+    - auem picanhat
+    - auetz picanhat
+    - an picanhat
+    imperfècte:
+    - picanhaua o picanhava
+    - picanhaues o picanhaves
+    - picanhaue o picanhave
+    - picanhàuem o picanhàvem
+    - picanhàuetz o picanhàvetz
+    - picanhauen o picanhaven
+    plus-que-perfècte:
+    - auia picanhat
+    - auies picanhat
+    - auie picanhat
+    - auíem picanhat
+    - auíetz picanhat
+    - auien picanhat
+    preterit:
+    - picanhè
+    - picanhès o picanhères
+    - picanhèc
+    - picanhèrem
+    - picanhèretz
+    - picanhèren
+    preterit anterior:
+    - auí picanhat
+    - auís picanhat
+    - auec picanhat
+    - auérem picanhat
+    - auéretz picanhat
+    - auren picanhat
+    futur:
+    - picanharè
+    - picanharàs
+    - picanharà
+    - picanharam
+    - picanharatz
+    - picanharàn
+    futur anterior:
+    - aurè picanhat
+    - auràs picanhat
+    - aurà picanhat
+    - aurem picanhat
+    - auretz picanhat
+    - auràn picanhat
+  subjunctiu:
+    present:
+    - picanharia
+    - picanharies
+    - picanharie
+    - picanharíem
+    - picanharíetz
+    - picanharien
+    passat compausat:
+    - auria picanhat
+    - auries picanhat
+    - aurie picanhat
+    - auríem picanhat
+    - auríetz picanhat
+    - aurien picanhat
+  imperatiu:
+    present:
+    - picanha
+    - picanhes
+    - picanhe
+    - picanhem
+    - picanhetz
+    - picanhen
+    passat compausat:
+    - aja picanhat
+    - ages picanhat
+    - age picanhat
+    - ajam picanhat
+    - ajatz picanhat
+    - agen picanhat
+    imperfècte:
+    - picanhèssa
+    - picanhèsses
+    - picanhèsse
+    - picanhèssem
+    - picanhèssetz
+    - picanhèssen
+    plus-que-perfècte:
+    - auessa picanhat
+    - auesses picanhat
+    - auesse picanhat
+    - auéssem picanhat
+    - auéssetz picanhat
+    - auessen picanhat
+notes: ''

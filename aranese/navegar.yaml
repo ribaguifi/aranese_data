@@ -1,0 +1,105 @@
+verb: navegar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - navègui
+    - navègues
+    - navègue
+    - navegam
+    - navegatz
+    - navèguen
+    passat compausat:
+    - è navegat
+    - as navegat
+    - a navegat
+    - auem navegat
+    - auetz navegat
+    - an navegat
+    imperfècte:
+    - navegaua o navegava
+    - navegaues o navegaves
+    - navegaue o navegave
+    - navegàuem o navegàvem
+    - navegàuetz o navegàvetz
+    - navegauen o navegaven
+    plus-que-perfècte:
+    - auia navegat
+    - auies navegat
+    - auie navegat
+    - auíem navegat
+    - auíetz navegat
+    - auien navegat
+    preterit:
+    - naveguè
+    - naveguès o naveguères
+    - naveguèc
+    - naveguèm
+    - naveguètz
+    - naveguèren
+    preterit anterior:
+    - auí navegat
+    - auís navegat
+    - auec navegat
+    - auérem navegat
+    - auéretz navegat
+    - auren navegat
+    futur:
+    - navegarè
+    - navegaràs
+    - navegarà
+    - navegaram
+    - navegaratz
+    - navegaràn
+    futur anterior:
+    - aurè navegat
+    - auràs navegat
+    - aurà navegat
+    - aurem navegat
+    - auretz navegat
+    - auràn navegat
+  subjunctiu:
+    present:
+    - navegaria
+    - navegaries
+    - navegarie
+    - navegaríem
+    - navegaríetz
+    - navegarien
+    passat compausat:
+    - auria navegat
+    - auries navegat
+    - aurie navegat
+    - auríem navegat
+    - auríetz navegat
+    - aurien navegat
+  imperatiu:
+    present:
+    - navèga
+    - navègues
+    - navègue
+    - naveguem
+    - naveguetz
+    - navèguen
+    passat compausat:
+    - aja navegat
+    - ages navegat
+    - age navegat
+    - ajam navegat
+    - ajatz navegat
+    - agen navegat
+    imperfècte:
+    - naveguèssa
+    - naveguèsses
+    - naveguèsse
+    - naveguèssem
+    - naveguèssetz
+    - naveguèssen
+    plus-que-perfècte:
+    - auessa navegat
+    - auesses navegat
+    - auesse navegat
+    - auéssem navegat
+    - auéssetz navegat
+    - auessen navegat
+notes: ''

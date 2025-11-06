@@ -1,0 +1,105 @@
+verb: ensenhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ensenhi
+    - ensenhes
+    - ensenhe
+    - ensenham
+    - ensenhatz
+    - ensenhen
+    passat compausat:
+    - è ensenhat
+    - as ensenhat
+    - a ensenhat
+    - auem ensenhat
+    - auetz ensenhat
+    - an ensenhat
+    imperfècte:
+    - ensenhaua o ensenhava
+    - ensenhaues o ensenhaves
+    - ensenhaue o ensenhave
+    - ensenhàuem o ensenhàvem
+    - ensenhàuetz o ensenhàvetz
+    - ensenhauen o ensenhaven
+    plus-que-perfècte:
+    - auia ensenhat
+    - auies ensenhat
+    - auie ensenhat
+    - auíem ensenhat
+    - auíetz ensenhat
+    - auien ensenhat
+    preterit:
+    - ensenhè
+    - ensenhès o ensenhères
+    - ensenhèc
+    - ensenhèrem
+    - ensenhèretz
+    - ensenhèren
+    preterit anterior:
+    - auí ensenhat
+    - auís ensenhat
+    - auec ensenhat
+    - auérem ensenhat
+    - auéretz ensenhat
+    - auren ensenhat
+    futur:
+    - ensenharè
+    - ensenharàs
+    - ensenharà
+    - ensenharam
+    - ensenharatz
+    - ensenharàn
+    futur anterior:
+    - aurè ensenhat
+    - auràs ensenhat
+    - aurà ensenhat
+    - aurem ensenhat
+    - auretz ensenhat
+    - auràn ensenhat
+  subjunctiu:
+    present:
+    - ensenharia
+    - ensenharies
+    - ensenharie
+    - ensenharíem
+    - ensenharíetz
+    - ensenharien
+    passat compausat:
+    - auria ensenhat
+    - auries ensenhat
+    - aurie ensenhat
+    - auríem ensenhat
+    - auríetz ensenhat
+    - aurien ensenhat
+  imperatiu:
+    present:
+    - ensenha
+    - ensenhes
+    - ensenhe
+    - ensenhem
+    - ensenhetz
+    - ensenhen
+    passat compausat:
+    - aja ensenhat
+    - ages ensenhat
+    - age ensenhat
+    - ajam ensenhat
+    - ajatz ensenhat
+    - agen ensenhat
+    imperfècte:
+    - ensenhèssa
+    - ensenhèsses
+    - ensenhèsse
+    - ensenhèssem
+    - ensenhèssetz
+    - ensenhèssen
+    plus-que-perfècte:
+    - auessa ensenhat
+    - auesses ensenhat
+    - auesse ensenhat
+    - auéssem ensenhat
+    - auéssetz ensenhat
+    - auessen ensenhat
+notes: ''

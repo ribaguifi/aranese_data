@@ -1,0 +1,105 @@
+verb: commemorar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - commemòri
+    - commemòres
+    - commemòre
+    - commemoram
+    - commemoratz
+    - commemòren
+    passat compausat:
+    - è commemorat
+    - as commemorat
+    - a commemorat
+    - auem commemorat
+    - auetz commemorat
+    - an commemorat
+    imperfècte:
+    - commemoraua o commemorava
+    - commemoraues o commemoraves
+    - commemoraue o commemorave
+    - commemoràuem o commemoràvem
+    - commemoràuetz o commemoràvetz
+    - commemorauen o commemoraven
+    plus-que-perfècte:
+    - auia commemorat
+    - auies commemorat
+    - auie commemorat
+    - auíem commemorat
+    - auíetz commemorat
+    - auien commemorat
+    preterit:
+    - commemorè
+    - commemorès o commemorères
+    - commemorèc
+    - commemorèrem
+    - commemorèretz
+    - commemorèren
+    preterit anterior:
+    - auí commemorat
+    - auís commemorat
+    - auec commemorat
+    - auérem commemorat
+    - auéretz commemorat
+    - auren commemorat
+    futur:
+    - commemorarè
+    - commemoraràs
+    - commemorarà
+    - commemoraram
+    - commemoraratz
+    - commemoraràn
+    futur anterior:
+    - aurè commemorat
+    - auràs commemorat
+    - aurà commemorat
+    - aurem commemorat
+    - auretz commemorat
+    - auràn commemorat
+  subjunctiu:
+    present:
+    - commemoraria
+    - commemoraries
+    - commemorarie
+    - commemoraríem
+    - commemoraríetz
+    - commemorarien
+    passat compausat:
+    - auria commemorat
+    - auries commemorat
+    - aurie commemorat
+    - auríem commemorat
+    - auríetz commemorat
+    - aurien commemorat
+  imperatiu:
+    present:
+    - commemòra
+    - commemòres
+    - commemòre
+    - commemorem
+    - commemoretz
+    - commemòren
+    passat compausat:
+    - aja commemorat
+    - ages commemorat
+    - age commemorat
+    - ajam commemorat
+    - ajatz commemorat
+    - agen commemorat
+    imperfècte:
+    - commemorèssa
+    - commemorèsses
+    - commemorèsse
+    - commemorèssem
+    - commemorèssetz
+    - commemorèssen
+    plus-que-perfècte:
+    - auessa commemorat
+    - auesses commemorat
+    - auesse commemorat
+    - auéssem commemorat
+    - auéssetz commemorat
+    - auessen commemorat
+notes: ''

@@ -1,0 +1,105 @@
+verb: peiregar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - peiregui
+    - peiregues
+    - peiregue
+    - peiregam
+    - peiregatz
+    - peireguen
+    passat compausat:
+    - è peiregat
+    - as peiregat
+    - a peiregat
+    - auem peiregat
+    - auetz peiregat
+    - an peiregat
+    imperfècte:
+    - peiregaua o peiregava
+    - peiregaues o peiregaves
+    - peiregaue o peiregave
+    - peiregàuem o peiregàvem
+    - peiregàuetz o peiregàvetz
+    - peiregauen o peiregaven
+    plus-que-perfècte:
+    - auia peiregat
+    - auies peiregat
+    - auie peiregat
+    - auíem peiregat
+    - auíetz peiregat
+    - auien peiregat
+    preterit:
+    - peireguè
+    - peireguès o peireguères
+    - peireguèc
+    - peireguèrem
+    - peireguèretz
+    - peireguèren
+    preterit anterior:
+    - auí peiregat
+    - auís peiregat
+    - auec peiregat
+    - auérem peiregat
+    - auéretz peiregat
+    - auren peiregat
+    futur:
+    - peiregarè
+    - peiregaràs
+    - peiregarà
+    - peiregaram
+    - peiregaratz
+    - peiregaràn
+    futur anterior:
+    - aurè peiregat
+    - auràs peiregat
+    - aurà peiregat
+    - aurem peiregat
+    - auretz peiregat
+    - auràn peiregat
+  subjunctiu:
+    present:
+    - peiregaria
+    - peiregaries
+    - peiregarie
+    - peiregaríem
+    - peiregaríetz
+    - peiregarien
+    passat compausat:
+    - auria peiregat
+    - auries peiregat
+    - aurie peiregat
+    - auríem peiregat
+    - auríetz peiregat
+    - aurien peiregat
+  imperatiu:
+    present:
+    - peirega
+    - peiregues
+    - peiregue
+    - peireguem
+    - peireguetz
+    - peireguen
+    passat compausat:
+    - aja peiregat
+    - ages peiregat
+    - age peiregat
+    - ajam peiregat
+    - ajatz peiregat
+    - agen peiregat
+    imperfècte:
+    - peireguèssa
+    - peireguèsses
+    - peireguèsse
+    - peireguèssem
+    - peireguèssetz
+    - peireguèssen
+    plus-que-perfècte:
+    - auessa peiregat
+    - auesses peiregat
+    - auesse peiregat
+    - auéssem peiregat
+    - auéssetz peiregat
+    - auessen peiregat
+notes: ''

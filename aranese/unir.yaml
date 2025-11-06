@@ -1,0 +1,105 @@
+verb: unir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - unisqui
+    - unisses
+    - unís
+    - unim
+    - unitz
+    - unissen
+    passat compausat:
+    - è unit
+    - as unit
+    - a unit
+    - auem unit
+    - auetz unit
+    - an unit
+    imperfècte:
+    - unia o univa
+    - unies o unives
+    - unie o unive
+    - uníem o unívem
+    - uníetz o unívetz
+    - unien o univen
+    plus-que-perfècte:
+    - auia unit
+    - auies unit
+    - auie unit
+    - auíem unit
+    - auíetz unit
+    - auien unit
+    preterit:
+    - uní
+    - unís o unires
+    - unic
+    - unírem
+    - uníretz
+    - uniren
+    preterit anterior:
+    - auí unit
+    - auís unit
+    - auec unit
+    - auérem unit
+    - auéretz unit
+    - auren unit
+    futur:
+    - unirè
+    - uniràs
+    - unirà
+    - uniram
+    - uniratz
+    - uniràn
+    futur anterior:
+    - aurè unit
+    - auràs unit
+    - aurà unit
+    - aurem unit
+    - auretz unit
+    - auràn unit
+  subjunctiu:
+    present:
+    - uniria
+    - uniries
+    - unirie
+    - uniríem
+    - uniríetz
+    - unirien
+    passat compausat:
+    - auria unit
+    - auries unit
+    - aurie unit
+    - auríem unit
+    - auríetz unit
+    - aurien unit
+  imperatiu:
+    present:
+    - unisca
+    - unisques
+    - unisque
+    - unigam
+    - unigatz
+    - unisquen
+    passat compausat:
+    - aja unit
+    - ages unit
+    - age unit
+    - ajam unit
+    - ajatz unit
+    - agen unit
+    imperfècte:
+    - unissa
+    - unisses
+    - unisse
+    - uníssem
+    - uníssetz
+    - unissen
+    plus-que-perfècte:
+    - auessa unit
+    - auesses unit
+    - auesse unit
+    - auéssem unit
+    - auéssetz unit
+    - auessen unit
+notes: ''

@@ -1,0 +1,105 @@
+verb: mudar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - mudi
+    - mudes
+    - mude
+    - mudam
+    - mudatz
+    - muden
+    passat compausat:
+    - è mudat
+    - as mudat
+    - a mudat
+    - auem mudat
+    - auetz mudat
+    - an mudat
+    imperfècte:
+    - mudaua o mudava
+    - mudaues o mudaves
+    - mudaue o mudave
+    - mudàuem o mudàvem
+    - mudàuetz o mudàvetz
+    - mudauen o mudaven
+    plus-que-perfècte:
+    - auia mudat
+    - auies mudat
+    - auie mudat
+    - auíem mudat
+    - auíetz mudat
+    - auien mudat
+    preterit:
+    - mudè
+    - mudès o mudères
+    - mudèc
+    - mudèrem
+    - mudèretz
+    - mudèren
+    preterit anterior:
+    - auí mudat
+    - auís mudat
+    - auec mudat
+    - auérem mudat
+    - auéretz mudat
+    - auren mudat
+    futur:
+    - mudarè
+    - mudaràs
+    - mudarà
+    - mudaram
+    - mudaratz
+    - mudaràn
+    futur anterior:
+    - aurè mudat
+    - auràs mudat
+    - aurà mudat
+    - aurem mudat
+    - auretz mudat
+    - auràn mudat
+  subjunctiu:
+    present:
+    - mudaria
+    - mudaries
+    - mudarie
+    - mudaríem
+    - mudaríetz
+    - mudarien
+    passat compausat:
+    - auria mudat
+    - auries mudat
+    - aurie mudat
+    - auríem mudat
+    - auríetz mudat
+    - aurien mudat
+  imperatiu:
+    present:
+    - muda
+    - mudes
+    - mude
+    - mudem
+    - mudetz
+    - muden
+    passat compausat:
+    - aja mudat
+    - ages mudat
+    - age mudat
+    - ajam mudat
+    - ajatz mudat
+    - agen mudat
+    imperfècte:
+    - mudèssa
+    - mudèsses
+    - mudèsse
+    - mudèssem
+    - mudèssetz
+    - mudèssen
+    plus-que-perfècte:
+    - auessa mudat
+    - auesses mudat
+    - auesse mudat
+    - auéssem mudat
+    - auéssetz mudat
+    - auessen mudat
+notes: ''

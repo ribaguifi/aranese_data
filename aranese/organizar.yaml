@@ -1,0 +1,105 @@
+verb: organizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - organizi
+    - organizes
+    - organize
+    - organizam
+    - organizatz
+    - organizen
+    passat compausat:
+    - è organizat
+    - as organizat
+    - a organizat
+    - auem organizat
+    - auetz organizat
+    - an organizat
+    imperfècte:
+    - organizaua o organizava
+    - organizaues o organizaves
+    - organizaue o organizave
+    - organizàuem o organizàvem
+    - organizàuetz o organizàvetz
+    - organizauen o organizaven
+    plus-que-perfècte:
+    - auia organizat
+    - auies organizat
+    - auie organizat
+    - auíem organizat
+    - auíetz organizat
+    - auien organizat
+    preterit:
+    - organizè
+    - organizès o organizères
+    - organizèc
+    - organizèrem
+    - organizèretz
+    - organizèren
+    preterit anterior:
+    - auí organizat
+    - auís organizat
+    - auec organizat
+    - auérem organizat
+    - auéretz organizat
+    - auren organizat
+    futur:
+    - organizarè
+    - organizaràs
+    - organizarà
+    - organizaram
+    - organizaratz
+    - organizaràn
+    futur anterior:
+    - aurè organizat
+    - auràs organizat
+    - aurà organizat
+    - aurem organizat
+    - auretz organizat
+    - auràn organizat
+  subjunctiu:
+    present:
+    - organizaria
+    - organizaries
+    - organizarie
+    - organizaríem
+    - organizaríetz
+    - organizarien
+    passat compausat:
+    - auria organizat
+    - auries organizat
+    - aurie organizat
+    - auríem organizat
+    - auríetz organizat
+    - aurien organizat
+  imperatiu:
+    present:
+    - organiza
+    - organizes
+    - organize
+    - organizem
+    - organizetz
+    - organizen
+    passat compausat:
+    - aja organizat
+    - ages organizat
+    - age organizat
+    - ajam organizat
+    - ajatz organizat
+    - agen organizat
+    imperfècte:
+    - organizèssa
+    - organizèsses
+    - organizèsse
+    - organizèssem
+    - organizèssetz
+    - organizèssen
+    plus-que-perfècte:
+    - auessa organizat
+    - auesses organizat
+    - auesse organizat
+    - auéssem organizat
+    - auéssetz organizat
+    - auessen organizat
+notes: ''

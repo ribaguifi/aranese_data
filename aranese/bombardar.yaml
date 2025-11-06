@@ -1,0 +1,105 @@
+verb: bombardar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - bombardi
+    - bombardes
+    - bombarde
+    - bombardam
+    - bombardatz
+    - bombarden
+    passat compausat:
+    - è bombardat
+    - as bombardat
+    - a bombardat
+    - auem bombardat
+    - auetz bombardat
+    - an bombardat
+    imperfècte:
+    - bombardaua o bombardava
+    - bombardaues o bombardaves
+    - bombardaue o bombardave
+    - bombardàuem o bombardàvem
+    - bombardàuetz o bombardàvetz
+    - bombardauen o bombardaven
+    plus-que-perfècte:
+    - auia bombardat
+    - auies bombardat
+    - auie bombardat
+    - auíem bombardat
+    - auíetz bombardat
+    - auien bombardat
+    preterit:
+    - bombardè
+    - bombardès o bombardères
+    - bombardèc
+    - bombardèrem
+    - bombardèretz
+    - bombardèren
+    preterit anterior:
+    - auí bombardat
+    - auís bombardat
+    - auec bombardat
+    - auérem bombardat
+    - auéretz bombardat
+    - auren bombardat
+    futur:
+    - bombardarè
+    - bombardaràs
+    - bombardarà
+    - bombardaram
+    - bombardaratz
+    - bombardaràn
+    futur anterior:
+    - aurè bombardat
+    - auràs bombardat
+    - aurà bombardat
+    - aurem bombardat
+    - auretz bombardat
+    - auràn bombardat
+  subjunctiu:
+    present:
+    - bombardaria
+    - bombardaries
+    - bombardarie
+    - bombardaríem
+    - bombardaríetz
+    - bombardarien
+    passat compausat:
+    - auria bombardat
+    - auries bombardat
+    - aurie bombardat
+    - auríem bombardat
+    - auríetz bombardat
+    - aurien bombardat
+  imperatiu:
+    present:
+    - bombarda
+    - bombardes
+    - bombarde
+    - bombardem
+    - bombardetz
+    - bombarden
+    passat compausat:
+    - aja bombardat
+    - ages bombardat
+    - age bombardat
+    - ajam bombardat
+    - ajatz bombardat
+    - agen bombardat
+    imperfècte:
+    - bombardèssa
+    - bombardèsses
+    - bombardèsse
+    - bombardèssem
+    - bombardèssetz
+    - bombardèssen
+    plus-que-perfècte:
+    - auessa bombardat
+    - auesses bombardat
+    - auesse bombardat
+    - auéssem bombardat
+    - auéssetz bombardat
+    - auessen bombardat
+notes: ''

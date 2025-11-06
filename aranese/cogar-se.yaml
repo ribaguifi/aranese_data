@@ -1,0 +1,105 @@
+verb: cogar-se
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - me cògui
+    - te cògues
+    - se cògue
+    - mos cogam
+    - vos cogatz
+    - se còguen
+    passat compausat:
+    - m' è cogat
+    - t' as cogat
+    - s' a cogat
+    - mos auem cogat
+    - vos auetz cogat
+    - s' an cogat
+    imperfècte:
+    - me cogaua o cogava
+    - te cogaues o cogaves
+    - se cogaue o cogave
+    - mos cogàuem o cogàvem
+    - vos cogàuetz o cogàvetz
+    - se cogauen o cogaven
+    plus-que-perfècte:
+    - m' auia cogat
+    - t' auies cogat
+    - s' auie cogat
+    - mos auíem cogat
+    - vos auíetz cogat
+    - s' auien cogat
+    preterit:
+    - me coguè
+    - te coguès o coguères
+    - se coguèc
+    - mos coguèm
+    - vos coguètz
+    - se coguèren
+    preterit anterior:
+    - m' auí cogat
+    - t' auís cogat
+    - s' auec cogat
+    - mos auérem cogat
+    - vos auéretz cogat
+    - s' auren cogat
+    futur:
+    - me cogarè
+    - te cogaràs
+    - se cogarà
+    - mos cogaram
+    - vos cogaratz
+    - se cogaràn
+    futur anterior:
+    - m' aurè cogat
+    - t' auràs cogat
+    - s' aurà cogat
+    - mos aurem cogat
+    - vos auretz cogat
+    - s' auràn cogat
+  subjunctiu:
+    present:
+    - me cogaria
+    - te cogaries
+    - se cogarie
+    - mos cogaríem
+    - vos cogaríetz
+    - se cogarien
+    passat compausat:
+    - m' auria cogat
+    - t' auries cogat
+    - s' aurie cogat
+    - mos auríem cogat
+    - vos auríetz cogat
+    - s' aurien cogat
+  imperatiu:
+    present:
+    - me còga
+    - te cògues
+    - se cògue
+    - mos coguem
+    - vos coguetz
+    - se còguen
+    passat compausat:
+    - m' aja cogat
+    - t' ages cogat
+    - s' age cogat
+    - mos ajam cogat
+    - vos ajatz cogat
+    - s' agen cogat
+    imperfècte:
+    - me coguèssa
+    - te coguèsses
+    - se coguèsse
+    - mos coguèssem
+    - vos coguèssetz
+    - se coguèssen
+    plus-que-perfècte:
+    - m' auessa cogat
+    - t' auesses cogat
+    - s' auesse cogat
+    - mos auéssem cogat
+    - vos auéssetz cogat
+    - s' auessen cogat
+notes: ''

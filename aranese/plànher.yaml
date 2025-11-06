@@ -1,0 +1,105 @@
+verb: plànher
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - planhi
+    - planhes
+    - planh
+    - planhem
+    - planhetz
+    - planhen
+    passat compausat:
+    - è planhut
+    - as planhut
+    - a planhut
+    - auem planhut
+    - auetz planhut
+    - an planhut
+    imperfècte:
+    - planhia o planheva
+    - planhies o planheves
+    - planhie o planheve
+    - planhíem o planhévem
+    - planhíetz o planhévetz
+    - planhien o planheven
+    plus-que-perfècte:
+    - auia planhut
+    - auies planhut
+    - auie planhut
+    - auíem planhut
+    - auíetz planhut
+    - auien planhut
+    preterit:
+    - planhí
+    - planhís o planheres
+    - planhec
+    - planhérem
+    - planhéretz
+    - planhéren
+    preterit anterior:
+    - auí planhut
+    - auís planhut
+    - auec planhut
+    - auérem planhut
+    - auéretz planhut
+    - auren planhut
+    futur:
+    - planherè
+    - planheràs
+    - planherà
+    - planheram
+    - planheratz
+    - planheràn
+    futur anterior:
+    - aurè planhut
+    - auràs planhut
+    - aurà planhut
+    - aurem planhut
+    - auretz planhut
+    - auràn planhut
+  subjunctiu:
+    present:
+    - planheria
+    - planheries
+    - planherie
+    - planheríem
+    - planheríetz
+    - planherien
+    passat compausat:
+    - auria planhut
+    - auries planhut
+    - aurie planhut
+    - auríem planhut
+    - auríetz planhut
+    - aurien planhut
+  imperatiu:
+    present:
+    - planha
+    - planhes
+    - planhe
+    - planham
+    - planhatz
+    - planhen
+    passat compausat:
+    - aja planhut
+    - ages planhut
+    - age planhut
+    - ajam planhut
+    - ajatz planhut
+    - agen planhut
+    imperfècte:
+    - planhessa
+    - planhesses
+    - planhesse
+    - planhéssem
+    - planhéssetz
+    - planhessen
+    plus-que-perfècte:
+    - auessa planhut
+    - auesses planhut
+    - auesse planhut
+    - auéssem planhut
+    - auéssetz planhut
+    - auessen planhut
+notes: ''

@@ -1,0 +1,105 @@
+verb: deformar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - deformi
+    - deformes
+    - deforme
+    - deformam
+    - deformatz
+    - deformen
+    passat compausat:
+    - è deformat
+    - as deformat
+    - a deformat
+    - auem deformat
+    - auetz deformat
+    - an deformat
+    imperfècte:
+    - deformaua o deformava
+    - deformaues o deformaves
+    - deformaue o deformave
+    - deformàuem o deformàvem
+    - deformàuetz o deformàvetz
+    - deformauen o deformaven
+    plus-que-perfècte:
+    - auia deformat
+    - auies deformat
+    - auie deformat
+    - auíem deformat
+    - auíetz deformat
+    - auien deformat
+    preterit:
+    - deformè
+    - deformès o deformères
+    - deformèc
+    - deformèrem
+    - deformèretz
+    - deformèren
+    preterit anterior:
+    - auí deformat
+    - auís deformat
+    - auec deformat
+    - auérem deformat
+    - auéretz deformat
+    - auren deformat
+    futur:
+    - deformarè
+    - deformaràs
+    - deformarà
+    - deformaram
+    - deformaratz
+    - deformaràn
+    futur anterior:
+    - aurè deformat
+    - auràs deformat
+    - aurà deformat
+    - aurem deformat
+    - auretz deformat
+    - auràn deformat
+  subjunctiu:
+    present:
+    - deformaria
+    - deformaries
+    - deformarie
+    - deformaríem
+    - deformaríetz
+    - deformarien
+    passat compausat:
+    - auria deformat
+    - auries deformat
+    - aurie deformat
+    - auríem deformat
+    - auríetz deformat
+    - aurien deformat
+  imperatiu:
+    present:
+    - deforma
+    - deformes
+    - deforme
+    - deformem
+    - deformetz
+    - deformen
+    passat compausat:
+    - aja deformat
+    - ages deformat
+    - age deformat
+    - ajam deformat
+    - ajatz deformat
+    - agen deformat
+    imperfècte:
+    - deformèssa
+    - deformèsses
+    - deformèsse
+    - deformèssem
+    - deformèssetz
+    - deformèssen
+    plus-que-perfècte:
+    - auessa deformat
+    - auesses deformat
+    - auesse deformat
+    - auéssem deformat
+    - auéssetz deformat
+    - auessen deformat
+notes: ''

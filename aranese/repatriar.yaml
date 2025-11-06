@@ -1,0 +1,105 @@
+verb: repatriar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - repàtrii
+    - repàtries
+    - repàtrie
+    - repatriam
+    - repatriatz
+    - repàtrien
+    passat compausat:
+    - è repatriat
+    - as repatriat
+    - a repatriat
+    - auem repatriat
+    - auetz repatriat
+    - an repatriat
+    imperfècte:
+    - repatriaua o repatriava
+    - repatriaes o repatriaves
+    - repatriae o repatriave
+    - repatriàuem o repatriàvem
+    - repatriàuetz o repatriàvetz
+    - repatriauen o repatriaven
+    plus-que-perfècte:
+    - auia repatriat
+    - auies repatriat
+    - auie repatriat
+    - auíem repatriat
+    - auíetz repatriat
+    - auien repatriat
+    preterit:
+    - repatriè
+    - repatriès o repatrières
+    - repatrièc
+    - repatrièrem
+    - repatrièretz
+    - repatrièren
+    preterit anterior:
+    - auí repatriat
+    - auís repatriat
+    - auec repatriat
+    - auérem repatriat
+    - auéretz repatriat
+    - auren repatriat
+    futur:
+    - repatriarè
+    - repatriaràs
+    - repatriarà
+    - repatriaram
+    - repatriaratz
+    - repatriaràn
+    futur anterior:
+    - aurè repatriat
+    - auràs repatriat
+    - aurà repatriat
+    - aurem repatriat
+    - auretz repatriat
+    - auràn repatriat
+  subjunctiu:
+    present:
+    - repatriaria
+    - repatriaries
+    - repatriarie
+    - repatriaríem
+    - repatriaríetz
+    - repatriarien
+    passat compausat:
+    - auria repatriat
+    - auries repatriat
+    - aurie repatriat
+    - auríem repatriat
+    - auríetz repatriat
+    - aurien repatriat
+  imperatiu:
+    present:
+    - repàtria
+    - repàtries
+    - repàtrie
+    - repatriem
+    - repatrietz
+    - repàtrien
+    passat compausat:
+    - aja repatriat
+    - ages repatriat
+    - age repatriat
+    - ajam repatriat
+    - ajatz repatriat
+    - agen repatriat
+    imperfècte:
+    - repatrièssa
+    - repatrièsses
+    - repatrièsse
+    - repatrièssem
+    - repatrièssetz
+    - repatrièssen
+    plus-que-perfècte:
+    - auessa repatriat
+    - auesses repatriat
+    - auesse repatriat
+    - auéssem repatriat
+    - auéssetz repatriat
+    - auessen repatriat
+notes: ''

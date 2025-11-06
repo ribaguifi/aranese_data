@@ -1,0 +1,105 @@
+verb: absorbir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - absorbisqui
+    - absorbisses
+    - absorbís
+    - absorbim
+    - absorbitz
+    - absorbissen
+    passat compausat:
+    - è absorbit
+    - as absorbit
+    - a absorbit
+    - auem absorbit
+    - auetz absorbit
+    - an absorbit
+    imperfècte:
+    - absorbia o absorbiva
+    - absorbies o absorbives
+    - absorbie o absorbive
+    - absorbíem o absorbívem
+    - absorbíetz o absorbívetz
+    - absorbien o absorbiven
+    plus-que-perfècte:
+    - auia absorbit
+    - auies absorbit
+    - auie absorbit
+    - auíem absorbit
+    - auíetz absorbit
+    - auien absorbit
+    preterit:
+    - absorbí
+    - absorbís o absorbires
+    - absorbic
+    - absorbírem
+    - absorbíretz
+    - absorbiren
+    preterit anterior:
+    - auí absorbit
+    - auís absorbit
+    - auec absorbit
+    - auérem absorbit
+    - auéretz absorbit
+    - auren absorbit
+    futur:
+    - absorbirè
+    - absorbiràs
+    - absorbirà
+    - absorbiram
+    - absorbiratz
+    - absorbiràn
+    futur anterior:
+    - aurè absorbit
+    - auràs absorbit
+    - aurà absorbit
+    - aurem absorbit
+    - auretz absorbit
+    - auràn absorbit
+  subjunctiu:
+    present:
+    - absorbiria
+    - absorbiries
+    - absorbirie
+    - absorbiríem
+    - absorbiríetz
+    - absorbirien
+    passat compausat:
+    - auria absorbit
+    - auries absorbit
+    - aurie absorbit
+    - auríem absorbit
+    - auríetz absorbit
+    - aurien absorbit
+  imperatiu:
+    present:
+    - absorbisca
+    - absorbisques
+    - absorbisque
+    - absorbigam
+    - absorbigatz
+    - absorbisquen
+    passat compausat:
+    - aja absorbit
+    - ages absorbit
+    - age absorbit
+    - ajam absorbit
+    - ajatz absorbit
+    - agen absorbit
+    imperfècte:
+    - absorbissa
+    - absorbisses
+    - absorbisse
+    - absorbíssem
+    - absorbíssetz
+    - absorbissen
+    plus-que-perfècte:
+    - auessa absorbit
+    - auesses absorbit
+    - auesse absorbit
+    - auéssem absorbit
+    - auéssetz absorbit
+    - auessen absorbit
+notes: ''

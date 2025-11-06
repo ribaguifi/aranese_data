@@ -1,0 +1,105 @@
+verb: afirmar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - afirmi
+    - afirmes
+    - afirme
+    - afirmam
+    - afirmatz
+    - afirmen
+    passat compausat:
+    - è afirmat
+    - as afirmat
+    - a afirmat
+    - auem afirmat
+    - auetz afirmat
+    - an afirmat
+    imperfècte:
+    - afirmaua o afirmava
+    - afirmaues o afirmaves
+    - afirmaue o afirmave
+    - afirmàuem o afirmàvem
+    - afirmàuetz o afirmàvetz
+    - afirmauen o afirmaven
+    plus-que-perfècte:
+    - auia afirmat
+    - auies afirmat
+    - auie afirmat
+    - auíem afirmat
+    - auíetz afirmat
+    - auien afirmat
+    preterit:
+    - afirmè
+    - afirmès o afirmères
+    - afirmèc
+    - afirmèrem
+    - afirmèretz
+    - afirmèren
+    preterit anterior:
+    - auí afirmat
+    - auís afirmat
+    - auec afirmat
+    - auérem afirmat
+    - auéretz afirmat
+    - auren afirmat
+    futur:
+    - afirmarè
+    - afirmaràs
+    - afirmarà
+    - afirmaram
+    - afirmaratz
+    - afirmaràn
+    futur anterior:
+    - aurè afirmat
+    - auràs afirmat
+    - aurà afirmat
+    - aurem afirmat
+    - auretz afirmat
+    - auràn afirmat
+  subjunctiu:
+    present:
+    - afirmaria
+    - afirmaries
+    - afirmarie
+    - afirmaríem
+    - afirmaríetz
+    - afirmarien
+    passat compausat:
+    - auria afirmat
+    - auries afirmat
+    - aurie afirmat
+    - auríem afirmat
+    - auríetz afirmat
+    - aurien afirmat
+  imperatiu:
+    present:
+    - afirma
+    - afirmes
+    - afirme
+    - afirmem
+    - afirmetz
+    - afirmen
+    passat compausat:
+    - aja afirmat
+    - ages afirmat
+    - age afirmat
+    - ajam afirmat
+    - ajatz afirmat
+    - agen afirmat
+    imperfècte:
+    - afirmèssa
+    - afirmèsses
+    - afirmèsse
+    - afirmèssem
+    - afirmèssetz
+    - afirmèssen
+    plus-que-perfècte:
+    - auessa afirmat
+    - auesses afirmat
+    - auesse afirmat
+    - auéssem afirmat
+    - auéssetz afirmat
+    - auessen afirmat
+notes: ''

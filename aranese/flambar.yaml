@@ -1,0 +1,105 @@
+verb: flambar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - flambi
+    - flambes
+    - flambe
+    - flambam
+    - flambatz
+    - flamben
+    passat compausat:
+    - è flambat
+    - as flambat
+    - a flambat
+    - auem flambat
+    - auetz flambat
+    - an flambat
+    imperfècte:
+    - flambaua o flambava
+    - flambaues o flambaves
+    - flambaue o flambave
+    - flambàuem o flambàvem
+    - flambàuetz o flambàvetz
+    - flambauen o flambaven
+    plus-que-perfècte:
+    - auia flambat
+    - auies flambat
+    - auie flambat
+    - auíem flambat
+    - auíetz flambat
+    - auien flambat
+    preterit:
+    - flambè
+    - flambès o flambères
+    - flambèc
+    - flambèrem
+    - flambèretz
+    - flambèren
+    preterit anterior:
+    - auí flambat
+    - auís flambat
+    - auec flambat
+    - auérem flambat
+    - auéretz flambat
+    - auren flambat
+    futur:
+    - flambarè
+    - flambaràs
+    - flambarà
+    - flambaram
+    - flambaratz
+    - flambaràn
+    futur anterior:
+    - aurè flambat
+    - auràs flambat
+    - aurà flambat
+    - aurem flambat
+    - auretz flambat
+    - auràn flambat
+  subjunctiu:
+    present:
+    - flambaria
+    - flambaries
+    - flambarie
+    - flambaríem
+    - flambaríetz
+    - flambarien
+    passat compausat:
+    - auria flambat
+    - auries flambat
+    - aurie flambat
+    - auríem flambat
+    - auríetz flambat
+    - aurien flambat
+  imperatiu:
+    present:
+    - flamba
+    - flambes
+    - flambe
+    - flambem
+    - flambetz
+    - flamben
+    passat compausat:
+    - aja flambat
+    - ages flambat
+    - age flambat
+    - ajam flambat
+    - ajatz flambat
+    - agen flambat
+    imperfècte:
+    - flambèssa
+    - flambèsses
+    - flambèsse
+    - flambèssem
+    - flambèssetz
+    - flambèssen
+    plus-que-perfècte:
+    - auessa flambat
+    - auesses flambat
+    - auesse flambat
+    - auéssem flambat
+    - auéssetz flambat
+    - auessen flambat
+notes: ''

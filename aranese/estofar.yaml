@@ -1,0 +1,105 @@
+verb: estofar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - estofi
+    - estofes
+    - estofe
+    - estofam
+    - estofatz
+    - estofen
+    passat compausat:
+    - è estofat
+    - as estofat
+    - a estofat
+    - auem estofat
+    - auetz estofat
+    - an estofat
+    imperfècte:
+    - estofaua o estofava
+    - estofaues o estofaves
+    - estofaue o estofave
+    - estofàuem o estofàvem
+    - estofàuetz o estofàvetz
+    - estofauen o estofaven
+    plus-que-perfècte:
+    - auia estofat
+    - auies estofat
+    - auie estofat
+    - auíem estofat
+    - auíetz estofat
+    - auien estofat
+    preterit:
+    - estofè
+    - estofès o estofères
+    - estofèc
+    - estofèrem
+    - estofèretz
+    - estofèren
+    preterit anterior:
+    - auí estofat
+    - auís estofat
+    - auec estofat
+    - auérem estofat
+    - auéretz estofat
+    - auren estofat
+    futur:
+    - estofarè
+    - estofaràs
+    - estofarà
+    - estofaram
+    - estofaratz
+    - estofaràn
+    futur anterior:
+    - aurè estofat
+    - auràs estofat
+    - aurà estofat
+    - aurem estofat
+    - auretz estofat
+    - auràn estofat
+  subjunctiu:
+    present:
+    - estofaria
+    - estofaries
+    - estofarie
+    - estofaríem
+    - estofaríetz
+    - estofarien
+    passat compausat:
+    - auria estofat
+    - auries estofat
+    - aurie estofat
+    - auríem estofat
+    - auríetz estofat
+    - aurien estofat
+  imperatiu:
+    present:
+    - estofa
+    - estofes
+    - estofe
+    - estofem
+    - estofetz
+    - estofen
+    passat compausat:
+    - aja estofat
+    - ages estofat
+    - age estofat
+    - ajam estofat
+    - ajatz estofat
+    - agen estofat
+    imperfècte:
+    - estofèssa
+    - estofèsses
+    - estofèsse
+    - estofèssem
+    - estofèssetz
+    - estofèssen
+    plus-que-perfècte:
+    - auessa estofat
+    - auesses estofat
+    - auesse estofat
+    - auéssem estofat
+    - auéssetz estofat
+    - auessen estofat
+notes: ''

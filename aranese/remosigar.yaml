@@ -1,0 +1,105 @@
+verb: remosigar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - remosigui
+    - remosigues
+    - remosigue
+    - remosigam
+    - remosigatz
+    - remosiguen
+    passat compausat:
+    - è remosigat
+    - as remosigat
+    - a remosigat
+    - auem remosigat
+    - auetz remosigat
+    - an remosigat
+    imperfècte:
+    - remosigaua o remosigava
+    - remosigaues o remosigaves
+    - remosigaue o remosigave
+    - remosigàuem o remosigàvem
+    - remosigàuetz o remosigàvetz
+    - remosigauen o remosigaven
+    plus-que-perfècte:
+    - auia remosigat
+    - auies remosigat
+    - auie remosigat
+    - auíem remosigat
+    - auíetz remosigat
+    - auien remosigat
+    preterit:
+    - remosiguè
+    - remosiguès o remosiguères
+    - remosiguèc
+    - remosiguèm
+    - remosiguètz
+    - remosiguèren
+    preterit anterior:
+    - auí remosigat
+    - auís remosigat
+    - auec remosigat
+    - auérem remosigat
+    - auéretz remosigat
+    - auren remosigat
+    futur:
+    - remosigarè
+    - remosigaràs
+    - remosigarà
+    - remosigaram
+    - remosigaratz
+    - remosigaràn
+    futur anterior:
+    - aurè remosigat
+    - auràs remosigat
+    - aurà remosigat
+    - aurem remosigat
+    - auretz remosigat
+    - auràn remosigat
+  subjunctiu:
+    present:
+    - remosigaria
+    - remosigaries
+    - remosigarie
+    - remosigaríem
+    - remosigaríetz
+    - remosigarien
+    passat compausat:
+    - auria remosigat
+    - auries remosigat
+    - aurie remosigat
+    - auríem remosigat
+    - auríetz remosigat
+    - aurien remosigat
+  imperatiu:
+    present:
+    - remosiga
+    - remosigues
+    - remosigue
+    - remosiguem
+    - remosiguetz
+    - remosiguen
+    passat compausat:
+    - aja remosigat
+    - ages remosigat
+    - age remosigat
+    - ajam remosigat
+    - ajatz remosigat
+    - agen remosigat
+    imperfècte:
+    - remosiguèssa
+    - remosiguèsses
+    - remosiguèsse
+    - remosiguèssem
+    - remosiguèssetz
+    - remosiguèssen
+    plus-que-perfècte:
+    - auessa remosigat
+    - auesses remosigat
+    - auesse remosigat
+    - auéssem remosigat
+    - auéssetz remosigat
+    - auessen remosigat
+notes: ''

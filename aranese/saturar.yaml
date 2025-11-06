@@ -1,0 +1,105 @@
+verb: saturar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - saturi
+    - satures
+    - sature
+    - saturam
+    - saturatz
+    - saturen
+    passat compausat:
+    - è saturat
+    - as saturat
+    - a saturat
+    - auem saturat
+    - auetz saturat
+    - an saturat
+    imperfècte:
+    - saturaua o saturava
+    - saturaues o saturaves
+    - saturaue o saturave
+    - saturàuem o saturàvem
+    - saturàuetz o saturàvetz
+    - saturauen o saturaven
+    plus-que-perfècte:
+    - auia saturat
+    - auies saturat
+    - auie saturat
+    - auíem saturat
+    - auíetz saturat
+    - auien saturat
+    preterit:
+    - saturè
+    - saturès o saturères
+    - saturèc
+    - saturèrem
+    - saturèretz
+    - saturèren
+    preterit anterior:
+    - auí saturat
+    - auís saturat
+    - auec saturat
+    - auérem saturat
+    - auéretz saturat
+    - auren saturat
+    futur:
+    - saturarè
+    - saturaràs
+    - saturarà
+    - saturaram
+    - saturaratz
+    - saturaràn
+    futur anterior:
+    - aurè saturat
+    - auràs saturat
+    - aurà saturat
+    - aurem saturat
+    - auretz saturat
+    - auràn saturat
+  subjunctiu:
+    present:
+    - saturaria
+    - saturaries
+    - saturarie
+    - saturaríem
+    - saturaríetz
+    - saturarien
+    passat compausat:
+    - auria saturat
+    - auries saturat
+    - aurie saturat
+    - auríem saturat
+    - auríetz saturat
+    - aurien saturat
+  imperatiu:
+    present:
+    - satura
+    - satures
+    - sature
+    - saturem
+    - saturetz
+    - saturen
+    passat compausat:
+    - aja saturat
+    - ages saturat
+    - age saturat
+    - ajam saturat
+    - ajatz saturat
+    - agen saturat
+    imperfècte:
+    - saturèssa
+    - saturèsses
+    - saturèsse
+    - saturèssem
+    - saturèssetz
+    - saturèssen
+    plus-que-perfècte:
+    - auessa saturat
+    - auesses saturat
+    - auesse saturat
+    - auéssem saturat
+    - auéssetz saturat
+    - auessen saturat
+notes: ''

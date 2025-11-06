@@ -1,0 +1,105 @@
+verb: oposar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - opòsi
+    - opòses
+    - opòse
+    - oposam
+    - oposatz
+    - opòsen
+    passat compausat:
+    - è oposat
+    - as oposat
+    - a oposat
+    - auem oposat
+    - auetz oposat
+    - an oposat
+    imperfècte:
+    - oposaua o oposava
+    - oposaues o oposaves
+    - oposaue o oposave
+    - oposàuem o oposàvem
+    - oposàuetz o oposàvetz
+    - oposauen o oposaven
+    plus-que-perfècte:
+    - auia oposat
+    - auies oposat
+    - auie oposat
+    - auíem oposat
+    - auíetz oposat
+    - auien oposat
+    preterit:
+    - oposè
+    - oposès o oposères
+    - oposèc
+    - oposèrem
+    - oposèretz
+    - oposèren
+    preterit anterior:
+    - auí oposat
+    - auís oposat
+    - auec oposat
+    - auérem oposat
+    - auéretz oposat
+    - auren oposat
+    futur:
+    - oposarè
+    - oposaràs
+    - oposarà
+    - oposaram
+    - oposaratz
+    - oposaràn
+    futur anterior:
+    - aurè oposat
+    - auràs oposat
+    - aurà oposat
+    - aurem oposat
+    - auretz oposat
+    - auràn oposat
+  subjunctiu:
+    present:
+    - oposaria
+    - oposaries
+    - oposarie
+    - oposaríem
+    - oposaríetz
+    - oposarien
+    passat compausat:
+    - auria oposat
+    - auries oposat
+    - aurie oposat
+    - auríem oposat
+    - auríetz oposat
+    - aurien oposat
+  imperatiu:
+    present:
+    - opòsa
+    - opòses
+    - opòse
+    - oposem
+    - oposetz
+    - opòsen
+    passat compausat:
+    - aja oposat
+    - ages oposat
+    - age oposat
+    - ajam oposat
+    - ajatz oposat
+    - agen oposat
+    imperfècte:
+    - oposèssa
+    - oposèsses
+    - oposèsse
+    - oposèssem
+    - oposèssetz
+    - oposèssen
+    plus-que-perfècte:
+    - auessa oposat
+    - auesses oposat
+    - auesse oposat
+    - auéssem oposat
+    - auéssetz oposat
+    - auessen oposat
+notes: ''

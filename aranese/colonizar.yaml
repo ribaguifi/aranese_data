@@ -1,0 +1,105 @@
+verb: colonizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - colonizi
+    - colonizes
+    - colonize
+    - colonizam
+    - colonizatz
+    - colonizen
+    passat compausat:
+    - è colonizat
+    - as colonizat
+    - a colonizat
+    - auem colonizat
+    - auetz colonizat
+    - an colonizat
+    imperfècte:
+    - colonizaua o colonizava
+    - colonizaues o colonizaves
+    - colonizaue o colonizave
+    - colonizàuem o colonizàvem
+    - colonizàuetz o colonizàvetz
+    - colonizauen o colonizaven
+    plus-que-perfècte:
+    - auia colonizat
+    - auies colonizat
+    - auie colonizat
+    - auíem colonizat
+    - auíetz colonizat
+    - auien colonizat
+    preterit:
+    - colonizè
+    - colonizès o colonizères
+    - colonizèc
+    - colonizèrem
+    - colonizèretz
+    - colonizèren
+    preterit anterior:
+    - auí colonizat
+    - auís colonizat
+    - auec colonizat
+    - auérem colonizat
+    - auéretz colonizat
+    - auren colonizat
+    futur:
+    - colonizarè
+    - colonizaràs
+    - colonizarà
+    - colonizaram
+    - colonizaratz
+    - colonizaràn
+    futur anterior:
+    - aurè colonizat
+    - auràs colonizat
+    - aurà colonizat
+    - aurem colonizat
+    - auretz colonizat
+    - auràn colonizat
+  subjunctiu:
+    present:
+    - colonizaria
+    - colonizaries
+    - colonizarie
+    - colonizaríem
+    - colonizaríetz
+    - colonizarien
+    passat compausat:
+    - auria colonizat
+    - auries colonizat
+    - aurie colonizat
+    - auríem colonizat
+    - auríetz colonizat
+    - aurien colonizat
+  imperatiu:
+    present:
+    - coloniza
+    - colonizes
+    - colonize
+    - colonizem
+    - colonizetz
+    - colonizen
+    passat compausat:
+    - aja colonizat
+    - ages colonizat
+    - age colonizat
+    - ajam colonizat
+    - ajatz colonizat
+    - agen colonizat
+    imperfècte:
+    - colonizèssa
+    - colonizèsses
+    - colonizèsse
+    - colonizèssem
+    - colonizèssetz
+    - colonizèssen
+    plus-que-perfècte:
+    - auessa colonizat
+    - auesses colonizat
+    - auesse colonizat
+    - auéssem colonizat
+    - auéssetz colonizat
+    - auessen colonizat
+notes: ''

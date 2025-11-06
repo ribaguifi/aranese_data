@@ -1,0 +1,105 @@
+verb: fixar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - fixi
+    - fixes
+    - fixe
+    - fixam
+    - fixatz
+    - fixen
+    passat compausat:
+    - è fixat
+    - as fixat
+    - a fixat
+    - auem fixat
+    - auetz fixat
+    - an fixat
+    imperfècte:
+    - fixaua o fixava
+    - fixaues o fixaves
+    - fixaue o fixave
+    - fixàuem o fixàvem
+    - fixàuetz o fixàvetz
+    - fixauen o fixaven
+    plus-que-perfècte:
+    - auia fixat
+    - auies fixat
+    - auie fixat
+    - auíem fixat
+    - auíetz fixat
+    - auien fixat
+    preterit:
+    - fixè
+    - fixès o fixères
+    - fixèc
+    - fixèrem
+    - fixèretz
+    - fixèren
+    preterit anterior:
+    - auí fixat
+    - auís fixat
+    - auec fixat
+    - auérem fixat
+    - auéretz fixat
+    - auren fixat
+    futur:
+    - fixarè
+    - fixaràs
+    - fixarà
+    - fixaram
+    - fixaratz
+    - fixaràn
+    futur anterior:
+    - aurè fixat
+    - auràs fixat
+    - aurà fixat
+    - aurem fixat
+    - auretz fixat
+    - auràn fixat
+  subjunctiu:
+    present:
+    - fixaria
+    - fixaries
+    - fixarie
+    - fixaríem
+    - fixaríetz
+    - fixarien
+    passat compausat:
+    - auria fixat
+    - auries fixat
+    - aurie fixat
+    - auríem fixat
+    - auríetz fixat
+    - aurien fixat
+  imperatiu:
+    present:
+    - fixa
+    - fixes
+    - fixe
+    - fixem
+    - fixetz
+    - fixen
+    passat compausat:
+    - aja fixat
+    - ages fixat
+    - age fixat
+    - ajam fixat
+    - ajatz fixat
+    - agen fixat
+    imperfècte:
+    - fixèssa
+    - fixèsses
+    - fixèsse
+    - fixèssem
+    - fixèssetz
+    - fixèssen
+    plus-que-perfècte:
+    - auessa fixat
+    - auesses fixat
+    - auesse fixat
+    - auéssem fixat
+    - auéssetz fixat
+    - auessen fixat
+notes: ''

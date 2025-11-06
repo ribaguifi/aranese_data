@@ -1,0 +1,105 @@
+verb: afrairar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - afrairi
+    - afraires
+    - afraire
+    - afrairam
+    - afrairatz
+    - afrairen
+    passat compausat:
+    - è afrairat
+    - as afrairat
+    - a afrairat
+    - auem afrairat
+    - auetz afrairat
+    - an afrairat
+    imperfècte:
+    - afrairaua o afrairava
+    - afrairaues o afrairaves
+    - afrairaue o afrairave
+    - afrairàuem o afrairàvem
+    - afrairàuetz o afrairàvetz
+    - afrairauen o afrairaven
+    plus-que-perfècte:
+    - auia afrairat
+    - auies afrairat
+    - auie afrairat
+    - auíem afrairat
+    - auíetz afrairat
+    - auien afrairat
+    preterit:
+    - afrairè
+    - afrairès o afrairères
+    - afrairèc
+    - afrairèrem
+    - afrairèretz
+    - afrairèren
+    preterit anterior:
+    - auí afrairat
+    - auís afrairat
+    - auec afrairat
+    - auérem afrairat
+    - auéretz afrairat
+    - auren afrairat
+    futur:
+    - afrairarè
+    - afrairaràs
+    - afrairarà
+    - afrairaram
+    - afrairaratz
+    - afrairaràn
+    futur anterior:
+    - aurè afrairat
+    - auràs afrairat
+    - aurà afrairat
+    - aurem afrairat
+    - auretz afrairat
+    - auràn afrairat
+  subjunctiu:
+    present:
+    - afrairaria
+    - afrairaries
+    - afrairarie
+    - afrairaríem
+    - afrairaríetz
+    - afrairarien
+    passat compausat:
+    - auria afrairat
+    - auries afrairat
+    - aurie afrairat
+    - auríem afrairat
+    - auríetz afrairat
+    - aurien afrairat
+  imperatiu:
+    present:
+    - afraira
+    - afraires
+    - afraire
+    - afrairem
+    - afrairetz
+    - afrairen
+    passat compausat:
+    - aja afrairat
+    - ages afrairat
+    - age afrairat
+    - ajam afrairat
+    - ajatz afrairat
+    - agen afrairat
+    imperfècte:
+    - afrairèssa
+    - afrairèsses
+    - afrairèsse
+    - afrairèssem
+    - afrairèssetz
+    - afrairèssen
+    plus-que-perfècte:
+    - auessa afrairat
+    - auesses afrairat
+    - auesse afrairat
+    - auéssem afrairat
+    - auéssetz afrairat
+    - auessen afrairat
+notes: ''

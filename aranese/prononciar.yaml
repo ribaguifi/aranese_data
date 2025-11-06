@@ -1,0 +1,105 @@
+verb: prononciar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pronóncii
+    - pronóncies
+    - pronóncie
+    - prononciam
+    - prononciatz
+    - pronóncien
+    passat compausat:
+    - è prononciat
+    - as prononciat
+    - a prononciat
+    - auem prononciat
+    - auetz prononciat
+    - an prononciat
+    imperfècte:
+    - prononciaua o prononciava
+    - prononciaues o prononciaves
+    - prononciaue o prononciave
+    - prononciàuem o prononciàvem
+    - prononciàuetz o prononciàvetz
+    - prononciauen o prononciaven
+    plus-que-perfècte:
+    - auia prononciat
+    - auies prononciat
+    - auie prononciat
+    - auíem prononciat
+    - auíetz prononciat
+    - auien prononciat
+    preterit:
+    - prononciè
+    - prononciès o prononcières
+    - prononcièc
+    - prononcièrem
+    - prononcièretz
+    - prononcièren
+    preterit anterior:
+    - auí prononciat
+    - auís prononciat
+    - auec prononciat
+    - auérem prononciat
+    - auéretz prononciat
+    - auren prononciat
+    futur:
+    - prononciarè
+    - prononciaràs
+    - prononciarà
+    - prononciaram
+    - prononciaratz
+    - prononciaràn
+    futur anterior:
+    - aurè prononciat
+    - auràs prononciat
+    - aurà prononciat
+    - aurem prononciat
+    - auretz prononciat
+    - auràn prononciat
+  subjunctiu:
+    present:
+    - prononciaria
+    - prononciaries
+    - prononciarie
+    - prononciaríem
+    - prononciaríetz
+    - prononciarien
+    passat compausat:
+    - auria prononciat
+    - auries prononciat
+    - aurie prononciat
+    - auríem prononciat
+    - auríetz prononciat
+    - aurien prononciat
+  imperatiu:
+    present:
+    - pronóncia
+    - pronóncies
+    - pronóncie
+    - prononciem
+    - prononcietz
+    - pronóncien
+    passat compausat:
+    - aja prononciat
+    - ages prononciat
+    - age prononciat
+    - ajam prononciat
+    - ajatz prononciat
+    - agen prononciat
+    imperfècte:
+    - prononcièssa
+    - prononcièsses
+    - prononcièsse
+    - prononcièssem
+    - prononcièssetz
+    - prononcièssen
+    plus-que-perfècte:
+    - auessa prononciat
+    - auesses prononciat
+    - auesse prononciat
+    - auéssem prononciat
+    - auéssetz prononciat
+    - auessen prononciat
+notes: ''

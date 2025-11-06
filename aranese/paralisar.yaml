@@ -1,0 +1,105 @@
+verb: paralisar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - paralisi
+    - paralises
+    - paralise
+    - paralisam
+    - paralisatz
+    - paralisen
+    passat compausat:
+    - è paralisat
+    - as paralisat
+    - a paralisat
+    - auem paralisat
+    - auetz paralisat
+    - an paralisat
+    imperfècte:
+    - paralisaua o paralisava
+    - paralisaues o paralisaves
+    - paralisaue o paralisave
+    - paralisàuem o paralisàvem
+    - paralisàuetz o paralisàvetz
+    - paralisauen o paralisaven
+    plus-que-perfècte:
+    - auia paralisat
+    - auies paralisat
+    - auie paralisat
+    - auíem paralisat
+    - auíetz paralisat
+    - auien paralisat
+    preterit:
+    - paralisè
+    - paralisès o paralisères
+    - paralisèc
+    - paralisèrem
+    - paralisèretz
+    - paralisèren
+    preterit anterior:
+    - auí paralisat
+    - auís paralisat
+    - auec paralisat
+    - auérem paralisat
+    - auéretz paralisat
+    - auren paralisat
+    futur:
+    - paralisarè
+    - paralisaràs
+    - paralisarà
+    - paralisaram
+    - paralisaratz
+    - paralisaràn
+    futur anterior:
+    - aurè paralisat
+    - auràs paralisat
+    - aurà paralisat
+    - aurem paralisat
+    - auretz paralisat
+    - auràn paralisat
+  subjunctiu:
+    present:
+    - paralisaria
+    - paralisaries
+    - paralisarie
+    - paralisaríem
+    - paralisaríetz
+    - paralisarien
+    passat compausat:
+    - auria paralisat
+    - auries paralisat
+    - aurie paralisat
+    - auríem paralisat
+    - auríetz paralisat
+    - aurien paralisat
+  imperatiu:
+    present:
+    - paralisa
+    - paralises
+    - paralise
+    - paralisem
+    - paralisetz
+    - paralisen
+    passat compausat:
+    - aja paralisat
+    - ages paralisat
+    - age paralisat
+    - ajam paralisat
+    - ajatz paralisat
+    - agen paralisat
+    imperfècte:
+    - paralisèssa
+    - paralisèsses
+    - paralisèsse
+    - paralisèssem
+    - paralisèssetz
+    - paralisèssen
+    plus-que-perfècte:
+    - auessa paralisat
+    - auesses paralisat
+    - auesse paralisat
+    - auéssem paralisat
+    - auéssetz paralisat
+    - auessen paralisat
+notes: ''

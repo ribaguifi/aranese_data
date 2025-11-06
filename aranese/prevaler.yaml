@@ -1,0 +1,105 @@
+verb: prevaler
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - prevalgui
+    - prevales
+    - prevau
+    - prevalem
+    - prevaletz
+    - prevalen
+    passat compausat:
+    - è prevalgut o prevalut
+    - as prevalgut o prevalut
+    - a prevalgut o prevalut
+    - auem prevalgut o prevalut
+    - auetz prevalgut o prevalut
+    - an prevalgut o prevalut
+    imperfècte:
+    - prevalia
+    - prevalies
+    - prevalie
+    - prevalíem
+    - prevalíetz
+    - prevalien
+    plus-que-perfècte:
+    - auia prevalgut o prevalut
+    - auies prevalgut o prevalut
+    - auie prevalgut o prevalut
+    - auíem prevalgut o prevalut
+    - auíetz prevalgut o prevalut
+    - auien prevalgut o prevalut
+    preterit:
+    - prevalí
+    - prevalís o prevaleres
+    - prevalec
+    - prevalérem
+    - prevaléretz
+    - prevaléren
+    preterit anterior:
+    - auí prevalgut o prevalut
+    - auís prevalgut o prevalut
+    - auec prevalgut o prevalut
+    - auérem prevalgut o prevalut
+    - auéretz prevalgut o prevalut
+    - auren prevalgut o prevalut
+    futur:
+    - prevalirè
+    - prevaliràs
+    - prevalirà
+    - prevaliram
+    - prevaliratz
+    - prevaliràn
+    futur anterior:
+    - aurè prevalgut o prevalut
+    - auràs prevalgut o prevalut
+    - aurà prevalgut o prevalut
+    - aurem prevalgut o prevalut
+    - auretz prevalgut o prevalut
+    - auràn prevalgut o prevalut
+  subjunctiu:
+    present:
+    - prevaliria
+    - prevaliries
+    - prevalirie
+    - prevaliríem
+    - prevaliríetz
+    - prevalirien
+    passat compausat:
+    - auria prevalgut o prevalut
+    - auries prevalgut o prevalut
+    - aurie prevalgut o prevalut
+    - auríem prevalgut o prevalut
+    - auríetz prevalgut o prevalut
+    - aurien prevalgut o prevalut
+  imperatiu:
+    present:
+    - prevalga
+    - prevalgues
+    - prevalgue
+    - prevalgam
+    - prevalgatz
+    - prevalguen
+    passat compausat:
+    - aja prevalgut o prevalut
+    - ages prevalgut o prevalut
+    - age prevalgut o prevalut
+    - ajam prevalgut o prevalut
+    - ajatz prevalgut o prevalut
+    - agen prevalgut o prevalut
+    imperfècte:
+    - prevalessa
+    - prevalesses
+    - prevalesse
+    - prevaléssem
+    - prevaléssetz
+    - prevalessen
+    plus-que-perfècte:
+    - auessa prevalgut o prevalut
+    - auesses prevalgut o prevalut
+    - auesse prevalgut o prevalut
+    - auéssem prevalgut o prevalut
+    - auéssetz prevalgut o prevalut
+    - auessen prevalgut o prevalut
+notes: ''

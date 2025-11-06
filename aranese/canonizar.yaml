@@ -1,0 +1,105 @@
+verb: canonizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - canonizi
+    - canonizes
+    - canonize
+    - canonizam
+    - canonizatz
+    - canonizen
+    passat compausat:
+    - è canonizat
+    - as canonizat
+    - a canonizat
+    - auem canonizat
+    - auetz canonizat
+    - an canonizat
+    imperfècte:
+    - canonizaua o canonizava
+    - canonizaues o canonizaves
+    - canonizaue o canonizave
+    - canonizàuem o canonizàvem
+    - canonizàuetz o canonizàvetz
+    - canonizauen o canonizaven
+    plus-que-perfècte:
+    - auia canonizat
+    - auies canonizat
+    - auie canonizat
+    - auíem canonizat
+    - auíetz canonizat
+    - auien canonizat
+    preterit:
+    - canonizè
+    - canonizès o canonizères
+    - canonizèc
+    - canonizèrem
+    - canonizèretz
+    - canonizèren
+    preterit anterior:
+    - auí canonizat
+    - auís canonizat
+    - auec canonizat
+    - auérem canonizat
+    - auéretz canonizat
+    - auren canonizat
+    futur:
+    - canonizarè
+    - canonizaràs
+    - canonizarà
+    - canonizaram
+    - canonizaratz
+    - canonizaràn
+    futur anterior:
+    - aurè canonizat
+    - auràs canonizat
+    - aurà canonizat
+    - aurem canonizat
+    - auretz canonizat
+    - auràn canonizat
+  subjunctiu:
+    present:
+    - canonizaria
+    - canonizaries
+    - canonizarie
+    - canonizaríem
+    - canonizaríetz
+    - canonizarien
+    passat compausat:
+    - auria canonizat
+    - auries canonizat
+    - aurie canonizat
+    - auríem canonizat
+    - auríetz canonizat
+    - aurien canonizat
+  imperatiu:
+    present:
+    - canoniza
+    - canonizes
+    - canonize
+    - canonizem
+    - canonizetz
+    - canonizen
+    passat compausat:
+    - aja canonizat
+    - ages canonizat
+    - age canonizat
+    - ajam canonizat
+    - ajatz canonizat
+    - agen canonizat
+    imperfècte:
+    - canonizèssa
+    - canonizèsses
+    - canonizèsse
+    - canonizèssem
+    - canonizèssetz
+    - canonizèssen
+    plus-que-perfècte:
+    - auessa canonizat
+    - auesses canonizat
+    - auesse canonizat
+    - auéssem canonizat
+    - auéssetz canonizat
+    - auessen canonizat
+notes: ''

@@ -1,0 +1,105 @@
+verb: atrendir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - atrendisqui
+    - atrendisses
+    - atrendís
+    - atrendim
+    - atrenditz
+    - atrendissen
+    passat compausat:
+    - è atrendit
+    - as atrendit
+    - a atrendit
+    - auem atrendit
+    - auetz atrendit
+    - an atrendit
+    imperfècte:
+    - atrendia o atrendiva
+    - atrendies o atrendives
+    - atrendie o atrendive
+    - atrendíem o atrendívem
+    - atrendíetz o atrendívetz
+    - atrendien o atrendiven
+    plus-que-perfècte:
+    - auia atrendit
+    - auies atrendit
+    - auie atrendit
+    - auíem atrendit
+    - auíetz atrendit
+    - auien atrendit
+    preterit:
+    - atrendí
+    - atrendís o atrendires
+    - atrendic
+    - atrendírem
+    - atrendíretz
+    - atrendiren
+    preterit anterior:
+    - auí atrendit
+    - auís atrendit
+    - auec atrendit
+    - auérem atrendit
+    - auéretz atrendit
+    - auren atrendit
+    futur:
+    - atrendirè
+    - atrendiràs
+    - atrendirà
+    - atrendiram
+    - atrendiratz
+    - atrendiràn
+    futur anterior:
+    - aurè atrendit
+    - auràs atrendit
+    - aurà atrendit
+    - aurem atrendit
+    - auretz atrendit
+    - auràn atrendit
+  subjunctiu:
+    present:
+    - atrendiria
+    - atrendiries
+    - atrendirie
+    - atrendiríem
+    - atrendiríetz
+    - atrendirien
+    passat compausat:
+    - auria atrendit
+    - auries atrendit
+    - aurie atrendit
+    - auríem atrendit
+    - auríetz atrendit
+    - aurien atrendit
+  imperatiu:
+    present:
+    - atrendisca
+    - atrendisques
+    - atrendisque
+    - atrendigam
+    - atrendigatz
+    - atrendisquen
+    passat compausat:
+    - aja atrendit
+    - ages atrendit
+    - age atrendit
+    - ajam atrendit
+    - ajatz atrendit
+    - agen atrendit
+    imperfècte:
+    - atrendissa
+    - atrendisses
+    - atrendisse
+    - atrendíssem
+    - atrendíssetz
+    - atrendissen
+    plus-que-perfècte:
+    - auessa atrendit
+    - auesses atrendit
+    - auesse atrendit
+    - auéssem atrendit
+    - auéssetz atrendit
+    - auessen atrendit
+notes: ''

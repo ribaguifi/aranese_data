@@ -1,0 +1,105 @@
+verb: intercambiar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - intercàmbii
+    - intercàmbies
+    - intercàmbie
+    - intercambiam
+    - intercambiatz
+    - intercàmbien
+    passat compausat:
+    - è intercambiat
+    - as intercambiat
+    - a intercambiat
+    - auem intercambiat
+    - auetz intercambiat
+    - an intercambiat
+    imperfècte:
+    - intercambiaua o intercambiava
+    - intercambiaes o intercambiaves
+    - intercambiae o intercambiave
+    - intercambiàuem o intercambiàvem
+    - intercambiàuetz o intercambiàvetz
+    - intercambiauen o intercambiaven
+    plus-que-perfècte:
+    - auia intercambiat
+    - auies intercambiat
+    - auie intercambiat
+    - auíem intercambiat
+    - auíetz intercambiat
+    - auien intercambiat
+    preterit:
+    - intercambiè
+    - intercambiès o intercambières
+    - intercambièc
+    - intercambièrem
+    - intercambièretz
+    - intercambièren
+    preterit anterior:
+    - auí intercambiat
+    - auís intercambiat
+    - auec intercambiat
+    - auérem intercambiat
+    - auéretz intercambiat
+    - auren intercambiat
+    futur:
+    - intercambiarè
+    - intercambiaràs
+    - intercambiarà
+    - intercambiaram
+    - intercambiaratz
+    - intercambiaràn
+    futur anterior:
+    - aurè intercambiat
+    - auràs intercambiat
+    - aurà intercambiat
+    - aurem intercambiat
+    - auretz intercambiat
+    - auràn intercambiat
+  subjunctiu:
+    present:
+    - intercambiaria
+    - intercambiaries
+    - intercambiarie
+    - intercambiaríem
+    - intercambiaríetz
+    - intercambiarien
+    passat compausat:
+    - auria intercambiat
+    - auries intercambiat
+    - aurie intercambiat
+    - auríem intercambiat
+    - auríetz intercambiat
+    - aurien intercambiat
+  imperatiu:
+    present:
+    - intercàmbia
+    - intercàmbies
+    - intercàmbie
+    - intercambiem
+    - intercambietz
+    - intercàmbien
+    passat compausat:
+    - aja intercambiat
+    - ages intercambiat
+    - age intercambiat
+    - ajam intercambiat
+    - ajatz intercambiat
+    - agen intercambiat
+    imperfècte:
+    - intercambièssa
+    - intercambièsses
+    - intercambièsse
+    - intercambièssem
+    - intercambièssetz
+    - intercambièssen
+    plus-que-perfècte:
+    - auessa intercambiat
+    - auesses intercambiat
+    - auesse intercambiat
+    - auéssem intercambiat
+    - auéssetz intercambiat
+    - auessen intercambiat
+notes: ''

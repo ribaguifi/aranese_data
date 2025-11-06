@@ -1,0 +1,105 @@
+verb: rostir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - rostisqui
+    - rostisses
+    - rostís
+    - rostim
+    - rostitz
+    - rostissen
+    passat compausat:
+    - è rostit
+    - as rostit
+    - a rostit
+    - auem rostit
+    - auetz rostit
+    - an rostit
+    imperfècte:
+    - rostia o rostiva
+    - rosties o rostives
+    - rostie o rostive
+    - rostíem o rostívem
+    - rostíetz o rostívetz
+    - rostien o rostiven
+    plus-que-perfècte:
+    - auia rostit
+    - auies rostit
+    - auie rostit
+    - auíem rostit
+    - auíetz rostit
+    - auien rostit
+    preterit:
+    - rostí
+    - rostís o rostires
+    - rostic
+    - rostírem
+    - rostíretz
+    - rostiren
+    preterit anterior:
+    - auí rostit
+    - auís rostit
+    - auec rostit
+    - auérem rostit
+    - auéretz rostit
+    - auren rostit
+    futur:
+    - rostirè
+    - rostiràs
+    - rostirà
+    - rostiram
+    - rostiratz
+    - rostiràn
+    futur anterior:
+    - aurè rostit
+    - auràs rostit
+    - aurà rostit
+    - aurem rostit
+    - auretz rostit
+    - auràn rostit
+  subjunctiu:
+    present:
+    - rostiria
+    - rostiries
+    - rostirie
+    - rostiríem
+    - rostiríetz
+    - rostirien
+    passat compausat:
+    - auria rostit
+    - auries rostit
+    - aurie rostit
+    - auríem rostit
+    - auríetz rostit
+    - aurien rostit
+  imperatiu:
+    present:
+    - rostisca
+    - rostisques
+    - rostisque
+    - rostigam
+    - rostigatz
+    - rostisquen
+    passat compausat:
+    - aja rostit
+    - ages rostit
+    - age rostit
+    - ajam rostit
+    - ajatz rostit
+    - agen rostit
+    imperfècte:
+    - rostissa
+    - rostisses
+    - rostisse
+    - rostíssem
+    - rostíssetz
+    - rostissen
+    plus-que-perfècte:
+    - auessa rostit
+    - auesses rostit
+    - auesse rostit
+    - auéssem rostit
+    - auéssetz rostit
+    - auessen rostit
+notes: ''

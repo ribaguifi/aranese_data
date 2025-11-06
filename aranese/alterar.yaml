@@ -1,0 +1,105 @@
+verb: alterar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - altèri
+    - altères
+    - altère
+    - alteram
+    - alteratz
+    - altèren
+    passat compausat:
+    - è alterat
+    - as alterat
+    - a alterat
+    - auem alterat
+    - auetz alterat
+    - an alterat
+    imperfècte:
+    - alteraua o alterava
+    - alteraues o alteraves
+    - alteraue o alterave
+    - alteràuem o alteràvem
+    - alteràuetz o alteràvetz
+    - alterauen o alteraven
+    plus-que-perfècte:
+    - auia alterat
+    - auies alterat
+    - auie alterat
+    - auíem alterat
+    - auíetz alterat
+    - auien alterat
+    preterit:
+    - alterè
+    - alterès o alterères
+    - alterèc
+    - alterèrem
+    - alterèretz
+    - alterèren
+    preterit anterior:
+    - auí alterat
+    - auís alterat
+    - auec alterat
+    - auérem alterat
+    - auéretz alterat
+    - auren alterat
+    futur:
+    - alterarè
+    - alteraràs
+    - alterarà
+    - alteraram
+    - alteraratz
+    - alteraràn
+    futur anterior:
+    - aurè alterat
+    - auràs alterat
+    - aurà alterat
+    - aurem alterat
+    - auretz alterat
+    - auràn alterat
+  subjunctiu:
+    present:
+    - alteraria
+    - alteraries
+    - alterarie
+    - alteraríem
+    - alteraríetz
+    - alterarien
+    passat compausat:
+    - auria alterat
+    - auries alterat
+    - aurie alterat
+    - auríem alterat
+    - auríetz alterat
+    - aurien alterat
+  imperatiu:
+    present:
+    - altèra
+    - altères
+    - altère
+    - alterem
+    - alteretz
+    - altèren
+    passat compausat:
+    - aja alterat
+    - ages alterat
+    - age alterat
+    - ajam alterat
+    - ajatz alterat
+    - agen alterat
+    imperfècte:
+    - alterèssa
+    - alterèsses
+    - alterèsse
+    - alterèssem
+    - alterèssetz
+    - alterèssen
+    plus-que-perfècte:
+    - auessa alterat
+    - auesses alterat
+    - auesse alterat
+    - auéssem alterat
+    - auéssetz alterat
+    - auessen alterat
+notes: ''

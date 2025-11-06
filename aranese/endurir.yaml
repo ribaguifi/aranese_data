@@ -1,0 +1,105 @@
+verb: endurir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - endurisqui
+    - endurisses
+    - endurís
+    - endurim
+    - enduritz
+    - endurissen
+    passat compausat:
+    - è endurit
+    - as endurit
+    - a endurit
+    - auem endurit
+    - auetz endurit
+    - an endurit
+    imperfècte:
+    - enduria o enduriva
+    - enduries o endurives
+    - endurie o endurive
+    - enduríem o endurívem
+    - enduríetz o endurívetz
+    - endurien o enduriven
+    plus-que-perfècte:
+    - auia endurit
+    - auies endurit
+    - auie endurit
+    - auíem endurit
+    - auíetz endurit
+    - auien endurit
+    preterit:
+    - endurí
+    - endurís o endurires
+    - enduric
+    - endurírem
+    - enduríretz
+    - enduriren
+    preterit anterior:
+    - auí endurit
+    - auís endurit
+    - auec endurit
+    - auérem endurit
+    - auéretz endurit
+    - auren endurit
+    futur:
+    - endurirè
+    - enduriràs
+    - endurirà
+    - enduriram
+    - enduriratz
+    - enduriràn
+    futur anterior:
+    - aurè endurit
+    - auràs endurit
+    - aurà endurit
+    - aurem endurit
+    - auretz endurit
+    - auràn endurit
+  subjunctiu:
+    present:
+    - enduriria
+    - enduriries
+    - enduririe
+    - enduriríem
+    - enduriríetz
+    - enduririen
+    passat compausat:
+    - auria endurit
+    - auries endurit
+    - aurie endurit
+    - auríem endurit
+    - auríetz endurit
+    - aurien endurit
+  imperatiu:
+    present:
+    - endurisca
+    - endurisques
+    - endurisque
+    - endurigam
+    - endurigatz
+    - endurisquen
+    passat compausat:
+    - aja endurit
+    - ages endurit
+    - age endurit
+    - ajam endurit
+    - ajatz endurit
+    - agen endurit
+    imperfècte:
+    - endurissa
+    - endurisses
+    - endurisse
+    - enduríssem
+    - enduríssetz
+    - endurissen
+    plus-que-perfècte:
+    - auessa endurit
+    - auesses endurit
+    - auesse endurit
+    - auéssem endurit
+    - auéssetz endurit
+    - auessen endurit
+notes: ''

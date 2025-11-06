@@ -1,0 +1,105 @@
+verb: afluïr
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - afluïsqui
+    - afluïsses
+    - afluís
+    - afluïm
+    - afluïtz
+    - afluïssen
+    passat compausat:
+    - è afluït
+    - as afluït
+    - a afluït
+    - auem afluït
+    - auetz afluït
+    - an afluït
+    imperfècte:
+    - afluïa o afluïva
+    - afluïes o afluïves
+    - afluïe o afluïve
+    - afluíem o afluívem
+    - afluíetz o afluívetz
+    - afluïen o afluïven
+    plus-que-perfècte:
+    - auia afluït
+    - auies afluït
+    - auie afluït
+    - auíem afluït
+    - auíetz afluït
+    - auien afluït
+    preterit:
+    - afluí
+    - afluís o afluïres
+    - afluïc
+    - afluírem
+    - afluíretz
+    - afluïren
+    preterit anterior:
+    - auí afluït
+    - auís afluït
+    - auec afluït
+    - auérem afluït
+    - auéretz afluït
+    - auren afluït
+    futur:
+    - afluïré
+    - afluïràs
+    - afluïrà
+    - afluïram
+    - afluïratz
+    - afluïràn
+    futur anterior:
+    - aurè afluït
+    - auràs afluït
+    - aurà afluït
+    - aurem afluït
+    - auretz afluït
+    - auràn afluït
+  subjunctiu:
+    present:
+    - afluïria
+    - afluïries
+    - afluïrie
+    - afluïríem
+    - afluïríetz
+    - afluïrien
+    passat compausat:
+    - auria afluït
+    - auries afluït
+    - aurie afluït
+    - auríem afluït
+    - auríetz afluït
+    - aurien afluït
+  imperatiu:
+    present:
+    - afluïsca
+    - afluïsques
+    - afluïsque
+    - afluïsgam
+    - afluïsgatz
+    - afluïsquen
+    passat compausat:
+    - aja afluït
+    - ages afluït
+    - age afluït
+    - ajam afluït
+    - ajatz afluït
+    - agen afluït
+    imperfècte:
+    - afluïssa
+    - afluïsses
+    - afluïsse
+    - afluíssem
+    - afluíssetz
+    - afluïssen
+    plus-que-perfècte:
+    - auessa afluït
+    - auesses afluït
+    - auesse afluït
+    - auéssem afluït
+    - auéssetz afluït
+    - auessen afluït
+notes: ''

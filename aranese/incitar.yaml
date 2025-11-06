@@ -1,0 +1,105 @@
+verb: incitar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - inciti
+    - incites
+    - incite
+    - incitam
+    - incitatz
+    - inciten
+    passat compausat:
+    - è incitat
+    - as incitat
+    - a incitat
+    - auem incitat
+    - auetz incitat
+    - an incitat
+    imperfècte:
+    - incitaua o incitava
+    - incitaues o incitaves
+    - incitaue o incitave
+    - incitàuem o incitàvem
+    - incitàuetz o incitàvetz
+    - incitauen o incitaven
+    plus-que-perfècte:
+    - auia incitat
+    - auies incitat
+    - auie incitat
+    - auíem incitat
+    - auíetz incitat
+    - auien incitat
+    preterit:
+    - incitè
+    - incitès o incitères
+    - incitèc
+    - incitèrem
+    - incitèretz
+    - incitèren
+    preterit anterior:
+    - auí incitat
+    - auís incitat
+    - auec incitat
+    - auérem incitat
+    - auéretz incitat
+    - auren incitat
+    futur:
+    - incitarè
+    - incitaràs
+    - incitarà
+    - incitaram
+    - incitaratz
+    - incitaràn
+    futur anterior:
+    - aurè incitat
+    - auràs incitat
+    - aurà incitat
+    - aurem incitat
+    - auretz incitat
+    - auràn incitat
+  subjunctiu:
+    present:
+    - incitaria
+    - incitaries
+    - incitarie
+    - incitaríem
+    - incitaríetz
+    - incitarien
+    passat compausat:
+    - auria incitat
+    - auries incitat
+    - aurie incitat
+    - auríem incitat
+    - auríetz incitat
+    - aurien incitat
+  imperatiu:
+    present:
+    - incita
+    - incites
+    - incite
+    - incitem
+    - incitetz
+    - inciten
+    passat compausat:
+    - aja incitat
+    - ages incitat
+    - age incitat
+    - ajam incitat
+    - ajatz incitat
+    - agen incitat
+    imperfècte:
+    - incitèssa
+    - incitèsses
+    - incitèsse
+    - incitèssem
+    - incitèssetz
+    - incitèssen
+    plus-que-perfècte:
+    - auessa incitat
+    - auesses incitat
+    - auesse incitat
+    - auéssem incitat
+    - auéssetz incitat
+    - auessen incitat
+notes: ''

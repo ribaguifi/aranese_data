@@ -1,0 +1,105 @@
+verb: frisar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - frisi
+    - frises
+    - frise
+    - frisam
+    - frisatz
+    - frisen
+    passat compausat:
+    - è frisat
+    - as frisat
+    - a frisat
+    - auem frisat
+    - auetz frisat
+    - an frisat
+    imperfècte:
+    - frisaua o frisava
+    - frisaues o frisaves
+    - frisaue o frisave
+    - frisàuem o frisàvem
+    - frisàuetz o frisàvetz
+    - frisauen o frisaven
+    plus-que-perfècte:
+    - auia frisat
+    - auies frisat
+    - auie frisat
+    - auíem frisat
+    - auíetz frisat
+    - auien frisat
+    preterit:
+    - frisè
+    - frisès o frisères
+    - frisèc
+    - frisèrem
+    - frisèretz
+    - frisèren
+    preterit anterior:
+    - auí frisat
+    - auís frisat
+    - auec frisat
+    - auérem frisat
+    - auéretz frisat
+    - auren frisat
+    futur:
+    - frisarè
+    - frisaràs
+    - frisarà
+    - frisaram
+    - frisaratz
+    - frisaràn
+    futur anterior:
+    - aurè frisat
+    - auràs frisat
+    - aurà frisat
+    - aurem frisat
+    - auretz frisat
+    - auràn frisat
+  subjunctiu:
+    present:
+    - frisaria
+    - frisaries
+    - frisarie
+    - frisaríem
+    - frisaríetz
+    - frisarien
+    passat compausat:
+    - auria frisat
+    - auries frisat
+    - aurie frisat
+    - auríem frisat
+    - auríetz frisat
+    - aurien frisat
+  imperatiu:
+    present:
+    - frisa
+    - frises
+    - frise
+    - frisem
+    - frisetz
+    - frisen
+    passat compausat:
+    - aja frisat
+    - ages frisat
+    - age frisat
+    - ajam frisat
+    - ajatz frisat
+    - agen frisat
+    imperfècte:
+    - frisèssa
+    - frisèsses
+    - frisèsse
+    - frisèssem
+    - frisèssetz
+    - frisèssen
+    plus-que-perfècte:
+    - auessa frisat
+    - auesses frisat
+    - auesse frisat
+    - auéssem frisat
+    - auéssetz frisat
+    - auessen frisat
+notes: ''

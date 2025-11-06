@@ -1,0 +1,105 @@
+verb: amotar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - amòti
+    - amòtes
+    - amòte
+    - amotam
+    - amotatz
+    - amòten
+    passat compausat:
+    - è amotat
+    - as amotat
+    - a amotat
+    - auem amotat
+    - auetz amotat
+    - an amotat
+    imperfècte:
+    - amotaua o amotava
+    - amotaues o amotaves
+    - amotaue o amotave
+    - amotàuem o amotàvem
+    - amotàuetz o amotàvetz
+    - amotauen o amotaven
+    plus-que-perfècte:
+    - auia amotat
+    - auies amotat
+    - auie amotat
+    - auíem amotat
+    - auíetz amotat
+    - auien amotat
+    preterit:
+    - amotè
+    - amotès o amotères
+    - amotèc
+    - amotèrem
+    - amotèretz
+    - amotèren
+    preterit anterior:
+    - auí amotat
+    - auís amotat
+    - auec amotat
+    - auérem amotat
+    - auéretz amotat
+    - auren amotat
+    futur:
+    - amotarè
+    - amotaràs
+    - amotarà
+    - amotaram
+    - amotaratz
+    - amotaràn
+    futur anterior:
+    - aurè amotat
+    - auràs amotat
+    - aurà amotat
+    - aurem amotat
+    - auretz amotat
+    - auràn amotat
+  subjunctiu:
+    present:
+    - amotaria
+    - amotaries
+    - amotarie
+    - amotaríem
+    - amotaríetz
+    - amotarien
+    passat compausat:
+    - auria amotat
+    - auries amotat
+    - aurie amotat
+    - auríem amotat
+    - auríetz amotat
+    - aurien amotat
+  imperatiu:
+    present:
+    - amòta
+    - amòtes
+    - amòte
+    - amotem
+    - amotetz
+    - amòten
+    passat compausat:
+    - aja amotat
+    - ages amotat
+    - age amotat
+    - ajam amotat
+    - ajatz amotat
+    - agen amotat
+    imperfècte:
+    - amotèssa
+    - amotèsses
+    - amotèsse
+    - amotèssem
+    - amotèssetz
+    - amotèssen
+    plus-que-perfècte:
+    - auessa amotat
+    - auesses amotat
+    - auesse amotat
+    - auéssem amotat
+    - auéssetz amotat
+    - auessen amotat
+notes: ''

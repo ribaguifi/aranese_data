@@ -1,0 +1,105 @@
+verb: constrénher
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - constrenhi
+    - constrenhes
+    - constrenh
+    - constrenhem
+    - constrenhetz
+    - constrenhen
+    passat compausat:
+    - è constrenhut
+    - as constrenhut
+    - a constrenhut
+    - auem constrenhut
+    - auetz constrenhut
+    - an constrenhut
+    imperfècte:
+    - constrenhia o constrenheva
+    - constrenhies o constrenheves
+    - constrenhie o constrenheve
+    - constrenhíem o constrenhévem
+    - constrenhíetz o constrenhévetz
+    - constrenhien o constrenheven
+    plus-que-perfècte:
+    - auia constrenhut
+    - auies constrenhut
+    - auie constrenhut
+    - auíem constrenhut
+    - auíetz constrenhut
+    - auien constrenhut
+    preterit:
+    - constrenhí
+    - constrenhís o constrenheres
+    - constrenhec
+    - constrenhérem
+    - constrenhéretz
+    - constrenhéren
+    preterit anterior:
+    - auí constrenhut
+    - auís constrenhut
+    - auec constrenhut
+    - auérem constrenhut
+    - auéretz constrenhut
+    - auren constrenhut
+    futur:
+    - constrenherè
+    - constrenheràs
+    - constrenherà
+    - constrenheram
+    - constrenheratz
+    - constrenheràn
+    futur anterior:
+    - aurè constrenhut
+    - auràs constrenhut
+    - aurà constrenhut
+    - aurem constrenhut
+    - auretz constrenhut
+    - auràn constrenhut
+  subjunctiu:
+    present:
+    - constrenheria
+    - constrenheries
+    - constrenherie
+    - constrenheríem
+    - constrenheríetz
+    - constrenherien
+    passat compausat:
+    - auria constrenhut
+    - auries constrenhut
+    - aurie constrenhut
+    - auríem constrenhut
+    - auríetz constrenhut
+    - aurien constrenhut
+  imperatiu:
+    present:
+    - constrenha
+    - constrenhes
+    - constrenhe
+    - constrenham
+    - constrenhatz
+    - constrenhen
+    passat compausat:
+    - aja constrenhut
+    - ages constrenhut
+    - age constrenhut
+    - ajam constrenhut
+    - ajatz constrenhut
+    - agen constrenhut
+    imperfècte:
+    - constrenhessa
+    - constrenhesses
+    - constrenhesse
+    - constrenhéssem
+    - constrenhéssetz
+    - constrenhessen
+    plus-que-perfècte:
+    - auessa constrenhut
+    - auesses constrenhut
+    - auesse constrenhut
+    - auéssem constrenhut
+    - auéssetz constrenhut
+    - auessen constrenhut
+notes: ''

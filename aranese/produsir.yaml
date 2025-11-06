@@ -1,0 +1,105 @@
+verb: produsir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - produsisqui
+    - produsisses
+    - produsís
+    - produsim
+    - produsitz
+    - produsissen
+    passat compausat:
+    - è produsit
+    - as produsit
+    - a produsit
+    - auem produsit
+    - auetz produsit
+    - an produsit
+    imperfècte:
+    - produsia o produsiva
+    - produsies o produsives
+    - produsie o produsive
+    - produsíem o produsívem
+    - produsíetz o produsívetz
+    - produsien o produsiven
+    plus-que-perfècte:
+    - auia produsit
+    - auies produsit
+    - auie produsit
+    - auíem produsit
+    - auíetz produsit
+    - auien produsit
+    preterit:
+    - produsí
+    - produsís o produsires
+    - produsic
+    - produsírem
+    - produsíretz
+    - produsiren
+    preterit anterior:
+    - auí produsit
+    - auís produsit
+    - auec produsit
+    - auérem produsit
+    - auéretz produsit
+    - auren produsit
+    futur:
+    - produsirè
+    - produsiràs
+    - produsirà
+    - produsiram
+    - produsiratz
+    - produsiràn
+    futur anterior:
+    - aurè produsit
+    - auràs produsit
+    - aurà produsit
+    - aurem produsit
+    - auretz produsit
+    - auràn produsit
+  imperatiu:
+    present:
+    - produsisca
+    - produsisques
+    - produsisque
+    - produsigam
+    - produsigatz
+    - produsisquen
+    passat compausat:
+    - aja produsit
+    - ages produsit
+    - age produsit
+    - ajam produsit
+    - ajatz produsit
+    - agen produsit
+    imperfècte:
+    - produsissa
+    - produsisses
+    - produsisse
+    - produsíssem
+    - produsíssetz
+    - produsissen
+    plus-que-perfècte:
+    - auessa produsit
+    - auesses produsit
+    - auesse produsit
+    - auéssem produsit
+    - auéssetz produsit
+    - auessen produsit
+  subjunctiu:
+    present:
+    - produsiria
+    - produsiries
+    - produsirie
+    - produsiríem
+    - produsiríetz
+    - produsirien
+    passat compausat:
+    - auria produsit
+    - auries produsit
+    - aurie produsit
+    - auríem produsit
+    - auríetz produsit
+    - aurien produsit
+notes: ''

@@ -1,0 +1,105 @@
+verb: enlardar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - enlardi
+    - enlardes
+    - enlarde
+    - enlardam
+    - enlardatz
+    - enlarden
+    passat compausat:
+    - è enlardat
+    - as enlardat
+    - a enlardat
+    - auem enlardat
+    - auetz enlardat
+    - an enlardat
+    imperfècte:
+    - enlardaua o enlardava
+    - enlardaues o enlardaves
+    - enlardaue o enlardave
+    - enlardàuem o enlardàvem
+    - enlardàuetz o enlardàvetz
+    - enlardauen o enlardaven
+    plus-que-perfècte:
+    - auia enlardat
+    - auies enlardat
+    - auie enlardat
+    - auíem enlardat
+    - auíetz enlardat
+    - auien enlardat
+    preterit:
+    - enlardè
+    - enlardès o enlardères
+    - enlardèc
+    - enlardèrem
+    - enlardèretz
+    - enlardèren
+    preterit anterior:
+    - auí enlardat
+    - auís enlardat
+    - auec enlardat
+    - auérem enlardat
+    - auéretz enlardat
+    - auren enlardat
+    futur:
+    - enlardarè
+    - enlardaràs
+    - enlardarà
+    - enlardaram
+    - enlardaratz
+    - enlardaràn
+    futur anterior:
+    - aurè enlardat
+    - auràs enlardat
+    - aurà enlardat
+    - aurem enlardat
+    - auretz enlardat
+    - auràn enlardat
+  subjunctiu:
+    present:
+    - enlardaria
+    - enlardaries
+    - enlardarie
+    - enlardaríem
+    - enlardaríetz
+    - enlardarien
+    passat compausat:
+    - auria enlardat
+    - auries enlardat
+    - aurie enlardat
+    - auríem enlardat
+    - auríetz enlardat
+    - aurien enlardat
+  imperatiu:
+    present:
+    - enlarda
+    - enlardes
+    - enlarde
+    - enlardem
+    - enlardetz
+    - enlarden
+    passat compausat:
+    - aja enlardat
+    - ages enlardat
+    - age enlardat
+    - ajam enlardat
+    - ajatz enlardat
+    - agen enlardat
+    imperfècte:
+    - enlardèssa
+    - enlardèsses
+    - enlardèsse
+    - enlardèssem
+    - enlardèssetz
+    - enlardèssen
+    plus-que-perfècte:
+    - auessa enlardat
+    - auesses enlardat
+    - auesse enlardat
+    - auéssem enlardat
+    - auéssetz enlardat
+    - auessen enlardat
+notes: ''

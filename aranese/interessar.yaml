@@ -1,0 +1,105 @@
+verb: interessar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - interèssi
+    - interèsses
+    - interèsse
+    - interessam
+    - interessatz
+    - interèssen
+    passat compausat:
+    - è interessat
+    - as interessat
+    - a interessat
+    - auem interessat
+    - auetz interessat
+    - an interessat
+    imperfècte:
+    - interessaua o interessava
+    - interessaues o interessaves
+    - interessaue o interessave
+    - interessàuem o interessàvem
+    - interessàuetz o interessàvetz
+    - interessauen o interessaven
+    plus-que-perfècte:
+    - auia interessat
+    - auies interessat
+    - auie interessat
+    - auíem interessat
+    - auíetz interessat
+    - auien interessat
+    preterit:
+    - interessè
+    - interessès o interessères
+    - interessèc
+    - interessèrem
+    - interessèretz
+    - interessèren
+    preterit anterior:
+    - auí interessat
+    - auís interessat
+    - auec interessat
+    - auérem interessat
+    - auéretz interessat
+    - auren interessat
+    futur:
+    - interessarè
+    - interessaràs
+    - interessarà
+    - interessaram
+    - interessaratz
+    - interessaràn
+    futur anterior:
+    - aurè interessat
+    - auràs interessat
+    - aurà interessat
+    - aurem interessat
+    - auretz interessat
+    - auràn interessat
+  subjunctiu:
+    present:
+    - interessaria
+    - interessaries
+    - interessarie
+    - interessaríem
+    - interessaríetz
+    - interessarien
+    passat compausat:
+    - auria interessat
+    - auries interessat
+    - aurie interessat
+    - auríem interessat
+    - auríetz interessat
+    - aurien interessat
+  imperatiu:
+    present:
+    - interèssa
+    - interèsses
+    - interèsse
+    - interessem
+    - interessetz
+    - interèssen
+    passat compausat:
+    - aja interessat
+    - ages interessat
+    - age interessat
+    - ajam interessat
+    - ajatz interessat
+    - agen interessat
+    imperfècte:
+    - interessèssa
+    - interessèsses
+    - interessèsse
+    - interessèssem
+    - interessèssetz
+    - interessèssen
+    plus-que-perfècte:
+    - auessa interessat
+    - auesses interessat
+    - auesse interessat
+    - auéssem interessat
+    - auéssetz interessat
+    - auessen interessat
+notes: ''

@@ -1,0 +1,105 @@
+verb: brandar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - brandi
+    - brandes
+    - brande
+    - brandam
+    - brandatz
+    - branden
+    passat compausat:
+    - è brandat
+    - as brandat
+    - a brandat
+    - auem brandat
+    - auetz brandat
+    - an brandat
+    imperfècte:
+    - brandaua o brandava
+    - brandaues o brandaves
+    - brandaue o brandave
+    - brandàuem o brandàvem
+    - brandàuetz o brandàvetz
+    - brandauen o brandaven
+    plus-que-perfècte:
+    - auia brandat
+    - auies brandat
+    - auie brandat
+    - auíem brandat
+    - auíetz brandat
+    - auien brandat
+    preterit:
+    - brandè
+    - brandès o brandères
+    - brandèc
+    - brandèrem
+    - brandèretz
+    - brandèren
+    preterit anterior:
+    - auí brandat
+    - auís brandat
+    - auec brandat
+    - auérem brandat
+    - auéretz brandat
+    - auren brandat
+    futur:
+    - brandarè
+    - brandaràs
+    - brandarà
+    - brandaram
+    - brandaratz
+    - brandaràn
+    futur anterior:
+    - aurè brandat
+    - auràs brandat
+    - aurà brandat
+    - aurem brandat
+    - auretz brandat
+    - auràn brandat
+  subjunctiu:
+    present:
+    - brandaria
+    - brandaries
+    - brandarie
+    - brandaríem
+    - brandaríetz
+    - brandarien
+    passat compausat:
+    - auria brandat
+    - auries brandat
+    - aurie brandat
+    - auríem brandat
+    - auríetz brandat
+    - aurien brandat
+  imperatiu:
+    present:
+    - branda
+    - brandes
+    - brande
+    - brandem
+    - brandetz
+    - branden
+    passat compausat:
+    - aja brandat
+    - ages brandat
+    - age brandat
+    - ajam brandat
+    - ajatz brandat
+    - agen brandat
+    imperfècte:
+    - brandèssa
+    - brandèsses
+    - brandèsse
+    - brandèssem
+    - brandèssetz
+    - brandèssen
+    plus-que-perfècte:
+    - auessa brandat
+    - auesses brandat
+    - auesse brandat
+    - auéssem brandat
+    - auéssetz brandat
+    - auessen brandat
+notes: ''

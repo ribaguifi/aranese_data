@@ -1,0 +1,105 @@
+verb: accentuar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - accentui
+    - accentues
+    - accentue
+    - accentuam
+    - accentuatz
+    - accentuen
+    passat compausat:
+    - è accentuat
+    - as accentuat
+    - a accentuat
+    - auem accentuat
+    - auetz accentuat
+    - an accentuat
+    imperfècte:
+    - accentuaua o accentuava
+    - accentuaues o accentuaves
+    - accentuaue o accentuave
+    - accentuàuem o accentuàvem
+    - accentuàuetz o accentuàvetz
+    - accentuauen o accentuaven
+    plus-que-perfècte:
+    - auia accentuat
+    - auies accentuat
+    - auie accentuat
+    - auíem accentuat
+    - auíetz accentuat
+    - auien accentuat
+    preterit:
+    - accentuè
+    - accentuès o accentuères
+    - accentuèc
+    - accentuèrem
+    - accentuèretz
+    - accentuèren
+    preterit anterior:
+    - auí accentuat
+    - auís accentuat
+    - auec accentuat
+    - auérem accentuat
+    - auéretz accentuat
+    - auren accentuat
+    futur:
+    - accentuarè
+    - accentuaràs
+    - accentuarà
+    - accentuaram
+    - accentuaratz
+    - accentuaràn
+    futur anterior:
+    - aurè accentuat
+    - auràs accentuat
+    - aurà accentuat
+    - aurem accentuat
+    - auretz accentuat
+    - auràn accentuat
+  subjunctiu:
+    present:
+    - accentuaria
+    - accentuaries
+    - accentuarie
+    - accentuaríem
+    - accentuaríetz
+    - accentuarien
+    passat compausat:
+    - auria accentuat
+    - auries accentuat
+    - aurie accentuat
+    - auríem accentuat
+    - auríetz accentuat
+    - aurien accentuat
+  imperatiu:
+    present:
+    - accentua
+    - accentues
+    - accentue
+    - accentuem
+    - accentuetz
+    - accentuen
+    passat compausat:
+    - aja accentuat
+    - ages accentuat
+    - age accentuat
+    - ajam accentuat
+    - ajatz accentuat
+    - agen accentuat
+    imperfècte:
+    - accentuèssa
+    - accentuèsses
+    - accentuèsse
+    - accentuèssem
+    - accentuèssetz
+    - accentuèssen
+    plus-que-perfècte:
+    - auessa accentuat
+    - auesses accentuat
+    - auesse accentuat
+    - auéssem accentuat
+    - auéssetz accentuat
+    - auessen accentuat
+notes: ''

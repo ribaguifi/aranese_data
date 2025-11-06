@@ -1,0 +1,105 @@
+verb: provedir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - provedisqui
+    - provedisses
+    - provedís
+    - provedim
+    - proveditz
+    - provedissen
+    passat compausat:
+    - è provedit
+    - as provedit
+    - a provedit
+    - auem provedit
+    - auetz provedit
+    - an provedit
+    imperfècte:
+    - provedia o provediva
+    - provedies o provedives
+    - provedie o provedive
+    - provedíem o provedívem
+    - provedíetz o provedívetz
+    - provedien o provediven
+    plus-que-perfècte:
+    - auia provedit
+    - auies provedit
+    - auie provedit
+    - auíem provedit
+    - auíetz provedit
+    - auien provedit
+    preterit:
+    - provedí
+    - provedís o provedires
+    - provedic
+    - provedírem
+    - provedíretz
+    - provediren
+    preterit anterior:
+    - auí provedit
+    - auís provedit
+    - auec provedit
+    - auérem provedit
+    - auéretz provedit
+    - auren provedit
+    futur:
+    - provedirè
+    - provediràs
+    - provedirà
+    - provediram
+    - provediratz
+    - provediràn
+    futur anterior:
+    - aurè provedit
+    - auràs provedit
+    - aurà provedit
+    - aurem provedit
+    - auretz provedit
+    - auràn provedit
+  subjunctiu:
+    present:
+    - provediria
+    - provediries
+    - provedirie
+    - provediríem
+    - provediríetz
+    - provedirien
+    passat compausat:
+    - auria provedit
+    - auries provedit
+    - aurie provedit
+    - auríem provedit
+    - auríetz provedit
+    - aurien provedit
+  imperatiu:
+    present:
+    - provedisca
+    - provedisques
+    - provedisque
+    - provedigam
+    - provedigatz
+    - provedisquen
+    passat compausat:
+    - aja provedit
+    - ages provedit
+    - age provedit
+    - ajam provedit
+    - ajatz provedit
+    - agen provedit
+    imperfècte:
+    - provedissa
+    - provedisses
+    - provedisse
+    - provedíssem
+    - provedíssetz
+    - provedissen
+    plus-que-perfècte:
+    - auessa provedit
+    - auesses provedit
+    - auesse provedit
+    - auéssem provedit
+    - auéssetz provedit
+    - auessen provedit
+notes: ''

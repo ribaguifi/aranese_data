@@ -1,0 +1,105 @@
+verb: subornar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - suborni
+    - subornes
+    - suborne
+    - subornam
+    - subornatz
+    - subornen
+    passat compausat:
+    - è subornat
+    - as subornat
+    - a subornat
+    - auem subornat
+    - auetz subornat
+    - an subornat
+    imperfècte:
+    - subornaua o subornava
+    - subornaues o subornaves
+    - subornaue o subornave
+    - subornàuem o subornàvem
+    - subornàuetz o subornàvetz
+    - subornauen o subornaven
+    plus-que-perfècte:
+    - auia subornat
+    - auies subornat
+    - auie subornat
+    - auíem subornat
+    - auíetz subornat
+    - auien subornat
+    preterit:
+    - subornè
+    - subornès o subornères
+    - subornèc
+    - subornèrem
+    - subornèretz
+    - subornèren
+    preterit anterior:
+    - auí subornat
+    - auís subornat
+    - auec subornat
+    - auérem subornat
+    - auéretz subornat
+    - auren subornat
+    futur:
+    - subornarè
+    - subornaràs
+    - subornarà
+    - subornaram
+    - subornaratz
+    - subornaràn
+    futur anterior:
+    - aurè subornat
+    - auràs subornat
+    - aurà subornat
+    - aurem subornat
+    - auretz subornat
+    - auràn subornat
+  subjunctiu:
+    present:
+    - subornaria
+    - subornaries
+    - subornarie
+    - subornaríem
+    - subornaríetz
+    - subornarien
+    passat compausat:
+    - auria subornat
+    - auries subornat
+    - aurie subornat
+    - auríem subornat
+    - auríetz subornat
+    - aurien subornat
+  imperatiu:
+    present:
+    - suborna
+    - subornes
+    - suborne
+    - subornem
+    - subornetz
+    - subornen
+    passat compausat:
+    - aja subornat
+    - ages subornat
+    - age subornat
+    - ajam subornat
+    - ajatz subornat
+    - agen subornat
+    imperfècte:
+    - subornèssa
+    - subornèsses
+    - subornèsse
+    - subornèssem
+    - subornèssetz
+    - subornèssen
+    plus-que-perfècte:
+    - auessa subornat
+    - auesses subornat
+    - auesse subornat
+    - auéssem subornat
+    - auéssetz subornat
+    - auessen subornat
+notes: ''

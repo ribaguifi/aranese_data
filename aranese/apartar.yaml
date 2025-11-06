@@ -1,0 +1,105 @@
+verb: apartar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aparti
+    - apartes
+    - aparte
+    - apartam
+    - apartatz
+    - aparten
+    passat compausat:
+    - è apartat
+    - as apartat
+    - a apartat
+    - auem apartat
+    - auetz apartat
+    - an apartat
+    imperfècte:
+    - apartaua o apartava
+    - apartaues o apartaves
+    - apartaue o apartave
+    - apartàuem o apartàvem
+    - apartàuetz o apartàvetz
+    - apartauen o apartaven
+    plus-que-perfècte:
+    - auia apartat
+    - auies apartat
+    - auie apartat
+    - auíem apartat
+    - auíetz apartat
+    - auien apartat
+    preterit:
+    - apartè
+    - apartès o apartères
+    - apartèc
+    - apartèrem
+    - apartèretz
+    - apartèren
+    preterit anterior:
+    - auí apartat
+    - auís apartat
+    - auec apartat
+    - auérem apartat
+    - auéretz apartat
+    - auren apartat
+    futur:
+    - apartarè
+    - apartaràs
+    - apartarà
+    - apartaram
+    - apartaratz
+    - apartaràn
+    futur anterior:
+    - aurè apartat
+    - auràs apartat
+    - aurà apartat
+    - aurem apartat
+    - auretz apartat
+    - auràn apartat
+  subjunctiu:
+    present:
+    - apartaria
+    - apartaries
+    - apartarie
+    - apartaríem
+    - apartaríetz
+    - apartarien
+    passat compausat:
+    - auria apartat
+    - auries apartat
+    - aurie apartat
+    - auríem apartat
+    - auríetz apartat
+    - aurien apartat
+  imperatiu:
+    present:
+    - aparta
+    - apartes
+    - aparte
+    - apartem
+    - apartetz
+    - aparten
+    passat compausat:
+    - aja apartat
+    - ages apartat
+    - age apartat
+    - ajam apartat
+    - ajatz apartat
+    - agen apartat
+    imperfècte:
+    - apartèssa
+    - apartèsses
+    - apartèsse
+    - apartèssem
+    - apartèssetz
+    - apartèssen
+    plus-que-perfècte:
+    - auessa apartat
+    - auesses apartat
+    - auesse apartat
+    - auéssem apartat
+    - auéssetz apartat
+    - auessen apartat
+notes: ''

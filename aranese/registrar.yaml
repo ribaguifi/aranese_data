@@ -1,0 +1,105 @@
+verb: registrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - registri
+    - registres
+    - registre
+    - registram
+    - registratz
+    - registren
+    passat compausat:
+    - è registrat
+    - as registrat
+    - a registrat
+    - auem registrat
+    - auetz registrat
+    - an registrat
+    imperfècte:
+    - registraua o registrava
+    - registraues o registraves
+    - registraue o registrave
+    - registràuem o registràvem
+    - registràuetz o registràvetz
+    - registrauen o registraven
+    plus-que-perfècte:
+    - auia registrat
+    - auies registrat
+    - auie registrat
+    - auíem registrat
+    - auíetz registrat
+    - auien registrat
+    preterit:
+    - registrè
+    - registrès o registrères
+    - registrèc
+    - registrèrem
+    - registrèretz
+    - registrèren
+    preterit anterior:
+    - auí registrat
+    - auís registrat
+    - auec registrat
+    - auérem registrat
+    - auéretz registrat
+    - auren registrat
+    futur:
+    - registrarè
+    - registraràs
+    - registrarà
+    - registraram
+    - registraratz
+    - registraràn
+    futur anterior:
+    - aurè registrat
+    - auràs registrat
+    - aurà registrat
+    - aurem registrat
+    - auretz registrat
+    - auràn registrat
+  subjunctiu:
+    present:
+    - registraria
+    - registraries
+    - registrarie
+    - registraríem
+    - registraríetz
+    - registrarien
+    passat compausat:
+    - auria registrat
+    - auries registrat
+    - aurie registrat
+    - auríem registrat
+    - auríetz registrat
+    - aurien registrat
+  imperatiu:
+    present:
+    - registra
+    - registres
+    - registre
+    - registrem
+    - registretz
+    - registren
+    passat compausat:
+    - aja registrat
+    - ages registrat
+    - age registrat
+    - ajam registrat
+    - ajatz registrat
+    - agen registrat
+    imperfècte:
+    - registrèssa
+    - registrèsses
+    - registrèsse
+    - registrèssem
+    - registrèssetz
+    - registrèssen
+    plus-que-perfècte:
+    - auessa registrat
+    - auesses registrat
+    - auesse registrat
+    - auéssem registrat
+    - auéssetz registrat
+    - auessen registrat
+notes: ''

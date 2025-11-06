@@ -1,0 +1,105 @@
+verb: idolar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - idòli
+    - idòles
+    - idòle
+    - idolam
+    - idolatz
+    - idòlen
+    passat compausat:
+    - è idolat
+    - as idolat
+    - a idolat
+    - auem idolat
+    - auetz idolat
+    - an idolat
+    imperfècte:
+    - idolaua o idolava
+    - idolaues o idolaves
+    - idolaue o idolave
+    - idolàuem o idolàvem
+    - idolàuetz o idolàvetz
+    - idolauen o idolaven
+    plus-que-perfècte:
+    - auia idolat
+    - auies idolat
+    - auie idolat
+    - auíem idolat
+    - auíetz idolat
+    - auien idolat
+    preterit:
+    - idolè
+    - idolès o idolères
+    - idolèc
+    - idolèrem
+    - idolèretz
+    - idolèren
+    preterit anterior:
+    - auí idolat
+    - auís idolat
+    - auec idolat
+    - auérem idolat
+    - auéretz idolat
+    - auren idolat
+    futur:
+    - idolarè
+    - idolaràs
+    - idolarà
+    - idolaram
+    - idolaratz
+    - idolaràn
+    futur anterior:
+    - aurè idolat
+    - auràs idolat
+    - aurà idolat
+    - aurem idolat
+    - auretz idolat
+    - auràn idolat
+  subjunctiu:
+    present:
+    - idolaria
+    - idolaries
+    - idolarie
+    - idolaríem
+    - idolaríetz
+    - idolarien
+    passat compausat:
+    - auria idolat
+    - auries idolat
+    - aurie idolat
+    - auríem idolat
+    - auríetz idolat
+    - aurien idolat
+  imperatiu:
+    present:
+    - idòla
+    - idòles
+    - idòle
+    - idolem
+    - idoletz
+    - idòlen
+    passat compausat:
+    - aja idolat
+    - ages idolat
+    - age idolat
+    - ajam idolat
+    - ajatz idolat
+    - agen idolat
+    imperfècte:
+    - idolèssa
+    - idolèsses
+    - idolèsse
+    - idolèssem
+    - idolèssetz
+    - idolèssen
+    plus-que-perfècte:
+    - auessa idolat
+    - auesses idolat
+    - auesse idolat
+    - auéssem idolat
+    - auéssetz idolat
+    - auessen idolat
+notes: ''

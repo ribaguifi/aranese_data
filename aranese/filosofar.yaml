@@ -1,0 +1,105 @@
+verb: filosofar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - filosòfi
+    - filosòfes
+    - filosòfe
+    - filosofam
+    - filosofatz
+    - filosòfen
+    passat compausat:
+    - è filosofat
+    - as filosofat
+    - a filosofat
+    - auem filosofat
+    - auetz filosofat
+    - an filosofat
+    imperfècte:
+    - filosofaua o filosofava
+    - filosofaues o filosofaves
+    - filosofaue o filosofave
+    - filosofàuem o filosofàvem
+    - filosofàuetz o filosofàvetz
+    - filosofauen o filosofaven
+    plus-que-perfècte:
+    - auia filosofat
+    - auies filosofat
+    - auie filosofat
+    - auíem filosofat
+    - auíetz filosofat
+    - auien filosofat
+    preterit:
+    - filosofè
+    - filosofès o filosofères
+    - filosofèc
+    - filosofèrem
+    - filosofèretz
+    - filosofèren
+    preterit anterior:
+    - auí filosofat
+    - auís filosofat
+    - auec filosofat
+    - auérem filosofat
+    - auéretz filosofat
+    - auren filosofat
+    futur:
+    - filosofarè
+    - filosofaràs
+    - filosofarà
+    - filosofaram
+    - filosofaratz
+    - filosofaràn
+    futur anterior:
+    - aurè filosofat
+    - auràs filosofat
+    - aurà filosofat
+    - aurem filosofat
+    - auretz filosofat
+    - auràn filosofat
+  subjunctiu:
+    present:
+    - filosofaria
+    - filosofaries
+    - filosofarie
+    - filosofaríem
+    - filosofaríetz
+    - filosofarien
+    passat compausat:
+    - auria filosofat
+    - auries filosofat
+    - aurie filosofat
+    - auríem filosofat
+    - auríetz filosofat
+    - aurien filosofat
+  imperatiu:
+    present:
+    - filosòfa
+    - filosòfes
+    - filosòfe
+    - filosofem
+    - filosofetz
+    - filosòfen
+    passat compausat:
+    - aja filosofat
+    - ages filosofat
+    - age filosofat
+    - ajam filosofat
+    - ajatz filosofat
+    - agen filosofat
+    imperfècte:
+    - filosofèssa
+    - filosofèsses
+    - filosofèsse
+    - filosofèssem
+    - filosofèssetz
+    - filosofèssen
+    plus-que-perfècte:
+    - auessa filosofat
+    - auesses filosofat
+    - auesse filosofat
+    - auéssem filosofat
+    - auéssetz filosofat
+    - auessen filosofat
+notes: ''

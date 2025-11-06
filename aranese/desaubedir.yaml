@@ -1,0 +1,105 @@
+verb: desaubedir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desaubedisqui
+    - desaubedisses
+    - desaubedís
+    - desaubedim
+    - desaubeditz
+    - desaubedissen
+    passat compausat:
+    - è desaubedit
+    - as desaubedit
+    - a desaubedit
+    - auem desaubedit
+    - auetz desaubedit
+    - an desaubedit
+    imperfècte:
+    - desaubedia o desaubediva
+    - desaubedies o desaubedives
+    - desaubedie o desaubedive
+    - desaubedíem o desaubedívem
+    - desaubedíetz o desaubedívetz
+    - desaubedien o desaubediven
+    plus-que-perfècte:
+    - auia desaubedit
+    - auies desaubedit
+    - auie desaubedit
+    - auíem desaubedit
+    - auíetz desaubedit
+    - auien desaubedit
+    preterit:
+    - desaubedí
+    - desaubedís o desaubedires
+    - desaubedic
+    - desaubedírem
+    - desaubedíretz
+    - desaubediren
+    preterit anterior:
+    - auí desaubedit
+    - auís desaubedit
+    - auec desaubedit
+    - auérem desaubedit
+    - auéretz desaubedit
+    - auren desaubedit
+    futur:
+    - desaubedirè
+    - desaubediràs
+    - desaubedirà
+    - desaubediram
+    - desaubediratz
+    - desaubediràn
+    futur anterior:
+    - aurè desaubedit
+    - auràs desaubedit
+    - aurà desaubedit
+    - aurem desaubedit
+    - auretz desaubedit
+    - auràn desaubedit
+  subjunctiu:
+    present:
+    - desaubediria
+    - desaubediries
+    - desaubedirie
+    - desaubediríem
+    - desaubediríetz
+    - desaubedirien
+    passat compausat:
+    - auria desaubedit
+    - auries desaubedit
+    - aurie desaubedit
+    - auríem desaubedit
+    - auríetz desaubedit
+    - aurien desaubedit
+  imperatiu:
+    present:
+    - desaubedisca
+    - desaubedisques
+    - desaubedisque
+    - desaubedigam
+    - desaubedigatz
+    - desaubedisquen
+    passat compausat:
+    - aja desaubedit
+    - ages desaubedit
+    - age desaubedit
+    - ajam desaubedit
+    - ajatz desaubedit
+    - agen desaubedit
+    imperfècte:
+    - desaubedissa
+    - desaubedisses
+    - desaubedisse
+    - desaubedíssem
+    - desaubedíssetz
+    - desaubedissen
+    plus-que-perfècte:
+    - auessa desaubedit
+    - auesses desaubedit
+    - auesse desaubedit
+    - auéssem desaubedit
+    - auéssetz desaubedit
+    - auessen desaubedit
+notes: ''

@@ -1,0 +1,105 @@
+verb: perlejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - perlegi
+    - perleges
+    - perlege
+    - perlejam
+    - perlejatz
+    - perlegen
+    passat compausat:
+    - è perlejat
+    - as perlejat
+    - a perlejat
+    - auem perlejat
+    - auetz perlejat
+    - an perlejat
+    imperfècte:
+    - perlejaua o perlejava
+    - perlejaues o perlejaves
+    - perlejaue o perlejave
+    - perlejàuem o perlejàvem
+    - perlejàuetz o perlejàvetz
+    - perlejauen o perlejaven
+    plus-que-perfècte:
+    - auia perlejat
+    - auies perlejat
+    - auie perlejat
+    - auíem perlejat
+    - auíetz perlejat
+    - auien perlejat
+    preterit:
+    - perlegè
+    - perlegès o perlegères
+    - perlegèc
+    - perlegèrem
+    - perlegèretz
+    - perlegèren
+    preterit anterior:
+    - auí perlejat
+    - auís perlejat
+    - auec perlejat
+    - auérem perlejat
+    - auéretz perlejat
+    - auren perlejat
+    futur:
+    - perlejarè
+    - perlejaràs
+    - perlejarà
+    - perlejaram
+    - perlejaratz
+    - perlejaràn
+    futur anterior:
+    - aurè perlejat
+    - auràs perlejat
+    - aurà perlejat
+    - aurem perlejat
+    - auretz perlejat
+    - auràn perlejat
+  subjunctiu:
+    present:
+    - perlejaria
+    - perlejaries
+    - perlejarie
+    - perlejaríem
+    - perlejaríetz
+    - perlejarien
+    passat compausat:
+    - auria perlejat
+    - auries perlejat
+    - aurie perlejat
+    - auríem perlejat
+    - auríetz perlejat
+    - aurien perlejat
+  imperatiu:
+    present:
+    - perleja
+    - perleges
+    - perlege
+    - perlegem
+    - perlegetz
+    - perlegen
+    passat compausat:
+    - aja perlejat
+    - ages perlejat
+    - age perlejat
+    - ajam perlejat
+    - ajatz perlejat
+    - agen perlejat
+    imperfècte:
+    - perlegèssa
+    - perlegèsses
+    - perlegèsse
+    - perlegèssem
+    - perlegèssetz
+    - perlegèssen
+    plus-que-perfècte:
+    - auessa perlejat
+    - auesses perlejat
+    - auesse perlejat
+    - auéssem perlejat
+    - auéssetz perlejat
+    - auessen perlejat
+notes: ''

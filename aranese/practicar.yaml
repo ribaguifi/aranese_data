@@ -1,0 +1,105 @@
+verb: practicar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - practiqui
+    - practiques
+    - practique
+    - practicam
+    - practicatz
+    - practiquen
+    passat compausat:
+    - è practicat
+    - as practicat
+    - a practicat
+    - auem practicat
+    - auetz practicat
+    - an practicat
+    imperfècte:
+    - practicaua o practicava
+    - practicaues o practicaves
+    - practicaue o practicave
+    - practicàuem o practicàvem
+    - practicàuetz o practicàvetz
+    - practicauen o practicaven
+    plus-que-perfècte:
+    - auia practicat
+    - auies practicat
+    - auie practicat
+    - auíem practicat
+    - auíetz practicat
+    - auien practicat
+    preterit:
+    - practiquè
+    - practiquès o practiquères
+    - practiquèc
+    - practiquèrem
+    - practiquèretz
+    - practiquèren
+    preterit anterior:
+    - auí practicat
+    - auís practicat
+    - auec practicat
+    - auérem practicat
+    - auéretz practicat
+    - auren practicat
+    futur:
+    - practicarè
+    - practicaràs
+    - practicarà
+    - practicaram
+    - practicaratz
+    - practicaràn
+    futur anterior:
+    - aurè practicat
+    - auràs practicat
+    - aurà practicat
+    - aurem practicat
+    - auretz practicat
+    - auràn practicat
+  subjunctiu:
+    present:
+    - practicaria
+    - practicaries
+    - practicarie
+    - practicaríem
+    - practicaríetz
+    - practicarien
+    passat compausat:
+    - auria practicat
+    - auries practicat
+    - aurie practicat
+    - auríem practicat
+    - auríetz practicat
+    - aurien practicat
+  imperatiu:
+    present:
+    - practica
+    - practiques
+    - practique
+    - practiquem
+    - practiquetz
+    - practiquen
+    passat compausat:
+    - aja practicat
+    - ages practicat
+    - age practicat
+    - ajam practicat
+    - ajatz practicat
+    - agen practicat
+    imperfècte:
+    - practiquèssa
+    - practiquèsses
+    - practiquèsse
+    - practiquèssem
+    - practiquèssetz
+    - practiquèssen
+    plus-que-perfècte:
+    - auessa practicat
+    - auesses practicat
+    - auesse practicat
+    - auéssem practicat
+    - auéssetz practicat
+    - auessen practicat
+notes: ''

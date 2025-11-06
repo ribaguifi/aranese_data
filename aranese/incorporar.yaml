@@ -1,0 +1,105 @@
+verb: incorporar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - incorpòri
+    - incorpòres
+    - incorpòre
+    - incorporam
+    - incorporatz
+    - incorpòren
+    passat compausat:
+    - è incorporat
+    - as incorporat
+    - a incorporat
+    - auem incorporat
+    - auetz incorporat
+    - an incorporat
+    imperfècte:
+    - incorporaua o incorporava
+    - incorporaues o incorporaves
+    - incorporaue o incorporave
+    - incorporàuem o incorporàvem
+    - incorporàuetz o incorporàvetz
+    - incorporauen o incorporaven
+    plus-que-perfècte:
+    - auia incorporat
+    - auies incorporat
+    - auie incorporat
+    - auíem incorporat
+    - auíetz incorporat
+    - auien incorporat
+    preterit:
+    - incorporè
+    - incorporès o incorporères
+    - incorporèc
+    - incorporèrem
+    - incorporèretz
+    - incorporèren
+    preterit anterior:
+    - auí incorporat
+    - auís incorporat
+    - auec incorporat
+    - auérem incorporat
+    - auéretz incorporat
+    - auren incorporat
+    futur:
+    - incorporarè
+    - incorporaràs
+    - incorporarà
+    - incorporaram
+    - incorporaratz
+    - incorporaràn
+    futur anterior:
+    - aurè incorporat
+    - auràs incorporat
+    - aurà incorporat
+    - aurem incorporat
+    - auretz incorporat
+    - auràn incorporat
+  subjunctiu:
+    present:
+    - incorporaria
+    - incorporaries
+    - incorporarie
+    - incorporaríem
+    - incorporaríetz
+    - incorporarien
+    passat compausat:
+    - auria incorporat
+    - auries incorporat
+    - aurie incorporat
+    - auríem incorporat
+    - auríetz incorporat
+    - aurien incorporat
+  imperatiu:
+    present:
+    - incorpòra
+    - incorpòres
+    - incorpòre
+    - incorporem
+    - incorporetz
+    - incorpòren
+    passat compausat:
+    - aja incorporat
+    - ages incorporat
+    - age incorporat
+    - ajam incorporat
+    - ajatz incorporat
+    - agen incorporat
+    imperfècte:
+    - incorporèssa
+    - incorporèsses
+    - incorporèsse
+    - incorporèssem
+    - incorporèssetz
+    - incorporèssen
+    plus-que-perfècte:
+    - auessa incorporat
+    - auesses incorporat
+    - auesse incorporat
+    - auéssem incorporat
+    - auéssetz incorporat
+    - auessen incorporat
+notes: ''

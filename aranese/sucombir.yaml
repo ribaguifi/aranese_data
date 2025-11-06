@@ -1,0 +1,105 @@
+verb: sucombir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - sucombisqui
+    - sucombisses
+    - sucombís
+    - sucombim
+    - sucombitz
+    - sucombissen
+    passat compausat:
+    - è sucombit
+    - as sucombit
+    - a sucombit
+    - auem sucombit
+    - auetz sucombit
+    - an sucombit
+    imperfècte:
+    - sucombia o sucombiva
+    - sucombies o sucombives
+    - sucombie o sucombive
+    - sucombíem o sucombívem
+    - sucombíetz o sucombívetz
+    - sucombien o sucombiven
+    plus-que-perfècte:
+    - auia sucombit
+    - auies sucombit
+    - auie sucombit
+    - auíem sucombit
+    - auíetz sucombit
+    - auien sucombit
+    preterit:
+    - sucombí
+    - sucombís o sucombires
+    - sucombic
+    - sucombírem
+    - sucombíretz
+    - sucombiren
+    preterit anterior:
+    - auí sucombit
+    - auís sucombit
+    - auec sucombit
+    - auérem sucombit
+    - auéretz sucombit
+    - auren sucombit
+    futur:
+    - sucombirè
+    - sucombiràs
+    - sucombirà
+    - sucombiram
+    - sucombiratz
+    - sucombiràn
+    futur anterior:
+    - aurè sucombit
+    - auràs sucombit
+    - aurà sucombit
+    - aurem sucombit
+    - auretz sucombit
+    - auràn sucombit
+  subjunctiu:
+    present:
+    - sucombiria
+    - sucombiries
+    - sucombirie
+    - sucombiríem
+    - sucombiríetz
+    - sucombirien
+    passat compausat:
+    - auria sucombit
+    - auries sucombit
+    - aurie sucombit
+    - auríem sucombit
+    - auríetz sucombit
+    - aurien sucombit
+  imperatiu:
+    present:
+    - sucombisca
+    - sucombisques
+    - sucombisque
+    - sucombigam
+    - sucombigatz
+    - sucombisquen
+    passat compausat:
+    - aja sucombit
+    - ages sucombit
+    - age sucombit
+    - ajam sucombit
+    - ajatz sucombit
+    - agen sucombit
+    imperfècte:
+    - sucombissa
+    - sucombisses
+    - sucombisse
+    - sucombíssem
+    - sucombíssetz
+    - sucombissen
+    plus-que-perfècte:
+    - auessa sucombit
+    - auesses sucombit
+    - auesse sucombit
+    - auéssem sucombit
+    - auéssetz sucombit
+    - auessen sucombit
+notes: ''

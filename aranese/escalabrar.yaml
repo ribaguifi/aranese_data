@@ -1,0 +1,105 @@
+verb: escalabrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - escalabri
+    - escalabres
+    - escalabre
+    - escalabram
+    - escalabratz
+    - escalabren
+    passat compausat:
+    - è escalabrat
+    - as escalabrat
+    - a escalabrat
+    - auem escalabrat
+    - auetz escalabrat
+    - an escalabrat
+    imperfècte:
+    - escalabraua o escalabrava
+    - escalabraues o escalabraves
+    - escalabraue o escalabrave
+    - escalabràuem o escalabràvem
+    - escalabràuetz o escalabràvetz
+    - escalabrauen o escalabraven
+    plus-que-perfècte:
+    - auia escalabrat
+    - auies escalabrat
+    - auie escalabrat
+    - auíem escalabrat
+    - auíetz escalabrat
+    - auien escalabrat
+    preterit:
+    - escalabrè
+    - escalabrès o escalabrères
+    - escalabrèc
+    - escalabrèrem
+    - escalabrèretz
+    - escalabrèren
+    preterit anterior:
+    - auí escalabrat
+    - auís escalabrat
+    - auec escalabrat
+    - auérem escalabrat
+    - auéretz escalabrat
+    - auren escalabrat
+    futur:
+    - escalabrarè
+    - escalabraràs
+    - escalabrarà
+    - escalabraram
+    - escalabraratz
+    - escalabraràn
+    futur anterior:
+    - aurè escalabrat
+    - auràs escalabrat
+    - aurà escalabrat
+    - aurem escalabrat
+    - auretz escalabrat
+    - auràn escalabrat
+  subjunctiu:
+    present:
+    - escalabraria
+    - escalabraries
+    - escalabrarie
+    - escalabraríem
+    - escalabraríetz
+    - escalabrarien
+    passat compausat:
+    - auria escalabrat
+    - auries escalabrat
+    - aurie escalabrat
+    - auríem escalabrat
+    - auríetz escalabrat
+    - aurien escalabrat
+  imperatiu:
+    present:
+    - escalabra
+    - escalabres
+    - escalabre
+    - escalabrem
+    - escalabretz
+    - escalabren
+    passat compausat:
+    - aja escalabrat
+    - ages escalabrat
+    - age escalabrat
+    - ajam escalabrat
+    - ajatz escalabrat
+    - agen escalabrat
+    imperfècte:
+    - escalabrèssa
+    - escalabrèsses
+    - escalabrèsse
+    - escalabrèssem
+    - escalabrèssetz
+    - escalabrèssen
+    plus-que-perfècte:
+    - auessa escalabrat
+    - auesses escalabrat
+    - auesse escalabrat
+    - auéssem escalabrat
+    - auéssetz escalabrat
+    - auessen escalabrat
+notes: ''

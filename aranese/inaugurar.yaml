@@ -1,0 +1,105 @@
+verb: inaugurar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - inauguri
+    - inaugures
+    - inaugure
+    - inauguram
+    - inauguratz
+    - inauguren
+    passat compausat:
+    - è inaugurat
+    - as inaugurat
+    - a inaugurat
+    - auem inaugurat
+    - auetz inaugurat
+    - an inaugurat
+    imperfècte:
+    - inauguraua o inaugurava
+    - inauguraues o inauguraves
+    - inauguraue o inaugurave
+    - inauguràuem o inauguràvem
+    - inauguràuetz o inauguràvetz
+    - inaugurauen o inauguraven
+    plus-que-perfècte:
+    - auia inaugurat
+    - auies inaugurat
+    - auie inaugurat
+    - auíem inaugurat
+    - auíetz inaugurat
+    - auien inaugurat
+    preterit:
+    - inaugurè
+    - inaugurès o inaugurères
+    - inaugurèc
+    - inaugurèrem
+    - inaugurèretz
+    - inaugurèren
+    preterit anterior:
+    - auí inaugurat
+    - auís inaugurat
+    - auec inaugurat
+    - auérem inaugurat
+    - auéretz inaugurat
+    - auren inaugurat
+    futur:
+    - inaugurarè
+    - inauguraràs
+    - inaugurarà
+    - inauguraram
+    - inauguraratz
+    - inauguraràn
+    futur anterior:
+    - aurè inaugurat
+    - auràs inaugurat
+    - aurà inaugurat
+    - aurem inaugurat
+    - auretz inaugurat
+    - auràn inaugurat
+  subjunctiu:
+    present:
+    - inauguraria
+    - inauguraries
+    - inaugurarie
+    - inauguraríem
+    - inauguraríetz
+    - inaugurarien
+    passat compausat:
+    - auria inaugurat
+    - auries inaugurat
+    - aurie inaugurat
+    - auríem inaugurat
+    - auríetz inaugurat
+    - aurien inaugurat
+  imperatiu:
+    present:
+    - inaugura
+    - inaugures
+    - inaugure
+    - inaugurem
+    - inauguretz
+    - inauguren
+    passat compausat:
+    - aja inaugurat
+    - ages inaugurat
+    - age inaugurat
+    - ajam inaugurat
+    - ajatz inaugurat
+    - agen inaugurat
+    imperfècte:
+    - inaugurèssa
+    - inaugurèsses
+    - inaugurèsse
+    - inaugurèssem
+    - inaugurèssetz
+    - inaugurèssen
+    plus-que-perfècte:
+    - auessa inaugurat
+    - auesses inaugurat
+    - auesse inaugurat
+    - auéssem inaugurat
+    - auéssetz inaugurat
+    - auessen inaugurat
+notes: ''

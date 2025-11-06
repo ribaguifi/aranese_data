@@ -1,0 +1,105 @@
+verb: vuedar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - vuedi
+    - vuedes
+    - vuede
+    - vuedam
+    - vuedatz
+    - vueden
+    passat compausat:
+    - è vuedat
+    - as vuedat
+    - a vuedat
+    - auem vuedat
+    - auetz vuedat
+    - an vuedat
+    imperfècte:
+    - vuedaua o vuedava
+    - vuedaues o vuedaves
+    - vuedaue o vuedave
+    - vuedàuem o vuedàvem
+    - vuedàuetz o vuedàvetz
+    - vuedauen o vuedaven
+    plus-que-perfècte:
+    - auia vuedat
+    - auies vuedat
+    - auie vuedat
+    - auíem vuedat
+    - auíetz vuedat
+    - auien vuedat
+    preterit:
+    - vuedè
+    - vuedès o vuedères
+    - vuedèc
+    - vuedèrem
+    - vuedèretz
+    - vuedèren
+    preterit anterior:
+    - auí vuedat
+    - auís vuedat
+    - auec vuedat
+    - auérem vuedat
+    - auéretz vuedat
+    - auren vuedat
+    futur:
+    - vuedarè
+    - vuedaràs
+    - vuedarà
+    - vuedaram
+    - vuedaratz
+    - vuedaràn
+    futur anterior:
+    - aurè vuedat
+    - auràs vuedat
+    - aurà vuedat
+    - aurem vuedat
+    - auretz vuedat
+    - auràn vuedat
+  subjunctiu:
+    present:
+    - vuedaria
+    - vuedaries
+    - vuedarie
+    - vuedaríem
+    - vuedaríetz
+    - vuedarien
+    passat compausat:
+    - auria vuedat
+    - auries vuedat
+    - aurie vuedat
+    - auríem vuedat
+    - auríetz vuedat
+    - aurien vuedat
+  imperatiu:
+    present:
+    - vueda
+    - vuedes
+    - vuede
+    - vuedem
+    - vuedetz
+    - vueden
+    passat compausat:
+    - aja vuedat
+    - ages vuedat
+    - age vuedat
+    - ajam vuedat
+    - ajatz vuedat
+    - agen vuedat
+    imperfècte:
+    - vuedèssa
+    - vuedèsses
+    - vuedèsse
+    - vuedèssem
+    - vuedèssetz
+    - vuedèssen
+    plus-que-perfècte:
+    - auessa vuedat
+    - auesses vuedat
+    - auesse vuedat
+    - auéssem vuedat
+    - auéssetz vuedat
+    - auessen vuedat
+notes: ''

@@ -1,0 +1,105 @@
+verb: introdusir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - introdusisqui
+    - introdusisses
+    - introdusís
+    - introdusim
+    - introdusitz
+    - introdusissen
+    passat compausat:
+    - è introdusit
+    - as introdusit
+    - a introdusit
+    - auem introdusit
+    - auetz introdusit
+    - an introdusit
+    imperfècte:
+    - introdusia o introdusiva
+    - introdusies o introdusives
+    - introdusie o introdusive
+    - introdusíem o introdusívem
+    - introdusíetz o introdusívetz
+    - introdusien o introdusiven
+    plus-que-perfècte:
+    - auia introdusit
+    - auies introdusit
+    - auie introdusit
+    - auíem introdusit
+    - auíetz introdusit
+    - auien introdusit
+    preterit:
+    - introdusí
+    - introdusís o introdusires
+    - introdusic
+    - introdusírem
+    - introdusíretz
+    - introdusiren
+    preterit anterior:
+    - auí introdusit
+    - auís introdusit
+    - auec introdusit
+    - auérem introdusit
+    - auéretz introdusit
+    - auren introdusit
+    futur:
+    - introdusirè
+    - introdusiràs
+    - introdusirà
+    - introdusiram
+    - introdusiratz
+    - introdusiràn
+    futur anterior:
+    - aurè introdusit
+    - auràs introdusit
+    - aurà introdusit
+    - aurem introdusit
+    - auretz introdusit
+    - auràn introdusit
+  subjunctiu:
+    present:
+    - introdusiria
+    - introdusiries
+    - introdusirie
+    - introdusiríem
+    - introdusiríetz
+    - introdusirien
+    passat compausat:
+    - auria introdusit
+    - auries introdusit
+    - aurie introdusit
+    - auríem introdusit
+    - auríetz introdusit
+    - aurien introdusit
+  imperatiu:
+    present:
+    - introdusisca
+    - introdusisques
+    - introdusisque
+    - introdusigam
+    - introdusigatz
+    - introdusisquen
+    passat compausat:
+    - aja introdusit
+    - ages introdusit
+    - age introdusit
+    - ajam introdusit
+    - ajatz introdusit
+    - agen introdusit
+    imperfècte:
+    - introdusissa
+    - introdusisses
+    - introdusisse
+    - introdusíssem
+    - introdusíssetz
+    - introdusissen
+    plus-que-perfècte:
+    - auessa introdusit
+    - auesses introdusit
+    - auesse introdusit
+    - auéssem introdusit
+    - auéssetz introdusit
+    - auessen introdusit
+notes: ''

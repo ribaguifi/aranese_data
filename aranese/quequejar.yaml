@@ -1,0 +1,105 @@
+verb: quequejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - quequegi
+    - quequeges
+    - quequege
+    - quequejam
+    - quequejatz
+    - quequegen
+    passat compausat:
+    - è quequejat
+    - as quequejat
+    - a quequejat
+    - auem quequejat
+    - auetz quequejat
+    - an quequejat
+    imperfècte:
+    - quequejaua o quequejava
+    - quequejaues o quequejaves
+    - quequejaue o quequejave
+    - quequejàuem o quequejàvem
+    - quequejàuetz o quequejàvetz
+    - quequejauen o quequejaven
+    plus-que-perfècte:
+    - auia quequejat
+    - auies quequejat
+    - auie quequejat
+    - auíem quequejat
+    - auíetz quequejat
+    - auien quequejat
+    preterit:
+    - quequegè
+    - quequegès o quequegères
+    - quequegèc
+    - quequegèrem
+    - quequegèretz
+    - quequegèren
+    preterit anterior:
+    - auí quequejat
+    - auís quequejat
+    - auec quequejat
+    - auérem quequejat
+    - auéretz quequejat
+    - auren quequejat
+    futur:
+    - quequejarè
+    - quequejaràs
+    - quequejarà
+    - quequejaram
+    - quequejaratz
+    - quequejaràn
+    futur anterior:
+    - aurè quequejat
+    - auràs quequejat
+    - aurà quequejat
+    - aurem quequejat
+    - auretz quequejat
+    - auràn quequejat
+  subjunctiu:
+    present:
+    - quequejaria
+    - quequejaries
+    - quequejarie
+    - quequejaríem
+    - quequejaríetz
+    - quequejarien
+    passat compausat:
+    - auria quequejat
+    - auries quequejat
+    - aurie quequejat
+    - auríem quequejat
+    - auríetz quequejat
+    - aurien quequejat
+  imperatiu:
+    present:
+    - quequeja
+    - quequeges
+    - quequege
+    - quequegem
+    - quequegetz
+    - quequegen
+    passat compausat:
+    - aja quequejat
+    - ages quequejat
+    - age quequejat
+    - ajam quequejat
+    - ajatz quequejat
+    - agen quequejat
+    imperfècte:
+    - quequegèssa
+    - quequegèsses
+    - quequegèsse
+    - quequegèssem
+    - quequegèssetz
+    - quequegèssen
+    plus-que-perfècte:
+    - auessa quequejat
+    - auesses quequejat
+    - auesse quequejat
+    - auéssem quequejat
+    - auéssetz quequejat
+    - auessen quequejat
+notes: ''

@@ -1,0 +1,105 @@
+verb: suicidar-se
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - me suicidi
+    - te suicides
+    - se suicide
+    - mos suicidam
+    - vos suicidatz
+    - se suiciden
+    passat compausat:
+    - m' è suicidat
+    - t' as suicidat
+    - s' a suicidat
+    - mos auem suicidat
+    - vos auetz suicidat
+    - s' an suicidat
+    imperfècte:
+    - me suicidaua o suicidava
+    - te suicidaues o suicidaves
+    - se suicidaue o suicidave
+    - mos suicidàuem o suicidàvem
+    - vos suicidàuetz o suicidàvetz
+    - se suicidauen o suicidaven
+    plus-que-perfècte:
+    - m' auia suicidat
+    - t' auies suicidat
+    - s' auie suicidat
+    - mos auíem suicidat
+    - vos auíetz suicidat
+    - s' auien suicidat
+    preterit:
+    - me suicidè
+    - te suicidès o suicidères
+    - se suicidèc
+    - mos suicidèrem
+    - vos suicidèretz
+    - se suicidèren
+    preterit anterior:
+    - m' auí suicidat
+    - t' auís suicidat
+    - s' auec suicidat
+    - mos auérem suicidat
+    - vos auéretz suicidat
+    - s' auren suicidat
+    futur:
+    - me suicidarè
+    - te suicidaràs
+    - se suicidarà
+    - mos suicidaram
+    - vos suicidaratz
+    - se suicidaràn
+    futur anterior:
+    - m' aurè suicidat
+    - t' auràs suicidat
+    - s' aurà suicidat
+    - mos aurem suicidat
+    - vos auretz suicidat
+    - s' auràn suicidat
+  subjunctiu:
+    present:
+    - me suicidaria
+    - te suicidaries
+    - se suicidarie
+    - mos suicidaríem
+    - vos suicidaríetz
+    - se suicidarien
+    passat compausat:
+    - m' auria suicidat
+    - t' auries suicidat
+    - s' aurie suicidat
+    - mos auríem suicidat
+    - vos auríetz suicidat
+    - s' aurien suicidat
+  imperatiu:
+    present:
+    - me suicida
+    - te suicides
+    - se suicide
+    - mos suicidem
+    - vos suicidetz
+    - se suiciden
+    passat compausat:
+    - m' aja suicidat
+    - t' ages suicidat
+    - s' age suicidat
+    - mos ajam suicidat
+    - vos ajatz suicidat
+    - s' agen suicidat
+    imperfècte:
+    - me suicidèssa
+    - te suicidèsses
+    - se suicidèsse
+    - mos suicidèssem
+    - vos suicidèssetz
+    - se suicidèssen
+    plus-que-perfècte:
+    - m' auessa suicidat
+    - t' auesses suicidat
+    - s' auesse suicidat
+    - mos auéssem suicidat
+    - vos auéssetz suicidat
+    - s' auessen suicidat
+notes: ''

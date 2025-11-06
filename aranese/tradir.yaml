@@ -1,0 +1,105 @@
+verb: tradir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - tradisqui
+    - tradisses
+    - tradís
+    - tradim
+    - traditz
+    - tradissen
+    passat compausat:
+    - è tradit
+    - as tradit
+    - a tradit
+    - auem tradit
+    - auetz tradit
+    - an tradit
+    imperfècte:
+    - tradia o tradiva
+    - tradies o tradives
+    - tradie o tradive
+    - tradíem o tradívem
+    - tradíetz o tradívetz
+    - tradien o tradiven
+    plus-que-perfècte:
+    - auia tradit
+    - auies tradit
+    - auie tradit
+    - auíem tradit
+    - auíetz tradit
+    - auien tradit
+    preterit:
+    - tradí
+    - tradís o tradires
+    - tradic
+    - tradírem
+    - tradíretz
+    - tradiren
+    preterit anterior:
+    - auí tradit
+    - auís tradit
+    - auec tradit
+    - auérem tradit
+    - auéretz tradit
+    - auren tradit
+    futur:
+    - tradirè
+    - tradiràs
+    - tradirà
+    - tradiram
+    - tradiratz
+    - tradiràn
+    futur anterior:
+    - aurè tradit
+    - auràs tradit
+    - aurà tradit
+    - aurem tradit
+    - auretz tradit
+    - auràn tradit
+  subjunctiu:
+    present:
+    - tradiria
+    - tradiries
+    - tradirie
+    - tradiríem
+    - tradiríetz
+    - tradirien
+    passat compausat:
+    - auria tradit
+    - auries tradit
+    - aurie tradit
+    - auríem tradit
+    - auríetz tradit
+    - aurien tradit
+  imperatiu:
+    present:
+    - tradisca
+    - tradisques
+    - tradisque
+    - tradigam
+    - tradigatz
+    - tradisquen
+    passat compausat:
+    - aja tradit
+    - ages tradit
+    - age tradit
+    - ajam tradit
+    - ajatz tradit
+    - agen tradit
+    imperfècte:
+    - tradissa
+    - tradisses
+    - tradisse
+    - tradíssem
+    - tradíssetz
+    - tradissen
+    plus-que-perfècte:
+    - auessa tradit
+    - auesses tradit
+    - auesse tradit
+    - auéssem tradit
+    - auéssetz tradit
+    - auessen tradit
+notes: ''

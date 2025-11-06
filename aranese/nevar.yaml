@@ -1,0 +1,105 @@
+verb: nevar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - nèvi
+    - nèves
+    - nève
+    - nevam
+    - nevatz
+    - nèven
+    passat compausat:
+    - è nevat
+    - as nevat
+    - a nevat
+    - auem nevat
+    - auetz nevat
+    - an nevat
+    imperfècte:
+    - nevaua o nevava
+    - nevaues o nevaves
+    - nevaue o nevave
+    - nevàuem o nevàvem
+    - nevàuetz o nevàvetz
+    - nevauen o nevaven
+    plus-que-perfècte:
+    - auia nevat
+    - auies nevat
+    - auie nevat
+    - auíem nevat
+    - auíetz nevat
+    - auien nevat
+    preterit:
+    - nevè
+    - nevès o nevères
+    - nevèc
+    - nevèrem
+    - nevèretz
+    - nevèren
+    preterit anterior:
+    - auí nevat
+    - auís nevat
+    - auec nevat
+    - auérem nevat
+    - auéretz nevat
+    - auren nevat
+    futur:
+    - nevarè
+    - nevaràs
+    - nevarà
+    - nevaram
+    - nevaratz
+    - nevaràn
+    futur anterior:
+    - aurè nevat
+    - auràs nevat
+    - aurà nevat
+    - aurem nevat
+    - auretz nevat
+    - auràn nevat
+  subjunctiu:
+    present:
+    - nevaria
+    - nevaries
+    - nevarie
+    - nevaríem
+    - nevaríetz
+    - nevarien
+    passat compausat:
+    - auria nevat
+    - auries nevat
+    - aurie nevat
+    - auríem nevat
+    - auríetz nevat
+    - aurien nevat
+  imperatiu:
+    present:
+    - nèva
+    - nèves
+    - nève
+    - nevem
+    - nevetz
+    - nèven
+    passat compausat:
+    - aja nevat
+    - ages nevat
+    - age nevat
+    - ajam nevat
+    - ajatz nevat
+    - agen nevat
+    imperfècte:
+    - nevèssa
+    - nevèsses
+    - nevèsse
+    - nevèssem
+    - nevèssetz
+    - nevèssen
+    plus-que-perfècte:
+    - auessa nevat
+    - auesses nevat
+    - auesse nevat
+    - auéssem nevat
+    - auéssetz nevat
+    - auessen nevat
+notes: ''

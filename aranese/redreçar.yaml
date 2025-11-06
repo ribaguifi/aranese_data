@@ -1,0 +1,105 @@
+verb: redreçar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - redreci
+    - redreces
+    - redrece
+    - redreçam
+    - redreçatz
+    - redrecen
+    passat compausat:
+    - è redreçat
+    - as redreçat
+    - a redreçat
+    - auem redreçat
+    - auetz redreçat
+    - an redreçat
+    imperfècte:
+    - redreçaua o redreçava
+    - redreçaues o redreçaves
+    - redreçaue o redreçave
+    - redreçàuem o redreçàvem
+    - redreçàuetz o redreçàvetz
+    - redreçauen o redreçaven
+    plus-que-perfècte:
+    - auia redreçat
+    - auies redreçat
+    - auie redreçat
+    - auíem redreçat
+    - auíetz redreçat
+    - auien redreçat
+    preterit:
+    - redrecè
+    - redrecès o redrecères
+    - redrecèc
+    - redrecèrem
+    - redrecèretz
+    - redrecèren
+    preterit anterior:
+    - auí redreçat
+    - auís redreçat
+    - auec redreçat
+    - auérem redreçat
+    - auéretz redreçat
+    - auren redreçat
+    futur:
+    - redreçarè
+    - redreçaràs
+    - redreçarà
+    - redreçaram
+    - redreçaratz
+    - redreçaràn
+    futur anterior:
+    - aurè redreçat
+    - auràs redreçat
+    - aurà redreçat
+    - aurem redreçat
+    - auretz redreçat
+    - auràn redreçat
+  subjunctiu:
+    present:
+    - redreçaria
+    - redreçaries
+    - redreçarie
+    - redreçaríem
+    - redreçaríetz
+    - redreçarien
+    passat compausat:
+    - auria redreçat
+    - auries redreçat
+    - aurie redreçat
+    - auríem redreçat
+    - auríetz redreçat
+    - aurien redreçat
+  imperatiu:
+    present:
+    - redreça
+    - redreces
+    - redrece
+    - redrecem
+    - redrecetz
+    - redrecen
+    passat compausat:
+    - aja redreçat
+    - ages redreçat
+    - age redreçat
+    - ajam redreçat
+    - ajatz redreçat
+    - agen redreçat
+    imperfècte:
+    - redrecèssa
+    - redrecèsses
+    - redrecèsse
+    - redrecèssem
+    - redrecèssetz
+    - redrecèssen
+    plus-que-perfècte:
+    - auessa redreçat
+    - auesses redreçat
+    - auesse redreçat
+    - auéssem redreçat
+    - auéssetz redreçat
+    - auessen redreçat
+notes: ''

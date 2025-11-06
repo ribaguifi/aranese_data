@@ -1,0 +1,105 @@
+verb: saborar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - sabori
+    - sabores
+    - sabore
+    - saboram
+    - saboratz
+    - saboren
+    passat compausat:
+    - è saborat
+    - as saborat
+    - a saborat
+    - auem saborat
+    - auetz saborat
+    - an saborat
+    imperfècte:
+    - saboraua o saborava
+    - saboraues o saboraves
+    - saboraue o saborave
+    - saboràuem o saboràvem
+    - saboràuetz o saboràvetz
+    - saborauen o saboraven
+    plus-que-perfècte:
+    - auia saborat
+    - auies saborat
+    - auie saborat
+    - auíem saborat
+    - auíetz saborat
+    - auien saborat
+    preterit:
+    - saborè
+    - saborès o saborères
+    - saborèc
+    - saborèrem
+    - saborèretz
+    - saborèren
+    preterit anterior:
+    - auí saborat
+    - auís saborat
+    - auec saborat
+    - auérem saborat
+    - auéretz saborat
+    - auren saborat
+    futur:
+    - saborarè
+    - saboraràs
+    - saborarà
+    - saboraram
+    - saboraratz
+    - saboraràn
+    futur anterior:
+    - aurè saborat
+    - auràs saborat
+    - aurà saborat
+    - aurem saborat
+    - auretz saborat
+    - auràn saborat
+  subjunctiu:
+    present:
+    - saboraria
+    - saboraries
+    - saborarie
+    - saboraríem
+    - saboraríetz
+    - saborarien
+    passat compausat:
+    - auria saborat
+    - auries saborat
+    - aurie saborat
+    - auríem saborat
+    - auríetz saborat
+    - aurien saborat
+  imperatiu:
+    present:
+    - sabora
+    - sabores
+    - sabore
+    - saborem
+    - saboretz
+    - saboren
+    passat compausat:
+    - aja saborat
+    - ages saborat
+    - age saborat
+    - ajam saborat
+    - ajatz saborat
+    - agen saborat
+    imperfècte:
+    - saborèssa
+    - saborèsses
+    - saborèsse
+    - saborèssem
+    - saborèssetz
+    - saborèssen
+    plus-que-perfècte:
+    - auessa saborat
+    - auesses saborat
+    - auesse saborat
+    - auéssem saborat
+    - auéssetz saborat
+    - auessen saborat
+notes: ''

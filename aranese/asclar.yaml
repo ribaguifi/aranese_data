@@ -1,0 +1,105 @@
+verb: asclar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ascli
+    - ascles
+    - ascle
+    - asclam
+    - asclatz
+    - asclen
+    passat compausat:
+    - è asclat
+    - as asclat
+    - a asclat
+    - auem asclat
+    - auetz asclat
+    - an asclat
+    imperfècte:
+    - asclaua o asclava
+    - asclaues o asclaves
+    - asclaue o asclave
+    - asclàuem o asclàvem
+    - asclàuetz o asclàvetz
+    - asclauen o asclaven
+    plus-que-perfècte:
+    - auia asclat
+    - auies asclat
+    - auie asclat
+    - auíem asclat
+    - auíetz asclat
+    - auien asclat
+    preterit:
+    - asclè
+    - asclès o asclères
+    - asclèc
+    - asclèrem
+    - asclèretz
+    - asclèren
+    preterit anterior:
+    - auí asclat
+    - auís asclat
+    - auec asclat
+    - auérem asclat
+    - auéretz asclat
+    - auren asclat
+    futur:
+    - asclarè
+    - asclaràs
+    - asclarà
+    - asclaram
+    - asclaratz
+    - asclaràn
+    futur anterior:
+    - aurè asclat
+    - auràs asclat
+    - aurà asclat
+    - aurem asclat
+    - auretz asclat
+    - auràn asclat
+  subjunctiu:
+    present:
+    - asclaria
+    - asclaries
+    - asclarie
+    - asclaríem
+    - asclaríetz
+    - asclarien
+    passat compausat:
+    - auria asclat
+    - auries asclat
+    - aurie asclat
+    - auríem asclat
+    - auríetz asclat
+    - aurien asclat
+  imperatiu:
+    present:
+    - ascla
+    - ascles
+    - ascle
+    - asclem
+    - ascletz
+    - asclen
+    passat compausat:
+    - aja asclat
+    - ages asclat
+    - age asclat
+    - ajam asclat
+    - ajatz asclat
+    - agen asclat
+    imperfècte:
+    - asclèssa
+    - asclèsses
+    - asclèsse
+    - asclèssem
+    - asclèssetz
+    - asclèssen
+    plus-que-perfècte:
+    - auessa asclat
+    - auesses asclat
+    - auesse asclat
+    - auéssem asclat
+    - auéssetz asclat
+    - auessen asclat
+notes: ''

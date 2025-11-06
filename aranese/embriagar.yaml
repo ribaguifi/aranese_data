@@ -1,0 +1,105 @@
+verb: embriagar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - embriagui
+    - embriagues
+    - embriague
+    - embriagam
+    - embriagatz
+    - embriaguen
+    passat compausat:
+    - è embriagat
+    - as embriagat
+    - a embriagat
+    - auem embriagat
+    - auetz embriagat
+    - an embriagat
+    imperfècte:
+    - embriagaua o embriagava
+    - embriagaues o embriagaves
+    - embriagaue o embriagave
+    - embriagàuem o embriagàvem
+    - embriagàuetz o embriagàvetz
+    - embriagauen o embriagaven
+    plus-que-perfècte:
+    - auia embriagat
+    - auies embriagat
+    - auie embriagat
+    - auíem embriagat
+    - auíetz embriagat
+    - auien embriagat
+    preterit:
+    - embriaguè
+    - embriaguès o embriaguères
+    - embriaguèc
+    - embriaguèm
+    - embriaguètz
+    - embriaguèren
+    preterit anterior:
+    - auí embriagat
+    - auís embriagat
+    - auec embriagat
+    - auérem embriagat
+    - auéretz embriagat
+    - auren embriagat
+    futur:
+    - embriagarè
+    - embriagaràs
+    - embriagarà
+    - embriagaram
+    - embriagaratz
+    - embriagaràn
+    futur anterior:
+    - aurè embriagat
+    - auràs embriagat
+    - aurà embriagat
+    - aurem embriagat
+    - auretz embriagat
+    - auràn embriagat
+  subjunctiu:
+    present:
+    - embriagaria
+    - embriagaries
+    - embriagarie
+    - embriagaríem
+    - embriagaríetz
+    - embriagarien
+    passat compausat:
+    - auria embriagat
+    - auries embriagat
+    - aurie embriagat
+    - auríem embriagat
+    - auríetz embriagat
+    - aurien embriagat
+  imperatiu:
+    present:
+    - embriaga
+    - embriagues
+    - embriague
+    - embriaguem
+    - embriaguetz
+    - embriaguen
+    passat compausat:
+    - aja embriagat
+    - ages embriagat
+    - age embriagat
+    - ajam embriagat
+    - ajatz embriagat
+    - agen embriagat
+    imperfècte:
+    - embriaguèssa
+    - embriaguèsses
+    - embriaguèsse
+    - embriaguèssem
+    - embriaguèssetz
+    - embriaguèssen
+    plus-que-perfècte:
+    - auessa embriagat
+    - auesses embriagat
+    - auesse embriagat
+    - auéssem embriagat
+    - auéssetz embriagat
+    - auessen embriagat
+notes: ''

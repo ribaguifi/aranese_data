@@ -1,0 +1,105 @@
+verb: hariar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - harii
+    - haries
+    - harie
+    - hariam
+    - hariatz
+    - harien
+    passat compausat:
+    - è hariat
+    - as hariat
+    - a hariat
+    - auem hariat
+    - auetz hariat
+    - an hariat
+    imperfècte:
+    - hariaua o hariava
+    - hariaues o hariaves
+    - hariaue o hariave
+    - hariàuem o hariàvem
+    - hariàuetz o hariàvetz
+    - hariauen o hariaven
+    plus-que-perfècte:
+    - auia hariat
+    - auies hariat
+    - auie hariat
+    - auíem hariat
+    - auíetz hariat
+    - auien hariat
+    preterit:
+    - hariè
+    - hariès o harières
+    - harièc
+    - harièrem
+    - harièretz
+    - harièren
+    preterit anterior:
+    - auí hariat
+    - auís hariat
+    - auec hariat
+    - auérem hariat
+    - auéretz hariat
+    - auren hariat
+    futur:
+    - hariarè
+    - hariaràs
+    - hariarà
+    - hariaram
+    - hariaratz
+    - hariaràn
+    futur anterior:
+    - aurè hariat
+    - auràs hariat
+    - aurà hariat
+    - aurem hariat
+    - auretz hariat
+    - auràn hariat
+  subjunctiu:
+    present:
+    - hariaria
+    - hariaries
+    - hariarie
+    - hariaríem
+    - hariaríetz
+    - hariarien
+    passat compausat:
+    - auria hariat
+    - auries hariat
+    - aurie hariat
+    - auríem hariat
+    - auríetz hariat
+    - aurien hariat
+  imperatiu:
+    present:
+    - haria
+    - haries
+    - harie
+    - hariem
+    - harietz
+    - harien
+    passat compausat:
+    - aja hariat
+    - ages hariat
+    - age hariat
+    - ajam hariat
+    - ajatz hariat
+    - agen hariat
+    imperfècte:
+    - harièssa
+    - harièsses
+    - harièsse
+    - harièssem
+    - harièssetz
+    - harièssen
+    plus-que-perfècte:
+    - auessa hariat
+    - auesses hariat
+    - auesse hariat
+    - auéssem hariat
+    - auéssetz hariat
+    - auessen hariat
+notes: ''

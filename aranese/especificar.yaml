@@ -1,0 +1,105 @@
+verb: especificar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - especifiqui
+    - especifiques
+    - especifique
+    - especificam
+    - especificatz
+    - especifiquen
+    passat compausat:
+    - è especificat
+    - as especificat
+    - a especificat
+    - auem especificat
+    - auetz especificat
+    - an especificat
+    imperfècte:
+    - especificaua o especificava
+    - especificaues o especificaves
+    - especificaue o especificave
+    - especificàuem o especificàvem
+    - especificàuetz o especificàvetz
+    - especificauen o especificaven
+    plus-que-perfècte:
+    - auia especificat
+    - auies especificat
+    - auie especificat
+    - auíem especificat
+    - auíetz especificat
+    - auien especificat
+    preterit:
+    - especifiquè
+    - especifiquès o especifiquères
+    - especifiquèc
+    - especifiquèrem
+    - especifiquèretz
+    - especifiquèren
+    preterit anterior:
+    - auí especificat
+    - auís especificat
+    - auec especificat
+    - auérem especificat
+    - auéretz especificat
+    - auren especificat
+    futur:
+    - especificarè
+    - especificaràs
+    - especificarà
+    - especificaram
+    - especificaratz
+    - especificaràn
+    futur anterior:
+    - aurè especificat
+    - auràs especificat
+    - aurà especificat
+    - aurem especificat
+    - auretz especificat
+    - auràn especificat
+  subjunctiu:
+    present:
+    - especificaria
+    - especificaries
+    - especificarie
+    - especificaríem
+    - especificaríetz
+    - especificarien
+    passat compausat:
+    - auria especificat
+    - auries especificat
+    - aurie especificat
+    - auríem especificat
+    - auríetz especificat
+    - aurien especificat
+  imperatiu:
+    present:
+    - especifica
+    - especifiques
+    - especifique
+    - especifiquem
+    - especifiquetz
+    - especifiquen
+    passat compausat:
+    - aja especificat
+    - ages especificat
+    - age especificat
+    - ajam especificat
+    - ajatz especificat
+    - agen especificat
+    imperfècte:
+    - especifiquèssa
+    - especifiquèsses
+    - especifiquèsse
+    - especifiquèssem
+    - especifiquèssetz
+    - especifiquèssen
+    plus-que-perfècte:
+    - auessa especificat
+    - auesses especificat
+    - auesse especificat
+    - auéssem especificat
+    - auéssetz especificat
+    - auessen especificat
+notes: ''

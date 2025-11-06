@@ -1,0 +1,105 @@
+verb: sorrupar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - sorrupi
+    - sorrupes
+    - sorrupe
+    - sorrupam
+    - sorrupatz
+    - sorrupen
+    passat compausat:
+    - è sorrupat
+    - as sorrupat
+    - a sorrupat
+    - auem sorrupat
+    - auetz sorrupat
+    - an sorrupat
+    imperfècte:
+    - sorrupaua o sorrupava
+    - sorrupaues o sorrupaves
+    - sorrupaue o sorrupave
+    - sorrupàuem o sorrupàvem
+    - sorrupàuetz o sorrupàvetz
+    - sorrupauen o sorrupaven
+    plus-que-perfècte:
+    - auia sorrupat
+    - auies sorrupat
+    - auie sorrupat
+    - auíem sorrupat
+    - auíetz sorrupat
+    - auien sorrupat
+    preterit:
+    - sorrupè
+    - sorrupès o sorrupères
+    - sorrupèc
+    - sorrupèrem
+    - sorrupèretz
+    - sorrupèren
+    preterit anterior:
+    - auí sorrupat
+    - auís sorrupat
+    - auec sorrupat
+    - auérem sorrupat
+    - auéretz sorrupat
+    - auren sorrupat
+    futur:
+    - sorruparè
+    - sorruparàs
+    - sorruparà
+    - sorruparam
+    - sorruparatz
+    - sorruparàn
+    futur anterior:
+    - aurè sorrupat
+    - auràs sorrupat
+    - aurà sorrupat
+    - aurem sorrupat
+    - auretz sorrupat
+    - auràn sorrupat
+  subjunctiu:
+    present:
+    - sorruparia
+    - sorruparies
+    - sorruparie
+    - sorruparíem
+    - sorruparíetz
+    - sorruparien
+    passat compausat:
+    - auria sorrupat
+    - auries sorrupat
+    - aurie sorrupat
+    - auríem sorrupat
+    - auríetz sorrupat
+    - aurien sorrupat
+  imperatiu:
+    present:
+    - sorrupa
+    - sorrupes
+    - sorrupe
+    - sorrupem
+    - sorrupetz
+    - sorrupen
+    passat compausat:
+    - aja sorrupat
+    - ages sorrupat
+    - age sorrupat
+    - ajam sorrupat
+    - ajatz sorrupat
+    - agen sorrupat
+    imperfècte:
+    - sorrupèssa
+    - sorrupèsses
+    - sorrupèsse
+    - sorrupèssem
+    - sorrupèssetz
+    - sorrupèssen
+    plus-que-perfècte:
+    - auessa sorrupat
+    - auesses sorrupat
+    - auesse sorrupat
+    - auéssem sorrupat
+    - auéssetz sorrupat
+    - auessen sorrupat
+notes: ''

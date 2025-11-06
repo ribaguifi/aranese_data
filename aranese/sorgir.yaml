@@ -1,0 +1,105 @@
+verb: sorgir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - sorgisqui
+    - sorgisses
+    - sorgís
+    - sorgim
+    - sorgitz
+    - sorgissen
+    passat compausat:
+    - è sorgit
+    - as sorgit
+    - a sorgit
+    - auem sorgit
+    - auetz sorgit
+    - an sorgit
+    imperfècte:
+    - sorgia o sorgiva
+    - sorgies o sorgives
+    - sorgie o sorgive
+    - sorgíem o sorgívem
+    - sorgíetz o sorgívetz
+    - sorgien o sorgiven
+    plus-que-perfècte:
+    - auia sorgit
+    - auies sorgit
+    - auie sorgit
+    - auíem sorgit
+    - auíetz sorgit
+    - auien sorgit
+    preterit:
+    - sorgí
+    - sorgís o sorgires
+    - sorgic
+    - sorgírem
+    - sorgíretz
+    - sorgiren
+    preterit anterior:
+    - auí sorgit
+    - auís sorgit
+    - auec sorgit
+    - auérem sorgit
+    - auéretz sorgit
+    - auren sorgit
+    futur:
+    - sorgirè
+    - sorgiràs
+    - sorgirà
+    - sorgiram
+    - sorgiratz
+    - sorgiràn
+    futur anterior:
+    - aurè sorgit
+    - auràs sorgit
+    - aurà sorgit
+    - aurem sorgit
+    - auretz sorgit
+    - auràn sorgit
+  subjunctiu:
+    present:
+    - sorgiria
+    - sorgiries
+    - sorgirie
+    - sorgiríem
+    - sorgiríetz
+    - sorgirien
+    passat compausat:
+    - auria sorgit
+    - auries sorgit
+    - aurie sorgit
+    - auríem sorgit
+    - auríetz sorgit
+    - aurien sorgit
+  imperatiu:
+    present:
+    - sorgisca
+    - sorgisques
+    - sorgisque
+    - sorgigam
+    - sorgigatz
+    - sorgisquen
+    passat compausat:
+    - aja sorgit
+    - ages sorgit
+    - age sorgit
+    - ajam sorgit
+    - ajatz sorgit
+    - agen sorgit
+    imperfècte:
+    - sorgissa
+    - sorgisses
+    - sorgisse
+    - sorgíssem
+    - sorgíssetz
+    - sorgissen
+    plus-que-perfècte:
+    - auessa sorgit
+    - auesses sorgit
+    - auesse sorgit
+    - auéssem sorgit
+    - auéssetz sorgit
+    - auessen sorgit
+notes: ''

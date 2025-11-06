@@ -1,0 +1,105 @@
+verb: blagar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - blagui
+    - blagues
+    - blague
+    - blagam
+    - blagatz
+    - blaguen
+    passat compausat:
+    - è blagat
+    - as blagat
+    - a blagat
+    - auem blagat
+    - auetz blagat
+    - an blagat
+    imperfècte:
+    - blagaua o blagava
+    - blagaues o blagaves
+    - blagaue o blagave
+    - blagàuem o blagàvem
+    - blagàuetz o blagàvetz
+    - blagauen o blagaven
+    plus-que-perfècte:
+    - auia blagat
+    - auies blagat
+    - auie blagat
+    - auíem blagat
+    - auíetz blagat
+    - auien blagat
+    preterit:
+    - blaguè
+    - blaguès o blaguères
+    - blaguèc
+    - blaguèm
+    - blaguètz
+    - blaguèren
+    preterit anterior:
+    - auí blagat
+    - auís blagat
+    - auec blagat
+    - auérem blagat
+    - auéretz blagat
+    - auren blagat
+    futur:
+    - blagarè
+    - blagaràs
+    - blagarà
+    - blagaram
+    - blagaratz
+    - blagaràn
+    futur anterior:
+    - aurè blagat
+    - auràs blagat
+    - aurà blagat
+    - aurem blagat
+    - auretz blagat
+    - auràn blagat
+  subjunctiu:
+    present:
+    - blagaria
+    - blagaries
+    - blagarie
+    - blagaríem
+    - blagaríetz
+    - blagarien
+    passat compausat:
+    - auria blagat
+    - auries blagat
+    - aurie blagat
+    - auríem blagat
+    - auríetz blagat
+    - aurien blagat
+  imperatiu:
+    present:
+    - blaga
+    - blagues
+    - blague
+    - blaguem
+    - blaguetz
+    - blaguen
+    passat compausat:
+    - aja blagat
+    - ages blagat
+    - age blagat
+    - ajam blagat
+    - ajatz blagat
+    - agen blagat
+    imperfècte:
+    - blaguèssa
+    - blaguèsses
+    - blaguèsse
+    - blaguèssem
+    - blaguèssetz
+    - blaguèssen
+    plus-que-perfècte:
+    - auessa blagat
+    - auesses blagat
+    - auesse blagat
+    - auéssem blagat
+    - auéssetz blagat
+    - auessen blagat
+notes: ''

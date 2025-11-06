@@ -1,0 +1,105 @@
+verb: monopolizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - monopolizi
+    - monopolizes
+    - monopolize
+    - monopolizam
+    - monopolizatz
+    - monopolizen
+    passat compausat:
+    - è monopolizat
+    - as monopolizat
+    - a monopolizat
+    - auem monopolizat
+    - auetz monopolizat
+    - an monopolizat
+    imperfècte:
+    - monopolizaua o monopolizava
+    - monopolizaues o monopolizaves
+    - monopolizaue o monopolizave
+    - monopolizàuem o monopolizàvem
+    - monopolizàuetz o monopolizàvetz
+    - monopolizauen o monopolizaven
+    plus-que-perfècte:
+    - auia monopolizat
+    - auies monopolizat
+    - auie monopolizat
+    - auíem monopolizat
+    - auíetz monopolizat
+    - auien monopolizat
+    preterit:
+    - monopolizè
+    - monopolizès o monopolizères
+    - monopolizèc
+    - monopolizèrem
+    - monopolizèretz
+    - monopolizèren
+    preterit anterior:
+    - auí monopolizat
+    - auís monopolizat
+    - auec monopolizat
+    - auérem monopolizat
+    - auéretz monopolizat
+    - auren monopolizat
+    futur:
+    - monopolizarè
+    - monopolizaràs
+    - monopolizarà
+    - monopolizaram
+    - monopolizaratz
+    - monopolizaràn
+    futur anterior:
+    - aurè monopolizat
+    - auràs monopolizat
+    - aurà monopolizat
+    - aurem monopolizat
+    - auretz monopolizat
+    - auràn monopolizat
+  subjunctiu:
+    present:
+    - monopolizaria
+    - monopolizaries
+    - monopolizarie
+    - monopolizaríem
+    - monopolizaríetz
+    - monopolizarien
+    passat compausat:
+    - auria monopolizat
+    - auries monopolizat
+    - aurie monopolizat
+    - auríem monopolizat
+    - auríetz monopolizat
+    - aurien monopolizat
+  imperatiu:
+    present:
+    - monopoliza
+    - monopolizes
+    - monopolize
+    - monopolizem
+    - monopolizetz
+    - monopolizen
+    passat compausat:
+    - aja monopolizat
+    - ages monopolizat
+    - age monopolizat
+    - ajam monopolizat
+    - ajatz monopolizat
+    - agen monopolizat
+    imperfècte:
+    - monopolizèssa
+    - monopolizèsses
+    - monopolizèsse
+    - monopolizèssem
+    - monopolizèssetz
+    - monopolizèssen
+    plus-que-perfècte:
+    - auessa monopolizat
+    - auesses monopolizat
+    - auesse monopolizat
+    - auéssem monopolizat
+    - auéssetz monopolizat
+    - auessen monopolizat
+notes: ''

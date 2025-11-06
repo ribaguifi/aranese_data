@@ -1,0 +1,105 @@
+verb: optar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - òpti
+    - òptes
+    - òpte
+    - optam
+    - optatz
+    - òpten
+    passat compausat:
+    - è optat
+    - as optat
+    - a optat
+    - auem optat
+    - auetz optat
+    - an optat
+    imperfècte:
+    - optaua o optava
+    - optaues o optaves
+    - optaue o optave
+    - optàuem o optàvem
+    - optàuetz o optàvetz
+    - optauen o optaven
+    plus-que-perfècte:
+    - auia optat
+    - auies optat
+    - auie optat
+    - auíem optat
+    - auíetz optat
+    - auien optat
+    preterit:
+    - optè
+    - optès o optères
+    - optèc
+    - optèrem
+    - optèretz
+    - optèren
+    preterit anterior:
+    - auí optat
+    - auís optat
+    - auec optat
+    - auérem optat
+    - auéretz optat
+    - auren optat
+    futur:
+    - optarè
+    - optaràs
+    - optarà
+    - optaram
+    - optaratz
+    - optaràn
+    futur anterior:
+    - aurè optat
+    - auràs optat
+    - aurà optat
+    - aurem optat
+    - auretz optat
+    - auràn optat
+  subjunctiu:
+    present:
+    - optaria
+    - optaries
+    - optarie
+    - optaríem
+    - optaríetz
+    - optarien
+    passat compausat:
+    - auria optat
+    - auries optat
+    - aurie optat
+    - auríem optat
+    - auríetz optat
+    - aurien optat
+  imperatiu:
+    present:
+    - òpta
+    - òptes
+    - òpte
+    - optem
+    - optetz
+    - òpten
+    passat compausat:
+    - aja optat
+    - ages optat
+    - age optat
+    - ajam optat
+    - ajatz optat
+    - agen optat
+    imperfècte:
+    - optèssa
+    - optèsses
+    - optèsse
+    - optèssem
+    - optèssetz
+    - optèssen
+    plus-que-perfècte:
+    - auessa optat
+    - auesses optat
+    - auesse optat
+    - auéssem optat
+    - auéssetz optat
+    - auessen optat
+notes: ''

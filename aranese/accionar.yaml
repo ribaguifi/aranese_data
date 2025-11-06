@@ -1,0 +1,105 @@
+verb: accionar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - accioni
+    - acciones
+    - accione
+    - accionam
+    - accionatz
+    - accionen
+    passat compausat:
+    - è accionat
+    - as accionat
+    - a accionat
+    - auem accionat
+    - auetz accionat
+    - an accionat
+    imperfècte:
+    - accionaua o accionava
+    - accionaues o accionaves
+    - accionaue o accionave
+    - accionàuem o accionàvem
+    - accionàuetz o accionàvetz
+    - accionauen o accionaven
+    plus-que-perfècte:
+    - auia accionat
+    - auies accionat
+    - auie accionat
+    - auíem accionat
+    - auíetz accionat
+    - auien accionat
+    preterit:
+    - accionè
+    - accionès o accionères
+    - accionèc
+    - accionèrem
+    - accionèretz
+    - accionèren
+    preterit anterior:
+    - auí accionat
+    - auís accionat
+    - auec accionat
+    - auérem accionat
+    - auéretz accionat
+    - auren accionat
+    futur:
+    - accionarè
+    - accionaràs
+    - accionarà
+    - accionaram
+    - accionaratz
+    - accionaràn
+    futur anterior:
+    - aurè accionat
+    - auràs accionat
+    - aurà accionat
+    - aurem accionat
+    - auretz accionat
+    - auràn accionat
+  subjunctiu:
+    present:
+    - accionaria
+    - accionaries
+    - accionarie
+    - accionaríem
+    - accionaríetz
+    - accionarien
+    passat compausat:
+    - auria accionat
+    - auries accionat
+    - aurie accionat
+    - auríem accionat
+    - auríetz accionat
+    - aurien accionat
+  imperatiu:
+    present:
+    - acciona
+    - acciones
+    - accione
+    - accionem
+    - accionetz
+    - accionen
+    passat compausat:
+    - aja accionat
+    - ages accionat
+    - age accionat
+    - ajam accionat
+    - ajatz accionat
+    - agen accionat
+    imperfècte:
+    - accionèssa
+    - accionèsses
+    - accionèsse
+    - accionèssem
+    - accionèssetz
+    - accionèssen
+    plus-que-perfècte:
+    - auessa accionat
+    - auesses accionat
+    - auesse accionat
+    - auéssem accionat
+    - auéssetz accionat
+    - auessen accionat
+notes: ''

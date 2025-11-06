@@ -1,0 +1,105 @@
+verb: resòlver
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - resòlvi
+    - resòlves
+    - resòlv
+    - resolvem
+    - resolvetz
+    - resòlven
+    passat compausat:
+    - è resolvut o resolgut
+    - as resolvut o resolgut
+    - a resolvut o resolgut
+    - auem resolvut o resolgut
+    - auetz resolvut o resolgut
+    - an resolvut o resolgut
+    imperfècte:
+    - resolvia o resolveva
+    - resolvies o resolveves
+    - resolvie o resolveve
+    - resolvíem o resolvévem
+    - resolvíetz o resolvévetz
+    - resolvien o resolveven
+    plus-que-perfècte:
+    - auia resolvut o resolgut
+    - auies resolvut o resolgut
+    - auie resolvut o resolgut
+    - auíem resolvut o resolgut
+    - auíetz resolvut o resolgut
+    - auien resolvut o resolgut
+    preterit:
+    - resolví
+    - resolvís o resolveres
+    - resolvec
+    - resolvérem
+    - resolvéretz
+    - resolvéren
+    preterit anterior:
+    - auí resolvut o resolgut
+    - auís resolvut o resolgut
+    - auec resolvut o resolgut
+    - auérem resolvut o resolgut
+    - auéretz resolvut o resolgut
+    - auren resolvut o resolgut
+    futur:
+    - resolverè
+    - resolveràs
+    - resolverà
+    - resolveram
+    - resolveratz
+    - resolveràn
+    futur anterior:
+    - aurè resolvut o resolgut
+    - auràs resolvut o resolgut
+    - aurà resolvut o resolgut
+    - aurem resolvut o resolgut
+    - auretz resolvut o resolgut
+    - auràn resolvut o resolgut
+  subjunctiu:
+    present:
+    - resolveria
+    - resolveries
+    - resolverie
+    - resolveríem
+    - resolveríetz
+    - resolverien
+    passat compausat:
+    - auria resolvut o resolgut
+    - auries resolvut o resolgut
+    - aurie resolvut o resolgut
+    - auríem resolvut o resolgut
+    - auríetz resolvut o resolgut
+    - aurien resolvut o resolgut
+  imperatiu:
+    present:
+    - resòlva o resòlga
+    - resòlves o resòlgues
+    - resòlve o resòlgue
+    - resolvam o resolgam
+    - resolvatz o resolgatz
+    - resòlven o resòlguen
+    passat compausat:
+    - aja resolvut o resolgut
+    - ages resolvut o resolgut
+    - age resolvut o resolgut
+    - ajam resolvut o resolgut
+    - ajatz resolvut o resolgut
+    - agen resolvut o resolgut
+    imperfècte:
+    - resolvessa
+    - resolvesses
+    - resolvesse
+    - resolvéssem
+    - resolvéssetz
+    - resolvessen
+    plus-que-perfècte:
+    - auessa resolvut o resolgut
+    - auesses resolvut o resolgut
+    - auesse resolvut o resolgut
+    - auéssem resolvut o resolgut
+    - auéssetz resolvut o resolgut
+    - auessen resolvut o resolgut
+notes: ''

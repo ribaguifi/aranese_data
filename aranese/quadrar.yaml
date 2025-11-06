@@ -1,0 +1,105 @@
+verb: quadrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - quadri
+    - quadres
+    - quadre
+    - quadram
+    - quadratz
+    - quadren
+    passat compausat:
+    - è quadrat
+    - as quadrat
+    - a quadrat
+    - auem quadrat
+    - auetz quadrat
+    - an quadrat
+    imperfècte:
+    - quadraua o quadrava
+    - quadraues o quadraves
+    - quadraue o quadrave
+    - quadràuem o quadràvem
+    - quadràuetz o quadràvetz
+    - quadrauen o quadraven
+    plus-que-perfècte:
+    - auia quadrat
+    - auies quadrat
+    - auie quadrat
+    - auíem quadrat
+    - auíetz quadrat
+    - auien quadrat
+    preterit:
+    - quadrè
+    - quadrès o quadrères
+    - quadrèc
+    - quadrèrem
+    - quadrèretz
+    - quadrèren
+    preterit anterior:
+    - auí quadrat
+    - auís quadrat
+    - auec quadrat
+    - auérem quadrat
+    - auéretz quadrat
+    - auren quadrat
+    futur:
+    - quadrarè
+    - quadraràs
+    - quadrarà
+    - quadraram
+    - quadraratz
+    - quadraràn
+    futur anterior:
+    - aurè quadrat
+    - auràs quadrat
+    - aurà quadrat
+    - aurem quadrat
+    - auretz quadrat
+    - auràn quadrat
+  subjunctiu:
+    present:
+    - quadraria
+    - quadraries
+    - quadrarie
+    - quadraríem
+    - quadraríetz
+    - quadrarien
+    passat compausat:
+    - auria quadrat
+    - auries quadrat
+    - aurie quadrat
+    - auríem quadrat
+    - auríetz quadrat
+    - aurien quadrat
+  imperatiu:
+    present:
+    - quadra
+    - quadres
+    - quadre
+    - quadrem
+    - quadretz
+    - quadren
+    passat compausat:
+    - aja quadrat
+    - ages quadrat
+    - age quadrat
+    - ajam quadrat
+    - ajatz quadrat
+    - agen quadrat
+    imperfècte:
+    - quadrèssa
+    - quadrèsses
+    - quadrèsse
+    - quadrèssem
+    - quadrèssetz
+    - quadrèssen
+    plus-que-perfècte:
+    - auessa quadrat
+    - auesses quadrat
+    - auesse quadrat
+    - auéssem quadrat
+    - auéssetz quadrat
+    - auessen quadrat
+notes: ''

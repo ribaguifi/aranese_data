@@ -1,0 +1,105 @@
+verb: eternizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - eternizi
+    - eternizes
+    - eternize
+    - eternizam
+    - eternizatz
+    - eternizen
+    passat compausat:
+    - è eternizat
+    - as eternizat
+    - a eternizat
+    - auem eternizat
+    - auetz eternizat
+    - an eternizat
+    imperfècte:
+    - eternizaua o eternizava
+    - eternizaues o eternizaves
+    - eternizaue o eternizave
+    - eternizàuem o eternizàvem
+    - eternizàuetz o eternizàvetz
+    - eternizauen o eternizaven
+    plus-que-perfècte:
+    - auia eternizat
+    - auies eternizat
+    - auie eternizat
+    - auíem eternizat
+    - auíetz eternizat
+    - auien eternizat
+    preterit:
+    - eternizè
+    - eternizès o eternizères
+    - eternizèc
+    - eternizèrem
+    - eternizèretz
+    - eternizèren
+    preterit anterior:
+    - auí eternizat
+    - auís eternizat
+    - auec eternizat
+    - auérem eternizat
+    - auéretz eternizat
+    - auren eternizat
+    futur:
+    - eternizarè
+    - eternizaràs
+    - eternizarà
+    - eternizaram
+    - eternizaratz
+    - eternizaràn
+    futur anterior:
+    - aurè eternizat
+    - auràs eternizat
+    - aurà eternizat
+    - aurem eternizat
+    - auretz eternizat
+    - auràn eternizat
+  subjunctiu:
+    present:
+    - eternizaria
+    - eternizaries
+    - eternizarie
+    - eternizaríem
+    - eternizaríetz
+    - eternizarien
+    passat compausat:
+    - auria eternizat
+    - auries eternizat
+    - aurie eternizat
+    - auríem eternizat
+    - auríetz eternizat
+    - aurien eternizat
+  imperatiu:
+    present:
+    - eterniza
+    - eternizes
+    - eternize
+    - eternizem
+    - eternizetz
+    - eternizen
+    passat compausat:
+    - aja eternizat
+    - ages eternizat
+    - age eternizat
+    - ajam eternizat
+    - ajatz eternizat
+    - agen eternizat
+    imperfècte:
+    - eternizèssa
+    - eternizèsses
+    - eternizèsse
+    - eternizèssem
+    - eternizèssetz
+    - eternizèssen
+    plus-que-perfècte:
+    - auessa eternizat
+    - auesses eternizat
+    - auesse eternizat
+    - auéssem eternizat
+    - auéssetz eternizat
+    - auessen eternizat
+notes: ''

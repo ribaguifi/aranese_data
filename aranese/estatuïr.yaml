@@ -1,0 +1,105 @@
+verb: estatuïr
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - estatuïsqui
+    - estatuïsses
+    - estatuís
+    - estatuïm
+    - estatuïtz
+    - estatuïssen
+    passat compausat:
+    - è estatuït
+    - as estatuït
+    - a estatuït
+    - auem estatuït
+    - auetz estatuït
+    - an estatuït
+    imperfècte:
+    - estatuïa o estatuïva
+    - estatuïes o estatuïves
+    - estatuïe o estatuïve
+    - estatuíem o estatuívem
+    - estatuíetz o estatuívetz
+    - estatuïen o estatuïven
+    plus-que-perfècte:
+    - auia estatuït
+    - auies estatuït
+    - auie estatuït
+    - auíem estatuït
+    - auíetz estatuït
+    - auien estatuït
+    preterit:
+    - estatuí
+    - estatuís o estatuïres
+    - estatuïc
+    - estatuírem
+    - estatuíretz
+    - estatuïren
+    preterit anterior:
+    - auí estatuït
+    - auís estatuït
+    - auec estatuït
+    - auérem estatuït
+    - auéretz estatuït
+    - auren estatuït
+    futur:
+    - estatuïré
+    - estatuïràs
+    - estatuïrà
+    - estatuïram
+    - estatuïratz
+    - estatuïràn
+    futur anterior:
+    - aurè estatuït
+    - auràs estatuït
+    - aurà estatuït
+    - aurem estatuït
+    - auretz estatuït
+    - auràn estatuït
+  subjunctiu:
+    present:
+    - estatuïria
+    - estatuïries
+    - estatuïrie
+    - estatuïríem
+    - estatuïríetz
+    - estatuïrien
+    passat compausat:
+    - auria estatuït
+    - auries estatuït
+    - aurie estatuït
+    - auríem estatuït
+    - auríetz estatuït
+    - aurien estatuït
+  imperatiu:
+    present:
+    - estatuïsca
+    - estatuïsques
+    - estatuïsque
+    - estatuïsgam
+    - estatuïsgatz
+    - estatuïsquen
+    passat compausat:
+    - aja estatuït
+    - ages estatuït
+    - age estatuït
+    - ajam estatuït
+    - ajatz estatuït
+    - agen estatuït
+    imperfècte:
+    - estatuïssa
+    - estatuïsses
+    - estatuïsse
+    - estatuíssem
+    - estatuíssetz
+    - estatuïssen
+    plus-que-perfècte:
+    - auessa estatuït
+    - auesses estatuït
+    - auesse estatuït
+    - auéssem estatuït
+    - auéssetz estatuït
+    - auessen estatuït
+notes: ''

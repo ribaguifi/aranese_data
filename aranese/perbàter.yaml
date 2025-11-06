@@ -1,0 +1,105 @@
+verb: perbàter
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - perbati
+    - perbates
+    - perbat
+    - perbatem
+    - perbatetz
+    - perbaten
+    passat compausat:
+    - è perbatut
+    - as perbatut
+    - a perbatut
+    - auem perbatut
+    - auetz perbatut
+    - an perbatut
+    imperfècte:
+    - perbatia o perbateva
+    - perbaties o perbateves
+    - perbatie o perbateve
+    - perbatíem o perbatévem
+    - perbatíetz o perbatévetz
+    - perbatien o perbateven
+    plus-que-perfècte:
+    - auia perbatut
+    - auies perbatut
+    - auie perbatut
+    - auíem perbatut
+    - auíetz perbatut
+    - auien perbatut
+    preterit:
+    - perbatí
+    - perbatís o perbateres
+    - perbatec
+    - perbatérem
+    - perbatéretz
+    - perbateren
+    preterit anterior:
+    - auí perbatut
+    - auís perbatut
+    - auec perbatut
+    - auérem perbatut
+    - auéretz perbatut
+    - auren perbatut
+    futur:
+    - perbaterè
+    - perbateràs
+    - perbaterà
+    - perbateram
+    - perbateratz
+    - perbateràn
+    futur anterior:
+    - aurè perbatut
+    - auràs perbatut
+    - aurà perbatut
+    - aurem perbatut
+    - auretz perbatut
+    - auràn perbatut
+  subjunctiu:
+    present:
+    - perbateria
+    - perbateries
+    - perbaterie
+    - perbateríem
+    - perbateríetz
+    - perbaterien
+    passat compausat:
+    - auria perbatut
+    - auries perbatut
+    - aurie perbatut
+    - auríem perbatut
+    - auríetz perbatut
+    - aurien perbatut
+  imperatiu:
+    present:
+    - perbata
+    - perbates
+    - perbate
+    - perbatam
+    - perbatatz
+    - perbaten
+    passat compausat:
+    - aja perbatut
+    - ages perbatut
+    - age perbatut
+    - ajam perbatut
+    - ajatz perbatut
+    - agen perbatut
+    imperfècte:
+    - perbatessa
+    - perbatesses
+    - perbatesse
+    - perbatéssem
+    - perbatéssetz
+    - perbatessen
+    plus-que-perfècte:
+    - auessa perbatut
+    - auesses perbatut
+    - auesse perbatut
+    - auéssem perbatut
+    - auéssetz perbatut
+    - auessen perbatut
+notes: ''

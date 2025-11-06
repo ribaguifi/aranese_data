@@ -1,0 +1,105 @@
+verb: coquetar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - coqueti
+    - coquetes
+    - coquete
+    - coquetam
+    - coquetatz
+    - coqueten
+    passat compausat:
+    - è coquetat
+    - as coquetat
+    - a coquetat
+    - auem coquetat
+    - auetz coquetat
+    - an coquetat
+    imperfècte:
+    - coquetaua o coquetava
+    - coquetaues o coquetaves
+    - coquetaue o coquetave
+    - coquetàuem o coquetàvem
+    - coquetàuetz o coquetàvetz
+    - coquetauen o coquetaven
+    plus-que-perfècte:
+    - auia coquetat
+    - auies coquetat
+    - auie coquetat
+    - auíem coquetat
+    - auíetz coquetat
+    - auien coquetat
+    preterit:
+    - coquetè
+    - coquetès o coquetères
+    - coquetèc
+    - coquetèrem
+    - coquetèretz
+    - coquetèren
+    preterit anterior:
+    - auí coquetat
+    - auís coquetat
+    - auec coquetat
+    - auérem coquetat
+    - auéretz coquetat
+    - auren coquetat
+    futur:
+    - coquetarè
+    - coquetaràs
+    - coquetarà
+    - coquetaram
+    - coquetaratz
+    - coquetaràn
+    futur anterior:
+    - aurè coquetat
+    - auràs coquetat
+    - aurà coquetat
+    - aurem coquetat
+    - auretz coquetat
+    - auràn coquetat
+  subjunctiu:
+    present:
+    - coquetaria
+    - coquetaries
+    - coquetarie
+    - coquetaríem
+    - coquetaríetz
+    - coquetarien
+    passat compausat:
+    - auria coquetat
+    - auries coquetat
+    - aurie coquetat
+    - auríem coquetat
+    - auríetz coquetat
+    - aurien coquetat
+  imperatiu:
+    present:
+    - coqueta
+    - coquetes
+    - coquete
+    - coquetem
+    - coquetetz
+    - coqueten
+    passat compausat:
+    - aja coquetat
+    - ages coquetat
+    - age coquetat
+    - ajam coquetat
+    - ajatz coquetat
+    - agen coquetat
+    imperfècte:
+    - coquetèssa
+    - coquetèsses
+    - coquetèsse
+    - coquetèssem
+    - coquetèssetz
+    - coquetèssen
+    plus-que-perfècte:
+    - auessa coquetat
+    - auesses coquetat
+    - auesse coquetat
+    - auéssem coquetat
+    - auéssetz coquetat
+    - auessen coquetat
+notes: ''

@@ -1,0 +1,105 @@
+verb: patinar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - patini
+    - patines
+    - patine
+    - patinam
+    - patinatz
+    - patinen
+    passat compausat:
+    - è patinat
+    - as patinat
+    - a patinat
+    - auem patinat
+    - auetz patinat
+    - an patinat
+    imperfècte:
+    - patinaua o patinava
+    - patinaues o patinaves
+    - patinaue o patinave
+    - patinàuem o patinàvem
+    - patinàuetz o patinàvetz
+    - patinauen o patinaven
+    plus-que-perfècte:
+    - auia patinat
+    - auies patinat
+    - auie patinat
+    - auíem patinat
+    - auíetz patinat
+    - auien patinat
+    preterit:
+    - patinè
+    - patinès o patinères
+    - patinèc
+    - patinèrem
+    - patinèretz
+    - patinèren
+    preterit anterior:
+    - auí patinat
+    - auís patinat
+    - auec patinat
+    - auérem patinat
+    - auéretz patinat
+    - auren patinat
+    futur:
+    - patinarè
+    - patinaràs
+    - patinarà
+    - patinaram
+    - patinaratz
+    - patinaràn
+    futur anterior:
+    - aurè patinat
+    - auràs patinat
+    - aurà patinat
+    - aurem patinat
+    - auretz patinat
+    - auràn patinat
+  subjunctiu:
+    present:
+    - patinaria
+    - patinaries
+    - patinarie
+    - patinaríem
+    - patinaríetz
+    - patinarien
+    passat compausat:
+    - auria patinat
+    - auries patinat
+    - aurie patinat
+    - auríem patinat
+    - auríetz patinat
+    - aurien patinat
+  imperatiu:
+    present:
+    - patina
+    - patines
+    - patine
+    - patinem
+    - patinetz
+    - patinen
+    passat compausat:
+    - aja patinat
+    - ages patinat
+    - age patinat
+    - ajam patinat
+    - ajatz patinat
+    - agen patinat
+    imperfècte:
+    - patinèssa
+    - patinèsses
+    - patinèsse
+    - patinèssem
+    - patinèssetz
+    - patinèssen
+    plus-que-perfècte:
+    - auessa patinat
+    - auesses patinat
+    - auesse patinat
+    - auéssem patinat
+    - auéssetz patinat
+    - auessen patinat
+notes: ''

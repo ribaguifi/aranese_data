@@ -1,0 +1,105 @@
+verb: veir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - veigui
+    - ves
+    - ve
+    - vedem o veiguem
+    - vedetz o veiguetz
+    - ven
+    passat compausat:
+    - è vist
+    - as vist
+    - a vist
+    - auem vist
+    - auetz vist
+    - an vist
+    imperfècte:
+    - vedia o vedeva
+    - vedies o vedeves
+    - vedie o vedeve
+    - vedíem o vedévem
+    - vedíetz o vedévetz
+    - vedien o vedeven
+    plus-que-perfècte:
+    - auia vist
+    - auies vist
+    - auie vist
+    - auíem vist
+    - auíetz vist
+    - auien vist
+    preterit:
+    - vedí
+    - vedís o vederes
+    - vedec
+    - vedérem
+    - vedéretz
+    - vederen
+    preterit anterior:
+    - auí vist
+    - auís vist
+    - auec vist
+    - auérem vist
+    - auéretz vist
+    - auren vist
+    futur:
+    - veirè
+    - veiràs
+    - veirà
+    - veiram
+    - veiratz
+    - veiràn
+    futur anterior:
+    - aurè vist
+    - auràs vist
+    - aurà vist
+    - aurem vist
+    - auretz vist
+    - auràn vist
+  subjunctiu:
+    present:
+    - veiria
+    - veiries
+    - veirie
+    - veiríem
+    - veiríetz
+    - veirien
+    passat compausat:
+    - auria vist
+    - auries vist
+    - aurie vist
+    - auríem vist
+    - auríetz vist
+    - aurien vist
+  imperatiu:
+    present:
+    - veiga
+    - veigues
+    - veigue
+    - veigam o veiguésquem
+    - veigatz o veiguésquetz
+    - veiguen
+    passat compausat:
+    - aja vist
+    - ages vist
+    - age vist
+    - ajam vist
+    - ajatz vist
+    - agen vist
+    imperfècte:
+    - vedessa
+    - vedesses
+    - vedesse
+    - vedéssem
+    - vedéssetz
+    - vedessen
+    plus-que-perfècte:
+    - auessa vist
+    - auesses vist
+    - auesse vist
+    - auéssem vist
+    - auéssetz vist
+    - auessen vist
+notes: ''

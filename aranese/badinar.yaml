@@ -1,0 +1,105 @@
+verb: badinar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - badini
+    - badines
+    - badine
+    - badinam
+    - badinatz
+    - badinen
+    passat compausat:
+    - è badinat
+    - as badinat
+    - a badinat
+    - auem badinat
+    - auetz badinat
+    - an badinat
+    imperfècte:
+    - badinaua o badinava
+    - badinaues o badinaves
+    - badinaue o badinave
+    - badinàuem o badinàvem
+    - badinàuetz o badinàvetz
+    - badinauen o badinaven
+    plus-que-perfècte:
+    - auia badinat
+    - auies badinat
+    - auie badinat
+    - auíem badinat
+    - auíetz badinat
+    - auien badinat
+    preterit:
+    - badinè
+    - badinès o badinères
+    - badinèc
+    - badinèrem
+    - badinèretz
+    - badinèren
+    preterit anterior:
+    - auí badinat
+    - auís badinat
+    - auec badinat
+    - auérem badinat
+    - auéretz badinat
+    - auren badinat
+    futur:
+    - badinarè
+    - badinaràs
+    - badinarà
+    - badinaram
+    - badinaratz
+    - badinaràn
+    futur anterior:
+    - aurè badinat
+    - auràs badinat
+    - aurà badinat
+    - aurem badinat
+    - auretz badinat
+    - auràn badinat
+  subjunctiu:
+    present:
+    - badinaria
+    - badinaries
+    - badinarie
+    - badinaríem
+    - badinaríetz
+    - badinarien
+    passat compausat:
+    - auria badinat
+    - auries badinat
+    - aurie badinat
+    - auríem badinat
+    - auríetz badinat
+    - aurien badinat
+  imperatiu:
+    present:
+    - badina
+    - badines
+    - badine
+    - badinem
+    - badinetz
+    - badinen
+    passat compausat:
+    - aja badinat
+    - ages badinat
+    - age badinat
+    - ajam badinat
+    - ajatz badinat
+    - agen badinat
+    imperfècte:
+    - badinèssa
+    - badinèsses
+    - badinèsse
+    - badinèssem
+    - badinèssetz
+    - badinèssen
+    plus-que-perfècte:
+    - auessa badinat
+    - auesses badinat
+    - auesse badinat
+    - auéssem badinat
+    - auéssetz badinat
+    - auessen badinat
+notes: ''

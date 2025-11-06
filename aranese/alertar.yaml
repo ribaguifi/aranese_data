@@ -1,0 +1,105 @@
+verb: alertar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - alèrti
+    - alèrtes
+    - alèrte
+    - alertam
+    - alertatz
+    - alèrten
+    passat compausat:
+    - è alertat
+    - as alertat
+    - a alertat
+    - auem alertat
+    - auetz alertat
+    - an alertat
+    imperfècte:
+    - alertaua o alertava
+    - alertaues o alertaves
+    - alertaue o alertave
+    - alertàuem o alertàvem
+    - alertàuetz o alertàvetz
+    - alertauen o alertaven
+    plus-que-perfècte:
+    - auia alertat
+    - auies alertat
+    - auie alertat
+    - auíem alertat
+    - auíetz alertat
+    - auien alertat
+    preterit:
+    - alertè
+    - alertès o alertères
+    - alertèc
+    - alertèrem
+    - alertèretz
+    - alertèren
+    preterit anterior:
+    - auí alertat
+    - auís alertat
+    - auec alertat
+    - auérem alertat
+    - auéretz alertat
+    - auren alertat
+    futur:
+    - alertarè
+    - alertaràs
+    - alertarà
+    - alertaram
+    - alertaratz
+    - alertaràn
+    futur anterior:
+    - aurè alertat
+    - auràs alertat
+    - aurà alertat
+    - aurem alertat
+    - auretz alertat
+    - auràn alertat
+  subjunctiu:
+    present:
+    - alertaria
+    - alertaries
+    - alertarie
+    - alertaríem
+    - alertaríetz
+    - alertarien
+    passat compausat:
+    - auria alertat
+    - auries alertat
+    - aurie alertat
+    - auríem alertat
+    - auríetz alertat
+    - aurien alertat
+  imperatiu:
+    present:
+    - alèrta
+    - alèrtes
+    - alèrte
+    - alertem
+    - alertetz
+    - alèrten
+    passat compausat:
+    - aja alertat
+    - ages alertat
+    - age alertat
+    - ajam alertat
+    - ajatz alertat
+    - agen alertat
+    imperfècte:
+    - alertèssa
+    - alertèsses
+    - alertèsse
+    - alertèssem
+    - alertèssetz
+    - alertèssen
+    plus-que-perfècte:
+    - auessa alertat
+    - auesses alertat
+    - auesse alertat
+    - auéssem alertat
+    - auéssetz alertat
+    - auessen alertat
+notes: ''

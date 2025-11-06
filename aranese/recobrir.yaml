@@ -1,0 +1,105 @@
+verb: recobrir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - recobrisqui
+    - recobrisses
+    - recobrís
+    - recobrim
+    - recobritz
+    - recobrissen
+    passat compausat:
+    - è recobrit
+    - as recobrit
+    - a recobrit
+    - auem recobrit
+    - auetz recobrit
+    - an recobrit
+    imperfècte:
+    - recobria o recobriva
+    - recobries o recobrives
+    - recobrie o recobrive
+    - recobríem o recobrívem
+    - recobríetz o recobrívetz
+    - recobrien o recobriven
+    plus-que-perfècte:
+    - auia recobrit
+    - auies recobrit
+    - auie recobrit
+    - auíem recobrit
+    - auíetz recobrit
+    - auien recobrit
+    preterit:
+    - recobrí
+    - recobrís o recobrires
+    - recobric
+    - recobrírem
+    - recobríretz
+    - recobriren
+    preterit anterior:
+    - auí recobrit
+    - auís recobrit
+    - auec recobrit
+    - auérem recobrit
+    - auéretz recobrit
+    - auren recobrit
+    futur:
+    - recobrirè
+    - recobriràs
+    - recobrirà
+    - recobriram
+    - recobriratz
+    - recobriràn
+    futur anterior:
+    - aurè recobrit
+    - auràs recobrit
+    - aurà recobrit
+    - aurem recobrit
+    - auretz recobrit
+    - auràn recobrit
+  subjunctiu:
+    present:
+    - recobriria
+    - recobriries
+    - recobririe
+    - recobriríem
+    - recobriríetz
+    - recobririen
+    passat compausat:
+    - auria recobrit
+    - auries recobrit
+    - aurie recobrit
+    - auríem recobrit
+    - auríetz recobrit
+    - aurien recobrit
+  imperatiu:
+    present:
+    - recobrisca
+    - recobrisques
+    - recobrisque
+    - recobrigam
+    - recobrigatz
+    - recobrisquen
+    passat compausat:
+    - aja recobrit
+    - ages recobrit
+    - age recobrit
+    - ajam recobrit
+    - ajatz recobrit
+    - agen recobrit
+    imperfècte:
+    - recobrissa
+    - recobrisses
+    - recobrisse
+    - recobríssem
+    - recobríssetz
+    - recobrissen
+    plus-que-perfècte:
+    - auessa recobrit
+    - auesses recobrit
+    - auesse recobrit
+    - auéssem recobrit
+    - auéssetz recobrit
+    - auessen recobrit
+notes: ''

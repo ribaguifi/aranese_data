@@ -1,0 +1,105 @@
+verb: mocar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - moqui
+    - moques
+    - moque
+    - mocam
+    - mocatz
+    - moquen
+    passat compausat:
+    - è mocat
+    - as mocat
+    - a mocat
+    - auem mocat
+    - auetz mocat
+    - an mocat
+    imperfècte:
+    - mocaua o mocava
+    - mocaues o mocaves
+    - mocaue o mocave
+    - mocàuem o mocàvem
+    - mocàuetz o mocàvetz
+    - mocauen o mocaven
+    plus-que-perfècte:
+    - auia mocat
+    - auies mocat
+    - auie mocat
+    - auíem mocat
+    - auíetz mocat
+    - auien mocat
+    preterit:
+    - moquè
+    - moquès o moquères
+    - moquèc
+    - moquèrem
+    - moquèretz
+    - moquèren
+    preterit anterior:
+    - auí mocat
+    - auís mocat
+    - auec mocat
+    - auérem mocat
+    - auéretz mocat
+    - auren mocat
+    futur:
+    - mocarè
+    - mocaràs
+    - mocarà
+    - mocaram
+    - mocaratz
+    - mocaràn
+    futur anterior:
+    - aurè mocat
+    - auràs mocat
+    - aurà mocat
+    - aurem mocat
+    - auretz mocat
+    - auràn mocat
+  subjunctiu:
+    present:
+    - mocaria
+    - mocaries
+    - mocarie
+    - mocaríem
+    - mocaríetz
+    - mocarien
+    passat compausat:
+    - auria mocat
+    - auries mocat
+    - aurie mocat
+    - auríem mocat
+    - auríetz mocat
+    - aurien mocat
+  imperatiu:
+    present:
+    - moca
+    - moques
+    - moque
+    - moquem
+    - moquetz
+    - moquen
+    passat compausat:
+    - aja mocat
+    - ages mocat
+    - age mocat
+    - ajam mocat
+    - ajatz mocat
+    - agen mocat
+    imperfècte:
+    - moquèssa
+    - moquèsses
+    - moquèsse
+    - moquèssem
+    - moquèssetz
+    - moquèssen
+    plus-que-perfècte:
+    - auessa mocat
+    - auesses mocat
+    - auesse mocat
+    - auéssem mocat
+    - auéssetz mocat
+    - auessen mocat
+notes: ''

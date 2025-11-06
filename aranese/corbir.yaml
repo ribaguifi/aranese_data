@@ -1,0 +1,105 @@
+verb: corbir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - corbisqui
+    - corbisses
+    - corbís
+    - corbim
+    - corbitz
+    - corbissen
+    passat compausat:
+    - è corbit
+    - as corbit
+    - a corbit
+    - auem corbit
+    - auetz corbit
+    - an corbit
+    imperfècte:
+    - corbia o corbiva
+    - corbies o corbives
+    - corbie o corbive
+    - corbíem o corbívem
+    - corbíetz o corbívetz
+    - corbien o corbiven
+    plus-que-perfècte:
+    - auia corbit
+    - auies corbit
+    - auie corbit
+    - auíem corbit
+    - auíetz corbit
+    - auien corbit
+    preterit:
+    - corbí
+    - corbís o corbires
+    - corbic
+    - corbírem
+    - corbíretz
+    - corbiren
+    preterit anterior:
+    - auí corbit
+    - auís corbit
+    - auec corbit
+    - auérem corbit
+    - auéretz corbit
+    - auren corbit
+    futur:
+    - corbirè
+    - corbiràs
+    - corbirà
+    - corbiram
+    - corbiratz
+    - corbiràn
+    futur anterior:
+    - aurè corbit
+    - auràs corbit
+    - aurà corbit
+    - aurem corbit
+    - auretz corbit
+    - auràn corbit
+  subjunctiu:
+    present:
+    - corbiria
+    - corbiries
+    - corbirie
+    - corbiríem
+    - corbiríetz
+    - corbirien
+    passat compausat:
+    - auria corbit
+    - auries corbit
+    - aurie corbit
+    - auríem corbit
+    - auríetz corbit
+    - aurien corbit
+  imperatiu:
+    present:
+    - corbisca
+    - corbisques
+    - corbisque
+    - corbigam
+    - corbigatz
+    - corbisquen
+    passat compausat:
+    - aja corbit
+    - ages corbit
+    - age corbit
+    - ajam corbit
+    - ajatz corbit
+    - agen corbit
+    imperfècte:
+    - corbissa
+    - corbisses
+    - corbisse
+    - corbíssem
+    - corbíssetz
+    - corbissen
+    plus-que-perfècte:
+    - auessa corbit
+    - auesses corbit
+    - auesse corbit
+    - auéssem corbit
+    - auéssetz corbit
+    - auessen corbit
+notes: ''

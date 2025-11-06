@@ -1,0 +1,105 @@
+verb: gaudir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - gaudisqui
+    - gaudisses
+    - gaudís
+    - gaudim
+    - gauditz
+    - gaudissen
+    passat compausat:
+    - è gaudit
+    - as gaudit
+    - a gaudit
+    - auem gaudit
+    - auetz gaudit
+    - an gaudit
+    imperfècte:
+    - gaudia o gaudiva
+    - gaudies o gaudives
+    - gaudie o gaudive
+    - gaudíem o gaudívem
+    - gaudíetz o gaudívetz
+    - gaudien o gaudiven
+    plus-que-perfècte:
+    - auia gaudit
+    - auies gaudit
+    - auie gaudit
+    - auíem gaudit
+    - auíetz gaudit
+    - auien gaudit
+    preterit:
+    - gaudí
+    - gaudís o gaudires
+    - gaudic
+    - gaudírem
+    - gaudíretz
+    - gaudiren
+    preterit anterior:
+    - auí gaudit
+    - auís gaudit
+    - auec gaudit
+    - auérem gaudit
+    - auéretz gaudit
+    - auren gaudit
+    futur:
+    - gaudirè
+    - gaudiràs
+    - gaudirà
+    - gaudiram
+    - gaudiratz
+    - gaudiràn
+    futur anterior:
+    - aurè gaudit
+    - auràs gaudit
+    - aurà gaudit
+    - aurem gaudit
+    - auretz gaudit
+    - auràn gaudit
+  subjunctiu:
+    present:
+    - gaudiria
+    - gaudiries
+    - gaudirie
+    - gaudiríem
+    - gaudiríetz
+    - gaudirien
+    passat compausat:
+    - auria gaudit
+    - auries gaudit
+    - aurie gaudit
+    - auríem gaudit
+    - auríetz gaudit
+    - aurien gaudit
+  imperatiu:
+    present:
+    - gaudisca
+    - gaudisques
+    - gaudisque
+    - gaudigam
+    - gaudigatz
+    - gaudisquen
+    passat compausat:
+    - aja gaudit
+    - ages gaudit
+    - age gaudit
+    - ajam gaudit
+    - ajatz gaudit
+    - agen gaudit
+    imperfècte:
+    - gaudissa
+    - gaudisses
+    - gaudisse
+    - gaudíssem
+    - gaudíssetz
+    - gaudissen
+    plus-que-perfècte:
+    - auessa gaudit
+    - auesses gaudit
+    - auesse gaudit
+    - auéssem gaudit
+    - auéssetz gaudit
+    - auessen gaudit
+notes: ''

@@ -1,0 +1,105 @@
+verb: sautejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - sautegi
+    - sauteges
+    - sautege
+    - sautejam
+    - sautejatz
+    - sautegen
+    passat compausat:
+    - è sautejat
+    - as sautejat
+    - a sautejat
+    - auem sautejat
+    - auetz sautejat
+    - an sautejat
+    imperfècte:
+    - sautejaua o sautejava
+    - sautejaues o sautejaves
+    - sautejaue o sautejave
+    - sautejàuem o sautejàvem
+    - sautejàuetz o sautejàvetz
+    - sautejauen o sautejaven
+    plus-que-perfècte:
+    - auia sautejat
+    - auies sautejat
+    - auie sautejat
+    - auíem sautejat
+    - auíetz sautejat
+    - auien sautejat
+    preterit:
+    - sautegè
+    - sautegès o sautegères
+    - sautegèc
+    - sautegèrem
+    - sautegèretz
+    - sautegèren
+    preterit anterior:
+    - auí sautejat
+    - auís sautejat
+    - auec sautejat
+    - auérem sautejat
+    - auéretz sautejat
+    - auren sautejat
+    futur:
+    - sautejarè
+    - sautejaràs
+    - sautejarà
+    - sautejaram
+    - sautejaratz
+    - sautejaràn
+    futur anterior:
+    - aurè sautejat
+    - auràs sautejat
+    - aurà sautejat
+    - aurem sautejat
+    - auretz sautejat
+    - auràn sautejat
+  subjunctiu:
+    present:
+    - sautejaria
+    - sautejaries
+    - sautejarie
+    - sautejaríem
+    - sautejaríetz
+    - sautejarien
+    passat compausat:
+    - auria sautejat
+    - auries sautejat
+    - aurie sautejat
+    - auríem sautejat
+    - auríetz sautejat
+    - aurien sautejat
+  imperatiu:
+    present:
+    - sauteja
+    - sauteges
+    - sautege
+    - sautegem
+    - sautegetz
+    - sautegen
+    passat compausat:
+    - aja sautejat
+    - ages sautejat
+    - age sautejat
+    - ajam sautejat
+    - ajatz sautejat
+    - agen sautejat
+    imperfècte:
+    - sautegèssa
+    - sautegèsses
+    - sautegèsse
+    - sautegèssem
+    - sautegèssetz
+    - sautegèssen
+    plus-que-perfècte:
+    - auessa sautejat
+    - auesses sautejat
+    - auesse sautejat
+    - auéssem sautejat
+    - auéssetz sautejat
+    - auessen sautejat
+notes: ''

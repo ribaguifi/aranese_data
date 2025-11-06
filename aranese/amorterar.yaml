@@ -1,0 +1,105 @@
+verb: amorterar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - amortèri
+    - amortères
+    - amortère
+    - amorteram
+    - amorteratz
+    - amortèren
+    passat compausat:
+    - è amorterat
+    - as amorterat
+    - a amorterat
+    - auem amorterat
+    - auetz amorterat
+    - an amorterat
+    imperfècte:
+    - amorteraua o amorterava
+    - amorteraues o amorteraves
+    - amorteraue o amorterave
+    - amorteràuem o amorteràvem
+    - amorteràuetz o amorteràvetz
+    - amorterauen o amorteraven
+    plus-que-perfècte:
+    - auia amorterat
+    - auies amorterat
+    - auie amorterat
+    - auíem amorterat
+    - auíetz amorterat
+    - auien amorterat
+    preterit:
+    - amorterè
+    - amorterès o amorterères
+    - amorterèc
+    - amorterèrem
+    - amorterèretz
+    - amorterèren
+    preterit anterior:
+    - auí amorterat
+    - auís amorterat
+    - auec amorterat
+    - auérem amorterat
+    - auéretz amorterat
+    - auren amorterat
+    futur:
+    - amorterarè
+    - amorteraràs
+    - amorterarà
+    - amorteraram
+    - amorteraratz
+    - amorteraràn
+    futur anterior:
+    - aurè amorterat
+    - auràs amorterat
+    - aurà amorterat
+    - aurem amorterat
+    - auretz amorterat
+    - auràn amorterat
+  subjunctiu:
+    present:
+    - amorteraria
+    - amorteraries
+    - amorterarie
+    - amorteraríem
+    - amorteraríetz
+    - amorterarien
+    passat compausat:
+    - auria amorterat
+    - auries amorterat
+    - aurie amorterat
+    - auríem amorterat
+    - auríetz amorterat
+    - aurien amorterat
+  imperatiu:
+    present:
+    - amortèra
+    - amortères
+    - amortère
+    - amorterem
+    - amorteretz
+    - amortèren
+    passat compausat:
+    - aja amorterat
+    - ages amorterat
+    - age amorterat
+    - ajam amorterat
+    - ajatz amorterat
+    - agen amorterat
+    imperfècte:
+    - amorterèssa
+    - amorterèsses
+    - amorterèsse
+    - amorterèssem
+    - amorterèssetz
+    - amorterèssen
+    plus-que-perfècte:
+    - auessa amorterat
+    - auesses amorterat
+    - auesse amorterat
+    - auéssem amorterat
+    - auéssetz amorterat
+    - auessen amorterat
+notes: ''

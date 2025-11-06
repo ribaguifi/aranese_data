@@ -1,0 +1,105 @@
+verb: començar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - comenci
+    - comences
+    - comence
+    - començam
+    - començatz
+    - comencen
+    passat compausat:
+    - è començat
+    - as començat
+    - a començat
+    - auem començat
+    - auetz començat
+    - an començat
+    imperfècte:
+    - començaua o començava
+    - començaues o començaves
+    - començaue o començave
+    - començàuem o començàvem
+    - començàuetz o començàvetz
+    - començauen o començaven
+    plus-que-perfècte:
+    - auia començat
+    - auies començat
+    - auie començat
+    - auíem començat
+    - auíetz començat
+    - auien començat
+    preterit:
+    - comencè
+    - comencès o comencères
+    - comencèc
+    - comencèrem
+    - comencèretz
+    - comencèren
+    preterit anterior:
+    - auí començat
+    - auís començat
+    - auec començat
+    - auérem començat
+    - auéretz començat
+    - auren començat
+    futur:
+    - començarè
+    - començaràs
+    - començarà
+    - començaram
+    - començaratz
+    - començaràn
+    futur anterior:
+    - aurè començat
+    - auràs començat
+    - aurà començat
+    - aurem començat
+    - auretz començat
+    - auràn començat
+  subjunctiu:
+    present:
+    - començaria
+    - començaries
+    - començarie
+    - començaríem
+    - començaríetz
+    - començarien
+    passat compausat:
+    - auria començat
+    - auries començat
+    - aurie començat
+    - auríem començat
+    - auríetz començat
+    - aurien començat
+  imperatiu:
+    present:
+    - comença
+    - comences
+    - comence
+    - comencem
+    - comencetz
+    - comencen
+    passat compausat:
+    - aja començat
+    - ages començat
+    - age començat
+    - ajam començat
+    - ajatz començat
+    - agen començat
+    imperfècte:
+    - comencèssa
+    - comencèsses
+    - comencèsse
+    - comencèssem
+    - comencèssetz
+    - comencèssen
+    plus-que-perfècte:
+    - auessa començat
+    - auesses començat
+    - auesse començat
+    - auéssem començat
+    - auéssetz començat
+    - auessen començat
+notes: ''

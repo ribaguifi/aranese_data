@@ -1,0 +1,105 @@
+verb: endormir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - endormisqui
+    - endormisses
+    - endormís
+    - endormim
+    - endormitz
+    - endormissen
+    passat compausat:
+    - è endormit
+    - as endormit
+    - a endormit
+    - auem endormit
+    - auetz endormit
+    - an endormit
+    imperfècte:
+    - endormia o endormiva
+    - endormies o endormives
+    - endormie o endormive
+    - endormíem o endormívem
+    - endormíetz o endormívetz
+    - endormien o endormiven
+    plus-que-perfècte:
+    - auia endormit
+    - auies endormit
+    - auie endormit
+    - auíem endormit
+    - auíetz endormit
+    - auien endormit
+    preterit:
+    - endormí
+    - endormís o endormires
+    - endormic
+    - endormírem
+    - endormíretz
+    - endormiren
+    preterit anterior:
+    - auí endormit
+    - auís endormit
+    - auec endormit
+    - auérem endormit
+    - auéretz endormit
+    - auren endormit
+    futur:
+    - endormirè
+    - endormiràs
+    - endormirà
+    - endormiram
+    - endormiratz
+    - endormiràn
+    futur anterior:
+    - aurè endormit
+    - auràs endormit
+    - aurà endormit
+    - aurem endormit
+    - auretz endormit
+    - auràn endormit
+  subjunctiu:
+    present:
+    - endormiria
+    - endormiries
+    - endormirie
+    - endormiríem
+    - endormiríetz
+    - endormirien
+    passat compausat:
+    - auria endormit
+    - auries endormit
+    - aurie endormit
+    - auríem endormit
+    - auríetz endormit
+    - aurien endormit
+  imperatiu:
+    present:
+    - endormisca
+    - endormisques
+    - endormisque
+    - endormigam
+    - endormigatz
+    - endormisquen
+    passat compausat:
+    - aja endormit
+    - ages endormit
+    - age endormit
+    - ajam endormit
+    - ajatz endormit
+    - agen endormit
+    imperfècte:
+    - endormissa
+    - endormisses
+    - endormisse
+    - endormíssem
+    - endormíssetz
+    - endormissen
+    plus-que-perfècte:
+    - auessa endormit
+    - auesses endormit
+    - auesse endormit
+    - auéssem endormit
+    - auéssetz endormit
+    - auessen endormit
+notes: ''

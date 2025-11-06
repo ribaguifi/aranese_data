@@ -1,0 +1,105 @@
+verb: postular
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - postuli
+    - postules
+    - postule
+    - postulam
+    - postulatz
+    - postulen
+    passat compausat:
+    - è postulat
+    - as postulat
+    - a postulat
+    - auem postulat
+    - auetz postulat
+    - an postulat
+    imperfècte:
+    - postulaua o postulava
+    - postulaues o postulaves
+    - postulaue o postulave
+    - postulàuem o postulàvem
+    - postulàuetz o postulàvetz
+    - postulauen o postulaven
+    plus-que-perfècte:
+    - auia postulat
+    - auies postulat
+    - auie postulat
+    - auíem postulat
+    - auíetz postulat
+    - auien postulat
+    preterit:
+    - postulè
+    - postulès o postulères
+    - postulèc
+    - postulèrem
+    - postulèretz
+    - postulèren
+    preterit anterior:
+    - auí postulat
+    - auís postulat
+    - auec postulat
+    - auérem postulat
+    - auéretz postulat
+    - auren postulat
+    futur:
+    - postularè
+    - postularàs
+    - postularà
+    - postularam
+    - postularatz
+    - postularàn
+    futur anterior:
+    - aurè postulat
+    - auràs postulat
+    - aurà postulat
+    - aurem postulat
+    - auretz postulat
+    - auràn postulat
+  subjunctiu:
+    present:
+    - postularia
+    - postularies
+    - postularie
+    - postularíem
+    - postularíetz
+    - postularien
+    passat compausat:
+    - auria postulat
+    - auries postulat
+    - aurie postulat
+    - auríem postulat
+    - auríetz postulat
+    - aurien postulat
+  imperatiu:
+    present:
+    - postula
+    - postules
+    - postule
+    - postulem
+    - postuletz
+    - postulen
+    passat compausat:
+    - aja postulat
+    - ages postulat
+    - age postulat
+    - ajam postulat
+    - ajatz postulat
+    - agen postulat
+    imperfècte:
+    - postulèssa
+    - postulèsses
+    - postulèsse
+    - postulèssem
+    - postulèssetz
+    - postulèssen
+    plus-que-perfècte:
+    - auessa postulat
+    - auesses postulat
+    - auesse postulat
+    - auéssem postulat
+    - auéssetz postulat
+    - auessen postulat
+notes: ''

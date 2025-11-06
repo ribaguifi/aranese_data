@@ -1,0 +1,105 @@
+verb: modular
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - moduli
+    - modules
+    - module
+    - modulam
+    - modulatz
+    - modulen
+    passat compausat:
+    - è modulat
+    - as modulat
+    - a modulat
+    - auem modulat
+    - auetz modulat
+    - an modulat
+    imperfècte:
+    - modulaua o modulava
+    - modulaues o modulaves
+    - modulaue o modulave
+    - modulàuem o modulàvem
+    - modulàuetz o modulàvetz
+    - modulauen o modulaven
+    plus-que-perfècte:
+    - auia modulat
+    - auies modulat
+    - auie modulat
+    - auíem modulat
+    - auíetz modulat
+    - auien modulat
+    preterit:
+    - modulè
+    - modulès o modulères
+    - modulèc
+    - modulèrem
+    - modulèretz
+    - modulèren
+    preterit anterior:
+    - auí modulat
+    - auís modulat
+    - auec modulat
+    - auérem modulat
+    - auéretz modulat
+    - auren modulat
+    futur:
+    - modularè
+    - modularàs
+    - modularà
+    - modularam
+    - modularatz
+    - modularàn
+    futur anterior:
+    - aurè modulat
+    - auràs modulat
+    - aurà modulat
+    - aurem modulat
+    - auretz modulat
+    - auràn modulat
+  subjunctiu:
+    present:
+    - modularia
+    - modularies
+    - modularie
+    - modularíem
+    - modularíetz
+    - modularien
+    passat compausat:
+    - auria modulat
+    - auries modulat
+    - aurie modulat
+    - auríem modulat
+    - auríetz modulat
+    - aurien modulat
+  imperatiu:
+    present:
+    - modula
+    - modules
+    - module
+    - modulem
+    - moduletz
+    - modulen
+    passat compausat:
+    - aja modulat
+    - ages modulat
+    - age modulat
+    - ajam modulat
+    - ajatz modulat
+    - agen modulat
+    imperfècte:
+    - modulèssa
+    - modulèsses
+    - modulèsse
+    - modulèssem
+    - modulèssetz
+    - modulèssen
+    plus-que-perfècte:
+    - auessa modulat
+    - auesses modulat
+    - auesse modulat
+    - auéssem modulat
+    - auéssetz modulat
+    - auessen modulat
+notes: ''

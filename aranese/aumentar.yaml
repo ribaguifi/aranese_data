@@ -1,0 +1,105 @@
+verb: aumentar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aumenti
+    - aumentes
+    - aumente
+    - aumentam
+    - aumentatz
+    - aumenten
+    passat compausat:
+    - è aumentat
+    - as aumentat
+    - a aumentat
+    - auem aumentat
+    - auetz aumentat
+    - an aumentat
+    imperfècte:
+    - aumentaua o aumentava
+    - aumentaues o aumentaves
+    - aumentaue o aumentave
+    - aumentàuem o aumentàvem
+    - aumentàuetz o aumentàvetz
+    - aumentauen o aumentaven
+    plus-que-perfècte:
+    - auia aumentat
+    - auies aumentat
+    - auie aumentat
+    - auíem aumentat
+    - auíetz aumentat
+    - auien aumentat
+    preterit:
+    - aumentè
+    - aumentès o aumentères
+    - aumentèc
+    - aumentèrem
+    - aumentèretz
+    - aumentèren
+    preterit anterior:
+    - auí aumentat
+    - auís aumentat
+    - auec aumentat
+    - auérem aumentat
+    - auéretz aumentat
+    - auren aumentat
+    futur:
+    - aumentarè
+    - aumentaràs
+    - aumentarà
+    - aumentaram
+    - aumentaratz
+    - aumentaràn
+    futur anterior:
+    - aurè aumentat
+    - auràs aumentat
+    - aurà aumentat
+    - aurem aumentat
+    - auretz aumentat
+    - auràn aumentat
+  subjunctiu:
+    present:
+    - aumentaria
+    - aumentaries
+    - aumentarie
+    - aumentaríem
+    - aumentaríetz
+    - aumentarien
+    passat compausat:
+    - auria aumentat
+    - auries aumentat
+    - aurie aumentat
+    - auríem aumentat
+    - auríetz aumentat
+    - aurien aumentat
+  imperatiu:
+    present:
+    - aumenta
+    - aumentes
+    - aumente
+    - aumentem
+    - aumentetz
+    - aumenten
+    passat compausat:
+    - aja aumentat
+    - ages aumentat
+    - age aumentat
+    - ajam aumentat
+    - ajatz aumentat
+    - agen aumentat
+    imperfècte:
+    - aumentèssa
+    - aumentèsses
+    - aumentèsse
+    - aumentèssem
+    - aumentèssetz
+    - aumentèssen
+    plus-que-perfècte:
+    - auessa aumentat
+    - auesses aumentat
+    - auesse aumentat
+    - auéssem aumentat
+    - auéssetz aumentat
+    - auessen aumentat
+notes: ''

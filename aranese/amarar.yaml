@@ -1,0 +1,105 @@
+verb: amarar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - amari
+    - amares
+    - amare
+    - amaram
+    - amaratz
+    - amaren
+    passat compausat:
+    - è amarat
+    - as amarat
+    - a amarat
+    - auem amarat
+    - auetz amarat
+    - an amarat
+    imperfècte:
+    - amaraua o amarava
+    - amaraues o amaraves
+    - amaraue o amarave
+    - amaràuem o amaràvem
+    - amaràuetz o amaràvetz
+    - amarauen o amaraven
+    plus-que-perfècte:
+    - auia amarat
+    - auies amarat
+    - auie amarat
+    - auíem amarat
+    - auíetz amarat
+    - auien amarat
+    preterit:
+    - amarè
+    - amarès o amarères
+    - amarèc
+    - amarèrem
+    - amarèretz
+    - amarèren
+    preterit anterior:
+    - auí amarat
+    - auís amarat
+    - auec amarat
+    - auérem amarat
+    - auéretz amarat
+    - auren amarat
+    futur:
+    - amararè
+    - amararàs
+    - amararà
+    - amararam
+    - amararatz
+    - amararàn
+    futur anterior:
+    - aurè amarat
+    - auràs amarat
+    - aurà amarat
+    - aurem amarat
+    - auretz amarat
+    - auràn amarat
+  subjunctiu:
+    present:
+    - amararia
+    - amararies
+    - amararie
+    - amararíem
+    - amararíetz
+    - amararien
+    passat compausat:
+    - auria amarat
+    - auries amarat
+    - aurie amarat
+    - auríem amarat
+    - auríetz amarat
+    - aurien amarat
+  imperatiu:
+    present:
+    - amara
+    - amares
+    - amare
+    - amarem
+    - amaretz
+    - amaren
+    passat compausat:
+    - aja amarat
+    - ages amarat
+    - age amarat
+    - ajam amarat
+    - ajatz amarat
+    - agen amarat
+    imperfècte:
+    - amarèssa
+    - amarèsses
+    - amarèsse
+    - amarèssem
+    - amarèssetz
+    - amarèssen
+    plus-que-perfècte:
+    - auessa amarat
+    - auesses amarat
+    - auesse amarat
+    - auéssem amarat
+    - auéssetz amarat
+    - auessen amarat
+notes: ''

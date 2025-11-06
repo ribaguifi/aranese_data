@@ -1,0 +1,105 @@
+verb: desgelar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desgèli
+    - desgèles
+    - desgèle
+    - desgelam
+    - desgelatz
+    - desgèlen
+    passat compausat:
+    - è desgelat
+    - as desgelat
+    - a desgelat
+    - auem desgelat
+    - auetz desgelat
+    - an desgelat
+    imperfècte:
+    - desgelaua o desgelava
+    - desgelaues o desgelaves
+    - desgelaue o desgelave
+    - desgelàuem o desgelàvem
+    - desgelàuetz o desgelàvetz
+    - desgelauen o desgelaven
+    plus-que-perfècte:
+    - auia desgelat
+    - auies desgelat
+    - auie desgelat
+    - auíem desgelat
+    - auíetz desgelat
+    - auien desgelat
+    preterit:
+    - desgelè
+    - desgelès o desgelères
+    - desgelèc
+    - desgelèrem
+    - desgelèretz
+    - desgelèren
+    preterit anterior:
+    - auí desgelat
+    - auís desgelat
+    - auec desgelat
+    - auérem desgelat
+    - auéretz desgelat
+    - auren desgelat
+    futur:
+    - desgelarè
+    - desgelaràs
+    - desgelarà
+    - desgelaram
+    - desgelaratz
+    - desgelaràn
+    futur anterior:
+    - aurè desgelat
+    - auràs desgelat
+    - aurà desgelat
+    - aurem desgelat
+    - auretz desgelat
+    - auràn desgelat
+  subjunctiu:
+    present:
+    - desgelaria
+    - desgelaries
+    - desgelarie
+    - desgelaríem
+    - desgelaríetz
+    - desgelarien
+    passat compausat:
+    - auria desgelat
+    - auries desgelat
+    - aurie desgelat
+    - auríem desgelat
+    - auríetz desgelat
+    - aurien desgelat
+  imperatiu:
+    present:
+    - desgèla
+    - desgèles
+    - desgèle
+    - desgelem
+    - desgeletz
+    - desgèlen
+    passat compausat:
+    - aja desgelat
+    - ages desgelat
+    - age desgelat
+    - ajam desgelat
+    - ajatz desgelat
+    - agen desgelat
+    imperfècte:
+    - desgelèssa
+    - desgelèsses
+    - desgelèsse
+    - desgelèssem
+    - desgelèssetz
+    - desgelèssen
+    plus-que-perfècte:
+    - auessa desgelat
+    - auesses desgelat
+    - auesse desgelat
+    - auéssem desgelat
+    - auéssetz desgelat
+    - auessen desgelat
+notes: ''

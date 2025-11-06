@@ -1,0 +1,105 @@
+verb: trambalejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - trambalegi
+    - trambaleges
+    - trambalege
+    - trambalejam
+    - trambalejatz
+    - trambalegen
+    passat compausat:
+    - è trambalejat
+    - as trambalejat
+    - a trambalejat
+    - auem trambalejat
+    - auetz trambalejat
+    - an trambalejat
+    imperfècte:
+    - trambalejaua o trambalejava
+    - trambalejaues o trambalejaves
+    - trambalejaue o trambalejave
+    - trambalejàuem o trambalejàvem
+    - trambalejàuetz o trambalejàvetz
+    - trambalejauen o trambalejaven
+    plus-que-perfècte:
+    - auia trambalejat
+    - auies trambalejat
+    - auie trambalejat
+    - auíem trambalejat
+    - auíetz trambalejat
+    - auien trambalejat
+    preterit:
+    - trambalegè
+    - trambalegès o trambalegères
+    - trambalegèc
+    - trambalegèrem
+    - trambalegèretz
+    - trambalegèren
+    preterit anterior:
+    - auí trambalejat
+    - auís trambalejat
+    - auec trambalejat
+    - auérem trambalejat
+    - auéretz trambalejat
+    - auren trambalejat
+    futur:
+    - trambalejarè
+    - trambalejaràs
+    - trambalejarà
+    - trambalejaram
+    - trambalejaratz
+    - trambalejaràn
+    futur anterior:
+    - aurè trambalejat
+    - auràs trambalejat
+    - aurà trambalejat
+    - aurem trambalejat
+    - auretz trambalejat
+    - auràn trambalejat
+  subjunctiu:
+    present:
+    - trambalejaria
+    - trambalejaries
+    - trambalejarie
+    - trambalejaríem
+    - trambalejaríetz
+    - trambalejarien
+    passat compausat:
+    - auria trambalejat
+    - auries trambalejat
+    - aurie trambalejat
+    - auríem trambalejat
+    - auríetz trambalejat
+    - aurien trambalejat
+  imperatiu:
+    present:
+    - trambaleja
+    - trambaleges
+    - trambalege
+    - trambalegem
+    - trambalegetz
+    - trambalegen
+    passat compausat:
+    - aja trambalejat
+    - ages trambalejat
+    - age trambalejat
+    - ajam trambalejat
+    - ajatz trambalejat
+    - agen trambalejat
+    imperfècte:
+    - trambalegèssa
+    - trambalegèsses
+    - trambalegèsse
+    - trambalegèssem
+    - trambalegèssetz
+    - trambalegèssen
+    plus-que-perfècte:
+    - auessa trambalejat
+    - auesses trambalejat
+    - auesse trambalejat
+    - auéssem trambalejat
+    - auéssetz trambalejat
+    - auessen trambalejat
+notes: ''

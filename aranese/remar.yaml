@@ -1,0 +1,105 @@
+verb: remar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - remi
+    - remes
+    - reme
+    - remam
+    - rematz
+    - remen
+    passat compausat:
+    - è remat
+    - as remat
+    - a remat
+    - auem remat
+    - auetz remat
+    - an remat
+    imperfècte:
+    - remaua o remava
+    - remaues o remaves
+    - remaue o remave
+    - remàuem o remàvem
+    - remàuetz o remàvetz
+    - remauen o remaven
+    plus-que-perfècte:
+    - auia remat
+    - auies remat
+    - auie remat
+    - auíem remat
+    - auíetz remat
+    - auien remat
+    preterit:
+    - remè
+    - remès o remères
+    - remèc
+    - remèrem
+    - remèretz
+    - remèren
+    preterit anterior:
+    - auí remat
+    - auís remat
+    - auec remat
+    - auérem remat
+    - auéretz remat
+    - auren remat
+    futur:
+    - remarè
+    - remaràs
+    - remarà
+    - remaram
+    - remaratz
+    - remaràn
+    futur anterior:
+    - aurè remat
+    - auràs remat
+    - aurà remat
+    - aurem remat
+    - auretz remat
+    - auràn remat
+  imperatiu:
+    present:
+    - rema
+    - remes
+    - reme
+    - remem
+    - remetz
+    - remen
+    passat compausat:
+    - aja remat
+    - ages remat
+    - age remat
+    - ajam remat
+    - ajatz remat
+    - agen remat
+    imperfècte:
+    - remèssa
+    - remèsses
+    - remèsse
+    - remèssem
+    - remèssetz
+    - remèssen
+    plus-que-perfècte:
+    - auessa remat
+    - auesses remat
+    - auesse remat
+    - auéssem remat
+    - auéssetz remat
+    - auessen remat
+  subjunctiu:
+    present:
+    - remaria
+    - remaries
+    - remarie
+    - remaríem
+    - remaríetz
+    - remarien
+    passat compausat:
+    - auria remat
+    - auries remat
+    - aurie remat
+    - auríem remat
+    - auríetz remat
+    - aurien remat
+notes: ''

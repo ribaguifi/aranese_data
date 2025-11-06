@@ -1,0 +1,105 @@
+verb: botjar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - botgi
+    - botges
+    - botge
+    - botjam
+    - botjatz
+    - botgen
+    passat compausat:
+    - è botjat
+    - as botjat
+    - a botjat
+    - auem botjat
+    - auetz botjat
+    - an botjat
+    imperfècte:
+    - botjaua o botjava
+    - botjaues o botjaves
+    - botjaue o botjave
+    - botjàuem o botjàvem
+    - botjàuetz o botjàvetz
+    - botjauen o botjaven
+    plus-que-perfècte:
+    - auia botjat
+    - auies botjat
+    - auie botjat
+    - auíem botjat
+    - auíetz botjat
+    - auien botjat
+    preterit:
+    - botgè
+    - botgès o botgères
+    - botgèc
+    - botgèrem
+    - botgèretz
+    - botgèren
+    preterit anterior:
+    - auí botjat
+    - auís botjat
+    - auec botjat
+    - auérem botjat
+    - auéretz botjat
+    - auren botjat
+    futur:
+    - botjarè
+    - botjaràs
+    - botjarà
+    - botjaram
+    - botjaratz
+    - botjaràn
+    futur anterior:
+    - aurè botjat
+    - auràs botjat
+    - aurà botjat
+    - aurem botjat
+    - auretz botjat
+    - auràn botjat
+  subjunctiu:
+    present:
+    - botjaria
+    - botjaries
+    - botjarie
+    - botjaríem
+    - botjaríetz
+    - botjarien
+    passat compausat:
+    - auria botjat
+    - auries botjat
+    - aurie botjat
+    - auríem botjat
+    - auríetz botjat
+    - aurien botjat
+  imperatiu:
+    present:
+    - botja
+    - botges
+    - botge
+    - botgem
+    - botgetz
+    - botgen
+    passat compausat:
+    - aja botjat
+    - ages botjat
+    - age botjat
+    - ajam botjat
+    - ajatz botjat
+    - agen botjat
+    imperfècte:
+    - botgèssa
+    - botgèsses
+    - botgèsse
+    - botgèssem
+    - botgèssetz
+    - botgèssen
+    plus-que-perfècte:
+    - auessa botjat
+    - auesses botjat
+    - auesse botjat
+    - auéssem botjat
+    - auéssetz botjat
+    - auessen botjat
+notes: ''

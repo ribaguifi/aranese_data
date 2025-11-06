@@ -1,0 +1,105 @@
+verb: crestar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - cresti
+    - crestes
+    - creste
+    - crestam
+    - crestatz
+    - cresten
+    passat compausat:
+    - è crestat
+    - as crestat
+    - a crestat
+    - auem crestat
+    - auetz crestat
+    - an crestat
+    imperfècte:
+    - crestaua o crestava
+    - crestaues o crestaves
+    - crestaue o crestave
+    - crestàuem o crestàvem
+    - crestàuetz o crestàvetz
+    - crestauen o crestaven
+    plus-que-perfècte:
+    - auia crestat
+    - auies crestat
+    - auie crestat
+    - auíem crestat
+    - auíetz crestat
+    - auien crestat
+    preterit:
+    - crestè
+    - crestès o crestères
+    - crestèc
+    - crestèrem
+    - crestèretz
+    - crestèren
+    preterit anterior:
+    - auí crestat
+    - auís crestat
+    - auec crestat
+    - auérem crestat
+    - auéretz crestat
+    - auren crestat
+    futur:
+    - crestarè
+    - crestaràs
+    - crestarà
+    - crestaram
+    - crestaratz
+    - crestaràn
+    futur anterior:
+    - aurè crestat
+    - auràs crestat
+    - aurà crestat
+    - aurem crestat
+    - auretz crestat
+    - auràn crestat
+  subjunctiu:
+    present:
+    - crestaria
+    - crestaries
+    - crestarie
+    - crestaríem
+    - crestaríetz
+    - crestarien
+    passat compausat:
+    - auria crestat
+    - auries crestat
+    - aurie crestat
+    - auríem crestat
+    - auríetz crestat
+    - aurien crestat
+  imperatiu:
+    present:
+    - cresta
+    - crestes
+    - creste
+    - crestem
+    - crestetz
+    - cresten
+    passat compausat:
+    - aja crestat
+    - ages crestat
+    - age crestat
+    - ajam crestat
+    - ajatz crestat
+    - agen crestat
+    imperfècte:
+    - crestèssa
+    - crestèsses
+    - crestèsse
+    - crestèssem
+    - crestèssetz
+    - crestèssen
+    plus-que-perfècte:
+    - auessa crestat
+    - auesses crestat
+    - auesse crestat
+    - auéssem crestat
+    - auéssetz crestat
+    - auessen crestat
+notes: ''

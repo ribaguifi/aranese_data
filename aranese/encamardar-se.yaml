@@ -1,0 +1,105 @@
+verb: encamardar-se
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - m' encamardi
+    - t' encamardes
+    - s' encamarde
+    - mos encamardam
+    - vos encamardatz
+    - s' encamarden
+    passat compausat:
+    - m' è encamardat
+    - t' as encamardat
+    - s' a encamardat
+    - mos auem encamardat
+    - vos auetz encamardat
+    - s' an encamardat
+    imperfècte:
+    - m' encamardaua o encamardava
+    - t' encamardaues o encamardaves
+    - s' encamardaue o encamardave
+    - mos encamardàuem o encamardàvem
+    - vos encamardàuetz o encamardàvetz
+    - s' encamardauen o encamardaven
+    plus-que-perfècte:
+    - m' auia encamardat
+    - t' auies encamardat
+    - s' auie encamardat
+    - mos auíem encamardat
+    - vos auíetz encamardat
+    - s' auien encamardat
+    preterit:
+    - m' encamardè
+    - t' encamardès o encamardères
+    - s' encamardèc
+    - mos encamardèrem
+    - vos encamardèretz
+    - s' encamardèren
+    preterit anterior:
+    - m' auí encamardat
+    - t' auís encamardat
+    - s' auec encamardat
+    - mos auérem encamardat
+    - vos auéretz encamardat
+    - s' auren encamardat
+    futur:
+    - m' encamardarè
+    - t' encamardaràs
+    - s' encamardarà
+    - mos encamardaram
+    - vos encamardaratz
+    - s' encamardaràn
+    futur anterior:
+    - m' aurè encamardat
+    - t' auràs encamardat
+    - s' aurà encamardat
+    - mos aurem encamardat
+    - vos auretz encamardat
+    - s' auràn encamardat
+  subjunctiu:
+    present:
+    - m' encamardaria
+    - t' encamardaries
+    - s' encamardarie
+    - mos encamardaríem
+    - vos encamardaríetz
+    - s' encamardarien
+    passat compausat:
+    - m' auria encamardat
+    - t' auries encamardat
+    - s' aurie encamardat
+    - mos auríem encamardat
+    - vos auríetz encamardat
+    - s' aurien encamardat
+  imperatiu:
+    present:
+    - m' encamarda
+    - t' encamardes
+    - s' encamarde
+    - mos encamardem
+    - vos encamardetz
+    - s' encamarden
+    passat compausat:
+    - m' aja encamardat
+    - t' ages encamardat
+    - s' age encamardat
+    - mos ajam encamardat
+    - vos ajatz encamardat
+    - s' agen encamardat
+    imperfècte:
+    - m' encamardèssa
+    - t' encamardèsses
+    - s' encamardèsse
+    - mos encamardèssem
+    - vos encamardèssetz
+    - s' encamardèssen
+    plus-que-perfècte:
+    - m' auessa encamardat
+    - t' auesses encamardat
+    - s' auesse encamardat
+    - mos auéssem encamardat
+    - vos auéssetz encamardat
+    - s' auessen encamardat
+notes: ''

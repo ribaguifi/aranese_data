@@ -1,0 +1,105 @@
+verb: aprovedir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aprovedisqui
+    - aprovedisses
+    - aprovedís
+    - aprovedim
+    - aproveditz
+    - aprovedissen
+    passat compausat:
+    - è aprovedit
+    - as aprovedit
+    - a aprovedit
+    - auem aprovedit
+    - auetz aprovedit
+    - an aprovedit
+    imperfècte:
+    - aprovedia o aprovediva
+    - aprovedies o aprovedives
+    - aprovedie o aprovedive
+    - aprovedíem o aprovedívem
+    - aprovedíetz o aprovedívetz
+    - aprovedien o aprovediven
+    plus-que-perfècte:
+    - auia aprovedit
+    - auies aprovedit
+    - auie aprovedit
+    - auíem aprovedit
+    - auíetz aprovedit
+    - auien aprovedit
+    preterit:
+    - aprovedí
+    - aprovedís o aprovedires
+    - aprovedic
+    - aprovedírem
+    - aprovedíretz
+    - aprovediren
+    preterit anterior:
+    - auí aprovedit
+    - auís aprovedit
+    - auec aprovedit
+    - auérem aprovedit
+    - auéretz aprovedit
+    - auren aprovedit
+    futur:
+    - aprovedirè
+    - aprovediràs
+    - aprovedirà
+    - aprovediram
+    - aprovediratz
+    - aprovediràn
+    futur anterior:
+    - aurè aprovedit
+    - auràs aprovedit
+    - aurà aprovedit
+    - aurem aprovedit
+    - auretz aprovedit
+    - auràn aprovedit
+  subjunctiu:
+    present:
+    - aprovediria
+    - aprovediries
+    - aprovedirie
+    - aprovediríem
+    - aprovediríetz
+    - aprovedirien
+    passat compausat:
+    - auria aprovedit
+    - auries aprovedit
+    - aurie aprovedit
+    - auríem aprovedit
+    - auríetz aprovedit
+    - aurien aprovedit
+  imperatiu:
+    present:
+    - aprovedisca
+    - aprovedisques
+    - aprovedisque
+    - aprovedigam
+    - aprovedigatz
+    - aprovedisquen
+    passat compausat:
+    - aja aprovedit
+    - ages aprovedit
+    - age aprovedit
+    - ajam aprovedit
+    - ajatz aprovedit
+    - agen aprovedit
+    imperfècte:
+    - aprovedissa
+    - aprovedisses
+    - aprovedisse
+    - aprovedíssem
+    - aprovedíssetz
+    - aprovedissen
+    plus-que-perfècte:
+    - auessa aprovedit
+    - auesses aprovedit
+    - auesse aprovedit
+    - auéssem aprovedit
+    - auéssetz aprovedit
+    - auessen aprovedit
+notes: ''

@@ -1,0 +1,105 @@
+verb: amortar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - amòrti
+    - amòrtes
+    - amòrte
+    - amortam
+    - amortatz
+    - amòrten
+    passat compausat:
+    - è amortat
+    - as amortat
+    - a amortat
+    - auem amortat
+    - auetz amortat
+    - an amortat
+    imperfècte:
+    - amortaua o amortava
+    - amortaues o amortaves
+    - amortaue o amortave
+    - amortàuem o amortàvem
+    - amortàuetz o amortàvetz
+    - amortauen o amortaven
+    plus-que-perfècte:
+    - auia amortat
+    - auies amortat
+    - auie amortat
+    - auíem amortat
+    - auíetz amortat
+    - auien amortat
+    preterit:
+    - amortè
+    - amortès o amortères
+    - amortèc
+    - amortèrem
+    - amortèretz
+    - amortèren
+    preterit anterior:
+    - auí amortat
+    - auís amortat
+    - auec amortat
+    - auérem amortat
+    - auéretz amortat
+    - auren amortat
+    futur:
+    - amortarè
+    - amortaràs
+    - amortarà
+    - amortaram
+    - amortaratz
+    - amortaràn
+    futur anterior:
+    - aurè amortat
+    - auràs amortat
+    - aurà amortat
+    - aurem amortat
+    - auretz amortat
+    - auràn amortat
+  subjunctiu:
+    present:
+    - amortaria
+    - amortaries
+    - amortarie
+    - amortaríem
+    - amortaríetz
+    - amortarien
+    passat compausat:
+    - auria amortat
+    - auries amortat
+    - aurie amortat
+    - auríem amortat
+    - auríetz amortat
+    - aurien amortat
+  imperatiu:
+    present:
+    - amòrta
+    - amòrtes
+    - amòrte
+    - amortem
+    - amortetz
+    - amòrten
+    passat compausat:
+    - aja amortat
+    - ages amortat
+    - age amortat
+    - ajam amortat
+    - ajatz amortat
+    - agen amortat
+    imperfècte:
+    - amortèssa
+    - amortèsses
+    - amortèsse
+    - amortèssem
+    - amortèssetz
+    - amortèssen
+    plus-que-perfècte:
+    - auessa amortat
+    - auesses amortat
+    - auesse amortat
+    - auéssem amortat
+    - auéssetz amortat
+    - auessen amortat
+notes: ''

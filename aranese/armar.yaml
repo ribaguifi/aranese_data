@@ -1,0 +1,105 @@
+verb: armar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - armi
+    - armes
+    - arme
+    - armam
+    - armatz
+    - armen
+    passat compausat:
+    - è armat
+    - as armat
+    - a armat
+    - auem armat
+    - auetz armat
+    - an armat
+    imperfècte:
+    - armaua o armava
+    - armaues o armaves
+    - armaue o armave
+    - armàuem o armàvem
+    - armàuetz o armàvetz
+    - armauen o armaven
+    plus-que-perfècte:
+    - auia armat
+    - auies armat
+    - auie armat
+    - auíem armat
+    - auíetz armat
+    - auien armat
+    preterit:
+    - armè
+    - armès o armères
+    - armèc
+    - armèrem
+    - armèretz
+    - armèren
+    preterit anterior:
+    - auí armat
+    - auís armat
+    - auec armat
+    - auérem armat
+    - auéretz armat
+    - auren armat
+    futur:
+    - armarè
+    - armaràs
+    - armarà
+    - armaram
+    - armaratz
+    - armaràn
+    futur anterior:
+    - aurè armat
+    - auràs armat
+    - aurà armat
+    - aurem armat
+    - auretz armat
+    - auràn armat
+  subjunctiu:
+    present:
+    - armaria
+    - armaries
+    - armarie
+    - armaríem
+    - armaríetz
+    - armarien
+    passat compausat:
+    - auria armat
+    - auries armat
+    - aurie armat
+    - auríem armat
+    - auríetz armat
+    - aurien armat
+  imperatiu:
+    present:
+    - arma
+    - armes
+    - arme
+    - armem
+    - armetz
+    - armen
+    passat compausat:
+    - aja armat
+    - ages armat
+    - age armat
+    - ajam armat
+    - ajatz armat
+    - agen armat
+    imperfècte:
+    - armèssa
+    - armèsses
+    - armèsse
+    - armèssem
+    - armèssetz
+    - armèssen
+    plus-que-perfècte:
+    - auessa armat
+    - auesses armat
+    - auesse armat
+    - auéssem armat
+    - auéssetz armat
+    - auessen armat
+notes: ''

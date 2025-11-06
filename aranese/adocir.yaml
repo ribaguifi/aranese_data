@@ -1,0 +1,105 @@
+verb: adocir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - adocisqui
+    - adocisses
+    - adocís
+    - adocim
+    - adocitz
+    - adocissen
+    passat compausat:
+    - è adocit
+    - as adocit
+    - a adocit
+    - auem adocit
+    - auetz adocit
+    - an adocit
+    imperfècte:
+    - adocia o adociva
+    - adocies o adocives
+    - adocie o adocive
+    - adocíem o adocívem
+    - adocíetz o adocívetz
+    - adocien o adociven
+    plus-que-perfècte:
+    - auia adocit
+    - auies adocit
+    - auie adocit
+    - auíem adocit
+    - auíetz adocit
+    - auien adocit
+    preterit:
+    - adocí
+    - adocís o adocires
+    - adocic
+    - adocírem
+    - adocíretz
+    - adociren
+    preterit anterior:
+    - auí adocit
+    - auís adocit
+    - auec adocit
+    - auérem adocit
+    - auéretz adocit
+    - auren adocit
+    futur:
+    - adocirè
+    - adociràs
+    - adocirà
+    - adociram
+    - adociratz
+    - adociràn
+    futur anterior:
+    - aurè adocit
+    - auràs adocit
+    - aurà adocit
+    - aurem adocit
+    - auretz adocit
+    - auràn adocit
+  subjunctiu:
+    present:
+    - adociria
+    - adociries
+    - adocirie
+    - adociríem
+    - adociríetz
+    - adocirien
+    passat compausat:
+    - auria adocit
+    - auries adocit
+    - aurie adocit
+    - auríem adocit
+    - auríetz adocit
+    - aurien adocit
+  imperatiu:
+    present:
+    - adocisca
+    - adocisques
+    - adocisque
+    - adocigam
+    - adocigatz
+    - adocisquen
+    passat compausat:
+    - aja adocit
+    - ages adocit
+    - age adocit
+    - ajam adocit
+    - ajatz adocit
+    - agen adocit
+    imperfècte:
+    - adocissa
+    - adocisses
+    - adocisse
+    - adocíssem
+    - adocíssetz
+    - adocissen
+    plus-que-perfècte:
+    - auessa adocit
+    - auesses adocit
+    - auesse adocit
+    - auéssem adocit
+    - auéssetz adocit
+    - auessen adocit
+notes: ''

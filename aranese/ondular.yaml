@@ -1,0 +1,105 @@
+verb: ondular
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - onduli
+    - ondules
+    - ondule
+    - ondulam
+    - ondulatz
+    - ondulen
+    passat compausat:
+    - è ondulat
+    - as ondulat
+    - a ondulat
+    - auem ondulat
+    - auetz ondulat
+    - an ondulat
+    imperfècte:
+    - ondulaua o ondulava
+    - ondulaues o ondulaves
+    - ondulaue o ondulave
+    - ondulàuem o ondulàvem
+    - ondulàuetz o ondulàvetz
+    - ondulauen o ondulaven
+    plus-que-perfècte:
+    - auia ondulat
+    - auies ondulat
+    - auie ondulat
+    - auíem ondulat
+    - auíetz ondulat
+    - auien ondulat
+    preterit:
+    - ondulè
+    - ondulès o ondulères
+    - ondulèc
+    - ondulèrem
+    - ondulèretz
+    - ondulèren
+    preterit anterior:
+    - auí ondulat
+    - auís ondulat
+    - auec ondulat
+    - auérem ondulat
+    - auéretz ondulat
+    - auren ondulat
+    futur:
+    - ondularè
+    - ondularàs
+    - ondularà
+    - ondularam
+    - ondularatz
+    - ondularàn
+    futur anterior:
+    - aurè ondulat
+    - auràs ondulat
+    - aurà ondulat
+    - aurem ondulat
+    - auretz ondulat
+    - auràn ondulat
+  subjunctiu:
+    present:
+    - ondularia
+    - ondularies
+    - ondularie
+    - ondularíem
+    - ondularíetz
+    - ondularien
+    passat compausat:
+    - auria ondulat
+    - auries ondulat
+    - aurie ondulat
+    - auríem ondulat
+    - auríetz ondulat
+    - aurien ondulat
+  imperatiu:
+    present:
+    - ondula
+    - ondules
+    - ondule
+    - ondulem
+    - onduletz
+    - ondulen
+    passat compausat:
+    - aja ondulat
+    - ages ondulat
+    - age ondulat
+    - ajam ondulat
+    - ajatz ondulat
+    - agen ondulat
+    imperfècte:
+    - ondulèssa
+    - ondulèsses
+    - ondulèsse
+    - ondulèssem
+    - ondulèssetz
+    - ondulèssen
+    plus-que-perfècte:
+    - auessa ondulat
+    - auesses ondulat
+    - auesse ondulat
+    - auéssem ondulat
+    - auéssetz ondulat
+    - auessen ondulat
+notes: ''

@@ -1,0 +1,105 @@
+verb: plastrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - plastri
+    - plastres
+    - plastre
+    - plastram
+    - plastratz
+    - plastren
+    passat compausat:
+    - è plastrat
+    - as plastrat
+    - a plastrat
+    - auem plastrat
+    - auetz plastrat
+    - an plastrat
+    imperfècte:
+    - plastraua o plastrava
+    - plastraues o plastraves
+    - plastraue o plastrave
+    - plastràuem o plastràvem
+    - plastràuetz o plastràvetz
+    - plastrauen o plastraven
+    plus-que-perfècte:
+    - auia plastrat
+    - auies plastrat
+    - auie plastrat
+    - auíem plastrat
+    - auíetz plastrat
+    - auien plastrat
+    preterit:
+    - plastrè
+    - plastrès o plastrères
+    - plastrèc
+    - plastrèrem
+    - plastrèretz
+    - plastrèren
+    preterit anterior:
+    - auí plastrat
+    - auís plastrat
+    - auec plastrat
+    - auérem plastrat
+    - auéretz plastrat
+    - auren plastrat
+    futur:
+    - plastrarè
+    - plastraràs
+    - plastrarà
+    - plastraram
+    - plastraratz
+    - plastraràn
+    futur anterior:
+    - aurè plastrat
+    - auràs plastrat
+    - aurà plastrat
+    - aurem plastrat
+    - auretz plastrat
+    - auràn plastrat
+  subjunctiu:
+    present:
+    - plastraria
+    - plastraries
+    - plastrarie
+    - plastraríem
+    - plastraríetz
+    - plastrarien
+    passat compausat:
+    - auria plastrat
+    - auries plastrat
+    - aurie plastrat
+    - auríem plastrat
+    - auríetz plastrat
+    - aurien plastrat
+  imperatiu:
+    present:
+    - plastra
+    - plastres
+    - plastre
+    - plastrem
+    - plastretz
+    - plastren
+    passat compausat:
+    - aja plastrat
+    - ages plastrat
+    - age plastrat
+    - ajam plastrat
+    - ajatz plastrat
+    - agen plastrat
+    imperfècte:
+    - plastrèssa
+    - plastrèsses
+    - plastrèsse
+    - plastrèssem
+    - plastrèssetz
+    - plastrèssen
+    plus-que-perfècte:
+    - auessa plastrat
+    - auesses plastrat
+    - auesse plastrat
+    - auéssem plastrat
+    - auéssetz plastrat
+    - auessen plastrat
+notes: ''

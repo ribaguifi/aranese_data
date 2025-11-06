@@ -1,0 +1,105 @@
+verb: alotjar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - alòtgi
+    - alòtges
+    - alòtge
+    - alotjam
+    - alotjatz
+    - alòtgen
+    passat compausat:
+    - è alotjat
+    - as alotjat
+    - a alotjat
+    - auem alotjat
+    - auetz alotjat
+    - an alotjat
+    imperfècte:
+    - alotjaua o alotjava
+    - alotjaues o alotjaves
+    - alotjaue o alotjave
+    - alotjàuem o alotjàvem
+    - alotjàuetz o alotjàvetz
+    - alotjauen o alotjaven
+    plus-que-perfècte:
+    - auia alotjat
+    - auies alotjat
+    - auie alotjat
+    - auíem alotjat
+    - auíetz alotjat
+    - auien alotjat
+    preterit:
+    - alotgè
+    - alotgès o alotgères
+    - alotgèc
+    - alotgèrem
+    - alotgèretz
+    - alotgèren
+    preterit anterior:
+    - auí alotjat
+    - auís alotjat
+    - auec alotjat
+    - auérem alotjat
+    - auéretz alotjat
+    - auren alotjat
+    futur:
+    - alotjarè
+    - alotjaràs
+    - alotjarà
+    - alotjaram
+    - alotjaratz
+    - alotjaràn
+    futur anterior:
+    - aurè alotjat
+    - auràs alotjat
+    - aurà alotjat
+    - aurem alotjat
+    - auretz alotjat
+    - auràn alotjat
+  subjunctiu:
+    present:
+    - alotjaria
+    - alotjaries
+    - alotjarie
+    - alotjaríem
+    - alotjaríetz
+    - alotjarien
+    passat compausat:
+    - auria alotjat
+    - auries alotjat
+    - aurie alotjat
+    - auríem alotjat
+    - auríetz alotjat
+    - aurien alotjat
+  imperatiu:
+    present:
+    - alòtja
+    - alòtges
+    - alòtge
+    - alotgem
+    - alotgetz
+    - alòtgen
+    passat compausat:
+    - aja alotjat
+    - ages alotjat
+    - age alotjat
+    - ajam alotjat
+    - ajatz alotjat
+    - agen alotjat
+    imperfècte:
+    - alotgèssa
+    - alotgèsses
+    - alotgèsse
+    - alotgèssem
+    - alotgèssetz
+    - alotgèssen
+    plus-que-perfècte:
+    - auessa alotjat
+    - auesses alotjat
+    - auesse alotjat
+    - auéssem alotjat
+    - auéssetz alotjat
+    - auessen alotjat
+notes: ''

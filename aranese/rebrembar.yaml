@@ -1,0 +1,105 @@
+verb: rebrembar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - rebrembi
+    - rebrembes
+    - rebrembe
+    - rebrembam
+    - rebrembatz
+    - rebremben
+    passat compausat:
+    - è rebrembat
+    - as rebrembat
+    - a rebrembat
+    - auem rebrembat
+    - auetz rebrembat
+    - an rebrembat
+    imperfècte:
+    - rebrembaua o rebrembava
+    - rebrembaues o rebrembaves
+    - rebrembaue o rebrembave
+    - rebrembàuem o rebrembàvem
+    - rebrembàuetz o rebrembàvetz
+    - rebrembauen o rebrembaven
+    plus-que-perfècte:
+    - auia rebrembat
+    - auies rebrembat
+    - auie rebrembat
+    - auíem rebrembat
+    - auíetz rebrembat
+    - auien rebrembat
+    preterit:
+    - rebrembè
+    - rebrembès o rebrembères
+    - rebrembèc
+    - rebrembèrem
+    - rebrembèretz
+    - rebrembèren
+    preterit anterior:
+    - auí rebrembat
+    - auís rebrembat
+    - auec rebrembat
+    - auérem rebrembat
+    - auéretz rebrembat
+    - auren rebrembat
+    futur:
+    - rebrembarè
+    - rebrembaràs
+    - rebrembarà
+    - rebrembaram
+    - rebrembaratz
+    - rebrembaràn
+    futur anterior:
+    - aurè rebrembat
+    - auràs rebrembat
+    - aurà rebrembat
+    - aurem rebrembat
+    - auretz rebrembat
+    - auràn rebrembat
+  subjunctiu:
+    present:
+    - rebrembaria
+    - rebrembaries
+    - rebrembarie
+    - rebrembaríem
+    - rebrembaríetz
+    - rebrembarien
+    passat compausat:
+    - auria rebrembat
+    - auries rebrembat
+    - aurie rebrembat
+    - auríem rebrembat
+    - auríetz rebrembat
+    - aurien rebrembat
+  imperatiu:
+    present:
+    - rebremba
+    - rebrembes
+    - rebrembe
+    - rebrembem
+    - rebrembetz
+    - rebremben
+    passat compausat:
+    - aja rebrembat
+    - ages rebrembat
+    - age rebrembat
+    - ajam rebrembat
+    - ajatz rebrembat
+    - agen rebrembat
+    imperfècte:
+    - rebrembèssa
+    - rebrembèsses
+    - rebrembèsse
+    - rebrembèssem
+    - rebrembèssetz
+    - rebrembèssen
+    plus-que-perfècte:
+    - auessa rebrembat
+    - auesses rebrembat
+    - auesse rebrembat
+    - auéssem rebrembat
+    - auéssetz rebrembat
+    - auessen rebrembat
+notes: ''

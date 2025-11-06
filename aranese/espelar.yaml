@@ -1,0 +1,105 @@
+verb: espelar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - espeli
+    - espeles
+    - espele
+    - espelam
+    - espelatz
+    - espelen
+    passat compausat:
+    - è espelat
+    - as espelat
+    - a espelat
+    - auem espelat
+    - auetz espelat
+    - an espelat
+    imperfècte:
+    - espelaua o espelava
+    - espelaues o espelaves
+    - espelaue o espelave
+    - espelàuem o espelàvem
+    - espelàuetz o espelàvetz
+    - espelauen o espelaven
+    plus-que-perfècte:
+    - auia espelat
+    - auies espelat
+    - auie espelat
+    - auíem espelat
+    - auíetz espelat
+    - auien espelat
+    preterit:
+    - espelè
+    - espelès o espelères
+    - espelèc
+    - espelèrem
+    - espelèretz
+    - espelèren
+    preterit anterior:
+    - auí espelat
+    - auís espelat
+    - auec espelat
+    - auérem espelat
+    - auéretz espelat
+    - auren espelat
+    futur:
+    - espelarè
+    - espelaràs
+    - espelarà
+    - espelaram
+    - espelaratz
+    - espelaràn
+    futur anterior:
+    - aurè espelat
+    - auràs espelat
+    - aurà espelat
+    - aurem espelat
+    - auretz espelat
+    - auràn espelat
+  subjunctiu:
+    present:
+    - espelaria
+    - espelaries
+    - espelarie
+    - espelaríem
+    - espelaríetz
+    - espelarien
+    passat compausat:
+    - auria espelat
+    - auries espelat
+    - aurie espelat
+    - auríem espelat
+    - auríetz espelat
+    - aurien espelat
+  imperatiu:
+    present:
+    - espela
+    - espeles
+    - espele
+    - espelem
+    - espeletz
+    - espelen
+    passat compausat:
+    - aja espelat
+    - ages espelat
+    - age espelat
+    - ajam espelat
+    - ajatz espelat
+    - agen espelat
+    imperfècte:
+    - espelèssa
+    - espelèsses
+    - espelèsse
+    - espelèssem
+    - espelèssetz
+    - espelèssen
+    plus-que-perfècte:
+    - auessa espelat
+    - auesses espelat
+    - auesse espelat
+    - auéssem espelat
+    - auéssetz espelat
+    - auessen espelat
+notes: ''

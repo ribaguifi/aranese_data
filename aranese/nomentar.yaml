@@ -1,0 +1,105 @@
+verb: nomentar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - nomenti
+    - nomentes
+    - nomente
+    - nomentam
+    - nomentatz
+    - nomenten
+    passat compausat:
+    - è nomentat
+    - as nomentat
+    - a nomentat
+    - auem nomentat
+    - auetz nomentat
+    - an nomentat
+    imperfècte:
+    - nomentaua o nomentava
+    - nomentaues o nomentaves
+    - nomentaue o nomentave
+    - nomentàuem o nomentàvem
+    - nomentàuetz o nomentàvetz
+    - nomentauen o nomentaven
+    plus-que-perfècte:
+    - auia nomentat
+    - auies nomentat
+    - auie nomentat
+    - auíem nomentat
+    - auíetz nomentat
+    - auien nomentat
+    preterit:
+    - nomentè
+    - nomentès o nomentères
+    - nomentèc
+    - nomentèrem
+    - nomentèretz
+    - nomentèren
+    preterit anterior:
+    - auí nomentat
+    - auís nomentat
+    - auec nomentat
+    - auérem nomentat
+    - auéretz nomentat
+    - auren nomentat
+    futur:
+    - nomentarè
+    - nomentaràs
+    - nomentarà
+    - nomentaram
+    - nomentaratz
+    - nomentaràn
+    futur anterior:
+    - aurè nomentat
+    - auràs nomentat
+    - aurà nomentat
+    - aurem nomentat
+    - auretz nomentat
+    - auràn nomentat
+  subjunctiu:
+    present:
+    - nomentaria
+    - nomentaries
+    - nomentarie
+    - nomentaríem
+    - nomentaríetz
+    - nomentarien
+    passat compausat:
+    - auria nomentat
+    - auries nomentat
+    - aurie nomentat
+    - auríem nomentat
+    - auríetz nomentat
+    - aurien nomentat
+  imperatiu:
+    present:
+    - nomenta
+    - nomentes
+    - nomente
+    - nomentem
+    - nomentetz
+    - nomenten
+    passat compausat:
+    - aja nomentat
+    - ages nomentat
+    - age nomentat
+    - ajam nomentat
+    - ajatz nomentat
+    - agen nomentat
+    imperfècte:
+    - nomentèssa
+    - nomentèsses
+    - nomentèsse
+    - nomentèssem
+    - nomentèssetz
+    - nomentèssen
+    plus-que-perfècte:
+    - auessa nomentat
+    - auesses nomentat
+    - auesse nomentat
+    - auéssem nomentat
+    - auéssetz nomentat
+    - auessen nomentat
+notes: ''

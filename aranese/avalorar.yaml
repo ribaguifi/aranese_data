@@ -1,0 +1,105 @@
+verb: avalorar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - avalori
+    - avalores
+    - avalore
+    - avaloram
+    - avaloratz
+    - avaloren
+    passat compausat:
+    - è avalorat
+    - as avalorat
+    - a avalorat
+    - auem avalorat
+    - auetz avalorat
+    - an avalorat
+    imperfècte:
+    - avaloraua o avalorava
+    - avaloraues o avaloraves
+    - avaloraue o avalorave
+    - avaloràuem o avaloràvem
+    - avaloràuetz o avaloràvetz
+    - avalorauen o avaloraven
+    plus-que-perfècte:
+    - auia avalorat
+    - auies avalorat
+    - auie avalorat
+    - auíem avalorat
+    - auíetz avalorat
+    - auien avalorat
+    preterit:
+    - avalorè
+    - avalorès o avalorères
+    - avalorèc
+    - avalorèrem
+    - avalorèretz
+    - avalorèren
+    preterit anterior:
+    - auí avalorat
+    - auís avalorat
+    - auec avalorat
+    - auérem avalorat
+    - auéretz avalorat
+    - auren avalorat
+    futur:
+    - avalorarè
+    - avaloraràs
+    - avalorarà
+    - avaloraram
+    - avaloraratz
+    - avaloraràn
+    futur anterior:
+    - aurè avalorat
+    - auràs avalorat
+    - aurà avalorat
+    - aurem avalorat
+    - auretz avalorat
+    - auràn avalorat
+  subjunctiu:
+    present:
+    - avaloraria
+    - avaloraries
+    - avalorarie
+    - avaloraríem
+    - avaloraríetz
+    - avalorarien
+    passat compausat:
+    - auria avalorat
+    - auries avalorat
+    - aurie avalorat
+    - auríem avalorat
+    - auríetz avalorat
+    - aurien avalorat
+  imperatiu:
+    present:
+    - avalora
+    - avalores
+    - avalore
+    - avalorem
+    - avaloretz
+    - avaloren
+    passat compausat:
+    - aja avalorat
+    - ages avalorat
+    - age avalorat
+    - ajam avalorat
+    - ajatz avalorat
+    - agen avalorat
+    imperfècte:
+    - avalorèssa
+    - avalorèsses
+    - avalorèsse
+    - avalorèssem
+    - avalorèssetz
+    - avalorèssen
+    plus-que-perfècte:
+    - auessa avalorat
+    - auesses avalorat
+    - auesse avalorat
+    - auéssem avalorat
+    - auéssetz avalorat
+    - auessen avalorat
+notes: ''

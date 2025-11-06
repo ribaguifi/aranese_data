@@ -1,0 +1,105 @@
+verb: amiar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - amii
+    - amies
+    - amie
+    - amiam
+    - amiatz
+    - amien
+    passat compausat:
+    - è amiat
+    - as amiat
+    - a amiat
+    - auem amiat
+    - auetz amiat
+    - an amiat
+    imperfècte:
+    - amiaua o amiava
+    - amiaues o amiaves
+    - amiaue o amiave
+    - amiàuem o amiàvem
+    - amiàuetz o amiàvetz
+    - amiauen o amiaven
+    plus-que-perfècte:
+    - auia amiat
+    - auies amiat
+    - auie amiat
+    - auíem amiat
+    - auíetz amiat
+    - auien amiat
+    preterit:
+    - amiè
+    - amiès o amières
+    - amièc
+    - amièrem
+    - amièretz
+    - amièren
+    preterit anterior:
+    - auí amiat
+    - auís amiat
+    - auec amiat
+    - auérem amiat
+    - auéretz amiat
+    - auren amiat
+    futur:
+    - amiarè
+    - amiaràs
+    - amiarà
+    - amiaram
+    - amiaratz
+    - amiaràn
+    futur anterior:
+    - aurè amiat
+    - auràs amiat
+    - aurà amiat
+    - aurem amiat
+    - auretz amiat
+    - auràn amiat
+  subjunctiu:
+    present:
+    - amiaria
+    - amiaries
+    - amiarie
+    - amiaríem
+    - amiaríetz
+    - amiarien
+    passat compausat:
+    - auria amiat
+    - auries amiat
+    - aurie amiat
+    - auríem amiat
+    - auríetz amiat
+    - aurien amiat
+  imperatiu:
+    present:
+    - amia
+    - amies
+    - amie
+    - amiem
+    - amietz
+    - amien
+    passat compausat:
+    - aja amiat
+    - ages amiat
+    - age amiat
+    - ajam amiat
+    - ajatz amiat
+    - agen amiat
+    imperfècte:
+    - amièssa
+    - amièsses
+    - amièsse
+    - amièssem
+    - amièssetz
+    - amièssen
+    plus-que-perfècte:
+    - auessa amiat
+    - auesses amiat
+    - auesse amiat
+    - auéssem amiat
+    - auéssetz amiat
+    - auessen amiat
+notes: ''

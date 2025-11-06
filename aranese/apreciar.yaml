@@ -1,0 +1,105 @@
+verb: apreciar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aprècii
+    - aprècies
+    - aprècie
+    - apreciam
+    - apreciatz
+    - aprècien
+    passat compausat:
+    - è apreciat
+    - as apreciat
+    - a apreciat
+    - auem apreciat
+    - auetz apreciat
+    - an apreciat
+    imperfècte:
+    - apreciaua o apreciava
+    - apreciaues o apreciaves
+    - apreciaue o apreciave
+    - apreciàuem o apreciàvem
+    - apreciàuetz o apreciàvetz
+    - apreciauen o apreciaven
+    plus-que-perfècte:
+    - auia apreciat
+    - auies apreciat
+    - auie apreciat
+    - auíem apreciat
+    - auíetz apreciat
+    - auien apreciat
+    preterit:
+    - apreciè
+    - apreciès o aprecières
+    - aprecièc
+    - aprecièrem
+    - aprecièretz
+    - aprecièren
+    preterit anterior:
+    - auí apreciat
+    - auís apreciat
+    - auec apreciat
+    - auérem apreciat
+    - auéretz apreciat
+    - auren apreciat
+    futur:
+    - apreciarè
+    - apreciaràs
+    - apreciarà
+    - apreciaram
+    - apreciaratz
+    - apreciaràn
+    futur anterior:
+    - aurè apreciat
+    - auràs apreciat
+    - aurà apreciat
+    - aurem apreciat
+    - auretz apreciat
+    - auràn apreciat
+  subjunctiu:
+    present:
+    - apreciaria
+    - apreciaries
+    - apreciarie
+    - apreciaríem
+    - apreciaríetz
+    - apreciarien
+    passat compausat:
+    - auria apreciat
+    - auries apreciat
+    - aurie apreciat
+    - auríem apreciat
+    - auríetz apreciat
+    - aurien apreciat
+  imperatiu:
+    present:
+    - aprècia
+    - aprècies
+    - aprècie
+    - apreciem
+    - aprecietz
+    - aprècien
+    passat compausat:
+    - aja apreciat
+    - ages apreciat
+    - age apreciat
+    - ajam apreciat
+    - ajatz apreciat
+    - agen apreciat
+    imperfècte:
+    - aprecièssa
+    - aprecièsses
+    - aprecièsse
+    - aprecièssem
+    - aprecièssetz
+    - aprecièssen
+    plus-que-perfècte:
+    - auessa apreciat
+    - auesses apreciat
+    - auesse apreciat
+    - auéssem apreciat
+    - auéssetz apreciat
+    - auessen apreciat
+notes: ''

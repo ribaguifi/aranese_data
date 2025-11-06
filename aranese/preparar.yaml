@@ -1,0 +1,105 @@
+verb: preparar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - prepari
+    - prepares
+    - prepare
+    - preparam
+    - preparatz
+    - preparen
+    passat compausat:
+    - è preparat
+    - as preparat
+    - a preparat
+    - auem preparat
+    - auetz preparat
+    - an preparat
+    imperfècte:
+    - preparaua o preparava
+    - preparaues o preparaves
+    - preparaue o preparave
+    - preparàuem o preparàvem
+    - preparàuetz o preparàvetz
+    - preparauen o preparaven
+    plus-que-perfècte:
+    - auia preparat
+    - auies preparat
+    - auie preparat
+    - auíem preparat
+    - auíetz preparat
+    - auien preparat
+    preterit:
+    - preparè
+    - preparès o preparères
+    - preparèc
+    - preparèrem
+    - preparèretz
+    - preparèren
+    preterit anterior:
+    - auí preparat
+    - auís preparat
+    - auec preparat
+    - auérem preparat
+    - auéretz preparat
+    - auren preparat
+    futur:
+    - prepararè
+    - prepararàs
+    - prepararà
+    - prepararam
+    - prepararatz
+    - prepararàn
+    futur anterior:
+    - aurè preparat
+    - auràs preparat
+    - aurà preparat
+    - aurem preparat
+    - auretz preparat
+    - auràn preparat
+  subjunctiu:
+    present:
+    - prepararia
+    - prepararies
+    - prepararie
+    - prepararíem
+    - prepararíetz
+    - prepararien
+    passat compausat:
+    - auria preparat
+    - auries preparat
+    - aurie preparat
+    - auríem preparat
+    - auríetz preparat
+    - aurien preparat
+  imperatiu:
+    present:
+    - prepara
+    - prepares
+    - prepare
+    - preparem
+    - preparetz
+    - preparen
+    passat compausat:
+    - aja preparat
+    - ages preparat
+    - age preparat
+    - ajam preparat
+    - ajatz preparat
+    - agen preparat
+    imperfècte:
+    - preparèssa
+    - preparèsses
+    - preparèsse
+    - preparèssem
+    - preparèssetz
+    - preparèssen
+    plus-que-perfècte:
+    - auessa preparat
+    - auesses preparat
+    - auesse preparat
+    - auéssem preparat
+    - auéssetz preparat
+    - auessen preparat
+notes: ''

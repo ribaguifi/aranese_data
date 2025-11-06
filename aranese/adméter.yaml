@@ -1,0 +1,105 @@
+verb: adméter
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - admeti
+    - admetes
+    - admet
+    - admetem
+    - admetetz
+    - admeten
+    passat compausat:
+    - è admetut
+    - as admetut
+    - a admetut
+    - auem admetut
+    - auetz admetut
+    - an admetut
+    imperfècte:
+    - admetia o admeteva
+    - admeties o admeteves
+    - admetie o admeteve
+    - admetíem o admetévem
+    - admetíetz o admetévetz
+    - admetien o admeteven
+    plus-que-perfècte:
+    - auia admetut
+    - auies admetut
+    - auie admetut
+    - auíem admetut
+    - auíetz admetut
+    - auien admetut
+    preterit:
+    - admetí
+    - admetís o admeteres
+    - admetec
+    - admetérem
+    - admetéretz
+    - admeteren
+    preterit anterior:
+    - auí admetut
+    - auís admetut
+    - auec admetut
+    - auérem admetut
+    - auéretz admetut
+    - auren admetut
+    futur:
+    - admeterè
+    - admeteràs
+    - admeterà
+    - admeteram
+    - admeteratz
+    - admeteràn
+    futur anterior:
+    - aurè admetut
+    - auràs admetut
+    - aurà admetut
+    - aurem admetut
+    - auretz admetut
+    - auràn admetut
+  subjunctiu:
+    present:
+    - admeteria
+    - admeteries
+    - admeterie
+    - admeteríem
+    - admeteríetz
+    - admeterien
+    passat compausat:
+    - auria admetut
+    - auries admetut
+    - aurie admetut
+    - auríem admetut
+    - auríetz admetut
+    - aurien admetut
+  imperatiu:
+    present:
+    - admeta
+    - admetes
+    - admete
+    - admetam
+    - admetatz
+    - admeten
+    passat compausat:
+    - aja admetut
+    - ages admetut
+    - age admetut
+    - ajam admetut
+    - ajatz admetut
+    - agen admetut
+    imperfècte:
+    - admetessa
+    - admetesses
+    - admetesse
+    - admetéssem
+    - admetéssetz
+    - admetessen
+    plus-que-perfècte:
+    - auessa admetut
+    - auesses admetut
+    - auesse admetut
+    - auéssem admetut
+    - auéssetz admetut
+    - auessen admetut
+notes: ''

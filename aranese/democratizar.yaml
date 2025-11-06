@@ -1,0 +1,105 @@
+verb: democratizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - democratizi
+    - democratizes
+    - democratize
+    - democratizam
+    - democratizatz
+    - democratizen
+    passat compausat:
+    - è democratizat
+    - as democratizat
+    - a democratizat
+    - auem democratizat
+    - auetz democratizat
+    - an democratizat
+    imperfècte:
+    - democratizaua o democratizava
+    - democratizaues o democratizaves
+    - democratizaue o democratizave
+    - democratizàuem o democratizàvem
+    - democratizàuetz o democratizàvetz
+    - democratizauen o democratizaven
+    plus-que-perfècte:
+    - auia democratizat
+    - auies democratizat
+    - auie democratizat
+    - auíem democratizat
+    - auíetz democratizat
+    - auien democratizat
+    preterit:
+    - democratizè
+    - democratizès o democratizères
+    - democratizèc
+    - democratizèrem
+    - democratizèretz
+    - democratizèren
+    preterit anterior:
+    - auí democratizat
+    - auís democratizat
+    - auec democratizat
+    - auérem democratizat
+    - auéretz democratizat
+    - auren democratizat
+    futur:
+    - democratizarè
+    - democratizaràs
+    - democratizarà
+    - democratizaram
+    - democratizaratz
+    - democratizaràn
+    futur anterior:
+    - aurè democratizat
+    - auràs democratizat
+    - aurà democratizat
+    - aurem democratizat
+    - auretz democratizat
+    - auràn democratizat
+  subjunctiu:
+    present:
+    - democratizaria
+    - democratizaries
+    - democratizarie
+    - democratizaríem
+    - democratizaríetz
+    - democratizarien
+    passat compausat:
+    - auria democratizat
+    - auries democratizat
+    - aurie democratizat
+    - auríem democratizat
+    - auríetz democratizat
+    - aurien democratizat
+  imperatiu:
+    present:
+    - democratiza
+    - democratizes
+    - democratize
+    - democratizem
+    - democratizetz
+    - democratizen
+    passat compausat:
+    - aja democratizat
+    - ages democratizat
+    - age democratizat
+    - ajam democratizat
+    - ajatz democratizat
+    - agen democratizat
+    imperfècte:
+    - democratizèssa
+    - democratizèsses
+    - democratizèsse
+    - democratizèssem
+    - democratizèssetz
+    - democratizèssen
+    plus-que-perfècte:
+    - auessa democratizat
+    - auesses democratizat
+    - auesse democratizat
+    - auéssem democratizat
+    - auéssetz democratizat
+    - auessen democratizat
+notes: ''

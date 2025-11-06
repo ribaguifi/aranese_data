@@ -1,0 +1,105 @@
+verb: cultivar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - cultivi
+    - cultives
+    - cultive
+    - cultivam
+    - cultivatz
+    - cultiven
+    passat compausat:
+    - è cultivat
+    - as cultivat
+    - a cultivat
+    - auem cultivat
+    - auetz cultivat
+    - an cultivat
+    imperfècte:
+    - cultivaua o cultivava
+    - cultivaues o cultivaves
+    - cultivaue o cultivave
+    - cultivàuem o cultivàvem
+    - cultivàuetz o cultivàvetz
+    - cultivauen o cultivaven
+    plus-que-perfècte:
+    - auia cultivat
+    - auies cultivat
+    - auie cultivat
+    - auíem cultivat
+    - auíetz cultivat
+    - auien cultivat
+    preterit:
+    - cultivè
+    - cultivès o cultivères
+    - cultivèc
+    - cultivèrem
+    - cultivèretz
+    - cultivèren
+    preterit anterior:
+    - auí cultivat
+    - auís cultivat
+    - auec cultivat
+    - auérem cultivat
+    - auéretz cultivat
+    - auren cultivat
+    futur:
+    - cultivarè
+    - cultivaràs
+    - cultivarà
+    - cultivaram
+    - cultivaratz
+    - cultivaràn
+    futur anterior:
+    - aurè cultivat
+    - auràs cultivat
+    - aurà cultivat
+    - aurem cultivat
+    - auretz cultivat
+    - auràn cultivat
+  subjunctiu:
+    present:
+    - cultivaria
+    - cultivaries
+    - cultivarie
+    - cultivaríem
+    - cultivaríetz
+    - cultivarien
+    passat compausat:
+    - auria cultivat
+    - auries cultivat
+    - aurie cultivat
+    - auríem cultivat
+    - auríetz cultivat
+    - aurien cultivat
+  imperatiu:
+    present:
+    - cultiva
+    - cultives
+    - cultive
+    - cultivem
+    - cultivetz
+    - cultiven
+    passat compausat:
+    - aja cultivat
+    - ages cultivat
+    - age cultivat
+    - ajam cultivat
+    - ajatz cultivat
+    - agen cultivat
+    imperfècte:
+    - cultivèssa
+    - cultivèsses
+    - cultivèsse
+    - cultivèssem
+    - cultivèssetz
+    - cultivèssen
+    plus-que-perfècte:
+    - auessa cultivat
+    - auesses cultivat
+    - auesse cultivat
+    - auéssem cultivat
+    - auéssetz cultivat
+    - auessen cultivat
+notes: ''

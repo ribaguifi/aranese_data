@@ -1,0 +1,105 @@
+verb: falsificar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - falsifiqui
+    - falsifiques
+    - falsifique
+    - falsificam
+    - falsificatz
+    - falsifiquen
+    passat compausat:
+    - è falsificat
+    - as falsificat
+    - a falsificat
+    - auem falsificat
+    - auetz falsificat
+    - an falsificat
+    imperfècte:
+    - falsificaua o falsificava
+    - falsificaues o falsificaves
+    - falsificaue o falsificave
+    - falsificàuem o falsificàvem
+    - falsificàuetz o falsificàvetz
+    - falsificauen o falsificaven
+    plus-que-perfècte:
+    - auia falsificat
+    - auies falsificat
+    - auie falsificat
+    - auíem falsificat
+    - auíetz falsificat
+    - auien falsificat
+    preterit:
+    - falsifiquè
+    - falsifiquès o falsifiquères
+    - falsifiquèc
+    - falsifiquèrem
+    - falsifiquèretz
+    - falsifiquèren
+    preterit anterior:
+    - auí falsificat
+    - auís falsificat
+    - auec falsificat
+    - auérem falsificat
+    - auéretz falsificat
+    - auren falsificat
+    futur:
+    - falsificarè
+    - falsificaràs
+    - falsificarà
+    - falsificaram
+    - falsificaratz
+    - falsificaràn
+    futur anterior:
+    - aurè falsificat
+    - auràs falsificat
+    - aurà falsificat
+    - aurem falsificat
+    - auretz falsificat
+    - auràn falsificat
+  subjunctiu:
+    present:
+    - falsificaria
+    - falsificaries
+    - falsificarie
+    - falsificaríem
+    - falsificaríetz
+    - falsificarien
+    passat compausat:
+    - auria falsificat
+    - auries falsificat
+    - aurie falsificat
+    - auríem falsificat
+    - auríetz falsificat
+    - aurien falsificat
+  imperatiu:
+    present:
+    - falsifica
+    - falsifiques
+    - falsifique
+    - falsifiquem
+    - falsifiquetz
+    - falsifiquen
+    passat compausat:
+    - aja falsificat
+    - ages falsificat
+    - age falsificat
+    - ajam falsificat
+    - ajatz falsificat
+    - agen falsificat
+    imperfècte:
+    - falsifiquèssa
+    - falsifiquèsses
+    - falsifiquèsse
+    - falsifiquèssem
+    - falsifiquèssetz
+    - falsifiquèssen
+    plus-que-perfècte:
+    - auessa falsificat
+    - auesses falsificat
+    - auesse falsificat
+    - auéssem falsificat
+    - auéssetz falsificat
+    - auessen falsificat
+notes: ''

@@ -1,0 +1,105 @@
+verb: patrolhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - patrolhi
+    - patrolhes
+    - patrolhe
+    - patrolham
+    - patrolhatz
+    - patrolhen
+    passat compausat:
+    - è patrolhat
+    - as patrolhat
+    - a patrolhat
+    - auem patrolhat
+    - auetz patrolhat
+    - an patrolhat
+    imperfècte:
+    - patrolhaua o patrolhava
+    - patrolhaues o patrolhaves
+    - patrolhaue o patrolhave
+    - patrolhàuem o patrolhàvem
+    - patrolhàuetz o patrolhàvetz
+    - patrolhauen o patrolhaven
+    plus-que-perfècte:
+    - auia patrolhat
+    - auies patrolhat
+    - auie patrolhat
+    - auíem patrolhat
+    - auíetz patrolhat
+    - auien patrolhat
+    preterit:
+    - patrolhè
+    - patrolhès o patrolhères
+    - patrolhèc
+    - patrolhèrem
+    - patrolhèretz
+    - patrolhèren
+    preterit anterior:
+    - auí patrolhat
+    - auís patrolhat
+    - auec patrolhat
+    - auérem patrolhat
+    - auéretz patrolhat
+    - auren patrolhat
+    futur:
+    - patrolharè
+    - patrolharàs
+    - patrolharà
+    - patrolharam
+    - patrolharatz
+    - patrolharàn
+    futur anterior:
+    - aurè patrolhat
+    - auràs patrolhat
+    - aurà patrolhat
+    - aurem patrolhat
+    - auretz patrolhat
+    - auràn patrolhat
+  subjunctiu:
+    present:
+    - patrolharia
+    - patrolharies
+    - patrolharie
+    - patrolharíem
+    - patrolharíetz
+    - patrolharien
+    passat compausat:
+    - auria patrolhat
+    - auries patrolhat
+    - aurie patrolhat
+    - auríem patrolhat
+    - auríetz patrolhat
+    - aurien patrolhat
+  imperatiu:
+    present:
+    - patrolha
+    - patrolhes
+    - patrolhe
+    - patrolhem
+    - patrolhetz
+    - patrolhen
+    passat compausat:
+    - aja patrolhat
+    - ages patrolhat
+    - age patrolhat
+    - ajam patrolhat
+    - ajatz patrolhat
+    - agen patrolhat
+    imperfècte:
+    - patrolhèssa
+    - patrolhèsses
+    - patrolhèsse
+    - patrolhèssem
+    - patrolhèssetz
+    - patrolhèssen
+    plus-que-perfècte:
+    - auessa patrolhat
+    - auesses patrolhat
+    - auesse patrolhat
+    - auéssem patrolhat
+    - auéssetz patrolhat
+    - auessen patrolhat
+notes: ''

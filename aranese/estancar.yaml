@@ -1,0 +1,105 @@
+verb: estancar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - estanqui
+    - estanques
+    - estanque
+    - estancam
+    - estancatz
+    - estanquen
+    passat compausat:
+    - è estancat
+    - as estancat
+    - a estancat
+    - auem estancat
+    - auetz estancat
+    - an estancat
+    imperfècte:
+    - estancaua o estancava
+    - estancaues o estancaves
+    - estancaue o estancave
+    - estancàuem o estancàvem
+    - estancàuetz o estancàvetz
+    - estancauen o estancaven
+    plus-que-perfècte:
+    - auia estancat
+    - auies estancat
+    - auie estancat
+    - auíem estancat
+    - auíetz estancat
+    - auien estancat
+    preterit:
+    - estanquè
+    - estanquès o estanquères
+    - estanquèc
+    - estanquèrem
+    - estanquèretz
+    - estanquèren
+    preterit anterior:
+    - auí estancat
+    - auís estancat
+    - auec estancat
+    - auérem estancat
+    - auéretz estancat
+    - auren estancat
+    futur:
+    - estancarè
+    - estancaràs
+    - estancarà
+    - estancaram
+    - estancaratz
+    - estancaràn
+    futur anterior:
+    - aurè estancat
+    - auràs estancat
+    - aurà estancat
+    - aurem estancat
+    - auretz estancat
+    - auràn estancat
+  subjunctiu:
+    present:
+    - estancaria
+    - estancaries
+    - estancarie
+    - estancaríem
+    - estancaríetz
+    - estancarien
+    passat compausat:
+    - auria estancat
+    - auries estancat
+    - aurie estancat
+    - auríem estancat
+    - auríetz estancat
+    - aurien estancat
+  imperatiu:
+    present:
+    - estanca
+    - estanques
+    - estanque
+    - estanquem
+    - estanquetz
+    - estanquen
+    passat compausat:
+    - aja estancat
+    - ages estancat
+    - age estancat
+    - ajam estancat
+    - ajatz estancat
+    - agen estancat
+    imperfècte:
+    - estanquèssa
+    - estanquèsses
+    - estanquèsse
+    - estanquèssem
+    - estanquèssetz
+    - estanquèssen
+    plus-que-perfècte:
+    - auessa estancat
+    - auesses estancat
+    - auesse estancat
+    - auéssem estancat
+    - auéssetz estancat
+    - auessen estancat
+notes: ''

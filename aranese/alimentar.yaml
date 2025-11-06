@@ -1,0 +1,105 @@
+verb: alimentar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - alimenti
+    - alimentes
+    - alimente
+    - alimentam
+    - alimentatz
+    - alimenten
+    passat compausat:
+    - è alimentat
+    - as alimentat
+    - a alimentat
+    - auem alimentat
+    - auetz alimentat
+    - an alimentat
+    imperfècte:
+    - alimentaua o alimentava
+    - alimentaues o alimentaves
+    - alimentaue o alimentave
+    - alimentàuem o alimentàvem
+    - alimentàuetz o alimentàvetz
+    - alimentauen o alimentaven
+    plus-que-perfècte:
+    - auia alimentat
+    - auies alimentat
+    - auie alimentat
+    - auíem alimentat
+    - auíetz alimentat
+    - auien alimentat
+    preterit:
+    - alimentè
+    - alimentès o alimentères
+    - alimentèc
+    - alimentèrem
+    - alimentèretz
+    - alimentèren
+    preterit anterior:
+    - auí alimentat
+    - auís alimentat
+    - auec alimentat
+    - auérem alimentat
+    - auéretz alimentat
+    - auren alimentat
+    futur:
+    - alimentarè
+    - alimentaràs
+    - alimentarà
+    - alimentaram
+    - alimentaratz
+    - alimentaràn
+    futur anterior:
+    - aurè alimentat
+    - auràs alimentat
+    - aurà alimentat
+    - aurem alimentat
+    - auretz alimentat
+    - auràn alimentat
+  subjunctiu:
+    present:
+    - alimentaria
+    - alimentaries
+    - alimentarie
+    - alimentaríem
+    - alimentaríetz
+    - alimentarien
+    passat compausat:
+    - auria alimentat
+    - auries alimentat
+    - aurie alimentat
+    - auríem alimentat
+    - auríetz alimentat
+    - aurien alimentat
+  imperatiu:
+    present:
+    - alimenta
+    - alimentes
+    - alimente
+    - alimentem
+    - alimentetz
+    - alimenten
+    passat compausat:
+    - aja alimentat
+    - ages alimentat
+    - age alimentat
+    - ajam alimentat
+    - ajatz alimentat
+    - agen alimentat
+    imperfècte:
+    - alimentèssa
+    - alimentèsses
+    - alimentèsse
+    - alimentèssem
+    - alimentèssetz
+    - alimentèssen
+    plus-que-perfècte:
+    - auessa alimentat
+    - auesses alimentat
+    - auesse alimentat
+    - auéssem alimentat
+    - auéssetz alimentat
+    - auessen alimentat
+notes: ''

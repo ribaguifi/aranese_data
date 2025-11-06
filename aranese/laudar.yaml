@@ -1,0 +1,105 @@
+verb: laudar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - laudi
+    - laudes
+    - laude
+    - laudam
+    - laudatz
+    - lauden
+    passat compausat:
+    - è laudat
+    - as laudat
+    - a laudat
+    - auem laudat
+    - auetz laudat
+    - an laudat
+    imperfècte:
+    - laudaua o laudava
+    - laudaues o laudaves
+    - laudaue o laudave
+    - laudàuem o laudàvem
+    - laudàuetz o laudàvetz
+    - laudauen o laudaven
+    plus-que-perfècte:
+    - auia laudat
+    - auies laudat
+    - auie laudat
+    - auíem laudat
+    - auíetz laudat
+    - auien laudat
+    preterit:
+    - laudè
+    - laudès o laudères
+    - laudèc
+    - laudèrem
+    - laudèretz
+    - laudèren
+    preterit anterior:
+    - auí laudat
+    - auís laudat
+    - auec laudat
+    - auérem laudat
+    - auéretz laudat
+    - auren laudat
+    futur:
+    - laudarè
+    - laudaràs
+    - laudarà
+    - laudaram
+    - laudaratz
+    - laudaràn
+    futur anterior:
+    - aurè laudat
+    - auràs laudat
+    - aurà laudat
+    - aurem laudat
+    - auretz laudat
+    - auràn laudat
+  subjunctiu:
+    present:
+    - laudaria
+    - laudaries
+    - laudarie
+    - laudaríem
+    - laudaríetz
+    - laudarien
+    passat compausat:
+    - auria laudat
+    - auries laudat
+    - aurie laudat
+    - auríem laudat
+    - auríetz laudat
+    - aurien laudat
+  imperatiu:
+    present:
+    - lauda
+    - laudes
+    - laude
+    - laudem
+    - laudetz
+    - lauden
+    passat compausat:
+    - aja laudat
+    - ages laudat
+    - age laudat
+    - ajam laudat
+    - ajatz laudat
+    - agen laudat
+    imperfècte:
+    - laudèssa
+    - laudèsses
+    - laudèsse
+    - laudèssem
+    - laudèssetz
+    - laudèssen
+    plus-que-perfècte:
+    - auessa laudat
+    - auesses laudat
+    - auesse laudat
+    - auéssem laudat
+    - auéssetz laudat
+    - auessen laudat
+notes: ''

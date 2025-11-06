@@ -1,0 +1,105 @@
+verb: plagar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - plagui
+    - plagues
+    - plague
+    - plagam
+    - plagatz
+    - plaguen
+    passat compausat:
+    - è plagat
+    - as plagat
+    - a plagat
+    - auem plagat
+    - auetz plagat
+    - an plagat
+    imperfècte:
+    - plagaua o plagava
+    - plagaues o plagaves
+    - plagaue o plagave
+    - plagàuem o plagàvem
+    - plagàuetz o plagàvetz
+    - plagauen o plagaven
+    plus-que-perfècte:
+    - auia plagat
+    - auies plagat
+    - auie plagat
+    - auíem plagat
+    - auíetz plagat
+    - auien plagat
+    preterit:
+    - plaguè
+    - plaguès o plaguères
+    - plaguèc
+    - plaguèm
+    - plaguètz
+    - plaguèren
+    preterit anterior:
+    - auí plagat
+    - auís plagat
+    - auec plagat
+    - auérem plagat
+    - auéretz plagat
+    - auren plagat
+    futur:
+    - plagarè
+    - plagaràs
+    - plagarà
+    - plagaram
+    - plagaratz
+    - plagaràn
+    futur anterior:
+    - aurè plagat
+    - auràs plagat
+    - aurà plagat
+    - aurem plagat
+    - auretz plagat
+    - auràn plagat
+  subjunctiu:
+    present:
+    - plagaria
+    - plagaries
+    - plagarie
+    - plagaríem
+    - plagaríetz
+    - plagarien
+    passat compausat:
+    - auria plagat
+    - auries plagat
+    - aurie plagat
+    - auríem plagat
+    - auríetz plagat
+    - aurien plagat
+  imperatiu:
+    present:
+    - plaga
+    - plagues
+    - plague
+    - plaguem
+    - plaguetz
+    - plaguen
+    passat compausat:
+    - aja plagat
+    - ages plagat
+    - age plagat
+    - ajam plagat
+    - ajatz plagat
+    - agen plagat
+    imperfècte:
+    - plaguèssa
+    - plaguèsses
+    - plaguèsse
+    - plaguèssem
+    - plaguèssetz
+    - plaguèssen
+    plus-que-perfècte:
+    - auessa plagat
+    - auesses plagat
+    - auesse plagat
+    - auéssem plagat
+    - auéssetz plagat
+    - auessen plagat
+notes: ''

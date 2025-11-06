@@ -1,0 +1,105 @@
+verb: pomar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pomi
+    - pomes
+    - pome
+    - pomam
+    - pomatz
+    - pomen
+    passat compausat:
+    - è pomat
+    - as pomat
+    - a pomat
+    - auem pomat
+    - auetz pomat
+    - an pomat
+    imperfècte:
+    - pomaua o pomava
+    - pomaues o pomaves
+    - pomaue o pomave
+    - pomàuem o pomàvem
+    - pomàuetz o pomàvetz
+    - pomauen o pomaven
+    plus-que-perfècte:
+    - auia pomat
+    - auies pomat
+    - auie pomat
+    - auíem pomat
+    - auíetz pomat
+    - auien pomat
+    preterit:
+    - pomè
+    - pomès o pomères
+    - pomèc
+    - pomèrem
+    - pomèretz
+    - pomèren
+    preterit anterior:
+    - auí pomat
+    - auís pomat
+    - auec pomat
+    - auérem pomat
+    - auéretz pomat
+    - auren pomat
+    futur:
+    - pomarè
+    - pomaràs
+    - pomarà
+    - pomaram
+    - pomaratz
+    - pomaràn
+    futur anterior:
+    - aurè pomat
+    - auràs pomat
+    - aurà pomat
+    - aurem pomat
+    - auretz pomat
+    - auràn pomat
+  subjunctiu:
+    present:
+    - pomaria
+    - pomaries
+    - pomarie
+    - pomaríem
+    - pomaríetz
+    - pomarien
+    passat compausat:
+    - auria pomat
+    - auries pomat
+    - aurie pomat
+    - auríem pomat
+    - auríetz pomat
+    - aurien pomat
+  imperatiu:
+    present:
+    - poma
+    - pomes
+    - pome
+    - pomem
+    - pometz
+    - pomen
+    passat compausat:
+    - aja pomat
+    - ages pomat
+    - age pomat
+    - ajam pomat
+    - ajatz pomat
+    - agen pomat
+    imperfècte:
+    - pomèssa
+    - pomèsses
+    - pomèsse
+    - pomèssem
+    - pomèssetz
+    - pomèssen
+    plus-que-perfècte:
+    - auessa pomat
+    - auesses pomat
+    - auesse pomat
+    - auéssem pomat
+    - auéssetz pomat
+    - auessen pomat
+notes: ''

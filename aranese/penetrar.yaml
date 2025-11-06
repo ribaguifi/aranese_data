@@ -1,0 +1,105 @@
+verb: penetrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - penètri
+    - penètres
+    - penètre
+    - penetram
+    - penetratz
+    - penètren
+    passat compausat:
+    - è penetrat
+    - as penetrat
+    - a penetrat
+    - auem penetrat
+    - auetz penetrat
+    - an penetrat
+    imperfècte:
+    - penetraua o penetrava
+    - penetraues o penetraves
+    - penetraue o penetrave
+    - penetràuem o penetràvem
+    - penetràuetz o penetràvetz
+    - penetrauen o penetraven
+    plus-que-perfècte:
+    - auia penetrat
+    - auies penetrat
+    - auie penetrat
+    - auíem penetrat
+    - auíetz penetrat
+    - auien penetrat
+    preterit:
+    - penetrè
+    - penetrès o penetrères
+    - penetrèc
+    - penetrèrem
+    - penetrèretz
+    - penetrèren
+    preterit anterior:
+    - auí penetrat
+    - auís penetrat
+    - auec penetrat
+    - auérem penetrat
+    - auéretz penetrat
+    - auren penetrat
+    futur:
+    - penetrarè
+    - penetraràs
+    - penetrarà
+    - penetraram
+    - penetraratz
+    - penetraràn
+    futur anterior:
+    - aurè penetrat
+    - auràs penetrat
+    - aurà penetrat
+    - aurem penetrat
+    - auretz penetrat
+    - auràn penetrat
+  subjunctiu:
+    present:
+    - penetraria
+    - penetraries
+    - penetrarie
+    - penetraríem
+    - penetraríetz
+    - penetrarien
+    passat compausat:
+    - auria penetrat
+    - auries penetrat
+    - aurie penetrat
+    - auríem penetrat
+    - auríetz penetrat
+    - aurien penetrat
+  imperatiu:
+    present:
+    - penètra
+    - penètres
+    - penètre
+    - penetrem
+    - penetretz
+    - penètren
+    passat compausat:
+    - aja penetrat
+    - ages penetrat
+    - age penetrat
+    - ajam penetrat
+    - ajatz penetrat
+    - agen penetrat
+    imperfècte:
+    - penetrèssa
+    - penetrèsses
+    - penetrèsse
+    - penetrèssem
+    - penetrèssetz
+    - penetrèssen
+    plus-que-perfècte:
+    - auessa penetrat
+    - auesses penetrat
+    - auesse penetrat
+    - auéssem penetrat
+    - auéssetz penetrat
+    - auessen penetrat
+notes: ''

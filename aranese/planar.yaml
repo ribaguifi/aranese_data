@@ -1,0 +1,105 @@
+verb: planar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - plani
+    - planes
+    - plane
+    - planam
+    - planatz
+    - planen
+    passat compausat:
+    - è planat
+    - as planat
+    - a planat
+    - auem planat
+    - auetz planat
+    - an planat
+    imperfècte:
+    - planaua o planava
+    - planaues o planaves
+    - planaue o planave
+    - planàuem o planàvem
+    - planàuetz o planàvetz
+    - planauen o planaven
+    plus-que-perfècte:
+    - auia planat
+    - auies planat
+    - auie planat
+    - auíem planat
+    - auíetz planat
+    - auien planat
+    preterit:
+    - planè
+    - planès o planères
+    - planèc
+    - planèrem
+    - planèretz
+    - planèren
+    preterit anterior:
+    - auí planat
+    - auís planat
+    - auec planat
+    - auérem planat
+    - auéretz planat
+    - auren planat
+    futur:
+    - planarè
+    - planaràs
+    - planarà
+    - planaram
+    - planaratz
+    - planaràn
+    futur anterior:
+    - aurè planat
+    - auràs planat
+    - aurà planat
+    - aurem planat
+    - auretz planat
+    - auràn planat
+  subjunctiu:
+    present:
+    - planaria
+    - planaries
+    - planarie
+    - planaríem
+    - planaríetz
+    - planarien
+    passat compausat:
+    - auria planat
+    - auries planat
+    - aurie planat
+    - auríem planat
+    - auríetz planat
+    - aurien planat
+  imperatiu:
+    present:
+    - plana
+    - planes
+    - plane
+    - planem
+    - planetz
+    - planen
+    passat compausat:
+    - aja planat
+    - ages planat
+    - age planat
+    - ajam planat
+    - ajatz planat
+    - agen planat
+    imperfècte:
+    - planèssa
+    - planèsses
+    - planèsse
+    - planèssem
+    - planèssetz
+    - planèssen
+    plus-que-perfècte:
+    - auessa planat
+    - auesses planat
+    - auesse planat
+    - auéssem planat
+    - auéssetz planat
+    - auessen planat
+notes: ''

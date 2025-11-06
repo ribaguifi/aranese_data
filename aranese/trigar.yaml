@@ -1,0 +1,105 @@
+verb: trigar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - trigui
+    - trigues
+    - trigue
+    - trigam
+    - trigatz
+    - triguen
+    passat compausat:
+    - è trigat
+    - as trigat
+    - a trigat
+    - auem trigat
+    - auetz trigat
+    - an trigat
+    imperfècte:
+    - trigaua o trigava
+    - trigaues o trigaves
+    - trigaue o trigave
+    - trigàuem o trigàvem
+    - trigàuetz o trigàvetz
+    - trigauen o trigaven
+    plus-que-perfècte:
+    - auia trigat
+    - auies trigat
+    - auie trigat
+    - auíem trigat
+    - auíetz trigat
+    - auien trigat
+    preterit:
+    - triguè
+    - triguès o triguères
+    - triguèc
+    - triguèm
+    - triguètz
+    - triguèren
+    preterit anterior:
+    - auí trigat
+    - auís trigat
+    - auec trigat
+    - auérem trigat
+    - auéretz trigat
+    - auren trigat
+    futur:
+    - trigarè
+    - trigaràs
+    - trigarà
+    - trigaram
+    - trigaratz
+    - trigaràn
+    futur anterior:
+    - aurè trigat
+    - auràs trigat
+    - aurà trigat
+    - aurem trigat
+    - auretz trigat
+    - auràn trigat
+  subjunctiu:
+    present:
+    - trigaria
+    - trigaries
+    - trigarie
+    - trigaríem
+    - trigaríetz
+    - trigarien
+    passat compausat:
+    - auria trigat
+    - auries trigat
+    - aurie trigat
+    - auríem trigat
+    - auríetz trigat
+    - aurien trigat
+  imperatiu:
+    present:
+    - triga
+    - trigues
+    - trigue
+    - triguem
+    - triguetz
+    - triguen
+    passat compausat:
+    - aja trigat
+    - ages trigat
+    - age trigat
+    - ajam trigat
+    - ajatz trigat
+    - agen trigat
+    imperfècte:
+    - triguèssa
+    - triguèsses
+    - triguèsse
+    - triguèssem
+    - triguèssetz
+    - triguèssen
+    plus-que-perfècte:
+    - auessa trigat
+    - auesses trigat
+    - auesse trigat
+    - auéssem trigat
+    - auéssetz trigat
+    - auessen trigat
+notes: ''

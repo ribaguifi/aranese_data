@@ -1,0 +1,105 @@
+verb: augurar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - auguri
+    - augures
+    - augure
+    - auguram
+    - auguratz
+    - auguren
+    passat compausat:
+    - è augurat
+    - as augurat
+    - a augurat
+    - auem augurat
+    - auetz augurat
+    - an augurat
+    imperfècte:
+    - auguraua o augurava
+    - auguraues o auguraves
+    - auguraue o augurave
+    - auguràuem o auguràvem
+    - auguràuetz o auguràvetz
+    - augurauen o auguraven
+    plus-que-perfècte:
+    - auia augurat
+    - auies augurat
+    - auie augurat
+    - auíem augurat
+    - auíetz augurat
+    - auien augurat
+    preterit:
+    - augurè
+    - augurès o augurères
+    - augurèc
+    - augurèrem
+    - augurèretz
+    - augurèren
+    preterit anterior:
+    - auí augurat
+    - auís augurat
+    - auec augurat
+    - auérem augurat
+    - auéretz augurat
+    - auren augurat
+    futur:
+    - augurarè
+    - auguraràs
+    - augurarà
+    - auguraram
+    - auguraratz
+    - auguraràn
+    futur anterior:
+    - aurè augurat
+    - auràs augurat
+    - aurà augurat
+    - aurem augurat
+    - auretz augurat
+    - auràn augurat
+  subjunctiu:
+    present:
+    - auguraria
+    - auguraries
+    - augurarie
+    - auguraríem
+    - auguraríetz
+    - augurarien
+    passat compausat:
+    - auria augurat
+    - auries augurat
+    - aurie augurat
+    - auríem augurat
+    - auríetz augurat
+    - aurien augurat
+  imperatiu:
+    present:
+    - augura
+    - augures
+    - augure
+    - augurem
+    - auguretz
+    - auguren
+    passat compausat:
+    - aja augurat
+    - ages augurat
+    - age augurat
+    - ajam augurat
+    - ajatz augurat
+    - agen augurat
+    imperfècte:
+    - augurèssa
+    - augurèsses
+    - augurèsse
+    - augurèssem
+    - augurèssetz
+    - augurèssen
+    plus-que-perfècte:
+    - auessa augurat
+    - auesses augurat
+    - auesse augurat
+    - auéssem augurat
+    - auéssetz augurat
+    - auessen augurat
+notes: ''

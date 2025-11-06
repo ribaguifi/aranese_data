@@ -1,0 +1,105 @@
+verb: taurir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - taurisqui
+    - taurisses
+    - taurís
+    - taurim
+    - tauritz
+    - taurissen
+    passat compausat:
+    - è taurit
+    - as taurit
+    - a taurit
+    - auem taurit
+    - auetz taurit
+    - an taurit
+    imperfècte:
+    - tauria o tauriva
+    - tauries o taurives
+    - taurie o taurive
+    - tauríem o taurívem
+    - tauríetz o taurívetz
+    - taurien o tauriven
+    plus-que-perfècte:
+    - auia taurit
+    - auies taurit
+    - auie taurit
+    - auíem taurit
+    - auíetz taurit
+    - auien taurit
+    preterit:
+    - taurí
+    - taurís o taurires
+    - tauric
+    - taurírem
+    - tauríretz
+    - tauriren
+    preterit anterior:
+    - auí taurit
+    - auís taurit
+    - auec taurit
+    - auérem taurit
+    - auéretz taurit
+    - auren taurit
+    futur:
+    - taurirè
+    - tauriràs
+    - taurirà
+    - tauriram
+    - tauriratz
+    - tauriràn
+    futur anterior:
+    - aurè taurit
+    - auràs taurit
+    - aurà taurit
+    - aurem taurit
+    - auretz taurit
+    - auràn taurit
+  subjunctiu:
+    present:
+    - tauriria
+    - tauriries
+    - tauririe
+    - tauriríem
+    - tauriríetz
+    - tauririen
+    passat compausat:
+    - auria taurit
+    - auries taurit
+    - aurie taurit
+    - auríem taurit
+    - auríetz taurit
+    - aurien taurit
+  imperatiu:
+    present:
+    - taurisca
+    - taurisques
+    - taurisque
+    - taurigam
+    - taurigatz
+    - taurisquen
+    passat compausat:
+    - aja taurit
+    - ages taurit
+    - age taurit
+    - ajam taurit
+    - ajatz taurit
+    - agen taurit
+    imperfècte:
+    - taurissa
+    - taurisses
+    - taurisse
+    - tauríssem
+    - tauríssetz
+    - taurissen
+    plus-que-perfècte:
+    - auessa taurit
+    - auesses taurit
+    - auesse taurit
+    - auéssem taurit
+    - auéssetz taurit
+    - auessen taurit
+notes: ''

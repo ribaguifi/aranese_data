@@ -1,0 +1,105 @@
+verb: préner
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - preni o prengui
+    - prenes
+    - pren
+    - prenem
+    - prenetz
+    - prenen
+    passat compausat:
+    - è prenut o prengut o pres
+    - as prenut o prengut o pres
+    - a prenut o prengut o pres
+    - auem prenut o prengut o pres
+    - auetz prenut o prengut o pres
+    - an prenut o prengut o pres
+    imperfècte:
+    - prenia o preneva
+    - prenies o preneves
+    - prenie o preneve
+    - preníem o prenévem
+    - preníetz o prenévetz
+    - prenien o preneven
+    plus-que-perfècte:
+    - auia prenut o prengut o pres
+    - auies prenut o prengut o pres
+    - auie prenut o prengut o pres
+    - auíem prenut o prengut o pres
+    - auíetz prenut o prengut o pres
+    - auien prenut o prengut o pres
+    preterit:
+    - prení
+    - prenís o preneres
+    - prenec
+    - prenéren
+    - prenéretz
+    - prenéren
+    preterit anterior:
+    - auí prenut o prengut o pres
+    - auís prenut o prengut o pres
+    - auec prenut o prengut o pres
+    - auérem prenut o prengut o pres
+    - auéretz prenut o prengut o pres
+    - auren prenut o prengut o pres
+    futur:
+    - prenerè
+    - preneràs
+    - prenerà
+    - preneran
+    - preneratz
+    - preneràn
+    futur anterior:
+    - aurè prenut o prengut o pres
+    - auràs prenut o prengut o pres
+    - aurà prenut o prengut o pres
+    - aurem prenut o prengut o pres
+    - auretz prenut o prengut o pres
+    - auràn prenut o prengut o pres
+  subjunctiu:
+    present:
+    - preneria
+    - preneries
+    - prenerie
+    - preneríen
+    - preneríetz
+    - prenerien
+    passat compausat:
+    - auria prenut o prengut o pres
+    - auries prenut o prengut o pres
+    - aurie prenut o prengut o pres
+    - auríem prenut o prengut o pres
+    - auríetz prenut o prengut o pres
+    - aurien prenut o prengut o pres
+  imperatiu:
+    present:
+    - prena o prenga
+    - prenes o prengues
+    - prene o prengue
+    - prenam o prengam
+    - prenatz o prengatz
+    - prenen o prenguen
+    passat compausat:
+    - aja prenut o prengut o pres
+    - ages prenut o prengut o pres
+    - age prenut o prengut o pres
+    - ajam prenut o prengut o pres
+    - ajatz prenut o prengut o pres
+    - agen prenut o prengut o pres
+    imperfècte:
+    - prenessa
+    - prenesses
+    - prenesse
+    - prenéssem
+    - prenéssetz
+    - prenessen
+    plus-que-perfècte:
+    - auessa prenut o prengut o pres
+    - auesses prenut o prengut o pres
+    - auesse prenut o prengut o pres
+    - auéssem prenut o prengut o pres
+    - auéssetz prenut o prengut o pres
+    - auessen prenut o prengut o pres
+notes: ''

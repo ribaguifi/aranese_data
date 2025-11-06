@@ -1,0 +1,105 @@
+verb: obturar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - obturi
+    - obtures
+    - obture
+    - obturam
+    - obturatz
+    - obturen
+    passat compausat:
+    - è obturat
+    - as obturat
+    - a obturat
+    - auem obturat
+    - auetz obturat
+    - an obturat
+    imperfècte:
+    - obturaua o obturava
+    - obturaues o obturaves
+    - obturaue o obturave
+    - obturàuem o obturàvem
+    - obturàuetz o obturàvetz
+    - obturauen o obturaven
+    plus-que-perfècte:
+    - auia obturat
+    - auies obturat
+    - auie obturat
+    - auíem obturat
+    - auíetz obturat
+    - auien obturat
+    preterit:
+    - obturè
+    - obturès o obturères
+    - obturèc
+    - obturèrem
+    - obturèretz
+    - obturèren
+    preterit anterior:
+    - auí obturat
+    - auís obturat
+    - auec obturat
+    - auérem obturat
+    - auéretz obturat
+    - auren obturat
+    futur:
+    - obturarè
+    - obturaràs
+    - obturarà
+    - obturaram
+    - obturaratz
+    - obturaràn
+    futur anterior:
+    - aurè obturat
+    - auràs obturat
+    - aurà obturat
+    - aurem obturat
+    - auretz obturat
+    - auràn obturat
+  subjunctiu:
+    present:
+    - obturaria
+    - obturaries
+    - obturarie
+    - obturaríem
+    - obturaríetz
+    - obturarien
+    passat compausat:
+    - auria obturat
+    - auries obturat
+    - aurie obturat
+    - auríem obturat
+    - auríetz obturat
+    - aurien obturat
+  imperatiu:
+    present:
+    - obtura
+    - obtures
+    - obture
+    - obturem
+    - obturetz
+    - obturen
+    passat compausat:
+    - aja obturat
+    - ages obturat
+    - age obturat
+    - ajam obturat
+    - ajatz obturat
+    - agen obturat
+    imperfècte:
+    - obturèssa
+    - obturèsses
+    - obturèsse
+    - obturèssem
+    - obturèssetz
+    - obturèssen
+    plus-que-perfècte:
+    - auessa obturat
+    - auesses obturat
+    - auesse obturat
+    - auéssem obturat
+    - auéssetz obturat
+    - auessen obturat
+notes: ''

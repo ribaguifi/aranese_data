@@ -1,0 +1,105 @@
+verb: apropriar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - apròprii
+    - apròpries
+    - apròprie
+    - apropriam
+    - apropriatz
+    - apròprien
+    passat compausat:
+    - è apropriat
+    - as apropriat
+    - a apropriat
+    - auem apropriat
+    - auetz apropriat
+    - an apropriat
+    imperfècte:
+    - apropriaua o apropriava
+    - apropriaues o apropriaves
+    - apropriaue o apropriave
+    - apropriàuem o apropriàvem
+    - apropriàuetz o apropriàvetz
+    - apropriauen o apropriaven
+    plus-que-perfècte:
+    - auia apropriat
+    - auies apropriat
+    - auie apropriat
+    - auíem apropriat
+    - auíetz apropriat
+    - auien apropriat
+    preterit:
+    - apropriè
+    - apropriès o aproprières
+    - aproprièc
+    - aproprièrem
+    - aproprièretz
+    - aproprièren
+    preterit anterior:
+    - auí apropriat
+    - auís apropriat
+    - auec apropriat
+    - auérem apropriat
+    - auéretz apropriat
+    - auren apropriat
+    futur:
+    - apropriarè
+    - apropriaràs
+    - apropriarà
+    - apropriaram
+    - apropriaratz
+    - apropriaràn
+    futur anterior:
+    - aurè apropriat
+    - auràs apropriat
+    - aurà apropriat
+    - aurem apropriat
+    - auretz apropriat
+    - auràn apropriat
+  subjunctiu:
+    present:
+    - apropriaria
+    - apropriaries
+    - apropriarie
+    - apropriaríem
+    - apropriaríetz
+    - apropriarien
+    passat compausat:
+    - auria apropriat
+    - auries apropriat
+    - aurie apropriat
+    - auríem apropriat
+    - auríetz apropriat
+    - aurien apropriat
+  imperatiu:
+    present:
+    - apròpria
+    - apròpries
+    - apròprie
+    - apropriem
+    - aproprietz
+    - apròprien
+    passat compausat:
+    - aja apropriat
+    - ages apropriat
+    - age apropriat
+    - ajam apropriat
+    - ajatz apropriat
+    - agen apropriat
+    imperfècte:
+    - aproprièssa
+    - aproprièsses
+    - aproprièsse
+    - aproprièssem
+    - aproprièssetz
+    - aproprièssen
+    plus-que-perfècte:
+    - auessa apropriat
+    - auesses apropriat
+    - auesse apropriat
+    - auéssem apropriat
+    - auéssetz apropriat
+    - auessen apropriat
+notes: ''

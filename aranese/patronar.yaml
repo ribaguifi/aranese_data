@@ -1,0 +1,105 @@
+verb: patronar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - patroni
+    - patrones
+    - patrone
+    - patronam
+    - patronatz
+    - patronen
+    passat compausat:
+    - è patronat
+    - as patronat
+    - a patronat
+    - auem patronat
+    - auetz patronat
+    - an patronat
+    imperfècte:
+    - patronaua o patronava
+    - patronaues o patronaves
+    - patronaue o patronave
+    - patronàuem o patronàvem
+    - patronàuetz o patronàvetz
+    - patronauen o patronaven
+    plus-que-perfècte:
+    - auia patronat
+    - auies patronat
+    - auie patronat
+    - auíem patronat
+    - auíetz patronat
+    - auien patronat
+    preterit:
+    - patronè
+    - patronès o patronères
+    - patronèc
+    - patronèrem
+    - patronèretz
+    - patronèren
+    preterit anterior:
+    - auí patronat
+    - auís patronat
+    - auec patronat
+    - auérem patronat
+    - auéretz patronat
+    - auren patronat
+    futur:
+    - patronarè
+    - patronaràs
+    - patronarà
+    - patronaram
+    - patronaratz
+    - patronaràn
+    futur anterior:
+    - aurè patronat
+    - auràs patronat
+    - aurà patronat
+    - aurem patronat
+    - auretz patronat
+    - auràn patronat
+  subjunctiu:
+    present:
+    - patronaria
+    - patronaries
+    - patronarie
+    - patronaríem
+    - patronaríetz
+    - patronarien
+    passat compausat:
+    - auria patronat
+    - auries patronat
+    - aurie patronat
+    - auríem patronat
+    - auríetz patronat
+    - aurien patronat
+  imperatiu:
+    present:
+    - patrona
+    - patrones
+    - patrone
+    - patronem
+    - patronetz
+    - patronen
+    passat compausat:
+    - aja patronat
+    - ages patronat
+    - age patronat
+    - ajam patronat
+    - ajatz patronat
+    - agen patronat
+    imperfècte:
+    - patronèssa
+    - patronèsses
+    - patronèsse
+    - patronèssem
+    - patronèssetz
+    - patronèssen
+    plus-que-perfècte:
+    - auessa patronat
+    - auesses patronat
+    - auesse patronat
+    - auéssem patronat
+    - auéssetz patronat
+    - auessen patronat
+notes: ''

@@ -1,0 +1,105 @@
+verb: ajornar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ajorni
+    - ajornes
+    - ajorne
+    - ajornam
+    - ajornatz
+    - ajornen
+    passat compausat:
+    - è ajornat
+    - as ajornat
+    - a ajornat
+    - auem ajornat
+    - auetz ajornat
+    - an ajornat
+    imperfècte:
+    - ajornaua o ajornava
+    - ajornaues o ajornaves
+    - ajornaue o ajornave
+    - ajornàuem o ajornàvem
+    - ajornàuetz o ajornàvetz
+    - ajornauen o ajornaven
+    plus-que-perfècte:
+    - auia ajornat
+    - auies ajornat
+    - auie ajornat
+    - auíem ajornat
+    - auíetz ajornat
+    - auien ajornat
+    preterit:
+    - ajornè
+    - ajornès o ajornères
+    - ajornèc
+    - ajornèrem
+    - ajornèretz
+    - ajornèren
+    preterit anterior:
+    - auí ajornat
+    - auís ajornat
+    - auec ajornat
+    - auérem ajornat
+    - auéretz ajornat
+    - auren ajornat
+    futur:
+    - ajornarè
+    - ajornaràs
+    - ajornarà
+    - ajornaram
+    - ajornaratz
+    - ajornaràn
+    futur anterior:
+    - aurè ajornat
+    - auràs ajornat
+    - aurà ajornat
+    - aurem ajornat
+    - auretz ajornat
+    - auràn ajornat
+  subjunctiu:
+    present:
+    - ajornaria
+    - ajornaries
+    - ajornarie
+    - ajornaríem
+    - ajornaríetz
+    - ajornarien
+    passat compausat:
+    - auria ajornat
+    - auries ajornat
+    - aurie ajornat
+    - auríem ajornat
+    - auríetz ajornat
+    - aurien ajornat
+  imperatiu:
+    present:
+    - ajorna
+    - ajornes
+    - ajorne
+    - ajornem
+    - ajornetz
+    - ajornen
+    passat compausat:
+    - aja ajornat
+    - ages ajornat
+    - age ajornat
+    - ajam ajornat
+    - ajatz ajornat
+    - agen ajornat
+    imperfècte:
+    - ajornèssa
+    - ajornèsses
+    - ajornèsse
+    - ajornèssem
+    - ajornèssetz
+    - ajornèssen
+    plus-que-perfècte:
+    - auessa ajornat
+    - auesses ajornat
+    - auesse ajornat
+    - auéssem ajornat
+    - auéssetz ajornat
+    - auessen ajornat
+notes: ''

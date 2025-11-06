@@ -1,0 +1,105 @@
+verb: descríuer
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - descriui
+    - descriues
+    - descriu
+    - descriuem
+    - descriuetz
+    - descriuen
+    passat compausat:
+    - è descrit
+    - as descrit
+    - a descrit
+    - auem descrit
+    - auetz descrit
+    - an descrit
+    imperfècte:
+    - descriuia o descriveva
+    - descriuies o descriveves
+    - descriuie o descriveve
+    - descriuíem o descrivévem
+    - descriuíetz o descrivévetz
+    - descriuien o descriveven
+    plus-que-perfècte:
+    - auia descrit
+    - auies descrit
+    - auie descrit
+    - auíem descrit
+    - auíetz descrit
+    - auien descrit
+    preterit:
+    - descriuí
+    - descriuís o descriueres
+    - descriuec
+    - descriuérem
+    - descriuéretz
+    - descriueren
+    preterit anterior:
+    - auí descrit
+    - auís descrit
+    - auec descrit
+    - auérem descrit
+    - auéretz descrit
+    - auren descrit
+    futur:
+    - descriuerè
+    - descriueràs
+    - descriuerà
+    - descriueram
+    - descriueratz
+    - descriueràn
+    futur anterior:
+    - aurè descrit
+    - auràs descrit
+    - aurà descrit
+    - aurem descrit
+    - auretz descrit
+    - auràn descrit
+  subjunctiu:
+    present:
+    - descriueria
+    - descriueries
+    - descriuerie
+    - descriueríem
+    - descriueríetz
+    - descriuerien
+    passat compausat:
+    - auria descrit
+    - auries descrit
+    - aurie descrit
+    - auríem descrit
+    - auríetz descrit
+    - aurien descrit
+  imperatiu:
+    present:
+    - descriua o descriga
+    - descriues o descrigues
+    - descriue o descrigue
+    - descriuam o descrigam
+    - descriuatz o descrigatz
+    - descriuen o descriguen
+    passat compausat:
+    - aja descrit
+    - ages descrit
+    - age descrit
+    - ajam descrit
+    - ajatz descrit
+    - agen descrit
+    imperfècte:
+    - descriuessa
+    - descriuesses
+    - descriuesse
+    - descriuéssem
+    - descriuéssetz
+    - descriuessen
+    plus-que-perfècte:
+    - auessa descrit
+    - auesses descrit
+    - auesse descrit
+    - auéssem descrit
+    - auéssetz descrit
+    - auessen descrit
+notes: ''

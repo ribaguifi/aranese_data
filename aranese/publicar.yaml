@@ -1,0 +1,105 @@
+verb: publicar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - publiqui
+    - publiques
+    - publique
+    - publicam
+    - publicatz
+    - publiquen
+    passat compausat:
+    - è publicat
+    - as publicat
+    - a publicat
+    - auem publicat
+    - auetz publicat
+    - an publicat
+    imperfècte:
+    - publicaua o publicava
+    - publicaues o publicaves
+    - publicaue o publicave
+    - publicàuem o publicàvem
+    - publicàuetz o publicàvetz
+    - publicauen o publicaven
+    plus-que-perfècte:
+    - auia publicat
+    - auies publicat
+    - auie publicat
+    - auíem publicat
+    - auíetz publicat
+    - auien publicat
+    preterit:
+    - publiquè
+    - publiquès o publiquères
+    - publiquèc
+    - publiquèrem
+    - publiquèretz
+    - publiquèren
+    preterit anterior:
+    - auí publicat
+    - auís publicat
+    - auec publicat
+    - auérem publicat
+    - auéretz publicat
+    - auren publicat
+    futur:
+    - publicarè
+    - publicaràs
+    - publicarà
+    - publicaram
+    - publicaratz
+    - publicaràn
+    futur anterior:
+    - aurè publicat
+    - auràs publicat
+    - aurà publicat
+    - aurem publicat
+    - auretz publicat
+    - auràn publicat
+  subjunctiu:
+    present:
+    - publicaria
+    - publicaries
+    - publicarie
+    - publicaríem
+    - publicaríetz
+    - publicarien
+    passat compausat:
+    - auria publicat
+    - auries publicat
+    - aurie publicat
+    - auríem publicat
+    - auríetz publicat
+    - aurien publicat
+  imperatiu:
+    present:
+    - publica
+    - publiques
+    - publique
+    - publiquem
+    - publiquetz
+    - publiquen
+    passat compausat:
+    - aja publicat
+    - ages publicat
+    - age publicat
+    - ajam publicat
+    - ajatz publicat
+    - agen publicat
+    imperfècte:
+    - publiquèssa
+    - publiquèsses
+    - publiquèsse
+    - publiquèssem
+    - publiquèssetz
+    - publiquèssen
+    plus-que-perfècte:
+    - auessa publicat
+    - auesses publicat
+    - auesse publicat
+    - auéssem publicat
+    - auéssetz publicat
+    - auessen publicat
+notes: ''

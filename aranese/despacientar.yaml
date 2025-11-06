@@ -1,0 +1,105 @@
+verb: despacientar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - despacienti
+    - despacientes
+    - despaciente
+    - despacientam
+    - despacientatz
+    - despacienten
+    passat compausat:
+    - è despacientat
+    - as despacientat
+    - a despacientat
+    - auem despacientat
+    - auetz despacientat
+    - an despacientat
+    imperfècte:
+    - despacientaua o despacientava
+    - despacientaues o despacientaves
+    - despacientaue o despacientave
+    - despacientàuem o despacientàvem
+    - despacientàuetz o despacientàvetz
+    - despacientauen o despacientaven
+    plus-que-perfècte:
+    - auia despacientat
+    - auies despacientat
+    - auie despacientat
+    - auíem despacientat
+    - auíetz despacientat
+    - auien despacientat
+    preterit:
+    - despacientè
+    - despacientès o despacientères
+    - despacientèc
+    - despacientèrem
+    - despacientèretz
+    - despacientèren
+    preterit anterior:
+    - auí despacientat
+    - auís despacientat
+    - auec despacientat
+    - auérem despacientat
+    - auéretz despacientat
+    - auren despacientat
+    futur:
+    - despacientarè
+    - despacientaràs
+    - despacientarà
+    - despacientaram
+    - despacientaratz
+    - despacientaràn
+    futur anterior:
+    - aurè despacientat
+    - auràs despacientat
+    - aurà despacientat
+    - aurem despacientat
+    - auretz despacientat
+    - auràn despacientat
+  subjunctiu:
+    present:
+    - despacientaria
+    - despacientaries
+    - despacientarie
+    - despacientaríem
+    - despacientaríetz
+    - despacientarien
+    passat compausat:
+    - auria despacientat
+    - auries despacientat
+    - aurie despacientat
+    - auríem despacientat
+    - auríetz despacientat
+    - aurien despacientat
+  imperatiu:
+    present:
+    - despacienta
+    - despacientes
+    - despaciente
+    - despacientem
+    - despacientetz
+    - despacienten
+    passat compausat:
+    - aja despacientat
+    - ages despacientat
+    - age despacientat
+    - ajam despacientat
+    - ajatz despacientat
+    - agen despacientat
+    imperfècte:
+    - despacientèssa
+    - despacientèsses
+    - despacientèsse
+    - despacientèssem
+    - despacientèssetz
+    - despacientèssen
+    plus-que-perfècte:
+    - auessa despacientat
+    - auesses despacientat
+    - auesse despacientat
+    - auéssem despacientat
+    - auéssetz despacientat
+    - auessen despacientat
+notes: ''

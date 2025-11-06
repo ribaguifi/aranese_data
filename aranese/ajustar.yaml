@@ -1,0 +1,105 @@
+verb: ajustar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ajusti
+    - ajustes
+    - ajuste
+    - ajustam
+    - ajustatz
+    - ajusten
+    passat compausat:
+    - è ajustat
+    - as ajustat
+    - a ajustat
+    - auem ajustat
+    - auetz ajustat
+    - an ajustat
+    imperfècte:
+    - ajustaua o ajustava
+    - ajustaues o ajustaves
+    - ajustaue o ajustave
+    - ajustàuem o ajustàvem
+    - ajustàuetz o ajustàvetz
+    - ajustauen o ajustaven
+    plus-que-perfècte:
+    - auia ajustat
+    - auies ajustat
+    - auie ajustat
+    - auíem ajustat
+    - auíetz ajustat
+    - auien ajustat
+    preterit:
+    - ajustè
+    - ajustès o ajustères
+    - ajustèc
+    - ajustèrem
+    - ajustèretz
+    - ajustèren
+    preterit anterior:
+    - auí ajustat
+    - auís ajustat
+    - auec ajustat
+    - auérem ajustat
+    - auéretz ajustat
+    - auren ajustat
+    futur:
+    - ajustarè
+    - ajustaràs
+    - ajustarà
+    - ajustaram
+    - ajustaratz
+    - ajustaràn
+    futur anterior:
+    - aurè ajustat
+    - auràs ajustat
+    - aurà ajustat
+    - aurem ajustat
+    - auretz ajustat
+    - auràn ajustat
+  subjunctiu:
+    present:
+    - ajustaria
+    - ajustaries
+    - ajustarie
+    - ajustaríem
+    - ajustaríetz
+    - ajustarien
+    passat compausat:
+    - auria ajustat
+    - auries ajustat
+    - aurie ajustat
+    - auríem ajustat
+    - auríetz ajustat
+    - aurien ajustat
+  imperatiu:
+    present:
+    - ajusta
+    - ajustes
+    - ajuste
+    - ajustem
+    - ajustetz
+    - ajusten
+    passat compausat:
+    - aja ajustat
+    - ages ajustat
+    - age ajustat
+    - ajam ajustat
+    - ajatz ajustat
+    - agen ajustat
+    imperfècte:
+    - ajustèssa
+    - ajustèsses
+    - ajustèsse
+    - ajustèssem
+    - ajustèssetz
+    - ajustèssen
+    plus-que-perfècte:
+    - auessa ajustat
+    - auesses ajustat
+    - auesse ajustat
+    - auéssem ajustat
+    - auéssetz ajustat
+    - auessen ajustat
+notes: ''

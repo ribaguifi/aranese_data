@@ -1,0 +1,105 @@
+verb: trasplantar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - trasplanti
+    - trasplantes
+    - trasplante
+    - trasplantam
+    - trasplantatz
+    - trasplanten
+    passat compausat:
+    - è trasplantat
+    - as trasplantat
+    - a trasplantat
+    - auem trasplantat
+    - auetz trasplantat
+    - an trasplantat
+    imperfècte:
+    - trasplantaua o trasplantava
+    - trasplantaues o trasplantaves
+    - trasplantaue o trasplantave
+    - trasplantàuem o trasplantàvem
+    - trasplantàuetz o trasplantàvetz
+    - trasplantauen o trasplantaven
+    plus-que-perfècte:
+    - auia trasplantat
+    - auies trasplantat
+    - auie trasplantat
+    - auíem trasplantat
+    - auíetz trasplantat
+    - auien trasplantat
+    preterit:
+    - trasplantè
+    - trasplantès o trasplantères
+    - trasplantèc
+    - trasplantèrem
+    - trasplantèretz
+    - trasplantèren
+    preterit anterior:
+    - auí trasplantat
+    - auís trasplantat
+    - auec trasplantat
+    - auérem trasplantat
+    - auéretz trasplantat
+    - auren trasplantat
+    futur:
+    - trasplantarè
+    - trasplantaràs
+    - trasplantarà
+    - trasplantaram
+    - trasplantaratz
+    - trasplantaràn
+    futur anterior:
+    - aurè trasplantat
+    - auràs trasplantat
+    - aurà trasplantat
+    - aurem trasplantat
+    - auretz trasplantat
+    - auràn trasplantat
+  subjunctiu:
+    present:
+    - trasplantaria
+    - trasplantaries
+    - trasplantarie
+    - trasplantaríem
+    - trasplantaríetz
+    - trasplantarien
+    passat compausat:
+    - auria trasplantat
+    - auries trasplantat
+    - aurie trasplantat
+    - auríem trasplantat
+    - auríetz trasplantat
+    - aurien trasplantat
+  imperatiu:
+    present:
+    - trasplanta
+    - trasplantes
+    - trasplante
+    - trasplantem
+    - trasplantetz
+    - trasplanten
+    passat compausat:
+    - aja trasplantat
+    - ages trasplantat
+    - age trasplantat
+    - ajam trasplantat
+    - ajatz trasplantat
+    - agen trasplantat
+    imperfècte:
+    - trasplantèssa
+    - trasplantèsses
+    - trasplantèsse
+    - trasplantèssem
+    - trasplantèssetz
+    - trasplantèssen
+    plus-que-perfècte:
+    - auessa trasplantat
+    - auesses trasplantat
+    - auesse trasplantat
+    - auéssem trasplantat
+    - auéssetz trasplantat
+    - auessen trasplantat
+notes: ''

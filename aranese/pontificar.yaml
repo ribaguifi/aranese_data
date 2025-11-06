@@ -1,0 +1,105 @@
+verb: pontificar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pontifiqui
+    - pontifiques
+    - pontifique
+    - pontificam
+    - pontificatz
+    - pontifiquen
+    passat compausat:
+    - è pontificat
+    - as pontificat
+    - a pontificat
+    - auem pontificat
+    - auetz pontificat
+    - an pontificat
+    imperfècte:
+    - pontificaua o pontificava
+    - pontificaues o pontificaves
+    - pontificaue o pontificave
+    - pontificàuem o pontificàvem
+    - pontificàuetz o pontificàvetz
+    - pontificauen o pontificaven
+    plus-que-perfècte:
+    - auia pontificat
+    - auies pontificat
+    - auie pontificat
+    - auíem pontificat
+    - auíetz pontificat
+    - auien pontificat
+    preterit:
+    - pontifiquè
+    - pontifiquès o pontifiquères
+    - pontifiquèc
+    - pontifiquèrem
+    - pontifiquèretz
+    - pontifiquèren
+    preterit anterior:
+    - auí pontificat
+    - auís pontificat
+    - auec pontificat
+    - auérem pontificat
+    - auéretz pontificat
+    - auren pontificat
+    futur:
+    - pontificarè
+    - pontificaràs
+    - pontificarà
+    - pontificaram
+    - pontificaratz
+    - pontificaràn
+    futur anterior:
+    - aurè pontificat
+    - auràs pontificat
+    - aurà pontificat
+    - aurem pontificat
+    - auretz pontificat
+    - auràn pontificat
+  subjunctiu:
+    present:
+    - pontificaria
+    - pontificaries
+    - pontificarie
+    - pontificaríem
+    - pontificaríetz
+    - pontificarien
+    passat compausat:
+    - auria pontificat
+    - auries pontificat
+    - aurie pontificat
+    - auríem pontificat
+    - auríetz pontificat
+    - aurien pontificat
+  imperatiu:
+    present:
+    - pontifica
+    - pontifiques
+    - pontifique
+    - pontifiquem
+    - pontifiquetz
+    - pontifiquen
+    passat compausat:
+    - aja pontificat
+    - ages pontificat
+    - age pontificat
+    - ajam pontificat
+    - ajatz pontificat
+    - agen pontificat
+    imperfècte:
+    - pontifiquèssa
+    - pontifiquèsses
+    - pontifiquèsse
+    - pontifiquèssem
+    - pontifiquèssetz
+    - pontifiquèssen
+    plus-que-perfècte:
+    - auessa pontificat
+    - auesses pontificat
+    - auesse pontificat
+    - auéssem pontificat
+    - auéssetz pontificat
+    - auessen pontificat
+notes: ''

@@ -1,0 +1,105 @@
+verb: esdejoar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - esdéjoi
+    - esdéjoes
+    - esdéjoe
+    - esdejoam
+    - esdejoatz
+    - esdéjoen
+    passat compausat:
+    - è esdejoat
+    - as esdejoat
+    - a esdejoat
+    - auem esdejoat
+    - auetz esdejoat
+    - an esdejoat
+    imperfècte:
+    - esdejoaua
+    - esdejoaues
+    - esdejoaue
+    - esdejoàuem
+    - esdejoàuetz
+    - esdejoauen
+    plus-que-perfècte:
+    - auia esdejoat
+    - auies esdejoat
+    - auia esdejoat
+    - auíem esdejoat
+    - auíetz esdejoat
+    - auien esdejoat
+    preterit:
+    - esdejoè
+    - esdejoès
+    - esdejoèc
+    - esdejoèrem
+    - esdejoèretz
+    - esdejoèren
+    preterit anterior:
+    - auí esdejoat
+    - auís esdejoat
+    - auec esdejoat
+    - auérem esdejoat
+    - auéretz esdejoat
+    - aueren esdejoat
+    futur:
+    - esdejoarè
+    - esdejoaràs
+    - esdejoarà
+    - esdejoaram
+    - esdejoaratz
+    - esdejoaràn
+    futur anterior:
+    - aurè esdejoat
+    - auràs esdejoat
+    - aurà esdejoat
+    - auram esdejoat
+    - auratz esdejoat
+    - auràn esdejoat
+  subjunctiu:
+    present:
+    - esdejoaria
+    - esdejoaries
+    - esdejoarie
+    - esdejoaríem
+    - esdejoaríetz
+    - esdejoarien
+    passat compausat:
+    - auria esdejoat
+    - auries esdejoat
+    - aurie esdejoat
+    - auríem esdejoat
+    - auríetz esdejoat
+    - aurien esdejoat
+  imperatiu:
+    present:
+    - esdéjoa
+    - esdéjoes
+    - esdéjoe
+    - esdejoem
+    - esdejoetz
+    - esdéjoen
+    passat compausat:
+    - aja esdejoat
+    - ages esdejoat
+    - age esdejoat
+    - ajam esdejoat
+    - ajatz esdejoat
+    - agen esdejoat
+    imperfècte:
+    - esdejoèssa
+    - esdejoèsses
+    - esdejoèsse
+    - esdejoèssem
+    - esdejoèssetz
+    - esdejoèssen
+    plus-que-perfècte:
+    - auessa esdejoat
+    - auesses esdejoat
+    - auesse esdejoat
+    - auéssem esdejoat
+    - auéssetz esdejoat
+    - auessen esdejoat
+notes: ''

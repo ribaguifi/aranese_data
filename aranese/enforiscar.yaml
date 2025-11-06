@@ -1,0 +1,105 @@
+verb: enforiscar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - enforisqui
+    - enforisques
+    - enforisque
+    - enforiscam
+    - enforiscatz
+    - enforisquen
+    passat compausat:
+    - è enforiscat
+    - as enforiscat
+    - a enforiscat
+    - auem enforiscat
+    - auetz enforiscat
+    - an enforiscat
+    imperfècte:
+    - enforiscaua o enforiscava
+    - enforiscaues o enforiscaves
+    - enforiscaue o enforiscave
+    - enforiscàuem o enforiscàvem
+    - enforiscàuetz o enforiscàvetz
+    - enforiscauen o enforiscaven
+    plus-que-perfècte:
+    - auia enforiscat
+    - auies enforiscat
+    - auie enforiscat
+    - auíem enforiscat
+    - auíetz enforiscat
+    - auien enforiscat
+    preterit:
+    - enforisquè
+    - enforisquès o enforisquères
+    - enforisquèc
+    - enforisquèrem
+    - enforisquèretz
+    - enforisquèren
+    preterit anterior:
+    - auí enforiscat
+    - auís enforiscat
+    - auec enforiscat
+    - auérem enforiscat
+    - auéretz enforiscat
+    - auren enforiscat
+    futur:
+    - enforiscarè
+    - enforiscaràs
+    - enforiscarà
+    - enforiscaram
+    - enforiscaratz
+    - enforiscaràn
+    futur anterior:
+    - aurè enforiscat
+    - auràs enforiscat
+    - aurà enforiscat
+    - aurem enforiscat
+    - auretz enforiscat
+    - auràn enforiscat
+  subjunctiu:
+    present:
+    - enforiscaria
+    - enforiscaries
+    - enforiscarie
+    - enforiscaríem
+    - enforiscaríetz
+    - enforiscarien
+    passat compausat:
+    - auria enforiscat
+    - auries enforiscat
+    - aurie enforiscat
+    - auríem enforiscat
+    - auríetz enforiscat
+    - aurien enforiscat
+  imperatiu:
+    present:
+    - enforisca
+    - enforisques
+    - enforisque
+    - enforisquem
+    - enforisquetz
+    - enforisquen
+    passat compausat:
+    - aja enforiscat
+    - ages enforiscat
+    - age enforiscat
+    - ajam enforiscat
+    - ajatz enforiscat
+    - agen enforiscat
+    imperfècte:
+    - enforisquèssa
+    - enforisquèsses
+    - enforisquèsse
+    - enforisquèssem
+    - enforisquèssetz
+    - enforisquèssen
+    plus-que-perfècte:
+    - auessa enforiscat
+    - auesses enforiscat
+    - auesse enforiscat
+    - auéssem enforiscat
+    - auéssetz enforiscat
+    - auessen enforiscat
+notes: ''

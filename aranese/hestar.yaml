@@ -1,0 +1,105 @@
+verb: hestar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - hèsti
+    - hèstes
+    - hèste
+    - hestam
+    - hestatz
+    - hèsten
+    passat compausat:
+    - è hestat
+    - as hestat
+    - a hestat
+    - auem hestat
+    - auetz hestat
+    - an hestat
+    imperfècte:
+    - hestaua o hestava
+    - hestaues o hestaves
+    - hestaue o hestave
+    - hestàuem o hestàvem
+    - hestàuetz o hestàvetz
+    - hestauen o hestaven
+    plus-que-perfècte:
+    - auia hestat
+    - auies hestat
+    - auie hestat
+    - auíem hestat
+    - auíetz hestat
+    - auien hestat
+    preterit:
+    - hestè
+    - hestès o hestères
+    - hestèc
+    - hestèrem
+    - hestèretz
+    - hestèren
+    preterit anterior:
+    - auí hestat
+    - auís hestat
+    - auec hestat
+    - auérem hestat
+    - auéretz hestat
+    - auren hestat
+    futur:
+    - hestarè
+    - hestaràs
+    - hestarà
+    - hestaram
+    - hestaratz
+    - hestaràn
+    futur anterior:
+    - aurè hestat
+    - auràs hestat
+    - aurà hestat
+    - aurem hestat
+    - auretz hestat
+    - auràn hestat
+  subjunctiu:
+    present:
+    - hestaria
+    - hestaries
+    - hestarie
+    - hestaríem
+    - hestaríetz
+    - hestarien
+    passat compausat:
+    - auria hestat
+    - auries hestat
+    - aurie hestat
+    - auríem hestat
+    - auríetz hestat
+    - aurien hestat
+  imperatiu:
+    present:
+    - hèsta
+    - hèstes
+    - hèste
+    - hestem
+    - hestetz
+    - hèsten
+    passat compausat:
+    - aja hestat
+    - ages hestat
+    - age hestat
+    - ajam hestat
+    - ajatz hestat
+    - agen hestat
+    imperfècte:
+    - hestèssa
+    - hestèsses
+    - hestèsse
+    - hestèssem
+    - hestèssetz
+    - hestèssen
+    plus-que-perfècte:
+    - auessa hestat
+    - auesses hestat
+    - auesse hestat
+    - auéssem hestat
+    - auéssetz hestat
+    - auessen hestat
+notes: ''

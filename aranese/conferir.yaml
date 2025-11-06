@@ -1,0 +1,105 @@
+verb: conferir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - conferisqui
+    - conferisses
+    - conferís
+    - conferim
+    - conferitz
+    - conferissen
+    passat compausat:
+    - è conferit
+    - as conferit
+    - a conferit
+    - auem conferit
+    - auetz conferit
+    - an conferit
+    imperfècte:
+    - conferia o conferiva
+    - conferies o conferives
+    - conferie o conferive
+    - conferíem o conferívem
+    - conferíetz o conferívetz
+    - conferien o conferiven
+    plus-que-perfècte:
+    - auia conferit
+    - auies conferit
+    - auie conferit
+    - auíem conferit
+    - auíetz conferit
+    - auien conferit
+    preterit:
+    - conferí
+    - conferís o conferires
+    - conferic
+    - conferírem
+    - conferíretz
+    - conferiren
+    preterit anterior:
+    - auí conferit
+    - auís conferit
+    - auec conferit
+    - auérem conferit
+    - auéretz conferit
+    - auren conferit
+    futur:
+    - conferirè
+    - conferiràs
+    - conferirà
+    - conferiram
+    - conferiratz
+    - conferiràn
+    futur anterior:
+    - aurè conferit
+    - auràs conferit
+    - aurà conferit
+    - aurem conferit
+    - auretz conferit
+    - auràn conferit
+  subjunctiu:
+    present:
+    - conferiria
+    - conferiries
+    - conferirie
+    - conferiríem
+    - conferiríetz
+    - conferirien
+    passat compausat:
+    - auria conferit
+    - auries conferit
+    - aurie conferit
+    - auríem conferit
+    - auríetz conferit
+    - aurien conferit
+  imperatiu:
+    present:
+    - conferisca
+    - conferisques
+    - conferisque
+    - conferigam
+    - conferigatz
+    - conferisquen
+    passat compausat:
+    - aja conferit
+    - ages conferit
+    - age conferit
+    - ajam conferit
+    - ajatz conferit
+    - agen conferit
+    imperfècte:
+    - conferissa
+    - conferisses
+    - conferisse
+    - conferíssem
+    - conferíssetz
+    - conferissen
+    plus-que-perfècte:
+    - auessa conferit
+    - auesses conferit
+    - auesse conferit
+    - auéssem conferit
+    - auéssetz conferit
+    - auessen conferit
+notes: ''

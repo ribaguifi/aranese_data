@@ -1,0 +1,105 @@
+verb: arrincar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - arrinqui
+    - arrinques
+    - arrinque
+    - arrincam
+    - arrincatz
+    - arrinquen
+    passat compausat:
+    - è arrincat
+    - as arrincat
+    - a arrincat
+    - auem arrincat
+    - auetz arrincat
+    - an arrincat
+    imperfècte:
+    - arrincaua o arrincava
+    - arrincaues o arrincaves
+    - arrincaue o arrincave
+    - arrincàuem o arrincàvem
+    - arrincàuetz o arrincàvetz
+    - arrincauen o arrincaven
+    plus-que-perfècte:
+    - auia arrincat
+    - auies arrincat
+    - auie arrincat
+    - auíem arrincat
+    - auíetz arrincat
+    - auien arrincat
+    preterit:
+    - arrinquè
+    - arrinquès o arrinquères
+    - arrinquèc
+    - arrinquèrem
+    - arrinquèretz
+    - arrinquèren
+    preterit anterior:
+    - auí arrincat
+    - auís arrincat
+    - auec arrincat
+    - auérem arrincat
+    - auéretz arrincat
+    - auren arrincat
+    futur:
+    - arrincarè
+    - arrincaràs
+    - arrincarà
+    - arrincaram
+    - arrincaratz
+    - arrincaràn
+    futur anterior:
+    - aurè arrincat
+    - auràs arrincat
+    - aurà arrincat
+    - aurem arrincat
+    - auretz arrincat
+    - auràn arrincat
+  subjunctiu:
+    present:
+    - arrincaria
+    - arrincaries
+    - arrincarie
+    - arrincaríem
+    - arrincaríetz
+    - arrincarien
+    passat compausat:
+    - auria arrincat
+    - auries arrincat
+    - aurie arrincat
+    - auríem arrincat
+    - auríetz arrincat
+    - aurien arrincat
+  imperatiu:
+    present:
+    - arrinca
+    - arrinques
+    - arrinque
+    - arrinquem
+    - arrinquetz
+    - arrinquen
+    passat compausat:
+    - aja arrincat
+    - ages arrincat
+    - age arrincat
+    - ajam arrincat
+    - ajatz arrincat
+    - agen arrincat
+    imperfècte:
+    - arrinquèssa
+    - arrinquèsses
+    - arrinquèsse
+    - arrinquèssem
+    - arrinquèssetz
+    - arrinquèssen
+    plus-que-perfècte:
+    - auessa arrincat
+    - auesses arrincat
+    - auesse arrincat
+    - auéssem arrincat
+    - auéssetz arrincat
+    - auessen arrincat
+notes: ''

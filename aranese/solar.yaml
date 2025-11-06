@@ -1,0 +1,105 @@
+verb: solar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - sòli
+    - sòles
+    - sòle
+    - solam
+    - solatz
+    - sòlen
+    passat compausat:
+    - è solat
+    - as solat
+    - a solat
+    - auem solat
+    - auetz solat
+    - an solat
+    imperfècte:
+    - solaua o solava
+    - solaues o solaves
+    - solaue o solave
+    - solàuem o solàvem
+    - solàuetz o solàvetz
+    - solauen o solaven
+    plus-que-perfècte:
+    - auia solat
+    - auies solat
+    - auie solat
+    - auíem solat
+    - auíetz solat
+    - auien solat
+    preterit:
+    - solè
+    - solès o solères
+    - solèc
+    - solèrem
+    - solèretz
+    - solèren
+    preterit anterior:
+    - auí solat
+    - auís solat
+    - auec solat
+    - auérem solat
+    - auéretz solat
+    - auren solat
+    futur:
+    - solarè
+    - solaràs
+    - solarà
+    - solaram
+    - solaratz
+    - solaràn
+    futur anterior:
+    - aurè solat
+    - auràs solat
+    - aurà solat
+    - aurem solat
+    - auretz solat
+    - auràn solat
+  subjunctiu:
+    present:
+    - solaria
+    - solaries
+    - solarie
+    - solaríem
+    - solaríetz
+    - solarien
+    passat compausat:
+    - auria solat
+    - auries solat
+    - aurie solat
+    - auríem solat
+    - auríetz solat
+    - aurien solat
+  imperatiu:
+    present:
+    - sòla
+    - sòles
+    - sòle
+    - solem
+    - soletz
+    - sòlen
+    passat compausat:
+    - aja solat
+    - ages solat
+    - age solat
+    - ajam solat
+    - ajatz solat
+    - agen solat
+    imperfècte:
+    - solèssa
+    - solèsses
+    - solèsse
+    - solèssem
+    - solèssetz
+    - solèssen
+    plus-que-perfècte:
+    - auessa solat
+    - auesses solat
+    - auesse solat
+    - auéssem solat
+    - auéssetz solat
+    - auessen solat
+notes: ''

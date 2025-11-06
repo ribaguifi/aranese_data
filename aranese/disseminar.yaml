@@ -1,0 +1,105 @@
+verb: disseminar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - dissemini
+    - dissemines
+    - dissemine
+    - disseminam
+    - disseminatz
+    - disseminen
+    passat compausat:
+    - è disseminat
+    - as disseminat
+    - a disseminat
+    - auem disseminat
+    - auetz disseminat
+    - an disseminat
+    imperfècte:
+    - disseminaua o disseminava
+    - disseminaues o disseminaves
+    - disseminaue o disseminave
+    - disseminàuem o disseminàvem
+    - disseminàuetz o disseminàvetz
+    - disseminauen o disseminaven
+    plus-que-perfècte:
+    - auia disseminat
+    - auies disseminat
+    - auie disseminat
+    - auíem disseminat
+    - auíetz disseminat
+    - auien disseminat
+    preterit:
+    - disseminè
+    - disseminès o disseminères
+    - disseminèc
+    - disseminèrem
+    - disseminèretz
+    - disseminèren
+    preterit anterior:
+    - auí disseminat
+    - auís disseminat
+    - auec disseminat
+    - auérem disseminat
+    - auéretz disseminat
+    - auren disseminat
+    futur:
+    - disseminarè
+    - disseminaràs
+    - disseminarà
+    - disseminaram
+    - disseminaratz
+    - disseminaràn
+    futur anterior:
+    - aurè disseminat
+    - auràs disseminat
+    - aurà disseminat
+    - aurem disseminat
+    - auretz disseminat
+    - auràn disseminat
+  subjunctiu:
+    present:
+    - disseminaria
+    - disseminaries
+    - disseminarie
+    - disseminaríem
+    - disseminaríetz
+    - disseminarien
+    passat compausat:
+    - auria disseminat
+    - auries disseminat
+    - aurie disseminat
+    - auríem disseminat
+    - auríetz disseminat
+    - aurien disseminat
+  imperatiu:
+    present:
+    - dissemina
+    - dissemines
+    - dissemine
+    - disseminem
+    - disseminetz
+    - disseminen
+    passat compausat:
+    - aja disseminat
+    - ages disseminat
+    - age disseminat
+    - ajam disseminat
+    - ajatz disseminat
+    - agen disseminat
+    imperfècte:
+    - disseminèssa
+    - disseminèsses
+    - disseminèsse
+    - disseminèssem
+    - disseminèssetz
+    - disseminèssen
+    plus-que-perfècte:
+    - auessa disseminat
+    - auesses disseminat
+    - auesse disseminat
+    - auéssem disseminat
+    - auéssetz disseminat
+    - auessen disseminat
+notes: ''

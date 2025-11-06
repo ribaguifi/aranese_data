@@ -1,0 +1,105 @@
+verb: pinçar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pinci
+    - pinces
+    - pince
+    - pinçam
+    - pinçatz
+    - pincen
+    passat compausat:
+    - è pinçat
+    - as pinçat
+    - a pinçat
+    - auem pinçat
+    - auetz pinçat
+    - an pinçat
+    imperfècte:
+    - pinçaua o pinçava
+    - pinçaues o pinçaves
+    - pinçaue o pinçave
+    - pinçàuem o pinçàvem
+    - pinçàuetz o pinçàvetz
+    - pinçauen o pinçaven
+    plus-que-perfècte:
+    - auia pinçat
+    - auies pinçat
+    - auie pinçat
+    - auíem pinçat
+    - auíetz pinçat
+    - auien pinçat
+    preterit:
+    - pincè
+    - pincès o pincères
+    - pincèc
+    - pincèrem
+    - pincèretz
+    - pincèren
+    preterit anterior:
+    - auí pinçat
+    - auís pinçat
+    - auec pinçat
+    - auérem pinçat
+    - auéretz pinçat
+    - auren pinçat
+    futur:
+    - pinçarè
+    - pinçaràs
+    - pinçarà
+    - pinçaram
+    - pinçaratz
+    - pinçaràn
+    futur anterior:
+    - aurè pinçat
+    - auràs pinçat
+    - aurà pinçat
+    - aurem pinçat
+    - auretz pinçat
+    - auràn pinçat
+  subjunctiu:
+    present:
+    - pinçaria
+    - pinçaries
+    - pinçarie
+    - pinçaríem
+    - pinçaríetz
+    - pinçarien
+    passat compausat:
+    - auria pinçat
+    - auries pinçat
+    - aurie pinçat
+    - auríem pinçat
+    - auríetz pinçat
+    - aurien pinçat
+  imperatiu:
+    present:
+    - pinça
+    - pinces
+    - pince
+    - pincem
+    - pincetz
+    - pincen
+    passat compausat:
+    - aja pinçat
+    - ages pinçat
+    - age pinçat
+    - ajam pinçat
+    - ajatz pinçat
+    - agen pinçat
+    imperfècte:
+    - pincèssa
+    - pincèsses
+    - pincèsse
+    - pincèssem
+    - pincèssetz
+    - pincèssen
+    plus-que-perfècte:
+    - auessa pinçat
+    - auesses pinçat
+    - auesse pinçat
+    - auéssem pinçat
+    - auéssetz pinçat
+    - auessen pinçat
+notes: ''

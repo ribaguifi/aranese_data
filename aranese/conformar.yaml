@@ -1,0 +1,105 @@
+verb: conformar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - conformi
+    - conformes
+    - conforme
+    - conformam
+    - conformatz
+    - conformen
+    passat compausat:
+    - è conformat
+    - as conformat
+    - a conformat
+    - auem conformat
+    - auetz conformat
+    - an conformat
+    imperfècte:
+    - conformaua o conformava
+    - conformaues o conformaves
+    - conformaue o conformave
+    - conformàuem o conformàvem
+    - conformàuetz o conformàvetz
+    - conformauen o conformaven
+    plus-que-perfècte:
+    - auia conformat
+    - auies conformat
+    - auie conformat
+    - auíem conformat
+    - auíetz conformat
+    - auien conformat
+    preterit:
+    - conformè
+    - conformès o conformères
+    - conformèc
+    - conformèrem
+    - conformèretz
+    - conformèren
+    preterit anterior:
+    - auí conformat
+    - auís conformat
+    - auec conformat
+    - auérem conformat
+    - auéretz conformat
+    - auren conformat
+    futur:
+    - conformarè
+    - conformaràs
+    - conformarà
+    - conformaram
+    - conformaratz
+    - conformaràn
+    futur anterior:
+    - aurè conformat
+    - auràs conformat
+    - aurà conformat
+    - aurem conformat
+    - auretz conformat
+    - auràn conformat
+  subjunctiu:
+    present:
+    - conformaria
+    - conformaries
+    - conformarie
+    - conformaríem
+    - conformaríetz
+    - conformarien
+    passat compausat:
+    - auria conformat
+    - auries conformat
+    - aurie conformat
+    - auríem conformat
+    - auríetz conformat
+    - aurien conformat
+  imperatiu:
+    present:
+    - conforma
+    - conformes
+    - conforme
+    - conformem
+    - conformetz
+    - conformen
+    passat compausat:
+    - aja conformat
+    - ages conformat
+    - age conformat
+    - ajam conformat
+    - ajatz conformat
+    - agen conformat
+    imperfècte:
+    - conformèssa
+    - conformèsses
+    - conformèsse
+    - conformèssem
+    - conformèssetz
+    - conformèssen
+    plus-que-perfècte:
+    - auessa conformat
+    - auesses conformat
+    - auesse conformat
+    - auéssem conformat
+    - auéssetz conformat
+    - auessen conformat
+notes: ''

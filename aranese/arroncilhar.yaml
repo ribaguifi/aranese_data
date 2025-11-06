@@ -1,0 +1,105 @@
+verb: arroncilhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - arroncilhi
+    - arroncilhes
+    - arroncilhe
+    - arroncilham
+    - arroncilhatz
+    - arroncilhen
+    passat compausat:
+    - è arroncilhat
+    - as arroncilhat
+    - a arroncilhat
+    - auem arroncilhat
+    - auetz arroncilhat
+    - an arroncilhat
+    imperfècte:
+    - arroncilhaua o arroncilhava
+    - arroncilhaues o arroncilhaves
+    - arroncilhaue o arroncilhave
+    - arroncilhàuem o arroncilhàvem
+    - arroncilhàuetz o arroncilhàvetz
+    - arroncilhauen o arroncilhaven
+    plus-que-perfècte:
+    - auia arroncilhat
+    - auies arroncilhat
+    - auie arroncilhat
+    - auíem arroncilhat
+    - auíetz arroncilhat
+    - auien arroncilhat
+    preterit:
+    - arroncilhè
+    - arroncilhès o arroncilhères
+    - arroncilhèc
+    - arroncilhèrem
+    - arroncilhèretz
+    - arroncilhèren
+    preterit anterior:
+    - auí arroncilhat
+    - auís arroncilhat
+    - auec arroncilhat
+    - auérem arroncilhat
+    - auéretz arroncilhat
+    - auren arroncilhat
+    futur:
+    - arroncilharè
+    - arroncilharàs
+    - arroncilharà
+    - arroncilharam
+    - arroncilharatz
+    - arroncilharàn
+    futur anterior:
+    - aurè arroncilhat
+    - auràs arroncilhat
+    - aurà arroncilhat
+    - aurem arroncilhat
+    - auretz arroncilhat
+    - auràn arroncilhat
+  subjunctiu:
+    present:
+    - arroncilharia
+    - arroncilharies
+    - arroncilharie
+    - arroncilharíem
+    - arroncilharíetz
+    - arroncilharien
+    passat compausat:
+    - auria arroncilhat
+    - auries arroncilhat
+    - aurie arroncilhat
+    - auríem arroncilhat
+    - auríetz arroncilhat
+    - aurien arroncilhat
+  imperatiu:
+    present:
+    - arroncilha
+    - arroncilhes
+    - arroncilhe
+    - arroncilhem
+    - arroncilhetz
+    - arroncilhen
+    passat compausat:
+    - aja arroncilhat
+    - ages arroncilhat
+    - age arroncilhat
+    - ajam arroncilhat
+    - ajatz arroncilhat
+    - agen arroncilhat
+    imperfècte:
+    - arroncilhèssa
+    - arroncilhèsses
+    - arroncilhèsse
+    - arroncilhèssem
+    - arroncilhèssetz
+    - arroncilhèssen
+    plus-que-perfècte:
+    - auessa arroncilhat
+    - auesses arroncilhat
+    - auesse arroncilhat
+    - auéssem arroncilhat
+    - auéssetz arroncilhat
+    - auessen arroncilhat
+notes: ''

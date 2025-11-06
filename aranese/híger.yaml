@@ -1,0 +1,105 @@
+verb: híger
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - higi
+    - higes
+    - hig
+    - higem
+    - higetz
+    - higen
+    passat compausat:
+    - è hijut
+    - as hijut
+    - a hijut
+    - auem hijut
+    - auetz hijut
+    - an hijut
+    imperfècte:
+    - higia o higeva
+    - higies o higeves
+    - higie o higeve
+    - higíem o higévem
+    - higíetz o higévetz
+    - higien o higeven
+    plus-que-perfècte:
+    - auia hijut
+    - auies hijut
+    - auie hijut
+    - auíem hijut
+    - auíetz hijut
+    - auien hijut
+    preterit:
+    - higí
+    - higís o higeres
+    - higec
+    - higérem
+    - higéretz
+    - higeren
+    preterit anterior:
+    - auí hijut
+    - auís hijut
+    - auec hijut
+    - auérem hijut
+    - auéretz hijut
+    - auren hijut
+    futur:
+    - higerè
+    - higeràs
+    - higerà
+    - higeram
+    - higeratz
+    - higeràn
+    futur anterior:
+    - aurè hijut
+    - auràs hijut
+    - aurà hijut
+    - aurem hijut
+    - auretz hijut
+    - auràn hijut
+  subjunctiu:
+    present:
+    - higeria
+    - higeries
+    - higerie
+    - higeríem
+    - higeríetz
+    - higerien
+    passat compausat:
+    - auria hijut
+    - auries hijut
+    - aurie hijut
+    - auríem hijut
+    - auríetz hijut
+    - aurien hijut
+  imperatiu:
+    present:
+    - hija
+    - higes
+    - hige
+    - hijam
+    - hijatz
+    - higen
+    passat compausat:
+    - aja hijut
+    - ages hijut
+    - age hijut
+    - ajam hijut
+    - ajatz hijut
+    - agen hijut
+    imperfècte:
+    - higessa
+    - higesses
+    - higesse
+    - higéssem
+    - higéssetz
+    - higessen
+    plus-que-perfècte:
+    - auessa hijut
+    - auesses hijut
+    - auesse hijut
+    - auéssem hijut
+    - auéssetz hijut
+    - auessen hijut
+notes: ''

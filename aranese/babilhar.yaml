@@ -1,0 +1,105 @@
+verb: babilhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - babilhi
+    - babilhes
+    - babilhe
+    - babilham
+    - babilhatz
+    - babilhen
+    passat compausat:
+    - è babilhat
+    - as babilhat
+    - a babilhat
+    - auem babilhat
+    - auetz babilhat
+    - an babilhat
+    imperfècte:
+    - babilhaua o babilhava
+    - babilhaues o babilhaves
+    - babilhaue o babilhave
+    - babilhàuem o babilhàvem
+    - babilhàuetz o babilhàvetz
+    - babilhauen o babilhaven
+    plus-que-perfècte:
+    - auia babilhat
+    - auies babilhat
+    - auie babilhat
+    - auíem babilhat
+    - auíetz babilhat
+    - auien babilhat
+    preterit:
+    - babilhè
+    - babilhès o babilhères
+    - babilhèc
+    - babilhèrem
+    - babilhèretz
+    - babilhèren
+    preterit anterior:
+    - auí babilhat
+    - auís babilhat
+    - auec babilhat
+    - auérem babilhat
+    - auéretz babilhat
+    - auren babilhat
+    futur:
+    - babilharè
+    - babilharàs
+    - babilharà
+    - babilharam
+    - babilharatz
+    - babilharàn
+    futur anterior:
+    - aurè babilhat
+    - auràs babilhat
+    - aurà babilhat
+    - aurem babilhat
+    - auretz babilhat
+    - auràn babilhat
+  subjunctiu:
+    present:
+    - babilharia
+    - babilharies
+    - babilharie
+    - babilharíem
+    - babilharíetz
+    - babilharien
+    passat compausat:
+    - auria babilhat
+    - auries babilhat
+    - aurie babilhat
+    - auríem babilhat
+    - auríetz babilhat
+    - aurien babilhat
+  imperatiu:
+    present:
+    - babilha
+    - babilhes
+    - babilhe
+    - babilhem
+    - babilhetz
+    - babilhen
+    passat compausat:
+    - aja babilhat
+    - ages babilhat
+    - age babilhat
+    - ajam babilhat
+    - ajatz babilhat
+    - agen babilhat
+    imperfècte:
+    - babilhèssa
+    - babilhèsses
+    - babilhèsse
+    - babilhèssem
+    - babilhèssetz
+    - babilhèssen
+    plus-que-perfècte:
+    - auessa babilhat
+    - auesses babilhat
+    - auesse babilhat
+    - auéssem babilhat
+    - auéssetz babilhat
+    - auessen babilhat
+notes: ''

@@ -1,0 +1,105 @@
+verb: transméter
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - transmeti
+    - transmetes
+    - transmet
+    - transmetem
+    - transmetetz
+    - transmeten
+    passat compausat:
+    - è transmetut
+    - as transmetut
+    - a transmetut
+    - auem transmetut
+    - auetz transmetut
+    - an transmetut
+    imperfècte:
+    - transmetia o transmeteva
+    - transmeties o transmeteves
+    - transmetie o transmeteve
+    - transmetíem o transmetévem
+    - transmetíetz o transmetévetz
+    - transmetien o transmeteven
+    plus-que-perfècte:
+    - auia transmetut
+    - auies transmetut
+    - auie transmetut
+    - auíem transmetut
+    - auíetz transmetut
+    - auien transmetut
+    preterit:
+    - transmetí
+    - transmetís o transmeteres
+    - transmetec
+    - transmetérem
+    - transmetéretz
+    - transmeteren
+    preterit anterior:
+    - auí transmetut
+    - auís transmetut
+    - auec transmetut
+    - auérem transmetut
+    - auéretz transmetut
+    - auren transmetut
+    futur:
+    - transmeterè
+    - transmeteràs
+    - transmeterà
+    - transmeteram
+    - transmeteratz
+    - transmeteràn
+    futur anterior:
+    - aurè transmetut
+    - auràs transmetut
+    - aurà transmetut
+    - aurem transmetut
+    - auretz transmetut
+    - auràn transmetut
+  subjunctiu:
+    present:
+    - transmeteria
+    - transmeteries
+    - transmeterie
+    - transmeteríem
+    - transmeteríetz
+    - transmeterien
+    passat compausat:
+    - auria transmetut
+    - auries transmetut
+    - aurie transmetut
+    - auríem transmetut
+    - auríetz transmetut
+    - aurien transmetut
+  imperatiu:
+    present:
+    - transmeta
+    - transmetes
+    - transmete
+    - transmetam
+    - transmetatz
+    - transmeten
+    passat compausat:
+    - aja transmetut
+    - ages transmetut
+    - age transmetut
+    - ajam transmetut
+    - ajatz transmetut
+    - agen transmetut
+    imperfècte:
+    - transmetessa
+    - transmetesses
+    - transmetesse
+    - transmetéssem
+    - transmetéssetz
+    - transmetessen
+    plus-que-perfècte:
+    - auessa transmetut
+    - auesses transmetut
+    - auesse transmetut
+    - auéssem transmetut
+    - auéssetz transmetut
+    - auessen transmetut
+notes: ''

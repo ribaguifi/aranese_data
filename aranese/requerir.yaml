@@ -1,0 +1,105 @@
+verb: requerir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - requerisqui
+    - requerisses
+    - requerís
+    - requerim
+    - requeritz
+    - requerissen
+    passat compausat:
+    - è requerit
+    - as requerit
+    - a requerit
+    - auem requerit
+    - auetz requerit
+    - an requerit
+    imperfècte:
+    - requeria o requeriva
+    - requeries o requerives
+    - requerie o requerive
+    - requeríem o requerívem
+    - requeríetz o requerívetz
+    - requerien o requeriven
+    plus-que-perfècte:
+    - auia requerit
+    - auies requerit
+    - auie requerit
+    - auíem requerit
+    - auíetz requerit
+    - auien requerit
+    preterit:
+    - requerí
+    - requerís o requerires
+    - requeric
+    - requerírem
+    - requeríretz
+    - requeriren
+    preterit anterior:
+    - auí requerit
+    - auís requerit
+    - auec requerit
+    - auérem requerit
+    - auéretz requerit
+    - auren requerit
+    futur:
+    - requerirè
+    - requeriràs
+    - requerirà
+    - requeriram
+    - requeriratz
+    - requeriràn
+    futur anterior:
+    - aurè requerit
+    - auràs requerit
+    - aurà requerit
+    - aurem requerit
+    - auretz requerit
+    - auràn requerit
+  imperatiu:
+    present:
+    - requerisca
+    - requerisques
+    - requerisque
+    - requerigam
+    - requerigatz
+    - requerisquen
+    passat compausat:
+    - aja requerit
+    - ages requerit
+    - age requerit
+    - ajam requerit
+    - ajatz requerit
+    - agen requerit
+    imperfècte:
+    - requerissa
+    - requerisses
+    - requerisse
+    - requeríssem
+    - requeríssetz
+    - requerissen
+    plus-que-perfècte:
+    - auessa requerit
+    - auesses requerit
+    - auesse requerit
+    - auéssem requerit
+    - auéssetz requerit
+    - auessen requerit
+  subjunctiu:
+    present:
+    - requeriria
+    - requeriries
+    - requeririe
+    - requeriríem
+    - requeriríetz
+    - requeririen
+    passat compausat:
+    - auria requerit
+    - auries requerit
+    - aurie requerit
+    - auríem requerit
+    - auríetz requerit
+    - aurien requerit
+notes: ''

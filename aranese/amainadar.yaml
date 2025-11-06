@@ -1,0 +1,105 @@
+verb: amainadar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - amainadi
+    - amainades
+    - amainade
+    - amainadam
+    - amainadatz
+    - amainaden
+    passat compausat:
+    - è amainadat
+    - as amainadat
+    - a amainadat
+    - auem amainadat
+    - auetz amainadat
+    - an amainadat
+    imperfècte:
+    - amainadaua o amainadava
+    - amainadaues o amainadaves
+    - amainadaue o amainadave
+    - amainadàuem o amainadàvem
+    - amainadàuetz o amainadàvetz
+    - amainadauen o amainadaven
+    plus-que-perfècte:
+    - auia amainadat
+    - auies amainadat
+    - auie amainadat
+    - auíem amainadat
+    - auíetz amainadat
+    - auien amainadat
+    preterit:
+    - amainadè
+    - amainadès o amainadères
+    - amainadèc
+    - amainadèrem
+    - amainadèretz
+    - amainadèren
+    preterit anterior:
+    - auí amainadat
+    - auís amainadat
+    - auec amainadat
+    - auérem amainadat
+    - auéretz amainadat
+    - auren amainadat
+    futur:
+    - amainadarè
+    - amainadaràs
+    - amainadarà
+    - amainadaram
+    - amainadaratz
+    - amainadaràn
+    futur anterior:
+    - aurè amainadat
+    - auràs amainadat
+    - aurà amainadat
+    - aurem amainadat
+    - auretz amainadat
+    - auràn amainadat
+  subjunctiu:
+    present:
+    - amainadaria
+    - amainadaries
+    - amainadarie
+    - amainadaríem
+    - amainadaríetz
+    - amainadarien
+    passat compausat:
+    - auria amainadat
+    - auries amainadat
+    - aurie amainadat
+    - auríem amainadat
+    - auríetz amainadat
+    - aurien amainadat
+  imperatiu:
+    present:
+    - amainada
+    - amainades
+    - amainade
+    - amainadem
+    - amainadetz
+    - amainaden
+    passat compausat:
+    - aja amainadat
+    - ages amainadat
+    - age amainadat
+    - ajam amainadat
+    - ajatz amainadat
+    - agen amainadat
+    imperfècte:
+    - amainadèssa
+    - amainadèsses
+    - amainadèsse
+    - amainadèssem
+    - amainadèssetz
+    - amainadèssen
+    plus-que-perfècte:
+    - auessa amainadat
+    - auesses amainadat
+    - auesse amainadat
+    - auéssem amainadat
+    - auéssetz amainadat
+    - auessen amainadat
+notes: ''

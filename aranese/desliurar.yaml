@@ -1,0 +1,105 @@
+verb: desliurar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desliuri
+    - desliures
+    - desliure
+    - desliuram
+    - desliuratz
+    - desliuren
+    passat compausat:
+    - è desliurat
+    - as desliurat
+    - a desliurat
+    - auem desliurat
+    - auetz desliurat
+    - an desliurat
+    imperfècte:
+    - desliuraua o desliurava
+    - desliuraues o desliuraves
+    - desliuraue o desliurave
+    - desliuràuem o desliuràvem
+    - desliuràuetz o desliuràvetz
+    - desliurauen o desliuraven
+    plus-que-perfècte:
+    - auia desliurat
+    - auies desliurat
+    - auie desliurat
+    - auíem desliurat
+    - auíetz desliurat
+    - auien desliurat
+    preterit:
+    - desliurè
+    - desliurès o desliurères
+    - desliurèc
+    - desliurèrem
+    - desliurèretz
+    - desliurèren
+    preterit anterior:
+    - auí desliurat
+    - auís desliurat
+    - auec desliurat
+    - auérem desliurat
+    - auéretz desliurat
+    - auren desliurat
+    futur:
+    - desliurarè
+    - desliuraràs
+    - desliurarà
+    - desliuraram
+    - desliuraratz
+    - desliuraràn
+    futur anterior:
+    - aurè desliurat
+    - auràs desliurat
+    - aurà desliurat
+    - aurem desliurat
+    - auretz desliurat
+    - auràn desliurat
+  subjunctiu:
+    present:
+    - desliuraria
+    - desliuraries
+    - desliurarie
+    - desliuraríem
+    - desliuraríetz
+    - desliurarien
+    passat compausat:
+    - auria desliurat
+    - auries desliurat
+    - aurie desliurat
+    - auríem desliurat
+    - auríetz desliurat
+    - aurien desliurat
+  imperatiu:
+    present:
+    - desliura
+    - desliures
+    - desliure
+    - desliurem
+    - desliuretz
+    - desliuren
+    passat compausat:
+    - aja desliurat
+    - ages desliurat
+    - age desliurat
+    - ajam desliurat
+    - ajatz desliurat
+    - agen desliurat
+    imperfècte:
+    - desliurèssa
+    - desliurèsses
+    - desliurèsse
+    - desliurèssem
+    - desliurèssetz
+    - desliurèssen
+    plus-que-perfècte:
+    - auessa desliurat
+    - auesses desliurat
+    - auesse desliurat
+    - auéssem desliurat
+    - auéssetz desliurat
+    - auessen desliurat
+notes: ''

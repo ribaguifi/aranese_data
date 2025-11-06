@@ -1,0 +1,105 @@
+verb: humar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - humi
+    - humes
+    - hume
+    - humam
+    - humatz
+    - humen
+    passat compausat:
+    - è humat
+    - as humat
+    - a humat
+    - auem humat
+    - auetz humat
+    - an humat
+    imperfècte:
+    - humaua o humava
+    - humaues o humaves
+    - humaue o humave
+    - humàuem o humàvem
+    - humàuetz o humàvetz
+    - humauen o humaven
+    plus-que-perfècte:
+    - auia humat
+    - auies humat
+    - auie humat
+    - auíem humat
+    - auíetz humat
+    - auien humat
+    preterit:
+    - humè
+    - humès o humères
+    - humèc
+    - humèrem
+    - humèretz
+    - humèren
+    preterit anterior:
+    - auí humat
+    - auís humat
+    - auec humat
+    - auérem humat
+    - auéretz humat
+    - auren humat
+    futur:
+    - humarè
+    - humaràs
+    - humarà
+    - humaram
+    - humaratz
+    - humaràn
+    futur anterior:
+    - aurè humat
+    - auràs humat
+    - aurà humat
+    - aurem humat
+    - auretz humat
+    - auràn humat
+  subjunctiu:
+    present:
+    - humaria
+    - humaries
+    - humarie
+    - humaríem
+    - humaríetz
+    - humarien
+    passat compausat:
+    - auria humat
+    - auries humat
+    - aurie humat
+    - auríem humat
+    - auríetz humat
+    - aurien humat
+  imperatiu:
+    present:
+    - huma
+    - humes
+    - hume
+    - humem
+    - humetz
+    - humen
+    passat compausat:
+    - aja humat
+    - ages humat
+    - age humat
+    - ajam humat
+    - ajatz humat
+    - agen humat
+    imperfècte:
+    - humèssa
+    - humèsses
+    - humèsse
+    - humèssem
+    - humèssetz
+    - humèssen
+    plus-que-perfècte:
+    - auessa humat
+    - auesses humat
+    - auesse humat
+    - auéssem humat
+    - auéssetz humat
+    - auessen humat
+notes: ''

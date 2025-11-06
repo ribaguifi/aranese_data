@@ -1,0 +1,105 @@
+verb: gausar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - gausi
+    - gauses
+    - gause
+    - gausam
+    - gausatz
+    - gausen
+    passat compausat:
+    - è gausat
+    - as gausat
+    - a gausat
+    - auem gausat
+    - auetz gausat
+    - an gausat
+    imperfècte:
+    - gausaua o gausava
+    - gausaues o gausaves
+    - gausaue o gausave
+    - gausàuem o gausàvem
+    - gausàuetz o gausàvetz
+    - gausauen o gausaven
+    plus-que-perfècte:
+    - auia gausat
+    - auies gausat
+    - auie gausat
+    - auíem gausat
+    - auíetz gausat
+    - auien gausat
+    preterit:
+    - gausè
+    - gausès o gausères
+    - gausèc
+    - gausèrem
+    - gausèretz
+    - gausèren
+    preterit anterior:
+    - auí gausat
+    - auís gausat
+    - auec gausat
+    - auérem gausat
+    - auéretz gausat
+    - auren gausat
+    futur:
+    - gausarè
+    - gausaràs
+    - gausarà
+    - gausaram
+    - gausaratz
+    - gausaràn
+    futur anterior:
+    - aurè gausat
+    - auràs gausat
+    - aurà gausat
+    - aurem gausat
+    - auretz gausat
+    - auràn gausat
+  subjunctiu:
+    present:
+    - gausaria
+    - gausaries
+    - gausarie
+    - gausaríem
+    - gausaríetz
+    - gausarien
+    passat compausat:
+    - auria gausat
+    - auries gausat
+    - aurie gausat
+    - auríem gausat
+    - auríetz gausat
+    - aurien gausat
+  imperatiu:
+    present:
+    - gausa
+    - gauses
+    - gause
+    - gausem
+    - gausetz
+    - gausen
+    passat compausat:
+    - aja gausat
+    - ages gausat
+    - age gausat
+    - ajam gausat
+    - ajatz gausat
+    - agen gausat
+    imperfècte:
+    - gausèssa
+    - gausèsses
+    - gausèsse
+    - gausèssem
+    - gausèssetz
+    - gausèssen
+    plus-que-perfècte:
+    - auessa gausat
+    - auesses gausat
+    - auesse gausat
+    - auéssem gausat
+    - auéssetz gausat
+    - auessen gausat
+notes: ''

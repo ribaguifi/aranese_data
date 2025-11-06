@@ -1,0 +1,105 @@
+verb: taxar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - taxi
+    - taxes
+    - taxe
+    - taxam
+    - taxatz
+    - taxen
+    passat compausat:
+    - è taxat
+    - as taxat
+    - a taxat
+    - auem taxat
+    - auetz taxat
+    - an taxat
+    imperfècte:
+    - taxaua o taxava
+    - taxaues o taxaves
+    - taxaue o taxave
+    - taxàuem o taxàvem
+    - taxàuetz o taxàvetz
+    - taxauen o taxaven
+    plus-que-perfècte:
+    - auia taxat
+    - auies taxat
+    - auie taxat
+    - auíem taxat
+    - auíetz taxat
+    - auien taxat
+    preterit:
+    - taxè
+    - taxès o taxères
+    - taxèc
+    - taxèrem
+    - taxèretz
+    - taxèren
+    preterit anterior:
+    - auí taxat
+    - auís taxat
+    - auec taxat
+    - auérem taxat
+    - auéretz taxat
+    - auren taxat
+    futur:
+    - taxarè
+    - taxaràs
+    - taxarà
+    - taxaram
+    - taxaratz
+    - taxaràn
+    futur anterior:
+    - aurè taxat
+    - auràs taxat
+    - aurà taxat
+    - aurem taxat
+    - auretz taxat
+    - auràn taxat
+  subjunctiu:
+    present:
+    - taxaria
+    - taxaries
+    - taxarie
+    - taxaríem
+    - taxaríetz
+    - taxarien
+    passat compausat:
+    - auria taxat
+    - auries taxat
+    - aurie taxat
+    - auríem taxat
+    - auríetz taxat
+    - aurien taxat
+  imperatiu:
+    present:
+    - taxa
+    - taxes
+    - taxe
+    - taxem
+    - taxetz
+    - taxen
+    passat compausat:
+    - aja taxat
+    - ages taxat
+    - age taxat
+    - ajam taxat
+    - ajatz taxat
+    - agen taxat
+    imperfècte:
+    - taxèssa
+    - taxèsses
+    - taxèsse
+    - taxèssem
+    - taxèssetz
+    - taxèssen
+    plus-que-perfècte:
+    - auessa taxat
+    - auesses taxat
+    - auesse taxat
+    - auéssem taxat
+    - auéssetz taxat
+    - auessen taxat
+notes: ''

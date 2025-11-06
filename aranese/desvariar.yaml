@@ -1,0 +1,105 @@
+verb: desvariar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desvàrii
+    - desvàries
+    - desvàrie
+    - desvariam
+    - desvariatz
+    - desvàrien
+    passat compausat:
+    - è desvariat
+    - as desvariat
+    - a desvariat
+    - auem desvariat
+    - auetz desvariat
+    - an desvariat
+    imperfècte:
+    - desvariaua o desvariava
+    - desvariaes o desvariaves
+    - desvariae o desvariave
+    - desvariàuem o desvariàvem
+    - desvariàuetz o desvariàvetz
+    - desvariauen o desvariaven
+    plus-que-perfècte:
+    - auia desvariat
+    - auies desvariat
+    - auie desvariat
+    - auíem desvariat
+    - auíetz desvariat
+    - auien desvariat
+    preterit:
+    - desvariè
+    - desvariès o desvarières
+    - desvarièc
+    - desvarièrem
+    - desvarièretz
+    - desvarièren
+    preterit anterior:
+    - auí desvariat
+    - auís desvariat
+    - auec desvariat
+    - auérem desvariat
+    - auéretz desvariat
+    - auren desvariat
+    futur:
+    - desvariarè
+    - desvariaràs
+    - desvariarà
+    - desvariaram
+    - desvariaratz
+    - desvariaràn
+    futur anterior:
+    - aurè desvariat
+    - auràs desvariat
+    - aurà desvariat
+    - aurem desvariat
+    - auretz desvariat
+    - auràn desvariat
+  subjunctiu:
+    present:
+    - desvariaria
+    - desvariaries
+    - desvariarie
+    - desvariaríem
+    - desvariaríetz
+    - desvariarien
+    passat compausat:
+    - auria desvariat
+    - auries desvariat
+    - aurie desvariat
+    - auríem desvariat
+    - auríetz desvariat
+    - aurien desvariat
+  imperatiu:
+    present:
+    - desvària
+    - desvàries
+    - desvàrie
+    - desvariem
+    - desvarietz
+    - desvàrien
+    passat compausat:
+    - aja desvariat
+    - ages desvariat
+    - age desvariat
+    - ajam desvariat
+    - ajatz desvariat
+    - agen desvariat
+    imperfècte:
+    - desvarièssa
+    - desvarièsses
+    - desvarièsse
+    - desvarièssem
+    - desvarièssetz
+    - desvarièssen
+    plus-que-perfècte:
+    - auessa desvariat
+    - auesses desvariat
+    - auesse desvariat
+    - auéssem desvariat
+    - auéssetz desvariat
+    - auessen desvariat
+notes: ''

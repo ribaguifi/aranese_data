@@ -1,0 +1,105 @@
+verb: gostar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - gosti
+    - gostes
+    - goste
+    - gostam
+    - gostatz
+    - gosten
+    passat compausat:
+    - è gostat
+    - as gostat
+    - a gostat
+    - auem gostat
+    - auetz gostat
+    - an gostat
+    imperfècte:
+    - gostaua o gostava
+    - gostaues o gostaves
+    - gostaue o gostave
+    - gostàuem o gostàvem
+    - gostàuetz o gostàvetz
+    - gostauen o gostaven
+    plus-que-perfècte:
+    - auia gostat
+    - auies gostat
+    - auie gostat
+    - auíem gostat
+    - auíetz gostat
+    - auien gostat
+    preterit:
+    - gostè
+    - gostès o gostères
+    - gostèc
+    - gostèrem
+    - gostèretz
+    - gostèren
+    preterit anterior:
+    - auí gostat
+    - auís gostat
+    - auec gostat
+    - auérem gostat
+    - auéretz gostat
+    - auren gostat
+    futur:
+    - gostarè
+    - gostaràs
+    - gostarà
+    - gostaram
+    - gostaratz
+    - gostaràn
+    futur anterior:
+    - aurè gostat
+    - auràs gostat
+    - aurà gostat
+    - aurem gostat
+    - auretz gostat
+    - auràn gostat
+  subjunctiu:
+    present:
+    - gostaria
+    - gostaries
+    - gostarie
+    - gostaríem
+    - gostaríetz
+    - gostarien
+    passat compausat:
+    - auria gostat
+    - auries gostat
+    - aurie gostat
+    - auríem gostat
+    - auríetz gostat
+    - aurien gostat
+  imperatiu:
+    present:
+    - gosta
+    - gostes
+    - goste
+    - gostem
+    - gostetz
+    - gosten
+    passat compausat:
+    - aja gostat
+    - ages gostat
+    - age gostat
+    - ajam gostat
+    - ajatz gostat
+    - agen gostat
+    imperfècte:
+    - gostèssa
+    - gostèsses
+    - gostèsse
+    - gostèssem
+    - gostèssetz
+    - gostèssen
+    plus-que-perfècte:
+    - auessa gostat
+    - auesses gostat
+    - auesse gostat
+    - auéssem gostat
+    - auéssetz gostat
+    - auessen gostat
+notes: ''

@@ -1,0 +1,105 @@
+verb: dispensar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - dispensi
+    - dispenses
+    - dispense
+    - dispensam
+    - dispensatz
+    - dispensen
+    passat compausat:
+    - è dispensat
+    - as dispensat
+    - a dispensat
+    - auem dispensat
+    - auetz dispensat
+    - an dispensat
+    imperfècte:
+    - dispensaua o dispensava
+    - dispensaues o dispensaves
+    - dispensaue o dispensave
+    - dispensàuem o dispensàvem
+    - dispensàuetz o dispensàvetz
+    - dispensauen o dispensaven
+    plus-que-perfècte:
+    - auia dispensat
+    - auies dispensat
+    - auie dispensat
+    - auíem dispensat
+    - auíetz dispensat
+    - auien dispensat
+    preterit:
+    - dispensè
+    - dispensès o dispensères
+    - dispensèc
+    - dispensèrem
+    - dispensèretz
+    - dispensèren
+    preterit anterior:
+    - auí dispensat
+    - auís dispensat
+    - auec dispensat
+    - auérem dispensat
+    - auéretz dispensat
+    - auren dispensat
+    futur:
+    - dispensarè
+    - dispensaràs
+    - dispensarà
+    - dispensaram
+    - dispensaratz
+    - dispensaràn
+    futur anterior:
+    - aurè dispensat
+    - auràs dispensat
+    - aurà dispensat
+    - aurem dispensat
+    - auretz dispensat
+    - auràn dispensat
+  subjunctiu:
+    present:
+    - dispensaria
+    - dispensaries
+    - dispensarie
+    - dispensaríem
+    - dispensaríetz
+    - dispensarien
+    passat compausat:
+    - auria dispensat
+    - auries dispensat
+    - aurie dispensat
+    - auríem dispensat
+    - auríetz dispensat
+    - aurien dispensat
+  imperatiu:
+    present:
+    - dispensa
+    - dispenses
+    - dispense
+    - dispensem
+    - dispensetz
+    - dispensen
+    passat compausat:
+    - aja dispensat
+    - ages dispensat
+    - age dispensat
+    - ajam dispensat
+    - ajatz dispensat
+    - agen dispensat
+    imperfècte:
+    - dispensèssa
+    - dispensèsses
+    - dispensèsse
+    - dispensèssem
+    - dispensèssetz
+    - dispensèssen
+    plus-que-perfècte:
+    - auessa dispensat
+    - auesses dispensat
+    - auesse dispensat
+    - auéssem dispensat
+    - auéssetz dispensat
+    - auessen dispensat
+notes: ''

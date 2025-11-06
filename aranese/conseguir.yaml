@@ -1,0 +1,105 @@
+verb: conseguir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - conseguisqui
+    - conseguisses
+    - conseguís
+    - conseguim
+    - conseguitz
+    - conseguissen
+    passat compausat:
+    - è conseguit
+    - as conseguit
+    - a conseguit
+    - auem conseguit
+    - auetz conseguit
+    - an conseguit
+    imperfècte:
+    - conseguia o conseguiva
+    - conseguies o conseguives
+    - conseguie o conseguive
+    - conseguíem o conseguívem
+    - conseguíetz o conseguívetz
+    - conseguien o conseguiven
+    plus-que-perfècte:
+    - auia conseguit
+    - auies conseguit
+    - auie conseguit
+    - auíem conseguit
+    - auíetz conseguit
+    - auien conseguit
+    preterit:
+    - conseguí
+    - conseguís o conseguires
+    - conseguic
+    - conseguírem
+    - conseguíretz
+    - conseguiren
+    preterit anterior:
+    - auí conseguit
+    - auís conseguit
+    - auec conseguit
+    - auérem conseguit
+    - auéretz conseguit
+    - auren conseguit
+    futur:
+    - conseguirè
+    - conseguiràs
+    - conseguirà
+    - conseguiram
+    - conseguiratz
+    - conseguiràn
+    futur anterior:
+    - aurè conseguit
+    - auràs conseguit
+    - aurà conseguit
+    - aurem conseguit
+    - auretz conseguit
+    - auràn conseguit
+  subjunctiu:
+    present:
+    - conseguiria
+    - conseguiries
+    - conseguirie
+    - conseguiríem
+    - conseguiríetz
+    - conseguirien
+    passat compausat:
+    - auria conseguit
+    - auries conseguit
+    - aurie conseguit
+    - auríem conseguit
+    - auríetz conseguit
+    - aurien conseguit
+  imperatiu:
+    present:
+    - conseguisca
+    - conseguisques
+    - conseguisque
+    - conseguigam
+    - conseguigatz
+    - conseguisquen
+    passat compausat:
+    - aja conseguit
+    - ages conseguit
+    - age conseguit
+    - ajam conseguit
+    - ajatz conseguit
+    - agen conseguit
+    imperfècte:
+    - conseguissa
+    - conseguisses
+    - conseguisse
+    - conseguíssem
+    - conseguíssetz
+    - conseguissen
+    plus-que-perfècte:
+    - auessa conseguit
+    - auesses conseguit
+    - auesse conseguit
+    - auéssem conseguit
+    - auéssetz conseguit
+    - auessen conseguit
+notes: ''

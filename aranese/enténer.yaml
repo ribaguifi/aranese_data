@@ -1,0 +1,105 @@
+verb: enténer
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - enteni
+    - entenes
+    - enten
+    - entenem
+    - entenetz
+    - entenen
+    passat compausat:
+    - è entenut
+    - as entenut
+    - a entenut
+    - auem entenut
+    - auetz entenut
+    - an entenut
+    imperfècte:
+    - entenia o enteneva
+    - entenies o enteneves
+    - entenie o enteneve
+    - enteníem o entenévem
+    - enteníetz o entenévetz
+    - entenien o enteneven
+    plus-que-perfècte:
+    - auia entenut
+    - auies entenut
+    - auie entenut
+    - auíem entenut
+    - auíetz entenut
+    - auien entenut
+    preterit:
+    - entení
+    - entenís o enteneres
+    - entenec
+    - entenérem
+    - entenéretz
+    - entenéren
+    preterit anterior:
+    - auí entenut
+    - auís entenut
+    - auec entenut
+    - auérem entenut
+    - auéretz entenut
+    - auren entenut
+    futur:
+    - entenerè
+    - enteneràs
+    - entenerà
+    - enteneram
+    - enteneratz
+    - enteneràn
+    futur anterior:
+    - aurè entenut
+    - auràs entenut
+    - aurà entenut
+    - aurem entenut
+    - auretz entenut
+    - auràn entenut
+  subjunctiu:
+    present:
+    - enteneria
+    - enteneries
+    - entenerie
+    - enteneríem
+    - enteneríetz
+    - entenerien
+    passat compausat:
+    - auria entenut
+    - auries entenut
+    - aurie entenut
+    - auríem entenut
+    - auríetz entenut
+    - aurien entenut
+  imperatiu:
+    present:
+    - entena
+    - entenes
+    - entene
+    - entenam
+    - entenatz
+    - entenen
+    passat compausat:
+    - aja entenut
+    - ages entenut
+    - age entenut
+    - ajam entenut
+    - ajatz entenut
+    - agen entenut
+    imperfècte:
+    - entenessa
+    - entenesses
+    - entenesse
+    - entenéssem
+    - entenéssetz
+    - entenessen
+    plus-que-perfècte:
+    - auessa entenut
+    - auesses entenut
+    - auesse entenut
+    - auéssem entenut
+    - auéssetz entenut
+    - auessen entenut
+notes: ''

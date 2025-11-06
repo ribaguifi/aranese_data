@@ -1,0 +1,105 @@
+verb: recular
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - reculi
+    - recules
+    - recule
+    - reculam
+    - reculatz
+    - reculen
+    passat compausat:
+    - è reculat
+    - as reculat
+    - a reculat
+    - auem reculat
+    - auetz reculat
+    - an reculat
+    imperfècte:
+    - reculaua o reculava
+    - reculaues o reculaves
+    - reculaue o reculave
+    - reculàuem o reculàvem
+    - reculàuetz o reculàvetz
+    - reculauen o reculaven
+    plus-que-perfècte:
+    - auia reculat
+    - auies reculat
+    - auie reculat
+    - auíem reculat
+    - auíetz reculat
+    - auien reculat
+    preterit:
+    - reculè
+    - reculès o reculères
+    - reculèc
+    - reculèrem
+    - reculèretz
+    - reculèren
+    preterit anterior:
+    - auí reculat
+    - auís reculat
+    - auec reculat
+    - auérem reculat
+    - auéretz reculat
+    - auren reculat
+    futur:
+    - recularè
+    - recularàs
+    - recularà
+    - recularam
+    - recularatz
+    - recularàn
+    futur anterior:
+    - aurè reculat
+    - auràs reculat
+    - aurà reculat
+    - aurem reculat
+    - auretz reculat
+    - auràn reculat
+  imperatiu:
+    present:
+    - recula
+    - recules
+    - recule
+    - reculem
+    - reculetz
+    - reculen
+    passat compausat:
+    - aja reculat
+    - ages reculat
+    - age reculat
+    - ajam reculat
+    - ajatz reculat
+    - agen reculat
+    imperfècte:
+    - reculèssa
+    - reculèsses
+    - reculèsse
+    - reculèssem
+    - reculèssetz
+    - reculèssen
+    plus-que-perfècte:
+    - auessa reculat
+    - auesses reculat
+    - auesse reculat
+    - auéssem reculat
+    - auéssetz reculat
+    - auessen reculat
+  subjunctiu:
+    present:
+    - recularia
+    - recularies
+    - recularie
+    - recularíem
+    - recularíetz
+    - recularien
+    passat compausat:
+    - auria reculat
+    - auries reculat
+    - aurie reculat
+    - auríem reculat
+    - auríetz reculat
+    - aurien reculat
+notes: ''

@@ -1,0 +1,105 @@
+verb: interrogar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - interrògui
+    - interrògues
+    - interrògue
+    - interrogam
+    - interrogatz
+    - interròguen
+    passat compausat:
+    - è interrogat
+    - as interrogat
+    - a interrogat
+    - auem interrogat
+    - auetz interrogat
+    - an interrogat
+    imperfècte:
+    - interrogaua o interrogava
+    - interrogaues o interrogaves
+    - interrogaue o interrogave
+    - interrogàuem o interrogàvem
+    - interrogàuetz o interrogàvetz
+    - interrogauen o interrogaven
+    plus-que-perfècte:
+    - auia interrogat
+    - auies interrogat
+    - auie interrogat
+    - auíem interrogat
+    - auíetz interrogat
+    - auien interrogat
+    preterit:
+    - interroguè
+    - interroguès o interroguères
+    - interroguèc
+    - interroguèm
+    - interroguètz
+    - interroguèren
+    preterit anterior:
+    - auí interrogat
+    - auís interrogat
+    - auec interrogat
+    - auérem interrogat
+    - auéretz interrogat
+    - auren interrogat
+    futur:
+    - interrogarè
+    - interrogaràs
+    - interrogarà
+    - interrogaram
+    - interrogaratz
+    - interrogaràn
+    futur anterior:
+    - aurè interrogat
+    - auràs interrogat
+    - aurà interrogat
+    - aurem interrogat
+    - auretz interrogat
+    - auràn interrogat
+  subjunctiu:
+    present:
+    - interrogaria
+    - interrogaries
+    - interrogarie
+    - interrogaríem
+    - interrogaríetz
+    - interrogarien
+    passat compausat:
+    - auria interrogat
+    - auries interrogat
+    - aurie interrogat
+    - auríem interrogat
+    - auríetz interrogat
+    - aurien interrogat
+  imperatiu:
+    present:
+    - interròga
+    - interrògues
+    - interrògue
+    - interroguem
+    - interroguetz
+    - interròguen
+    passat compausat:
+    - aja interrogat
+    - ages interrogat
+    - age interrogat
+    - ajam interrogat
+    - ajatz interrogat
+    - agen interrogat
+    imperfècte:
+    - interroguèssa
+    - interroguèsses
+    - interroguèsse
+    - interroguèssem
+    - interroguèssetz
+    - interroguèssen
+    plus-que-perfècte:
+    - auessa interrogat
+    - auesses interrogat
+    - auesse interrogat
+    - auéssem interrogat
+    - auéssetz interrogat
+    - auessen interrogat
+notes: ''

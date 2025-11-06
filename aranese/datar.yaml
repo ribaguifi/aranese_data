@@ -1,0 +1,105 @@
+verb: datar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - dati
+    - dates
+    - date
+    - datam
+    - datatz
+    - daten
+    passat compausat:
+    - è datat
+    - as datat
+    - a datat
+    - auem datat
+    - auetz datat
+    - an datat
+    imperfècte:
+    - dataua o datava
+    - dataues o dataves
+    - dataue o datave
+    - datàuem o datàvem
+    - datàuetz o datàvetz
+    - datauen o dataven
+    plus-que-perfècte:
+    - auia datat
+    - auies datat
+    - auie datat
+    - auíem datat
+    - auíetz datat
+    - auien datat
+    preterit:
+    - datè
+    - datès o datères
+    - datèc
+    - datèrem
+    - datèretz
+    - datèren
+    preterit anterior:
+    - auí datat
+    - auís datat
+    - auec datat
+    - auérem datat
+    - auéretz datat
+    - auren datat
+    futur:
+    - datarè
+    - dataràs
+    - datarà
+    - dataram
+    - dataratz
+    - dataràn
+    futur anterior:
+    - aurè datat
+    - auràs datat
+    - aurà datat
+    - aurem datat
+    - auretz datat
+    - auràn datat
+  subjunctiu:
+    present:
+    - dataria
+    - dataries
+    - datarie
+    - dataríem
+    - dataríetz
+    - datarien
+    passat compausat:
+    - auria datat
+    - auries datat
+    - aurie datat
+    - auríem datat
+    - auríetz datat
+    - aurien datat
+  imperatiu:
+    present:
+    - data
+    - dates
+    - date
+    - datem
+    - datetz
+    - daten
+    passat compausat:
+    - aja datat
+    - ages datat
+    - age datat
+    - ajam datat
+    - ajatz datat
+    - agen datat
+    imperfècte:
+    - datèssa
+    - datèsses
+    - datèsse
+    - datèssem
+    - datèssetz
+    - datèssen
+    plus-que-perfècte:
+    - auessa datat
+    - auesses datat
+    - auesse datat
+    - auéssem datat
+    - auéssetz datat
+    - auessen datat
+notes: ''

@@ -1,0 +1,105 @@
+verb: cristianizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - cristianizi
+    - cristianizes
+    - cristianize
+    - cristianizam
+    - cristianizatz
+    - cristianizen
+    passat compausat:
+    - è cristianizat
+    - as cristianizat
+    - a cristianizat
+    - auem cristianizat
+    - auetz cristianizat
+    - an cristianizat
+    imperfècte:
+    - cristianizaua o cristianizava
+    - cristianizaues o cristianizaves
+    - cristianizaue o cristianizave
+    - cristianizàuem o cristianizàvem
+    - cristianizàuetz o cristianizàvetz
+    - cristianizauen o cristianizaven
+    plus-que-perfècte:
+    - auia cristianizat
+    - auies cristianizat
+    - auie cristianizat
+    - auíem cristianizat
+    - auíetz cristianizat
+    - auien cristianizat
+    preterit:
+    - cristianizè
+    - cristianizès o cristianizères
+    - cristianizèc
+    - cristianizèrem
+    - cristianizèretz
+    - cristianizèren
+    preterit anterior:
+    - auí cristianizat
+    - auís cristianizat
+    - auec cristianizat
+    - auérem cristianizat
+    - auéretz cristianizat
+    - auren cristianizat
+    futur:
+    - cristianizarè
+    - cristianizaràs
+    - cristianizarà
+    - cristianizaram
+    - cristianizaratz
+    - cristianizaràn
+    futur anterior:
+    - aurè cristianizat
+    - auràs cristianizat
+    - aurà cristianizat
+    - aurem cristianizat
+    - auretz cristianizat
+    - auràn cristianizat
+  subjunctiu:
+    present:
+    - cristianizaria
+    - cristianizaries
+    - cristianizarie
+    - cristianizaríem
+    - cristianizaríetz
+    - cristianizarien
+    passat compausat:
+    - auria cristianizat
+    - auries cristianizat
+    - aurie cristianizat
+    - auríem cristianizat
+    - auríetz cristianizat
+    - aurien cristianizat
+  imperatiu:
+    present:
+    - cristianiza
+    - cristianizes
+    - cristianize
+    - cristianizem
+    - cristianizetz
+    - cristianizen
+    passat compausat:
+    - aja cristianizat
+    - ages cristianizat
+    - age cristianizat
+    - ajam cristianizat
+    - ajatz cristianizat
+    - agen cristianizat
+    imperfècte:
+    - cristianizèssa
+    - cristianizèsses
+    - cristianizèsse
+    - cristianizèssem
+    - cristianizèssetz
+    - cristianizèssen
+    plus-que-perfècte:
+    - auessa cristianizat
+    - auesses cristianizat
+    - auesse cristianizat
+    - auéssem cristianizat
+    - auéssetz cristianizat
+    - auessen cristianizat
+notes: ''

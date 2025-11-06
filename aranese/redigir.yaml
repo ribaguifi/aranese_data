@@ -1,0 +1,105 @@
+verb: redigir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - redigisqui
+    - redigisses
+    - redigís
+    - redigim
+    - redigitz
+    - redigissen
+    passat compausat:
+    - è redigit
+    - as redigit
+    - a redigit
+    - auem redigit
+    - auetz redigit
+    - an redigit
+    imperfècte:
+    - redigia o redigiva
+    - redigies o redigives
+    - redigie o redigive
+    - redigíem o redigívem
+    - redigíetz o redigívetz
+    - redigien o redigiven
+    plus-que-perfècte:
+    - auia redigit
+    - auies redigit
+    - auie redigit
+    - auíem redigit
+    - auíetz redigit
+    - auien redigit
+    preterit:
+    - redigí
+    - redigís o redigires
+    - redigic
+    - redigírem
+    - redigíretz
+    - redigiren
+    preterit anterior:
+    - auí redigit
+    - auís redigit
+    - auec redigit
+    - auérem redigit
+    - auéretz redigit
+    - auren redigit
+    futur:
+    - redigirè
+    - redigiràs
+    - redigirà
+    - redigiram
+    - redigiratz
+    - redigiràn
+    futur anterior:
+    - aurè redigit
+    - auràs redigit
+    - aurà redigit
+    - aurem redigit
+    - auretz redigit
+    - auràn redigit
+  subjunctiu:
+    present:
+    - redigiria
+    - redigiries
+    - redigirie
+    - redigiríem
+    - redigiríetz
+    - redigirien
+    passat compausat:
+    - auria redigit
+    - auries redigit
+    - aurie redigit
+    - auríem redigit
+    - auríetz redigit
+    - aurien redigit
+  imperatiu:
+    present:
+    - redigisca
+    - redigisques
+    - redigisque
+    - redigigam
+    - redigigatz
+    - redigisquen
+    passat compausat:
+    - aja redigit
+    - ages redigit
+    - age redigit
+    - ajam redigit
+    - ajatz redigit
+    - agen redigit
+    imperfècte:
+    - redigissa
+    - redigisses
+    - redigisse
+    - redigíssem
+    - redigíssetz
+    - redigissen
+    plus-que-perfècte:
+    - auessa redigit
+    - auesses redigit
+    - auesse redigit
+    - auéssem redigit
+    - auéssetz redigit
+    - auessen redigit
+notes: ''

@@ -1,0 +1,105 @@
+verb: arrasar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - arrasi
+    - arrases
+    - arrase
+    - arrasam
+    - arrasatz
+    - arrasen
+    passat compausat:
+    - è arrasat
+    - as arrasat
+    - a arrasat
+    - auem arrasat
+    - auetz arrasat
+    - an arrasat
+    imperfècte:
+    - arrasaua o arrasava
+    - arrasaues o arrasaves
+    - arrasaue o arrasave
+    - arrasàuem o arrasàvem
+    - arrasàuetz o arrasàvetz
+    - arrasauen o arrasaven
+    plus-que-perfècte:
+    - auia arrasat
+    - auies arrasat
+    - auie arrasat
+    - auíem arrasat
+    - auíetz arrasat
+    - auien arrasat
+    preterit:
+    - arrasè
+    - arrasès o arrasères
+    - arrasèc
+    - arrasèrem
+    - arrasèretz
+    - arrasèren
+    preterit anterior:
+    - auí arrasat
+    - auís arrasat
+    - auec arrasat
+    - auérem arrasat
+    - auéretz arrasat
+    - auren arrasat
+    futur:
+    - arrasarè
+    - arrasaràs
+    - arrasarà
+    - arrasaram
+    - arrasaratz
+    - arrasaràn
+    futur anterior:
+    - aurè arrasat
+    - auràs arrasat
+    - aurà arrasat
+    - aurem arrasat
+    - auretz arrasat
+    - auràn arrasat
+  subjunctiu:
+    present:
+    - arrasaria
+    - arrasaries
+    - arrasarie
+    - arrasaríem
+    - arrasaríetz
+    - arrasarien
+    passat compausat:
+    - auria arrasat
+    - auries arrasat
+    - aurie arrasat
+    - auríem arrasat
+    - auríetz arrasat
+    - aurien arrasat
+  imperatiu:
+    present:
+    - arrasa
+    - arrases
+    - arrase
+    - arrasem
+    - arrasetz
+    - arrasen
+    passat compausat:
+    - aja arrasat
+    - ages arrasat
+    - age arrasat
+    - ajam arrasat
+    - ajatz arrasat
+    - agen arrasat
+    imperfècte:
+    - arrasèssa
+    - arrasèsses
+    - arrasèsse
+    - arrasèssem
+    - arrasèssetz
+    - arrasèssen
+    plus-que-perfècte:
+    - auessa arrasat
+    - auesses arrasat
+    - auesse arrasat
+    - auéssem arrasat
+    - auéssetz arrasat
+    - auessen arrasat
+notes: ''

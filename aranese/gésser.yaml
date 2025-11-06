@@ -1,0 +1,105 @@
+verb: gésser
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - gesqui
+    - gesses
+    - ges
+    - gessem
+    - gessetz
+    - gessen
+    passat compausat:
+    - è gescut o gessut
+    - as gescut o gessut
+    - a gescut o gessut
+    - auem gescut o gessut
+    - auetz gescut o gessut
+    - an gescut o gessut
+    imperfècte:
+    - gessia o gesseva
+    - gessies o gesseves
+    - gessie o gesseve
+    - gessíem o gessévem
+    - gessíetz o gessévetz
+    - gessien o gesseven
+    plus-que-perfècte:
+    - auia gescut o gessut
+    - auies gescut o gessut
+    - auie gescut o gessut
+    - auíem gescut o gessut
+    - auíetz gescut o gessut
+    - auien gescut o gessut
+    preterit:
+    - gessí
+    - gessís o gesseres
+    - gessec
+    - gessérem
+    - gesséretz
+    - gesseren
+    preterit anterior:
+    - auí gescut o gessut
+    - auís gescut o gessut
+    - auec gescut o gessut
+    - auérem gescut o gessut
+    - auéretz gescut o gessut
+    - auren gescut o gessut
+    futur:
+    - gesserè
+    - gesseràs
+    - gesserà
+    - gesseram
+    - gesseratz
+    - gesseràn
+    futur anterior:
+    - aurè gescut o gessut
+    - auràs gescut o gessut
+    - aurà gescut o gessut
+    - aurem gescut o gessut
+    - auretz gescut o gessut
+    - auràn gescut o gessut
+  subjunctiu:
+    present:
+    - gesseria
+    - gesseries
+    - gesserie
+    - gesseríem
+    - gesseríetz
+    - gesserien
+    passat compausat:
+    - auria gescut o gessut
+    - auries gescut o gessut
+    - aurie gescut o gessut
+    - auríem gescut o gessut
+    - auríetz gescut o gessut
+    - aurien gescut o gessut
+  imperatiu:
+    present:
+    - gesca
+    - gesques
+    - gesque
+    - gescam o gesquésquem
+    - gescatz o gesquésquetz
+    - gesquen
+    passat compausat:
+    - aja gescut o gessut
+    - ages gescut o gessut
+    - age gescut o gessut
+    - ajam gescut o gessut
+    - ajatz gescut o gessut
+    - agen gescut o gessut
+    imperfècte:
+    - gessessa
+    - gessesses
+    - gessesse
+    - gesséssem
+    - gesséssetz
+    - gessessen
+    plus-que-perfècte:
+    - auessa gescut o gessut
+    - auesses gescut o gessut
+    - auesse gescut o gessut
+    - auéssem gescut o gessut
+    - auéssetz gescut o gessut
+    - auessen gescut o gessut
+notes: ''

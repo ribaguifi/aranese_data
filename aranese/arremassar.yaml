@@ -1,0 +1,105 @@
+verb: arremassar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - arremassi
+    - arremasses
+    - arremasse
+    - arremassam
+    - arremassatz
+    - arremassen
+    passat compausat:
+    - è arremassat
+    - as arremassat
+    - a arremassat
+    - auem arremassat
+    - auetz arremassat
+    - an arremassat
+    imperfècte:
+    - arremassaua o arremassava
+    - arremassaues o arremassaves
+    - arremassaue o arremassave
+    - arremassàuem o arremassàvem
+    - arremassàuetz o arremassàvetz
+    - arremassauen o arremassaven
+    plus-que-perfècte:
+    - auia arremassat
+    - auies arremassat
+    - auie arremassat
+    - auíem arremassat
+    - auíetz arremassat
+    - auien arremassat
+    preterit:
+    - arremassè
+    - arremassès o arremassères
+    - arremassèc
+    - arremassèrem
+    - arremassèretz
+    - arremassèren
+    preterit anterior:
+    - auí arremassat
+    - auís arremassat
+    - auec arremassat
+    - auérem arremassat
+    - auéretz arremassat
+    - auren arremassat
+    futur:
+    - arremassarè
+    - arremassaràs
+    - arremassarà
+    - arremassaram
+    - arremassaratz
+    - arremassaràn
+    futur anterior:
+    - aurè arremassat
+    - auràs arremassat
+    - aurà arremassat
+    - aurem arremassat
+    - auretz arremassat
+    - auràn arremassat
+  subjunctiu:
+    present:
+    - arremassaria
+    - arremassaries
+    - arremassarie
+    - arremassaríem
+    - arremassaríetz
+    - arremassarien
+    passat compausat:
+    - auria arremassat
+    - auries arremassat
+    - aurie arremassat
+    - auríem arremassat
+    - auríetz arremassat
+    - aurien arremassat
+  imperatiu:
+    present:
+    - arremassa
+    - arremasses
+    - arremasse
+    - arremassem
+    - arremassetz
+    - arremassen
+    passat compausat:
+    - aja arremassat
+    - ages arremassat
+    - age arremassat
+    - ajam arremassat
+    - ajatz arremassat
+    - agen arremassat
+    imperfècte:
+    - arremassèssa
+    - arremassèsses
+    - arremassèsse
+    - arremassèssem
+    - arremassèssetz
+    - arremassèssen
+    plus-que-perfècte:
+    - auessa arremassat
+    - auesses arremassat
+    - auesse arremassat
+    - auéssem arremassat
+    - auéssetz arremassat
+    - auessen arremassat
+notes: ''

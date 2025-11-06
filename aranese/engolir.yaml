@@ -1,0 +1,105 @@
+verb: engolir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - engolisqui
+    - engolisses
+    - engolís
+    - engolim
+    - engolitz
+    - engolissen
+    passat compausat:
+    - è engolit
+    - as engolit
+    - a engolit
+    - auem engolit
+    - auetz engolit
+    - an engolit
+    imperfècte:
+    - engolia o engoliva
+    - engolies o engolives
+    - engolie o engolive
+    - engolíem o engolívem
+    - engolíetz o engolívetz
+    - engolien o engoliven
+    plus-que-perfècte:
+    - auia engolit
+    - auies engolit
+    - auie engolit
+    - auíem engolit
+    - auíetz engolit
+    - auien engolit
+    preterit:
+    - engolí
+    - engolís o engolires
+    - engolic
+    - engolírem
+    - engolíretz
+    - engoliren
+    preterit anterior:
+    - auí engolit
+    - auís engolit
+    - auec engolit
+    - auérem engolit
+    - auéretz engolit
+    - auren engolit
+    futur:
+    - engolirè
+    - engoliràs
+    - engolirà
+    - engoliram
+    - engoliratz
+    - engoliràn
+    futur anterior:
+    - aurè engolit
+    - auràs engolit
+    - aurà engolit
+    - aurem engolit
+    - auretz engolit
+    - auràn engolit
+  subjunctiu:
+    present:
+    - engoliria
+    - engoliries
+    - engolirie
+    - engoliríem
+    - engoliríetz
+    - engolirien
+    passat compausat:
+    - auria engolit
+    - auries engolit
+    - aurie engolit
+    - auríem engolit
+    - auríetz engolit
+    - aurien engolit
+  imperatiu:
+    present:
+    - engolisca
+    - engolisques
+    - engolisque
+    - engoligam
+    - engoligatz
+    - engolisquen
+    passat compausat:
+    - aja engolit
+    - ages engolit
+    - age engolit
+    - ajam engolit
+    - ajatz engolit
+    - agen engolit
+    imperfècte:
+    - engolissa
+    - engolisses
+    - engolisse
+    - engolíssem
+    - engolíssetz
+    - engolissen
+    plus-que-perfècte:
+    - auessa engolit
+    - auesses engolit
+    - auesse engolit
+    - auéssem engolit
+    - auéssetz engolit
+    - auessen engolit
+notes: ''

@@ -1,0 +1,105 @@
+verb: escurar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - escuri
+    - escures
+    - escure
+    - escuram
+    - escuratz
+    - escuren
+    passat compausat:
+    - è escurat
+    - as escurat
+    - a escurat
+    - auem escurat
+    - auetz escurat
+    - an escurat
+    imperfècte:
+    - escuraua o escurava
+    - escuraues o escuraves
+    - escuraue o escurave
+    - escuràuem o escuràvem
+    - escuràuetz o escuràvetz
+    - escurauen o escuraven
+    plus-que-perfècte:
+    - auia escurat
+    - auies escurat
+    - auie escurat
+    - auíem escurat
+    - auíetz escurat
+    - auien escurat
+    preterit:
+    - escurè
+    - escurès o escurères
+    - escurèc
+    - escurèrem
+    - escurèretz
+    - escurèren
+    preterit anterior:
+    - auí escurat
+    - auís escurat
+    - auec escurat
+    - auérem escurat
+    - auéretz escurat
+    - auren escurat
+    futur:
+    - escurarè
+    - escuraràs
+    - escurarà
+    - escuraram
+    - escuraratz
+    - escuraràn
+    futur anterior:
+    - aurè escurat
+    - auràs escurat
+    - aurà escurat
+    - aurem escurat
+    - auretz escurat
+    - auràn escurat
+  subjunctiu:
+    present:
+    - escuraria
+    - escuraries
+    - escurarie
+    - escuraríem
+    - escuraríetz
+    - escurarien
+    passat compausat:
+    - auria escurat
+    - auries escurat
+    - aurie escurat
+    - auríem escurat
+    - auríetz escurat
+    - aurien escurat
+  imperatiu:
+    present:
+    - escura
+    - escures
+    - escure
+    - escurem
+    - escuretz
+    - escuren
+    passat compausat:
+    - aja escurat
+    - ages escurat
+    - age escurat
+    - ajam escurat
+    - ajatz escurat
+    - agen escurat
+    imperfècte:
+    - escurèssa
+    - escurèsses
+    - escurèsse
+    - escurèssem
+    - escurèssetz
+    - escurèssen
+    plus-que-perfècte:
+    - auessa escurat
+    - auesses escurat
+    - auesse escurat
+    - auéssem escurat
+    - auéssetz escurat
+    - auessen escurat
+notes: ''

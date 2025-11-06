@@ -1,0 +1,105 @@
+verb: abrasar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - abrasi
+    - abrases
+    - abrase
+    - abrasam
+    - abrasatz
+    - abrasen
+    passat compausat:
+    - è abrasat
+    - as abrasat
+    - a abrasat
+    - auem abrasat
+    - auetz abrasat
+    - an abrasat
+    imperfècte:
+    - abrasaua o abrasava
+    - abrasaues o abrasaves
+    - abrasaue o abrasave
+    - abrasàuem o abrasàvem
+    - abrasàuetz o abrasàvetz
+    - abrasauen o abrasaven
+    plus-que-perfècte:
+    - auia abrasat
+    - auies abrasat
+    - auie abrasat
+    - auíem abrasat
+    - auíetz abrasat
+    - auien abrasat
+    preterit:
+    - abrasè
+    - abrasès o abrasères
+    - abrasèc
+    - abrasèrem
+    - abrasèretz
+    - abrasèren
+    preterit anterior:
+    - auí abrasat
+    - auís abrasat
+    - auec abrasat
+    - auérem abrasat
+    - auéretz abrasat
+    - auren abrasat
+    futur:
+    - abrasarè
+    - abrasaràs
+    - abrasarà
+    - abrasaram
+    - abrasaratz
+    - abrasaràn
+    futur anterior:
+    - aurè abrasat
+    - auràs abrasat
+    - aurà abrasat
+    - aurem abrasat
+    - auretz abrasat
+    - auràn abrasat
+  subjunctiu:
+    present:
+    - abrasaria
+    - abrasaries
+    - abrasarie
+    - abrasaríem
+    - abrasaríetz
+    - abrasarien
+    passat compausat:
+    - auria abrasat
+    - auries abrasat
+    - aurie abrasat
+    - auríem abrasat
+    - auríetz abrasat
+    - aurien abrasat
+  imperatiu:
+    present:
+    - abrasa
+    - abrases
+    - abrase
+    - abrasem
+    - abrasetz
+    - abrasen
+    passat compausat:
+    - aja abrasat
+    - ages abrasat
+    - age abrasat
+    - ajam abrasat
+    - ajatz abrasat
+    - agen abrasat
+    imperfècte:
+    - abrasèssa
+    - abrasèsses
+    - abrasèsse
+    - abrasèssem
+    - abrasèssetz
+    - abrasèssen
+    plus-que-perfècte:
+    - auessa abrasat
+    - auesses abrasat
+    - auesse abrasat
+    - auéssem abrasat
+    - auéssetz abrasat
+    - auessen abrasat
+notes: ''

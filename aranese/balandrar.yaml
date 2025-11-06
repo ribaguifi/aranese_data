@@ -1,0 +1,105 @@
+verb: balandrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - balandri
+    - balandres
+    - balandre
+    - balandram
+    - balandratz
+    - balandren
+    passat compausat:
+    - è balandrat
+    - as balandrat
+    - a balandrat
+    - auem balandrat
+    - auetz balandrat
+    - an balandrat
+    imperfècte:
+    - balandraua o balandrava
+    - balandraues o balandraves
+    - balandraue o balandrave
+    - balandràuem o balandràvem
+    - balandràuetz o balandràvetz
+    - balandrauen o balandraven
+    plus-que-perfècte:
+    - auia balandrat
+    - auies balandrat
+    - auie balandrat
+    - auíem balandrat
+    - auíetz balandrat
+    - auien balandrat
+    preterit:
+    - balandrè
+    - balandrès o balandrères
+    - balandrèc
+    - balandrèrem
+    - balandrèretz
+    - balandrèren
+    preterit anterior:
+    - auí balandrat
+    - auís balandrat
+    - auec balandrat
+    - auérem balandrat
+    - auéretz balandrat
+    - auren balandrat
+    futur:
+    - balandrarè
+    - balandraràs
+    - balandrarà
+    - balandraram
+    - balandraratz
+    - balandraràn
+    futur anterior:
+    - aurè balandrat
+    - auràs balandrat
+    - aurà balandrat
+    - aurem balandrat
+    - auretz balandrat
+    - auràn balandrat
+  subjunctiu:
+    present:
+    - balandraria
+    - balandraries
+    - balandrarie
+    - balandraríem
+    - balandraríetz
+    - balandrarien
+    passat compausat:
+    - auria balandrat
+    - auries balandrat
+    - aurie balandrat
+    - auríem balandrat
+    - auríetz balandrat
+    - aurien balandrat
+  imperatiu:
+    present:
+    - balandra
+    - balandres
+    - balandre
+    - balandrem
+    - balandretz
+    - balandren
+    passat compausat:
+    - aja balandrat
+    - ages balandrat
+    - age balandrat
+    - ajam balandrat
+    - ajatz balandrat
+    - agen balandrat
+    imperfècte:
+    - balandrèssa
+    - balandrèsses
+    - balandrèsse
+    - balandrèssem
+    - balandrèssetz
+    - balandrèssen
+    plus-que-perfècte:
+    - auessa balandrat
+    - auesses balandrat
+    - auesse balandrat
+    - auéssem balandrat
+    - auéssetz balandrat
+    - auessen balandrat
+notes: ''

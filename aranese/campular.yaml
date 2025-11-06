@@ -1,0 +1,105 @@
+verb: campular
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - campuli
+    - campules
+    - campule
+    - campulam
+    - campulatz
+    - campulen
+    passat compausat:
+    - è campulat
+    - as campulat
+    - a campulat
+    - auem campulat
+    - auetz campulat
+    - an campulat
+    imperfècte:
+    - campulaua o campulava
+    - campulaues o campulaves
+    - campulaue o campulave
+    - campulàuem o campulàvem
+    - campulàuetz o campulàvetz
+    - campulauen o campulaven
+    plus-que-perfècte:
+    - auia campulat
+    - auies campulat
+    - auie campulat
+    - auíem campulat
+    - auíetz campulat
+    - auien campulat
+    preterit:
+    - campulè
+    - campulès o campulères
+    - campulèc
+    - campulèrem
+    - campulèretz
+    - campulèren
+    preterit anterior:
+    - auí campulat
+    - auís campulat
+    - auec campulat
+    - auérem campulat
+    - auéretz campulat
+    - auren campulat
+    futur:
+    - campularè
+    - campularàs
+    - campularà
+    - campularam
+    - campularatz
+    - campularàn
+    futur anterior:
+    - aurè campulat
+    - auràs campulat
+    - aurà campulat
+    - aurem campulat
+    - auretz campulat
+    - auràn campulat
+  subjunctiu:
+    present:
+    - campularia
+    - campularies
+    - campularie
+    - campularíem
+    - campularíetz
+    - campularien
+    passat compausat:
+    - auria campulat
+    - auries campulat
+    - aurie campulat
+    - auríem campulat
+    - auríetz campulat
+    - aurien campulat
+  imperatiu:
+    present:
+    - campula
+    - campules
+    - campule
+    - campulem
+    - campuletz
+    - campulen
+    passat compausat:
+    - aja campulat
+    - ages campulat
+    - age campulat
+    - ajam campulat
+    - ajatz campulat
+    - agen campulat
+    imperfècte:
+    - campulèssa
+    - campulèsses
+    - campulèsse
+    - campulèssem
+    - campulèssetz
+    - campulèssen
+    plus-que-perfècte:
+    - auessa campulat
+    - auesses campulat
+    - auesse campulat
+    - auéssem campulat
+    - auéssetz campulat
+    - auessen campulat
+notes: ''

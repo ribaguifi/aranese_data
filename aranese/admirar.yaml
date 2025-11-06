@@ -1,0 +1,105 @@
+verb: admirar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - admiri
+    - admires
+    - admire
+    - admiram
+    - admiratz
+    - admiren
+    passat compausat:
+    - è admirat
+    - as admirat
+    - a admirat
+    - auem admirat
+    - auetz admirat
+    - an admirat
+    imperfècte:
+    - admiraua o admirava
+    - admiraues o admiraves
+    - admiraue o admirave
+    - admiràuem o admiràvem
+    - admiràuetz o admiràvetz
+    - admirauen o admiraven
+    plus-que-perfècte:
+    - auia admirat
+    - auies admirat
+    - auie admirat
+    - auíem admirat
+    - auíetz admirat
+    - auien admirat
+    preterit:
+    - admirè
+    - admirès o admirères
+    - admirèc
+    - admirèrem
+    - admirèretz
+    - admirèren
+    preterit anterior:
+    - auí admirat
+    - auís admirat
+    - auec admirat
+    - auérem admirat
+    - auéretz admirat
+    - auren admirat
+    futur:
+    - admirarè
+    - admiraràs
+    - admirarà
+    - admiraram
+    - admiraratz
+    - admiraràn
+    futur anterior:
+    - aurè admirat
+    - auràs admirat
+    - aurà admirat
+    - aurem admirat
+    - auretz admirat
+    - auràn admirat
+  subjunctiu:
+    present:
+    - admiraria
+    - admiraries
+    - admirarie
+    - admiraríem
+    - admiraríetz
+    - admirarien
+    passat compausat:
+    - auria admirat
+    - auries admirat
+    - aurie admirat
+    - auríem admirat
+    - auríetz admirat
+    - aurien admirat
+  imperatiu:
+    present:
+    - admira
+    - admires
+    - admire
+    - admirem
+    - admiretz
+    - admiren
+    passat compausat:
+    - aja admirat
+    - ages admirat
+    - age admirat
+    - ajam admirat
+    - ajatz admirat
+    - agen admirat
+    imperfècte:
+    - admirèssa
+    - admirèsses
+    - admirèsse
+    - admirèssem
+    - admirèssetz
+    - admirèssen
+    plus-que-perfècte:
+    - auessa admirat
+    - auesses admirat
+    - auesse admirat
+    - auéssem admirat
+    - auéssetz admirat
+    - auessen admirat
+notes: ''

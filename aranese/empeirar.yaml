@@ -1,0 +1,105 @@
+verb: empeirar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - empèiri
+    - empèires
+    - empèire
+    - empeiram
+    - empeiratz
+    - empèiren
+    passat compausat:
+    - è empeirat
+    - as empeirat
+    - a empeirat
+    - auem empeirat
+    - auetz empeirat
+    - an empeirat
+    imperfècte:
+    - empeiraua o empeirava
+    - empeiraues o empeiraves
+    - empeiraue o empeirave
+    - empeiràuem o empeiràvem
+    - empeiràuetz o empeiràvetz
+    - empeirauen o empeiraven
+    plus-que-perfècte:
+    - auia empeirat
+    - auies empeirat
+    - auie empeirat
+    - auíem empeirat
+    - auíetz empeirat
+    - auien empeirat
+    preterit:
+    - empeirè
+    - empeirès o empeirères
+    - empeirèc
+    - empeirèrem
+    - empeirèretz
+    - empeirèren
+    preterit anterior:
+    - auí empeirat
+    - auís empeirat
+    - auec empeirat
+    - auérem empeirat
+    - auéretz empeirat
+    - auren empeirat
+    futur:
+    - empeirarè
+    - empeiraràs
+    - empeirarà
+    - empeiraram
+    - empeiraratz
+    - empeiraràn
+    futur anterior:
+    - aurè empeirat
+    - auràs empeirat
+    - aurà empeirat
+    - aurem empeirat
+    - auretz empeirat
+    - auràn empeirat
+  subjunctiu:
+    present:
+    - empeiraria
+    - empeiraries
+    - empeirarie
+    - empeiraríem
+    - empeiraríetz
+    - empeirarien
+    passat compausat:
+    - auria empeirat
+    - auries empeirat
+    - aurie empeirat
+    - auríem empeirat
+    - auríetz empeirat
+    - aurien empeirat
+  imperatiu:
+    present:
+    - empèira
+    - empèires
+    - empèire
+    - empeirem
+    - empeiretz
+    - empèiren
+    passat compausat:
+    - aja empeirat
+    - ages empeirat
+    - age empeirat
+    - ajam empeirat
+    - ajatz empeirat
+    - agen empeirat
+    imperfècte:
+    - empeirèssa
+    - empeirèsses
+    - empeirèsse
+    - empeirèssem
+    - empeirèssetz
+    - empeirèssen
+    plus-que-perfècte:
+    - auessa empeirat
+    - auesses empeirat
+    - auesse empeirat
+    - auéssem empeirat
+    - auéssetz empeirat
+    - auessen empeirat
+notes: ''

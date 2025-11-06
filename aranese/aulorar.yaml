@@ -1,0 +1,105 @@
+verb: aulorar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aulori
+    - aulores
+    - aulore
+    - auloram
+    - auloratz
+    - auloren
+    passat compausat:
+    - è aulorat
+    - as aulorat
+    - a aulorat
+    - auem aulorat
+    - auetz aulorat
+    - an aulorat
+    imperfècte:
+    - auloraua o aulorava
+    - auloraues o auloraves
+    - auloraue o aulorave
+    - auloràuem o auloràvem
+    - auloràuetz o auloràvetz
+    - aulorauen o auloraven
+    plus-que-perfècte:
+    - auia aulorat
+    - auies aulorat
+    - auie aulorat
+    - auíem aulorat
+    - auíetz aulorat
+    - auien aulorat
+    preterit:
+    - aulorè
+    - aulorès o aulorères
+    - aulorèc
+    - aulorèrem
+    - aulorèretz
+    - aulorèren
+    preterit anterior:
+    - auí aulorat
+    - auís aulorat
+    - auec aulorat
+    - auérem aulorat
+    - auéretz aulorat
+    - auren aulorat
+    futur:
+    - aulorarè
+    - auloraràs
+    - aulorarà
+    - auloraram
+    - auloraratz
+    - auloraràn
+    futur anterior:
+    - aurè aulorat
+    - auràs aulorat
+    - aurà aulorat
+    - aurem aulorat
+    - auretz aulorat
+    - auràn aulorat
+  subjunctiu:
+    present:
+    - auloraria
+    - auloraries
+    - aulorarie
+    - auloraríem
+    - auloraríetz
+    - aulorarien
+    passat compausat:
+    - auria aulorat
+    - auries aulorat
+    - aurie aulorat
+    - auríem aulorat
+    - auríetz aulorat
+    - aurien aulorat
+  imperatiu:
+    present:
+    - aulora
+    - aulores
+    - aulore
+    - aulorem
+    - auloretz
+    - auloren
+    passat compausat:
+    - aja aulorat
+    - ages aulorat
+    - age aulorat
+    - ajam aulorat
+    - ajatz aulorat
+    - agen aulorat
+    imperfècte:
+    - aulorèssa
+    - aulorèsses
+    - aulorèsse
+    - aulorèssem
+    - aulorèssetz
+    - aulorèssen
+    plus-que-perfècte:
+    - auessa aulorat
+    - auesses aulorat
+    - auesse aulorat
+    - auéssem aulorat
+    - auéssetz aulorat
+    - auessen aulorat
+notes: ''

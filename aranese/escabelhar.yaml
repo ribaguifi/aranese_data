@@ -1,0 +1,105 @@
+verb: escabelhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - escabelhi
+    - escabelhes
+    - escabelhe
+    - escabelham
+    - escabelhatz
+    - escabelhen
+    passat compausat:
+    - è escabelhat
+    - as escabelhat
+    - a escabelhat
+    - auem escabelhat
+    - auetz escabelhat
+    - an escabelhat
+    imperfècte:
+    - escabelhaua o escabelhava
+    - escabelhaues o escabelhaves
+    - escabelhaue o escabelhave
+    - escabelhàuem o escabelhàvem
+    - escabelhàuetz o escabelhàvetz
+    - escabelhauen o escabelhaven
+    plus-que-perfècte:
+    - auia escabelhat
+    - auies escabelhat
+    - auie escabelhat
+    - auíem escabelhat
+    - auíetz escabelhat
+    - auien escabelhat
+    preterit:
+    - escabelhè
+    - escabelhès o escabelhères
+    - escabelhèc
+    - escabelhèrem
+    - escabelhèretz
+    - escabelhèren
+    preterit anterior:
+    - auí escabelhat
+    - auís escabelhat
+    - auec escabelhat
+    - auérem escabelhat
+    - auéretz escabelhat
+    - auren escabelhat
+    futur:
+    - escabelharè
+    - escabelharàs
+    - escabelharà
+    - escabelharam
+    - escabelharatz
+    - escabelharàn
+    futur anterior:
+    - aurè escabelhat
+    - auràs escabelhat
+    - aurà escabelhat
+    - aurem escabelhat
+    - auretz escabelhat
+    - auràn escabelhat
+  subjunctiu:
+    present:
+    - escabelharia
+    - escabelharies
+    - escabelharie
+    - escabelharíem
+    - escabelharíetz
+    - escabelharien
+    passat compausat:
+    - auria escabelhat
+    - auries escabelhat
+    - aurie escabelhat
+    - auríem escabelhat
+    - auríetz escabelhat
+    - aurien escabelhat
+  imperatiu:
+    present:
+    - escabelha
+    - escabelhes
+    - escabelhe
+    - escabelhem
+    - escabelhetz
+    - escabelhen
+    passat compausat:
+    - aja escabelhat
+    - ages escabelhat
+    - age escabelhat
+    - ajam escabelhat
+    - ajatz escabelhat
+    - agen escabelhat
+    imperfècte:
+    - escabelhèssa
+    - escabelhèsses
+    - escabelhèsse
+    - escabelhèssem
+    - escabelhèssetz
+    - escabelhèssen
+    plus-que-perfècte:
+    - auessa escabelhat
+    - auesses escabelhat
+    - auesse escabelhat
+    - auéssem escabelhat
+    - auéssetz escabelhat
+    - auessen escabelhat
+notes: ''

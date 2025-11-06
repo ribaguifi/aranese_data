@@ -1,0 +1,105 @@
+verb: shagrinar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - shagrini
+    - shagrines
+    - shagrine
+    - shagrinam
+    - shagrinatz
+    - shagrinen
+    passat compausat:
+    - è shagrinat
+    - as shagrinat
+    - a shagrinat
+    - auem shagrinat
+    - auetz shagrinat
+    - an shagrinat
+    imperfècte:
+    - shagrinaua o shagrinava
+    - shagrinaues o shagrinaves
+    - shagrinaue o shagrinave
+    - shagrinàuem o shagrinàvem
+    - shagrinàuetz o shagrinàvetz
+    - shagrinauen o shagrinaven
+    plus-que-perfècte:
+    - auia shagrinat
+    - auies shagrinat
+    - auie shagrinat
+    - auíem shagrinat
+    - auíetz shagrinat
+    - auien shagrinat
+    preterit:
+    - shagrinè
+    - shagrinès o shagrinères
+    - shagrinèc
+    - shagrinèrem
+    - shagrinèretz
+    - shagrinèren
+    preterit anterior:
+    - auí shagrinat
+    - auís shagrinat
+    - auec shagrinat
+    - auérem shagrinat
+    - auéretz shagrinat
+    - auren shagrinat
+    futur:
+    - shagrinarè
+    - shagrinaràs
+    - shagrinarà
+    - shagrinaram
+    - shagrinaratz
+    - shagrinaràn
+    futur anterior:
+    - aurè shagrinat
+    - auràs shagrinat
+    - aurà shagrinat
+    - aurem shagrinat
+    - auretz shagrinat
+    - auràn shagrinat
+  subjunctiu:
+    present:
+    - shagrinaria
+    - shagrinaries
+    - shagrinarie
+    - shagrinaríem
+    - shagrinaríetz
+    - shagrinarien
+    passat compausat:
+    - auria shagrinat
+    - auries shagrinat
+    - aurie shagrinat
+    - auríem shagrinat
+    - auríetz shagrinat
+    - aurien shagrinat
+  imperatiu:
+    present:
+    - shagrina
+    - shagrines
+    - shagrine
+    - shagrinem
+    - shagrinetz
+    - shagrinen
+    passat compausat:
+    - aja shagrinat
+    - ages shagrinat
+    - age shagrinat
+    - ajam shagrinat
+    - ajatz shagrinat
+    - agen shagrinat
+    imperfècte:
+    - shagrinèssa
+    - shagrinèsses
+    - shagrinèsse
+    - shagrinèssem
+    - shagrinèssetz
+    - shagrinèssen
+    plus-que-perfècte:
+    - auessa shagrinat
+    - auesses shagrinat
+    - auesse shagrinat
+    - auéssem shagrinat
+    - auéssetz shagrinat
+    - auessen shagrinat
+notes: ''

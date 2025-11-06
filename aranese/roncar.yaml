@@ -1,0 +1,105 @@
+verb: roncar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ronqui
+    - ronques
+    - ronque
+    - roncam
+    - roncatz
+    - ronquen
+    passat compausat:
+    - è roncat
+    - as roncat
+    - a roncat
+    - auem roncat
+    - auetz roncat
+    - an roncat
+    imperfècte:
+    - roncaua o roncava
+    - roncaues o roncaves
+    - roncaue o roncave
+    - roncàuem o roncàvem
+    - roncàuetz o roncàvetz
+    - roncauen o roncaven
+    plus-que-perfècte:
+    - auia roncat
+    - auies roncat
+    - auie roncat
+    - auíem roncat
+    - auíetz roncat
+    - auien roncat
+    preterit:
+    - ronquè
+    - ronquès o ronquères
+    - ronquèc
+    - ronquèrem
+    - ronquèretz
+    - ronquèren
+    preterit anterior:
+    - auí roncat
+    - auís roncat
+    - auec roncat
+    - auérem roncat
+    - auéretz roncat
+    - auren roncat
+    futur:
+    - roncarè
+    - roncaràs
+    - roncarà
+    - roncaram
+    - roncaratz
+    - roncaràn
+    futur anterior:
+    - aurè roncat
+    - auràs roncat
+    - aurà roncat
+    - aurem roncat
+    - auretz roncat
+    - auràn roncat
+  subjunctiu:
+    present:
+    - roncaria
+    - roncaries
+    - roncarie
+    - roncaríem
+    - roncaríetz
+    - roncarien
+    passat compausat:
+    - auria roncat
+    - auries roncat
+    - aurie roncat
+    - auríem roncat
+    - auríetz roncat
+    - aurien roncat
+  imperatiu:
+    present:
+    - ronca
+    - ronques
+    - ronque
+    - ronquem
+    - ronquetz
+    - ronquen
+    passat compausat:
+    - aja roncat
+    - ages roncat
+    - age roncat
+    - ajam roncat
+    - ajatz roncat
+    - agen roncat
+    imperfècte:
+    - ronquèssa
+    - ronquèsses
+    - ronquèsse
+    - ronquèssem
+    - ronquèssetz
+    - ronquèssen
+    plus-que-perfècte:
+    - auessa roncat
+    - auesses roncat
+    - auesse roncat
+    - auéssem roncat
+    - auéssetz roncat
+    - auessen roncat
+notes: ''

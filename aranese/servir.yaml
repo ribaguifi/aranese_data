@@ -1,0 +1,105 @@
+verb: servir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - servisqui
+    - servisses
+    - servís
+    - servim
+    - servitz
+    - servissen
+    passat compausat:
+    - è servit
+    - as servit
+    - a servit
+    - auem servit
+    - auetz servit
+    - an servit
+    imperfècte:
+    - servia o serviva
+    - servies o servives
+    - servie o servive
+    - servíem o servívem
+    - servíetz o servívetz
+    - servien o serviven
+    plus-que-perfècte:
+    - auia servit
+    - auies servit
+    - auie servit
+    - auíem servit
+    - auíetz servit
+    - auien servit
+    preterit:
+    - serví
+    - servís o servires
+    - servic
+    - servírem
+    - servíretz
+    - serviren
+    preterit anterior:
+    - auí servit
+    - auís servit
+    - auec servit
+    - auérem servit
+    - auéretz servit
+    - auren servit
+    futur:
+    - servirè
+    - serviràs
+    - servirà
+    - serviram
+    - serviratz
+    - serviràn
+    futur anterior:
+    - aurè servit
+    - auràs servit
+    - aurà servit
+    - aurem servit
+    - auretz servit
+    - auràn servit
+  subjunctiu:
+    present:
+    - serviria
+    - serviries
+    - servirie
+    - serviríem
+    - serviríetz
+    - servirien
+    passat compausat:
+    - auria servit
+    - auries servit
+    - aurie servit
+    - auríem servit
+    - auríetz servit
+    - aurien servit
+  imperatiu:
+    present:
+    - servisca
+    - servisques
+    - servisque
+    - servigam
+    - servigatz
+    - servisquen
+    passat compausat:
+    - aja servit
+    - ages servit
+    - age servit
+    - ajam servit
+    - ajatz servit
+    - agen servit
+    imperfècte:
+    - servissa
+    - servisses
+    - servisse
+    - servíssem
+    - servíssetz
+    - servissen
+    plus-que-perfècte:
+    - auessa servit
+    - auesses servit
+    - auesse servit
+    - auéssem servit
+    - auéssetz servit
+    - auessen servit
+notes: ''

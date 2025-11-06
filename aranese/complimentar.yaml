@@ -1,0 +1,105 @@
+verb: complimentar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - complimenti
+    - complimentes
+    - complimente
+    - complimentam
+    - complimentatz
+    - complimenten
+    passat compausat:
+    - è complimentat
+    - as complimentat
+    - a complimentat
+    - auem complimentat
+    - auetz complimentat
+    - an complimentat
+    imperfècte:
+    - complimentaua o complimentava
+    - complimentaues o complimentaves
+    - complimentaue o complimentave
+    - complimentàuem o complimentàvem
+    - complimentàuetz o complimentàvetz
+    - complimentauen o complimentaven
+    plus-que-perfècte:
+    - auia complimentat
+    - auies complimentat
+    - auie complimentat
+    - auíem complimentat
+    - auíetz complimentat
+    - auien complimentat
+    preterit:
+    - complimentè
+    - complimentès o complimentères
+    - complimentèc
+    - complimentèrem
+    - complimentèretz
+    - complimentèren
+    preterit anterior:
+    - auí complimentat
+    - auís complimentat
+    - auec complimentat
+    - auérem complimentat
+    - auéretz complimentat
+    - auren complimentat
+    futur:
+    - complimentarè
+    - complimentaràs
+    - complimentarà
+    - complimentaram
+    - complimentaratz
+    - complimentaràn
+    futur anterior:
+    - aurè complimentat
+    - auràs complimentat
+    - aurà complimentat
+    - aurem complimentat
+    - auretz complimentat
+    - auràn complimentat
+  subjunctiu:
+    present:
+    - complimentaria
+    - complimentaries
+    - complimentarie
+    - complimentaríem
+    - complimentaríetz
+    - complimentarien
+    passat compausat:
+    - auria complimentat
+    - auries complimentat
+    - aurie complimentat
+    - auríem complimentat
+    - auríetz complimentat
+    - aurien complimentat
+  imperatiu:
+    present:
+    - complimenta
+    - complimentes
+    - complimente
+    - complimentem
+    - complimentetz
+    - complimenten
+    passat compausat:
+    - aja complimentat
+    - ages complimentat
+    - age complimentat
+    - ajam complimentat
+    - ajatz complimentat
+    - agen complimentat
+    imperfècte:
+    - complimentèssa
+    - complimentèsses
+    - complimentèsse
+    - complimentèssem
+    - complimentèssetz
+    - complimentèssen
+    plus-que-perfècte:
+    - auessa complimentat
+    - auesses complimentat
+    - auesse complimentat
+    - auéssem complimentat
+    - auéssetz complimentat
+    - auessen complimentat
+notes: ''

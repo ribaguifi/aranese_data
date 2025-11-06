@@ -1,0 +1,105 @@
+verb: benedir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - benedisqui
+    - benedisses
+    - benedís
+    - benedim
+    - beneditz
+    - benedissen
+    passat compausat:
+    - è benedit
+    - as benedit
+    - a benedit
+    - auem benedit
+    - auetz benedit
+    - an benedit
+    imperfècte:
+    - benedia o benediva
+    - benedies o benedives
+    - benedie o benedive
+    - benedíem o benedívem
+    - benedíetz o benedívetz
+    - benedien o benediven
+    plus-que-perfècte:
+    - auia benedit
+    - auies benedit
+    - auie benedit
+    - auíem benedit
+    - auíetz benedit
+    - auien benedit
+    preterit:
+    - benedí
+    - benedís o benedires
+    - benedic
+    - benedírem
+    - benedíretz
+    - benediren
+    preterit anterior:
+    - auí benedit
+    - auís benedit
+    - auec benedit
+    - auérem benedit
+    - auéretz benedit
+    - auren benedit
+    futur:
+    - benedirè
+    - benediràs
+    - benedirà
+    - benediram
+    - benediratz
+    - benediràn
+    futur anterior:
+    - aurè benedit
+    - auràs benedit
+    - aurà benedit
+    - aurem benedit
+    - auretz benedit
+    - auràn benedit
+  subjunctiu:
+    present:
+    - benediria
+    - benediries
+    - benedirie
+    - benediríem
+    - benediríetz
+    - benedirien
+    passat compausat:
+    - auria benedit
+    - auries benedit
+    - aurie benedit
+    - auríem benedit
+    - auríetz benedit
+    - aurien benedit
+  imperatiu:
+    present:
+    - benedisca
+    - benedisques
+    - benedisque
+    - benedigam
+    - benedigatz
+    - benedisquen
+    passat compausat:
+    - aja benedit
+    - ages benedit
+    - age benedit
+    - ajam benedit
+    - ajatz benedit
+    - agen benedit
+    imperfècte:
+    - benedissa
+    - benedisses
+    - benedisse
+    - benedíssem
+    - benedíssetz
+    - benedissen
+    plus-que-perfècte:
+    - auessa benedit
+    - auesses benedit
+    - auesse benedit
+    - auéssem benedit
+    - auéssetz benedit
+    - auessen benedit
+notes: ''

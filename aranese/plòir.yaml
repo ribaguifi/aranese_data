@@ -1,0 +1,35 @@
+verb: plòir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - plò
+    passat compausat:
+    - a ploigut
+    imperfècte:
+    - ploiguie o ploivie
+    plus-que-perfècte:
+    - auia ploigut
+    preterit:
+    - ploiguec
+    preterit anterior:
+    - auí ploigut
+    futur:
+    - ploirà
+    futur anterior:
+    - aurà ploigut
+  subjunctiu:
+    present:
+    - ploirie
+    passat compausat:
+    - aurie ploigut
+  imperatiu:
+    present:
+    - plòigue
+    passat compausat:
+    - age ploigut
+    imperfècte:
+    - ploiguesse
+    plus-que-perfècte:
+    - auesse ploigut
+notes: ''

@@ -1,0 +1,105 @@
+verb: assistir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - assistisqui
+    - assistisses
+    - assistís
+    - assistim
+    - assistitz
+    - assistissen
+    passat compausat:
+    - è assistit
+    - as assistit
+    - a assistit
+    - auem assistit
+    - auetz assistit
+    - an assistit
+    imperfècte:
+    - assistia o assistiva
+    - assisties o assistives
+    - assistie o assistive
+    - assistíem o assistívem
+    - assistíetz o assistívetz
+    - assistien o assistiven
+    plus-que-perfècte:
+    - auia assistit
+    - auies assistit
+    - auie assistit
+    - auíem assistit
+    - auíetz assistit
+    - auien assistit
+    preterit:
+    - assistí
+    - assistís o assistires
+    - assistic
+    - assistírem
+    - assistíretz
+    - assistiren
+    preterit anterior:
+    - auí assistit
+    - auís assistit
+    - auec assistit
+    - auérem assistit
+    - auéretz assistit
+    - auren assistit
+    futur:
+    - assistirè
+    - assistiràs
+    - assistirà
+    - assistiram
+    - assistiratz
+    - assistiràn
+    futur anterior:
+    - aurè assistit
+    - auràs assistit
+    - aurà assistit
+    - aurem assistit
+    - auretz assistit
+    - auràn assistit
+  subjunctiu:
+    present:
+    - assistiria
+    - assistiries
+    - assistirie
+    - assistiríem
+    - assistiríetz
+    - assistirien
+    passat compausat:
+    - auria assistit
+    - auries assistit
+    - aurie assistit
+    - auríem assistit
+    - auríetz assistit
+    - aurien assistit
+  imperatiu:
+    present:
+    - assistisca
+    - assistisques
+    - assistisque
+    - assistigam
+    - assistigatz
+    - assistisquen
+    passat compausat:
+    - aja assistit
+    - ages assistit
+    - age assistit
+    - ajam assistit
+    - ajatz assistit
+    - agen assistit
+    imperfècte:
+    - assistissa
+    - assistisses
+    - assistisse
+    - assistíssem
+    - assistíssetz
+    - assistissen
+    plus-que-perfècte:
+    - auessa assistit
+    - auesses assistit
+    - auesse assistit
+    - auéssem assistit
+    - auéssetz assistit
+    - auessen assistit
+notes: ''

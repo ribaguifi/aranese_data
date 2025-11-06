@@ -1,0 +1,105 @@
+verb: desvolopar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desvolòpi
+    - desvolòpes
+    - desvolòpe
+    - desvolopam
+    - desvolopatz
+    - desvolòpen
+    passat compausat:
+    - è desvolopat
+    - as desvolopat
+    - a desvolopat
+    - auem desvolopat
+    - auetz desvolopat
+    - an desvolopat
+    imperfècte:
+    - desvolopaua o desvolopava
+    - desvolopaues o desvolopaves
+    - desvolopaue o desvolopave
+    - desvolopàuem o desvolopàvem
+    - desvolopàuetz o desvolopàvetz
+    - desvolopauen o desvolopaven
+    plus-que-perfècte:
+    - auia desvolopat
+    - auies desvolopat
+    - auie desvolopat
+    - auíem desvolopat
+    - auíetz desvolopat
+    - auien desvolopat
+    preterit:
+    - desvolopè
+    - desvolopès o desvolopères
+    - desvolopèc
+    - desvolopèrem
+    - desvolopèretz
+    - desvolopèren
+    preterit anterior:
+    - auí desvolopat
+    - auís desvolopat
+    - auec desvolopat
+    - auérem desvolopat
+    - auéretz desvolopat
+    - auren desvolopat
+    futur:
+    - desvoloparè
+    - desvoloparàs
+    - desvoloparà
+    - desvoloparam
+    - desvoloparatz
+    - desvoloparàn
+    futur anterior:
+    - aurè desvolopat
+    - auràs desvolopat
+    - aurà desvolopat
+    - aurem desvolopat
+    - auretz desvolopat
+    - auràn desvolopat
+  subjunctiu:
+    present:
+    - desvoloparia
+    - desvoloparies
+    - desvoloparie
+    - desvoloparíem
+    - desvoloparíetz
+    - desvoloparien
+    passat compausat:
+    - auria desvolopat
+    - auries desvolopat
+    - aurie desvolopat
+    - auríem desvolopat
+    - auríetz desvolopat
+    - aurien desvolopat
+  imperatiu:
+    present:
+    - desvolòpa
+    - desvolòpes
+    - desvolòpe
+    - desvolopem
+    - desvolopetz
+    - desvolòpen
+    passat compausat:
+    - aja desvolopat
+    - ages desvolopat
+    - age desvolopat
+    - ajam desvolopat
+    - ajatz desvolopat
+    - agen desvolopat
+    imperfècte:
+    - desvolopèssa
+    - desvolopèsses
+    - desvolopèsse
+    - desvolopèssem
+    - desvolopèssetz
+    - desvolopèssen
+    plus-que-perfècte:
+    - auessa desvolopat
+    - auesses desvolopat
+    - auesse desvolopat
+    - auéssem desvolopat
+    - auéssetz desvolopat
+    - auessen desvolopat
+notes: ''

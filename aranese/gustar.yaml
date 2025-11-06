@@ -1,0 +1,105 @@
+verb: gustar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - gusti
+    - gustes
+    - guste
+    - gustam
+    - gustatz
+    - gusten
+    passat compausat:
+    - è gustat
+    - as gustat
+    - a gustat
+    - auem gustat
+    - auetz gustat
+    - an gustat
+    imperfècte:
+    - gustaua o gustava
+    - gustaues o gustaves
+    - gustaue o gustave
+    - gustàuem o gustàvem
+    - gustàuetz o gustàvetz
+    - gustauen o gustaven
+    plus-que-perfècte:
+    - auia gustat
+    - auies gustat
+    - auie gustat
+    - auíem gustat
+    - auíetz gustat
+    - auien gustat
+    preterit:
+    - gustè
+    - gustès o gustères
+    - gustèc
+    - gustèrem
+    - gustèretz
+    - gustèren
+    preterit anterior:
+    - auí gustat
+    - auís gustat
+    - auec gustat
+    - auérem gustat
+    - auéretz gustat
+    - auren gustat
+    futur:
+    - gustarè
+    - gustaràs
+    - gustarà
+    - gustaram
+    - gustaratz
+    - gustaràn
+    futur anterior:
+    - aurè gustat
+    - auràs gustat
+    - aurà gustat
+    - aurem gustat
+    - auretz gustat
+    - auràn gustat
+  subjunctiu:
+    present:
+    - gustaria
+    - gustaries
+    - gustarie
+    - gustaríem
+    - gustaríetz
+    - gustarien
+    passat compausat:
+    - auria gustat
+    - auries gustat
+    - aurie gustat
+    - auríem gustat
+    - auríetz gustat
+    - aurien gustat
+  imperatiu:
+    present:
+    - gusta
+    - gustes
+    - guste
+    - gustem
+    - gustetz
+    - gusten
+    passat compausat:
+    - aja gustat
+    - ages gustat
+    - age gustat
+    - ajam gustat
+    - ajatz gustat
+    - agen gustat
+    imperfècte:
+    - gustèssa
+    - gustèsses
+    - gustèsse
+    - gustèssem
+    - gustèssetz
+    - gustèssen
+    plus-que-perfècte:
+    - auessa gustat
+    - auesses gustat
+    - auesse gustat
+    - auéssem gustat
+    - auéssetz gustat
+    - auessen gustat
+notes: ''

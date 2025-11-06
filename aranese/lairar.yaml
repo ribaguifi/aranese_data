@@ -1,0 +1,105 @@
+verb: lairar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - lairi
+    - laires
+    - laire
+    - lairam
+    - lairatz
+    - lairen
+    passat compausat:
+    - è lairat
+    - as lairat
+    - a lairat
+    - auem lairat
+    - auetz lairat
+    - an lairat
+    imperfècte:
+    - lairaua o lairava
+    - lairaues o lairaves
+    - lairaue o lairave
+    - lairàuem o lairàvem
+    - lairàuetz o lairàvetz
+    - lairauen o lairaven
+    plus-que-perfècte:
+    - auia lairat
+    - auies lairat
+    - auie lairat
+    - auíem lairat
+    - auíetz lairat
+    - auien lairat
+    preterit:
+    - lairè
+    - lairès o lairères
+    - lairèc
+    - lairèrem
+    - lairèretz
+    - lairèren
+    preterit anterior:
+    - auí lairat
+    - auís lairat
+    - auec lairat
+    - auérem lairat
+    - auéretz lairat
+    - auren lairat
+    futur:
+    - lairarè
+    - lairaràs
+    - lairarà
+    - lairaram
+    - lairaratz
+    - lairaràn
+    futur anterior:
+    - aurè lairat
+    - auràs lairat
+    - aurà lairat
+    - aurem lairat
+    - auretz lairat
+    - auràn lairat
+  subjunctiu:
+    present:
+    - lairaria
+    - lairaries
+    - lairarie
+    - lairaríem
+    - lairaríetz
+    - lairarien
+    passat compausat:
+    - auria lairat
+    - auries lairat
+    - aurie lairat
+    - auríem lairat
+    - auríetz lairat
+    - aurien lairat
+  imperatiu:
+    present:
+    - laira
+    - laires
+    - laire
+    - lairem
+    - lairetz
+    - lairen
+    passat compausat:
+    - aja lairat
+    - ages lairat
+    - age lairat
+    - ajam lairat
+    - ajatz lairat
+    - agen lairat
+    imperfècte:
+    - lairèssa
+    - lairèsses
+    - lairèsse
+    - lairèssem
+    - lairèssetz
+    - lairèssen
+    plus-que-perfècte:
+    - auessa lairat
+    - auesses lairat
+    - auesse lairat
+    - auéssem lairat
+    - auéssetz lairat
+    - auessen lairat
+notes: ''

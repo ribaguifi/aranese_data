@@ -1,0 +1,105 @@
+verb: artigar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - artigui
+    - artigues
+    - artigue
+    - artigam
+    - artigatz
+    - artiguen
+    passat compausat:
+    - è artigat
+    - as artigat
+    - a artigat
+    - auem artigat
+    - auetz artigat
+    - an artigat
+    imperfècte:
+    - artigaua o artigava
+    - artigaues o artigaves
+    - artigaue o artigave
+    - artigàuem o artigàvem
+    - artigàuetz o artigàvetz
+    - artigauen o artigaven
+    plus-que-perfècte:
+    - auia artigat
+    - auies artigat
+    - auie artigat
+    - auíem artigat
+    - auíetz artigat
+    - auien artigat
+    preterit:
+    - artiguè
+    - artiguès o artiguères
+    - artiguèc
+    - artiguèm
+    - artiguètz
+    - artiguèren
+    preterit anterior:
+    - auí artigat
+    - auís artigat
+    - auec artigat
+    - auérem artigat
+    - auéretz artigat
+    - auren artigat
+    futur:
+    - artigarè
+    - artigaràs
+    - artigarà
+    - artigaram
+    - artigaratz
+    - artigaràn
+    futur anterior:
+    - aurè artigat
+    - auràs artigat
+    - aurà artigat
+    - aurem artigat
+    - auretz artigat
+    - auràn artigat
+  subjunctiu:
+    present:
+    - artigaria
+    - artigaries
+    - artigarie
+    - artigaríem
+    - artigaríetz
+    - artigarien
+    passat compausat:
+    - auria artigat
+    - auries artigat
+    - aurie artigat
+    - auríem artigat
+    - auríetz artigat
+    - aurien artigat
+  imperatiu:
+    present:
+    - artiga
+    - artigues
+    - artigue
+    - artiguem
+    - artiguetz
+    - artiguen
+    passat compausat:
+    - aja artigat
+    - ages artigat
+    - age artigat
+    - ajam artigat
+    - ajatz artigat
+    - agen artigat
+    imperfècte:
+    - artiguèssa
+    - artiguèsses
+    - artiguèsse
+    - artiguèssem
+    - artiguèssetz
+    - artiguèssen
+    plus-que-perfècte:
+    - auessa artigat
+    - auesses artigat
+    - auesse artigat
+    - auéssem artigat
+    - auéssetz artigat
+    - auessen artigat
+notes: ''

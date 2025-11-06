@@ -1,0 +1,105 @@
+verb: nacionalizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - nacionalizi
+    - nacionalizes
+    - nacionalize
+    - nacionalizam
+    - nacionalizatz
+    - nacionalizen
+    passat compausat:
+    - è nacionalizat
+    - as nacionalizat
+    - a nacionalizat
+    - auem nacionalizat
+    - auetz nacionalizat
+    - an nacionalizat
+    imperfècte:
+    - nacionalizaua o nacionalizava
+    - nacionalizaues o nacionalizaves
+    - nacionalizaue o nacionalizave
+    - nacionalizàuem o nacionalizàvem
+    - nacionalizàuetz o nacionalizàvetz
+    - nacionalizauen o nacionalizaven
+    plus-que-perfècte:
+    - auia nacionalizat
+    - auies nacionalizat
+    - auie nacionalizat
+    - auíem nacionalizat
+    - auíetz nacionalizat
+    - auien nacionalizat
+    preterit:
+    - nacionalizè
+    - nacionalizès o nacionalizères
+    - nacionalizèc
+    - nacionalizèrem
+    - nacionalizèretz
+    - nacionalizèren
+    preterit anterior:
+    - auí nacionalizat
+    - auís nacionalizat
+    - auec nacionalizat
+    - auérem nacionalizat
+    - auéretz nacionalizat
+    - auren nacionalizat
+    futur:
+    - nacionalizarè
+    - nacionalizaràs
+    - nacionalizarà
+    - nacionalizaram
+    - nacionalizaratz
+    - nacionalizaràn
+    futur anterior:
+    - aurè nacionalizat
+    - auràs nacionalizat
+    - aurà nacionalizat
+    - aurem nacionalizat
+    - auretz nacionalizat
+    - auràn nacionalizat
+  subjunctiu:
+    present:
+    - nacionalizaria
+    - nacionalizaries
+    - nacionalizarie
+    - nacionalizaríem
+    - nacionalizaríetz
+    - nacionalizarien
+    passat compausat:
+    - auria nacionalizat
+    - auries nacionalizat
+    - aurie nacionalizat
+    - auríem nacionalizat
+    - auríetz nacionalizat
+    - aurien nacionalizat
+  imperatiu:
+    present:
+    - nacionaliza
+    - nacionalizes
+    - nacionalize
+    - nacionalizem
+    - nacionalizetz
+    - nacionalizen
+    passat compausat:
+    - aja nacionalizat
+    - ages nacionalizat
+    - age nacionalizat
+    - ajam nacionalizat
+    - ajatz nacionalizat
+    - agen nacionalizat
+    imperfècte:
+    - nacionalizèssa
+    - nacionalizèsses
+    - nacionalizèsse
+    - nacionalizèssem
+    - nacionalizèssetz
+    - nacionalizèssen
+    plus-que-perfècte:
+    - auessa nacionalizat
+    - auesses nacionalizat
+    - auesse nacionalizat
+    - auéssem nacionalizat
+    - auéssetz nacionalizat
+    - auessen nacionalizat
+notes: ''

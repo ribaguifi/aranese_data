@@ -1,0 +1,105 @@
+verb: desblocar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desblòqui
+    - desblòques
+    - desblòque
+    - desblocam
+    - desblocatz
+    - desblòquen
+    passat compausat:
+    - è desblocat
+    - as desblocat
+    - a desblocat
+    - auem desblocat
+    - auetz desblocat
+    - an desblocat
+    imperfècte:
+    - desblocaua o desblocava
+    - desblocaues o desblocaves
+    - desblocaue o desblocave
+    - desblocàuem o desblocàvem
+    - desblocàuetz o desblocàvetz
+    - desblocauen o desblocaven
+    plus-que-perfècte:
+    - auia desblocat
+    - auies desblocat
+    - auie desblocat
+    - auíem desblocat
+    - auíetz desblocat
+    - auien desblocat
+    preterit:
+    - desbloquè
+    - desbloquès o desbloquères
+    - desbloquèc
+    - desbloquèrem
+    - desbloquèretz
+    - desbloquèren
+    preterit anterior:
+    - auí desblocat
+    - auís desblocat
+    - auec desblocat
+    - auérem desblocat
+    - auéretz desblocat
+    - auren desblocat
+    futur:
+    - desblocarè
+    - desblocaràs
+    - desblocarà
+    - desblocaram
+    - desblocaratz
+    - desblocaràn
+    futur anterior:
+    - aurè desblocat
+    - auràs desblocat
+    - aurà desblocat
+    - aurem desblocat
+    - auretz desblocat
+    - auràn desblocat
+  subjunctiu:
+    present:
+    - desblocaria
+    - desblocaries
+    - desblocarie
+    - desblocaríem
+    - desblocaríetz
+    - desblocarien
+    passat compausat:
+    - auria desblocat
+    - auries desblocat
+    - aurie desblocat
+    - auríem desblocat
+    - auríetz desblocat
+    - aurien desblocat
+  imperatiu:
+    present:
+    - desblòca
+    - desblòques
+    - desblòque
+    - desbloquem
+    - desbloquetz
+    - desblòquen
+    passat compausat:
+    - aja desblocat
+    - ages desblocat
+    - age desblocat
+    - ajam desblocat
+    - ajatz desblocat
+    - agen desblocat
+    imperfècte:
+    - desbloquèssa
+    - desbloquèsses
+    - desbloquèsse
+    - desbloquèssem
+    - desbloquèssetz
+    - desbloquèssen
+    plus-que-perfècte:
+    - auessa desblocat
+    - auesses desblocat
+    - auesse desblocat
+    - auéssem desblocat
+    - auéssetz desblocat
+    - auessen desblocat
+notes: ''

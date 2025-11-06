@@ -1,0 +1,105 @@
+verb: avitalhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - avitalhi
+    - avitalhes
+    - avitalhe
+    - avitalham
+    - avitalhatz
+    - avitalhen
+    passat compausat:
+    - è avitalhat
+    - as avitalhat
+    - a avitalhat
+    - auem avitalhat
+    - auetz avitalhat
+    - an avitalhat
+    imperfècte:
+    - avitalhaua o avitalhava
+    - avitalhaues o avitalhaves
+    - avitalhaue o avitalhave
+    - avitalhàuem o avitalhàvem
+    - avitalhàuetz o avitalhàvetz
+    - avitalhauen o avitalhaven
+    plus-que-perfècte:
+    - auia avitalhat
+    - auies avitalhat
+    - auie avitalhat
+    - auíem avitalhat
+    - auíetz avitalhat
+    - auien avitalhat
+    preterit:
+    - avitalhè
+    - avitalhès o avitalhères
+    - avitalhèc
+    - avitalhèrem
+    - avitalhèretz
+    - avitalhèren
+    preterit anterior:
+    - auí avitalhat
+    - auís avitalhat
+    - auec avitalhat
+    - auérem avitalhat
+    - auéretz avitalhat
+    - auren avitalhat
+    futur:
+    - avitalharè
+    - avitalharàs
+    - avitalharà
+    - avitalharam
+    - avitalharatz
+    - avitalharàn
+    futur anterior:
+    - aurè avitalhat
+    - auràs avitalhat
+    - aurà avitalhat
+    - aurem avitalhat
+    - auretz avitalhat
+    - auràn avitalhat
+  subjunctiu:
+    present:
+    - avitalharia
+    - avitalharies
+    - avitalharie
+    - avitalharíem
+    - avitalharíetz
+    - avitalharien
+    passat compausat:
+    - auria avitalhat
+    - auries avitalhat
+    - aurie avitalhat
+    - auríem avitalhat
+    - auríetz avitalhat
+    - aurien avitalhat
+  imperatiu:
+    present:
+    - avitalha
+    - avitalhes
+    - avitalhe
+    - avitalhem
+    - avitalhetz
+    - avitalhen
+    passat compausat:
+    - aja avitalhat
+    - ages avitalhat
+    - age avitalhat
+    - ajam avitalhat
+    - ajatz avitalhat
+    - agen avitalhat
+    imperfècte:
+    - avitalhèssa
+    - avitalhèsses
+    - avitalhèsse
+    - avitalhèssem
+    - avitalhèssetz
+    - avitalhèssen
+    plus-que-perfècte:
+    - auessa avitalhat
+    - auesses avitalhat
+    - auesse avitalhat
+    - auéssem avitalhat
+    - auéssetz avitalhat
+    - auessen avitalhat
+notes: ''

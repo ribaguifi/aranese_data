@@ -1,0 +1,105 @@
+verb: escantir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - escantisqui
+    - escantisses
+    - escantís
+    - escantim
+    - escantitz
+    - escantissen
+    passat compausat:
+    - è escantit
+    - as escantit
+    - a escantit
+    - auem escantit
+    - auetz escantit
+    - an escantit
+    imperfècte:
+    - escantia o escantiva
+    - escanties o escantives
+    - escantie o escantive
+    - escantíem o escantívem
+    - escantíetz o escantívetz
+    - escantien o escantiven
+    plus-que-perfècte:
+    - auia escantit
+    - auies escantit
+    - auie escantit
+    - auíem escantit
+    - auíetz escantit
+    - auien escantit
+    preterit:
+    - escantí
+    - escantís o escantires
+    - escantic
+    - escantírem
+    - escantíretz
+    - escantiren
+    preterit anterior:
+    - auí escantit
+    - auís escantit
+    - auec escantit
+    - auérem escantit
+    - auéretz escantit
+    - auren escantit
+    futur:
+    - escantirè
+    - escantiràs
+    - escantirà
+    - escantiram
+    - escantiratz
+    - escantiràn
+    futur anterior:
+    - aurè escantit
+    - auràs escantit
+    - aurà escantit
+    - aurem escantit
+    - auretz escantit
+    - auràn escantit
+  subjunctiu:
+    present:
+    - escantiria
+    - escantiries
+    - escantirie
+    - escantiríem
+    - escantiríetz
+    - escantirien
+    passat compausat:
+    - auria escantit
+    - auries escantit
+    - aurie escantit
+    - auríem escantit
+    - auríetz escantit
+    - aurien escantit
+  imperatiu:
+    present:
+    - escantisca
+    - escantisques
+    - escantisque
+    - escantigam
+    - escantigatz
+    - escantisquen
+    passat compausat:
+    - aja escantit
+    - ages escantit
+    - age escantit
+    - ajam escantit
+    - ajatz escantit
+    - agen escantit
+    imperfècte:
+    - escantissa
+    - escantisses
+    - escantisse
+    - escantíssem
+    - escantíssetz
+    - escantissen
+    plus-que-perfècte:
+    - auessa escantit
+    - auesses escantit
+    - auesse escantit
+    - auéssem escantit
+    - auéssetz escantit
+    - auessen escantit
+notes: ''

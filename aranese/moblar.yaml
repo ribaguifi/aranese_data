@@ -1,0 +1,105 @@
+verb: moblar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - mòbli
+    - mòbles
+    - mòble
+    - moblam
+    - moblatz
+    - mòblen
+    passat compausat:
+    - è moblat
+    - as moblat
+    - a moblat
+    - auem moblat
+    - auetz moblat
+    - an moblat
+    imperfècte:
+    - moblaua o moblava
+    - moblaues o moblaves
+    - moblaue o moblave
+    - moblàuem o moblàvem
+    - moblàuetz o moblàvetz
+    - moblauen o moblaven
+    plus-que-perfècte:
+    - auia moblat
+    - auies moblat
+    - auie moblat
+    - auíem moblat
+    - auíetz moblat
+    - auien moblat
+    preterit:
+    - moblè
+    - moblès o moblères
+    - moblèc
+    - moblèrem
+    - moblèretz
+    - moblèren
+    preterit anterior:
+    - auí moblat
+    - auís moblat
+    - auec moblat
+    - auérem moblat
+    - auéretz moblat
+    - auren moblat
+    futur:
+    - moblarè
+    - moblaràs
+    - moblarà
+    - moblaram
+    - moblaratz
+    - moblaràn
+    futur anterior:
+    - aurè moblat
+    - auràs moblat
+    - aurà moblat
+    - aurem moblat
+    - auretz moblat
+    - auràn moblat
+  subjunctiu:
+    present:
+    - moblaria
+    - moblaries
+    - moblarie
+    - moblaríem
+    - moblaríetz
+    - moblarien
+    passat compausat:
+    - auria moblat
+    - auries moblat
+    - aurie moblat
+    - auríem moblat
+    - auríetz moblat
+    - aurien moblat
+  imperatiu:
+    present:
+    - mòbla
+    - mòbles
+    - mòble
+    - moblem
+    - mobletz
+    - mòblen
+    passat compausat:
+    - aja moblat
+    - ages moblat
+    - age moblat
+    - ajam moblat
+    - ajatz moblat
+    - agen moblat
+    imperfècte:
+    - moblèssa
+    - moblèsses
+    - moblèsse
+    - moblèssem
+    - moblèssetz
+    - moblèssen
+    plus-que-perfècte:
+    - auessa moblat
+    - auesses moblat
+    - auesse moblat
+    - auéssem moblat
+    - auéssetz moblat
+    - auessen moblat
+notes: ''

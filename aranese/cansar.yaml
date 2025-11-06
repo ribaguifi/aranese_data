@@ -1,0 +1,105 @@
+verb: cansar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - cansi
+    - canses
+    - canse
+    - cansam
+    - cansatz
+    - cansen
+    passat compausat:
+    - è cansat
+    - as cansat
+    - a cansat
+    - auem cansat
+    - auetz cansat
+    - an cansat
+    imperfècte:
+    - cansaua o cansava
+    - cansaues o cansaves
+    - cansaue o cansave
+    - cansàuem o cansàvem
+    - cansàuetz o cansàvetz
+    - cansauen o cansaven
+    plus-que-perfècte:
+    - auia cansat
+    - auies cansat
+    - auie cansat
+    - auíem cansat
+    - auíetz cansat
+    - auien cansat
+    preterit:
+    - cansè
+    - cansès o cansères
+    - cansèc
+    - cansèrem
+    - cansèretz
+    - cansèren
+    preterit anterior:
+    - auí cansat
+    - auís cansat
+    - auec cansat
+    - auérem cansat
+    - auéretz cansat
+    - auren cansat
+    futur:
+    - cansarè
+    - cansaràs
+    - cansarà
+    - cansaram
+    - cansaratz
+    - cansaràn
+    futur anterior:
+    - aurè cansat
+    - auràs cansat
+    - aurà cansat
+    - aurem cansat
+    - auretz cansat
+    - auràn cansat
+  subjunctiu:
+    present:
+    - cansaria
+    - cansaries
+    - cansarie
+    - cansaríem
+    - cansaríetz
+    - cansarien
+    passat compausat:
+    - auria cansat
+    - auries cansat
+    - aurie cansat
+    - auríem cansat
+    - auríetz cansat
+    - aurien cansat
+  imperatiu:
+    present:
+    - cansa
+    - canses
+    - canse
+    - cansem
+    - cansetz
+    - cansen
+    passat compausat:
+    - aja cansat
+    - ages cansat
+    - age cansat
+    - ajam cansat
+    - ajatz cansat
+    - agen cansat
+    imperfècte:
+    - cansèssa
+    - cansèsses
+    - cansèsse
+    - cansèssem
+    - cansèssetz
+    - cansèssen
+    plus-que-perfècte:
+    - auessa cansat
+    - auesses cansat
+    - auesse cansat
+    - auéssem cansat
+    - auéssetz cansat
+    - auessen cansat
+notes: ''

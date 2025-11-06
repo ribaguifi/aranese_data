@@ -1,0 +1,105 @@
+verb: pataquejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pataquegi
+    - pataqueges
+    - pataquege
+    - pataquejam
+    - pataquejatz
+    - pataquegen
+    passat compausat:
+    - è pataquejat
+    - as pataquejat
+    - a pataquejat
+    - auem pataquejat
+    - auetz pataquejat
+    - an pataquejat
+    imperfècte:
+    - pataquejaua o pataquejava
+    - pataquejaues o pataquejaves
+    - pataquejaue o pataquejave
+    - pataquejàuem o pataquejàvem
+    - pataquejàuetz o pataquejàvetz
+    - pataquejauen o pataquejaven
+    plus-que-perfècte:
+    - auia pataquejat
+    - auies pataquejat
+    - auie pataquejat
+    - auíem pataquejat
+    - auíetz pataquejat
+    - auien pataquejat
+    preterit:
+    - pataquegè
+    - pataquegès o pataquegères
+    - pataquegèc
+    - pataquegèrem
+    - pataquegèretz
+    - pataquegèren
+    preterit anterior:
+    - auí pataquejat
+    - auís pataquejat
+    - auec pataquejat
+    - auérem pataquejat
+    - auéretz pataquejat
+    - auren pataquejat
+    futur:
+    - pataquejarè
+    - pataquejaràs
+    - pataquejarà
+    - pataquejaram
+    - pataquejaratz
+    - pataquejaràn
+    futur anterior:
+    - aurè pataquejat
+    - auràs pataquejat
+    - aurà pataquejat
+    - aurem pataquejat
+    - auretz pataquejat
+    - auràn pataquejat
+  subjunctiu:
+    present:
+    - pataquejaria
+    - pataquejaries
+    - pataquejarie
+    - pataquejaríem
+    - pataquejaríetz
+    - pataquejarien
+    passat compausat:
+    - auria pataquejat
+    - auries pataquejat
+    - aurie pataquejat
+    - auríem pataquejat
+    - auríetz pataquejat
+    - aurien pataquejat
+  imperatiu:
+    present:
+    - pataqueja
+    - pataqueges
+    - pataquege
+    - pataquegem
+    - pataquegetz
+    - pataquegen
+    passat compausat:
+    - aja pataquejat
+    - ages pataquejat
+    - age pataquejat
+    - ajam pataquejat
+    - ajatz pataquejat
+    - agen pataquejat
+    imperfècte:
+    - pataquegèssa
+    - pataquegèsses
+    - pataquegèsse
+    - pataquegèssem
+    - pataquegèssetz
+    - pataquegèssen
+    plus-que-perfècte:
+    - auessa pataquejat
+    - auesses pataquejat
+    - auesse pataquejat
+    - auéssem pataquejat
+    - auéssetz pataquejat
+    - auessen pataquejat
+notes: ''

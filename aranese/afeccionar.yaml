@@ -1,0 +1,105 @@
+verb: afeccionar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - afeccioni
+    - afecciones
+    - afeccione
+    - afeccionam
+    - afeccionatz
+    - afeccionen
+    passat compausat:
+    - è afeccionat
+    - as afeccionat
+    - a afeccionat
+    - auem afeccionat
+    - auetz afeccionat
+    - an afeccionat
+    imperfècte:
+    - afeccionaua o afeccionava
+    - afeccionaues o afeccionaves
+    - afeccionaue o afeccionave
+    - afeccionàuem o afeccionàvem
+    - afeccionàuetz o afeccionàvetz
+    - afeccionauen o afeccionaven
+    plus-que-perfècte:
+    - auia afeccionat
+    - auies afeccionat
+    - auie afeccionat
+    - auíem afeccionat
+    - auíetz afeccionat
+    - auien afeccionat
+    preterit:
+    - afeccionè
+    - afeccionès o afeccionères
+    - afeccionèc
+    - afeccionèrem
+    - afeccionèretz
+    - afeccionèren
+    preterit anterior:
+    - auí afeccionat
+    - auís afeccionat
+    - auec afeccionat
+    - auérem afeccionat
+    - auéretz afeccionat
+    - auren afeccionat
+    futur:
+    - afeccionarè
+    - afeccionaràs
+    - afeccionarà
+    - afeccionaram
+    - afeccionaratz
+    - afeccionaràn
+    futur anterior:
+    - aurè afeccionat
+    - auràs afeccionat
+    - aurà afeccionat
+    - aurem afeccionat
+    - auretz afeccionat
+    - auràn afeccionat
+  subjunctiu:
+    present:
+    - afeccionaria
+    - afeccionaries
+    - afeccionarie
+    - afeccionaríem
+    - afeccionaríetz
+    - afeccionarien
+    passat compausat:
+    - auria afeccionat
+    - auries afeccionat
+    - aurie afeccionat
+    - auríem afeccionat
+    - auríetz afeccionat
+    - aurien afeccionat
+  imperatiu:
+    present:
+    - afecciona
+    - afecciones
+    - afeccione
+    - afeccionem
+    - afeccionetz
+    - afeccionen
+    passat compausat:
+    - aja afeccionat
+    - ages afeccionat
+    - age afeccionat
+    - ajam afeccionat
+    - ajatz afeccionat
+    - agen afeccionat
+    imperfècte:
+    - afeccionèssa
+    - afeccionèsses
+    - afeccionèsse
+    - afeccionèssem
+    - afeccionèssetz
+    - afeccionèssen
+    plus-que-perfècte:
+    - auessa afeccionat
+    - auesses afeccionat
+    - auesse afeccionat
+    - auéssem afeccionat
+    - auéssetz afeccionat
+    - auessen afeccionat
+notes: ''

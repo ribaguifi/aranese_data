@@ -1,0 +1,105 @@
+verb: perturbar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - perturbi
+    - perturbes
+    - perturbe
+    - perturbam
+    - perturbatz
+    - perturben
+    passat compausat:
+    - è perturbat
+    - as perturbat
+    - a perturbat
+    - auem perturbat
+    - auetz perturbat
+    - an perturbat
+    imperfècte:
+    - perturbaua o perturbava
+    - perturbaues o perturbaves
+    - perturbaue o perturbave
+    - perturbàuem o perturbàvem
+    - perturbàuetz o perturbàvetz
+    - perturbauen o perturbaven
+    plus-que-perfècte:
+    - auia perturbat
+    - auies perturbat
+    - auie perturbat
+    - auíem perturbat
+    - auíetz perturbat
+    - auien perturbat
+    preterit:
+    - perturbè
+    - perturbès o perturbères
+    - perturbèc
+    - perturbèrem
+    - perturbèretz
+    - perturbèren
+    preterit anterior:
+    - auí perturbat
+    - auís perturbat
+    - auec perturbat
+    - auérem perturbat
+    - auéretz perturbat
+    - auren perturbat
+    futur:
+    - perturbarè
+    - perturbaràs
+    - perturbarà
+    - perturbaram
+    - perturbaratz
+    - perturbaràn
+    futur anterior:
+    - aurè perturbat
+    - auràs perturbat
+    - aurà perturbat
+    - aurem perturbat
+    - auretz perturbat
+    - auràn perturbat
+  subjunctiu:
+    present:
+    - perturbaria
+    - perturbaries
+    - perturbarie
+    - perturbaríem
+    - perturbaríetz
+    - perturbarien
+    passat compausat:
+    - auria perturbat
+    - auries perturbat
+    - aurie perturbat
+    - auríem perturbat
+    - auríetz perturbat
+    - aurien perturbat
+  imperatiu:
+    present:
+    - perturba
+    - perturbes
+    - perturbe
+    - perturbem
+    - perturbetz
+    - perturben
+    passat compausat:
+    - aja perturbat
+    - ages perturbat
+    - age perturbat
+    - ajam perturbat
+    - ajatz perturbat
+    - agen perturbat
+    imperfècte:
+    - perturbèssa
+    - perturbèsses
+    - perturbèsse
+    - perturbèssem
+    - perturbèssetz
+    - perturbèssen
+    plus-que-perfècte:
+    - auessa perturbat
+    - auesses perturbat
+    - auesse perturbat
+    - auéssem perturbat
+    - auéssetz perturbat
+    - auessen perturbat
+notes: ''

@@ -1,0 +1,105 @@
+verb: impregnar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - impregni
+    - impregnes
+    - impregne
+    - impregnam
+    - impregnatz
+    - impregnen
+    passat compausat:
+    - è impregnat
+    - as impregnat
+    - a impregnat
+    - auem impregnat
+    - auetz impregnat
+    - an impregnat
+    imperfècte:
+    - impregnaua o impregnava
+    - impregnaues o impregnaves
+    - impregnaue o impregnave
+    - impregnàuem o impregnàvem
+    - impregnàuetz o impregnàvetz
+    - impregnauen o impregnaven
+    plus-que-perfècte:
+    - auia impregnat
+    - auies impregnat
+    - auie impregnat
+    - auíem impregnat
+    - auíetz impregnat
+    - auien impregnat
+    preterit:
+    - impregnè
+    - impregnès o impregnères
+    - impregnèc
+    - impregnèrem
+    - impregnèretz
+    - impregnèren
+    preterit anterior:
+    - auí impregnat
+    - auís impregnat
+    - auec impregnat
+    - auérem impregnat
+    - auéretz impregnat
+    - auren impregnat
+    futur:
+    - impregnarè
+    - impregnaràs
+    - impregnarà
+    - impregnaram
+    - impregnaratz
+    - impregnaràn
+    futur anterior:
+    - aurè impregnat
+    - auràs impregnat
+    - aurà impregnat
+    - aurem impregnat
+    - auretz impregnat
+    - auràn impregnat
+  subjunctiu:
+    present:
+    - impregnaria
+    - impregnaries
+    - impregnarie
+    - impregnaríem
+    - impregnaríetz
+    - impregnarien
+    passat compausat:
+    - auria impregnat
+    - auries impregnat
+    - aurie impregnat
+    - auríem impregnat
+    - auríetz impregnat
+    - aurien impregnat
+  imperatiu:
+    present:
+    - impregna
+    - impregnes
+    - impregne
+    - impregnem
+    - impregnetz
+    - impregnen
+    passat compausat:
+    - aja impregnat
+    - ages impregnat
+    - age impregnat
+    - ajam impregnat
+    - ajatz impregnat
+    - agen impregnat
+    imperfècte:
+    - impregnèssa
+    - impregnèsses
+    - impregnèsse
+    - impregnèssem
+    - impregnèssetz
+    - impregnèssen
+    plus-que-perfècte:
+    - auessa impregnat
+    - auesses impregnat
+    - auesse impregnat
+    - auéssem impregnat
+    - auéssetz impregnat
+    - auessen impregnat
+notes: ''

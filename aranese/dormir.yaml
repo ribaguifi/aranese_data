@@ -1,0 +1,105 @@
+verb: dormir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - dormisqui
+    - dormisses
+    - dormís
+    - dormim
+    - dormitz
+    - dormissen
+    passat compausat:
+    - è dormit
+    - as dormit
+    - a dormit
+    - auem dormit
+    - auetz dormit
+    - an dormit
+    imperfècte:
+    - dormia o dormiva
+    - dormies o dormives
+    - dormie o dormive
+    - dormíem o dormívem
+    - dormíetz o dormívetz
+    - dormien o dormiven
+    plus-que-perfècte:
+    - auia dormit
+    - auies dormit
+    - auie dormit
+    - auíem dormit
+    - auíetz dormit
+    - auien dormit
+    preterit:
+    - dormí
+    - dormís o dormires
+    - dormic
+    - dormírem
+    - dormíretz
+    - dormiren
+    preterit anterior:
+    - auí dormit
+    - auís dormit
+    - auec dormit
+    - auérem dormit
+    - auéretz dormit
+    - auren dormit
+    futur:
+    - dormirè
+    - dormiràs
+    - dormirà
+    - dormiram
+    - dormiratz
+    - dormiràn
+    futur anterior:
+    - aurè dormit
+    - auràs dormit
+    - aurà dormit
+    - aurem dormit
+    - auretz dormit
+    - auràn dormit
+  subjunctiu:
+    present:
+    - dormiria
+    - dormiries
+    - dormirie
+    - dormiríem
+    - dormiríetz
+    - dormirien
+    passat compausat:
+    - auria dormit
+    - auries dormit
+    - aurie dormit
+    - auríem dormit
+    - auríetz dormit
+    - aurien dormit
+  imperatiu:
+    present:
+    - dormisca
+    - dormisques
+    - dormisque
+    - dormigam
+    - dormigatz
+    - dormisquen
+    passat compausat:
+    - aja dormit
+    - ages dormit
+    - age dormit
+    - ajam dormit
+    - ajatz dormit
+    - agen dormit
+    imperfècte:
+    - dormissa
+    - dormisses
+    - dormisse
+    - dormíssem
+    - dormíssetz
+    - dormissen
+    plus-que-perfècte:
+    - auessa dormit
+    - auesses dormit
+    - auesse dormit
+    - auéssem dormit
+    - auéssetz dormit
+    - auessen dormit
+notes: ''

@@ -1,0 +1,105 @@
+verb: sucrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - sucri
+    - sucres
+    - sucre
+    - sucram
+    - sucratz
+    - sucren
+    passat compausat:
+    - è sucrat
+    - as sucrat
+    - a sucrat
+    - auem sucrat
+    - auetz sucrat
+    - an sucrat
+    imperfècte:
+    - sucraua o sucrava
+    - sucraues o sucraves
+    - sucraue o sucrave
+    - sucràuem o sucràvem
+    - sucràuetz o sucràvetz
+    - sucrauen o sucraven
+    plus-que-perfècte:
+    - auia sucrat
+    - auies sucrat
+    - auie sucrat
+    - auíem sucrat
+    - auíetz sucrat
+    - auien sucrat
+    preterit:
+    - sucrè
+    - sucrès o sucrères
+    - sucrèc
+    - sucrèrem
+    - sucrèretz
+    - sucrèren
+    preterit anterior:
+    - auí sucrat
+    - auís sucrat
+    - auec sucrat
+    - auérem sucrat
+    - auéretz sucrat
+    - auren sucrat
+    futur:
+    - sucrarè
+    - sucraràs
+    - sucrarà
+    - sucraram
+    - sucraratz
+    - sucraràn
+    futur anterior:
+    - aurè sucrat
+    - auràs sucrat
+    - aurà sucrat
+    - aurem sucrat
+    - auretz sucrat
+    - auràn sucrat
+  subjunctiu:
+    present:
+    - sucraria
+    - sucraries
+    - sucrarie
+    - sucraríem
+    - sucraríetz
+    - sucrarien
+    passat compausat:
+    - auria sucrat
+    - auries sucrat
+    - aurie sucrat
+    - auríem sucrat
+    - auríetz sucrat
+    - aurien sucrat
+  imperatiu:
+    present:
+    - sucra
+    - sucres
+    - sucre
+    - sucrem
+    - sucretz
+    - sucren
+    passat compausat:
+    - aja sucrat
+    - ages sucrat
+    - age sucrat
+    - ajam sucrat
+    - ajatz sucrat
+    - agen sucrat
+    imperfècte:
+    - sucrèssa
+    - sucrèsses
+    - sucrèsse
+    - sucrèssem
+    - sucrèssetz
+    - sucrèssen
+    plus-que-perfècte:
+    - auessa sucrat
+    - auesses sucrat
+    - auesse sucrat
+    - auéssem sucrat
+    - auéssetz sucrat
+    - auessen sucrat
+notes: ''

@@ -1,0 +1,105 @@
+verb: ventilar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ventili
+    - ventiles
+    - ventile
+    - ventilam
+    - ventilatz
+    - ventilen
+    passat compausat:
+    - è ventilat
+    - as ventilat
+    - a ventilat
+    - auem ventilat
+    - auetz ventilat
+    - an ventilat
+    imperfècte:
+    - ventilaua o ventilava
+    - ventilaues o ventilaves
+    - ventilaue o ventilave
+    - ventilàuem o ventilàvem
+    - ventilàuetz o ventilàvetz
+    - ventilauen o ventilaven
+    plus-que-perfècte:
+    - auia ventilat
+    - auies ventilat
+    - auie ventilat
+    - auíem ventilat
+    - auíetz ventilat
+    - auien ventilat
+    preterit:
+    - ventilè
+    - ventilès o ventilères
+    - ventilèc
+    - ventilèrem
+    - ventilèretz
+    - ventilèren
+    preterit anterior:
+    - auí ventilat
+    - auís ventilat
+    - auec ventilat
+    - auérem ventilat
+    - auéretz ventilat
+    - auren ventilat
+    futur:
+    - ventilarè
+    - ventilaràs
+    - ventilarà
+    - ventilaram
+    - ventilaratz
+    - ventilaràn
+    futur anterior:
+    - aurè ventilat
+    - auràs ventilat
+    - aurà ventilat
+    - aurem ventilat
+    - auretz ventilat
+    - auràn ventilat
+  subjunctiu:
+    present:
+    - ventilaria
+    - ventilaries
+    - ventilarie
+    - ventilaríem
+    - ventilaríetz
+    - ventilarien
+    passat compausat:
+    - auria ventilat
+    - auries ventilat
+    - aurie ventilat
+    - auríem ventilat
+    - auríetz ventilat
+    - aurien ventilat
+  imperatiu:
+    present:
+    - ventila
+    - ventiles
+    - ventile
+    - ventilem
+    - ventiletz
+    - ventilen
+    passat compausat:
+    - aja ventilat
+    - ages ventilat
+    - age ventilat
+    - ajam ventilat
+    - ajatz ventilat
+    - agen ventilat
+    imperfècte:
+    - ventilèssa
+    - ventilèsses
+    - ventilèsse
+    - ventilèssem
+    - ventilèssetz
+    - ventilèssen
+    plus-que-perfècte:
+    - auessa ventilat
+    - auesses ventilat
+    - auesse ventilat
+    - auéssem ventilat
+    - auéssetz ventilat
+    - auessen ventilat
+notes: ''

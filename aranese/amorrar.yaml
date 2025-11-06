@@ -1,0 +1,105 @@
+verb: amorrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - amorri
+    - amorres
+    - amorre
+    - amorram
+    - amorratz
+    - amorren
+    passat compausat:
+    - è amorrat
+    - as amorrat
+    - a amorrat
+    - auem amorrat
+    - auetz amorrat
+    - an amorrat
+    imperfècte:
+    - amorraua o amorrava
+    - amorraues o amorraves
+    - amorraue o amorrave
+    - amorràuem o amorràvem
+    - amorràuetz o amorràvetz
+    - amorrauen o amorraven
+    plus-que-perfècte:
+    - auia amorrat
+    - auies amorrat
+    - auie amorrat
+    - auíem amorrat
+    - auíetz amorrat
+    - auien amorrat
+    preterit:
+    - amorrè
+    - amorrès o amorrères
+    - amorrèc
+    - amorrèrem
+    - amorrèretz
+    - amorrèren
+    preterit anterior:
+    - auí amorrat
+    - auís amorrat
+    - auec amorrat
+    - auérem amorrat
+    - auéretz amorrat
+    - auren amorrat
+    futur:
+    - amorrarè
+    - amorraràs
+    - amorrarà
+    - amorraram
+    - amorraratz
+    - amorraràn
+    futur anterior:
+    - aurè amorrat
+    - auràs amorrat
+    - aurà amorrat
+    - aurem amorrat
+    - auretz amorrat
+    - auràn amorrat
+  subjunctiu:
+    present:
+    - amorraria
+    - amorraries
+    - amorrarie
+    - amorraríem
+    - amorraríetz
+    - amorrarien
+    passat compausat:
+    - auria amorrat
+    - auries amorrat
+    - aurie amorrat
+    - auríem amorrat
+    - auríetz amorrat
+    - aurien amorrat
+  imperatiu:
+    present:
+    - amorra
+    - amorres
+    - amorre
+    - amorrem
+    - amorretz
+    - amorren
+    passat compausat:
+    - aja amorrat
+    - ages amorrat
+    - age amorrat
+    - ajam amorrat
+    - ajatz amorrat
+    - agen amorrat
+    imperfècte:
+    - amorrèssa
+    - amorrèsses
+    - amorrèsse
+    - amorrèssem
+    - amorrèssetz
+    - amorrèssen
+    plus-que-perfècte:
+    - auessa amorrat
+    - auesses amorrat
+    - auesse amorrat
+    - auéssem amorrat
+    - auéssetz amorrat
+    - auessen amorrat
+notes: ''

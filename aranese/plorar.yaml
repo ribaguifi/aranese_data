@@ -1,0 +1,105 @@
+verb: plorar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - plori
+    - plores
+    - plore
+    - ploram
+    - ploratz
+    - ploren
+    passat compausat:
+    - è plorat
+    - as plorat
+    - a plorat
+    - auem plorat
+    - auetz plorat
+    - an plorat
+    imperfècte:
+    - ploraua o plorava
+    - ploraues o ploraves
+    - ploraue o plorave
+    - ploràuem o ploràvem
+    - ploràuetz o ploràvetz
+    - plorauen o ploraven
+    plus-que-perfècte:
+    - auia plorat
+    - auies plorat
+    - auie plorat
+    - auíem plorat
+    - auíetz plorat
+    - auien plorat
+    preterit:
+    - plorè
+    - plorès o plorères
+    - plorèc
+    - plorèrem
+    - plorèretz
+    - plorèren
+    preterit anterior:
+    - auí plorat
+    - auís plorat
+    - auec plorat
+    - auérem plorat
+    - auéretz plorat
+    - auren plorat
+    futur:
+    - plorarè
+    - ploraràs
+    - plorarà
+    - ploraram
+    - ploraratz
+    - ploraràn
+    futur anterior:
+    - aurè plorat
+    - auràs plorat
+    - aurà plorat
+    - aurem plorat
+    - auretz plorat
+    - auràn plorat
+  subjunctiu:
+    present:
+    - ploraria
+    - ploraries
+    - plorarie
+    - ploraríem
+    - ploraríetz
+    - plorarien
+    passat compausat:
+    - auria plorat
+    - auries plorat
+    - aurie plorat
+    - auríem plorat
+    - auríetz plorat
+    - aurien plorat
+  imperatiu:
+    present:
+    - plora
+    - plores
+    - plore
+    - plorem
+    - ploretz
+    - ploren
+    passat compausat:
+    - aja plorat
+    - ages plorat
+    - age plorat
+    - ajam plorat
+    - ajatz plorat
+    - agen plorat
+    imperfècte:
+    - plorèssa
+    - plorèsses
+    - plorèsse
+    - plorèssem
+    - plorèssetz
+    - plorèssen
+    plus-que-perfècte:
+    - auessa plorat
+    - auesses plorat
+    - auesse plorat
+    - auéssem plorat
+    - auéssetz plorat
+    - auessen plorat
+notes: ''

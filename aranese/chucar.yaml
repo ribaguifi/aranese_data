@@ -1,0 +1,105 @@
+verb: chucar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - chuqui
+    - chuques
+    - chuque
+    - chucam
+    - chucatz
+    - chuquen
+    passat compausat:
+    - è chucat
+    - as chucat
+    - a chucat
+    - auem chucat
+    - auetz chucat
+    - an chucat
+    imperfècte:
+    - chucaua o chucava
+    - chucaues o chucaves
+    - chucaue o chucave
+    - chucàuem o chucàvem
+    - chucàuetz o chucàvetz
+    - chucauen o chucaven
+    plus-que-perfècte:
+    - auia chucat
+    - auies chucat
+    - auie chucat
+    - auíem chucat
+    - auíetz chucat
+    - auien chucat
+    preterit:
+    - chuquè
+    - chuquès o chuquères
+    - chuquèc
+    - chuquèrem
+    - chuquèretz
+    - chuquèren
+    preterit anterior:
+    - auí chucat
+    - auís chucat
+    - auec chucat
+    - auérem chucat
+    - auéretz chucat
+    - auren chucat
+    futur:
+    - chucarè
+    - chucaràs
+    - chucarà
+    - chucaram
+    - chucaratz
+    - chucaràn
+    futur anterior:
+    - aurè chucat
+    - auràs chucat
+    - aurà chucat
+    - aurem chucat
+    - auretz chucat
+    - auràn chucat
+  subjunctiu:
+    present:
+    - chucaria
+    - chucaries
+    - chucarie
+    - chucaríem
+    - chucaríetz
+    - chucarien
+    passat compausat:
+    - auria chucat
+    - auries chucat
+    - aurie chucat
+    - auríem chucat
+    - auríetz chucat
+    - aurien chucat
+  imperatiu:
+    present:
+    - chuca
+    - chuques
+    - chuque
+    - chuquem
+    - chuquetz
+    - chuquen
+    passat compausat:
+    - aja chucat
+    - ages chucat
+    - age chucat
+    - ajam chucat
+    - ajatz chucat
+    - agen chucat
+    imperfècte:
+    - chuquèssa
+    - chuquèsses
+    - chuquèsse
+    - chuquèssem
+    - chuquèssetz
+    - chuquèssen
+    plus-que-perfècte:
+    - auessa chucat
+    - auesses chucat
+    - auesse chucat
+    - auéssem chucat
+    - auéssetz chucat
+    - auessen chucat
+notes: ''

@@ -1,0 +1,105 @@
+verb: rómper
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - rompi
+    - rompes
+    - romp
+    - rompem
+    - rompetz
+    - rompen
+    passat compausat:
+    - è romput
+    - as romput
+    - a romput
+    - auem romput
+    - auetz romput
+    - an romput
+    imperfècte:
+    - rompia o rompeva
+    - rompies o rompeves
+    - rompie o rompeve
+    - rompíem o rompévem
+    - rompíetz o rompévetz
+    - rompien o rompeven
+    plus-que-perfècte:
+    - auia romput
+    - auies romput
+    - auie romput
+    - auíem romput
+    - auíetz romput
+    - auien romput
+    preterit:
+    - rompí
+    - rompís o romperes
+    - rompec
+    - rompérem
+    - rompéretz
+    - rompéren
+    preterit anterior:
+    - auí romput
+    - auís romput
+    - auec romput
+    - auérem romput
+    - auéretz romput
+    - auren romput
+    futur:
+    - romperè
+    - romperàs
+    - romperà
+    - romperam
+    - romperatz
+    - romperàn
+    futur anterior:
+    - aurè romput
+    - auràs romput
+    - aurà romput
+    - aurem romput
+    - auretz romput
+    - auràn romput
+  subjunctiu:
+    present:
+    - romperia
+    - romperies
+    - romperie
+    - romperíem
+    - romperíetz
+    - romperien
+    passat compausat:
+    - auria romput
+    - auries romput
+    - aurie romput
+    - auríem romput
+    - auríetz romput
+    - aurien romput
+  imperatiu:
+    present:
+    - rompa
+    - rompes
+    - rompe
+    - rompam
+    - rompatz
+    - rompen
+    passat compausat:
+    - aja romput
+    - ages romput
+    - age romput
+    - ajam romput
+    - ajatz romput
+    - agen romput
+    imperfècte:
+    - rompessa
+    - rompesses
+    - rompesse
+    - rompéssem
+    - rompéssetz
+    - rompessen
+    plus-que-perfècte:
+    - auessa romput
+    - auesses romput
+    - auesse romput
+    - auéssem romput
+    - auéssetz romput
+    - auessen romput
+notes: ''

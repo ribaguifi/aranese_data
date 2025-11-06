@@ -1,0 +1,105 @@
+verb: pecar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pequi
+    - peques
+    - peque
+    - pecam
+    - pecatz
+    - pequen
+    passat compausat:
+    - è pecat
+    - as pecat
+    - a pecat
+    - auem pecat
+    - auetz pecat
+    - an pecat
+    imperfècte:
+    - pecaua o pecava
+    - pecaues o pecaves
+    - pecaue o pecave
+    - pecàuem o pecàvem
+    - pecàuetz o pecàvetz
+    - pecauen o pecaven
+    plus-que-perfècte:
+    - auia pecat
+    - auies pecat
+    - auie pecat
+    - auíem pecat
+    - auíetz pecat
+    - auien pecat
+    preterit:
+    - pequè
+    - pequès o pequères
+    - pequèc
+    - pequèrem
+    - pequèretz
+    - pequèren
+    preterit anterior:
+    - auí pecat
+    - auís pecat
+    - auec pecat
+    - auérem pecat
+    - auéretz pecat
+    - auren pecat
+    futur:
+    - pecarè
+    - pecaràs
+    - pecarà
+    - pecaram
+    - pecaratz
+    - pecaràn
+    futur anterior:
+    - aurè pecat
+    - auràs pecat
+    - aurà pecat
+    - aurem pecat
+    - auretz pecat
+    - auràn pecat
+  subjunctiu:
+    present:
+    - pecaria
+    - pecaries
+    - pecarie
+    - pecaríem
+    - pecaríetz
+    - pecarien
+    passat compausat:
+    - auria pecat
+    - auries pecat
+    - aurie pecat
+    - auríem pecat
+    - auríetz pecat
+    - aurien pecat
+  imperatiu:
+    present:
+    - peca
+    - peques
+    - peque
+    - pequem
+    - pequetz
+    - pequen
+    passat compausat:
+    - aja pecat
+    - ages pecat
+    - age pecat
+    - ajam pecat
+    - ajatz pecat
+    - agen pecat
+    imperfècte:
+    - pequèssa
+    - pequèsses
+    - pequèsse
+    - pequèssem
+    - pequèssetz
+    - pequèssen
+    plus-que-perfècte:
+    - auessa pecat
+    - auesses pecat
+    - auesse pecat
+    - auéssem pecat
+    - auéssetz pecat
+    - auessen pecat
+notes: ''

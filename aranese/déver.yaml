@@ -1,0 +1,105 @@
+verb: déver
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - deui
+    - deues
+    - deu
+    - deuem
+    - deuetz
+    - deuen
+    passat compausat:
+    - è deut o deuut
+    - as deut o deuut
+    - a deut o deuut
+    - auem deut o deuut
+    - auetz deut o deuut
+    - an deut o deuut
+    imperfècte:
+    - deuia o deveva
+    - deuies o deveves
+    - deuie o deveve
+    - deuíem o devévem
+    - deuíetz o devévetz
+    - deuien o deveven
+    plus-que-perfècte:
+    - auia deut o deuut
+    - auies deut o deuut
+    - auie deut o deuut
+    - auíem deut o deuut
+    - auíetz deut o deuut
+    - auien deut o deuut
+    preterit:
+    - deuí
+    - deuís o deueres
+    - deuec
+    - deuérem
+    - deuéretz
+    - deueren
+    preterit anterior:
+    - auí deut o deuut
+    - auís deut o deuut
+    - auec deut o deuut
+    - auérem deut o deuut
+    - auéretz deut o deuut
+    - auren deut o deuut
+    futur:
+    - deuerè
+    - deueràs
+    - deuerà
+    - deueram
+    - deueratz
+    - deueràn
+    futur anterior:
+    - aurè deut o deuut
+    - auràs deut o deuut
+    - aurà deut o deuut
+    - aurem deut o deuut
+    - auretz deut o deuut
+    - auràn deut o deuut
+  subjunctiu:
+    present:
+    - deueria
+    - deueries
+    - deuerie
+    - deueríem
+    - deueríetz
+    - deuerien
+    passat compausat:
+    - auria deut o deuut
+    - auries deut o deuut
+    - aurie deut o deuut
+    - auríem deut o deuut
+    - auríetz deut o deuut
+    - aurien deut o deuut
+  imperatiu:
+    present:
+    - deua
+    - deues
+    - deue
+    - deuam
+    - deuatz
+    - deuen
+    passat compausat:
+    - aja deut o deuut
+    - ages deut o deuut
+    - age deut o deuut
+    - ajam deut o deuut
+    - ajatz deut o deuut
+    - agen deut o deuut
+    imperfècte:
+    - deuessa
+    - deuesses
+    - deuesse
+    - deuéssem
+    - deuéssetz
+    - deuessen
+    plus-que-perfècte:
+    - auessa deut o deuut
+    - auesses deut o deuut
+    - auesse deut o deuut
+    - auéssem deut o deuut
+    - auéssetz deut o deuut
+    - auessen deut o deuut
+notes: ''

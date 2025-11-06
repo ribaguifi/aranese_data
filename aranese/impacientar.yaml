@@ -1,0 +1,105 @@
+verb: impacientar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - impacienti
+    - impacientes
+    - impaciente
+    - impacientam
+    - impacientatz
+    - impacienten
+    passat compausat:
+    - è impacientat
+    - as impacientat
+    - a impacientat
+    - auem impacientat
+    - auetz impacientat
+    - an impacientat
+    imperfècte:
+    - impacientaua o impacientava
+    - impacientaues o impacientaves
+    - impacientaue o impacientave
+    - impacientàuem o impacientàvem
+    - impacientàuetz o impacientàvetz
+    - impacientauen o impacientaven
+    plus-que-perfècte:
+    - auia impacientat
+    - auies impacientat
+    - auie impacientat
+    - auíem impacientat
+    - auíetz impacientat
+    - auien impacientat
+    preterit:
+    - impacientè
+    - impacientès o impacientères
+    - impacientèc
+    - impacientèrem
+    - impacientèretz
+    - impacientèren
+    preterit anterior:
+    - auí impacientat
+    - auís impacientat
+    - auec impacientat
+    - auérem impacientat
+    - auéretz impacientat
+    - auren impacientat
+    futur:
+    - impacientarè
+    - impacientaràs
+    - impacientarà
+    - impacientaram
+    - impacientaratz
+    - impacientaràn
+    futur anterior:
+    - aurè impacientat
+    - auràs impacientat
+    - aurà impacientat
+    - aurem impacientat
+    - auretz impacientat
+    - auràn impacientat
+  subjunctiu:
+    present:
+    - impacientaria
+    - impacientaries
+    - impacientarie
+    - impacientaríem
+    - impacientaríetz
+    - impacientarien
+    passat compausat:
+    - auria impacientat
+    - auries impacientat
+    - aurie impacientat
+    - auríem impacientat
+    - auríetz impacientat
+    - aurien impacientat
+  imperatiu:
+    present:
+    - impacienta
+    - impacientes
+    - impaciente
+    - impacientem
+    - impacientetz
+    - impacienten
+    passat compausat:
+    - aja impacientat
+    - ages impacientat
+    - age impacientat
+    - ajam impacientat
+    - ajatz impacientat
+    - agen impacientat
+    imperfècte:
+    - impacientèssa
+    - impacientèsses
+    - impacientèsse
+    - impacientèssem
+    - impacientèssetz
+    - impacientèssen
+    plus-que-perfècte:
+    - auessa impacientat
+    - auesses impacientat
+    - auesse impacientat
+    - auéssem impacientat
+    - auéssetz impacientat
+    - auessen impacientat
+notes: ''

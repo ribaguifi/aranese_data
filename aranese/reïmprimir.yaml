@@ -1,0 +1,105 @@
+verb: reïmprimir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - reïmprimisqui
+    - reïmprimisses
+    - reïmprimís
+    - reïmprimim
+    - reïmprimitz
+    - reïmprimissen
+    passat compausat:
+    - è reïmprimit
+    - as reïmprimit
+    - a reïmprimit
+    - auem reïmprimit
+    - auetz reïmprimit
+    - an reïmprimit
+    imperfècte:
+    - reïmprimia o reïmprimiva
+    - reïmprimies o reïmprimives
+    - reïmprimie o reïmprimive
+    - reïmprimíem o reïmprimívem
+    - reïmprimíetz o reïmprimívetz
+    - reïmprimien o reïmprimiven
+    plus-que-perfècte:
+    - auia reïmprimit
+    - auies reïmprimit
+    - auie reïmprimit
+    - auíem reïmprimit
+    - auíetz reïmprimit
+    - auien reïmprimit
+    preterit:
+    - reïmprimí
+    - reïmprimís o reïmprimires
+    - reïmprimic
+    - reïmprimírem
+    - reïmprimíretz
+    - reïmprimiren
+    preterit anterior:
+    - auí reïmprimit
+    - auís reïmprimit
+    - auec reïmprimit
+    - auérem reïmprimit
+    - auéretz reïmprimit
+    - auren reïmprimit
+    futur:
+    - reïmprimirè
+    - reïmprimiràs
+    - reïmprimirà
+    - reïmprimiram
+    - reïmprimiratz
+    - reïmprimiràn
+    futur anterior:
+    - aurè reïmprimit
+    - auràs reïmprimit
+    - aurà reïmprimit
+    - aurem reïmprimit
+    - auretz reïmprimit
+    - auràn reïmprimit
+  subjunctiu:
+    present:
+    - reïmprimiria
+    - reïmprimiries
+    - reïmprimirie
+    - reïmprimiríem
+    - reïmprimiríetz
+    - reïmprimirien
+    passat compausat:
+    - auria reïmprimit
+    - auries reïmprimit
+    - aurie reïmprimit
+    - auríem reïmprimit
+    - auríetz reïmprimit
+    - aurien reïmprimit
+  imperatiu:
+    present:
+    - reïmprimisca
+    - reïmprimisques
+    - reïmprimisque
+    - reïmprimigam
+    - reïmprimigatz
+    - reïmprimisquen
+    passat compausat:
+    - aja reïmprimit
+    - ages reïmprimit
+    - age reïmprimit
+    - ajam reïmprimit
+    - ajatz reïmprimit
+    - agen reïmprimit
+    imperfècte:
+    - reïmprimissa
+    - reïmprimisses
+    - reïmprimisse
+    - reïmprimíssem
+    - reïmprimíssetz
+    - reïmprimissen
+    plus-que-perfècte:
+    - auessa reïmprimit
+    - auesses reïmprimit
+    - auesse reïmprimit
+    - auéssem reïmprimit
+    - auéssetz reïmprimit
+    - auessen reïmprimit
+notes: ''

@@ -1,0 +1,105 @@
+verb: votar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - vòti
+    - vòtes
+    - vòte
+    - votam
+    - votatz
+    - vòten
+    passat compausat:
+    - è votat
+    - as votat
+    - a votat
+    - auem votat
+    - auetz votat
+    - an votat
+    imperfècte:
+    - votaua o votava
+    - votaues o votaves
+    - votaue o votave
+    - votàuem o votàvem
+    - votàuetz o votàvetz
+    - votauen o votaven
+    plus-que-perfècte:
+    - auia votat
+    - auies votat
+    - auie votat
+    - auíem votat
+    - auíetz votat
+    - auien votat
+    preterit:
+    - votè
+    - votès o votères
+    - votèc
+    - votèrem
+    - votèretz
+    - votèren
+    preterit anterior:
+    - auí votat
+    - auís votat
+    - auec votat
+    - auérem votat
+    - auéretz votat
+    - auren votat
+    futur:
+    - votarè
+    - votaràs
+    - votarà
+    - votaram
+    - votaratz
+    - votaràn
+    futur anterior:
+    - aurè votat
+    - auràs votat
+    - aurà votat
+    - aurem votat
+    - auretz votat
+    - auràn votat
+  subjunctiu:
+    present:
+    - votaria
+    - votaries
+    - votarie
+    - votaríem
+    - votaríetz
+    - votarien
+    passat compausat:
+    - auria votat
+    - auries votat
+    - aurie votat
+    - auríem votat
+    - auríetz votat
+    - aurien votat
+  imperatiu:
+    present:
+    - vòta
+    - vòtes
+    - vòte
+    - votem
+    - votetz
+    - vòten
+    passat compausat:
+    - aja votat
+    - ages votat
+    - age votat
+    - ajam votat
+    - ajatz votat
+    - agen votat
+    imperfècte:
+    - votèssa
+    - votèsses
+    - votèsse
+    - votèssem
+    - votèssetz
+    - votèssen
+    plus-que-perfècte:
+    - auessa votat
+    - auesses votat
+    - auesse votat
+    - auéssem votat
+    - auéssetz votat
+    - auessen votat
+notes: ''

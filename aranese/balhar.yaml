@@ -1,0 +1,105 @@
+verb: balhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - balhi
+    - balhes
+    - balhe
+    - balham
+    - balhatz
+    - balhen
+    passat compausat:
+    - è balhat
+    - as balhat
+    - a balhat
+    - auem balhat
+    - auetz balhat
+    - an balhat
+    imperfècte:
+    - balhaua o balhava
+    - balhaues o balhaves
+    - balhaue o balhave
+    - balhàuem o balhàvem
+    - balhàuetz o balhàvetz
+    - balhauen o balhaven
+    plus-que-perfècte:
+    - auia balhat
+    - auies balhat
+    - auie balhat
+    - auíem balhat
+    - auíetz balhat
+    - auien balhat
+    preterit:
+    - balhè
+    - balhès o balhères
+    - balhèc
+    - balhèrem
+    - balhèretz
+    - balhèren
+    preterit anterior:
+    - auí balhat
+    - auís balhat
+    - auec balhat
+    - auérem balhat
+    - auéretz balhat
+    - auren balhat
+    futur:
+    - balharè
+    - balharàs
+    - balharà
+    - balharam
+    - balharatz
+    - balharàn
+    futur anterior:
+    - aurè balhat
+    - auràs balhat
+    - aurà balhat
+    - aurem balhat
+    - auretz balhat
+    - auràn balhat
+  subjunctiu:
+    present:
+    - balharia
+    - balharies
+    - balharie
+    - balharíem
+    - balharíetz
+    - balharien
+    passat compausat:
+    - auria balhat
+    - auries balhat
+    - aurie balhat
+    - auríem balhat
+    - auríetz balhat
+    - aurien balhat
+  imperatiu:
+    present:
+    - balha
+    - balhes
+    - balhe
+    - balhem
+    - balhetz
+    - balhen
+    passat compausat:
+    - aja balhat
+    - ages balhat
+    - age balhat
+    - ajam balhat
+    - ajatz balhat
+    - agen balhat
+    imperfècte:
+    - balhèssa
+    - balhèsses
+    - balhèsse
+    - balhèssem
+    - balhèssetz
+    - balhèssen
+    plus-que-perfècte:
+    - auessa balhat
+    - auesses balhat
+    - auesse balhat
+    - auéssem balhat
+    - auéssetz balhat
+    - auessen balhat
+notes: ''

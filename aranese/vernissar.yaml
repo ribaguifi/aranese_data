@@ -1,0 +1,105 @@
+verb: vernissar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - vernissi
+    - vernisses
+    - vernisse
+    - vernissam
+    - vernissatz
+    - vernissen
+    passat compausat:
+    - è vernissat
+    - as vernissat
+    - a vernissat
+    - auem vernissat
+    - auetz vernissat
+    - an vernissat
+    imperfècte:
+    - vernissaua o vernissava
+    - vernissaues o vernissaves
+    - vernissaue o vernissave
+    - vernissàuem o vernissàvem
+    - vernissàuetz o vernissàvetz
+    - vernissauen o vernissaven
+    plus-que-perfècte:
+    - auia vernissat
+    - auies vernissat
+    - auie vernissat
+    - auíem vernissat
+    - auíetz vernissat
+    - auien vernissat
+    preterit:
+    - vernissè
+    - vernissès o vernissères
+    - vernissèc
+    - vernissèrem
+    - vernissèretz
+    - vernissèren
+    preterit anterior:
+    - auí vernissat
+    - auís vernissat
+    - auec vernissat
+    - auérem vernissat
+    - auéretz vernissat
+    - auren vernissat
+    futur:
+    - vernissarè
+    - vernissaràs
+    - vernissarà
+    - vernissaram
+    - vernissaratz
+    - vernissaràn
+    futur anterior:
+    - aurè vernissat
+    - auràs vernissat
+    - aurà vernissat
+    - aurem vernissat
+    - auretz vernissat
+    - auràn vernissat
+  subjunctiu:
+    present:
+    - vernissaria
+    - vernissaries
+    - vernissarie
+    - vernissaríem
+    - vernissaríetz
+    - vernissarien
+    passat compausat:
+    - auria vernissat
+    - auries vernissat
+    - aurie vernissat
+    - auríem vernissat
+    - auríetz vernissat
+    - aurien vernissat
+  imperatiu:
+    present:
+    - vernissa
+    - vernisses
+    - vernisse
+    - vernissem
+    - vernissetz
+    - vernissen
+    passat compausat:
+    - aja vernissat
+    - ages vernissat
+    - age vernissat
+    - ajam vernissat
+    - ajatz vernissat
+    - agen vernissat
+    imperfècte:
+    - vernissèssa
+    - vernissèsses
+    - vernissèsse
+    - vernissèssem
+    - vernissèssetz
+    - vernissèssen
+    plus-que-perfècte:
+    - auessa vernissat
+    - auesses vernissat
+    - auesse vernissat
+    - auéssem vernissat
+    - auéssetz vernissat
+    - auessen vernissat
+notes: ''

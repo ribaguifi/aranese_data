@@ -1,0 +1,105 @@
+verb: alisar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - alisi
+    - alises
+    - alise
+    - alisam
+    - alisatz
+    - alisen
+    passat compausat:
+    - è alisat
+    - as alisat
+    - a alisat
+    - auem alisat
+    - auetz alisat
+    - an alisat
+    imperfècte:
+    - alisaua o alisava
+    - alisaues o alisaves
+    - alisaue o alisave
+    - alisàuem o alisàvem
+    - alisàuetz o alisàvetz
+    - alisauen o alisaven
+    plus-que-perfècte:
+    - auia alisat
+    - auies alisat
+    - auie alisat
+    - auíem alisat
+    - auíetz alisat
+    - auien alisat
+    preterit:
+    - alisè
+    - alisès o alisères
+    - alisèc
+    - alisèrem
+    - alisèretz
+    - alisèren
+    preterit anterior:
+    - auí alisat
+    - auís alisat
+    - auec alisat
+    - auérem alisat
+    - auéretz alisat
+    - auren alisat
+    futur:
+    - alisarè
+    - alisaràs
+    - alisarà
+    - alisaram
+    - alisaratz
+    - alisaràn
+    futur anterior:
+    - aurè alisat
+    - auràs alisat
+    - aurà alisat
+    - aurem alisat
+    - auretz alisat
+    - auràn alisat
+  subjunctiu:
+    present:
+    - alisaria
+    - alisaries
+    - alisarie
+    - alisaríem
+    - alisaríetz
+    - alisarien
+    passat compausat:
+    - auria alisat
+    - auries alisat
+    - aurie alisat
+    - auríem alisat
+    - auríetz alisat
+    - aurien alisat
+  imperatiu:
+    present:
+    - alisa
+    - alises
+    - alise
+    - alisem
+    - alisetz
+    - alisen
+    passat compausat:
+    - aja alisat
+    - ages alisat
+    - age alisat
+    - ajam alisat
+    - ajatz alisat
+    - agen alisat
+    imperfècte:
+    - alisèssa
+    - alisèsses
+    - alisèsse
+    - alisèssem
+    - alisèssetz
+    - alisèssen
+    plus-que-perfècte:
+    - auessa alisat
+    - auesses alisat
+    - auesse alisat
+    - auéssem alisat
+    - auéssetz alisat
+    - auessen alisat
+notes: ''

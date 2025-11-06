@@ -1,0 +1,105 @@
+verb: abonar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aboni
+    - abones
+    - abone
+    - abonam
+    - abonatz
+    - abonen
+    passat compausat:
+    - è abonat
+    - as abonat
+    - a abonat
+    - auem abonat
+    - auetz abonat
+    - an abonat
+    imperfècte:
+    - abonaua o abonava
+    - abonaues o abonaves
+    - abonaue o abonave
+    - abonàuem o abonàvem
+    - abonàuetz o abonàvetz
+    - abonauen o abonaven
+    plus-que-perfècte:
+    - auia abonat
+    - auies abonat
+    - auie abonat
+    - auíem abonat
+    - auíetz abonat
+    - auien abonat
+    preterit:
+    - abonè
+    - abonès o abonères
+    - abonèc
+    - abonèrem
+    - abonèretz
+    - abonèren
+    preterit anterior:
+    - auí abonat
+    - auís abonat
+    - auec abonat
+    - auérem abonat
+    - auéretz abonat
+    - auren abonat
+    futur:
+    - abonarè
+    - abonaràs
+    - abonarà
+    - abonaram
+    - abonaratz
+    - abonaràn
+    futur anterior:
+    - aurè abonat
+    - auràs abonat
+    - aurà abonat
+    - aurem abonat
+    - auretz abonat
+    - auràn abonat
+  subjunctiu:
+    present:
+    - abonaria
+    - abonaries
+    - abonarie
+    - abonaríem
+    - abonaríetz
+    - abonarien
+    passat compausat:
+    - auria abonat
+    - auries abonat
+    - aurie abonat
+    - auríem abonat
+    - auríetz abonat
+    - aurien abonat
+  imperatiu:
+    present:
+    - abona
+    - abones
+    - abone
+    - abonem
+    - abonetz
+    - abonen
+    passat compausat:
+    - aja abonat
+    - ages abonat
+    - age abonat
+    - ajam abonat
+    - ajatz abonat
+    - agen abonat
+    imperfècte:
+    - abonèssa
+    - abonèsses
+    - abonèsse
+    - abonèssem
+    - abonèssetz
+    - abonèssen
+    plus-que-perfècte:
+    - auessa abonat
+    - auesses abonat
+    - auesse abonat
+    - auéssem abonat
+    - auéssetz abonat
+    - auessen abonat
+notes: ''

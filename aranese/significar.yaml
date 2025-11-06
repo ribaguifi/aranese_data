@@ -1,0 +1,105 @@
+verb: significar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - signifiqui
+    - signifiques
+    - signifique
+    - significam
+    - significatz
+    - signifiquen
+    passat compausat:
+    - è significat
+    - as significat
+    - a significat
+    - auem significat
+    - auetz significat
+    - an significat
+    imperfècte:
+    - significaua o significava
+    - significaues o significaves
+    - significaue o significave
+    - significàuem o significàvem
+    - significàuetz o significàvetz
+    - significauen o significaven
+    plus-que-perfècte:
+    - auia significat
+    - auies significat
+    - auie significat
+    - auíem significat
+    - auíetz significat
+    - auien significat
+    preterit:
+    - signifiquè
+    - signifiquès o signifiquères
+    - signifiquèc
+    - signifiquèrem
+    - signifiquèretz
+    - signifiquèren
+    preterit anterior:
+    - auí significat
+    - auís significat
+    - auec significat
+    - auérem significat
+    - auéretz significat
+    - auren significat
+    futur:
+    - significarè
+    - significaràs
+    - significarà
+    - significaram
+    - significaratz
+    - significaràn
+    futur anterior:
+    - aurè significat
+    - auràs significat
+    - aurà significat
+    - aurem significat
+    - auretz significat
+    - auràn significat
+  subjunctiu:
+    present:
+    - significaria
+    - significaries
+    - significarie
+    - significaríem
+    - significaríetz
+    - significarien
+    passat compausat:
+    - auria significat
+    - auries significat
+    - aurie significat
+    - auríem significat
+    - auríetz significat
+    - aurien significat
+  imperatiu:
+    present:
+    - significa
+    - signifiques
+    - signifique
+    - signifiquem
+    - signifiquetz
+    - signifiquen
+    passat compausat:
+    - aja significat
+    - ages significat
+    - age significat
+    - ajam significat
+    - ajatz significat
+    - agen significat
+    imperfècte:
+    - signifiquèssa
+    - signifiquèsses
+    - signifiquèsse
+    - signifiquèssem
+    - signifiquèssetz
+    - signifiquèssen
+    plus-que-perfècte:
+    - auessa significat
+    - auesses significat
+    - auesse significat
+    - auéssem significat
+    - auéssetz significat
+    - auessen significat
+notes: ''

@@ -1,0 +1,105 @@
+verb: amanir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - amanisqui
+    - amanisses
+    - amanís
+    - amanim
+    - amanitz
+    - amanissen
+    passat compausat:
+    - è amanit
+    - as amanit
+    - a amanit
+    - auem amanit
+    - auetz amanit
+    - an amanit
+    imperfècte:
+    - amania o amaniva
+    - amanies o amanives
+    - amanie o amanive
+    - amaníem o amanívem
+    - amaníetz o amanívetz
+    - amanien o amaniven
+    plus-que-perfècte:
+    - auia amanit
+    - auies amanit
+    - auie amanit
+    - auíem amanit
+    - auíetz amanit
+    - auien amanit
+    preterit:
+    - amaní
+    - amanís o amanires
+    - amanic
+    - amanírem
+    - amaníretz
+    - amaniren
+    preterit anterior:
+    - auí amanit
+    - auís amanit
+    - auec amanit
+    - auérem amanit
+    - auéretz amanit
+    - auren amanit
+    futur:
+    - amanirè
+    - amaniràs
+    - amanirà
+    - amaniram
+    - amaniratz
+    - amaniràn
+    futur anterior:
+    - aurè amanit
+    - auràs amanit
+    - aurà amanit
+    - aurem amanit
+    - auretz amanit
+    - auràn amanit
+  subjunctiu:
+    present:
+    - amaniria
+    - amaniries
+    - amanirie
+    - amaniríem
+    - amaniríetz
+    - amanirien
+    passat compausat:
+    - auria amanit
+    - auries amanit
+    - aurie amanit
+    - auríem amanit
+    - auríetz amanit
+    - aurien amanit
+  imperatiu:
+    present:
+    - amanisca
+    - amanisques
+    - amanisque
+    - amanigam
+    - amanigatz
+    - amanisquen
+    passat compausat:
+    - aja amanit
+    - ages amanit
+    - age amanit
+    - ajam amanit
+    - ajatz amanit
+    - agen amanit
+    imperfècte:
+    - amanissa
+    - amanisses
+    - amanisse
+    - amaníssem
+    - amaníssetz
+    - amanissen
+    plus-que-perfècte:
+    - auessa amanit
+    - auesses amanit
+    - auesse amanit
+    - auéssem amanit
+    - auéssetz amanit
+    - auessen amanit
+notes: ''

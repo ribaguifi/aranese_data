@@ -1,0 +1,105 @@
+verb: solidificar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - solidifiqui
+    - solidifiques
+    - solidifique
+    - solidificam
+    - solidificatz
+    - solidifiquen
+    passat compausat:
+    - è solidificat
+    - as solidificat
+    - a solidificat
+    - auem solidificat
+    - auetz solidificat
+    - an solidificat
+    imperfècte:
+    - solidificaua o solidificava
+    - solidificaues o solidificaves
+    - solidificaue o solidificave
+    - solidificàuem o solidificàvem
+    - solidificàuetz o solidificàvetz
+    - solidificauen o solidificaven
+    plus-que-perfècte:
+    - auia solidificat
+    - auies solidificat
+    - auie solidificat
+    - auíem solidificat
+    - auíetz solidificat
+    - auien solidificat
+    preterit:
+    - solidifiquè
+    - solidifiquès o solidifiquères
+    - solidifiquèc
+    - solidifiquèrem
+    - solidifiquèretz
+    - solidifiquèren
+    preterit anterior:
+    - auí solidificat
+    - auís solidificat
+    - auec solidificat
+    - auérem solidificat
+    - auéretz solidificat
+    - auren solidificat
+    futur:
+    - solidificarè
+    - solidificaràs
+    - solidificarà
+    - solidificaram
+    - solidificaratz
+    - solidificaràn
+    futur anterior:
+    - aurè solidificat
+    - auràs solidificat
+    - aurà solidificat
+    - aurem solidificat
+    - auretz solidificat
+    - auràn solidificat
+  subjunctiu:
+    present:
+    - solidificaria
+    - solidificaries
+    - solidificarie
+    - solidificaríem
+    - solidificaríetz
+    - solidificarien
+    passat compausat:
+    - auria solidificat
+    - auries solidificat
+    - aurie solidificat
+    - auríem solidificat
+    - auríetz solidificat
+    - aurien solidificat
+  imperatiu:
+    present:
+    - solidifica
+    - solidifiques
+    - solidifique
+    - solidifiquem
+    - solidifiquetz
+    - solidifiquen
+    passat compausat:
+    - aja solidificat
+    - ages solidificat
+    - age solidificat
+    - ajam solidificat
+    - ajatz solidificat
+    - agen solidificat
+    imperfècte:
+    - solidifiquèssa
+    - solidifiquèsses
+    - solidifiquèsse
+    - solidifiquèssem
+    - solidifiquèssetz
+    - solidifiquèssen
+    plus-que-perfècte:
+    - auessa solidificat
+    - auesses solidificat
+    - auesse solidificat
+    - auéssem solidificat
+    - auéssetz solidificat
+    - auessen solidificat
+notes: ''

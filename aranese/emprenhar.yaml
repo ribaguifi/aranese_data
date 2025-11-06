@@ -1,0 +1,105 @@
+verb: emprenhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - emprenhi
+    - emprenhes
+    - emprenhe
+    - emprenham
+    - emprenhatz
+    - emprenhen
+    passat compausat:
+    - è emprenhat
+    - as emprenhat
+    - a emprenhat
+    - auem emprenhat
+    - auetz emprenhat
+    - an emprenhat
+    imperfècte:
+    - emprenhaua o emprenhava
+    - emprenhaues o emprenhaves
+    - emprenhaue o emprenhave
+    - emprenhàuem o emprenhàvem
+    - emprenhàuetz o emprenhàvetz
+    - emprenhauen o emprenhaven
+    plus-que-perfècte:
+    - auia emprenhat
+    - auies emprenhat
+    - auie emprenhat
+    - auíem emprenhat
+    - auíetz emprenhat
+    - auien emprenhat
+    preterit:
+    - emprenhè
+    - emprenhès o emprenhères
+    - emprenhèc
+    - emprenhèrem
+    - emprenhèretz
+    - emprenhèren
+    preterit anterior:
+    - auí emprenhat
+    - auís emprenhat
+    - auec emprenhat
+    - auérem emprenhat
+    - auéretz emprenhat
+    - auren emprenhat
+    futur:
+    - emprenharè
+    - emprenharàs
+    - emprenharà
+    - emprenharam
+    - emprenharatz
+    - emprenharàn
+    futur anterior:
+    - aurè emprenhat
+    - auràs emprenhat
+    - aurà emprenhat
+    - aurem emprenhat
+    - auretz emprenhat
+    - auràn emprenhat
+  subjunctiu:
+    present:
+    - emprenharia
+    - emprenharies
+    - emprenharie
+    - emprenharíem
+    - emprenharíetz
+    - emprenharien
+    passat compausat:
+    - auria emprenhat
+    - auries emprenhat
+    - aurie emprenhat
+    - auríem emprenhat
+    - auríetz emprenhat
+    - aurien emprenhat
+  imperatiu:
+    present:
+    - emprenha
+    - emprenhes
+    - emprenhe
+    - emprenhem
+    - emprenhetz
+    - emprenhen
+    passat compausat:
+    - aja emprenhat
+    - ages emprenhat
+    - age emprenhat
+    - ajam emprenhat
+    - ajatz emprenhat
+    - agen emprenhat
+    imperfècte:
+    - emprenhèssa
+    - emprenhèsses
+    - emprenhèsse
+    - emprenhèssem
+    - emprenhèssetz
+    - emprenhèssen
+    plus-que-perfècte:
+    - auessa emprenhat
+    - auesses emprenhat
+    - auesse emprenhat
+    - auéssem emprenhat
+    - auéssetz emprenhat
+    - auessen emprenhat
+notes: ''

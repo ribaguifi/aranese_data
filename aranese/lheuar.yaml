@@ -1,0 +1,105 @@
+verb: lheuar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - lhèui
+    - lhèues
+    - lhèue
+    - lheuam
+    - lheuatz
+    - lhèuen
+    passat compausat:
+    - è lheuat
+    - as lheuat
+    - a lheuat
+    - auem lheuat
+    - auetz lheuat
+    - an lheuat
+    imperfècte:
+    - lheuaua o lheuava
+    - lheuaues o lheuaves
+    - lheuaue o lheuave
+    - lheuàuem o lheuàvem
+    - lheuàuetz o lheuàvetz
+    - lheuauen o lheuaven
+    plus-que-perfècte:
+    - auia lheuat
+    - auies lheuat
+    - auie lheuat
+    - auíem lheuat
+    - auíetz lheuat
+    - auien lheuat
+    preterit:
+    - lheuè
+    - lheuès o lheuères
+    - lheuèc
+    - lheuèrem
+    - lheuèretz
+    - lheuèren
+    preterit anterior:
+    - auí lheuat
+    - auís lheuat
+    - auec lheuat
+    - auérem lheuat
+    - auéretz lheuat
+    - auren lheuat
+    futur:
+    - lheuarè
+    - lheuaràs
+    - lheuarà
+    - lheuaram
+    - lheuaratz
+    - lheuaràn
+    futur anterior:
+    - aurè lheuat
+    - auràs lheuat
+    - aurà lheuat
+    - aurem lheuat
+    - auretz lheuat
+    - auràn lheuat
+  subjunctiu:
+    present:
+    - lheuaria
+    - lheuaries
+    - lheuarie
+    - lheuaríem
+    - lheuaríetz
+    - lheuarien
+    passat compausat:
+    - auria lheuat
+    - auries lheuat
+    - aurie lheuat
+    - auríem lheuat
+    - auríetz lheuat
+    - aurien lheuat
+  imperatiu:
+    present:
+    - lhèua
+    - lhèues
+    - lhèue
+    - lheuem
+    - lheuetz
+    - lhèuen
+    passat compausat:
+    - aja lheuat
+    - ages lheuat
+    - age lheuat
+    - ajam lheuat
+    - ajatz lheuat
+    - agen lheuat
+    imperfècte:
+    - lheuèssa
+    - lheuèsses
+    - lheuèsse
+    - lheuèssem
+    - lheuèssetz
+    - lheuèssen
+    plus-que-perfècte:
+    - auessa lheuat
+    - auesses lheuat
+    - auesse lheuat
+    - auéssem lheuat
+    - auéssetz lheuat
+    - auessen lheuat
+notes: ''

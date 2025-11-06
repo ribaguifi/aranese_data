@@ -1,0 +1,105 @@
+verb: dessecar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - dessequi
+    - desseques
+    - desseque
+    - dessecam
+    - dessecatz
+    - dessequen
+    passat compausat:
+    - è dessecat
+    - as dessecat
+    - a dessecat
+    - auem dessecat
+    - auetz dessecat
+    - an dessecat
+    imperfècte:
+    - dessecaua o dessecava
+    - dessecaues o dessecaves
+    - dessecaue o dessecave
+    - dessecàuem o dessecàvem
+    - dessecàuetz o dessecàvetz
+    - dessecauen o dessecaven
+    plus-que-perfècte:
+    - auia dessecat
+    - auies dessecat
+    - auie dessecat
+    - auíem dessecat
+    - auíetz dessecat
+    - auien dessecat
+    preterit:
+    - dessequè
+    - dessequès o dessequères
+    - dessequèc
+    - dessequèrem
+    - dessequèretz
+    - dessequèren
+    preterit anterior:
+    - auí dessecat
+    - auís dessecat
+    - auec dessecat
+    - auérem dessecat
+    - auéretz dessecat
+    - auren dessecat
+    futur:
+    - dessecarè
+    - dessecaràs
+    - dessecarà
+    - dessecaram
+    - dessecaratz
+    - dessecaràn
+    futur anterior:
+    - aurè dessecat
+    - auràs dessecat
+    - aurà dessecat
+    - aurem dessecat
+    - auretz dessecat
+    - auràn dessecat
+  subjunctiu:
+    present:
+    - dessecaria
+    - dessecaries
+    - dessecarie
+    - dessecaríem
+    - dessecaríetz
+    - dessecarien
+    passat compausat:
+    - auria dessecat
+    - auries dessecat
+    - aurie dessecat
+    - auríem dessecat
+    - auríetz dessecat
+    - aurien dessecat
+  imperatiu:
+    present:
+    - desseca
+    - desseques
+    - desseque
+    - dessequem
+    - dessequetz
+    - dessequen
+    passat compausat:
+    - aja dessecat
+    - ages dessecat
+    - age dessecat
+    - ajam dessecat
+    - ajatz dessecat
+    - agen dessecat
+    imperfècte:
+    - dessequèssa
+    - dessequèsses
+    - dessequèsse
+    - dessequèssem
+    - dessequèssetz
+    - dessequèssen
+    plus-que-perfècte:
+    - auessa dessecat
+    - auesses dessecat
+    - auesse dessecat
+    - auéssem dessecat
+    - auéssetz dessecat
+    - auessen dessecat
+notes: ''

@@ -1,0 +1,105 @@
+verb: empastar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - empasti
+    - empastes
+    - empaste
+    - empastam
+    - empastatz
+    - empasten
+    passat compausat:
+    - è empastat
+    - as empastat
+    - a empastat
+    - auem empastat
+    - auetz empastat
+    - an empastat
+    imperfècte:
+    - empastaua o empastava
+    - empastaues o empastaves
+    - empastaue o empastave
+    - empastàuem o empastàvem
+    - empastàuetz o empastàvetz
+    - empastauen o empastaven
+    plus-que-perfècte:
+    - auia empastat
+    - auies empastat
+    - auie empastat
+    - auíem empastat
+    - auíetz empastat
+    - auien empastat
+    preterit:
+    - empastè
+    - empastès o empastères
+    - empastèc
+    - empastèrem
+    - empastèretz
+    - empastèren
+    preterit anterior:
+    - auí empastat
+    - auís empastat
+    - auec empastat
+    - auérem empastat
+    - auéretz empastat
+    - auren empastat
+    futur:
+    - empastarè
+    - empastaràs
+    - empastarà
+    - empastaram
+    - empastaratz
+    - empastaràn
+    futur anterior:
+    - aurè empastat
+    - auràs empastat
+    - aurà empastat
+    - aurem empastat
+    - auretz empastat
+    - auràn empastat
+  subjunctiu:
+    present:
+    - empastaria
+    - empastaries
+    - empastarie
+    - empastaríem
+    - empastaríetz
+    - empastarien
+    passat compausat:
+    - auria empastat
+    - auries empastat
+    - aurie empastat
+    - auríem empastat
+    - auríetz empastat
+    - aurien empastat
+  imperatiu:
+    present:
+    - empasta
+    - empastes
+    - empaste
+    - empastem
+    - empastetz
+    - empasten
+    passat compausat:
+    - aja empastat
+    - ages empastat
+    - age empastat
+    - ajam empastat
+    - ajatz empastat
+    - agen empastat
+    imperfècte:
+    - empastèssa
+    - empastèsses
+    - empastèsse
+    - empastèssem
+    - empastèssetz
+    - empastèssen
+    plus-que-perfècte:
+    - auessa empastat
+    - auesses empastat
+    - auesse empastat
+    - auéssem empastat
+    - auéssetz empastat
+    - auessen empastat
+notes: ''

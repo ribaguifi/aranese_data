@@ -1,0 +1,105 @@
+verb: experimentar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - experimenti
+    - experimentes
+    - experimente
+    - experimentam
+    - experimentatz
+    - experimenten
+    passat compausat:
+    - è experimentat
+    - as experimentat
+    - a experimentat
+    - auem experimentat
+    - auetz experimentat
+    - an experimentat
+    imperfècte:
+    - experimentaua o experimentava
+    - experimentaues o experimentaves
+    - experimentaue o experimentave
+    - experimentàuem o experimentàvem
+    - experimentàuetz o experimentàvetz
+    - experimentauen o experimentaven
+    plus-que-perfècte:
+    - auia experimentat
+    - auies experimentat
+    - auie experimentat
+    - auíem experimentat
+    - auíetz experimentat
+    - auien experimentat
+    preterit:
+    - experimentè
+    - experimentès o experimentères
+    - experimentèc
+    - experimentèrem
+    - experimentèretz
+    - experimentèren
+    preterit anterior:
+    - auí experimentat
+    - auís experimentat
+    - auec experimentat
+    - auérem experimentat
+    - auéretz experimentat
+    - auren experimentat
+    futur:
+    - experimentarè
+    - experimentaràs
+    - experimentarà
+    - experimentaram
+    - experimentaratz
+    - experimentaràn
+    futur anterior:
+    - aurè experimentat
+    - auràs experimentat
+    - aurà experimentat
+    - aurem experimentat
+    - auretz experimentat
+    - auràn experimentat
+  subjunctiu:
+    present:
+    - experimentaria
+    - experimentaries
+    - experimentarie
+    - experimentaríem
+    - experimentaríetz
+    - experimentarien
+    passat compausat:
+    - auria experimentat
+    - auries experimentat
+    - aurie experimentat
+    - auríem experimentat
+    - auríetz experimentat
+    - aurien experimentat
+  imperatiu:
+    present:
+    - experimenta
+    - experimentes
+    - experimente
+    - experimentem
+    - experimentetz
+    - experimenten
+    passat compausat:
+    - aja experimentat
+    - ages experimentat
+    - age experimentat
+    - ajam experimentat
+    - ajatz experimentat
+    - agen experimentat
+    imperfècte:
+    - experimentèssa
+    - experimentèsses
+    - experimentèsse
+    - experimentèssem
+    - experimentèssetz
+    - experimentèssen
+    plus-que-perfècte:
+    - auessa experimentat
+    - auesses experimentat
+    - auesse experimentat
+    - auéssem experimentat
+    - auéssetz experimentat
+    - auessen experimentat
+notes: ''

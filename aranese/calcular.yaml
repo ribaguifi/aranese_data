@@ -1,0 +1,105 @@
+verb: calcular
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - calculi
+    - calcules
+    - calcule
+    - calculam
+    - calculatz
+    - calculen
+    passat compausat:
+    - è calculat
+    - as calculat
+    - a calculat
+    - auem calculat
+    - auetz calculat
+    - an calculat
+    imperfècte:
+    - calculaua o calculava
+    - calculaues o calculaves
+    - calculaue o calculave
+    - calculàuem o calculàvem
+    - calculàuetz o calculàvetz
+    - calculauen o calculaven
+    plus-que-perfècte:
+    - auia calculat
+    - auies calculat
+    - auie calculat
+    - auíem calculat
+    - auíetz calculat
+    - auien calculat
+    preterit:
+    - calculè
+    - calculès o calculères
+    - calculèc
+    - calculèrem
+    - calculèretz
+    - calculèren
+    preterit anterior:
+    - auí calculat
+    - auís calculat
+    - auec calculat
+    - auérem calculat
+    - auéretz calculat
+    - auren calculat
+    futur:
+    - calcularè
+    - calcularàs
+    - calcularà
+    - calcularam
+    - calcularatz
+    - calcularàn
+    futur anterior:
+    - aurè calculat
+    - auràs calculat
+    - aurà calculat
+    - aurem calculat
+    - auretz calculat
+    - auràn calculat
+  subjunctiu:
+    present:
+    - calcularia
+    - calcularies
+    - calcularie
+    - calcularíem
+    - calcularíetz
+    - calcularien
+    passat compausat:
+    - auria calculat
+    - auries calculat
+    - aurie calculat
+    - auríem calculat
+    - auríetz calculat
+    - aurien calculat
+  imperatiu:
+    present:
+    - calcula
+    - calcules
+    - calcule
+    - calculem
+    - calculetz
+    - calculen
+    passat compausat:
+    - aja calculat
+    - ages calculat
+    - age calculat
+    - ajam calculat
+    - ajatz calculat
+    - agen calculat
+    imperfècte:
+    - calculèssa
+    - calculèsses
+    - calculèsse
+    - calculèssem
+    - calculèssetz
+    - calculèssen
+    plus-que-perfècte:
+    - auessa calculat
+    - auesses calculat
+    - auesse calculat
+    - auéssem calculat
+    - auéssetz calculat
+    - auessen calculat
+notes: ''

@@ -1,0 +1,105 @@
+verb: hilhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - hilhi
+    - hilhes
+    - hilhe
+    - hilham
+    - hilhatz
+    - hilhen
+    passat compausat:
+    - è hilhat
+    - as hilhat
+    - a hilhat
+    - auem hilhat
+    - auetz hilhat
+    - an hilhat
+    imperfècte:
+    - hilhaua o hilhava
+    - hilhaues o hilhaves
+    - hilhaue o hilhave
+    - hilhàuem o hilhàvem
+    - hilhàuetz o hilhàvetz
+    - hilhauen o hilhaven
+    plus-que-perfècte:
+    - auia hilhat
+    - auies hilhat
+    - auie hilhat
+    - auíem hilhat
+    - auíetz hilhat
+    - auien hilhat
+    preterit:
+    - hilhè
+    - hilhès o hilhères
+    - hilhèc
+    - hilhèrem
+    - hilhèretz
+    - hilhèren
+    preterit anterior:
+    - auí hilhat
+    - auís hilhat
+    - auec hilhat
+    - auérem hilhat
+    - auéretz hilhat
+    - auren hilhat
+    futur:
+    - hilharè
+    - hilharàs
+    - hilharà
+    - hilharam
+    - hilharatz
+    - hilharàn
+    futur anterior:
+    - aurè hilhat
+    - auràs hilhat
+    - aurà hilhat
+    - aurem hilhat
+    - auretz hilhat
+    - auràn hilhat
+  subjunctiu:
+    present:
+    - hilharia
+    - hilharies
+    - hilharie
+    - hilharíem
+    - hilharíetz
+    - hilharien
+    passat compausat:
+    - auria hilhat
+    - auries hilhat
+    - aurie hilhat
+    - auríem hilhat
+    - auríetz hilhat
+    - aurien hilhat
+  imperatiu:
+    present:
+    - hilha
+    - hilhes
+    - hilhe
+    - hilhem
+    - hilhetz
+    - hilhen
+    passat compausat:
+    - aja hilhat
+    - ages hilhat
+    - age hilhat
+    - ajam hilhat
+    - ajatz hilhat
+    - agen hilhat
+    imperfècte:
+    - hilhèssa
+    - hilhèsses
+    - hilhèsse
+    - hilhèssem
+    - hilhèssetz
+    - hilhèssen
+    plus-que-perfècte:
+    - auessa hilhat
+    - auesses hilhat
+    - auesse hilhat
+    - auéssem hilhat
+    - auéssetz hilhat
+    - auessen hilhat
+notes: ''

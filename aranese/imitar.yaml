@@ -1,0 +1,105 @@
+verb: imitar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - imiti
+    - imites
+    - imite
+    - imitam
+    - imitatz
+    - imiten
+    passat compausat:
+    - è imitat
+    - as imitat
+    - a imitat
+    - auem imitat
+    - auetz imitat
+    - an imitat
+    imperfècte:
+    - imitaua o imitava
+    - imitaues o imitaves
+    - imitaue o imitave
+    - imitàuem o imitàvem
+    - imitàuetz o imitàvetz
+    - imitauen o imitaven
+    plus-que-perfècte:
+    - auia imitat
+    - auies imitat
+    - auie imitat
+    - auíem imitat
+    - auíetz imitat
+    - auien imitat
+    preterit:
+    - imitè
+    - imitès o imitères
+    - imitèc
+    - imitèrem
+    - imitèretz
+    - imitèren
+    preterit anterior:
+    - auí imitat
+    - auís imitat
+    - auec imitat
+    - auérem imitat
+    - auéretz imitat
+    - auren imitat
+    futur:
+    - imitarè
+    - imitaràs
+    - imitarà
+    - imitaram
+    - imitaratz
+    - imitaràn
+    futur anterior:
+    - aurè imitat
+    - auràs imitat
+    - aurà imitat
+    - aurem imitat
+    - auretz imitat
+    - auràn imitat
+  subjunctiu:
+    present:
+    - imitaria
+    - imitaries
+    - imitarie
+    - imitaríem
+    - imitaríetz
+    - imitarien
+    passat compausat:
+    - auria imitat
+    - auries imitat
+    - aurie imitat
+    - auríem imitat
+    - auríetz imitat
+    - aurien imitat
+  imperatiu:
+    present:
+    - imita
+    - imites
+    - imite
+    - imitem
+    - imitetz
+    - imiten
+    passat compausat:
+    - aja imitat
+    - ages imitat
+    - age imitat
+    - ajam imitat
+    - ajatz imitat
+    - agen imitat
+    imperfècte:
+    - imitèssa
+    - imitèsses
+    - imitèsse
+    - imitèssem
+    - imitèssetz
+    - imitèssen
+    plus-que-perfècte:
+    - auessa imitat
+    - auesses imitat
+    - auesse imitat
+    - auéssem imitat
+    - auéssetz imitat
+    - auessen imitat
+notes: ''

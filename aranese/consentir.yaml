@@ -1,0 +1,105 @@
+verb: consentir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - consentisqui
+    - consentisses
+    - consentís
+    - consentim
+    - consentitz
+    - consentissen
+    passat compausat:
+    - è consentit
+    - as consentit
+    - a consentit
+    - auem consentit
+    - auetz consentit
+    - an consentit
+    imperfècte:
+    - consentia o consentiva
+    - consenties o consentives
+    - consentie o consentive
+    - consentíem o consentívem
+    - consentíetz o consentívetz
+    - consentien o consentiven
+    plus-que-perfècte:
+    - auia consentit
+    - auies consentit
+    - auie consentit
+    - auíem consentit
+    - auíetz consentit
+    - auien consentit
+    preterit:
+    - consentí
+    - consentís o consentires
+    - consentic
+    - consentírem
+    - consentíretz
+    - consentiren
+    preterit anterior:
+    - auí consentit
+    - auís consentit
+    - auec consentit
+    - auérem consentit
+    - auéretz consentit
+    - auren consentit
+    futur:
+    - consentirè
+    - consentiràs
+    - consentirà
+    - consentiram
+    - consentiratz
+    - consentiràn
+    futur anterior:
+    - aurè consentit
+    - auràs consentit
+    - aurà consentit
+    - aurem consentit
+    - auretz consentit
+    - auràn consentit
+  subjunctiu:
+    present:
+    - consentiria
+    - consentiries
+    - consentirie
+    - consentiríem
+    - consentiríetz
+    - consentirien
+    passat compausat:
+    - auria consentit
+    - auries consentit
+    - aurie consentit
+    - auríem consentit
+    - auríetz consentit
+    - aurien consentit
+  imperatiu:
+    present:
+    - consentisca
+    - consentisques
+    - consentisque
+    - consentigam
+    - consentigatz
+    - consentisquen
+    passat compausat:
+    - aja consentit
+    - ages consentit
+    - age consentit
+    - ajam consentit
+    - ajatz consentit
+    - agen consentit
+    imperfècte:
+    - consentissa
+    - consentisses
+    - consentisse
+    - consentíssem
+    - consentíssetz
+    - consentissen
+    plus-que-perfècte:
+    - auessa consentit
+    - auesses consentit
+    - auesse consentit
+    - auéssem consentit
+    - auéssetz consentit
+    - auessen consentit
+notes: ''

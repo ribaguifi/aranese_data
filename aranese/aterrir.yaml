@@ -1,0 +1,105 @@
+verb: aterrir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aterrisqui
+    - aterrisses
+    - aterrís
+    - aterrim
+    - aterritz
+    - aterrissen
+    passat compausat:
+    - è aterrit
+    - as aterrit
+    - a aterrit
+    - auem aterrit
+    - auetz aterrit
+    - an aterrit
+    imperfècte:
+    - aterria o aterriva
+    - aterries o aterrives
+    - aterrie o aterrive
+    - aterríem o aterrívem
+    - aterríetz o aterrívetz
+    - aterrien o aterriven
+    plus-que-perfècte:
+    - auia aterrit
+    - auies aterrit
+    - auie aterrit
+    - auíem aterrit
+    - auíetz aterrit
+    - auien aterrit
+    preterit:
+    - aterrí
+    - aterrís o aterrires
+    - aterric
+    - aterrírem
+    - aterríretz
+    - aterriren
+    preterit anterior:
+    - auí aterrit
+    - auís aterrit
+    - auec aterrit
+    - auérem aterrit
+    - auéretz aterrit
+    - auren aterrit
+    futur:
+    - aterrirè
+    - aterriràs
+    - aterrirà
+    - aterriram
+    - aterriratz
+    - aterriràn
+    futur anterior:
+    - aurè aterrit
+    - auràs aterrit
+    - aurà aterrit
+    - aurem aterrit
+    - auretz aterrit
+    - auràn aterrit
+  subjunctiu:
+    present:
+    - aterriria
+    - aterriries
+    - aterririe
+    - aterriríem
+    - aterriríetz
+    - aterririen
+    passat compausat:
+    - auria aterrit
+    - auries aterrit
+    - aurie aterrit
+    - auríem aterrit
+    - auríetz aterrit
+    - aurien aterrit
+  imperatiu:
+    present:
+    - aterrisca
+    - aterrisques
+    - aterrisque
+    - aterrigam
+    - aterrigatz
+    - aterrisquen
+    passat compausat:
+    - aja aterrit
+    - ages aterrit
+    - age aterrit
+    - ajam aterrit
+    - ajatz aterrit
+    - agen aterrit
+    imperfècte:
+    - aterrissa
+    - aterrisses
+    - aterrisse
+    - aterríssem
+    - aterríssetz
+    - aterrissen
+    plus-que-perfècte:
+    - auessa aterrit
+    - auesses aterrit
+    - auesse aterrit
+    - auéssem aterrit
+    - auéssetz aterrit
+    - auessen aterrit
+notes: ''

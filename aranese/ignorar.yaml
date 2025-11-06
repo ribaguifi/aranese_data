@@ -1,0 +1,105 @@
+verb: ignorar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ignòri
+    - ignòres
+    - ignòre
+    - ignoram
+    - ignoratz
+    - ignòren
+    passat compausat:
+    - è ignorat
+    - as ignorat
+    - a ignorat
+    - auem ignorat
+    - auetz ignorat
+    - an ignorat
+    imperfècte:
+    - ignoraua o ignorava
+    - ignoraues o ignoraves
+    - ignoraue o ignorave
+    - ignoràuem o ignoràvem
+    - ignoràuetz o ignoràvetz
+    - ignorauen o ignoraven
+    plus-que-perfècte:
+    - auia ignorat
+    - auies ignorat
+    - auie ignorat
+    - auíem ignorat
+    - auíetz ignorat
+    - auien ignorat
+    preterit:
+    - ignorè
+    - ignorès o ignorères
+    - ignorèc
+    - ignorèrem
+    - ignorèretz
+    - ignorèren
+    preterit anterior:
+    - auí ignorat
+    - auís ignorat
+    - auec ignorat
+    - auérem ignorat
+    - auéretz ignorat
+    - auren ignorat
+    futur:
+    - ignorarè
+    - ignoraràs
+    - ignorarà
+    - ignoraram
+    - ignoraratz
+    - ignoraràn
+    futur anterior:
+    - aurè ignorat
+    - auràs ignorat
+    - aurà ignorat
+    - aurem ignorat
+    - auretz ignorat
+    - auràn ignorat
+  subjunctiu:
+    present:
+    - ignoraria
+    - ignoraries
+    - ignorarie
+    - ignoraríem
+    - ignoraríetz
+    - ignorarien
+    passat compausat:
+    - auria ignorat
+    - auries ignorat
+    - aurie ignorat
+    - auríem ignorat
+    - auríetz ignorat
+    - aurien ignorat
+  imperatiu:
+    present:
+    - ignòra
+    - ignòres
+    - ignòre
+    - ignorem
+    - ignoretz
+    - ignòren
+    passat compausat:
+    - aja ignorat
+    - ages ignorat
+    - age ignorat
+    - ajam ignorat
+    - ajatz ignorat
+    - agen ignorat
+    imperfècte:
+    - ignorèssa
+    - ignorèsses
+    - ignorèsse
+    - ignorèssem
+    - ignorèssetz
+    - ignorèssen
+    plus-que-perfècte:
+    - auessa ignorat
+    - auesses ignorat
+    - auesse ignorat
+    - auéssem ignorat
+    - auéssetz ignorat
+    - auessen ignorat
+notes: ''

@@ -1,0 +1,105 @@
+verb: penalizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - penalizi
+    - penalizes
+    - penalize
+    - penalizam
+    - penalizatz
+    - penalizen
+    passat compausat:
+    - è penalizat
+    - as penalizat
+    - a penalizat
+    - auem penalizat
+    - auetz penalizat
+    - an penalizat
+    imperfècte:
+    - penalizaua o penalizava
+    - penalizaues o penalizaves
+    - penalizaue o penalizave
+    - penalizàuem o penalizàvem
+    - penalizàuetz o penalizàvetz
+    - penalizauen o penalizaven
+    plus-que-perfècte:
+    - auia penalizat
+    - auies penalizat
+    - auie penalizat
+    - auíem penalizat
+    - auíetz penalizat
+    - auien penalizat
+    preterit:
+    - penalizè
+    - penalizès o penalizères
+    - penalizèc
+    - penalizèrem
+    - penalizèretz
+    - penalizèren
+    preterit anterior:
+    - auí penalizat
+    - auís penalizat
+    - auec penalizat
+    - auérem penalizat
+    - auéretz penalizat
+    - auren penalizat
+    futur:
+    - penalizarè
+    - penalizaràs
+    - penalizarà
+    - penalizaram
+    - penalizaratz
+    - penalizaràn
+    futur anterior:
+    - aurè penalizat
+    - auràs penalizat
+    - aurà penalizat
+    - aurem penalizat
+    - auretz penalizat
+    - auràn penalizat
+  subjunctiu:
+    present:
+    - penalizaria
+    - penalizaries
+    - penalizarie
+    - penalizaríem
+    - penalizaríetz
+    - penalizarien
+    passat compausat:
+    - auria penalizat
+    - auries penalizat
+    - aurie penalizat
+    - auríem penalizat
+    - auríetz penalizat
+    - aurien penalizat
+  imperatiu:
+    present:
+    - penaliza
+    - penalizes
+    - penalize
+    - penalizem
+    - penalizetz
+    - penalizen
+    passat compausat:
+    - aja penalizat
+    - ages penalizat
+    - age penalizat
+    - ajam penalizat
+    - ajatz penalizat
+    - agen penalizat
+    imperfècte:
+    - penalizèssa
+    - penalizèsses
+    - penalizèsse
+    - penalizèssem
+    - penalizèssetz
+    - penalizèssen
+    plus-que-perfècte:
+    - auessa penalizat
+    - auesses penalizat
+    - auesse penalizat
+    - auéssem penalizat
+    - auéssetz penalizat
+    - auessen penalizat
+notes: ''

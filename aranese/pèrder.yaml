@@ -1,0 +1,105 @@
+verb: pèrder
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pèrdi
+    - pèrdes
+    - pèrd
+    - perdem
+    - perdetz
+    - pèrden
+    passat compausat:
+    - è perdut o pergut
+    - as perdut o pergut
+    - a perdut o pergut
+    - auem perdut o pergut
+    - auetz perdut o pergut
+    - an perdut o pergut
+    imperfècte:
+    - pdia o pdeva
+    - pdies o pdeves
+    - pdie o pdeve
+    - pdíem o pdévem
+    - pdíetz o pdévetz
+    - pdien o pdeven
+    plus-que-perfècte:
+    - auia perdut o pergut
+    - auies perdut o pergut
+    - auie perdut o pergut
+    - auíem perdut o pergut
+    - auíetz perdut o pergut
+    - auien perdut o pergut
+    preterit:
+    - pdí
+    - pdís o pderes
+    - pdec
+    - pdérem
+    - pdéretz
+    - pderen
+    preterit anterior:
+    - auí perdut o pergut
+    - auís perdut o pergut
+    - auec perdut o pergut
+    - auérem perdut o pergut
+    - auéretz perdut o pergut
+    - auren perdut o pergut
+    futur:
+    - pderè
+    - pderàs
+    - pderà
+    - pderam
+    - pderatz
+    - pderàn
+    futur anterior:
+    - aurè perdut o pergut
+    - auràs perdut o pergut
+    - aurà perdut o pergut
+    - aurem perdut o pergut
+    - auretz perdut o pergut
+    - auràn perdut o pergut
+  subjunctiu:
+    present:
+    - pderia
+    - pderies
+    - pderie
+    - pderíem
+    - pderíetz
+    - pderien
+    passat compausat:
+    - auria perdut o pergut
+    - auries perdut o pergut
+    - aurie perdut o pergut
+    - auríem perdut o pergut
+    - auríetz perdut o pergut
+    - aurien perdut o pergut
+  imperatiu:
+    present:
+    - pèrda o pèrga
+    - pèrdes o pèrgues
+    - pèrde o pèrgue
+    - perdam o pergam
+    - perdatz o pergatz
+    - pèrden o pèrguen
+    passat compausat:
+    - aja perdut o pergut
+    - ages perdut o pergut
+    - age perdut o pergut
+    - ajam perdut o pergut
+    - ajatz perdut o pergut
+    - agen perdut o pergut
+    imperfècte:
+    - perdessa
+    - perdesses
+    - perdesse
+    - perdéssem
+    - perdéssetz
+    - perdessen
+    plus-que-perfècte:
+    - auessa perdut o pergut
+    - auesses perdut o pergut
+    - auesse perdut o pergut
+    - auéssem perdut o pergut
+    - auéssetz perdut o pergut
+    - auessen perdut o pergut
+notes: ''

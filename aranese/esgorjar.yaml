@@ -1,0 +1,105 @@
+verb: esgorjar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - esgòrgi
+    - esgòrges
+    - esgòrge
+    - esgorjam
+    - esgorjatz
+    - esgòrgen
+    passat compausat:
+    - è esgorjat
+    - as esgorjat
+    - a esgorjat
+    - auem esgorjat
+    - auetz esgorjat
+    - an esgorjat
+    imperfècte:
+    - esgorjaua o esgorjava
+    - esgorjaues o esgorjaves
+    - esgorjaue o esgorjave
+    - esgorjàuem o esgorjàvem
+    - esgorjàuetz o esgorjàvetz
+    - esgorjauen o esgorjaven
+    plus-que-perfècte:
+    - auia esgorjat
+    - auies esgorjat
+    - auie esgorjat
+    - auíem esgorjat
+    - auíetz esgorjat
+    - auien esgorjat
+    preterit:
+    - esgorgè
+    - esgorgès o esgorgères
+    - esgorgèc
+    - esgorgèrem
+    - esgorgèretz
+    - esgorgèren
+    preterit anterior:
+    - auí esgorjat
+    - auís esgorjat
+    - auec esgorjat
+    - auérem esgorjat
+    - auéretz esgorjat
+    - auren esgorjat
+    futur:
+    - esgorjarè
+    - esgorjaràs
+    - esgorjarà
+    - esgorjaram
+    - esgorjaratz
+    - esgorjaràn
+    futur anterior:
+    - aurè esgorjat
+    - auràs esgorjat
+    - aurà esgorjat
+    - aurem esgorjat
+    - auretz esgorjat
+    - auràn esgorjat
+  subjunctiu:
+    present:
+    - esgorjaria
+    - esgorjaries
+    - esgorjarie
+    - esgorjaríem
+    - esgorjaríetz
+    - esgorjarien
+    passat compausat:
+    - auria esgorjat
+    - auries esgorjat
+    - aurie esgorjat
+    - auríem esgorjat
+    - auríetz esgorjat
+    - aurien esgorjat
+  imperatiu:
+    present:
+    - esgòrja
+    - esgòrges
+    - esgòrge
+    - esgorgem
+    - esgorgetz
+    - esgòrgen
+    passat compausat:
+    - aja esgorjat
+    - ages esgorjat
+    - age esgorjat
+    - ajam esgorjat
+    - ajatz esgorjat
+    - agen esgorjat
+    imperfècte:
+    - esgorgèssa
+    - esgorgèsses
+    - esgorgèsse
+    - esgorgèssem
+    - esgorgèssetz
+    - esgorgèssen
+    plus-que-perfècte:
+    - auessa esgorjat
+    - auesses esgorjat
+    - auesse esgorjat
+    - auéssem esgorjat
+    - auéssetz esgorjat
+    - auessen esgorjat
+notes: ''

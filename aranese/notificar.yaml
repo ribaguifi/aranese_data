@@ -1,0 +1,105 @@
+verb: notificar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - notifiqui
+    - notifiques
+    - notifique
+    - notificam
+    - notificatz
+    - notifiquen
+    passat compausat:
+    - è notificat
+    - as notificat
+    - a notificat
+    - auem notificat
+    - auetz notificat
+    - an notificat
+    imperfècte:
+    - notificaua o notificava
+    - notificaues o notificaves
+    - notificaue o notificave
+    - notificàuem o notificàvem
+    - notificàuetz o notificàvetz
+    - notificauen o notificaven
+    plus-que-perfècte:
+    - auia notificat
+    - auies notificat
+    - auie notificat
+    - auíem notificat
+    - auíetz notificat
+    - auien notificat
+    preterit:
+    - notifiquè
+    - notifiquès o notifiquères
+    - notifiquèc
+    - notifiquèrem
+    - notifiquèretz
+    - notifiquèren
+    preterit anterior:
+    - auí notificat
+    - auís notificat
+    - auec notificat
+    - auérem notificat
+    - auéretz notificat
+    - auren notificat
+    futur:
+    - notificarè
+    - notificaràs
+    - notificarà
+    - notificaram
+    - notificaratz
+    - notificaràn
+    futur anterior:
+    - aurè notificat
+    - auràs notificat
+    - aurà notificat
+    - aurem notificat
+    - auretz notificat
+    - auràn notificat
+  subjunctiu:
+    present:
+    - notificaria
+    - notificaries
+    - notificarie
+    - notificaríem
+    - notificaríetz
+    - notificarien
+    passat compausat:
+    - auria notificat
+    - auries notificat
+    - aurie notificat
+    - auríem notificat
+    - auríetz notificat
+    - aurien notificat
+  imperatiu:
+    present:
+    - notifica
+    - notifiques
+    - notifique
+    - notifiquem
+    - notifiquetz
+    - notifiquen
+    passat compausat:
+    - aja notificat
+    - ages notificat
+    - age notificat
+    - ajam notificat
+    - ajatz notificat
+    - agen notificat
+    imperfècte:
+    - notifiquèssa
+    - notifiquèsses
+    - notifiquèsse
+    - notifiquèssem
+    - notifiquèssetz
+    - notifiquèssen
+    plus-que-perfècte:
+    - auessa notificat
+    - auesses notificat
+    - auesse notificat
+    - auéssem notificat
+    - auéssetz notificat
+    - auessen notificat
+notes: ''

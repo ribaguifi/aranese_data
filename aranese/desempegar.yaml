@@ -1,0 +1,105 @@
+verb: desempegar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desempegui
+    - desempegues
+    - desempegue
+    - desempegam
+    - desempegatz
+    - desempeguen
+    passat compausat:
+    - è desempegat
+    - as desempegat
+    - a desempegat
+    - auem desempegat
+    - auetz desempegat
+    - an desempegat
+    imperfècte:
+    - desempegaua o desempegava
+    - desempegaues o desempegaves
+    - desempegaue o desempegave
+    - desempegàuem o desempegàvem
+    - desempegàuetz o desempegàvetz
+    - desempegauen o desempegaven
+    plus-que-perfècte:
+    - auia desempegat
+    - auies desempegat
+    - auie desempegat
+    - auíem desempegat
+    - auíetz desempegat
+    - auien desempegat
+    preterit:
+    - desempeguè
+    - desempeguès o desempeguères
+    - desempeguèc
+    - desempeguèrem
+    - desempeguèretz
+    - desempeguèren
+    preterit anterior:
+    - auí desempegat
+    - auís desempegat
+    - auec desempegat
+    - auérem desempegat
+    - auéretz desempegat
+    - auren desempegat
+    futur:
+    - desempegarè
+    - desempegaràs
+    - desempegarà
+    - desempegaram
+    - desempegaratz
+    - desempegaràn
+    futur anterior:
+    - aurè desempegat
+    - auràs desempegat
+    - aurà desempegat
+    - aurem desempegat
+    - auretz desempegat
+    - auràn desempegat
+  subjunctiu:
+    present:
+    - desempegaria
+    - desempegaries
+    - desempegarie
+    - desempegaríem
+    - desempegaríetz
+    - desempegarien
+    passat compausat:
+    - auria desempegat
+    - auries desempegat
+    - aurie desempegat
+    - auríem desempegat
+    - auríetz desempegat
+    - aurien desempegat
+  imperatiu:
+    present:
+    - desempega
+    - desempegues
+    - desempegue
+    - desempeguem
+    - desempeguetz
+    - desempeguen
+    passat compausat:
+    - aja desempegat
+    - ages desempegat
+    - age desempegat
+    - ajam desempegat
+    - ajatz desempegat
+    - agen desempegat
+    imperfècte:
+    - desempeguèssa
+    - desempeguèsses
+    - desempeguèsse
+    - desempeguèssem
+    - desempeguèssetz
+    - desempeguèssen
+    plus-que-perfècte:
+    - auessa desempegat
+    - auesses desempegat
+    - auesse desempegat
+    - auéssem desempegat
+    - auéssetz desempegat
+    - auessen desempegat
+notes: ''

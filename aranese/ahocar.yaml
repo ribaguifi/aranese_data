@@ -1,0 +1,105 @@
+verb: ahocar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ahoqui
+    - ahoques
+    - ahoque
+    - ahocam
+    - ahocatz
+    - ahoquen
+    passat compausat:
+    - è ahocat
+    - as ahocat
+    - a ahocat
+    - auem ahocat
+    - auetz ahocat
+    - an ahocat
+    imperfècte:
+    - ahocaua o ahocava
+    - ahocaues o ahocaves
+    - ahocaue o ahocave
+    - ahocàuem o ahocàvem
+    - ahocàuetz o ahocàvetz
+    - ahocauen o ahocaven
+    plus-que-perfècte:
+    - auia ahocat
+    - auies ahocat
+    - auie ahocat
+    - auíem ahocat
+    - auíetz ahocat
+    - auien ahocat
+    preterit:
+    - ahoquè
+    - ahoquès o ahoquères
+    - ahoquèc
+    - ahoquèrem
+    - ahoquèretz
+    - ahoquèren
+    preterit anterior:
+    - auí ahocat
+    - auís ahocat
+    - auec ahocat
+    - auérem ahocat
+    - auéretz ahocat
+    - auren ahocat
+    futur:
+    - ahocarè
+    - ahocaràs
+    - ahocarà
+    - ahocaram
+    - ahocaratz
+    - ahocaràn
+    futur anterior:
+    - aurè ahocat
+    - auràs ahocat
+    - aurà ahocat
+    - aurem ahocat
+    - auretz ahocat
+    - auràn ahocat
+  subjunctiu:
+    present:
+    - ahocaria
+    - ahocaries
+    - ahocarie
+    - ahocaríem
+    - ahocaríetz
+    - ahocarien
+    passat compausat:
+    - auria ahocat
+    - auries ahocat
+    - aurie ahocat
+    - auríem ahocat
+    - auríetz ahocat
+    - aurien ahocat
+  imperatiu:
+    present:
+    - ahoca
+    - ahoques
+    - ahoque
+    - ahoquem
+    - ahoquetz
+    - ahoquen
+    passat compausat:
+    - aja ahocat
+    - ages ahocat
+    - age ahocat
+    - ajam ahocat
+    - ajatz ahocat
+    - agen ahocat
+    imperfècte:
+    - ahoquèssa
+    - ahoquèsses
+    - ahoquèsse
+    - ahoquèssem
+    - ahoquèssetz
+    - ahoquèssen
+    plus-que-perfècte:
+    - auessa ahocat
+    - auesses ahocat
+    - auesse ahocat
+    - auéssem ahocat
+    - auéssetz ahocat
+    - auessen ahocat
+notes: ''

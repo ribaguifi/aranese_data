@@ -1,0 +1,105 @@
+verb: capvirar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - capviri
+    - capvires
+    - capvire
+    - capviram
+    - capviratz
+    - capviren
+    passat compausat:
+    - è capvirat
+    - as capvirat
+    - a capvirat
+    - auem capvirat
+    - auetz capvirat
+    - an capvirat
+    imperfècte:
+    - capviraua o capvirava
+    - capviraues o capviraves
+    - capviraue o capvirave
+    - capviràuem o capviràvem
+    - capviràuetz o capviràvetz
+    - capvirauen o capviraven
+    plus-que-perfècte:
+    - auia capvirat
+    - auies capvirat
+    - auie capvirat
+    - auíem capvirat
+    - auíetz capvirat
+    - auien capvirat
+    preterit:
+    - capvirè
+    - capvirès o capvirères
+    - capvirèc
+    - capvirèrem
+    - capvirèretz
+    - capvirèren
+    preterit anterior:
+    - auí capvirat
+    - auís capvirat
+    - auec capvirat
+    - auérem capvirat
+    - auéretz capvirat
+    - auren capvirat
+    futur:
+    - capvirarè
+    - capviraràs
+    - capvirarà
+    - capviraram
+    - capviraratz
+    - capviraràn
+    futur anterior:
+    - aurè capvirat
+    - auràs capvirat
+    - aurà capvirat
+    - aurem capvirat
+    - auretz capvirat
+    - auràn capvirat
+  subjunctiu:
+    present:
+    - capviraria
+    - capviraries
+    - capvirarie
+    - capviraríem
+    - capviraríetz
+    - capvirarien
+    passat compausat:
+    - auria capvirat
+    - auries capvirat
+    - aurie capvirat
+    - auríem capvirat
+    - auríetz capvirat
+    - aurien capvirat
+  imperatiu:
+    present:
+    - capvira
+    - capvires
+    - capvire
+    - capvirem
+    - capviretz
+    - capviren
+    passat compausat:
+    - aja capvirat
+    - ages capvirat
+    - age capvirat
+    - ajam capvirat
+    - ajatz capvirat
+    - agen capvirat
+    imperfècte:
+    - capvirèssa
+    - capvirèsses
+    - capvirèsse
+    - capvirèssem
+    - capvirèssetz
+    - capvirèssen
+    plus-que-perfècte:
+    - auessa capvirat
+    - auesses capvirat
+    - auesse capvirat
+    - auéssem capvirat
+    - auéssetz capvirat
+    - auessen capvirat
+notes: ''

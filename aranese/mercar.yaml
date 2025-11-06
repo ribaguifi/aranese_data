@@ -1,0 +1,105 @@
+verb: mercar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - mèrqui
+    - mèrques
+    - mèrque
+    - merquem
+    - merquetz
+    - mèrquen
+    passat compausat:
+    - è mercat
+    - as mercat
+    - a mercat
+    - auem mercat
+    - auetz mercat
+    - an mercat
+    imperfècte:
+    - mercaua o mercava
+    - mercaues o mercaves
+    - mercaue o mercave
+    - mercàuem o mercàvem
+    - mercàuetz o mercàvetz
+    - mercauen o mercaven
+    plus-que-perfècte:
+    - auia mercat
+    - auies mercat
+    - auie mercat
+    - auíem mercat
+    - auíetz mercat
+    - auien mercat
+    preterit:
+    - merquè
+    - merquès o merquères
+    - merquèc
+    - merquèrem
+    - merquèretz
+    - merquèren
+    preterit anterior:
+    - auí mercat
+    - auís mercat
+    - auec mercat
+    - auérem mercat
+    - auéretz mercat
+    - auren mercat
+    futur:
+    - mercarè
+    - mercaràs
+    - mercarà
+    - mercaram
+    - mercaratz
+    - mercaràn
+    futur anterior:
+    - aurè mercat
+    - auràs mercat
+    - aurà mercat
+    - aurem mercat
+    - auretz mercat
+    - auràn mercat
+  subjunctiu:
+    present:
+    - mercaria
+    - mercaries
+    - mercarie
+    - mercaríem
+    - mercaríetz
+    - mercarien
+    passat compausat:
+    - auria mercat
+    - auries mercat
+    - aurie mercat
+    - auríem mercat
+    - auríetz mercat
+    - aurien mercat
+  imperatiu:
+    present:
+    - mèrca
+    - mèrques
+    - mèrque
+    - merquem
+    - merquetz
+    - mèrquen
+    passat compausat:
+    - aja mercat
+    - ages mercat
+    - age mercat
+    - ajam mercat
+    - ajatz mercat
+    - agen mercat
+    imperfècte:
+    - merquèssa
+    - merquèsses
+    - merquèsse
+    - merquèssem
+    - merquèssetz
+    - merquèssen
+    plus-que-perfècte:
+    - auessa mercat
+    - auesses mercat
+    - auesse mercat
+    - auéssem mercat
+    - auéssetz mercat
+    - auessen mercat
+notes: ''

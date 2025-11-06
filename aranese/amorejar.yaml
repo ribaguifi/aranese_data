@@ -1,0 +1,105 @@
+verb: amorejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - amoregi
+    - amoreges
+    - amorege
+    - amorejam
+    - amorejatz
+    - amoregen
+    passat compausat:
+    - è amorejat
+    - as amorejat
+    - a amorejat
+    - auem amorejat
+    - auetz amorejat
+    - an amorejat
+    imperfècte:
+    - amorejaua o amorejava
+    - amorejaues o amorejaves
+    - amorejaue o amorejave
+    - amorejàuem o amorejàvem
+    - amorejàuetz o amorejàvetz
+    - amorejauen o amorejaven
+    plus-que-perfècte:
+    - auia amorejat
+    - auies amorejat
+    - auie amorejat
+    - auíem amorejat
+    - auíetz amorejat
+    - auien amorejat
+    preterit:
+    - amoregè
+    - amoregès o amoregères
+    - amoregèc
+    - amoregèrem
+    - amoregèretz
+    - amoregèren
+    preterit anterior:
+    - auí amorejat
+    - auís amorejat
+    - auec amorejat
+    - auérem amorejat
+    - auéretz amorejat
+    - auren amorejat
+    futur:
+    - amorejarè
+    - amorejaràs
+    - amorejarà
+    - amorejaram
+    - amorejaratz
+    - amorejaràn
+    futur anterior:
+    - aurè amorejat
+    - auràs amorejat
+    - aurà amorejat
+    - aurem amorejat
+    - auretz amorejat
+    - auràn amorejat
+  subjunctiu:
+    present:
+    - amorejaria
+    - amorejaries
+    - amorejarie
+    - amorejaríem
+    - amorejaríetz
+    - amorejarien
+    passat compausat:
+    - auria amorejat
+    - auries amorejat
+    - aurie amorejat
+    - auríem amorejat
+    - auríetz amorejat
+    - aurien amorejat
+  imperatiu:
+    present:
+    - amoreja
+    - amoreges
+    - amorege
+    - amoregem
+    - amoregetz
+    - amoregen
+    passat compausat:
+    - aja amorejat
+    - ages amorejat
+    - age amorejat
+    - ajam amorejat
+    - ajatz amorejat
+    - agen amorejat
+    imperfècte:
+    - amoregèssa
+    - amoregèsses
+    - amoregèsse
+    - amoregèssem
+    - amoregèssetz
+    - amoregèssen
+    plus-que-perfècte:
+    - auessa amorejat
+    - auesses amorejat
+    - auesse amorejat
+    - auéssem amorejat
+    - auéssetz amorejat
+    - auessen amorejat
+notes: ''

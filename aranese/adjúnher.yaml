@@ -1,0 +1,105 @@
+verb: adjúnher
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - adjunhi
+    - adjunhes
+    - adjunh
+    - adjunhem
+    - adjunhetz
+    - adjunhen
+    passat compausat:
+    - è adjunhut
+    - as adjunhut
+    - a adjunhut
+    - auem adjunhut
+    - auetz adjunhut
+    - an adjunhut
+    imperfècte:
+    - adjunhia o adjunheva
+    - adjunhies o adjunheves
+    - adjunhie o adjunheve
+    - adjunhíem o adjunhévem
+    - adjunhíetz o adjunhévetz
+    - adjunhien o adjunheven
+    plus-que-perfècte:
+    - auia adjunhut
+    - auies adjunhut
+    - auie adjunhut
+    - auíem adjunhut
+    - auíetz adjunhut
+    - auien adjunhut
+    preterit:
+    - adjunhí
+    - adjunhís o adjunheres
+    - adjunhec
+    - adjunhérem
+    - adjunhéretz
+    - adjunhéren
+    preterit anterior:
+    - auí adjunhut
+    - auís adjunhut
+    - auec adjunhut
+    - auérem adjunhut
+    - auéretz adjunhut
+    - auren adjunhut
+    futur:
+    - adjunherè
+    - adjunheràs
+    - adjunherà
+    - adjunheram
+    - adjunheratz
+    - adjunheràn
+    futur anterior:
+    - aurè adjunhut
+    - auràs adjunhut
+    - aurà adjunhut
+    - aurem adjunhut
+    - auretz adjunhut
+    - auràn adjunhut
+  subjunctiu:
+    present:
+    - adjunheria
+    - adjunheries
+    - adjunherie
+    - adjunheríem
+    - adjunheríetz
+    - adjunherien
+    passat compausat:
+    - auria adjunhut
+    - auries adjunhut
+    - aurie adjunhut
+    - auríem adjunhut
+    - auríetz adjunhut
+    - aurien adjunhut
+  imperatiu:
+    present:
+    - adjunha
+    - adjunhes
+    - adjunhe
+    - adjunham
+    - adjunhatz
+    - adjunhen
+    passat compausat:
+    - aja adjunhut
+    - ages adjunhut
+    - age adjunhut
+    - ajam adjunhut
+    - ajatz adjunhut
+    - agen adjunhut
+    imperfècte:
+    - adjunhessa
+    - adjunhesses
+    - adjunhesse
+    - adjunhéssem
+    - adjunhéssetz
+    - adjunhessen
+    plus-que-perfècte:
+    - auessa adjunhut
+    - auesses adjunhut
+    - auesse adjunhut
+    - auéssem adjunhut
+    - auéssetz adjunhut
+    - auessen adjunhut
+notes: ''

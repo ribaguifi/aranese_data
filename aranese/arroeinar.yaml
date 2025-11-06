@@ -1,0 +1,105 @@
+verb: arroeinar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - arroeini
+    - arroeines
+    - arroeine
+    - arroeinam
+    - arroeinatz
+    - arroeinen
+    passat compausat:
+    - è arroeinat
+    - as arroeinat
+    - a arroeinat
+    - auem arroeinat
+    - auetz arroeinat
+    - an arroeinat
+    imperfècte:
+    - arroeinaua o arroeinava
+    - arroeinaues o arroeinaves
+    - arroeinaue o arroeinave
+    - arroeinàuem o arroeinàvem
+    - arroeinàuetz o arroeinàvetz
+    - arroeinauen o arroeinaven
+    plus-que-perfècte:
+    - auia arroeinat
+    - auies arroeinat
+    - auie arroeinat
+    - auíem arroeinat
+    - auíetz arroeinat
+    - auien arroeinat
+    preterit:
+    - arroeinè
+    - arroeinès o arroeinères
+    - arroeinèc
+    - arroeinèrem
+    - arroeinèretz
+    - arroeinèren
+    preterit anterior:
+    - auí arroeinat
+    - auís arroeinat
+    - auec arroeinat
+    - auérem arroeinat
+    - auéretz arroeinat
+    - auren arroeinat
+    futur:
+    - arroeinarè
+    - arroeinaràs
+    - arroeinarà
+    - arroeinaram
+    - arroeinaratz
+    - arroeinaràn
+    futur anterior:
+    - aurè arroeinat
+    - auràs arroeinat
+    - aurà arroeinat
+    - aurem arroeinat
+    - auretz arroeinat
+    - auràn arroeinat
+  subjunctiu:
+    present:
+    - arroeinaria
+    - arroeinaries
+    - arroeinarie
+    - arroeinaríem
+    - arroeinaríetz
+    - arroeinarien
+    passat compausat:
+    - auria arroeinat
+    - auries arroeinat
+    - aurie arroeinat
+    - auríem arroeinat
+    - auríetz arroeinat
+    - aurien arroeinat
+  imperatiu:
+    present:
+    - arroeina
+    - arroeines
+    - arroeine
+    - arroeinem
+    - arroeinetz
+    - arroeinen
+    passat compausat:
+    - aja arroeinat
+    - ages arroeinat
+    - age arroeinat
+    - ajam arroeinat
+    - ajatz arroeinat
+    - agen arroeinat
+    imperfècte:
+    - arroeinèssa
+    - arroeinèsses
+    - arroeinèsse
+    - arroeinèssem
+    - arroeinèssetz
+    - arroeinèssen
+    plus-que-perfècte:
+    - auessa arroeinat
+    - auesses arroeinat
+    - auesse arroeinat
+    - auéssem arroeinat
+    - auéssetz arroeinat
+    - auessen arroeinat
+notes: ''

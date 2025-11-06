@@ -1,0 +1,105 @@
+verb: esglasiar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - esglàsii
+    - esglàsies
+    - esglàsie
+    - esglasiam
+    - esglasiatz
+    - esglàsien
+    passat compausat:
+    - è esglasiat
+    - as esglasiat
+    - a esglasiat
+    - auem esglasiat
+    - auetz esglasiat
+    - an esglasiat
+    imperfècte:
+    - esglasiaua o esglasiava
+    - esglasiaes o esglasiaves
+    - esglasiae o esglasiave
+    - esglasiàuem o esglasiàvem
+    - esglasiàuetz o esglasiàvetz
+    - esglasiauen o esglasiaven
+    plus-que-perfècte:
+    - auia esglasiat
+    - auies esglasiat
+    - auie esglasiat
+    - auíem esglasiat
+    - auíetz esglasiat
+    - auien esglasiat
+    preterit:
+    - esglasiè
+    - esglasiès o esglasières
+    - esglasièc
+    - esglasièrem
+    - esglasièretz
+    - esglasièren
+    preterit anterior:
+    - auí esglasiat
+    - auís esglasiat
+    - auec esglasiat
+    - auérem esglasiat
+    - auéretz esglasiat
+    - auren esglasiat
+    futur:
+    - esglasiarè
+    - esglasiaràs
+    - esglasiarà
+    - esglasiaram
+    - esglasiaratz
+    - esglasiaràn
+    futur anterior:
+    - aurè esglasiat
+    - auràs esglasiat
+    - aurà esglasiat
+    - aurem esglasiat
+    - auretz esglasiat
+    - auràn esglasiat
+  subjunctiu:
+    present:
+    - esglasiaria
+    - esglasiaries
+    - esglasiarie
+    - esglasiaríem
+    - esglasiaríetz
+    - esglasiarien
+    passat compausat:
+    - auria esglasiat
+    - auries esglasiat
+    - aurie esglasiat
+    - auríem esglasiat
+    - auríetz esglasiat
+    - aurien esglasiat
+  imperatiu:
+    present:
+    - esglàsia
+    - esglàsies
+    - esglàsie
+    - esglasiem
+    - esglasietz
+    - esglàsien
+    passat compausat:
+    - aja esglasiat
+    - ages esglasiat
+    - age esglasiat
+    - ajam esglasiat
+    - ajatz esglasiat
+    - agen esglasiat
+    imperfècte:
+    - esglasièssa
+    - esglasièsses
+    - esglasièsse
+    - esglasièssem
+    - esglasièssetz
+    - esglasièssen
+    plus-que-perfècte:
+    - auessa esglasiat
+    - auesses esglasiat
+    - auesse esglasiat
+    - auéssem esglasiat
+    - auéssetz esglasiat
+    - auessen esglasiat
+notes: ''

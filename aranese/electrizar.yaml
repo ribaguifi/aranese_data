@@ -1,0 +1,105 @@
+verb: electrizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - electrizi
+    - electrizes
+    - electrize
+    - electrizam
+    - electrizatz
+    - electrizen
+    passat compausat:
+    - è electrizat
+    - as electrizat
+    - a electrizat
+    - auem electrizat
+    - auetz electrizat
+    - an electrizat
+    imperfècte:
+    - electrizaua o electrizava
+    - electrizaues o electrizaves
+    - electrizaue o electrizave
+    - electrizàuem o electrizàvem
+    - electrizàuetz o electrizàvetz
+    - electrizauen o electrizaven
+    plus-que-perfècte:
+    - auia electrizat
+    - auies electrizat
+    - auie electrizat
+    - auíem electrizat
+    - auíetz electrizat
+    - auien electrizat
+    preterit:
+    - electrizè
+    - electrizès o electrizères
+    - electrizèc
+    - electrizèrem
+    - electrizèretz
+    - electrizèren
+    preterit anterior:
+    - auí electrizat
+    - auís electrizat
+    - auec electrizat
+    - auérem electrizat
+    - auéretz electrizat
+    - auren electrizat
+    futur:
+    - electrizarè
+    - electrizaràs
+    - electrizarà
+    - electrizaram
+    - electrizaratz
+    - electrizaràn
+    futur anterior:
+    - aurè electrizat
+    - auràs electrizat
+    - aurà electrizat
+    - aurem electrizat
+    - auretz electrizat
+    - auràn electrizat
+  subjunctiu:
+    present:
+    - electrizaria
+    - electrizaries
+    - electrizarie
+    - electrizaríem
+    - electrizaríetz
+    - electrizarien
+    passat compausat:
+    - auria electrizat
+    - auries electrizat
+    - aurie electrizat
+    - auríem electrizat
+    - auríetz electrizat
+    - aurien electrizat
+  imperatiu:
+    present:
+    - electriza
+    - electrizes
+    - electrize
+    - electrizem
+    - electrizetz
+    - electrizen
+    passat compausat:
+    - aja electrizat
+    - ages electrizat
+    - age electrizat
+    - ajam electrizat
+    - ajatz electrizat
+    - agen electrizat
+    imperfècte:
+    - electrizèssa
+    - electrizèsses
+    - electrizèsse
+    - electrizèssem
+    - electrizèssetz
+    - electrizèssen
+    plus-que-perfècte:
+    - auessa electrizat
+    - auesses electrizat
+    - auesse electrizat
+    - auéssem electrizat
+    - auéssetz electrizat
+    - auessen electrizat
+notes: ''

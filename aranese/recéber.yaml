@@ -1,0 +1,105 @@
+verb: recéber
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - recebi
+    - recebes
+    - recep
+    - recebem
+    - recebetz
+    - receben
+    passat compausat:
+    - è recebut
+    - as recebut
+    - a recebut
+    - auem recebut
+    - auetz recebut
+    - an recebut
+    imperfècte:
+    - recebia o recebeva
+    - recebies o recebeves
+    - recebie o recebeve
+    - recebíem o recebévem
+    - recebíetz o recebévetz
+    - recebien o recebeven
+    plus-que-perfècte:
+    - auia recebut
+    - auies recebut
+    - auie recebut
+    - auíem recebut
+    - auíetz recebut
+    - auien recebut
+    preterit:
+    - recebí
+    - recebís o receberes
+    - recebec
+    - recebérem
+    - recebéretz
+    - recebéren
+    preterit anterior:
+    - auí recebut
+    - auís recebut
+    - auec recebut
+    - auérem recebut
+    - auéretz recebut
+    - auren recebut
+    futur:
+    - receberè
+    - receberàs
+    - receberà
+    - receberam
+    - receberatz
+    - receberàn
+    futur anterior:
+    - aurè recebut
+    - auràs recebut
+    - aurà recebut
+    - aurem recebut
+    - auretz recebut
+    - auràn recebut
+  subjunctiu:
+    present:
+    - receberia
+    - receberies
+    - receberie
+    - receberíem
+    - receberíetz
+    - receberien
+    passat compausat:
+    - auria recebut
+    - auries recebut
+    - aurie recebut
+    - auríem recebut
+    - auríetz recebut
+    - aurien recebut
+  imperatiu:
+    present:
+    - receba
+    - recebes
+    - recebe
+    - recebam
+    - recebatz
+    - receben
+    passat compausat:
+    - aja recebut
+    - ages recebut
+    - age recebut
+    - ajam recebut
+    - ajatz recebut
+    - agen recebut
+    imperfècte:
+    - recebessa
+    - recebesses
+    - recebesse
+    - recebéssem
+    - recebéssetz
+    - recebessen
+    plus-que-perfècte:
+    - auessa recebut
+    - auesses recebut
+    - auesse recebut
+    - auéssem recebut
+    - auéssetz recebut
+    - auessen recebut
+notes: ''

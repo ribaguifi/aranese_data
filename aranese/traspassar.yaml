@@ -1,0 +1,105 @@
+verb: traspassar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - traspassi
+    - traspasses
+    - traspasse
+    - traspassam
+    - traspassatz
+    - traspassen
+    passat compausat:
+    - è traspassat
+    - as traspassat
+    - a traspassat
+    - auem traspassat
+    - auetz traspassat
+    - an traspassat
+    imperfècte:
+    - traspassaua o traspassava
+    - traspassaues o traspassaves
+    - traspassaue o traspassave
+    - traspassàuem o traspassàvem
+    - traspassàuetz o traspassàvetz
+    - traspassauen o traspassaven
+    plus-que-perfècte:
+    - auia traspassat
+    - auies traspassat
+    - auie traspassat
+    - auíem traspassat
+    - auíetz traspassat
+    - auien traspassat
+    preterit:
+    - traspassè
+    - traspassès o traspassères
+    - traspassèc
+    - traspassèrem
+    - traspassèretz
+    - traspassèren
+    preterit anterior:
+    - auí traspassat
+    - auís traspassat
+    - auec traspassat
+    - auérem traspassat
+    - auéretz traspassat
+    - auren traspassat
+    futur:
+    - traspassarè
+    - traspassaràs
+    - traspassarà
+    - traspassaram
+    - traspassaratz
+    - traspassaràn
+    futur anterior:
+    - aurè traspassat
+    - auràs traspassat
+    - aurà traspassat
+    - aurem traspassat
+    - auretz traspassat
+    - auràn traspassat
+  subjunctiu:
+    present:
+    - traspassaria
+    - traspassaries
+    - traspassarie
+    - traspassaríem
+    - traspassaríetz
+    - traspassarien
+    passat compausat:
+    - auria traspassat
+    - auries traspassat
+    - aurie traspassat
+    - auríem traspassat
+    - auríetz traspassat
+    - aurien traspassat
+  imperatiu:
+    present:
+    - traspassa
+    - traspasses
+    - traspasse
+    - traspassem
+    - traspassetz
+    - traspassen
+    passat compausat:
+    - aja traspassat
+    - ages traspassat
+    - age traspassat
+    - ajam traspassat
+    - ajatz traspassat
+    - agen traspassat
+    imperfècte:
+    - traspassèssa
+    - traspassèsses
+    - traspassèsse
+    - traspassèssem
+    - traspassèssetz
+    - traspassèssen
+    plus-que-perfècte:
+    - auessa traspassat
+    - auesses traspassat
+    - auesse traspassat
+    - auéssem traspassat
+    - auéssetz traspassat
+    - auessen traspassat
+notes: ''

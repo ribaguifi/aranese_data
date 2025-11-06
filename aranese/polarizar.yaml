@@ -1,0 +1,105 @@
+verb: polarizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - polarizi
+    - polarizes
+    - polarize
+    - polarizam
+    - polarizatz
+    - polarizen
+    passat compausat:
+    - è polarizat
+    - as polarizat
+    - a polarizat
+    - auem polarizat
+    - auetz polarizat
+    - an polarizat
+    imperfècte:
+    - polarizaua o polarizava
+    - polarizaues o polarizaves
+    - polarizaue o polarizave
+    - polarizàuem o polarizàvem
+    - polarizàuetz o polarizàvetz
+    - polarizauen o polarizaven
+    plus-que-perfècte:
+    - auia polarizat
+    - auies polarizat
+    - auie polarizat
+    - auíem polarizat
+    - auíetz polarizat
+    - auien polarizat
+    preterit:
+    - polarizè
+    - polarizès o polarizères
+    - polarizèc
+    - polarizèrem
+    - polarizèretz
+    - polarizèren
+    preterit anterior:
+    - auí polarizat
+    - auís polarizat
+    - auec polarizat
+    - auérem polarizat
+    - auéretz polarizat
+    - auren polarizat
+    futur:
+    - polarizarè
+    - polarizaràs
+    - polarizarà
+    - polarizaram
+    - polarizaratz
+    - polarizaràn
+    futur anterior:
+    - aurè polarizat
+    - auràs polarizat
+    - aurà polarizat
+    - aurem polarizat
+    - auretz polarizat
+    - auràn polarizat
+  subjunctiu:
+    present:
+    - polarizaria
+    - polarizaries
+    - polarizarie
+    - polarizaríem
+    - polarizaríetz
+    - polarizarien
+    passat compausat:
+    - auria polarizat
+    - auries polarizat
+    - aurie polarizat
+    - auríem polarizat
+    - auríetz polarizat
+    - aurien polarizat
+  imperatiu:
+    present:
+    - polariza
+    - polarizes
+    - polarize
+    - polarizem
+    - polarizetz
+    - polarizen
+    passat compausat:
+    - aja polarizat
+    - ages polarizat
+    - age polarizat
+    - ajam polarizat
+    - ajatz polarizat
+    - agen polarizat
+    imperfècte:
+    - polarizèssa
+    - polarizèsses
+    - polarizèsse
+    - polarizèssem
+    - polarizèssetz
+    - polarizèssen
+    plus-que-perfècte:
+    - auessa polarizat
+    - auesses polarizat
+    - auesse polarizat
+    - auéssem polarizat
+    - auéssetz polarizat
+    - auessen polarizat
+notes: ''

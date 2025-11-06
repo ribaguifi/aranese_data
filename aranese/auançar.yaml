@@ -1,0 +1,105 @@
+verb: auançar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - auanci
+    - auances
+    - auance
+    - auançam
+    - auançatz
+    - auancen
+    passat compausat:
+    - è auançat
+    - as auançat
+    - a auançat
+    - auem auançat
+    - auetz auançat
+    - an auançat
+    imperfècte:
+    - auançaua o auançava
+    - auançaues o auançaves
+    - auançaue o auançave
+    - auançàuem o auançàvem
+    - auançàuetz o auançàvetz
+    - auançauen o auançaven
+    plus-que-perfècte:
+    - auia auançat
+    - auies auançat
+    - auie auançat
+    - auíem auançat
+    - auíetz auançat
+    - auien auançat
+    preterit:
+    - auancè
+    - auancès o auancères
+    - auancèc
+    - auancèrem
+    - auancèretz
+    - auancèren
+    preterit anterior:
+    - auí auançat
+    - auís auançat
+    - auec auançat
+    - auérem auançat
+    - auéretz auançat
+    - auren auançat
+    futur:
+    - auançarè
+    - auançaràs
+    - auançarà
+    - auançaram
+    - auançaratz
+    - auançaràn
+    futur anterior:
+    - aurè auançat
+    - auràs auançat
+    - aurà auançat
+    - aurem auançat
+    - auretz auançat
+    - auràn auançat
+  subjunctiu:
+    present:
+    - auançaria
+    - auançaries
+    - auançarie
+    - auançaríem
+    - auançaríetz
+    - auançarien
+    passat compausat:
+    - auria auançat
+    - auries auançat
+    - aurie auançat
+    - auríem auançat
+    - auríetz auançat
+    - aurien auançat
+  imperatiu:
+    present:
+    - auança
+    - auances
+    - auance
+    - auancem
+    - auancetz
+    - auancen
+    passat compausat:
+    - aja auançat
+    - ages auançat
+    - age auançat
+    - ajam auançat
+    - ajatz auançat
+    - agen auançat
+    imperfècte:
+    - auancèssa
+    - auancèsses
+    - auancèsse
+    - auancèssem
+    - auancèssetz
+    - auancèssen
+    plus-que-perfècte:
+    - auessa auançat
+    - auesses auançat
+    - auesse auançat
+    - auéssem auançat
+    - auéssetz auançat
+    - auessen auançat
+notes: ''

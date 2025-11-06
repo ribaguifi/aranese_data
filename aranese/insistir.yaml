@@ -1,0 +1,105 @@
+verb: insistir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - insistisqui
+    - insistisses
+    - insistís
+    - insistim
+    - insistitz
+    - insistissen
+    passat compausat:
+    - è insistit
+    - as insistit
+    - a insistit
+    - auem insistit
+    - auetz insistit
+    - an insistit
+    imperfècte:
+    - insistia o insistiva
+    - insisties o insistives
+    - insistie o insistive
+    - insistíem o insistívem
+    - insistíetz o insistívetz
+    - insistien o insistiven
+    plus-que-perfècte:
+    - auia insistit
+    - auies insistit
+    - auie insistit
+    - auíem insistit
+    - auíetz insistit
+    - auien insistit
+    preterit:
+    - insistí
+    - insistís o insistires
+    - insistic
+    - insistírem
+    - insistíretz
+    - insistiren
+    preterit anterior:
+    - auí insistit
+    - auís insistit
+    - auec insistit
+    - auérem insistit
+    - auéretz insistit
+    - auren insistit
+    futur:
+    - insistirè
+    - insistiràs
+    - insistirà
+    - insistiram
+    - insistiratz
+    - insistiràn
+    futur anterior:
+    - aurè insistit
+    - auràs insistit
+    - aurà insistit
+    - aurem insistit
+    - auretz insistit
+    - auràn insistit
+  subjunctiu:
+    present:
+    - insistiria
+    - insistiries
+    - insistirie
+    - insistiríem
+    - insistiríetz
+    - insistirien
+    passat compausat:
+    - auria insistit
+    - auries insistit
+    - aurie insistit
+    - auríem insistit
+    - auríetz insistit
+    - aurien insistit
+  imperatiu:
+    present:
+    - insistisca
+    - insistisques
+    - insistisque
+    - insistigam
+    - insistigatz
+    - insistisquen
+    passat compausat:
+    - aja insistit
+    - ages insistit
+    - age insistit
+    - ajam insistit
+    - ajatz insistit
+    - agen insistit
+    imperfècte:
+    - insistissa
+    - insistisses
+    - insistisse
+    - insistíssem
+    - insistíssetz
+    - insistissen
+    plus-que-perfècte:
+    - auessa insistit
+    - auesses insistit
+    - auesse insistit
+    - auéssem insistit
+    - auéssetz insistit
+    - auessen insistit
+notes: ''

@@ -1,0 +1,105 @@
+verb: encerclar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - encercli
+    - encercles
+    - encercle
+    - encerclam
+    - encerclatz
+    - encerclen
+    passat compausat:
+    - è encerclat
+    - as encerclat
+    - a encerclat
+    - auem encerclat
+    - auetz encerclat
+    - an encerclat
+    imperfècte:
+    - encerclaua o encerclava
+    - encerclaues o encerclaves
+    - encerclaue o encerclave
+    - encerclàuem o encerclàvem
+    - encerclàuetz o encerclàvetz
+    - encerclauen o encerclaven
+    plus-que-perfècte:
+    - auia encerclat
+    - auies encerclat
+    - auie encerclat
+    - auíem encerclat
+    - auíetz encerclat
+    - auien encerclat
+    preterit:
+    - encerclè
+    - encerclès o encerclères
+    - encerclèc
+    - encerclèrem
+    - encerclèretz
+    - encerclèren
+    preterit anterior:
+    - auí encerclat
+    - auís encerclat
+    - auec encerclat
+    - auérem encerclat
+    - auéretz encerclat
+    - auren encerclat
+    futur:
+    - encerclarè
+    - encerclaràs
+    - encerclarà
+    - encerclaram
+    - encerclaratz
+    - encerclaràn
+    futur anterior:
+    - aurè encerclat
+    - auràs encerclat
+    - aurà encerclat
+    - aurem encerclat
+    - auretz encerclat
+    - auràn encerclat
+  subjunctiu:
+    present:
+    - encerclaria
+    - encerclaries
+    - encerclarie
+    - encerclaríem
+    - encerclaríetz
+    - encerclarien
+    passat compausat:
+    - auria encerclat
+    - auries encerclat
+    - aurie encerclat
+    - auríem encerclat
+    - auríetz encerclat
+    - aurien encerclat
+  imperatiu:
+    present:
+    - encercla
+    - encercles
+    - encercle
+    - encerclem
+    - encercletz
+    - encerclen
+    passat compausat:
+    - aja encerclat
+    - ages encerclat
+    - age encerclat
+    - ajam encerclat
+    - ajatz encerclat
+    - agen encerclat
+    imperfècte:
+    - encerclèssa
+    - encerclèsses
+    - encerclèsse
+    - encerclèssem
+    - encerclèssetz
+    - encerclèssen
+    plus-que-perfècte:
+    - auessa encerclat
+    - auesses encerclat
+    - auesse encerclat
+    - auéssem encerclat
+    - auéssetz encerclat
+    - auessen encerclat
+notes: ''

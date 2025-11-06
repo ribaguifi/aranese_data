@@ -1,0 +1,105 @@
+verb: conjugar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - conjugui
+    - conjugues
+    - conjugue
+    - conjugam
+    - conjugatz
+    - conjuguen
+    passat compausat:
+    - è conjugat
+    - as conjugat
+    - a conjugat
+    - auem conjugat
+    - auetz conjugat
+    - an conjugat
+    imperfècte:
+    - conjugaua o conjugava
+    - conjugaues o conjugaves
+    - conjugaue o conjugave
+    - conjugàuem o conjugàvem
+    - conjugàuetz o conjugàvetz
+    - conjugauen o conjugaven
+    plus-que-perfècte:
+    - auia conjugat
+    - auies conjugat
+    - auie conjugat
+    - auíem conjugat
+    - auíetz conjugat
+    - auien conjugat
+    preterit:
+    - conjuguè
+    - conjuguès o conjuguères
+    - conjuguèc
+    - conjuguèm
+    - conjuguètz
+    - conjuguèren
+    preterit anterior:
+    - auí conjugat
+    - auís conjugat
+    - auec conjugat
+    - auérem conjugat
+    - auéretz conjugat
+    - auren conjugat
+    futur:
+    - conjugarè
+    - conjugaràs
+    - conjugarà
+    - conjugaram
+    - conjugaratz
+    - conjugaràn
+    futur anterior:
+    - aurè conjugat
+    - auràs conjugat
+    - aurà conjugat
+    - aurem conjugat
+    - auretz conjugat
+    - auràn conjugat
+  subjunctiu:
+    present:
+    - conjugaria
+    - conjugaries
+    - conjugarie
+    - conjugaríem
+    - conjugaríetz
+    - conjugarien
+    passat compausat:
+    - auria conjugat
+    - auries conjugat
+    - aurie conjugat
+    - auríem conjugat
+    - auríetz conjugat
+    - aurien conjugat
+  imperatiu:
+    present:
+    - conjuga
+    - conjugues
+    - conjugue
+    - conjuguem
+    - conjuguetz
+    - conjuguen
+    passat compausat:
+    - aja conjugat
+    - ages conjugat
+    - age conjugat
+    - ajam conjugat
+    - ajatz conjugat
+    - agen conjugat
+    imperfècte:
+    - conjuguèssa
+    - conjuguèsses
+    - conjuguèsse
+    - conjuguèssem
+    - conjuguèssetz
+    - conjuguèssen
+    plus-que-perfècte:
+    - auessa conjugat
+    - auesses conjugat
+    - auesse conjugat
+    - auéssem conjugat
+    - auéssetz conjugat
+    - auessen conjugat
+notes: ''

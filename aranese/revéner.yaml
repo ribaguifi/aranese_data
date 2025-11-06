@@ -1,0 +1,105 @@
+verb: revéner
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - reveni
+    - revenes
+    - reven
+    - revenem
+    - revenetz
+    - revenen
+    passat compausat:
+    - è revenut
+    - as revenut
+    - a revenut
+    - auem revenut
+    - auetz revenut
+    - an revenut
+    imperfècte:
+    - revenia o reveneva
+    - revenies o reveneves
+    - revenie o reveneve
+    - reveníem o revenévem
+    - reveníetz o revenévetz
+    - revenien o reveneven
+    plus-que-perfècte:
+    - auia revenut
+    - auies revenut
+    - auie revenut
+    - auíem revenut
+    - auíetz revenut
+    - auien revenut
+    preterit:
+    - revení
+    - revenís o reveneres
+    - revenec
+    - revenérem
+    - revenéretz
+    - revenéren
+    preterit anterior:
+    - auí revenut
+    - auís revenut
+    - auec revenut
+    - auérem revenut
+    - auéretz revenut
+    - auren revenut
+    futur:
+    - revenerè
+    - reveneràs
+    - revenerà
+    - reveneram
+    - reveneratz
+    - reveneràn
+    futur anterior:
+    - aurè revenut
+    - auràs revenut
+    - aurà revenut
+    - aurem revenut
+    - auretz revenut
+    - auràn revenut
+  subjunctiu:
+    present:
+    - reveneria
+    - reveneries
+    - revenerie
+    - reveneríem
+    - reveneríetz
+    - revenerien
+    passat compausat:
+    - auria revenut
+    - auries revenut
+    - aurie revenut
+    - auríem revenut
+    - auríetz revenut
+    - aurien revenut
+  imperatiu:
+    present:
+    - revena
+    - revenes
+    - revene
+    - revenam
+    - revenatz
+    - revenen
+    passat compausat:
+    - aja revenut
+    - ages revenut
+    - age revenut
+    - ajam revenut
+    - ajatz revenut
+    - agen revenut
+    imperfècte:
+    - revenessa
+    - revenesses
+    - revenesse
+    - revenéssem
+    - revenéssetz
+    - revenessen
+    plus-que-perfècte:
+    - auessa revenut
+    - auesses revenut
+    - auesse revenut
+    - auéssem revenut
+    - auéssetz revenut
+    - auessen revenut
+notes: ''

@@ -1,0 +1,105 @@
+verb: jogar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - jògui
+    - jògues
+    - jògue
+    - jogam
+    - jogatz
+    - jòguen
+    passat compausat:
+    - è jogat
+    - as jogat
+    - a jogat
+    - auem jogat
+    - auetz jogat
+    - an jogat
+    imperfècte:
+    - jogaua o jogava
+    - jogaues o jogaves
+    - jogaue o jogave
+    - jogàuem o jogàvem
+    - jogàuetz o jogàvetz
+    - jogauen o jogaven
+    plus-que-perfècte:
+    - auia jogat
+    - auies jogat
+    - auie jogat
+    - auíem jogat
+    - auíetz jogat
+    - auien jogat
+    preterit:
+    - joguè
+    - joguès o joguères
+    - joguèc
+    - joguèm
+    - joguètz
+    - joguèren
+    preterit anterior:
+    - auí jogat
+    - auís jogat
+    - auec jogat
+    - auérem jogat
+    - auéretz jogat
+    - auren jogat
+    futur:
+    - jogarè
+    - jogaràs
+    - jogarà
+    - jogaram
+    - jogaratz
+    - jogaràn
+    futur anterior:
+    - aurè jogat
+    - auràs jogat
+    - aurà jogat
+    - aurem jogat
+    - auretz jogat
+    - auràn jogat
+  subjunctiu:
+    present:
+    - jogaria
+    - jogaries
+    - jogarie
+    - jogaríem
+    - jogaríetz
+    - jogarien
+    passat compausat:
+    - auria jogat
+    - auries jogat
+    - aurie jogat
+    - auríem jogat
+    - auríetz jogat
+    - aurien jogat
+  imperatiu:
+    present:
+    - jòga
+    - jògues
+    - jògue
+    - joguem
+    - joguetz
+    - jòguen
+    passat compausat:
+    - aja jogat
+    - ages jogat
+    - age jogat
+    - ajam jogat
+    - ajatz jogat
+    - agen jogat
+    imperfècte:
+    - joguèssa
+    - joguèsses
+    - joguèsse
+    - joguèssem
+    - joguèssetz
+    - joguèssen
+    plus-que-perfècte:
+    - auessa jogat
+    - auesses jogat
+    - auesse jogat
+    - auéssem jogat
+    - auéssetz jogat
+    - auessen jogat
+notes: ''

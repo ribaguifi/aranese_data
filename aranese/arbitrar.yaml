@@ -1,0 +1,105 @@
+verb: arbitrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - arbitri
+    - arbitres
+    - arbitre
+    - arbitram
+    - arbitratz
+    - arbitren
+    passat compausat:
+    - è arbitrat
+    - as arbitrat
+    - a arbitrat
+    - auem arbitrat
+    - auetz arbitrat
+    - an arbitrat
+    imperfècte:
+    - arbitraua o arbitrava
+    - arbitraues o arbitraves
+    - arbitraue o arbitrave
+    - arbitràuem o arbitràvem
+    - arbitràuetz o arbitràvetz
+    - arbitrauen o arbitraven
+    plus-que-perfècte:
+    - auia arbitrat
+    - auies arbitrat
+    - auie arbitrat
+    - auíem arbitrat
+    - auíetz arbitrat
+    - auien arbitrat
+    preterit:
+    - arbitrè
+    - arbitrès o arbitrères
+    - arbitrèc
+    - arbitrèrem
+    - arbitrèretz
+    - arbitrèren
+    preterit anterior:
+    - auí arbitrat
+    - auís arbitrat
+    - auec arbitrat
+    - auérem arbitrat
+    - auéretz arbitrat
+    - auren arbitrat
+    futur:
+    - arbitrarè
+    - arbitraràs
+    - arbitrarà
+    - arbitraram
+    - arbitraratz
+    - arbitraràn
+    futur anterior:
+    - aurè arbitrat
+    - auràs arbitrat
+    - aurà arbitrat
+    - aurem arbitrat
+    - auretz arbitrat
+    - auràn arbitrat
+  subjunctiu:
+    present:
+    - arbitraria
+    - arbitraries
+    - arbitrarie
+    - arbitraríem
+    - arbitraríetz
+    - arbitrarien
+    passat compausat:
+    - auria arbitrat
+    - auries arbitrat
+    - aurie arbitrat
+    - auríem arbitrat
+    - auríetz arbitrat
+    - aurien arbitrat
+  imperatiu:
+    present:
+    - arbitra
+    - arbitres
+    - arbitre
+    - arbitrem
+    - arbitretz
+    - arbitren
+    passat compausat:
+    - aja arbitrat
+    - ages arbitrat
+    - age arbitrat
+    - ajam arbitrat
+    - ajatz arbitrat
+    - agen arbitrat
+    imperfècte:
+    - arbitrèssa
+    - arbitrèsses
+    - arbitrèsse
+    - arbitrèssem
+    - arbitrèssetz
+    - arbitrèssen
+    plus-que-perfècte:
+    - auessa arbitrat
+    - auesses arbitrat
+    - auesse arbitrat
+    - auéssem arbitrat
+    - auéssetz arbitrat
+    - auessen arbitrat
+notes: ''

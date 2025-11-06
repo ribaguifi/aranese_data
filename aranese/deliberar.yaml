@@ -1,0 +1,105 @@
+verb: deliberar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - delibèri
+    - delibères
+    - delibère
+    - deliberam
+    - deliberatz
+    - delibèren
+    passat compausat:
+    - è deliberat
+    - as deliberat
+    - a deliberat
+    - auem deliberat
+    - auetz deliberat
+    - an deliberat
+    imperfècte:
+    - deliberaua o deliberava
+    - deliberaues o deliberaves
+    - deliberaue o deliberave
+    - deliberàuem o deliberàvem
+    - deliberàuetz o deliberàvetz
+    - deliberauen o deliberaven
+    plus-que-perfècte:
+    - auia deliberat
+    - auies deliberat
+    - auie deliberat
+    - auíem deliberat
+    - auíetz deliberat
+    - auien deliberat
+    preterit:
+    - deliberè
+    - deliberès o deliberères
+    - deliberèc
+    - deliberèrem
+    - deliberèretz
+    - deliberèren
+    preterit anterior:
+    - auí deliberat
+    - auís deliberat
+    - auec deliberat
+    - auérem deliberat
+    - auéretz deliberat
+    - auren deliberat
+    futur:
+    - deliberarè
+    - deliberaràs
+    - deliberarà
+    - deliberaram
+    - deliberaratz
+    - deliberaràn
+    futur anterior:
+    - aurè deliberat
+    - auràs deliberat
+    - aurà deliberat
+    - aurem deliberat
+    - auretz deliberat
+    - auràn deliberat
+  subjunctiu:
+    present:
+    - deliberaria
+    - deliberaries
+    - deliberarie
+    - deliberaríem
+    - deliberaríetz
+    - deliberarien
+    passat compausat:
+    - auria deliberat
+    - auries deliberat
+    - aurie deliberat
+    - auríem deliberat
+    - auríetz deliberat
+    - aurien deliberat
+  imperatiu:
+    present:
+    - delibèra
+    - delibères
+    - delibère
+    - deliberem
+    - deliberetz
+    - delibèren
+    passat compausat:
+    - aja deliberat
+    - ages deliberat
+    - age deliberat
+    - ajam deliberat
+    - ajatz deliberat
+    - agen deliberat
+    imperfècte:
+    - deliberèssa
+    - deliberèsses
+    - deliberèsse
+    - deliberèssem
+    - deliberèssetz
+    - deliberèssen
+    plus-que-perfècte:
+    - auessa deliberat
+    - auesses deliberat
+    - auesse deliberat
+    - auéssem deliberat
+    - auéssetz deliberat
+    - auessen deliberat
+notes: ''

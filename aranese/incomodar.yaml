@@ -1,0 +1,105 @@
+verb: incomodar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - incomòdi
+    - incomòdes
+    - incomòde
+    - incomodam
+    - incomodatz
+    - incomòden
+    passat compausat:
+    - è incomodat
+    - as incomodat
+    - a incomodat
+    - auem incomodat
+    - auetz incomodat
+    - an incomodat
+    imperfècte:
+    - incomodaua o incomodava
+    - incomodaues o incomodaves
+    - incomodaue o incomodave
+    - incomodàuem o incomodàvem
+    - incomodàuetz o incomodàvetz
+    - incomodauen o incomodaven
+    plus-que-perfècte:
+    - auia incomodat
+    - auies incomodat
+    - auie incomodat
+    - auíem incomodat
+    - auíetz incomodat
+    - auien incomodat
+    preterit:
+    - incomodè
+    - incomodès o incomodères
+    - incomodèc
+    - incomodèrem
+    - incomodèretz
+    - incomodèren
+    preterit anterior:
+    - auí incomodat
+    - auís incomodat
+    - auec incomodat
+    - auérem incomodat
+    - auéretz incomodat
+    - auren incomodat
+    futur:
+    - incomodarè
+    - incomodaràs
+    - incomodarà
+    - incomodaram
+    - incomodaratz
+    - incomodaràn
+    futur anterior:
+    - aurè incomodat
+    - auràs incomodat
+    - aurà incomodat
+    - aurem incomodat
+    - auretz incomodat
+    - auràn incomodat
+  subjunctiu:
+    present:
+    - incomodaria
+    - incomodaries
+    - incomodarie
+    - incomodaríem
+    - incomodaríetz
+    - incomodarien
+    passat compausat:
+    - auria incomodat
+    - auries incomodat
+    - aurie incomodat
+    - auríem incomodat
+    - auríetz incomodat
+    - aurien incomodat
+  imperatiu:
+    present:
+    - incomòda
+    - incomòdes
+    - incomòde
+    - incomodem
+    - incomodetz
+    - incomòden
+    passat compausat:
+    - aja incomodat
+    - ages incomodat
+    - age incomodat
+    - ajam incomodat
+    - ajatz incomodat
+    - agen incomodat
+    imperfècte:
+    - incomodèssa
+    - incomodèsses
+    - incomodèsse
+    - incomodèssem
+    - incomodèssetz
+    - incomodèssen
+    plus-que-perfècte:
+    - auessa incomodat
+    - auesses incomodat
+    - auesse incomodat
+    - auéssem incomodat
+    - auéssetz incomodat
+    - auessen incomodat
+notes: ''

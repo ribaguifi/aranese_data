@@ -1,0 +1,105 @@
+verb: pedaçar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pedaci
+    - pedaces
+    - pedace
+    - pedaçam
+    - pedaçatz
+    - pedacen
+    passat compausat:
+    - è pedaçat
+    - as pedaçat
+    - a pedaçat
+    - auem pedaçat
+    - auetz pedaçat
+    - an pedaçat
+    imperfècte:
+    - pedaçaua o pedaçava
+    - pedaçaues o pedaçaves
+    - pedaçaue o pedaçave
+    - pedaçàuem o pedaçàvem
+    - pedaçàuetz o pedaçàvetz
+    - pedaçauen o pedaçaven
+    plus-que-perfècte:
+    - auia pedaçat
+    - auies pedaçat
+    - auie pedaçat
+    - auíem pedaçat
+    - auíetz pedaçat
+    - auien pedaçat
+    preterit:
+    - pedacè
+    - pedacès o pedacères
+    - pedacèc
+    - pedacèrem
+    - pedacèretz
+    - pedacèren
+    preterit anterior:
+    - auí pedaçat
+    - auís pedaçat
+    - auec pedaçat
+    - auérem pedaçat
+    - auéretz pedaçat
+    - auren pedaçat
+    futur:
+    - pedaçarè
+    - pedaçaràs
+    - pedaçarà
+    - pedaçaram
+    - pedaçaratz
+    - pedaçaràn
+    futur anterior:
+    - aurè pedaçat
+    - auràs pedaçat
+    - aurà pedaçat
+    - aurem pedaçat
+    - auretz pedaçat
+    - auràn pedaçat
+  subjunctiu:
+    present:
+    - pedaçaria
+    - pedaçaries
+    - pedaçarie
+    - pedaçaríem
+    - pedaçaríetz
+    - pedaçarien
+    passat compausat:
+    - auria pedaçat
+    - auries pedaçat
+    - aurie pedaçat
+    - auríem pedaçat
+    - auríetz pedaçat
+    - aurien pedaçat
+  imperatiu:
+    present:
+    - pedaça
+    - pedaces
+    - pedace
+    - pedacem
+    - pedacetz
+    - pedacen
+    passat compausat:
+    - aja pedaçat
+    - ages pedaçat
+    - age pedaçat
+    - ajam pedaçat
+    - ajatz pedaçat
+    - agen pedaçat
+    imperfècte:
+    - pedacèssa
+    - pedacèsses
+    - pedacèsse
+    - pedacèssem
+    - pedacèssetz
+    - pedacèssen
+    plus-que-perfècte:
+    - auessa pedaçat
+    - auesses pedaçat
+    - auesse pedaçat
+    - auéssem pedaçat
+    - auéssetz pedaçat
+    - auessen pedaçat
+notes: ''

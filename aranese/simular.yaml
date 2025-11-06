@@ -1,0 +1,105 @@
+verb: simular
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - simuli
+    - simules
+    - simule
+    - simulam
+    - simulatz
+    - simulen
+    passat compausat:
+    - è simulat
+    - as simulat
+    - a simulat
+    - auem simulat
+    - auetz simulat
+    - an simulat
+    imperfècte:
+    - simulaua o simulava
+    - simulaues o simulaves
+    - simulaue o simulave
+    - simulàuem o simulàvem
+    - simulàuetz o simulàvetz
+    - simulauen o simulaven
+    plus-que-perfècte:
+    - auia simulat
+    - auies simulat
+    - auie simulat
+    - auíem simulat
+    - auíetz simulat
+    - auien simulat
+    preterit:
+    - simulè
+    - simulès o simulères
+    - simulèc
+    - simulèrem
+    - simulèretz
+    - simulèren
+    preterit anterior:
+    - auí simulat
+    - auís simulat
+    - auec simulat
+    - auérem simulat
+    - auéretz simulat
+    - auren simulat
+    futur:
+    - simularè
+    - simularàs
+    - simularà
+    - simularam
+    - simularatz
+    - simularàn
+    futur anterior:
+    - aurè simulat
+    - auràs simulat
+    - aurà simulat
+    - aurem simulat
+    - auretz simulat
+    - auràn simulat
+  subjunctiu:
+    present:
+    - simularia
+    - simularies
+    - simularie
+    - simularíem
+    - simularíetz
+    - simularien
+    passat compausat:
+    - auria simulat
+    - auries simulat
+    - aurie simulat
+    - auríem simulat
+    - auríetz simulat
+    - aurien simulat
+  imperatiu:
+    present:
+    - simula
+    - simules
+    - simule
+    - simulem
+    - simuletz
+    - simulen
+    passat compausat:
+    - aja simulat
+    - ages simulat
+    - age simulat
+    - ajam simulat
+    - ajatz simulat
+    - agen simulat
+    imperfècte:
+    - simulèssa
+    - simulèsses
+    - simulèsse
+    - simulèssem
+    - simulèssetz
+    - simulèssen
+    plus-que-perfècte:
+    - auessa simulat
+    - auesses simulat
+    - auesse simulat
+    - auéssem simulat
+    - auéssetz simulat
+    - auessen simulat
+notes: ''

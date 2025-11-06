@@ -1,0 +1,105 @@
+verb: logar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - lògui
+    - lògues
+    - lògue
+    - logam
+    - logatz
+    - lòguen
+    passat compausat:
+    - è logat
+    - as logat
+    - a logat
+    - auem logat
+    - auetz logat
+    - an logat
+    imperfècte:
+    - logaua o logava
+    - logaues o logaves
+    - logaue o logave
+    - logàuem o logàvem
+    - logàuetz o logàvetz
+    - logauen o logaven
+    plus-que-perfècte:
+    - auia logat
+    - auies logat
+    - auie logat
+    - auíem logat
+    - auíetz logat
+    - auien logat
+    preterit:
+    - loguè
+    - loguès o loguères
+    - loguèc
+    - loguèm
+    - loguètz
+    - loguèren
+    preterit anterior:
+    - auí logat
+    - auís logat
+    - auec logat
+    - auérem logat
+    - auéretz logat
+    - auren logat
+    futur:
+    - logarè
+    - logaràs
+    - logarà
+    - logaram
+    - logaratz
+    - logaràn
+    futur anterior:
+    - aurè logat
+    - auràs logat
+    - aurà logat
+    - aurem logat
+    - auretz logat
+    - auràn logat
+  subjunctiu:
+    present:
+    - logaria
+    - logaries
+    - logarie
+    - logaríem
+    - logaríetz
+    - logarien
+    passat compausat:
+    - auria logat
+    - auries logat
+    - aurie logat
+    - auríem logat
+    - auríetz logat
+    - aurien logat
+  imperatiu:
+    present:
+    - lòga
+    - lògues
+    - lògue
+    - loguem
+    - loguetz
+    - lòguen
+    passat compausat:
+    - aja logat
+    - ages logat
+    - age logat
+    - ajam logat
+    - ajatz logat
+    - agen logat
+    imperfècte:
+    - loguèssa
+    - loguèsses
+    - loguèsse
+    - loguèssem
+    - loguèssetz
+    - loguèssen
+    plus-que-perfècte:
+    - auessa logat
+    - auesses logat
+    - auesse logat
+    - auéssem logat
+    - auéssetz logat
+    - auessen logat
+notes: ''

@@ -1,0 +1,105 @@
+verb: teorizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - teorizi
+    - teorizes
+    - teorize
+    - teorizam
+    - teorizatz
+    - teorizen
+    passat compausat:
+    - è teorizat
+    - as teorizat
+    - a teorizat
+    - auem teorizat
+    - auetz teorizat
+    - an teorizat
+    imperfècte:
+    - teorizaua o teorizava
+    - teorizaues o teorizaves
+    - teorizaue o teorizave
+    - teorizàuem o teorizàvem
+    - teorizàuetz o teorizàvetz
+    - teorizauen o teorizaven
+    plus-que-perfècte:
+    - auia teorizat
+    - auies teorizat
+    - auie teorizat
+    - auíem teorizat
+    - auíetz teorizat
+    - auien teorizat
+    preterit:
+    - teorizè
+    - teorizès o teorizères
+    - teorizèc
+    - teorizèrem
+    - teorizèretz
+    - teorizèren
+    preterit anterior:
+    - auí teorizat
+    - auís teorizat
+    - auec teorizat
+    - auérem teorizat
+    - auéretz teorizat
+    - auren teorizat
+    futur:
+    - teorizarè
+    - teorizaràs
+    - teorizarà
+    - teorizaram
+    - teorizaratz
+    - teorizaràn
+    futur anterior:
+    - aurè teorizat
+    - auràs teorizat
+    - aurà teorizat
+    - aurem teorizat
+    - auretz teorizat
+    - auràn teorizat
+  subjunctiu:
+    present:
+    - teorizaria
+    - teorizaries
+    - teorizarie
+    - teorizaríem
+    - teorizaríetz
+    - teorizarien
+    passat compausat:
+    - auria teorizat
+    - auries teorizat
+    - aurie teorizat
+    - auríem teorizat
+    - auríetz teorizat
+    - aurien teorizat
+  imperatiu:
+    present:
+    - teoriza
+    - teorizes
+    - teorize
+    - teorizem
+    - teorizetz
+    - teorizen
+    passat compausat:
+    - aja teorizat
+    - ages teorizat
+    - age teorizat
+    - ajam teorizat
+    - ajatz teorizat
+    - agen teorizat
+    imperfècte:
+    - teorizèssa
+    - teorizèsses
+    - teorizèsse
+    - teorizèssem
+    - teorizèssetz
+    - teorizèssen
+    plus-que-perfècte:
+    - auessa teorizat
+    - auesses teorizat
+    - auesse teorizat
+    - auéssem teorizat
+    - auéssetz teorizat
+    - auessen teorizat
+notes: ''

@@ -1,0 +1,105 @@
+verb: assassinar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - assassini
+    - assassines
+    - assassine
+    - assassinam
+    - assassinatz
+    - assassinen
+    passat compausat:
+    - è assassinat
+    - as assassinat
+    - a assassinat
+    - auem assassinat
+    - auetz assassinat
+    - an assassinat
+    imperfècte:
+    - assassinaua o assassinava
+    - assassinaues o assassinaves
+    - assassinaue o assassinave
+    - assassinàuem o assassinàvem
+    - assassinàuetz o assassinàvetz
+    - assassinauen o assassinaven
+    plus-que-perfècte:
+    - auia assassinat
+    - auies assassinat
+    - auie assassinat
+    - auíem assassinat
+    - auíetz assassinat
+    - auien assassinat
+    preterit:
+    - assassinè
+    - assassinès o assassinères
+    - assassinèc
+    - assassinèrem
+    - assassinèretz
+    - assassinèren
+    preterit anterior:
+    - auí assassinat
+    - auís assassinat
+    - auec assassinat
+    - auérem assassinat
+    - auéretz assassinat
+    - auren assassinat
+    futur:
+    - assassinarè
+    - assassinaràs
+    - assassinarà
+    - assassinaram
+    - assassinaratz
+    - assassinaràn
+    futur anterior:
+    - aurè assassinat
+    - auràs assassinat
+    - aurà assassinat
+    - aurem assassinat
+    - auretz assassinat
+    - auràn assassinat
+  subjunctiu:
+    present:
+    - assassinaria
+    - assassinaries
+    - assassinarie
+    - assassinaríem
+    - assassinaríetz
+    - assassinarien
+    passat compausat:
+    - auria assassinat
+    - auries assassinat
+    - aurie assassinat
+    - auríem assassinat
+    - auríetz assassinat
+    - aurien assassinat
+  imperatiu:
+    present:
+    - assassina
+    - assassines
+    - assassine
+    - assassinem
+    - assassinetz
+    - assassinen
+    passat compausat:
+    - aja assassinat
+    - ages assassinat
+    - age assassinat
+    - ajam assassinat
+    - ajatz assassinat
+    - agen assassinat
+    imperfècte:
+    - assassinèssa
+    - assassinèsses
+    - assassinèsse
+    - assassinèssem
+    - assassinèssetz
+    - assassinèssen
+    plus-que-perfècte:
+    - auessa assassinat
+    - auesses assassinat
+    - auesse assassinat
+    - auéssem assassinat
+    - auéssetz assassinat
+    - auessen assassinat
+notes: ''

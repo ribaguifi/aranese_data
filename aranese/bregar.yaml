@@ -1,0 +1,105 @@
+verb: bregar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - bregui
+    - bregues
+    - bregue
+    - bregam
+    - bregatz
+    - breguen
+    passat compausat:
+    - è bregat
+    - as bregat
+    - a bregat
+    - auem bregat
+    - auetz bregat
+    - an bregat
+    imperfècte:
+    - bregaua o bregava
+    - bregaues o bregaves
+    - bregaue o bregave
+    - bregàuem o bregàvem
+    - bregàuetz o bregàvetz
+    - bregauen o bregaven
+    plus-que-perfècte:
+    - auia bregat
+    - auies bregat
+    - auie bregat
+    - auíem bregat
+    - auíetz bregat
+    - auien bregat
+    preterit:
+    - breguè
+    - breguès o breguères
+    - breguèc
+    - breguèrem
+    - breguèretz
+    - breguèren
+    preterit anterior:
+    - auí bregat
+    - auís bregat
+    - auec bregat
+    - auérem bregat
+    - auéretz bregat
+    - auren bregat
+    futur:
+    - bregarè
+    - bregaràs
+    - bregarà
+    - bregaram
+    - bregaratz
+    - bregaràn
+    futur anterior:
+    - aurè bregat
+    - auràs bregat
+    - aurà bregat
+    - aurem bregat
+    - auretz bregat
+    - auràn bregat
+  subjunctiu:
+    present:
+    - bregaria
+    - bregaries
+    - bregarie
+    - bregaríem
+    - bregaríetz
+    - bregarien
+    passat compausat:
+    - auria bregat
+    - auries bregat
+    - aurie bregat
+    - auríem bregat
+    - auríetz bregat
+    - aurien bregat
+  imperatiu:
+    present:
+    - brega
+    - bregues
+    - bregue
+    - breguem
+    - breguetz
+    - breguen
+    passat compausat:
+    - aja bregat
+    - ages bregat
+    - age bregat
+    - ajam bregat
+    - ajatz bregat
+    - agen bregat
+    imperfècte:
+    - breguèssa
+    - breguèsses
+    - breguèsse
+    - breguèssem
+    - breguèssetz
+    - breguèssen
+    plus-que-perfècte:
+    - auessa bregat
+    - auesses bregat
+    - auesse bregat
+    - auéssem bregat
+    - auéssetz bregat
+    - auessen bregat
+notes: ''

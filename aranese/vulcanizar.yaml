@@ -1,0 +1,105 @@
+verb: vulcanizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - vulcanizi
+    - vulcanizes
+    - vulcanize
+    - vulcanizam
+    - vulcanizatz
+    - vulcanizen
+    passat compausat:
+    - è vulcanizat
+    - as vulcanizat
+    - a vulcanizat
+    - auem vulcanizat
+    - auetz vulcanizat
+    - an vulcanizat
+    imperfècte:
+    - vulcanizaua o vulcanizava
+    - vulcanizaues o vulcanizaves
+    - vulcanizaue o vulcanizave
+    - vulcanizàuem o vulcanizàvem
+    - vulcanizàuetz o vulcanizàvetz
+    - vulcanizauen o vulcanizaven
+    plus-que-perfècte:
+    - auia vulcanizat
+    - auies vulcanizat
+    - auie vulcanizat
+    - auíem vulcanizat
+    - auíetz vulcanizat
+    - auien vulcanizat
+    preterit:
+    - vulcanizè
+    - vulcanizès o vulcanizères
+    - vulcanizèc
+    - vulcanizèrem
+    - vulcanizèretz
+    - vulcanizèren
+    preterit anterior:
+    - auí vulcanizat
+    - auís vulcanizat
+    - auec vulcanizat
+    - auérem vulcanizat
+    - auéretz vulcanizat
+    - auren vulcanizat
+    futur:
+    - vulcanizarè
+    - vulcanizaràs
+    - vulcanizarà
+    - vulcanizaram
+    - vulcanizaratz
+    - vulcanizaràn
+    futur anterior:
+    - aurè vulcanizat
+    - auràs vulcanizat
+    - aurà vulcanizat
+    - aurem vulcanizat
+    - auretz vulcanizat
+    - auràn vulcanizat
+  subjunctiu:
+    present:
+    - vulcanizaria
+    - vulcanizaries
+    - vulcanizarie
+    - vulcanizaríem
+    - vulcanizaríetz
+    - vulcanizarien
+    passat compausat:
+    - auria vulcanizat
+    - auries vulcanizat
+    - aurie vulcanizat
+    - auríem vulcanizat
+    - auríetz vulcanizat
+    - aurien vulcanizat
+  imperatiu:
+    present:
+    - vulcaniza
+    - vulcanizes
+    - vulcanize
+    - vulcanizem
+    - vulcanizetz
+    - vulcanizen
+    passat compausat:
+    - aja vulcanizat
+    - ages vulcanizat
+    - age vulcanizat
+    - ajam vulcanizat
+    - ajatz vulcanizat
+    - agen vulcanizat
+    imperfècte:
+    - vulcanizèssa
+    - vulcanizèsses
+    - vulcanizèsse
+    - vulcanizèssem
+    - vulcanizèssetz
+    - vulcanizèssen
+    plus-que-perfècte:
+    - auessa vulcanizat
+    - auesses vulcanizat
+    - auesse vulcanizat
+    - auéssem vulcanizat
+    - auéssetz vulcanizat
+    - auessen vulcanizat
+notes: ''

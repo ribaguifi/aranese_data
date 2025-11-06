@@ -1,0 +1,105 @@
+verb: nivelar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - nivèli
+    - nivèles
+    - nivèle
+    - nivelam
+    - nivelatz
+    - nivèlen
+    passat compausat:
+    - è nivelat
+    - as nivelat
+    - a nivelat
+    - auem nivelat
+    - auetz nivelat
+    - an nivelat
+    imperfècte:
+    - nivelaua o nivelava
+    - nivelaues o nivelaves
+    - nivelaue o nivelave
+    - nivelàuem o nivelàvem
+    - nivelàuetz o nivelàvetz
+    - nivelauen o nivelaven
+    plus-que-perfècte:
+    - auia nivelat
+    - auies nivelat
+    - auie nivelat
+    - auíem nivelat
+    - auíetz nivelat
+    - auien nivelat
+    preterit:
+    - nivelè
+    - nivelès o nivelères
+    - nivelèc
+    - nivelèrem
+    - nivelèretz
+    - nivelèren
+    preterit anterior:
+    - auí nivelat
+    - auís nivelat
+    - auec nivelat
+    - auérem nivelat
+    - auéretz nivelat
+    - auren nivelat
+    futur:
+    - nivelarè
+    - nivelaràs
+    - nivelarà
+    - nivelaram
+    - nivelaratz
+    - nivelaràn
+    futur anterior:
+    - aurè nivelat
+    - auràs nivelat
+    - aurà nivelat
+    - aurem nivelat
+    - auretz nivelat
+    - auràn nivelat
+  subjunctiu:
+    present:
+    - nivelaria
+    - nivelaries
+    - nivelarie
+    - nivelaríem
+    - nivelaríetz
+    - nivelarien
+    passat compausat:
+    - auria nivelat
+    - auries nivelat
+    - aurie nivelat
+    - auríem nivelat
+    - auríetz nivelat
+    - aurien nivelat
+  imperatiu:
+    present:
+    - nivèla
+    - nivèles
+    - nivèle
+    - nivelem
+    - niveletz
+    - nivèlen
+    passat compausat:
+    - aja nivelat
+    - ages nivelat
+    - age nivelat
+    - ajam nivelat
+    - ajatz nivelat
+    - agen nivelat
+    imperfècte:
+    - nivelèssa
+    - nivelèsses
+    - nivelèsse
+    - nivelèssem
+    - nivelèssetz
+    - nivelèssen
+    plus-que-perfècte:
+    - auessa nivelat
+    - auesses nivelat
+    - auesse nivelat
+    - auéssem nivelat
+    - auéssetz nivelat
+    - auessen nivelat
+notes: ''

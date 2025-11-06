@@ -1,0 +1,105 @@
+verb: despotjar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - despotgi
+    - despotges
+    - despotge
+    - despotjam
+    - despotjatz
+    - despotgen
+    passat compausat:
+    - è despotjat
+    - as despotjat
+    - a despotjat
+    - auem despotjat
+    - auetz despotjat
+    - an despotjat
+    imperfècte:
+    - despotjaua o despotjava
+    - despotjaues o despotjaves
+    - despotjaue o despotjave
+    - despotjàuem o despotjàvem
+    - despotjàuetz o despotjàvetz
+    - despotjauen o despotjaven
+    plus-que-perfècte:
+    - auia despotjat
+    - auies despotjat
+    - auie despotjat
+    - auíem despotjat
+    - auíetz despotjat
+    - auien despotjat
+    preterit:
+    - despotgè
+    - despotgès o despotgères
+    - despotgèc
+    - despotgèrem
+    - despotgèretz
+    - despotgèren
+    preterit anterior:
+    - auí despotjat
+    - auís despotjat
+    - auec despotjat
+    - auérem despotjat
+    - auéretz despotjat
+    - auren despotjat
+    futur:
+    - despotjarè
+    - despotjaràs
+    - despotjarà
+    - despotjaram
+    - despotjaratz
+    - despotjaràn
+    futur anterior:
+    - aurè despotjat
+    - auràs despotjat
+    - aurà despotjat
+    - aurem despotjat
+    - auretz despotjat
+    - auràn despotjat
+  subjunctiu:
+    present:
+    - despotjaria
+    - despotjaries
+    - despotjarie
+    - despotjaríem
+    - despotjaríetz
+    - despotjarien
+    passat compausat:
+    - auria despotjat
+    - auries despotjat
+    - aurie despotjat
+    - auríem despotjat
+    - auríetz despotjat
+    - aurien despotjat
+  imperatiu:
+    present:
+    - despotja
+    - despotges
+    - despotge
+    - despotgem
+    - despotgetz
+    - despotgen
+    passat compausat:
+    - aja despotjat
+    - ages despotjat
+    - age despotjat
+    - ajam despotjat
+    - ajatz despotjat
+    - agen despotjat
+    imperfècte:
+    - despotgèssa
+    - despotgèsses
+    - despotgèsse
+    - despotgèssem
+    - despotgèssetz
+    - despotgèssen
+    plus-que-perfècte:
+    - auessa despotjat
+    - auesses despotjat
+    - auesse despotjat
+    - auéssem despotjat
+    - auéssetz despotjat
+    - auessen despotjat
+notes: ''

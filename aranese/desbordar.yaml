@@ -1,0 +1,105 @@
+verb: desbordar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desbòrdi
+    - desbòrdes
+    - desbòrde
+    - desbordam
+    - desbordatz
+    - desbòrden
+    passat compausat:
+    - è desbordat
+    - as desbordat
+    - a desbordat
+    - auem desbordat
+    - auetz desbordat
+    - an desbordat
+    imperfècte:
+    - desbordaua o desbordava
+    - desbordaues o desbordaves
+    - desbordaue o desbordave
+    - desbordàuem o desbordàvem
+    - desbordàuetz o desbordàvetz
+    - desbordauen o desbordaven
+    plus-que-perfècte:
+    - auia desbordat
+    - auies desbordat
+    - auie desbordat
+    - auíem desbordat
+    - auíetz desbordat
+    - auien desbordat
+    preterit:
+    - desbordè
+    - desbordès o desbordères
+    - desbordèc
+    - desbordèrem
+    - desbordèretz
+    - desbordèren
+    preterit anterior:
+    - auí desbordat
+    - auís desbordat
+    - auec desbordat
+    - auérem desbordat
+    - auéretz desbordat
+    - auren desbordat
+    futur:
+    - desbordarè
+    - desbordaràs
+    - desbordarà
+    - desbordaram
+    - desbordaratz
+    - desbordaràn
+    futur anterior:
+    - aurè desbordat
+    - auràs desbordat
+    - aurà desbordat
+    - aurem desbordat
+    - auretz desbordat
+    - auràn desbordat
+  subjunctiu:
+    present:
+    - desbordaria
+    - desbordaries
+    - desbordarie
+    - desbordaríem
+    - desbordaríetz
+    - desbordarien
+    passat compausat:
+    - auria desbordat
+    - auries desbordat
+    - aurie desbordat
+    - auríem desbordat
+    - auríetz desbordat
+    - aurien desbordat
+  imperatiu:
+    present:
+    - desbòrda
+    - desbòrdes
+    - desbòrde
+    - desbordem
+    - desbordetz
+    - desbòrden
+    passat compausat:
+    - aja desbordat
+    - ages desbordat
+    - age desbordat
+    - ajam desbordat
+    - ajatz desbordat
+    - agen desbordat
+    imperfècte:
+    - desbordèssa
+    - desbordèsses
+    - desbordèsse
+    - desbordèssem
+    - desbordèssetz
+    - desbordèssen
+    plus-que-perfècte:
+    - auessa desbordat
+    - auesses desbordat
+    - auesse desbordat
+    - auéssem desbordat
+    - auéssetz desbordat
+    - auessen desbordat
+notes: ''

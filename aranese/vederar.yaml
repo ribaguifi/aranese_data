@@ -1,0 +1,105 @@
+verb: vederar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - vedèri
+    - vedères
+    - vedère
+    - vederam
+    - vederatz
+    - vedèren
+    passat compausat:
+    - è vederat
+    - as vederat
+    - a vederat
+    - auem vederat
+    - auetz vederat
+    - an vederat
+    imperfècte:
+    - vederaua o vederava
+    - vederaues o vederaves
+    - vederaue o vederave
+    - vederàuem o vederàvem
+    - vederàuetz o vederàvetz
+    - vederauen o vederaven
+    plus-que-perfècte:
+    - auia vederat
+    - auies vederat
+    - auie vederat
+    - auíem vederat
+    - auíetz vederat
+    - auien vederat
+    preterit:
+    - vederè
+    - vederès o vederères
+    - vederèc
+    - vederèrem
+    - vederèretz
+    - vederèren
+    preterit anterior:
+    - auí vederat
+    - auís vederat
+    - auec vederat
+    - auérem vederat
+    - auéretz vederat
+    - auren vederat
+    futur:
+    - vederarè
+    - vederaràs
+    - vederarà
+    - vederaram
+    - vederaratz
+    - vederaràn
+    futur anterior:
+    - aurè vederat
+    - auràs vederat
+    - aurà vederat
+    - aurem vederat
+    - auretz vederat
+    - auràn vederat
+  subjunctiu:
+    present:
+    - vederaria
+    - vederaries
+    - vederarie
+    - vederaríem
+    - vederaríetz
+    - vederarien
+    passat compausat:
+    - auria vederat
+    - auries vederat
+    - aurie vederat
+    - auríem vederat
+    - auríetz vederat
+    - aurien vederat
+  imperatiu:
+    present:
+    - vedèra
+    - vedères
+    - vedère
+    - vederem
+    - vederetz
+    - vedèren
+    passat compausat:
+    - aja vederat
+    - ages vederat
+    - age vederat
+    - ajam vederat
+    - ajatz vederat
+    - agen vederat
+    imperfècte:
+    - vederèssa
+    - vederèsses
+    - vederèsse
+    - vederèssem
+    - vederèssetz
+    - vederèssen
+    plus-que-perfècte:
+    - auessa vederat
+    - auesses vederat
+    - auesse vederat
+    - auéssem vederat
+    - auéssetz vederat
+    - auessen vederat
+notes: ''

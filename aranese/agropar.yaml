@@ -1,0 +1,105 @@
+verb: agropar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - agropi
+    - agropes
+    - agrope
+    - agropam
+    - agropatz
+    - agropen
+    passat compausat:
+    - è agropat
+    - as agropat
+    - a agropat
+    - auem agropat
+    - auetz agropat
+    - an agropat
+    imperfècte:
+    - agropaua o agropava
+    - agropaues o agropaves
+    - agropaue o agropave
+    - agropàuem o agropàvem
+    - agropàuetz o agropàvetz
+    - agropauen o agropaven
+    plus-que-perfècte:
+    - auia agropat
+    - auies agropat
+    - auie agropat
+    - auíem agropat
+    - auíetz agropat
+    - auien agropat
+    preterit:
+    - agropè
+    - agropès o agropères
+    - agropèc
+    - agropèrem
+    - agropèretz
+    - agropèren
+    preterit anterior:
+    - auí agropat
+    - auís agropat
+    - auec agropat
+    - auérem agropat
+    - auéretz agropat
+    - auren agropat
+    futur:
+    - agroparè
+    - agroparàs
+    - agroparà
+    - agroparam
+    - agroparatz
+    - agroparàn
+    futur anterior:
+    - aurè agropat
+    - auràs agropat
+    - aurà agropat
+    - aurem agropat
+    - auretz agropat
+    - auràn agropat
+  subjunctiu:
+    present:
+    - agroparia
+    - agroparies
+    - agroparie
+    - agroparíem
+    - agroparíetz
+    - agroparien
+    passat compausat:
+    - auria agropat
+    - auries agropat
+    - aurie agropat
+    - auríem agropat
+    - auríetz agropat
+    - aurien agropat
+  imperatiu:
+    present:
+    - agropa
+    - agropes
+    - agrope
+    - agropem
+    - agropetz
+    - agropen
+    passat compausat:
+    - aja agropat
+    - ages agropat
+    - age agropat
+    - ajam agropat
+    - ajatz agropat
+    - agen agropat
+    imperfècte:
+    - agropèssa
+    - agropèsses
+    - agropèsse
+    - agropèssem
+    - agropèssetz
+    - agropèssen
+    plus-que-perfècte:
+    - auessa agropat
+    - auesses agropat
+    - auesse agropat
+    - auéssem agropat
+    - auéssetz agropat
+    - auessen agropat
+notes: ''

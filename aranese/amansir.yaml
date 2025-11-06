@@ -1,0 +1,105 @@
+verb: amansir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - amansisqui
+    - amansisses
+    - amansís
+    - amansim
+    - amansitz
+    - amansissen
+    passat compausat:
+    - è amansit
+    - as amansit
+    - a amansit
+    - auem amansit
+    - auetz amansit
+    - an amansit
+    imperfècte:
+    - amansia o amansiva
+    - amansies o amansives
+    - amansie o amansive
+    - amansíem o amansívem
+    - amansíetz o amansívetz
+    - amansien o amansiven
+    plus-que-perfècte:
+    - auia amansit
+    - auies amansit
+    - auie amansit
+    - auíem amansit
+    - auíetz amansit
+    - auien amansit
+    preterit:
+    - amansí
+    - amansís o amansires
+    - amansic
+    - amansírem
+    - amansíretz
+    - amansiren
+    preterit anterior:
+    - auí amansit
+    - auís amansit
+    - auec amansit
+    - auérem amansit
+    - auéretz amansit
+    - auren amansit
+    futur:
+    - amansirè
+    - amansiràs
+    - amansirà
+    - amansiram
+    - amansiratz
+    - amansiràn
+    futur anterior:
+    - aurè amansit
+    - auràs amansit
+    - aurà amansit
+    - aurem amansit
+    - auretz amansit
+    - auràn amansit
+  subjunctiu:
+    present:
+    - amansiria
+    - amansiries
+    - amansirie
+    - amansiríem
+    - amansiríetz
+    - amansirien
+    passat compausat:
+    - auria amansit
+    - auries amansit
+    - aurie amansit
+    - auríem amansit
+    - auríetz amansit
+    - aurien amansit
+  imperatiu:
+    present:
+    - amansisca
+    - amansisques
+    - amansisque
+    - amansigam
+    - amansigatz
+    - amansisquen
+    passat compausat:
+    - aja amansit
+    - ages amansit
+    - age amansit
+    - ajam amansit
+    - ajatz amansit
+    - agen amansit
+    imperfècte:
+    - amansissa
+    - amansisses
+    - amansisse
+    - amansíssem
+    - amansíssetz
+    - amansissen
+    plus-que-perfècte:
+    - auessa amansit
+    - auesses amansit
+    - auesse amansit
+    - auéssem amansit
+    - auéssetz amansit
+    - auessen amansit
+notes: ''

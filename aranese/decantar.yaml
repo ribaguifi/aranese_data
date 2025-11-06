@@ -1,0 +1,105 @@
+verb: decantar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - decanti
+    - decantes
+    - decante
+    - decantam
+    - decantatz
+    - decanten
+    passat compausat:
+    - è decantat
+    - as decantat
+    - a decantat
+    - auem decantat
+    - auetz decantat
+    - an decantat
+    imperfècte:
+    - decantaua o decantava
+    - decantaues o decantaves
+    - decantaue o decantave
+    - decantàuem o decantàvem
+    - decantàuetz o decantàvetz
+    - decantauen o decantaven
+    plus-que-perfècte:
+    - auia decantat
+    - auies decantat
+    - auie decantat
+    - auíem decantat
+    - auíetz decantat
+    - auien decantat
+    preterit:
+    - decantè
+    - decantès o decantères
+    - decantèc
+    - decantèrem
+    - decantèretz
+    - decantèren
+    preterit anterior:
+    - auí decantat
+    - auís decantat
+    - auec decantat
+    - auérem decantat
+    - auéretz decantat
+    - auren decantat
+    futur:
+    - decantarè
+    - decantaràs
+    - decantarà
+    - decantaram
+    - decantaratz
+    - decantaràn
+    futur anterior:
+    - aurè decantat
+    - auràs decantat
+    - aurà decantat
+    - aurem decantat
+    - auretz decantat
+    - auràn decantat
+  subjunctiu:
+    present:
+    - decantaria
+    - decantaries
+    - decantarie
+    - decantaríem
+    - decantaríetz
+    - decantarien
+    passat compausat:
+    - auria decantat
+    - auries decantat
+    - aurie decantat
+    - auríem decantat
+    - auríetz decantat
+    - aurien decantat
+  imperatiu:
+    present:
+    - decanta
+    - decantes
+    - decante
+    - decantem
+    - decantetz
+    - decanten
+    passat compausat:
+    - aja decantat
+    - ages decantat
+    - age decantat
+    - ajam decantat
+    - ajatz decantat
+    - agen decantat
+    imperfècte:
+    - decantèssa
+    - decantèsses
+    - decantèsse
+    - decantèssem
+    - decantèssetz
+    - decantèssen
+    plus-que-perfècte:
+    - auessa decantat
+    - auesses decantat
+    - auesse decantat
+    - auéssem decantat
+    - auéssetz decantat
+    - auessen decantat
+notes: ''

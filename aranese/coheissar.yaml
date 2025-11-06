@@ -1,0 +1,105 @@
+verb: coheissar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - coheissi
+    - coheisses
+    - coheisse
+    - coheissam
+    - coheissatz
+    - coheissen
+    passat compausat:
+    - è coheissat
+    - as coheissat
+    - a coheissat
+    - auem coheissat
+    - auetz coheissat
+    - an coheissat
+    imperfècte:
+    - coheissaua o coheissava
+    - coheissaues o coheissaves
+    - coheissaue o coheissave
+    - coheissàuem o coheissàvem
+    - coheissàuetz o coheissàvetz
+    - coheissauen o coheissaven
+    plus-que-perfècte:
+    - auia coheissat
+    - auies coheissat
+    - auie coheissat
+    - auíem coheissat
+    - auíetz coheissat
+    - auien coheissat
+    preterit:
+    - coheissè
+    - coheissès o coheissères
+    - coheissèc
+    - coheissèrem
+    - coheissèretz
+    - coheissèren
+    preterit anterior:
+    - auí coheissat
+    - auís coheissat
+    - auec coheissat
+    - auérem coheissat
+    - auéretz coheissat
+    - auren coheissat
+    futur:
+    - coheissarè
+    - coheissaràs
+    - coheissarà
+    - coheissaram
+    - coheissaratz
+    - coheissaràn
+    futur anterior:
+    - aurè coheissat
+    - auràs coheissat
+    - aurà coheissat
+    - aurem coheissat
+    - auretz coheissat
+    - auràn coheissat
+  subjunctiu:
+    present:
+    - coheissaria
+    - coheissaries
+    - coheissarie
+    - coheissaríem
+    - coheissaríetz
+    - coheissarien
+    passat compausat:
+    - auria coheissat
+    - auries coheissat
+    - aurie coheissat
+    - auríem coheissat
+    - auríetz coheissat
+    - aurien coheissat
+  imperatiu:
+    present:
+    - coheissa
+    - coheisses
+    - coheisse
+    - coheissem
+    - coheissetz
+    - coheissen
+    passat compausat:
+    - aja coheissat
+    - ages coheissat
+    - age coheissat
+    - ajam coheissat
+    - ajatz coheissat
+    - agen coheissat
+    imperfècte:
+    - coheissèssa
+    - coheissèsses
+    - coheissèsse
+    - coheissèssem
+    - coheissèssetz
+    - coheissèssen
+    plus-que-perfècte:
+    - auessa coheissat
+    - auesses coheissat
+    - auesse coheissat
+    - auéssem coheissat
+    - auéssetz coheissat
+    - auessen coheissat
+notes: ''

@@ -1,0 +1,105 @@
+verb: descompdar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - descompdi
+    - descompdes
+    - descompde
+    - descompdam
+    - descompdatz
+    - descompden
+    passat compausat:
+    - è descompdat
+    - as descompdat
+    - a descompdat
+    - auem descompdat
+    - auetz descompdat
+    - an descompdat
+    imperfècte:
+    - descompdaua o descompdava
+    - descompdaues o descompdaves
+    - descompdaue o descompdave
+    - descompdàuem o descompdàvem
+    - descompdàuetz o descompdàvetz
+    - descompdauen o descompdaven
+    plus-que-perfècte:
+    - auia descompdat
+    - auies descompdat
+    - auie descompdat
+    - auíem descompdat
+    - auíetz descompdat
+    - auien descompdat
+    preterit:
+    - descompdè
+    - descompdès o descompdères
+    - descompdèc
+    - descompdèrem
+    - descompdèretz
+    - descompdèren
+    preterit anterior:
+    - auí descompdat
+    - auís descompdat
+    - auec descompdat
+    - auérem descompdat
+    - auéretz descompdat
+    - auren descompdat
+    futur:
+    - descompdarè
+    - descompdaràs
+    - descompdarà
+    - descompdaram
+    - descompdaratz
+    - descompdaràn
+    futur anterior:
+    - aurè descompdat
+    - auràs descompdat
+    - aurà descompdat
+    - aurem descompdat
+    - auretz descompdat
+    - auràn descompdat
+  subjunctiu:
+    present:
+    - descompdaria
+    - descompdaries
+    - descompdarie
+    - descompdaríem
+    - descompdaríetz
+    - descompdarien
+    passat compausat:
+    - auria descompdat
+    - auries descompdat
+    - aurie descompdat
+    - auríem descompdat
+    - auríetz descompdat
+    - aurien descompdat
+  imperatiu:
+    present:
+    - descompda
+    - descompdes
+    - descompde
+    - descompdem
+    - descompdetz
+    - descompden
+    passat compausat:
+    - aja descompdat
+    - ages descompdat
+    - age descompdat
+    - ajam descompdat
+    - ajatz descompdat
+    - agen descompdat
+    imperfècte:
+    - descompdèssa
+    - descompdèsses
+    - descompdèsse
+    - descompdèssem
+    - descompdèssetz
+    - descompdèssen
+    plus-que-perfècte:
+    - auessa descompdat
+    - auesses descompdat
+    - auesse descompdat
+    - auéssem descompdat
+    - auéssetz descompdat
+    - auessen descompdat
+notes: ''

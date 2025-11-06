@@ -1,0 +1,105 @@
+verb: revelar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - reveli
+    - reveles
+    - revele
+    - revelam
+    - revelatz
+    - revelen
+    passat compausat:
+    - è revelat
+    - as revelat
+    - a revelat
+    - auem revelat
+    - auetz revelat
+    - an revelat
+    imperfècte:
+    - revelaua o revelava
+    - revelaues o revelaves
+    - revelaue o revelave
+    - revelàuem o revelàvem
+    - revelàuetz o revelàvetz
+    - revelauen o revelaven
+    plus-que-perfècte:
+    - auia revelat
+    - auies revelat
+    - auie revelat
+    - auíem revelat
+    - auíetz revelat
+    - auien revelat
+    preterit:
+    - revelè
+    - revelès o revelères
+    - revelèc
+    - revelèrem
+    - revelèretz
+    - revelèren
+    preterit anterior:
+    - auí revelat
+    - auís revelat
+    - auec revelat
+    - auérem revelat
+    - auéretz revelat
+    - auren revelat
+    futur:
+    - revelarè
+    - revelaràs
+    - revelarà
+    - revelaram
+    - revelaratz
+    - revelaràn
+    futur anterior:
+    - aurè revelat
+    - auràs revelat
+    - aurà revelat
+    - aurem revelat
+    - auretz revelat
+    - auràn revelat
+  subjunctiu:
+    present:
+    - revelaria
+    - revelaries
+    - revelarie
+    - revelaríem
+    - revelaríetz
+    - revelarien
+    passat compausat:
+    - auria revelat
+    - auries revelat
+    - aurie revelat
+    - auríem revelat
+    - auríetz revelat
+    - aurien revelat
+  imperatiu:
+    present:
+    - revela
+    - reveles
+    - revele
+    - revelem
+    - reveletz
+    - revelen
+    passat compausat:
+    - aja revelat
+    - ages revelat
+    - age revelat
+    - ajam revelat
+    - ajatz revelat
+    - agen revelat
+    imperfècte:
+    - revelèssa
+    - revelèsses
+    - revelèsse
+    - revelèssem
+    - revelèssetz
+    - revelèssen
+    plus-que-perfècte:
+    - auessa revelat
+    - auesses revelat
+    - auesse revelat
+    - auéssem revelat
+    - auéssetz revelat
+    - auessen revelat
+notes: ''

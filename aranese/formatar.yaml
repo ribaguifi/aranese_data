@@ -1,0 +1,105 @@
+verb: formatar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - formati
+    - formates
+    - formate
+    - formatam
+    - formatatz
+    - formaten
+    passat compausat:
+    - è formatat
+    - as formatat
+    - a formatat
+    - auem formatat
+    - auetz formatat
+    - an formatat
+    imperfècte:
+    - formataua o formatava
+    - formataues o formataves
+    - formataue o formatave
+    - formatàuem o formatàvem
+    - formatàuetz o formatàvetz
+    - formatauen o formataven
+    plus-que-perfècte:
+    - auia formatat
+    - auies formatat
+    - auie formatat
+    - auíem formatat
+    - auíetz formatat
+    - auien formatat
+    preterit:
+    - formatè
+    - formatès o formatères
+    - formatèc
+    - formatèrem
+    - formatèretz
+    - formatèren
+    preterit anterior:
+    - auí formatat
+    - auís formatat
+    - auec formatat
+    - auérem formatat
+    - auéretz formatat
+    - auren formatat
+    futur:
+    - formatarè
+    - formataràs
+    - formatarà
+    - formataram
+    - formataratz
+    - formataràn
+    futur anterior:
+    - aurè formatat
+    - auràs formatat
+    - aurà formatat
+    - aurem formatat
+    - auretz formatat
+    - auràn formatat
+  subjunctiu:
+    present:
+    - formataria
+    - formataries
+    - formatarie
+    - formataríem
+    - formataríetz
+    - formatarien
+    passat compausat:
+    - auria formatat
+    - auries formatat
+    - aurie formatat
+    - auríem formatat
+    - auríetz formatat
+    - aurien formatat
+  imperatiu:
+    present:
+    - formata
+    - formates
+    - formate
+    - formatem
+    - formatetz
+    - formaten
+    passat compausat:
+    - aja formatat
+    - ages formatat
+    - age formatat
+    - ajam formatat
+    - ajatz formatat
+    - agen formatat
+    imperfècte:
+    - formatèssa
+    - formatèsses
+    - formatèsse
+    - formatèssem
+    - formatèssetz
+    - formatèssen
+    plus-que-perfècte:
+    - auessa formatat
+    - auesses formatat
+    - auesse formatat
+    - auéssem formatat
+    - auéssetz formatat
+    - auessen formatat
+notes: ''

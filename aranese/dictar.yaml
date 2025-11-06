@@ -1,0 +1,105 @@
+verb: dictar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - dicti
+    - dictes
+    - dicte
+    - dictam
+    - dictatz
+    - dicten
+    passat compausat:
+    - è dictat
+    - as dictat
+    - a dictat
+    - auem dictat
+    - auetz dictat
+    - an dictat
+    imperfècte:
+    - dictaua o dictava
+    - dictaues o dictaves
+    - dictaue o dictave
+    - dictàuem o dictàvem
+    - dictàuetz o dictàvetz
+    - dictauen o dictaven
+    plus-que-perfècte:
+    - auia dictat
+    - auies dictat
+    - auie dictat
+    - auíem dictat
+    - auíetz dictat
+    - auien dictat
+    preterit:
+    - dictè
+    - dictès o dictères
+    - dictèc
+    - dictèrem
+    - dictèretz
+    - dictèren
+    preterit anterior:
+    - auí dictat
+    - auís dictat
+    - auec dictat
+    - auérem dictat
+    - auéretz dictat
+    - auren dictat
+    futur:
+    - dictarè
+    - dictaràs
+    - dictarà
+    - dictaram
+    - dictaratz
+    - dictaràn
+    futur anterior:
+    - aurè dictat
+    - auràs dictat
+    - aurà dictat
+    - aurem dictat
+    - auretz dictat
+    - auràn dictat
+  subjunctiu:
+    present:
+    - dictaria
+    - dictaries
+    - dictarie
+    - dictaríem
+    - dictaríetz
+    - dictarien
+    passat compausat:
+    - auria dictat
+    - auries dictat
+    - aurie dictat
+    - auríem dictat
+    - auríetz dictat
+    - aurien dictat
+  imperatiu:
+    present:
+    - dicta
+    - dictes
+    - dicte
+    - dictem
+    - dictetz
+    - dicten
+    passat compausat:
+    - aja dictat
+    - ages dictat
+    - age dictat
+    - ajam dictat
+    - ajatz dictat
+    - agen dictat
+    imperfècte:
+    - dictèssa
+    - dictèsses
+    - dictèsse
+    - dictèssem
+    - dictèssetz
+    - dictèssen
+    plus-que-perfècte:
+    - auessa dictat
+    - auesses dictat
+    - auesse dictat
+    - auéssem dictat
+    - auéssetz dictat
+    - auessen dictat
+notes: ''

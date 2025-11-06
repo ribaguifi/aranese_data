@@ -1,0 +1,105 @@
+verb: preexistir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - preexistisqui
+    - preexistisses
+    - preexistís
+    - preexistim
+    - preexistitz
+    - preexistissen
+    passat compausat:
+    - è preexistit
+    - as preexistit
+    - a preexistit
+    - auem preexistit
+    - auetz preexistit
+    - an preexistit
+    imperfècte:
+    - preexistia o preexistiva
+    - preexisties o preexistives
+    - preexistie o preexistive
+    - preexistíem o preexistívem
+    - preexistíetz o preexistívetz
+    - preexistien o preexistiven
+    plus-que-perfècte:
+    - auia preexistit
+    - auies preexistit
+    - auie preexistit
+    - auíem preexistit
+    - auíetz preexistit
+    - auien preexistit
+    preterit:
+    - preexistí
+    - preexistís o preexistires
+    - preexistic
+    - preexistírem
+    - preexistíretz
+    - preexistiren
+    preterit anterior:
+    - auí preexistit
+    - auís preexistit
+    - auec preexistit
+    - auérem preexistit
+    - auéretz preexistit
+    - auren preexistit
+    futur:
+    - preexistirè
+    - preexistiràs
+    - preexistirà
+    - preexistiram
+    - preexistiratz
+    - preexistiràn
+    futur anterior:
+    - aurè preexistit
+    - auràs preexistit
+    - aurà preexistit
+    - aurem preexistit
+    - auretz preexistit
+    - auràn preexistit
+  subjunctiu:
+    present:
+    - preexistiria
+    - preexistiries
+    - preexistirie
+    - preexistiríem
+    - preexistiríetz
+    - preexistirien
+    passat compausat:
+    - auria preexistit
+    - auries preexistit
+    - aurie preexistit
+    - auríem preexistit
+    - auríetz preexistit
+    - aurien preexistit
+  imperatiu:
+    present:
+    - preexistisca
+    - preexistisques
+    - preexistisque
+    - preexistigam
+    - preexistigatz
+    - preexistisquen
+    passat compausat:
+    - aja preexistit
+    - ages preexistit
+    - age preexistit
+    - ajam preexistit
+    - ajatz preexistit
+    - agen preexistit
+    imperfècte:
+    - preexistissa
+    - preexistisses
+    - preexistisse
+    - preexistíssem
+    - preexistíssetz
+    - preexistissen
+    plus-que-perfècte:
+    - auessa preexistit
+    - auesses preexistit
+    - auesse preexistit
+    - auéssem preexistit
+    - auéssetz preexistit
+    - auessen preexistit
+notes: ''

@@ -1,0 +1,105 @@
+verb: rasclar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - rascli
+    - rascles
+    - rascle
+    - rasclam
+    - rasclatz
+    - rasclen
+    passat compausat:
+    - è rasclat
+    - as rasclat
+    - a rasclat
+    - auem rasclat
+    - auetz rasclat
+    - an rasclat
+    imperfècte:
+    - rasclaua o rasclava
+    - rasclaues o rasclaves
+    - rasclaue o rasclave
+    - rasclàuem o rasclàvem
+    - rasclàuetz o rasclàvetz
+    - rasclauen o rasclaven
+    plus-que-perfècte:
+    - auia rasclat
+    - auies rasclat
+    - auie rasclat
+    - auíem rasclat
+    - auíetz rasclat
+    - auien rasclat
+    preterit:
+    - rasclè
+    - rasclès o rasclères
+    - rasclèc
+    - rasclèrem
+    - rasclèretz
+    - rasclèren
+    preterit anterior:
+    - auí rasclat
+    - auís rasclat
+    - auec rasclat
+    - auérem rasclat
+    - auéretz rasclat
+    - auren rasclat
+    futur:
+    - rasclarè
+    - rasclaràs
+    - rasclarà
+    - rasclaram
+    - rasclaratz
+    - rasclaràn
+    futur anterior:
+    - aurè rasclat
+    - auràs rasclat
+    - aurà rasclat
+    - aurem rasclat
+    - auretz rasclat
+    - auràn rasclat
+  subjunctiu:
+    present:
+    - rasclaria
+    - rasclaries
+    - rasclarie
+    - rasclaríem
+    - rasclaríetz
+    - rasclarien
+    passat compausat:
+    - auria rasclat
+    - auries rasclat
+    - aurie rasclat
+    - auríem rasclat
+    - auríetz rasclat
+    - aurien rasclat
+  imperatiu:
+    present:
+    - rascla
+    - rascles
+    - rascle
+    - rasclem
+    - rascletz
+    - rasclen
+    passat compausat:
+    - aja rasclat
+    - ages rasclat
+    - age rasclat
+    - ajam rasclat
+    - ajatz rasclat
+    - agen rasclat
+    imperfècte:
+    - rasclèssa
+    - rasclèsses
+    - rasclèsse
+    - rasclèssem
+    - rasclèssetz
+    - rasclèssen
+    plus-que-perfècte:
+    - auessa rasclat
+    - auesses rasclat
+    - auesse rasclat
+    - auéssem rasclat
+    - auéssetz rasclat
+    - auessen rasclat
+notes: ''

@@ -1,0 +1,105 @@
+verb: dessenhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - dessenhi
+    - dessenhes
+    - dessenhe
+    - dessenham
+    - dessenhatz
+    - dessenhen
+    passat compausat:
+    - è dessenhat
+    - as dessenhat
+    - a dessenhat
+    - auem dessenhat
+    - auetz dessenhat
+    - an dessenhat
+    imperfècte:
+    - dessenhaua o dessenhava
+    - dessenhaues o dessenhaves
+    - dessenhaue o dessenhave
+    - dessenhàuem o dessenhàvem
+    - dessenhàuetz o dessenhàvetz
+    - dessenhauen o dessenhaven
+    plus-que-perfècte:
+    - auia dessenhat
+    - auies dessenhat
+    - auie dessenhat
+    - auíem dessenhat
+    - auíetz dessenhat
+    - auien dessenhat
+    preterit:
+    - dessenhè
+    - dessenhès o dessenhères
+    - dessenhèc
+    - dessenhèrem
+    - dessenhèretz
+    - dessenhèren
+    preterit anterior:
+    - auí dessenhat
+    - auís dessenhat
+    - auec dessenhat
+    - auérem dessenhat
+    - auéretz dessenhat
+    - auren dessenhat
+    futur:
+    - dessenharè
+    - dessenharàs
+    - dessenharà
+    - dessenharam
+    - dessenharatz
+    - dessenharàn
+    futur anterior:
+    - aurè dessenhat
+    - auràs dessenhat
+    - aurà dessenhat
+    - aurem dessenhat
+    - auretz dessenhat
+    - auràn dessenhat
+  subjunctiu:
+    present:
+    - dessenharia
+    - dessenharies
+    - dessenharie
+    - dessenharíem
+    - dessenharíetz
+    - dessenharien
+    passat compausat:
+    - auria dessenhat
+    - auries dessenhat
+    - aurie dessenhat
+    - auríem dessenhat
+    - auríetz dessenhat
+    - aurien dessenhat
+  imperatiu:
+    present:
+    - dessenha
+    - dessenhes
+    - dessenhe
+    - dessenhem
+    - dessenhetz
+    - dessenhen
+    passat compausat:
+    - aja dessenhat
+    - ages dessenhat
+    - age dessenhat
+    - ajam dessenhat
+    - ajatz dessenhat
+    - agen dessenhat
+    imperfècte:
+    - dessenhèssa
+    - dessenhèsses
+    - dessenhèsse
+    - dessenhèssem
+    - dessenhèssetz
+    - dessenhèssen
+    plus-que-perfècte:
+    - auessa dessenhat
+    - auesses dessenhat
+    - auesse dessenhat
+    - auéssem dessenhat
+    - auéssetz dessenhat
+    - auessen dessenhat
+notes: ''

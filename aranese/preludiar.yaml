@@ -1,0 +1,105 @@
+verb: preludiar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - prelúdii
+    - prelúdies
+    - prelúdie
+    - preludiam
+    - preludiatz
+    - prelúdien
+    passat compausat:
+    - è preludiat
+    - as preludiat
+    - a preludiat
+    - auem preludiat
+    - auetz preludiat
+    - an preludiat
+    imperfècte:
+    - preludiaua o preludiava
+    - preludiaes o preludiaves
+    - preludiae o preludiave
+    - preludiàuem o preludiàvem
+    - preludiàuetz o preludiàvetz
+    - preludiauen o preludiaven
+    plus-que-perfècte:
+    - auia preludiat
+    - auies preludiat
+    - auie preludiat
+    - auíem preludiat
+    - auíetz preludiat
+    - auien preludiat
+    preterit:
+    - preludiè
+    - preludiès o preludières
+    - preludièc
+    - preludièrem
+    - preludièretz
+    - preludièren
+    preterit anterior:
+    - auí preludiat
+    - auís preludiat
+    - auec preludiat
+    - auérem preludiat
+    - auéretz preludiat
+    - auren preludiat
+    futur:
+    - preludiarè
+    - preludiaràs
+    - preludiarà
+    - preludiaram
+    - preludiaratz
+    - preludiaràn
+    futur anterior:
+    - aurè preludiat
+    - auràs preludiat
+    - aurà preludiat
+    - aurem preludiat
+    - auretz preludiat
+    - auràn preludiat
+  subjunctiu:
+    present:
+    - preludiaria
+    - preludiaries
+    - preludiarie
+    - preludiaríem
+    - preludiaríetz
+    - preludiarien
+    passat compausat:
+    - auria preludiat
+    - auries preludiat
+    - aurie preludiat
+    - auríem preludiat
+    - auríetz preludiat
+    - aurien preludiat
+  imperatiu:
+    present:
+    - prelúdia
+    - prelúdies
+    - prelúdie
+    - preludiem
+    - preludietz
+    - prelúdien
+    passat compausat:
+    - aja preludiat
+    - ages preludiat
+    - age preludiat
+    - ajam preludiat
+    - ajatz preludiat
+    - agen preludiat
+    imperfècte:
+    - preludièssa
+    - preludièsses
+    - preludièsse
+    - preludièssem
+    - preludièssetz
+    - preludièssen
+    plus-que-perfècte:
+    - auessa preludiat
+    - auesses preludiat
+    - auesse preludiat
+    - auéssem preludiat
+    - auéssetz preludiat
+    - auessen preludiat
+notes: ''

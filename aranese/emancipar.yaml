@@ -1,0 +1,105 @@
+verb: emancipar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - emancipi
+    - emancipes
+    - emancipe
+    - emancipam
+    - emancipatz
+    - emancipen
+    passat compausat:
+    - è emancipat
+    - as emancipat
+    - a emancipat
+    - auem emancipat
+    - auetz emancipat
+    - an emancipat
+    imperfècte:
+    - emancipaua o emancipava
+    - emancipaues o emancipaves
+    - emancipaue o emancipave
+    - emancipàuem o emancipàvem
+    - emancipàuetz o emancipàvetz
+    - emancipauen o emancipaven
+    plus-que-perfècte:
+    - auia emancipat
+    - auies emancipat
+    - auie emancipat
+    - auíem emancipat
+    - auíetz emancipat
+    - auien emancipat
+    preterit:
+    - emancipè
+    - emancipès o emancipères
+    - emancipèc
+    - emancipèrem
+    - emancipèretz
+    - emancipèren
+    preterit anterior:
+    - auí emancipat
+    - auís emancipat
+    - auec emancipat
+    - auérem emancipat
+    - auéretz emancipat
+    - auren emancipat
+    futur:
+    - emanciparè
+    - emanciparàs
+    - emanciparà
+    - emanciparam
+    - emanciparatz
+    - emanciparàn
+    futur anterior:
+    - aurè emancipat
+    - auràs emancipat
+    - aurà emancipat
+    - aurem emancipat
+    - auretz emancipat
+    - auràn emancipat
+  subjunctiu:
+    present:
+    - emanciparia
+    - emanciparies
+    - emanciparie
+    - emanciparíem
+    - emanciparíetz
+    - emanciparien
+    passat compausat:
+    - auria emancipat
+    - auries emancipat
+    - aurie emancipat
+    - auríem emancipat
+    - auríetz emancipat
+    - aurien emancipat
+  imperatiu:
+    present:
+    - emancipa
+    - emancipes
+    - emancipe
+    - emancipem
+    - emancipetz
+    - emancipen
+    passat compausat:
+    - aja emancipat
+    - ages emancipat
+    - age emancipat
+    - ajam emancipat
+    - ajatz emancipat
+    - agen emancipat
+    imperfècte:
+    - emancipèssa
+    - emancipèsses
+    - emancipèsse
+    - emancipèssem
+    - emancipèssetz
+    - emancipèssen
+    plus-que-perfècte:
+    - auessa emancipat
+    - auesses emancipat
+    - auesse emancipat
+    - auéssem emancipat
+    - auéssetz emancipat
+    - auessen emancipat
+notes: ''

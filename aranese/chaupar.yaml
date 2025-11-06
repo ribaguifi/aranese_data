@@ -1,0 +1,105 @@
+verb: chaupar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - chaupi
+    - chaupes
+    - chaupe
+    - chaupam
+    - chaupatz
+    - chaupen
+    passat compausat:
+    - è chaupat
+    - as chaupat
+    - a chaupat
+    - auem chaupat
+    - auetz chaupat
+    - an chaupat
+    imperfècte:
+    - chaupaua o chaupava
+    - chaupaues o chaupaves
+    - chaupaue o chaupave
+    - chaupàuem o chaupàvem
+    - chaupàuetz o chaupàvetz
+    - chaupauen o chaupaven
+    plus-que-perfècte:
+    - auia chaupat
+    - auies chaupat
+    - auie chaupat
+    - auíem chaupat
+    - auíetz chaupat
+    - auien chaupat
+    preterit:
+    - chaupè
+    - chaupès o chaupères
+    - chaupèc
+    - chaupèrem
+    - chaupèretz
+    - chaupèren
+    preterit anterior:
+    - auí chaupat
+    - auís chaupat
+    - auec chaupat
+    - auérem chaupat
+    - auéretz chaupat
+    - auren chaupat
+    futur:
+    - chauparè
+    - chauparàs
+    - chauparà
+    - chauparam
+    - chauparatz
+    - chauparàn
+    futur anterior:
+    - aurè chaupat
+    - auràs chaupat
+    - aurà chaupat
+    - aurem chaupat
+    - auretz chaupat
+    - auràn chaupat
+  subjunctiu:
+    present:
+    - chauparia
+    - chauparies
+    - chauparie
+    - chauparíem
+    - chauparíetz
+    - chauparien
+    passat compausat:
+    - auria chaupat
+    - auries chaupat
+    - aurie chaupat
+    - auríem chaupat
+    - auríetz chaupat
+    - aurien chaupat
+  imperatiu:
+    present:
+    - chaupa
+    - chaupes
+    - chaupe
+    - chaupem
+    - chaupetz
+    - chaupen
+    passat compausat:
+    - aja chaupat
+    - ages chaupat
+    - age chaupat
+    - ajam chaupat
+    - ajatz chaupat
+    - agen chaupat
+    imperfècte:
+    - chaupèssa
+    - chaupèsses
+    - chaupèsse
+    - chaupèssem
+    - chaupèssetz
+    - chaupèssen
+    plus-que-perfècte:
+    - auessa chaupat
+    - auesses chaupat
+    - auesse chaupat
+    - auéssem chaupat
+    - auéssetz chaupat
+    - auessen chaupat
+notes: ''

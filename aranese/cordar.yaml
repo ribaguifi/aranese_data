@@ -1,0 +1,105 @@
+verb: cordar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - còrdi
+    - còrdes
+    - còrde
+    - cordam
+    - cordatz
+    - còrden
+    passat compausat:
+    - è cordat
+    - as cordat
+    - a cordat
+    - auem cordat
+    - auetz cordat
+    - an cordat
+    imperfècte:
+    - cordaua o cordava
+    - cordaues o cordaves
+    - cordaue o cordave
+    - cordàuem o cordàvem
+    - cordàuetz o cordàvetz
+    - cordauen o cordaven
+    plus-que-perfècte:
+    - auia cordat
+    - auies cordat
+    - auie cordat
+    - auíem cordat
+    - auíetz cordat
+    - auien cordat
+    preterit:
+    - cordè
+    - cordès o cordères
+    - cordèc
+    - cordèrem
+    - cordèretz
+    - cordèren
+    preterit anterior:
+    - auí cordat
+    - auís cordat
+    - auec cordat
+    - auérem cordat
+    - auéretz cordat
+    - auren cordat
+    futur:
+    - cordarè
+    - cordaràs
+    - cordarà
+    - cordaram
+    - cordaratz
+    - cordaràn
+    futur anterior:
+    - aurè cordat
+    - auràs cordat
+    - aurà cordat
+    - aurem cordat
+    - auretz cordat
+    - auràn cordat
+  subjunctiu:
+    present:
+    - cordaria
+    - cordaries
+    - cordarie
+    - cordaríem
+    - cordaríetz
+    - cordarien
+    passat compausat:
+    - auria cordat
+    - auries cordat
+    - aurie cordat
+    - auríem cordat
+    - auríetz cordat
+    - aurien cordat
+  imperatiu:
+    present:
+    - còrda
+    - còrdes
+    - còrde
+    - cordem
+    - cordetz
+    - còrden
+    passat compausat:
+    - aja cordat
+    - ages cordat
+    - age cordat
+    - ajam cordat
+    - ajatz cordat
+    - agen cordat
+    imperfècte:
+    - cordèssa
+    - cordèsses
+    - cordèsse
+    - cordèssem
+    - cordèssetz
+    - cordèssen
+    plus-que-perfècte:
+    - auessa cordat
+    - auesses cordat
+    - auesse cordat
+    - auéssem cordat
+    - auéssetz cordat
+    - auessen cordat
+notes: ''

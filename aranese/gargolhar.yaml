@@ -1,0 +1,105 @@
+verb: gargolhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - gargolhi
+    - gargolhes
+    - gargolhe
+    - gargolham
+    - gargolhatz
+    - gargolhen
+    passat compausat:
+    - è gargolhat
+    - as gargolhat
+    - a gargolhat
+    - auem gargolhat
+    - auetz gargolhat
+    - an gargolhat
+    imperfècte:
+    - gargolhaua o gargolhava
+    - gargolhaues o gargolhaves
+    - gargolhaue o gargolhave
+    - gargolhàuem o gargolhàvem
+    - gargolhàuetz o gargolhàvetz
+    - gargolhauen o gargolhaven
+    plus-que-perfècte:
+    - auia gargolhat
+    - auies gargolhat
+    - auie gargolhat
+    - auíem gargolhat
+    - auíetz gargolhat
+    - auien gargolhat
+    preterit:
+    - gargolhè
+    - gargolhès o gargolhères
+    - gargolhèc
+    - gargolhèrem
+    - gargolhèretz
+    - gargolhèren
+    preterit anterior:
+    - auí gargolhat
+    - auís gargolhat
+    - auec gargolhat
+    - auérem gargolhat
+    - auéretz gargolhat
+    - auren gargolhat
+    futur:
+    - gargolharè
+    - gargolharàs
+    - gargolharà
+    - gargolharam
+    - gargolharatz
+    - gargolharàn
+    futur anterior:
+    - aurè gargolhat
+    - auràs gargolhat
+    - aurà gargolhat
+    - aurem gargolhat
+    - auretz gargolhat
+    - auràn gargolhat
+  subjunctiu:
+    present:
+    - gargolharia
+    - gargolharies
+    - gargolharie
+    - gargolharíem
+    - gargolharíetz
+    - gargolharien
+    passat compausat:
+    - auria gargolhat
+    - auries gargolhat
+    - aurie gargolhat
+    - auríem gargolhat
+    - auríetz gargolhat
+    - aurien gargolhat
+  imperatiu:
+    present:
+    - gargolha
+    - gargolhes
+    - gargolhe
+    - gargolhem
+    - gargolhetz
+    - gargolhen
+    passat compausat:
+    - aja gargolhat
+    - ages gargolhat
+    - age gargolhat
+    - ajam gargolhat
+    - ajatz gargolhat
+    - agen gargolhat
+    imperfècte:
+    - gargolhèssa
+    - gargolhèsses
+    - gargolhèsse
+    - gargolhèssem
+    - gargolhèssetz
+    - gargolhèssen
+    plus-que-perfècte:
+    - auessa gargolhat
+    - auesses gargolhat
+    - auesse gargolhat
+    - auéssem gargolhat
+    - auéssetz gargolhat
+    - auessen gargolhat
+notes: ''

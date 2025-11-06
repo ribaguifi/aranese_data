@@ -1,0 +1,105 @@
+verb: erigir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - erigisqui
+    - erigisses
+    - erigís
+    - erigim
+    - erigitz
+    - erigissen
+    passat compausat:
+    - è erigit
+    - as erigit
+    - a erigit
+    - auem erigit
+    - auetz erigit
+    - an erigit
+    imperfècte:
+    - erigia o erigiva
+    - erigies o erigives
+    - erigie o erigive
+    - erigíem o erigívem
+    - erigíetz o erigívetz
+    - erigien o erigiven
+    plus-que-perfècte:
+    - auia erigit
+    - auies erigit
+    - auie erigit
+    - auíem erigit
+    - auíetz erigit
+    - auien erigit
+    preterit:
+    - erigí
+    - erigís o erigires
+    - erigic
+    - erigírem
+    - erigíretz
+    - erigiren
+    preterit anterior:
+    - auí erigit
+    - auís erigit
+    - auec erigit
+    - auérem erigit
+    - auéretz erigit
+    - auren erigit
+    futur:
+    - erigirè
+    - erigiràs
+    - erigirà
+    - erigiram
+    - erigiratz
+    - erigiràn
+    futur anterior:
+    - aurè erigit
+    - auràs erigit
+    - aurà erigit
+    - aurem erigit
+    - auretz erigit
+    - auràn erigit
+  subjunctiu:
+    present:
+    - erigiria
+    - erigiries
+    - erigirie
+    - erigiríem
+    - erigiríetz
+    - erigirien
+    passat compausat:
+    - auria erigit
+    - auries erigit
+    - aurie erigit
+    - auríem erigit
+    - auríetz erigit
+    - aurien erigit
+  imperatiu:
+    present:
+    - erigisca
+    - erigisques
+    - erigisque
+    - erigigam
+    - erigigatz
+    - erigisquen
+    passat compausat:
+    - aja erigit
+    - ages erigit
+    - age erigit
+    - ajam erigit
+    - ajatz erigit
+    - agen erigit
+    imperfècte:
+    - erigissa
+    - erigisses
+    - erigisse
+    - erigíssem
+    - erigíssetz
+    - erigissen
+    plus-que-perfècte:
+    - auessa erigit
+    - auesses erigit
+    - auesse erigit
+    - auéssem erigit
+    - auéssetz erigit
+    - auessen erigit
+notes: ''

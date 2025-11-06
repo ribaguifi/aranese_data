@@ -1,0 +1,105 @@
+verb: expirar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - expiri
+    - expires
+    - expire
+    - expiram
+    - expiratz
+    - expiren
+    passat compausat:
+    - è expirat
+    - as expirat
+    - a expirat
+    - auem expirat
+    - auetz expirat
+    - an expirat
+    imperfècte:
+    - expiraua o expirava
+    - expiraues o expiraves
+    - expiraue o expirave
+    - expiràuem o expiràvem
+    - expiràuetz o expiràvetz
+    - expirauen o expiraven
+    plus-que-perfècte:
+    - auia expirat
+    - auies expirat
+    - auie expirat
+    - auíem expirat
+    - auíetz expirat
+    - auien expirat
+    preterit:
+    - expirè
+    - expirès o expirères
+    - expirèc
+    - expirèrem
+    - expirèretz
+    - expirèren
+    preterit anterior:
+    - auí expirat
+    - auís expirat
+    - auec expirat
+    - auérem expirat
+    - auéretz expirat
+    - auren expirat
+    futur:
+    - expirarè
+    - expiraràs
+    - expirarà
+    - expiraram
+    - expiraratz
+    - expiraràn
+    futur anterior:
+    - aurè expirat
+    - auràs expirat
+    - aurà expirat
+    - aurem expirat
+    - auretz expirat
+    - auràn expirat
+  subjunctiu:
+    present:
+    - expiraria
+    - expiraries
+    - expirarie
+    - expiraríem
+    - expiraríetz
+    - expirarien
+    passat compausat:
+    - auria expirat
+    - auries expirat
+    - aurie expirat
+    - auríem expirat
+    - auríetz expirat
+    - aurien expirat
+  imperatiu:
+    present:
+    - expira
+    - expires
+    - expire
+    - expirem
+    - expiretz
+    - expiren
+    passat compausat:
+    - aja expirat
+    - ages expirat
+    - age expirat
+    - ajam expirat
+    - ajatz expirat
+    - agen expirat
+    imperfècte:
+    - expirèssa
+    - expirèsses
+    - expirèsse
+    - expirèssem
+    - expirèssetz
+    - expirèssen
+    plus-que-perfècte:
+    - auessa expirat
+    - auesses expirat
+    - auesse expirat
+    - auéssem expirat
+    - auéssetz expirat
+    - auessen expirat
+notes: ''

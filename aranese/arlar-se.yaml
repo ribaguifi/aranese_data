@@ -1,0 +1,105 @@
+verb: arlar-se
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - m' arli
+    - t' arles
+    - s' arle
+    - mos arlam
+    - vos arlatz
+    - s' arlen
+    passat compausat:
+    - m' è arlat
+    - t' as arlat
+    - s' a arlat
+    - mos auem arlat
+    - vos auetz arlat
+    - s' an arlat
+    imperfècte:
+    - m' arlaua o arlava
+    - t' arlaues o arlaves
+    - s' arlaue o arlave
+    - mos arlàuem o arlàvem
+    - vos arlàuetz o arlàvetz
+    - s' arlauen o arlaven
+    plus-que-perfècte:
+    - m' auia arlat
+    - t' auies arlat
+    - s' auie arlat
+    - mos auíem arlat
+    - vos auíetz arlat
+    - s' auien arlat
+    preterit:
+    - m' arlè
+    - t' arlès o arlères
+    - s' arlèc
+    - mos arlèrem
+    - vos arlèretz
+    - s' arlèren
+    preterit anterior:
+    - m' auí arlat
+    - t' auís arlat
+    - s' auec arlat
+    - mos auérem arlat
+    - vos auéretz arlat
+    - s' auren arlat
+    futur:
+    - m' arlarè
+    - t' arlaràs
+    - s' arlarà
+    - mos arlaram
+    - vos arlaratz
+    - s' arlaràn
+    futur anterior:
+    - m' aurè arlat
+    - t' auràs arlat
+    - s' aurà arlat
+    - mos aurem arlat
+    - vos auretz arlat
+    - s' auràn arlat
+  subjunctiu:
+    present:
+    - m' arlaria
+    - t' arlaries
+    - s' arlarie
+    - mos arlaríem
+    - vos arlaríetz
+    - s' arlarien
+    passat compausat:
+    - m' auria arlat
+    - t' auries arlat
+    - s' aurie arlat
+    - mos auríem arlat
+    - vos auríetz arlat
+    - s' aurien arlat
+  imperatiu:
+    present:
+    - m' arla
+    - t' arles
+    - s' arle
+    - mos arlem
+    - vos arletz
+    - s' arlen
+    passat compausat:
+    - m' aja arlat
+    - t' ages arlat
+    - s' age arlat
+    - mos ajam arlat
+    - vos ajatz arlat
+    - s' agen arlat
+    imperfècte:
+    - m' arlèssa
+    - t' arlèsses
+    - s' arlèsse
+    - mos arlèssem
+    - vos arlèssetz
+    - s' arlèssen
+    plus-que-perfècte:
+    - m' auessa arlat
+    - t' auesses arlat
+    - s' auesse arlat
+    - mos auéssem arlat
+    - vos auéssetz arlat
+    - s' auessen arlat
+notes: ''

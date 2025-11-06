@@ -1,0 +1,105 @@
+verb: confirmar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - confirmi
+    - confirmes
+    - confirme
+    - confirmam
+    - confirmatz
+    - confirmen
+    passat compausat:
+    - è confirmat
+    - as confirmat
+    - a confirmat
+    - auem confirmat
+    - auetz confirmat
+    - an confirmat
+    imperfècte:
+    - confirmaua o confirmava
+    - confirmaues o confirmaves
+    - confirmaue o confirmave
+    - confirmàuem o confirmàvem
+    - confirmàuetz o confirmàvetz
+    - confirmauen o confirmaven
+    plus-que-perfècte:
+    - auia confirmat
+    - auies confirmat
+    - auie confirmat
+    - auíem confirmat
+    - auíetz confirmat
+    - auien confirmat
+    preterit:
+    - confirmè
+    - confirmès o confirmères
+    - confirmèc
+    - confirmèrem
+    - confirmèretz
+    - confirmèren
+    preterit anterior:
+    - auí confirmat
+    - auís confirmat
+    - auec confirmat
+    - auérem confirmat
+    - auéretz confirmat
+    - auren confirmat
+    futur:
+    - confirmarè
+    - confirmaràs
+    - confirmarà
+    - confirmaram
+    - confirmaratz
+    - confirmaràn
+    futur anterior:
+    - aurè confirmat
+    - auràs confirmat
+    - aurà confirmat
+    - aurem confirmat
+    - auretz confirmat
+    - auràn confirmat
+  subjunctiu:
+    present:
+    - confirmaria
+    - confirmaries
+    - confirmarie
+    - confirmaríem
+    - confirmaríetz
+    - confirmarien
+    passat compausat:
+    - auria confirmat
+    - auries confirmat
+    - aurie confirmat
+    - auríem confirmat
+    - auríetz confirmat
+    - aurien confirmat
+  imperatiu:
+    present:
+    - confirma
+    - confirmes
+    - confirme
+    - confirmem
+    - confirmetz
+    - confirmen
+    passat compausat:
+    - aja confirmat
+    - ages confirmat
+    - age confirmat
+    - ajam confirmat
+    - ajatz confirmat
+    - agen confirmat
+    imperfècte:
+    - confirmèssa
+    - confirmèsses
+    - confirmèsse
+    - confirmèssem
+    - confirmèssetz
+    - confirmèssen
+    plus-que-perfècte:
+    - auessa confirmat
+    - auesses confirmat
+    - auesse confirmat
+    - auéssem confirmat
+    - auéssetz confirmat
+    - auessen confirmat
+notes: ''

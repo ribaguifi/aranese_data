@@ -1,0 +1,105 @@
+verb: agravar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - agravi
+    - agraves
+    - agrave
+    - agravam
+    - agravatz
+    - agraven
+    passat compausat:
+    - è agravat
+    - as agravat
+    - a agravat
+    - auem agravat
+    - auetz agravat
+    - an agravat
+    imperfècte:
+    - agravaua o agravava
+    - agravaues o agravaves
+    - agravaue o agravave
+    - agravàuem o agravàvem
+    - agravàuetz o agravàvetz
+    - agravauen o agravaven
+    plus-que-perfècte:
+    - auia agravat
+    - auies agravat
+    - auie agravat
+    - auíem agravat
+    - auíetz agravat
+    - auien agravat
+    preterit:
+    - agravè
+    - agravès o agravères
+    - agravèc
+    - agravèrem
+    - agravèretz
+    - agravèren
+    preterit anterior:
+    - auí agravat
+    - auís agravat
+    - auec agravat
+    - auérem agravat
+    - auéretz agravat
+    - auren agravat
+    futur:
+    - agravarè
+    - agravaràs
+    - agravarà
+    - agravaram
+    - agravaratz
+    - agravaràn
+    futur anterior:
+    - aurè agravat
+    - auràs agravat
+    - aurà agravat
+    - aurem agravat
+    - auretz agravat
+    - auràn agravat
+  subjunctiu:
+    present:
+    - agravaria
+    - agravaries
+    - agravarie
+    - agravaríem
+    - agravaríetz
+    - agravarien
+    passat compausat:
+    - auria agravat
+    - auries agravat
+    - aurie agravat
+    - auríem agravat
+    - auríetz agravat
+    - aurien agravat
+  imperatiu:
+    present:
+    - agrava
+    - agraves
+    - agrave
+    - agravem
+    - agravetz
+    - agraven
+    passat compausat:
+    - aja agravat
+    - ages agravat
+    - age agravat
+    - ajam agravat
+    - ajatz agravat
+    - agen agravat
+    imperfècte:
+    - agravèssa
+    - agravèsses
+    - agravèsse
+    - agravèssem
+    - agravèssetz
+    - agravèssen
+    plus-que-perfècte:
+    - auessa agravat
+    - auesses agravat
+    - auesse agravat
+    - auéssem agravat
+    - auéssetz agravat
+    - auessen agravat
+notes: ''

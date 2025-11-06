@@ -1,0 +1,105 @@
+verb: apeguir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - apeguisqui
+    - apeguisses
+    - apeguís
+    - apeguim
+    - apeguitz
+    - apeguissen
+    passat compausat:
+    - è apeguit
+    - as apeguit
+    - a apeguit
+    - auem apeguit
+    - auetz apeguit
+    - an apeguit
+    imperfècte:
+    - apeguia o apeguiva
+    - apeguies o apeguives
+    - apeguie o apeguive
+    - apeguíem o apeguívem
+    - apeguíetz o apeguívetz
+    - apeguien o apeguiven
+    plus-que-perfècte:
+    - auia apeguit
+    - auies apeguit
+    - auie apeguit
+    - auíem apeguit
+    - auíetz apeguit
+    - auien apeguit
+    preterit:
+    - apeguí
+    - apeguís o apeguires
+    - apeguic
+    - apeguírem
+    - apeguíretz
+    - apeguiren
+    preterit anterior:
+    - auí apeguit
+    - auís apeguit
+    - auec apeguit
+    - auérem apeguit
+    - auéretz apeguit
+    - auren apeguit
+    futur:
+    - apeguirè
+    - apeguiràs
+    - apeguirà
+    - apeguiram
+    - apeguiratz
+    - apeguiràn
+    futur anterior:
+    - aurè apeguit
+    - auràs apeguit
+    - aurà apeguit
+    - aurem apeguit
+    - auretz apeguit
+    - auràn apeguit
+  subjunctiu:
+    present:
+    - apeguiria
+    - apeguiries
+    - apeguirie
+    - apeguiríem
+    - apeguiríetz
+    - apeguirien
+    passat compausat:
+    - auria apeguit
+    - auries apeguit
+    - aurie apeguit
+    - auríem apeguit
+    - auríetz apeguit
+    - aurien apeguit
+  imperatiu:
+    present:
+    - apeguisca
+    - apeguisques
+    - apeguisque
+    - apeguigam
+    - apeguigatz
+    - apeguisquen
+    passat compausat:
+    - aja apeguit
+    - ages apeguit
+    - age apeguit
+    - ajam apeguit
+    - ajatz apeguit
+    - agen apeguit
+    imperfècte:
+    - apeguissa
+    - apeguisses
+    - apeguisse
+    - apeguíssem
+    - apeguíssetz
+    - apeguissen
+    plus-que-perfècte:
+    - auessa apeguit
+    - auesses apeguit
+    - auesse apeguit
+    - auéssem apeguit
+    - auéssetz apeguit
+    - auessen apeguit
+notes: ''

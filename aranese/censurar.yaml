@@ -1,0 +1,105 @@
+verb: censurar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - censuri
+    - censures
+    - censure
+    - censuram
+    - censuratz
+    - censuren
+    passat compausat:
+    - è censurat
+    - as censurat
+    - a censurat
+    - auem censurat
+    - auetz censurat
+    - an censurat
+    imperfècte:
+    - censuraua o censurava
+    - censuraues o censuraves
+    - censuraue o censurave
+    - censuràuem o censuràvem
+    - censuràuetz o censuràvetz
+    - censurauen o censuraven
+    plus-que-perfècte:
+    - auia censurat
+    - auies censurat
+    - auie censurat
+    - auíem censurat
+    - auíetz censurat
+    - auien censurat
+    preterit:
+    - censurè
+    - censurès o censurères
+    - censurèc
+    - censurèrem
+    - censurèretz
+    - censurèren
+    preterit anterior:
+    - auí censurat
+    - auís censurat
+    - auec censurat
+    - auérem censurat
+    - auéretz censurat
+    - auren censurat
+    futur:
+    - censurarè
+    - censuraràs
+    - censurarà
+    - censuraram
+    - censuraratz
+    - censuraràn
+    futur anterior:
+    - aurè censurat
+    - auràs censurat
+    - aurà censurat
+    - aurem censurat
+    - auretz censurat
+    - auràn censurat
+  subjunctiu:
+    present:
+    - censuraria
+    - censuraries
+    - censurarie
+    - censuraríem
+    - censuraríetz
+    - censurarien
+    passat compausat:
+    - auria censurat
+    - auries censurat
+    - aurie censurat
+    - auríem censurat
+    - auríetz censurat
+    - aurien censurat
+  imperatiu:
+    present:
+    - censura
+    - censures
+    - censure
+    - censurem
+    - censuretz
+    - censuren
+    passat compausat:
+    - aja censurat
+    - ages censurat
+    - age censurat
+    - ajam censurat
+    - ajatz censurat
+    - agen censurat
+    imperfècte:
+    - censurèssa
+    - censurèsses
+    - censurèsse
+    - censurèssem
+    - censurèssetz
+    - censurèssen
+    plus-que-perfècte:
+    - auessa censurat
+    - auesses censurat
+    - auesse censurat
+    - auéssem censurat
+    - auéssetz censurat
+    - auessen censurat
+notes: ''

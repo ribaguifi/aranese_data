@@ -1,0 +1,105 @@
+verb: irrigar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - irrigui
+    - irrigues
+    - irrigue
+    - irrigam
+    - irrigatz
+    - irriguen
+    passat compausat:
+    - è irrigat
+    - as irrigat
+    - a irrigat
+    - auem irrigat
+    - auetz irrigat
+    - an irrigat
+    imperfècte:
+    - irrigaua o irrigava
+    - irrigaues o irrigaves
+    - irrigaue o irrigave
+    - irrigàuem o irrigàvem
+    - irrigàuetz o irrigàvetz
+    - irrigauen o irrigaven
+    plus-que-perfècte:
+    - auia irrigat
+    - auies irrigat
+    - auie irrigat
+    - auíem irrigat
+    - auíetz irrigat
+    - auien irrigat
+    preterit:
+    - irriguè
+    - irriguès o irriguères
+    - irriguèc
+    - irriguèm
+    - irriguètz
+    - irriguèren
+    preterit anterior:
+    - auí irrigat
+    - auís irrigat
+    - auec irrigat
+    - auérem irrigat
+    - auéretz irrigat
+    - auren irrigat
+    futur:
+    - irrigarè
+    - irrigaràs
+    - irrigarà
+    - irrigaram
+    - irrigaratz
+    - irrigaràn
+    futur anterior:
+    - aurè irrigat
+    - auràs irrigat
+    - aurà irrigat
+    - aurem irrigat
+    - auretz irrigat
+    - auràn irrigat
+  subjunctiu:
+    present:
+    - irrigaria
+    - irrigaries
+    - irrigarie
+    - irrigaríem
+    - irrigaríetz
+    - irrigarien
+    passat compausat:
+    - auria irrigat
+    - auries irrigat
+    - aurie irrigat
+    - auríem irrigat
+    - auríetz irrigat
+    - aurien irrigat
+  imperatiu:
+    present:
+    - irriga
+    - irrigues
+    - irrigue
+    - irriguem
+    - irriguetz
+    - irriguen
+    passat compausat:
+    - aja irrigat
+    - ages irrigat
+    - age irrigat
+    - ajam irrigat
+    - ajatz irrigat
+    - agen irrigat
+    imperfècte:
+    - irriguèssa
+    - irriguèsses
+    - irriguèsse
+    - irriguèssem
+    - irriguèssetz
+    - irriguèssen
+    plus-que-perfècte:
+    - auessa irrigat
+    - auesses irrigat
+    - auesse irrigat
+    - auéssem irrigat
+    - auéssetz irrigat
+    - auessen irrigat
+notes: ''

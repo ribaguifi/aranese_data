@@ -1,0 +1,105 @@
+verb: convidar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - convidi
+    - convides
+    - convide
+    - convidam
+    - convidatz
+    - conviden
+    passat compausat:
+    - è convidat
+    - as convidat
+    - a convidat
+    - auem convidat
+    - auetz convidat
+    - an convidat
+    imperfècte:
+    - convidaua o convidava
+    - convidaues o convidaves
+    - convidaue o convidave
+    - convidàuem o convidàvem
+    - convidàuetz o convidàvetz
+    - convidauen o convidaven
+    plus-que-perfècte:
+    - auia convidat
+    - auies convidat
+    - auie convidat
+    - auíem convidat
+    - auíetz convidat
+    - auien convidat
+    preterit:
+    - convidè
+    - convidès o convidères
+    - convidèc
+    - convidèrem
+    - convidèretz
+    - convidèren
+    preterit anterior:
+    - auí convidat
+    - auís convidat
+    - auec convidat
+    - auérem convidat
+    - auéretz convidat
+    - auren convidat
+    futur:
+    - convidarè
+    - convidaràs
+    - convidarà
+    - convidaram
+    - convidaratz
+    - convidaràn
+    futur anterior:
+    - aurè convidat
+    - auràs convidat
+    - aurà convidat
+    - aurem convidat
+    - auretz convidat
+    - auràn convidat
+  subjunctiu:
+    present:
+    - convidaria
+    - convidaries
+    - convidarie
+    - convidaríem
+    - convidaríetz
+    - convidarien
+    passat compausat:
+    - auria convidat
+    - auries convidat
+    - aurie convidat
+    - auríem convidat
+    - auríetz convidat
+    - aurien convidat
+  imperatiu:
+    present:
+    - convida
+    - convides
+    - convide
+    - convidem
+    - convidetz
+    - conviden
+    passat compausat:
+    - aja convidat
+    - ages convidat
+    - age convidat
+    - ajam convidat
+    - ajatz convidat
+    - agen convidat
+    imperfècte:
+    - convidèssa
+    - convidèsses
+    - convidèsse
+    - convidèssem
+    - convidèssetz
+    - convidèssen
+    plus-que-perfècte:
+    - auessa convidat
+    - auesses convidat
+    - auesse convidat
+    - auéssem convidat
+    - auéssetz convidat
+    - auessen convidat
+notes: ''

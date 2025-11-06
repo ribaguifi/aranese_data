@@ -1,0 +1,105 @@
+verb: esgotar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - esgoti
+    - esgotes
+    - esgote
+    - esgotam
+    - esgotatz
+    - esgoten
+    passat compausat:
+    - è esgotat
+    - as esgotat
+    - a esgotat
+    - auem esgotat
+    - auetz esgotat
+    - an esgotat
+    imperfècte:
+    - esgotaua o esgotava
+    - esgotaues o esgotaves
+    - esgotaue o esgotave
+    - esgotàuem o esgotàvem
+    - esgotàuetz o esgotàvetz
+    - esgotauen o esgotaven
+    plus-que-perfècte:
+    - auia esgotat
+    - auies esgotat
+    - auie esgotat
+    - auíem esgotat
+    - auíetz esgotat
+    - auien esgotat
+    preterit:
+    - esgotè
+    - esgotès o esgotères
+    - esgotèc
+    - esgotèrem
+    - esgotèretz
+    - esgotèren
+    preterit anterior:
+    - auí esgotat
+    - auís esgotat
+    - auec esgotat
+    - auérem esgotat
+    - auéretz esgotat
+    - auren esgotat
+    futur:
+    - esgotarè
+    - esgotaràs
+    - esgotarà
+    - esgotaram
+    - esgotaratz
+    - esgotaràn
+    futur anterior:
+    - aurè esgotat
+    - auràs esgotat
+    - aurà esgotat
+    - aurem esgotat
+    - auretz esgotat
+    - auràn esgotat
+  subjunctiu:
+    present:
+    - esgotaria
+    - esgotaries
+    - esgotarie
+    - esgotaríem
+    - esgotaríetz
+    - esgotarien
+    passat compausat:
+    - auria esgotat
+    - auries esgotat
+    - aurie esgotat
+    - auríem esgotat
+    - auríetz esgotat
+    - aurien esgotat
+  imperatiu:
+    present:
+    - esgota
+    - esgotes
+    - esgote
+    - esgotem
+    - esgotetz
+    - esgoten
+    passat compausat:
+    - aja esgotat
+    - ages esgotat
+    - age esgotat
+    - ajam esgotat
+    - ajatz esgotat
+    - agen esgotat
+    imperfècte:
+    - esgotèssa
+    - esgotèsses
+    - esgotèsse
+    - esgotèssem
+    - esgotèssetz
+    - esgotèssen
+    plus-que-perfècte:
+    - auessa esgotat
+    - auesses esgotat
+    - auesse esgotat
+    - auéssem esgotat
+    - auéssetz esgotat
+    - auessen esgotat
+notes: ''

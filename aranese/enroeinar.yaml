@@ -1,0 +1,105 @@
+verb: enroeinar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - enroeini
+    - enroeines
+    - enroeine
+    - enroeinam
+    - enroeinatz
+    - enroeinen
+    passat compausat:
+    - è enroeinat
+    - as enroeinat
+    - a enroeinat
+    - auem enroeinat
+    - auetz enroeinat
+    - an enroeinat
+    imperfècte:
+    - enroeinaua o enroeinava
+    - enroeinaues o enroeinaves
+    - enroeinaue o enroeinave
+    - enroeinàuem o enroeinàvem
+    - enroeinàuetz o enroeinàvetz
+    - enroeinauen o enroeinaven
+    plus-que-perfècte:
+    - auia enroeinat
+    - auies enroeinat
+    - auie enroeinat
+    - auíem enroeinat
+    - auíetz enroeinat
+    - auien enroeinat
+    preterit:
+    - enroeinè
+    - enroeinès o enroeinères
+    - enroeinèc
+    - enroeinèrem
+    - enroeinèretz
+    - enroeinèren
+    preterit anterior:
+    - auí enroeinat
+    - auís enroeinat
+    - auec enroeinat
+    - auérem enroeinat
+    - auéretz enroeinat
+    - auren enroeinat
+    futur:
+    - enroeinarè
+    - enroeinaràs
+    - enroeinarà
+    - enroeinaram
+    - enroeinaratz
+    - enroeinaràn
+    futur anterior:
+    - aurè enroeinat
+    - auràs enroeinat
+    - aurà enroeinat
+    - aurem enroeinat
+    - auretz enroeinat
+    - auràn enroeinat
+  subjunctiu:
+    present:
+    - enroeinaria
+    - enroeinaries
+    - enroeinarie
+    - enroeinaríem
+    - enroeinaríetz
+    - enroeinarien
+    passat compausat:
+    - auria enroeinat
+    - auries enroeinat
+    - aurie enroeinat
+    - auríem enroeinat
+    - auríetz enroeinat
+    - aurien enroeinat
+  imperatiu:
+    present:
+    - enroeina
+    - enroeines
+    - enroeine
+    - enroeinem
+    - enroeinetz
+    - enroeinen
+    passat compausat:
+    - aja enroeinat
+    - ages enroeinat
+    - age enroeinat
+    - ajam enroeinat
+    - ajatz enroeinat
+    - agen enroeinat
+    imperfècte:
+    - enroeinèssa
+    - enroeinèsses
+    - enroeinèsse
+    - enroeinèssem
+    - enroeinèssetz
+    - enroeinèssen
+    plus-que-perfècte:
+    - auessa enroeinat
+    - auesses enroeinat
+    - auesse enroeinat
+    - auéssem enroeinat
+    - auéssetz enroeinat
+    - auessen enroeinat
+notes: ''

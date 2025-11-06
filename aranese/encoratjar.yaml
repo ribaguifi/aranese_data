@@ -1,0 +1,105 @@
+verb: encoratjar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - encoratgi
+    - encoratges
+    - encoratge
+    - encoratjam
+    - encoratjatz
+    - encoratgen
+    passat compausat:
+    - è encoratjat
+    - as encoratjat
+    - a encoratjat
+    - auem encoratjat
+    - auetz encoratjat
+    - an encoratjat
+    imperfècte:
+    - encoratjaua o encoratjava
+    - encoratjaues o encoratjaves
+    - encoratjaue o encoratjave
+    - encoratjàuem o encoratjàvem
+    - encoratjàuetz o encoratjàvetz
+    - encoratjauen o encoratjaven
+    plus-que-perfècte:
+    - auia encoratjat
+    - auies encoratjat
+    - auie encoratjat
+    - auíem encoratjat
+    - auíetz encoratjat
+    - auien encoratjat
+    preterit:
+    - encoratgè
+    - encoratgès o encoratgères
+    - encoratgèc
+    - encoratgèrem
+    - encoratgèretz
+    - encoratgèren
+    preterit anterior:
+    - auí encoratjat
+    - auís encoratjat
+    - auec encoratjat
+    - auérem encoratjat
+    - auéretz encoratjat
+    - auren encoratjat
+    futur:
+    - encoratjarè
+    - encoratjaràs
+    - encoratjarà
+    - encoratjaram
+    - encoratjaratz
+    - encoratjaràn
+    futur anterior:
+    - aurè encoratjat
+    - auràs encoratjat
+    - aurà encoratjat
+    - aurem encoratjat
+    - auretz encoratjat
+    - auràn encoratjat
+  subjunctiu:
+    present:
+    - encoratjaria
+    - encoratjaries
+    - encoratjarie
+    - encoratjaríem
+    - encoratjaríetz
+    - encoratjarien
+    passat compausat:
+    - auria encoratjat
+    - auries encoratjat
+    - aurie encoratjat
+    - auríem encoratjat
+    - auríetz encoratjat
+    - aurien encoratjat
+  imperatiu:
+    present:
+    - encoratja
+    - encoratges
+    - encoratge
+    - encoratgem
+    - encoratgetz
+    - encoratgen
+    passat compausat:
+    - aja encoratjat
+    - ages encoratjat
+    - age encoratjat
+    - ajam encoratjat
+    - ajatz encoratjat
+    - agen encoratjat
+    imperfècte:
+    - encoratgèssa
+    - encoratgèsses
+    - encoratgèsse
+    - encoratgèssem
+    - encoratgèssetz
+    - encoratgèssen
+    plus-que-perfècte:
+    - auessa encoratjat
+    - auesses encoratjat
+    - auesse encoratjat
+    - auéssem encoratjat
+    - auéssetz encoratjat
+    - auessen encoratjat
+notes: ''

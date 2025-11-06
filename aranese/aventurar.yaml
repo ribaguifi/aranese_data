@@ -1,0 +1,105 @@
+verb: aventurar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aventuri
+    - aventures
+    - aventure
+    - aventuram
+    - aventuratz
+    - aventuren
+    passat compausat:
+    - è aventurat
+    - as aventurat
+    - a aventurat
+    - auem aventurat
+    - auetz aventurat
+    - an aventurat
+    imperfècte:
+    - aventuraua o aventurava
+    - aventuraues o aventuraves
+    - aventuraue o aventurave
+    - aventuràuem o aventuràvem
+    - aventuràuetz o aventuràvetz
+    - aventurauen o aventuraven
+    plus-que-perfècte:
+    - auia aventurat
+    - auies aventurat
+    - auie aventurat
+    - auíem aventurat
+    - auíetz aventurat
+    - auien aventurat
+    preterit:
+    - aventurè
+    - aventurès o aventurères
+    - aventurèc
+    - aventurèrem
+    - aventurèretz
+    - aventurèren
+    preterit anterior:
+    - auí aventurat
+    - auís aventurat
+    - auec aventurat
+    - auérem aventurat
+    - auéretz aventurat
+    - auren aventurat
+    futur:
+    - aventurarè
+    - aventuraràs
+    - aventurarà
+    - aventuraram
+    - aventuraratz
+    - aventuraràn
+    futur anterior:
+    - aurè aventurat
+    - auràs aventurat
+    - aurà aventurat
+    - aurem aventurat
+    - auretz aventurat
+    - auràn aventurat
+  subjunctiu:
+    present:
+    - aventuraria
+    - aventuraries
+    - aventurarie
+    - aventuraríem
+    - aventuraríetz
+    - aventurarien
+    passat compausat:
+    - auria aventurat
+    - auries aventurat
+    - aurie aventurat
+    - auríem aventurat
+    - auríetz aventurat
+    - aurien aventurat
+  imperatiu:
+    present:
+    - aventura
+    - aventures
+    - aventure
+    - aventurem
+    - aventuretz
+    - aventuren
+    passat compausat:
+    - aja aventurat
+    - ages aventurat
+    - age aventurat
+    - ajam aventurat
+    - ajatz aventurat
+    - agen aventurat
+    imperfècte:
+    - aventurèssa
+    - aventurèsses
+    - aventurèsse
+    - aventurèssem
+    - aventurèssetz
+    - aventurèssen
+    plus-que-perfècte:
+    - auessa aventurat
+    - auesses aventurat
+    - auesse aventurat
+    - auéssem aventurat
+    - auéssetz aventurat
+    - auessen aventurat
+notes: ''

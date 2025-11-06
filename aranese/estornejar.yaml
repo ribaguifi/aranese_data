@@ -1,0 +1,105 @@
+verb: estornejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - estornegi
+    - estorneges
+    - estornege
+    - estornejam
+    - estornejatz
+    - estornegen
+    passat compausat:
+    - è estornejat
+    - as estornejat
+    - a estornejat
+    - auem estornejat
+    - auetz estornejat
+    - an estornejat
+    imperfècte:
+    - estornejaua o estornejava
+    - estornejaues o estornejaves
+    - estornejaue o estornejave
+    - estornejàuem o estornejàvem
+    - estornejàuetz o estornejàvetz
+    - estornejauen o estornejaven
+    plus-que-perfècte:
+    - auia estornejat
+    - auies estornejat
+    - auie estornejat
+    - auíem estornejat
+    - auíetz estornejat
+    - auien estornejat
+    preterit:
+    - estornegè
+    - estornegès o estornegères
+    - estornegèc
+    - estornegèrem
+    - estornegèretz
+    - estornegèren
+    preterit anterior:
+    - auí estornejat
+    - auís estornejat
+    - auec estornejat
+    - auérem estornejat
+    - auéretz estornejat
+    - auren estornejat
+    futur:
+    - estornejarè
+    - estornejaràs
+    - estornejarà
+    - estornejaram
+    - estornejaratz
+    - estornejaràn
+    futur anterior:
+    - aurè estornejat
+    - auràs estornejat
+    - aurà estornejat
+    - aurem estornejat
+    - auretz estornejat
+    - auràn estornejat
+  subjunctiu:
+    present:
+    - estornejaria
+    - estornejaries
+    - estornejarie
+    - estornejaríem
+    - estornejaríetz
+    - estornejarien
+    passat compausat:
+    - auria estornejat
+    - auries estornejat
+    - aurie estornejat
+    - auríem estornejat
+    - auríetz estornejat
+    - aurien estornejat
+  imperatiu:
+    present:
+    - estorneja
+    - estorneges
+    - estornege
+    - estornegem
+    - estornegetz
+    - estornegen
+    passat compausat:
+    - aja estornejat
+    - ages estornejat
+    - age estornejat
+    - ajam estornejat
+    - ajatz estornejat
+    - agen estornejat
+    imperfècte:
+    - estornegèssa
+    - estornegèsses
+    - estornegèsse
+    - estornegèssem
+    - estornegèssetz
+    - estornegèssen
+    plus-que-perfècte:
+    - auessa estornejat
+    - auesses estornejat
+    - auesse estornejat
+    - auéssem estornejat
+    - auéssetz estornejat
+    - auessen estornejat
+notes: ''

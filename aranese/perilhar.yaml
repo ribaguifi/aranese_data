@@ -1,0 +1,105 @@
+verb: perilhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - perilhi
+    - perilhes
+    - perilhe
+    - perilham
+    - perilhatz
+    - perilhen
+    passat compausat:
+    - è perilhat
+    - as perilhat
+    - a perilhat
+    - auem perilhat
+    - auetz perilhat
+    - an perilhat
+    imperfècte:
+    - perilhaua o perilhava
+    - perilhaues o perilhaves
+    - perilhaue o perilhave
+    - perilhàuem o perilhàvem
+    - perilhàuetz o perilhàvetz
+    - perilhauen o perilhaven
+    plus-que-perfècte:
+    - auia perilhat
+    - auies perilhat
+    - auie perilhat
+    - auíem perilhat
+    - auíetz perilhat
+    - auien perilhat
+    preterit:
+    - perilhè
+    - perilhès o perilhères
+    - perilhèc
+    - perilhèrem
+    - perilhèretz
+    - perilhèren
+    preterit anterior:
+    - auí perilhat
+    - auís perilhat
+    - auec perilhat
+    - auérem perilhat
+    - auéretz perilhat
+    - auren perilhat
+    futur:
+    - perilharè
+    - perilharàs
+    - perilharà
+    - perilharam
+    - perilharatz
+    - perilharàn
+    futur anterior:
+    - aurè perilhat
+    - auràs perilhat
+    - aurà perilhat
+    - aurem perilhat
+    - auretz perilhat
+    - auràn perilhat
+  subjunctiu:
+    present:
+    - perilharia
+    - perilharies
+    - perilharie
+    - perilharíem
+    - perilharíetz
+    - perilharien
+    passat compausat:
+    - auria perilhat
+    - auries perilhat
+    - aurie perilhat
+    - auríem perilhat
+    - auríetz perilhat
+    - aurien perilhat
+  imperatiu:
+    present:
+    - perilha
+    - perilhes
+    - perilhe
+    - perilhem
+    - perilhetz
+    - perilhen
+    passat compausat:
+    - aja perilhat
+    - ages perilhat
+    - age perilhat
+    - ajam perilhat
+    - ajatz perilhat
+    - agen perilhat
+    imperfècte:
+    - perilhèssa
+    - perilhèsses
+    - perilhèsse
+    - perilhèssem
+    - perilhèssetz
+    - perilhèssen
+    plus-que-perfècte:
+    - auessa perilhat
+    - auesses perilhat
+    - auesse perilhat
+    - auéssem perilhat
+    - auéssetz perilhat
+    - auessen perilhat
+notes: ''

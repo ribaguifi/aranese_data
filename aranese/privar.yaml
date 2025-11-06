@@ -1,0 +1,105 @@
+verb: privar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - privi
+    - prives
+    - prive
+    - privam
+    - privatz
+    - priven
+    passat compausat:
+    - è privat
+    - as privat
+    - a privat
+    - auem privat
+    - auetz privat
+    - an privat
+    imperfècte:
+    - privaua o privava
+    - privaues o privaves
+    - privaue o privave
+    - privàuem o privàvem
+    - privàuetz o privàvetz
+    - privauen o privaven
+    plus-que-perfècte:
+    - auia privat
+    - auies privat
+    - auie privat
+    - auíem privat
+    - auíetz privat
+    - auien privat
+    preterit:
+    - privè
+    - privès o privères
+    - privèc
+    - privèrem
+    - privèretz
+    - privèren
+    preterit anterior:
+    - auí privat
+    - auís privat
+    - auec privat
+    - auérem privat
+    - auéretz privat
+    - auren privat
+    futur:
+    - privarè
+    - privaràs
+    - privarà
+    - privaram
+    - privaratz
+    - privaràn
+    futur anterior:
+    - aurè privat
+    - auràs privat
+    - aurà privat
+    - aurem privat
+    - auretz privat
+    - auràn privat
+  subjunctiu:
+    present:
+    - privaria
+    - privaries
+    - privarie
+    - privaríem
+    - privaríetz
+    - privarien
+    passat compausat:
+    - auria privat
+    - auries privat
+    - aurie privat
+    - auríem privat
+    - auríetz privat
+    - aurien privat
+  imperatiu:
+    present:
+    - priva
+    - prives
+    - prive
+    - privem
+    - privetz
+    - priven
+    passat compausat:
+    - aja privat
+    - ages privat
+    - age privat
+    - ajam privat
+    - ajatz privat
+    - agen privat
+    imperfècte:
+    - privèssa
+    - privèsses
+    - privèsse
+    - privèssem
+    - privèssetz
+    - privèssen
+    plus-que-perfècte:
+    - auessa privat
+    - auesses privat
+    - auesse privat
+    - auéssem privat
+    - auéssetz privat
+    - auessen privat
+notes: ''

@@ -1,0 +1,105 @@
+verb: marinar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - marini
+    - marines
+    - marine
+    - marinam
+    - marinatz
+    - marinen
+    passat compausat:
+    - è marinat
+    - as marinat
+    - a marinat
+    - auem marinat
+    - auetz marinat
+    - an marinat
+    imperfècte:
+    - marinaua o marinava
+    - marinaues o marinaves
+    - marinaue o marinave
+    - marinàuem o marinàvem
+    - marinàuetz o marinàvetz
+    - marinauen o marinaven
+    plus-que-perfècte:
+    - auia marinat
+    - auies marinat
+    - auie marinat
+    - auíem marinat
+    - auíetz marinat
+    - auien marinat
+    preterit:
+    - marinè
+    - marinès o marinères
+    - marinèc
+    - marinèrem
+    - marinèretz
+    - marinèren
+    preterit anterior:
+    - auí marinat
+    - auís marinat
+    - auec marinat
+    - auérem marinat
+    - auéretz marinat
+    - auren marinat
+    futur:
+    - marinarè
+    - marinaràs
+    - marinarà
+    - marinaram
+    - marinaratz
+    - marinaràn
+    futur anterior:
+    - aurè marinat
+    - auràs marinat
+    - aurà marinat
+    - aurem marinat
+    - auretz marinat
+    - auràn marinat
+  subjunctiu:
+    present:
+    - marinaria
+    - marinaries
+    - marinarie
+    - marinaríem
+    - marinaríetz
+    - marinarien
+    passat compausat:
+    - auria marinat
+    - auries marinat
+    - aurie marinat
+    - auríem marinat
+    - auríetz marinat
+    - aurien marinat
+  imperatiu:
+    present:
+    - marina
+    - marines
+    - marine
+    - marinem
+    - marinetz
+    - marinen
+    passat compausat:
+    - aja marinat
+    - ages marinat
+    - age marinat
+    - ajam marinat
+    - ajatz marinat
+    - agen marinat
+    imperfècte:
+    - marinèssa
+    - marinèsses
+    - marinèsse
+    - marinèssem
+    - marinèssetz
+    - marinèssen
+    plus-que-perfècte:
+    - auessa marinat
+    - auesses marinat
+    - auesse marinat
+    - auéssem marinat
+    - auéssetz marinat
+    - auessen marinat
+notes: ''

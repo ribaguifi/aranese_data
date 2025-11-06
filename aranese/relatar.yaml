@@ -1,0 +1,105 @@
+verb: relatar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - relati
+    - relates
+    - relate
+    - relatam
+    - relatatz
+    - relaten
+    passat compausat:
+    - è relatat
+    - as relatat
+    - a relatat
+    - auem relatat
+    - auetz relatat
+    - an relatat
+    imperfècte:
+    - relataua o relatava
+    - relataues o relataves
+    - relataue o relatave
+    - relatàuem o relatàvem
+    - relatàuetz o relatàvetz
+    - relatauen o relataven
+    plus-que-perfècte:
+    - auia relatat
+    - auies relatat
+    - auie relatat
+    - auíem relatat
+    - auíetz relatat
+    - auien relatat
+    preterit:
+    - relatè
+    - relatès o relatères
+    - relatèc
+    - relatèrem
+    - relatèretz
+    - relatèren
+    preterit anterior:
+    - auí relatat
+    - auís relatat
+    - auec relatat
+    - auérem relatat
+    - auéretz relatat
+    - auren relatat
+    futur:
+    - relatarè
+    - relataràs
+    - relatarà
+    - relataram
+    - relataratz
+    - relataràn
+    futur anterior:
+    - aurè relatat
+    - auràs relatat
+    - aurà relatat
+    - aurem relatat
+    - auretz relatat
+    - auràn relatat
+  subjunctiu:
+    present:
+    - relataria
+    - relataries
+    - relatarie
+    - relataríem
+    - relataríetz
+    - relatarien
+    passat compausat:
+    - auria relatat
+    - auries relatat
+    - aurie relatat
+    - auríem relatat
+    - auríetz relatat
+    - aurien relatat
+  imperatiu:
+    present:
+    - relata
+    - relates
+    - relate
+    - relatem
+    - relatetz
+    - relaten
+    passat compausat:
+    - aja relatat
+    - ages relatat
+    - age relatat
+    - ajam relatat
+    - ajatz relatat
+    - agen relatat
+    imperfècte:
+    - relatèssa
+    - relatèsses
+    - relatèsse
+    - relatèssem
+    - relatèssetz
+    - relatèssen
+    plus-que-perfècte:
+    - auessa relatat
+    - auesses relatat
+    - auesse relatat
+    - auéssem relatat
+    - auéssetz relatat
+    - auessen relatat
+notes: ''

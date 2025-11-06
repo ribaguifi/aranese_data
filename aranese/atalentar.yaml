@@ -1,0 +1,105 @@
+verb: atalentar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - atalenti
+    - atalentes
+    - atalente
+    - atalentam
+    - atalentatz
+    - atalenten
+    passat compausat:
+    - è atalentat
+    - as atalentat
+    - a atalentat
+    - auem atalentat
+    - auetz atalentat
+    - an atalentat
+    imperfècte:
+    - atalentaua o atalentava
+    - atalentaues o atalentaves
+    - atalentaue o atalentave
+    - atalentàuem o atalentàvem
+    - atalentàuetz o atalentàvetz
+    - atalentauen o atalentaven
+    plus-que-perfècte:
+    - auia atalentat
+    - auies atalentat
+    - auie atalentat
+    - auíem atalentat
+    - auíetz atalentat
+    - auien atalentat
+    preterit:
+    - atalentè
+    - atalentès o atalentères
+    - atalentèc
+    - atalentèrem
+    - atalentèretz
+    - atalentèren
+    preterit anterior:
+    - auí atalentat
+    - auís atalentat
+    - auec atalentat
+    - auérem atalentat
+    - auéretz atalentat
+    - auren atalentat
+    futur:
+    - atalentarè
+    - atalentaràs
+    - atalentarà
+    - atalentaram
+    - atalentaratz
+    - atalentaràn
+    futur anterior:
+    - aurè atalentat
+    - auràs atalentat
+    - aurà atalentat
+    - aurem atalentat
+    - auretz atalentat
+    - auràn atalentat
+  subjunctiu:
+    present:
+    - atalentaria
+    - atalentaries
+    - atalentarie
+    - atalentaríem
+    - atalentaríetz
+    - atalentarien
+    passat compausat:
+    - auria atalentat
+    - auries atalentat
+    - aurie atalentat
+    - auríem atalentat
+    - auríetz atalentat
+    - aurien atalentat
+  imperatiu:
+    present:
+    - atalenta
+    - atalentes
+    - atalente
+    - atalentem
+    - atalentetz
+    - atalenten
+    passat compausat:
+    - aja atalentat
+    - ages atalentat
+    - age atalentat
+    - ajam atalentat
+    - ajatz atalentat
+    - agen atalentat
+    imperfècte:
+    - atalentèssa
+    - atalentèsses
+    - atalentèsse
+    - atalentèssem
+    - atalentèssetz
+    - atalentèssen
+    plus-que-perfècte:
+    - auessa atalentat
+    - auesses atalentat
+    - auesse atalentat
+    - auéssem atalentat
+    - auéssetz atalentat
+    - auessen atalentat
+notes: ''

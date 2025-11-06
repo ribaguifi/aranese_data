@@ -1,0 +1,105 @@
+verb: arriscar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - arrisqui
+    - arrisques
+    - arrisque
+    - arriscam
+    - arriscatz
+    - arrisquen
+    passat compausat:
+    - è arriscat
+    - as arriscat
+    - a arriscat
+    - auem arriscat
+    - auetz arriscat
+    - an arriscat
+    imperfècte:
+    - arriscaua o arriscava
+    - arriscaues o arriscaves
+    - arriscaue o arriscave
+    - arriscàuem o arriscàvem
+    - arriscàuetz o arriscàvetz
+    - arriscauen o arriscaven
+    plus-que-perfècte:
+    - auia arriscat
+    - auies arriscat
+    - auie arriscat
+    - auíem arriscat
+    - auíetz arriscat
+    - auien arriscat
+    preterit:
+    - arrisquè
+    - arrisquès o arrisquères
+    - arrisquèc
+    - arrisquèrem
+    - arrisquèretz
+    - arrisquèren
+    preterit anterior:
+    - auí arriscat
+    - auís arriscat
+    - auec arriscat
+    - auérem arriscat
+    - auéretz arriscat
+    - auren arriscat
+    futur:
+    - arriscarè
+    - arriscaràs
+    - arriscarà
+    - arriscaram
+    - arriscaratz
+    - arriscaràn
+    futur anterior:
+    - aurè arriscat
+    - auràs arriscat
+    - aurà arriscat
+    - aurem arriscat
+    - auretz arriscat
+    - auràn arriscat
+  subjunctiu:
+    present:
+    - arriscaria
+    - arriscaries
+    - arriscarie
+    - arriscaríem
+    - arriscaríetz
+    - arriscarien
+    passat compausat:
+    - auria arriscat
+    - auries arriscat
+    - aurie arriscat
+    - auríem arriscat
+    - auríetz arriscat
+    - aurien arriscat
+  imperatiu:
+    present:
+    - arrisca
+    - arrisques
+    - arrisque
+    - arrisquem
+    - arrisquetz
+    - arrisquen
+    passat compausat:
+    - aja arriscat
+    - ages arriscat
+    - age arriscat
+    - ajam arriscat
+    - ajatz arriscat
+    - agen arriscat
+    imperfècte:
+    - arrisquèssa
+    - arrisquèsses
+    - arrisquèsse
+    - arrisquèssem
+    - arrisquèssetz
+    - arrisquèssen
+    plus-que-perfècte:
+    - auessa arriscat
+    - auesses arriscat
+    - auesse arriscat
+    - auéssem arriscat
+    - auéssetz arriscat
+    - auessen arriscat
+notes: ''

@@ -1,0 +1,105 @@
+verb: voludar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - voludi
+    - voludes
+    - volude
+    - voludam
+    - voludatz
+    - voluden
+    passat compausat:
+    - è voludat
+    - as voludat
+    - a voludat
+    - auem voludat
+    - auetz voludat
+    - an voludat
+    imperfècte:
+    - voludaua o voludava
+    - voludaues o voludaves
+    - voludaue o voludave
+    - voludàuem o voludàvem
+    - voludàuetz o voludàvetz
+    - voludauen o voludaven
+    plus-que-perfècte:
+    - auia voludat
+    - auies voludat
+    - auie voludat
+    - auíem voludat
+    - auíetz voludat
+    - auien voludat
+    preterit:
+    - voludè
+    - voludès o voludères
+    - voludèc
+    - voludèrem
+    - voludèretz
+    - voludèren
+    preterit anterior:
+    - auí voludat
+    - auís voludat
+    - auec voludat
+    - auérem voludat
+    - auéretz voludat
+    - auren voludat
+    futur:
+    - voludarè
+    - voludaràs
+    - voludarà
+    - voludaram
+    - voludaratz
+    - voludaràn
+    futur anterior:
+    - aurè voludat
+    - auràs voludat
+    - aurà voludat
+    - aurem voludat
+    - auretz voludat
+    - auràn voludat
+  subjunctiu:
+    present:
+    - voludaria
+    - voludaries
+    - voludarie
+    - voludaríem
+    - voludaríetz
+    - voludarien
+    passat compausat:
+    - auria voludat
+    - auries voludat
+    - aurie voludat
+    - auríem voludat
+    - auríetz voludat
+    - aurien voludat
+  imperatiu:
+    present:
+    - voluda
+    - voludes
+    - volude
+    - voludem
+    - voludetz
+    - voluden
+    passat compausat:
+    - aja voludat
+    - ages voludat
+    - age voludat
+    - ajam voludat
+    - ajatz voludat
+    - agen voludat
+    imperfècte:
+    - voludèssa
+    - voludèsses
+    - voludèsse
+    - voludèssem
+    - voludèssetz
+    - voludèssen
+    plus-que-perfècte:
+    - auessa voludat
+    - auesses voludat
+    - auesse voludat
+    - auéssem voludat
+    - auéssetz voludat
+    - auessen voludat
+notes: ''

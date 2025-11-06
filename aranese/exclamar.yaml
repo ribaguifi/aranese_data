@@ -1,0 +1,105 @@
+verb: exclamar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - exclami
+    - exclames
+    - exclame
+    - exclamam
+    - exclamatz
+    - exclamen
+    passat compausat:
+    - è exclamat
+    - as exclamat
+    - a exclamat
+    - auem exclamat
+    - auetz exclamat
+    - an exclamat
+    imperfècte:
+    - exclamaua o exclamava
+    - exclamaues o exclamaves
+    - exclamaue o exclamave
+    - exclamàuem o exclamàvem
+    - exclamàuetz o exclamàvetz
+    - exclamauen o exclamaven
+    plus-que-perfècte:
+    - auia exclamat
+    - auies exclamat
+    - auie exclamat
+    - auíem exclamat
+    - auíetz exclamat
+    - auien exclamat
+    preterit:
+    - exclamè
+    - exclamès o exclamères
+    - exclamèc
+    - exclamèrem
+    - exclamèretz
+    - exclamèren
+    preterit anterior:
+    - auí exclamat
+    - auís exclamat
+    - auec exclamat
+    - auérem exclamat
+    - auéretz exclamat
+    - auren exclamat
+    futur:
+    - exclamarè
+    - exclamaràs
+    - exclamarà
+    - exclamaram
+    - exclamaratz
+    - exclamaràn
+    futur anterior:
+    - aurè exclamat
+    - auràs exclamat
+    - aurà exclamat
+    - aurem exclamat
+    - auretz exclamat
+    - auràn exclamat
+  subjunctiu:
+    present:
+    - exclamaria
+    - exclamaries
+    - exclamarie
+    - exclamaríem
+    - exclamaríetz
+    - exclamarien
+    passat compausat:
+    - auria exclamat
+    - auries exclamat
+    - aurie exclamat
+    - auríem exclamat
+    - auríetz exclamat
+    - aurien exclamat
+  imperatiu:
+    present:
+    - exclama
+    - exclames
+    - exclame
+    - exclamem
+    - exclametz
+    - exclamen
+    passat compausat:
+    - aja exclamat
+    - ages exclamat
+    - age exclamat
+    - ajam exclamat
+    - ajatz exclamat
+    - agen exclamat
+    imperfècte:
+    - exclamèssa
+    - exclamèsses
+    - exclamèsse
+    - exclamèssem
+    - exclamèssetz
+    - exclamèssen
+    plus-que-perfècte:
+    - auessa exclamat
+    - auesses exclamat
+    - auesse exclamat
+    - auéssem exclamat
+    - auéssetz exclamat
+    - auessen exclamat
+notes: ''

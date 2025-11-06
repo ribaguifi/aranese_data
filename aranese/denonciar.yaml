@@ -1,0 +1,105 @@
+verb: denonciar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - denóncii
+    - denóncies
+    - denóncie
+    - denonciam
+    - denonciatz
+    - denóncien
+    passat compausat:
+    - è denonciat
+    - as denonciat
+    - a denonciat
+    - auem denonciat
+    - auetz denonciat
+    - an denonciat
+    imperfècte:
+    - denonciaua o denonciava
+    - denonciaues o denonciaves
+    - denonciaue o denonciave
+    - denonciàuem o denonciàvem
+    - denonciàuetz o denonciàvetz
+    - denonciauen o denonciaven
+    plus-que-perfècte:
+    - auia denonciat
+    - auies denonciat
+    - auie denonciat
+    - auíem denonciat
+    - auíetz denonciat
+    - auien denonciat
+    preterit:
+    - denonciè
+    - denonciès o denoncières
+    - denoncièc
+    - denoncièrem
+    - denoncièretz
+    - denoncièren
+    preterit anterior:
+    - auí denonciat
+    - auís denonciat
+    - auec denonciat
+    - auérem denonciat
+    - auéretz denonciat
+    - auren denonciat
+    futur:
+    - denonciarè
+    - denonciaràs
+    - denonciarà
+    - denonciaram
+    - denonciaratz
+    - denonciaràn
+    futur anterior:
+    - aurè denonciat
+    - auràs denonciat
+    - aurà denonciat
+    - aurem denonciat
+    - auretz denonciat
+    - auràn denonciat
+  subjunctiu:
+    present:
+    - denonciaria
+    - denonciaries
+    - denonciarie
+    - denonciaríem
+    - denonciaríetz
+    - denonciarien
+    passat compausat:
+    - auria denonciat
+    - auries denonciat
+    - aurie denonciat
+    - auríem denonciat
+    - auríetz denonciat
+    - aurien denonciat
+  imperatiu:
+    present:
+    - denóncia
+    - denóncies
+    - denóncie
+    - denonciem
+    - denoncietz
+    - denóncien
+    passat compausat:
+    - aja denonciat
+    - ages denonciat
+    - age denonciat
+    - ajam denonciat
+    - ajatz denonciat
+    - agen denonciat
+    imperfècte:
+    - denoncièssa
+    - denoncièsses
+    - denoncièsse
+    - denoncièssem
+    - denoncièssetz
+    - denoncièssen
+    plus-que-perfècte:
+    - auessa denonciat
+    - auesses denonciat
+    - auesse denonciat
+    - auéssem denonciat
+    - auéssetz denonciat
+    - auessen denonciat
+notes: ''

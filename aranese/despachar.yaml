@@ -1,0 +1,105 @@
+verb: despachar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - despachi
+    - despaches
+    - despache
+    - despacham
+    - despachatz
+    - despachen
+    passat compausat:
+    - è despachat
+    - as despachat
+    - a despachat
+    - auem despachat
+    - auetz despachat
+    - an despachat
+    imperfècte:
+    - despachaua o despachava
+    - despachaues o despachaves
+    - despachaue o despachave
+    - despachàuem o despachàvem
+    - despachàuetz o despachàvetz
+    - despachauen o despachaven
+    plus-que-perfècte:
+    - auia despachat
+    - auies despachat
+    - auie despachat
+    - auíem despachat
+    - auíetz despachat
+    - auien despachat
+    preterit:
+    - despachè
+    - despachès o despachères
+    - despachèc
+    - despachèrem
+    - despachèretz
+    - despachèren
+    preterit anterior:
+    - auí despachat
+    - auís despachat
+    - auec despachat
+    - auérem despachat
+    - auéretz despachat
+    - auren despachat
+    futur:
+    - despacharè
+    - despacharàs
+    - despacharà
+    - despacharam
+    - despacharatz
+    - despacharàn
+    futur anterior:
+    - aurè despachat
+    - auràs despachat
+    - aurà despachat
+    - aurem despachat
+    - auretz despachat
+    - auràn despachat
+  subjunctiu:
+    present:
+    - despacharia
+    - despacharies
+    - despacharie
+    - despacharíem
+    - despacharíetz
+    - despacharien
+    passat compausat:
+    - auria despachat
+    - auries despachat
+    - aurie despachat
+    - auríem despachat
+    - auríetz despachat
+    - aurien despachat
+  imperatiu:
+    present:
+    - despacha
+    - despaches
+    - despache
+    - despachem
+    - despachetz
+    - despachen
+    passat compausat:
+    - aja despachat
+    - ages despachat
+    - age despachat
+    - ajam despachat
+    - ajatz despachat
+    - agen despachat
+    imperfècte:
+    - despachèssa
+    - despachèsses
+    - despachèsse
+    - despachèssem
+    - despachèssetz
+    - despachèssen
+    plus-que-perfècte:
+    - auessa despachat
+    - auesses despachat
+    - auesse despachat
+    - auéssem despachat
+    - auéssetz despachat
+    - auessen despachat
+notes: ''

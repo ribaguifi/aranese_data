@@ -1,0 +1,105 @@
+verb: aclamar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aclami
+    - aclames
+    - aclame
+    - aclamam
+    - aclamatz
+    - aclamen
+    passat compausat:
+    - è aclamat
+    - as aclamat
+    - a aclamat
+    - auem aclamat
+    - auetz aclamat
+    - an aclamat
+    imperfècte:
+    - aclamaua o aclamava
+    - aclamaues o aclamaves
+    - aclamaue o aclamave
+    - aclamàuem o aclamàvem
+    - aclamàuetz o aclamàvetz
+    - aclamauen o aclamaven
+    plus-que-perfècte:
+    - auia aclamat
+    - auies aclamat
+    - auie aclamat
+    - auíem aclamat
+    - auíetz aclamat
+    - auien aclamat
+    preterit:
+    - aclamè
+    - aclamès o aclamères
+    - aclamèc
+    - aclamèrem
+    - aclamèretz
+    - aclamèren
+    preterit anterior:
+    - auí aclamat
+    - auís aclamat
+    - auec aclamat
+    - auérem aclamat
+    - auéretz aclamat
+    - auren aclamat
+    futur:
+    - aclamarè
+    - aclamaràs
+    - aclamarà
+    - aclamaram
+    - aclamaratz
+    - aclamaràn
+    futur anterior:
+    - aurè aclamat
+    - auràs aclamat
+    - aurà aclamat
+    - aurem aclamat
+    - auretz aclamat
+    - auràn aclamat
+  subjunctiu:
+    present:
+    - aclamaria
+    - aclamaries
+    - aclamarie
+    - aclamaríem
+    - aclamaríetz
+    - aclamarien
+    passat compausat:
+    - auria aclamat
+    - auries aclamat
+    - aurie aclamat
+    - auríem aclamat
+    - auríetz aclamat
+    - aurien aclamat
+  imperatiu:
+    present:
+    - aclama
+    - aclames
+    - aclame
+    - aclamem
+    - aclametz
+    - aclamen
+    passat compausat:
+    - aja aclamat
+    - ages aclamat
+    - age aclamat
+    - ajam aclamat
+    - ajatz aclamat
+    - agen aclamat
+    imperfècte:
+    - aclamèssa
+    - aclamèsses
+    - aclamèsse
+    - aclamèssem
+    - aclamèssetz
+    - aclamèssen
+    plus-que-perfècte:
+    - auessa aclamat
+    - auesses aclamat
+    - auesse aclamat
+    - auéssem aclamat
+    - auéssetz aclamat
+    - auessen aclamat
+notes: ''

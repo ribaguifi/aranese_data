@@ -1,0 +1,105 @@
+verb: desbotoar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desbotoï
+    - desbotoes
+    - desbotoe
+    - desbotoam
+    - desbotoatz
+    - desbotoen
+    passat compausat:
+    - è desbotoat
+    - as desbotoat
+    - a desbotoat
+    - auem desbotoat
+    - auetz desbotoat
+    - an desbotoat
+    imperfècte:
+    - desbotoaua o desbotoava
+    - desbotoaues o desbotoaves
+    - desbotoaue o desbotoave
+    - desbotoàuem o desbotoàvem
+    - desbotoàuetz o desbotoàvetz
+    - desbotoauen o desbotoaven
+    plus-que-perfècte:
+    - auia desbotoat
+    - auies desbotoat
+    - auie desbotoat
+    - auíem desbotoat
+    - auíetz desbotoat
+    - auien desbotoat
+    preterit:
+    - desbotoè
+    - desbotoès o desbotoères
+    - desbotoèc
+    - desbotoèrem
+    - desbotoèretz
+    - desbotoèren
+    preterit anterior:
+    - auí desbotoat
+    - auís desbotoat
+    - auec desbotoat
+    - auérem desbotoat
+    - auéretz desbotoat
+    - auren desbotoat
+    futur:
+    - desbotoarè
+    - desbotoaràs
+    - desbotoarà
+    - desbotoaram
+    - desbotoaratz
+    - desbotoaràn
+    futur anterior:
+    - aurè desbotoat
+    - auràs desbotoat
+    - aurà desbotoat
+    - aurem desbotoat
+    - auretz desbotoat
+    - auràn desbotoat
+  subjunctiu:
+    present:
+    - desbotoaria
+    - desbotoaries
+    - desbotoarie
+    - desbotoaríem
+    - desbotoaríetz
+    - desbotoarien
+    passat compausat:
+    - auria desbotoat
+    - auries desbotoat
+    - aurie desbotoat
+    - auríem desbotoat
+    - auríetz desbotoat
+    - aurien desbotoat
+  imperatiu:
+    present:
+    - desbotoa
+    - desbotoes
+    - desbotoe
+    - desbotoem
+    - desbotoetz
+    - desbotoen
+    passat compausat:
+    - aja desbotoat
+    - ages desbotoat
+    - age desbotoat
+    - ajam desbotoat
+    - ajatz desbotoat
+    - agen desbotoat
+    imperfècte:
+    - desbotoèssa
+    - desbotoèsses
+    - desbotoèsse
+    - desbotoèssem
+    - desbotoèssetz
+    - desbotoèssen
+    plus-que-perfècte:
+    - auessa desbotoat
+    - auesses desbotoat
+    - auesse desbotoat
+    - auéssem desbotoat
+    - auéssetz desbotoat
+    - auessen desbotoat
+notes: ''

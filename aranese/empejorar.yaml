@@ -1,0 +1,105 @@
+verb: empejorar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - empejori
+    - empejores
+    - empejore
+    - empejoram
+    - empejoratz
+    - empejoren
+    passat compausat:
+    - è empejorat
+    - as empejorat
+    - a empejorat
+    - auem empejorat
+    - auetz empejorat
+    - an empejorat
+    imperfècte:
+    - empejoraua o empejorava
+    - empejoraues o empejoraves
+    - empejoraue o empejorave
+    - empejoràuem o empejoràvem
+    - empejoràuetz o empejoràvetz
+    - empejorauen o empejoraven
+    plus-que-perfècte:
+    - auia empejorat
+    - auies empejorat
+    - auie empejorat
+    - auíem empejorat
+    - auíetz empejorat
+    - auien empejorat
+    preterit:
+    - empejorè
+    - empejorès o empejorères
+    - empejorèc
+    - empejorèrem
+    - empejorèretz
+    - empejorèren
+    preterit anterior:
+    - auí empejorat
+    - auís empejorat
+    - auec empejorat
+    - auérem empejorat
+    - auéretz empejorat
+    - auren empejorat
+    futur:
+    - empejorarè
+    - empejoraràs
+    - empejorarà
+    - empejoraram
+    - empejoraratz
+    - empejoraràn
+    futur anterior:
+    - aurè empejorat
+    - auràs empejorat
+    - aurà empejorat
+    - aurem empejorat
+    - auretz empejorat
+    - auràn empejorat
+  subjunctiu:
+    present:
+    - empejoraria
+    - empejoraries
+    - empejorarie
+    - empejoraríem
+    - empejoraríetz
+    - empejorarien
+    passat compausat:
+    - auria empejorat
+    - auries empejorat
+    - aurie empejorat
+    - auríem empejorat
+    - auríetz empejorat
+    - aurien empejorat
+  imperatiu:
+    present:
+    - empejora
+    - empejores
+    - empejore
+    - empejorem
+    - empejoretz
+    - empejoren
+    passat compausat:
+    - aja empejorat
+    - ages empejorat
+    - age empejorat
+    - ajam empejorat
+    - ajatz empejorat
+    - agen empejorat
+    imperfècte:
+    - empejorèssa
+    - empejorèsses
+    - empejorèsse
+    - empejorèssem
+    - empejorèssetz
+    - empejorèssen
+    plus-que-perfècte:
+    - auessa empejorat
+    - auesses empejorat
+    - auesse empejorat
+    - auéssem empejorat
+    - auéssetz empejorat
+    - auessen empejorat
+notes: ''

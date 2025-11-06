@@ -1,0 +1,105 @@
+verb: enlordir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - enlordisqui
+    - enlordisses
+    - enlordís
+    - enlordim
+    - enlorditz
+    - enlordissen
+    passat compausat:
+    - è enlordit
+    - as enlordit
+    - a enlordit
+    - auem enlordit
+    - auetz enlordit
+    - an enlordit
+    imperfècte:
+    - enlordia o enlordiva
+    - enlordies o enlordives
+    - enlordie o enlordive
+    - enlordíem o enlordívem
+    - enlordíetz o enlordívetz
+    - enlordien o enlordiven
+    plus-que-perfècte:
+    - auia enlordit
+    - auies enlordit
+    - auie enlordit
+    - auíem enlordit
+    - auíetz enlordit
+    - auien enlordit
+    preterit:
+    - enlordí
+    - enlordís o enlordires
+    - enlordic
+    - enlordírem
+    - enlordíretz
+    - enlordiren
+    preterit anterior:
+    - auí enlordit
+    - auís enlordit
+    - auec enlordit
+    - auérem enlordit
+    - auéretz enlordit
+    - auren enlordit
+    futur:
+    - enlordirè
+    - enlordiràs
+    - enlordirà
+    - enlordiram
+    - enlordiratz
+    - enlordiràn
+    futur anterior:
+    - aurè enlordit
+    - auràs enlordit
+    - aurà enlordit
+    - aurem enlordit
+    - auretz enlordit
+    - auràn enlordit
+  subjunctiu:
+    present:
+    - enlordiria
+    - enlordiries
+    - enlordirie
+    - enlordiríem
+    - enlordiríetz
+    - enlordirien
+    passat compausat:
+    - auria enlordit
+    - auries enlordit
+    - aurie enlordit
+    - auríem enlordit
+    - auríetz enlordit
+    - aurien enlordit
+  imperatiu:
+    present:
+    - enlordisca
+    - enlordisques
+    - enlordisque
+    - enlordigam
+    - enlordigatz
+    - enlordisquen
+    passat compausat:
+    - aja enlordit
+    - ages enlordit
+    - age enlordit
+    - ajam enlordit
+    - ajatz enlordit
+    - agen enlordit
+    imperfècte:
+    - enlordissa
+    - enlordisses
+    - enlordisse
+    - enlordíssem
+    - enlordíssetz
+    - enlordissen
+    plus-que-perfècte:
+    - auessa enlordit
+    - auesses enlordit
+    - auesse enlordit
+    - auéssem enlordit
+    - auéssetz enlordit
+    - auessen enlordit
+notes: ''

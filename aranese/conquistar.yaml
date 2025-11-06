@@ -1,0 +1,105 @@
+verb: conquistar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - conquisti
+    - conquistes
+    - conquiste
+    - conquistam
+    - conquistatz
+    - conquisten
+    passat compausat:
+    - è conquistat
+    - as conquistat
+    - a conquistat
+    - auem conquistat
+    - auetz conquistat
+    - an conquistat
+    imperfècte:
+    - conquistaua o conquistava
+    - conquistaues o conquistaves
+    - conquistaue o conquistave
+    - conquistàuem o conquistàvem
+    - conquistàuetz o conquistàvetz
+    - conquistauen o conquistaven
+    plus-que-perfècte:
+    - auia conquistat
+    - auies conquistat
+    - auie conquistat
+    - auíem conquistat
+    - auíetz conquistat
+    - auien conquistat
+    preterit:
+    - conquistè
+    - conquistès o conquistères
+    - conquistèc
+    - conquistèrem
+    - conquistèretz
+    - conquistèren
+    preterit anterior:
+    - auí conquistat
+    - auís conquistat
+    - auec conquistat
+    - auérem conquistat
+    - auéretz conquistat
+    - auren conquistat
+    futur:
+    - conquistarè
+    - conquistaràs
+    - conquistarà
+    - conquistaram
+    - conquistaratz
+    - conquistaràn
+    futur anterior:
+    - aurè conquistat
+    - auràs conquistat
+    - aurà conquistat
+    - aurem conquistat
+    - auretz conquistat
+    - auràn conquistat
+  subjunctiu:
+    present:
+    - conquistaria
+    - conquistaries
+    - conquistarie
+    - conquistaríem
+    - conquistaríetz
+    - conquistarien
+    passat compausat:
+    - auria conquistat
+    - auries conquistat
+    - aurie conquistat
+    - auríem conquistat
+    - auríetz conquistat
+    - aurien conquistat
+  imperatiu:
+    present:
+    - conquista
+    - conquistes
+    - conquiste
+    - conquistem
+    - conquistetz
+    - conquisten
+    passat compausat:
+    - aja conquistat
+    - ages conquistat
+    - age conquistat
+    - ajam conquistat
+    - ajatz conquistat
+    - agen conquistat
+    imperfècte:
+    - conquistèssa
+    - conquistèsses
+    - conquistèsse
+    - conquistèssem
+    - conquistèssetz
+    - conquistèssen
+    plus-que-perfècte:
+    - auessa conquistat
+    - auesses conquistat
+    - auesse conquistat
+    - auéssem conquistat
+    - auéssetz conquistat
+    - auessen conquistat
+notes: ''

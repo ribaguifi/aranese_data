@@ -1,0 +1,105 @@
+verb: sarrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - sarri
+    - sarres
+    - sarre
+    - sarram
+    - sarratz
+    - sarren
+    passat compausat:
+    - è sarrat
+    - as sarrat
+    - a sarrat
+    - auem sarrat
+    - auetz sarrat
+    - an sarrat
+    imperfècte:
+    - sarraua o sarrava
+    - sarraues o sarraves
+    - sarraue o sarrave
+    - sarràuem o sarràvem
+    - sarràuetz o sarràvetz
+    - sarrauen o sarraven
+    plus-que-perfècte:
+    - auia sarrat
+    - auies sarrat
+    - auie sarrat
+    - auíem sarrat
+    - auíetz sarrat
+    - auien sarrat
+    preterit:
+    - sarrè
+    - sarrès o sarrères
+    - sarrèc
+    - sarrèrem
+    - sarrèretz
+    - sarrèren
+    preterit anterior:
+    - auí sarrat
+    - auís sarrat
+    - auec sarrat
+    - auérem sarrat
+    - auéretz sarrat
+    - auren sarrat
+    futur:
+    - sarrarè
+    - sarraràs
+    - sarrarà
+    - sarraram
+    - sarraratz
+    - sarraràn
+    futur anterior:
+    - aurè sarrat
+    - auràs sarrat
+    - aurà sarrat
+    - aurem sarrat
+    - auretz sarrat
+    - auràn sarrat
+  subjunctiu:
+    present:
+    - sarraria
+    - sarraries
+    - sarrarie
+    - sarraríem
+    - sarraríetz
+    - sarrarien
+    passat compausat:
+    - auria sarrat
+    - auries sarrat
+    - aurie sarrat
+    - auríem sarrat
+    - auríetz sarrat
+    - aurien sarrat
+  imperatiu:
+    present:
+    - sarra
+    - sarres
+    - sarre
+    - sarrem
+    - sarretz
+    - sarren
+    passat compausat:
+    - aja sarrat
+    - ages sarrat
+    - age sarrat
+    - ajam sarrat
+    - ajatz sarrat
+    - agen sarrat
+    imperfècte:
+    - sarrèssa
+    - sarrèsses
+    - sarrèsse
+    - sarrèssem
+    - sarrèssetz
+    - sarrèssen
+    plus-que-perfècte:
+    - auessa sarrat
+    - auesses sarrat
+    - auesse sarrat
+    - auéssem sarrat
+    - auéssetz sarrat
+    - auessen sarrat
+notes: ''

@@ -1,0 +1,105 @@
+verb: desdíder
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desdigui
+    - desdides
+    - desditz
+    - desdidem
+    - desdidetz
+    - desdiden
+    passat compausat:
+    - è desdit
+    - as desdit
+    - a desdit
+    - auem desdit
+    - auetz desdit
+    - an desdit
+    imperfècte:
+    - desdidia o desdideva
+    - desdidies o desdideves
+    - desdidie o desdideve
+    - desdidíem o desdidévem
+    - desdidíetz o desdidévetz
+    - desdidien o desdideven
+    plus-que-perfècte:
+    - auia desdit
+    - auies desdit
+    - auie desdit
+    - auíem desdit
+    - auíetz desdit
+    - auien desdit
+    preterit:
+    - desdidí
+    - desdidís o desdiguís o desdigueres
+    - desdidec
+    - desdidérem o desdiguérem
+    - desdidéretz o desdiguéretz
+    - desdideren o desdigueren
+    preterit anterior:
+    - auí desdit
+    - auís desdit
+    - auec desdit
+    - auérem desdit
+    - auéretz desdit
+    - auren desdit
+    futur:
+    - desdiderè
+    - desdideràs
+    - desdiderà
+    - desdideram
+    - desdideratz
+    - desdideràn
+    futur anterior:
+    - aurè desdit
+    - auràs desdit
+    - aurà desdit
+    - aurem desdit
+    - auretz desdit
+    - auràn desdit
+  subjunctiu:
+    present:
+    - desdideria
+    - desdideries
+    - desdiderie
+    - desdideríem
+    - desdideríetz
+    - desdiderien
+    passat compausat:
+    - auria desdit
+    - auries desdit
+    - aurie desdit
+    - auríem desdit
+    - auríetz desdit
+    - aurien desdit
+  imperatiu:
+    present:
+    - desdiga
+    - desdigues
+    - desdigue
+    - desdigam
+    - desdigatz
+    - desdiguen
+    passat compausat:
+    - aja desdit
+    - ages desdit
+    - age desdit
+    - ajam desdit
+    - ajatz desdit
+    - agen desdit
+    imperfècte:
+    - desdidessa o desdiguessa
+    - desdidesses o desdiguesses
+    - desdidesse o desdiguesse
+    - desdidéssem o desdiguéssem
+    - desdidéssetz o desdiguéssetz
+    - desdidessen o desdiguessen
+    plus-que-perfècte:
+    - auessa desdit
+    - auesses desdit
+    - auesse desdit
+    - auéssem desdit
+    - auéssetz desdit
+    - auessen desdit
+notes: ''

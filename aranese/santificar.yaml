@@ -1,0 +1,105 @@
+verb: santificar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - santifiqui
+    - santifiques
+    - santifique
+    - santificam
+    - santificatz
+    - santifiquen
+    passat compausat:
+    - è santificat
+    - as santificat
+    - a santificat
+    - auem santificat
+    - auetz santificat
+    - an santificat
+    imperfècte:
+    - santificaua o santificava
+    - santificaues o santificaves
+    - santificaue o santificave
+    - santificàuem o santificàvem
+    - santificàuetz o santificàvetz
+    - santificauen o santificaven
+    plus-que-perfècte:
+    - auia santificat
+    - auies santificat
+    - auie santificat
+    - auíem santificat
+    - auíetz santificat
+    - auien santificat
+    preterit:
+    - santifiquè
+    - santifiquès o santifiquères
+    - santifiquèc
+    - santifiquèrem
+    - santifiquèretz
+    - santifiquèren
+    preterit anterior:
+    - auí santificat
+    - auís santificat
+    - auec santificat
+    - auérem santificat
+    - auéretz santificat
+    - auren santificat
+    futur:
+    - santificarè
+    - santificaràs
+    - santificarà
+    - santificaram
+    - santificaratz
+    - santificaràn
+    futur anterior:
+    - aurè santificat
+    - auràs santificat
+    - aurà santificat
+    - aurem santificat
+    - auretz santificat
+    - auràn santificat
+  subjunctiu:
+    present:
+    - santificaria
+    - santificaries
+    - santificarie
+    - santificaríem
+    - santificaríetz
+    - santificarien
+    passat compausat:
+    - auria santificat
+    - auries santificat
+    - aurie santificat
+    - auríem santificat
+    - auríetz santificat
+    - aurien santificat
+  imperatiu:
+    present:
+    - santifica
+    - santifiques
+    - santifique
+    - santifiquem
+    - santifiquetz
+    - santifiquen
+    passat compausat:
+    - aja santificat
+    - ages santificat
+    - age santificat
+    - ajam santificat
+    - ajatz santificat
+    - agen santificat
+    imperfècte:
+    - santifiquèssa
+    - santifiquèsses
+    - santifiquèsse
+    - santifiquèssem
+    - santifiquèssetz
+    - santifiquèssen
+    plus-que-perfècte:
+    - auessa santificat
+    - auesses santificat
+    - auesse santificat
+    - auéssem santificat
+    - auéssetz santificat
+    - auessen santificat
+notes: ''

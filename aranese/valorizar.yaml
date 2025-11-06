@@ -1,0 +1,105 @@
+verb: valorizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - valorizi
+    - valorizes
+    - valorize
+    - valorizam
+    - valorizatz
+    - valorizen
+    passat compausat:
+    - è valorizat
+    - as valorizat
+    - a valorizat
+    - auem valorizat
+    - auetz valorizat
+    - an valorizat
+    imperfècte:
+    - valorizaua o valorizava
+    - valorizaues o valorizaves
+    - valorizaue o valorizave
+    - valorizàuem o valorizàvem
+    - valorizàuetz o valorizàvetz
+    - valorizauen o valorizaven
+    plus-que-perfècte:
+    - auia valorizat
+    - auies valorizat
+    - auie valorizat
+    - auíem valorizat
+    - auíetz valorizat
+    - auien valorizat
+    preterit:
+    - valorizè
+    - valorizès o valorizères
+    - valorizèc
+    - valorizèrem
+    - valorizèretz
+    - valorizèren
+    preterit anterior:
+    - auí valorizat
+    - auís valorizat
+    - auec valorizat
+    - auérem valorizat
+    - auéretz valorizat
+    - auren valorizat
+    futur:
+    - valorizarè
+    - valorizaràs
+    - valorizarà
+    - valorizaram
+    - valorizaratz
+    - valorizaràn
+    futur anterior:
+    - aurè valorizat
+    - auràs valorizat
+    - aurà valorizat
+    - aurem valorizat
+    - auretz valorizat
+    - auràn valorizat
+  subjunctiu:
+    present:
+    - valorizaria
+    - valorizaries
+    - valorizarie
+    - valorizaríem
+    - valorizaríetz
+    - valorizarien
+    passat compausat:
+    - auria valorizat
+    - auries valorizat
+    - aurie valorizat
+    - auríem valorizat
+    - auríetz valorizat
+    - aurien valorizat
+  imperatiu:
+    present:
+    - valoriza
+    - valorizes
+    - valorize
+    - valorizem
+    - valorizetz
+    - valorizen
+    passat compausat:
+    - aja valorizat
+    - ages valorizat
+    - age valorizat
+    - ajam valorizat
+    - ajatz valorizat
+    - agen valorizat
+    imperfècte:
+    - valorizèssa
+    - valorizèsses
+    - valorizèsse
+    - valorizèssem
+    - valorizèssetz
+    - valorizèssen
+    plus-que-perfècte:
+    - auessa valorizat
+    - auesses valorizat
+    - auesse valorizat
+    - auéssem valorizat
+    - auéssetz valorizat
+    - auessen valorizat
+notes: ''

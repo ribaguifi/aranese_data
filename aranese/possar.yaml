@@ -1,0 +1,105 @@
+verb: possar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - possi
+    - posses
+    - posse
+    - possam
+    - possatz
+    - possen
+    passat compausat:
+    - è possat
+    - as possat
+    - a possat
+    - auem possat
+    - auetz possat
+    - an possat
+    imperfècte:
+    - possaua o possava
+    - possaues o possaves
+    - possaue o possave
+    - possàuem o possàvem
+    - possàuetz o possàvetz
+    - possauen o possaven
+    plus-que-perfècte:
+    - auia possat
+    - auies possat
+    - auie possat
+    - auíem possat
+    - auíetz possat
+    - auien possat
+    preterit:
+    - possè
+    - possès o possères
+    - possèc
+    - possèrem
+    - possèretz
+    - possèren
+    preterit anterior:
+    - auí possat
+    - auís possat
+    - auec possat
+    - auérem possat
+    - auéretz possat
+    - auren possat
+    futur:
+    - possarè
+    - possaràs
+    - possarà
+    - possaram
+    - possaratz
+    - possaràn
+    futur anterior:
+    - aurè possat
+    - auràs possat
+    - aurà possat
+    - aurem possat
+    - auretz possat
+    - auràn possat
+  subjunctiu:
+    present:
+    - possaria
+    - possaries
+    - possarie
+    - possaríem
+    - possaríetz
+    - possarien
+    passat compausat:
+    - auria possat
+    - auries possat
+    - aurie possat
+    - auríem possat
+    - auríetz possat
+    - aurien possat
+  imperatiu:
+    present:
+    - possa
+    - posses
+    - posse
+    - possem
+    - possetz
+    - possen
+    passat compausat:
+    - aja possat
+    - ages possat
+    - age possat
+    - ajam possat
+    - ajatz possat
+    - agen possat
+    imperfècte:
+    - possèssa
+    - possèsses
+    - possèsse
+    - possèssem
+    - possèssetz
+    - possèssen
+    plus-que-perfècte:
+    - auessa possat
+    - auesses possat
+    - auesse possat
+    - auéssem possat
+    - auéssetz possat
+    - auessen possat
+notes: ''

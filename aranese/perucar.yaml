@@ -1,0 +1,105 @@
+verb: perucar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - peruqui
+    - peruques
+    - peruque
+    - perucam
+    - perucatz
+    - peruquen
+    passat compausat:
+    - è perucat
+    - as perucat
+    - a perucat
+    - auem perucat
+    - auetz perucat
+    - an perucat
+    imperfècte:
+    - perucaua o perucava
+    - perucaues o perucaves
+    - perucaue o perucave
+    - perucàuem o perucàvem
+    - perucàuetz o perucàvetz
+    - perucauen o perucaven
+    plus-que-perfècte:
+    - auia perucat
+    - auies perucat
+    - auie perucat
+    - auíem perucat
+    - auíetz perucat
+    - auien perucat
+    preterit:
+    - peruquè
+    - peruquès o peruquères
+    - peruquèc
+    - peruquèrem
+    - peruquèretz
+    - peruquèren
+    preterit anterior:
+    - auí perucat
+    - auís perucat
+    - auec perucat
+    - auérem perucat
+    - auéretz perucat
+    - auren perucat
+    futur:
+    - perucarè
+    - perucaràs
+    - perucarà
+    - perucaram
+    - perucaratz
+    - perucaràn
+    futur anterior:
+    - aurè perucat
+    - auràs perucat
+    - aurà perucat
+    - aurem perucat
+    - auretz perucat
+    - auràn perucat
+  subjunctiu:
+    present:
+    - perucaria
+    - perucaries
+    - perucarie
+    - perucaríem
+    - perucaríetz
+    - perucarien
+    passat compausat:
+    - auria perucat
+    - auries perucat
+    - aurie perucat
+    - auríem perucat
+    - auríetz perucat
+    - aurien perucat
+  imperatiu:
+    present:
+    - peruca
+    - peruques
+    - peruque
+    - peruquem
+    - peruquetz
+    - peruquen
+    passat compausat:
+    - aja perucat
+    - ages perucat
+    - age perucat
+    - ajam perucat
+    - ajatz perucat
+    - agen perucat
+    imperfècte:
+    - peruquèssa
+    - peruquèsses
+    - peruquèsse
+    - peruquèssem
+    - peruquèssetz
+    - peruquèssen
+    plus-que-perfècte:
+    - auessa perucat
+    - auesses perucat
+    - auesse perucat
+    - auéssem perucat
+    - auéssetz perucat
+    - auessen perucat
+notes: ''

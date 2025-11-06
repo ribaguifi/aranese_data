@@ -1,0 +1,105 @@
+verb: passar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - passi
+    - passes
+    - passe
+    - passam
+    - passatz
+    - passen
+    passat compausat:
+    - è passat
+    - as passat
+    - a passat
+    - auem passat
+    - auetz passat
+    - an passat
+    imperfècte:
+    - passaua o passava
+    - passaues o passaves
+    - passaue o passave
+    - passàuem o passàvem
+    - passàuetz o passàvetz
+    - passauen o passaven
+    plus-que-perfècte:
+    - auia passat
+    - auies passat
+    - auie passat
+    - auíem passat
+    - auíetz passat
+    - auien passat
+    preterit:
+    - passè
+    - passès o passères
+    - passèc
+    - passèrem
+    - passèretz
+    - passèren
+    preterit anterior:
+    - auí passat
+    - auís passat
+    - auec passat
+    - auérem passat
+    - auéretz passat
+    - auren passat
+    futur:
+    - passarè
+    - passaràs
+    - passarà
+    - passaram
+    - passaratz
+    - passaràn
+    futur anterior:
+    - aurè passat
+    - auràs passat
+    - aurà passat
+    - aurem passat
+    - auretz passat
+    - auràn passat
+  subjunctiu:
+    present:
+    - passaria
+    - passaries
+    - passarie
+    - passaríem
+    - passaríetz
+    - passarien
+    passat compausat:
+    - auria passat
+    - auries passat
+    - aurie passat
+    - auríem passat
+    - auríetz passat
+    - aurien passat
+  imperatiu:
+    present:
+    - passa
+    - passes
+    - passe
+    - passem
+    - passetz
+    - passen
+    passat compausat:
+    - aja passat
+    - ages passat
+    - age passat
+    - ajam passat
+    - ajatz passat
+    - agen passat
+    imperfècte:
+    - passèssa
+    - passèsses
+    - passèsse
+    - passèssem
+    - passèssetz
+    - passèssen
+    plus-que-perfècte:
+    - auessa passat
+    - auesses passat
+    - auesse passat
+    - auéssem passat
+    - auéssetz passat
+    - auessen passat
+notes: ''

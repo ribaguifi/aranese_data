@@ -1,0 +1,105 @@
+verb: estossegar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - estossègui
+    - estossègues
+    - estossègue
+    - estossegam
+    - estossegatz
+    - estossèguen
+    passat compausat:
+    - è estossegat
+    - as estossegat
+    - a estossegat
+    - auem estossegat
+    - auetz estossegat
+    - an estossegat
+    imperfècte:
+    - estossegaua o estossegava
+    - estossegaues o estossegaves
+    - estossegaue o estossegave
+    - estossegàuem o estossegàvem
+    - estossegàuetz o estossegàvetz
+    - estossegauen o estossegaven
+    plus-que-perfècte:
+    - auia estossegat
+    - auies estossegat
+    - auie estossegat
+    - auíem estossegat
+    - auíetz estossegat
+    - auien estossegat
+    preterit:
+    - estosseguè
+    - estosseguès o estosseguères
+    - estosseguèc
+    - estosseguèm
+    - estosseguètz
+    - estosseguèren
+    preterit anterior:
+    - auí estossegat
+    - auís estossegat
+    - auec estossegat
+    - auérem estossegat
+    - auéretz estossegat
+    - auren estossegat
+    futur:
+    - estossegarè
+    - estossegaràs
+    - estossegarà
+    - estossegaram
+    - estossegaratz
+    - estossegaràn
+    futur anterior:
+    - aurè estossegat
+    - auràs estossegat
+    - aurà estossegat
+    - aurem estossegat
+    - auretz estossegat
+    - auràn estossegat
+  subjunctiu:
+    present:
+    - estossegaria
+    - estossegaries
+    - estossegarie
+    - estossegaríem
+    - estossegaríetz
+    - estossegarien
+    passat compausat:
+    - auria estossegat
+    - auries estossegat
+    - aurie estossegat
+    - auríem estossegat
+    - auríetz estossegat
+    - aurien estossegat
+  imperatiu:
+    present:
+    - estossèga
+    - estossègues
+    - estossègue
+    - estosseguem
+    - estosseguetz
+    - estossèguen
+    passat compausat:
+    - aja estossegat
+    - ages estossegat
+    - age estossegat
+    - ajam estossegat
+    - ajatz estossegat
+    - agen estossegat
+    imperfècte:
+    - estosseguèssa
+    - estosseguèsses
+    - estosseguèsse
+    - estosseguèssem
+    - estosseguèssetz
+    - estosseguèssen
+    plus-que-perfècte:
+    - auessa estossegat
+    - auesses estossegat
+    - auesse estossegat
+    - auéssem estossegat
+    - auéssetz estossegat
+    - auessen estossegat
+notes: ''

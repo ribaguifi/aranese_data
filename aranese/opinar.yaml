@@ -1,0 +1,105 @@
+verb: opinar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - opini
+    - opines
+    - opine
+    - opinam
+    - opinatz
+    - opinen
+    passat compausat:
+    - è opinat
+    - as opinat
+    - a opinat
+    - auem opinat
+    - auetz opinat
+    - an opinat
+    imperfècte:
+    - opinaua o opinava
+    - opinaues o opinaves
+    - opinaue o opinave
+    - opinàuem o opinàvem
+    - opinàuetz o opinàvetz
+    - opinauen o opinaven
+    plus-que-perfècte:
+    - auia opinat
+    - auies opinat
+    - auie opinat
+    - auíem opinat
+    - auíetz opinat
+    - auien opinat
+    preterit:
+    - opinè
+    - opinès o opinères
+    - opinèc
+    - opinèrem
+    - opinèretz
+    - opinèren
+    preterit anterior:
+    - auí opinat
+    - auís opinat
+    - auec opinat
+    - auérem opinat
+    - auéretz opinat
+    - auren opinat
+    futur:
+    - opinarè
+    - opinaràs
+    - opinarà
+    - opinaram
+    - opinaratz
+    - opinaràn
+    futur anterior:
+    - aurè opinat
+    - auràs opinat
+    - aurà opinat
+    - aurem opinat
+    - auretz opinat
+    - auràn opinat
+  subjunctiu:
+    present:
+    - opinaria
+    - opinaries
+    - opinarie
+    - opinaríem
+    - opinaríetz
+    - opinarien
+    passat compausat:
+    - auria opinat
+    - auries opinat
+    - aurie opinat
+    - auríem opinat
+    - auríetz opinat
+    - aurien opinat
+  imperatiu:
+    present:
+    - opina
+    - opines
+    - opine
+    - opinem
+    - opinetz
+    - opinen
+    passat compausat:
+    - aja opinat
+    - ages opinat
+    - age opinat
+    - ajam opinat
+    - ajatz opinat
+    - agen opinat
+    imperfècte:
+    - opinèssa
+    - opinèsses
+    - opinèsse
+    - opinèssem
+    - opinèssetz
+    - opinèssen
+    plus-que-perfècte:
+    - auessa opinat
+    - auesses opinat
+    - auesse opinat
+    - auéssem opinat
+    - auéssetz opinat
+    - auessen opinat
+notes: ''

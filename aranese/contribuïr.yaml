@@ -1,0 +1,105 @@
+verb: contribuïr
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - contribuïsqui
+    - contribuïsses
+    - contribuís
+    - contribuïm
+    - contribuïtz
+    - contribuïssen
+    passat compausat:
+    - è contribuït
+    - as contribuït
+    - a contribuït
+    - auem contribuït
+    - auetz contribuït
+    - an contribuït
+    imperfècte:
+    - contribuïa o contribuïva
+    - contribuïes o contribuïves
+    - contribuïe o contribuïve
+    - contribuíem o contribuívem
+    - contribuíetz o contribuívetz
+    - contribuïen o contribuïven
+    plus-que-perfècte:
+    - auia contribuït
+    - auies contribuït
+    - auie contribuït
+    - auíem contribuït
+    - auíetz contribuït
+    - auien contribuït
+    preterit:
+    - contribuí
+    - contribuís o contribuïres
+    - contribuïc
+    - contribuírem
+    - contribuíretz
+    - contribuïren
+    preterit anterior:
+    - auí contribuït
+    - auís contribuït
+    - auec contribuït
+    - auérem contribuït
+    - auéretz contribuït
+    - auren contribuït
+    futur:
+    - contribuïré
+    - contribuïràs
+    - contribuïrà
+    - contribuïram
+    - contribuïratz
+    - contribuïràn
+    futur anterior:
+    - aurè contribuït
+    - auràs contribuït
+    - aurà contribuït
+    - aurem contribuït
+    - auretz contribuït
+    - auràn contribuït
+  subjunctiu:
+    present:
+    - contribuïria
+    - contribuïries
+    - contribuïrie
+    - contribuïríem
+    - contribuïríetz
+    - contribuïrien
+    passat compausat:
+    - auria contribuït
+    - auries contribuït
+    - aurie contribuït
+    - auríem contribuït
+    - auríetz contribuït
+    - aurien contribuït
+  imperatiu:
+    present:
+    - contribuïsca
+    - contribuïsques
+    - contribuïsque
+    - contribuïsgam
+    - contribuïsgatz
+    - contribuïsquen
+    passat compausat:
+    - aja contribuït
+    - ages contribuït
+    - age contribuït
+    - ajam contribuït
+    - ajatz contribuït
+    - agen contribuït
+    imperfècte:
+    - contribuïssa
+    - contribuïsses
+    - contribuïsse
+    - contribuíssem
+    - contribuíssetz
+    - contribuïssen
+    plus-que-perfècte:
+    - auessa contribuït
+    - auesses contribuït
+    - auesse contribuït
+    - auéssem contribuït
+    - auéssetz contribuït
+    - auessen contribuït
+notes: ''

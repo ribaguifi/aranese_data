@@ -1,0 +1,105 @@
+verb: revoltar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - revòlti
+    - revòltes
+    - revòlte
+    - revoltam
+    - revoltatz
+    - revòlten
+    passat compausat:
+    - è revoltat
+    - as revoltat
+    - a revoltat
+    - auem revoltat
+    - auetz revoltat
+    - an revoltat
+    imperfècte:
+    - revoltaua o revoltava
+    - revoltaues o revoltaves
+    - revoltaue o revoltave
+    - revoltàuem o revoltàvem
+    - revoltàuetz o revoltàvetz
+    - revoltauen o revoltaven
+    plus-que-perfècte:
+    - auia revoltat
+    - auies revoltat
+    - auie revoltat
+    - auíem revoltat
+    - auíetz revoltat
+    - auien revoltat
+    preterit:
+    - revoltè
+    - revoltès o revoltères
+    - revoltèc
+    - revoltèrem
+    - revoltèretz
+    - revoltèren
+    preterit anterior:
+    - auí revoltat
+    - auís revoltat
+    - auec revoltat
+    - auérem revoltat
+    - auéretz revoltat
+    - auren revoltat
+    futur:
+    - revoltarè
+    - revoltaràs
+    - revoltarà
+    - revoltaram
+    - revoltaratz
+    - revoltaràn
+    futur anterior:
+    - aurè revoltat
+    - auràs revoltat
+    - aurà revoltat
+    - aurem revoltat
+    - auretz revoltat
+    - auràn revoltat
+  subjunctiu:
+    present:
+    - revoltaria
+    - revoltaries
+    - revoltarie
+    - revoltaríem
+    - revoltaríetz
+    - revoltarien
+    passat compausat:
+    - auria revoltat
+    - auries revoltat
+    - aurie revoltat
+    - auríem revoltat
+    - auríetz revoltat
+    - aurien revoltat
+  imperatiu:
+    present:
+    - revòlta
+    - revòltes
+    - revòlte
+    - revoltem
+    - revoltetz
+    - revòlten
+    passat compausat:
+    - aja revoltat
+    - ages revoltat
+    - age revoltat
+    - ajam revoltat
+    - ajatz revoltat
+    - agen revoltat
+    imperfècte:
+    - revoltèssa
+    - revoltèsses
+    - revoltèsse
+    - revoltèssem
+    - revoltèssetz
+    - revoltèssen
+    plus-que-perfècte:
+    - auessa revoltat
+    - auesses revoltat
+    - auesse revoltat
+    - auéssem revoltat
+    - auéssetz revoltat
+    - auessen revoltat
+notes: ''

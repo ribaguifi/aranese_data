@@ -1,0 +1,105 @@
+verb: reflectir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - reflectisqui
+    - reflectisses
+    - reflectís
+    - reflectim
+    - reflectitz
+    - reflectissen
+    passat compausat:
+    - è reflectit
+    - as reflectit
+    - a reflectit
+    - auem reflectit
+    - auetz reflectit
+    - an reflectit
+    imperfècte:
+    - reflectia o reflectiva
+    - reflecties o reflectives
+    - reflectie o reflective
+    - reflectíem o reflectívem
+    - reflectíetz o reflectívetz
+    - reflectien o reflectiven
+    plus-que-perfècte:
+    - auia reflectit
+    - auies reflectit
+    - auie reflectit
+    - auíem reflectit
+    - auíetz reflectit
+    - auien reflectit
+    preterit:
+    - reflectí
+    - reflectís o reflectires
+    - reflectic
+    - reflectírem
+    - reflectíretz
+    - reflectiren
+    preterit anterior:
+    - auí reflectit
+    - auís reflectit
+    - auec reflectit
+    - auérem reflectit
+    - auéretz reflectit
+    - auren reflectit
+    futur:
+    - reflectirè
+    - reflectiràs
+    - reflectirà
+    - reflectiram
+    - reflectiratz
+    - reflectiràn
+    futur anterior:
+    - aurè reflectit
+    - auràs reflectit
+    - aurà reflectit
+    - aurem reflectit
+    - auretz reflectit
+    - auràn reflectit
+  subjunctiu:
+    present:
+    - reflectiria
+    - reflectiries
+    - reflectirie
+    - reflectiríem
+    - reflectiríetz
+    - reflectirien
+    passat compausat:
+    - auria reflectit
+    - auries reflectit
+    - aurie reflectit
+    - auríem reflectit
+    - auríetz reflectit
+    - aurien reflectit
+  imperatiu:
+    present:
+    - reflectisca
+    - reflectisques
+    - reflectisque
+    - reflectigam
+    - reflectigatz
+    - reflectisquen
+    passat compausat:
+    - aja reflectit
+    - ages reflectit
+    - age reflectit
+    - ajam reflectit
+    - ajatz reflectit
+    - agen reflectit
+    imperfècte:
+    - reflectissa
+    - reflectisses
+    - reflectisse
+    - reflectíssem
+    - reflectíssetz
+    - reflectissen
+    plus-que-perfècte:
+    - auessa reflectit
+    - auesses reflectit
+    - auesse reflectit
+    - auéssem reflectit
+    - auéssetz reflectit
+    - auessen reflectit
+notes: ''

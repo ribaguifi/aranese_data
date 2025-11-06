@@ -1,0 +1,105 @@
+verb: belegar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - belègui
+    - belègues
+    - belègue
+    - belegam
+    - belegatz
+    - belèguen
+    passat compausat:
+    - è belegat
+    - as belegat
+    - a belegat
+    - auem belegat
+    - auetz belegat
+    - an belegat
+    imperfècte:
+    - belegaua o belegava
+    - belegaues o belegaves
+    - belegaue o belegave
+    - belegàuem o belegàvem
+    - belegàuetz o belegàvetz
+    - belegauen o belegaven
+    plus-que-perfècte:
+    - auia belegat
+    - auies belegat
+    - auie belegat
+    - auíem belegat
+    - auíetz belegat
+    - auien belegat
+    preterit:
+    - beleguè
+    - beleguès o beleguères
+    - beleguèc
+    - beleguèm
+    - beleguètz
+    - beleguèren
+    preterit anterior:
+    - auí belegat
+    - auís belegat
+    - auec belegat
+    - auérem belegat
+    - auéretz belegat
+    - auren belegat
+    futur:
+    - belegarè
+    - belegaràs
+    - belegarà
+    - belegaram
+    - belegaratz
+    - belegaràn
+    futur anterior:
+    - aurè belegat
+    - auràs belegat
+    - aurà belegat
+    - aurem belegat
+    - auretz belegat
+    - auràn belegat
+  subjunctiu:
+    present:
+    - belegaria
+    - belegaries
+    - belegarie
+    - belegaríem
+    - belegaríetz
+    - belegarien
+    passat compausat:
+    - auria belegat
+    - auries belegat
+    - aurie belegat
+    - auríem belegat
+    - auríetz belegat
+    - aurien belegat
+  imperatiu:
+    present:
+    - belèga
+    - belègues
+    - belègue
+    - beleguem
+    - beleguetz
+    - belèguen
+    passat compausat:
+    - aja belegat
+    - ages belegat
+    - age belegat
+    - ajam belegat
+    - ajatz belegat
+    - agen belegat
+    imperfècte:
+    - beleguèssa
+    - beleguèsses
+    - beleguèsse
+    - beleguèssem
+    - beleguèssetz
+    - beleguèssen
+    plus-que-perfècte:
+    - auessa belegat
+    - auesses belegat
+    - auesse belegat
+    - auéssem belegat
+    - auéssetz belegat
+    - auessen belegat
+notes: ''

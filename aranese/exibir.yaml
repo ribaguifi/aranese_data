@@ -1,0 +1,105 @@
+verb: exibir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - exibisqui
+    - exibisses
+    - exibís
+    - exibim
+    - exibitz
+    - exibissen
+    passat compausat:
+    - è exibit
+    - as exibit
+    - a exibit
+    - auem exibit
+    - auetz exibit
+    - an exibit
+    imperfècte:
+    - exibia o exibiva
+    - exibies o exibives
+    - exibie o exibive
+    - exibíem o exibívem
+    - exibíetz o exibívetz
+    - exibien o exibiven
+    plus-que-perfècte:
+    - auia exibit
+    - auies exibit
+    - auie exibit
+    - auíem exibit
+    - auíetz exibit
+    - auien exibit
+    preterit:
+    - exibí
+    - exibís o exibires
+    - exibic
+    - exibírem
+    - exibíretz
+    - exibiren
+    preterit anterior:
+    - auí exibit
+    - auís exibit
+    - auec exibit
+    - auérem exibit
+    - auéretz exibit
+    - auren exibit
+    futur:
+    - exibirè
+    - exibiràs
+    - exibirà
+    - exibiram
+    - exibiratz
+    - exibiràn
+    futur anterior:
+    - aurè exibit
+    - auràs exibit
+    - aurà exibit
+    - aurem exibit
+    - auretz exibit
+    - auràn exibit
+  subjunctiu:
+    present:
+    - exibiria
+    - exibiries
+    - exibirie
+    - exibiríem
+    - exibiríetz
+    - exibirien
+    passat compausat:
+    - auria exibit
+    - auries exibit
+    - aurie exibit
+    - auríem exibit
+    - auríetz exibit
+    - aurien exibit
+  imperatiu:
+    present:
+    - exibisca
+    - exibisques
+    - exibisque
+    - exibigam
+    - exibigatz
+    - exibisquen
+    passat compausat:
+    - aja exibit
+    - ages exibit
+    - age exibit
+    - ajam exibit
+    - ajatz exibit
+    - agen exibit
+    imperfècte:
+    - exibissa
+    - exibisses
+    - exibisse
+    - exibíssem
+    - exibíssetz
+    - exibissen
+    plus-que-perfècte:
+    - auessa exibit
+    - auesses exibit
+    - auesse exibit
+    - auéssem exibit
+    - auéssetz exibit
+    - auessen exibit
+notes: ''

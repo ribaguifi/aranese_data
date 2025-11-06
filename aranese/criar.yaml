@@ -1,0 +1,105 @@
+verb: criar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - crii
+    - cries
+    - crie
+    - criam
+    - criatz
+    - crien
+    passat compausat:
+    - è criat
+    - as criat
+    - a criat
+    - auem criat
+    - auetz criat
+    - an criat
+    imperfècte:
+    - criaua o criava
+    - criaues o criaves
+    - criaue o criave
+    - criàuem o criàvem
+    - criàuetz o criàvetz
+    - criauen o criaven
+    plus-que-perfècte:
+    - auia criat
+    - auies criat
+    - auie criat
+    - auíem criat
+    - auíetz criat
+    - auien criat
+    preterit:
+    - criè
+    - criès o crières
+    - crièc
+    - crièrem
+    - crièretz
+    - crièren
+    preterit anterior:
+    - auí criat
+    - auís criat
+    - auec criat
+    - auérem criat
+    - auéretz criat
+    - auren criat
+    futur:
+    - criarè
+    - criaràs
+    - criarà
+    - criaram
+    - criaratz
+    - criaràn
+    futur anterior:
+    - aurè criat
+    - auràs criat
+    - aurà criat
+    - aurem criat
+    - auretz criat
+    - auràn criat
+  subjunctiu:
+    present:
+    - criaria
+    - criaries
+    - criarie
+    - criaríem
+    - criaríetz
+    - criarien
+    passat compausat:
+    - auria criat
+    - auries criat
+    - aurie criat
+    - auríem criat
+    - auríetz criat
+    - aurien criat
+  imperatiu:
+    present:
+    - cria
+    - cries
+    - crie
+    - criem
+    - crietz
+    - crien
+    passat compausat:
+    - aja criat
+    - ages criat
+    - age criat
+    - ajam criat
+    - ajatz criat
+    - agen criat
+    imperfècte:
+    - crièssa
+    - crièsses
+    - crièsse
+    - crièssem
+    - crièssetz
+    - crièssen
+    plus-que-perfècte:
+    - auessa criat
+    - auesses criat
+    - auesse criat
+    - auéssem criat
+    - auéssetz criat
+    - auessen criat
+notes: ''

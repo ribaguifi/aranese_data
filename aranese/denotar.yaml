@@ -1,0 +1,105 @@
+verb: denotar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - denòti
+    - denòtes
+    - denòte
+    - denotam
+    - denotatz
+    - denòten
+    passat compausat:
+    - è denotat
+    - as denotat
+    - a denotat
+    - auem denotat
+    - auetz denotat
+    - an denotat
+    imperfècte:
+    - denotaua o denotava
+    - denotaues o denotaves
+    - denotaue o denotave
+    - denotàuem o denotàvem
+    - denotàuetz o denotàvetz
+    - denotauen o denotaven
+    plus-que-perfècte:
+    - auia denotat
+    - auies denotat
+    - auie denotat
+    - auíem denotat
+    - auíetz denotat
+    - auien denotat
+    preterit:
+    - denotè
+    - denotès o denotères
+    - denotèc
+    - denotèrem
+    - denotèretz
+    - denotèren
+    preterit anterior:
+    - auí denotat
+    - auís denotat
+    - auec denotat
+    - auérem denotat
+    - auéretz denotat
+    - auren denotat
+    futur:
+    - denotarè
+    - denotaràs
+    - denotarà
+    - denotaram
+    - denotaratz
+    - denotaràn
+    futur anterior:
+    - aurè denotat
+    - auràs denotat
+    - aurà denotat
+    - aurem denotat
+    - auretz denotat
+    - auràn denotat
+  subjunctiu:
+    present:
+    - denotaria
+    - denotaries
+    - denotarie
+    - denotaríem
+    - denotaríetz
+    - denotarien
+    passat compausat:
+    - auria denotat
+    - auries denotat
+    - aurie denotat
+    - auríem denotat
+    - auríetz denotat
+    - aurien denotat
+  imperatiu:
+    present:
+    - denòta
+    - denòtes
+    - denòte
+    - denotem
+    - denotetz
+    - denòten
+    passat compausat:
+    - aja denotat
+    - ages denotat
+    - age denotat
+    - ajam denotat
+    - ajatz denotat
+    - agen denotat
+    imperfècte:
+    - denotèssa
+    - denotèsses
+    - denotèsse
+    - denotèssem
+    - denotèssetz
+    - denotèssen
+    plus-que-perfècte:
+    - auessa denotat
+    - auesses denotat
+    - auesse denotat
+    - auéssem denotat
+    - auéssetz denotat
+    - auessen denotat
+notes: ''

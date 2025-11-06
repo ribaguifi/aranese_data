@@ -1,0 +1,105 @@
+verb: desenganchar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desenganchi
+    - desenganches
+    - desenganche
+    - desengancham
+    - desenganchatz
+    - desenganchen
+    passat compausat:
+    - è desenganchat
+    - as desenganchat
+    - a desenganchat
+    - auem desenganchat
+    - auetz desenganchat
+    - an desenganchat
+    imperfècte:
+    - desenganchaua o desenganchava
+    - desenganchaues o desenganchaves
+    - desenganchaue o desenganchave
+    - desenganchàuem o desenganchàvem
+    - desenganchàuetz o desenganchàvetz
+    - desenganchauen o desenganchaven
+    plus-que-perfècte:
+    - auia desenganchat
+    - auies desenganchat
+    - auie desenganchat
+    - auíem desenganchat
+    - auíetz desenganchat
+    - auien desenganchat
+    preterit:
+    - desenganchè
+    - desenganchès o desenganchères
+    - desenganchèc
+    - desenganchèrem
+    - desenganchèretz
+    - desenganchèren
+    preterit anterior:
+    - auí desenganchat
+    - auís desenganchat
+    - auec desenganchat
+    - auérem desenganchat
+    - auéretz desenganchat
+    - auren desenganchat
+    futur:
+    - desengancharè
+    - desengancharàs
+    - desengancharà
+    - desengancharam
+    - desengancharatz
+    - desengancharàn
+    futur anterior:
+    - aurè desenganchat
+    - auràs desenganchat
+    - aurà desenganchat
+    - aurem desenganchat
+    - auretz desenganchat
+    - auràn desenganchat
+  subjunctiu:
+    present:
+    - desengancharia
+    - desengancharies
+    - desengancharie
+    - desengancharíem
+    - desengancharíetz
+    - desengancharien
+    passat compausat:
+    - auria desenganchat
+    - auries desenganchat
+    - aurie desenganchat
+    - auríem desenganchat
+    - auríetz desenganchat
+    - aurien desenganchat
+  imperatiu:
+    present:
+    - desengancha
+    - desenganches
+    - desenganche
+    - desenganchem
+    - desenganchetz
+    - desenganchen
+    passat compausat:
+    - aja desenganchat
+    - ages desenganchat
+    - age desenganchat
+    - ajam desenganchat
+    - ajatz desenganchat
+    - agen desenganchat
+    imperfècte:
+    - desenganchèssa
+    - desenganchèsses
+    - desenganchèsse
+    - desenganchèssem
+    - desenganchèssetz
+    - desenganchèssen
+    plus-que-perfècte:
+    - auessa desenganchat
+    - auesses desenganchat
+    - auesse desenganchat
+    - auéssem desenganchat
+    - auéssetz desenganchat
+    - auessen desenganchat
+notes: ''

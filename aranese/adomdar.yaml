@@ -1,0 +1,105 @@
+verb: adomdar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - adomdi
+    - adomdes
+    - adomde
+    - adomdam
+    - adomdatz
+    - adomden
+    passat compausat:
+    - è adomdat
+    - as adomdat
+    - a adomdat
+    - auem adomdat
+    - auetz adomdat
+    - an adomdat
+    imperfècte:
+    - adomdaua o adomdava
+    - adomdaues o adomdaves
+    - adomdaue o adomdave
+    - adomdàuem o adomdàvem
+    - adomdàuetz o adomdàvetz
+    - adomdauen o adomdaven
+    plus-que-perfècte:
+    - auia adomdat
+    - auies adomdat
+    - auie adomdat
+    - auíem adomdat
+    - auíetz adomdat
+    - auien adomdat
+    preterit:
+    - adomdè
+    - adomdès o adomdères
+    - adomdèc
+    - adomdèrem
+    - adomdèretz
+    - adomdèren
+    preterit anterior:
+    - auí adomdat
+    - auís adomdat
+    - auec adomdat
+    - auérem adomdat
+    - auéretz adomdat
+    - auren adomdat
+    futur:
+    - adomdarè
+    - adomdaràs
+    - adomdarà
+    - adomdaram
+    - adomdaratz
+    - adomdaràn
+    futur anterior:
+    - aurè adomdat
+    - auràs adomdat
+    - aurà adomdat
+    - aurem adomdat
+    - auretz adomdat
+    - auràn adomdat
+  subjunctiu:
+    present:
+    - adomdaria
+    - adomdaries
+    - adomdarie
+    - adomdaríem
+    - adomdaríetz
+    - adomdarien
+    passat compausat:
+    - auria adomdat
+    - auries adomdat
+    - aurie adomdat
+    - auríem adomdat
+    - auríetz adomdat
+    - aurien adomdat
+  imperatiu:
+    present:
+    - adomda
+    - adomdes
+    - adomde
+    - adomdem
+    - adomdetz
+    - adomden
+    passat compausat:
+    - aja adomdat
+    - ages adomdat
+    - age adomdat
+    - ajam adomdat
+    - ajatz adomdat
+    - agen adomdat
+    imperfècte:
+    - adomdèssa
+    - adomdèsses
+    - adomdèsse
+    - adomdèssem
+    - adomdèssetz
+    - adomdèssen
+    plus-que-perfècte:
+    - auessa adomdat
+    - auesses adomdat
+    - auesse adomdat
+    - auéssem adomdat
+    - auéssetz adomdat
+    - auessen adomdat
+notes: ''

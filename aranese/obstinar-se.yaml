@@ -1,0 +1,105 @@
+verb: obstinar-se
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - m' obstini
+    - t' obstines
+    - s' obstine
+    - mos obstinam
+    - vos obstinatz
+    - s' obstinen
+    passat compausat:
+    - m' è obstinat
+    - t' as obstinat
+    - s' a obstinat
+    - mos auem obstinat
+    - vos auetz obstinat
+    - s' an obstinat
+    imperfècte:
+    - m' obstinaua o obstinava
+    - t' obstinaues o obstinaves
+    - s' obstinaue o obstinave
+    - mos obstinàuem o obstinàvem
+    - vos obstinàuetz o obstinàvetz
+    - s' obstinauen o obstinaven
+    plus-que-perfècte:
+    - m' auia obstinat
+    - t' auies obstinat
+    - s' auie obstinat
+    - mos auíem obstinat
+    - vos auíetz obstinat
+    - s' auien obstinat
+    preterit:
+    - m' obstinè
+    - t' obstinès o obstinères
+    - s' obstinèc
+    - mos obstinèrem
+    - vos obstinèretz
+    - s' obstinèren
+    preterit anterior:
+    - m' auí obstinat
+    - t' auís obstinat
+    - s' auec obstinat
+    - mos auérem obstinat
+    - vos auéretz obstinat
+    - s' auren obstinat
+    futur:
+    - m' obstinarè
+    - t' obstinaràs
+    - s' obstinarà
+    - mos obstinaram
+    - vos obstinaratz
+    - s' obstinaràn
+    futur anterior:
+    - m' aurè obstinat
+    - t' auràs obstinat
+    - s' aurà obstinat
+    - mos aurem obstinat
+    - vos auretz obstinat
+    - s' auràn obstinat
+  subjunctiu:
+    present:
+    - m' obstinaria
+    - t' obstinaries
+    - s' obstinarie
+    - mos obstinaríem
+    - vos obstinaríetz
+    - s' obstinarien
+    passat compausat:
+    - m' auria obstinat
+    - t' auries obstinat
+    - s' aurie obstinat
+    - mos auríem obstinat
+    - vos auríetz obstinat
+    - s' aurien obstinat
+  imperatiu:
+    present:
+    - m' obstina
+    - t' obstines
+    - s' obstine
+    - mos obstinem
+    - vos obstinetz
+    - s' obstinen
+    passat compausat:
+    - m' aja obstinat
+    - t' ages obstinat
+    - s' age obstinat
+    - mos ajam obstinat
+    - vos ajatz obstinat
+    - s' agen obstinat
+    imperfècte:
+    - m' obstinèssa
+    - t' obstinèsses
+    - s' obstinèsse
+    - mos obstinèssem
+    - vos obstinèssetz
+    - s' obstinèssen
+    plus-que-perfècte:
+    - m' auessa obstinat
+    - t' auesses obstinat
+    - s' auesse obstinat
+    - mos auéssem obstinat
+    - vos auéssetz obstinat
+    - s' auessen obstinat
+notes: ''

@@ -1,0 +1,105 @@
+verb: canhotar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - canhòti
+    - canhòtes
+    - canhòte
+    - canhotam
+    - canhotatz
+    - canhòten
+    passat compausat:
+    - è canhotat
+    - as canhotat
+    - a canhotat
+    - auem canhotat
+    - auetz canhotat
+    - an canhotat
+    imperfècte:
+    - canhotaua o canhotava
+    - canhotaues o canhotaves
+    - canhotaue o canhotave
+    - canhotàuem o canhotàvem
+    - canhotàuetz o canhotàvetz
+    - canhotauen o canhotaven
+    plus-que-perfècte:
+    - auia canhotat
+    - auies canhotat
+    - auie canhotat
+    - auíem canhotat
+    - auíetz canhotat
+    - auien canhotat
+    preterit:
+    - canhotè
+    - canhotès o canhotères
+    - canhotèc
+    - canhotèrem
+    - canhotèretz
+    - canhotèren
+    preterit anterior:
+    - auí canhotat
+    - auís canhotat
+    - auec canhotat
+    - auérem canhotat
+    - auéretz canhotat
+    - auren canhotat
+    futur:
+    - canhotarè
+    - canhotaràs
+    - canhotarà
+    - canhotaram
+    - canhotaratz
+    - canhotaràn
+    futur anterior:
+    - aurè canhotat
+    - auràs canhotat
+    - aurà canhotat
+    - aurem canhotat
+    - auretz canhotat
+    - auràn canhotat
+  subjunctiu:
+    present:
+    - canhotaria
+    - canhotaries
+    - canhotarie
+    - canhotaríem
+    - canhotaríetz
+    - canhotarien
+    passat compausat:
+    - auria canhotat
+    - auries canhotat
+    - aurie canhotat
+    - auríem canhotat
+    - auríetz canhotat
+    - aurien canhotat
+  imperatiu:
+    present:
+    - canhòta
+    - canhòtes
+    - canhòte
+    - canhotem
+    - canhotetz
+    - canhòten
+    passat compausat:
+    - aja canhotat
+    - ages canhotat
+    - age canhotat
+    - ajam canhotat
+    - ajatz canhotat
+    - agen canhotat
+    imperfècte:
+    - canhotèssa
+    - canhotèsses
+    - canhotèsse
+    - canhotèssem
+    - canhotèssetz
+    - canhotèssen
+    plus-que-perfècte:
+    - auessa canhotat
+    - auesses canhotat
+    - auesse canhotat
+    - auéssem canhotat
+    - auéssetz canhotat
+    - auessen canhotat
+notes: ''

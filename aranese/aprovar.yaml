@@ -1,0 +1,105 @@
+verb: aprovar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - apròvi
+    - apròves
+    - apròve
+    - aprovam
+    - aprovatz
+    - apròven
+    passat compausat:
+    - è aprovat
+    - as aprovat
+    - a aprovat
+    - auem aprovat
+    - auetz aprovat
+    - an aprovat
+    imperfècte:
+    - aprovaua o aprovava
+    - aprovaues o aprovaves
+    - aprovaue o aprovave
+    - aprovàuem o aprovàvem
+    - aprovàuetz o aprovàvetz
+    - aprovauen o aprovaven
+    plus-que-perfècte:
+    - auia aprovat
+    - auies aprovat
+    - auie aprovat
+    - auíem aprovat
+    - auíetz aprovat
+    - auien aprovat
+    preterit:
+    - aprovè
+    - aprovès o aprovères
+    - aprovèc
+    - aprovèrem
+    - aprovèretz
+    - aprovèren
+    preterit anterior:
+    - auí aprovat
+    - auís aprovat
+    - auec aprovat
+    - auérem aprovat
+    - auéretz aprovat
+    - auren aprovat
+    futur:
+    - aprovarè
+    - aprovaràs
+    - aprovarà
+    - aprovaram
+    - aprovaratz
+    - aprovaràn
+    futur anterior:
+    - aurè aprovat
+    - auràs aprovat
+    - aurà aprovat
+    - aurem aprovat
+    - auretz aprovat
+    - auràn aprovat
+  subjunctiu:
+    present:
+    - aprovaria
+    - aprovaries
+    - aprovarie
+    - aprovaríem
+    - aprovaríetz
+    - aprovarien
+    passat compausat:
+    - auria aprovat
+    - auries aprovat
+    - aurie aprovat
+    - auríem aprovat
+    - auríetz aprovat
+    - aurien aprovat
+  imperatiu:
+    present:
+    - apròva
+    - apròves
+    - apròve
+    - aprovem
+    - aprovetz
+    - apròven
+    passat compausat:
+    - aja aprovat
+    - ages aprovat
+    - age aprovat
+    - ajam aprovat
+    - ajatz aprovat
+    - agen aprovat
+    imperfècte:
+    - aprovèssa
+    - aprovèsses
+    - aprovèsse
+    - aprovèssem
+    - aprovèssetz
+    - aprovèssen
+    plus-que-perfècte:
+    - auessa aprovat
+    - auesses aprovat
+    - auesse aprovat
+    - auéssem aprovat
+    - auéssetz aprovat
+    - auessen aprovat
+notes: ''

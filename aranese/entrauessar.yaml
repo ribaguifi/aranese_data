@@ -1,0 +1,105 @@
+verb: entrauessar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - entrauèssi
+    - entrauèsses
+    - entrauèsse
+    - entrauessam
+    - entrauessatz
+    - entrauèssen
+    passat compausat:
+    - è entrauessat
+    - as entrauessat
+    - a entrauessat
+    - auem entrauessat
+    - auetz entrauessat
+    - an entrauessat
+    imperfècte:
+    - entrauessaua o entrauessava
+    - entrauessaues o entrauessaves
+    - entrauessaue o entrauessave
+    - entrauessàuem o entrauessàvem
+    - entrauessàuetz o entrauessàvetz
+    - entrauessauen o entrauessaven
+    plus-que-perfècte:
+    - auia entrauessat
+    - auies entrauessat
+    - auie entrauessat
+    - auíem entrauessat
+    - auíetz entrauessat
+    - auien entrauessat
+    preterit:
+    - entrauessè
+    - entrauessès o entrauessères
+    - entrauessèc
+    - entrauessèrem
+    - entrauessèretz
+    - entrauessèren
+    preterit anterior:
+    - auí entrauessat
+    - auís entrauessat
+    - auec entrauessat
+    - auérem entrauessat
+    - auéretz entrauessat
+    - auren entrauessat
+    futur:
+    - entrauessarè
+    - entrauessaràs
+    - entrauessarà
+    - entrauessaram
+    - entrauessaratz
+    - entrauessaràn
+    futur anterior:
+    - aurè entrauessat
+    - auràs entrauessat
+    - aurà entrauessat
+    - aurem entrauessat
+    - auretz entrauessat
+    - auràn entrauessat
+  subjunctiu:
+    present:
+    - entrauessaria
+    - entrauessaries
+    - entrauessarie
+    - entrauessaríem
+    - entrauessaríetz
+    - entrauessarien
+    passat compausat:
+    - auria entrauessat
+    - auries entrauessat
+    - aurie entrauessat
+    - auríem entrauessat
+    - auríetz entrauessat
+    - aurien entrauessat
+  imperatiu:
+    present:
+    - entrauèssa
+    - entrauèsses
+    - entrauèsse
+    - entrauessem
+    - entrauessetz
+    - entrauèssen
+    passat compausat:
+    - aja entrauessat
+    - ages entrauessat
+    - age entrauessat
+    - ajam entrauessat
+    - ajatz entrauessat
+    - agen entrauessat
+    imperfècte:
+    - entrauessèssa
+    - entrauessèsses
+    - entrauessèsse
+    - entrauessèssem
+    - entrauessèssetz
+    - entrauessèssen
+    plus-que-perfècte:
+    - auessa entrauessat
+    - auesses entrauessat
+    - auesse entrauessat
+    - auéssem entrauessat
+    - auéssetz entrauessat
+    - auessen entrauessat
+notes: ''

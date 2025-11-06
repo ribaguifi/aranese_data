@@ -1,0 +1,105 @@
+verb: recitar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - reciti
+    - recites
+    - recite
+    - recitam
+    - recitatz
+    - reciten
+    passat compausat:
+    - è recitat
+    - as recitat
+    - a recitat
+    - auem recitat
+    - auetz recitat
+    - an recitat
+    imperfècte:
+    - recitaua o recitava
+    - recitaues o recitaves
+    - recitaue o recitave
+    - recitàuem o recitàvem
+    - recitàuetz o recitàvetz
+    - recitauen o recitaven
+    plus-que-perfècte:
+    - auia recitat
+    - auies recitat
+    - auie recitat
+    - auíem recitat
+    - auíetz recitat
+    - auien recitat
+    preterit:
+    - recitè
+    - recitès o recitères
+    - recitèc
+    - recitèrem
+    - recitèretz
+    - recitèren
+    preterit anterior:
+    - auí recitat
+    - auís recitat
+    - auec recitat
+    - auérem recitat
+    - auéretz recitat
+    - auren recitat
+    futur:
+    - recitarè
+    - recitaràs
+    - recitarà
+    - recitaram
+    - recitaratz
+    - recitaràn
+    futur anterior:
+    - aurè recitat
+    - auràs recitat
+    - aurà recitat
+    - aurem recitat
+    - auretz recitat
+    - auràn recitat
+  subjunctiu:
+    present:
+    - recitaria
+    - recitaries
+    - recitarie
+    - recitaríem
+    - recitaríetz
+    - recitarien
+    passat compausat:
+    - auria recitat
+    - auries recitat
+    - aurie recitat
+    - auríem recitat
+    - auríetz recitat
+    - aurien recitat
+  imperatiu:
+    present:
+    - recita
+    - recites
+    - recite
+    - recitem
+    - recitetz
+    - reciten
+    passat compausat:
+    - aja recitat
+    - ages recitat
+    - age recitat
+    - ajam recitat
+    - ajatz recitat
+    - agen recitat
+    imperfècte:
+    - recitèssa
+    - recitèsses
+    - recitèsse
+    - recitèssem
+    - recitèssetz
+    - recitèssen
+    plus-que-perfècte:
+    - auessa recitat
+    - auesses recitat
+    - auesse recitat
+    - auéssem recitat
+    - auéssetz recitat
+    - auessen recitat
+notes: ''

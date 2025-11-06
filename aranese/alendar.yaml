@@ -1,0 +1,105 @@
+verb: alendar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - alendi
+    - alendes
+    - alende
+    - alendam
+    - alendatz
+    - alenden
+    passat compausat:
+    - è alendat
+    - as alendat
+    - a alendat
+    - auem alendat
+    - auetz alendat
+    - an alendat
+    imperfècte:
+    - alendaua o alendava
+    - alendaues o alendaves
+    - alendaue o alendave
+    - alendàuem o alendàvem
+    - alendàuetz o alendàvetz
+    - alendauen o alendaven
+    plus-que-perfècte:
+    - auia alendat
+    - auies alendat
+    - auie alendat
+    - auíem alendat
+    - auíetz alendat
+    - auien alendat
+    preterit:
+    - alendè
+    - alendès o alendères
+    - alendèc
+    - alendèrem
+    - alendèretz
+    - alendèren
+    preterit anterior:
+    - auí alendat
+    - auís alendat
+    - auec alendat
+    - auérem alendat
+    - auéretz alendat
+    - auren alendat
+    futur:
+    - alendarè
+    - alendaràs
+    - alendarà
+    - alendaram
+    - alendaratz
+    - alendaràn
+    futur anterior:
+    - aurè alendat
+    - auràs alendat
+    - aurà alendat
+    - aurem alendat
+    - auretz alendat
+    - auràn alendat
+  subjunctiu:
+    present:
+    - alendaria
+    - alendaries
+    - alendarie
+    - alendaríem
+    - alendaríetz
+    - alendarien
+    passat compausat:
+    - auria alendat
+    - auries alendat
+    - aurie alendat
+    - auríem alendat
+    - auríetz alendat
+    - aurien alendat
+  imperatiu:
+    present:
+    - alenda
+    - alendes
+    - alende
+    - alendem
+    - alendetz
+    - alenden
+    passat compausat:
+    - aja alendat
+    - ages alendat
+    - age alendat
+    - ajam alendat
+    - ajatz alendat
+    - agen alendat
+    imperfècte:
+    - alendèssa
+    - alendèsses
+    - alendèsse
+    - alendèssem
+    - alendèssetz
+    - alendèssen
+    plus-que-perfècte:
+    - auessa alendat
+    - auesses alendat
+    - auesse alendat
+    - auéssem alendat
+    - auéssetz alendat
+    - auessen alendat
+notes: ''

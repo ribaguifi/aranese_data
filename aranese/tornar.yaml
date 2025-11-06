@@ -1,0 +1,105 @@
+verb: tornar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - torni
+    - tornes
+    - torne
+    - tornam
+    - tornatz
+    - tornen
+    passat compausat:
+    - è tornat
+    - as tornat
+    - a tornat
+    - auem tornat
+    - auetz tornat
+    - an tornat
+    imperfècte:
+    - tornaua o tornava
+    - tornaues o tornaves
+    - tornaue o tornave
+    - tornàuem o tornàvem
+    - tornàuetz o tornàvetz
+    - tornauen o tornaven
+    plus-que-perfècte:
+    - auia tornat
+    - auies tornat
+    - auie tornat
+    - auíem tornat
+    - auíetz tornat
+    - auien tornat
+    preterit:
+    - tornè
+    - tornès o tornères
+    - tornèc
+    - tornèrem
+    - tornèretz
+    - tornèren
+    preterit anterior:
+    - auí tornat
+    - auís tornat
+    - auec tornat
+    - auérem tornat
+    - auéretz tornat
+    - auren tornat
+    futur:
+    - tornarè
+    - tornaràs
+    - tornarà
+    - tornaram
+    - tornaratz
+    - tornaràn
+    futur anterior:
+    - aurè tornat
+    - auràs tornat
+    - aurà tornat
+    - aurem tornat
+    - auretz tornat
+    - auràn tornat
+  subjunctiu:
+    present:
+    - tornaria
+    - tornaries
+    - tornarie
+    - tornaríem
+    - tornaríetz
+    - tornarien
+    passat compausat:
+    - auria tornat
+    - auries tornat
+    - aurie tornat
+    - auríem tornat
+    - auríetz tornat
+    - aurien tornat
+  imperatiu:
+    present:
+    - torna
+    - tornes
+    - torne
+    - tornem
+    - tornetz
+    - tornen
+    passat compausat:
+    - aja tornat
+    - ages tornat
+    - age tornat
+    - ajam tornat
+    - ajatz tornat
+    - agen tornat
+    imperfècte:
+    - tornèssa
+    - tornèsses
+    - tornèsse
+    - tornèssem
+    - tornèssetz
+    - tornèssen
+    plus-que-perfècte:
+    - auessa tornat
+    - auesses tornat
+    - auesse tornat
+    - auéssem tornat
+    - auéssetz tornat
+    - auessen tornat
+notes: ''

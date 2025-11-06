@@ -1,0 +1,105 @@
+verb: chapar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - chapi
+    - chapes
+    - chape
+    - chapam
+    - chapatz
+    - chapen
+    passat compausat:
+    - è chapat
+    - as chapat
+    - a chapat
+    - auem chapat
+    - auetz chapat
+    - an chapat
+    imperfècte:
+    - chapaua o chapava
+    - chapaues o chapaves
+    - chapaue o chapave
+    - chapàuem o chapàvem
+    - chapàuetz o chapàvetz
+    - chapauen o chapaven
+    plus-que-perfècte:
+    - auia chapat
+    - auies chapat
+    - auie chapat
+    - auíem chapat
+    - auíetz chapat
+    - auien chapat
+    preterit:
+    - chapè
+    - chapès o chapères
+    - chapèc
+    - chapèrem
+    - chapèretz
+    - chapèren
+    preterit anterior:
+    - auí chapat
+    - auís chapat
+    - auec chapat
+    - auérem chapat
+    - auéretz chapat
+    - auren chapat
+    futur:
+    - chaparè
+    - chaparàs
+    - chaparà
+    - chaparam
+    - chaparatz
+    - chaparàn
+    futur anterior:
+    - aurè chapat
+    - auràs chapat
+    - aurà chapat
+    - aurem chapat
+    - auretz chapat
+    - auràn chapat
+  subjunctiu:
+    present:
+    - chaparia
+    - chaparies
+    - chaparie
+    - chaparíem
+    - chaparíetz
+    - chaparien
+    passat compausat:
+    - auria chapat
+    - auries chapat
+    - aurie chapat
+    - auríem chapat
+    - auríetz chapat
+    - aurien chapat
+  imperatiu:
+    present:
+    - chapa
+    - chapes
+    - chape
+    - chapem
+    - chapetz
+    - chapen
+    passat compausat:
+    - aja chapat
+    - ages chapat
+    - age chapat
+    - ajam chapat
+    - ajatz chapat
+    - agen chapat
+    imperfècte:
+    - chapèssa
+    - chapèsses
+    - chapèsse
+    - chapèssem
+    - chapèssetz
+    - chapèssen
+    plus-que-perfècte:
+    - auessa chapat
+    - auesses chapat
+    - auesse chapat
+    - auéssem chapat
+    - auéssetz chapat
+    - auessen chapat
+notes: ''

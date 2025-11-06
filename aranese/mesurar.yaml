@@ -1,0 +1,105 @@
+verb: mesurar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - mesuri
+    - mesures
+    - mesure
+    - mesuram
+    - mesuratz
+    - mesuren
+    passat compausat:
+    - è mesurat
+    - as mesurat
+    - a mesurat
+    - auem mesurat
+    - auetz mesurat
+    - an mesurat
+    imperfècte:
+    - mesuraua o mesurava
+    - mesuraues o mesuraves
+    - mesuraue o mesurave
+    - mesuràuem o mesuràvem
+    - mesuràuetz o mesuràvetz
+    - mesurauen o mesuraven
+    plus-que-perfècte:
+    - auia mesurat
+    - auies mesurat
+    - auie mesurat
+    - auíem mesurat
+    - auíetz mesurat
+    - auien mesurat
+    preterit:
+    - mesurè
+    - mesurès o mesurères
+    - mesurèc
+    - mesurèrem
+    - mesurèretz
+    - mesurèren
+    preterit anterior:
+    - auí mesurat
+    - auís mesurat
+    - auec mesurat
+    - auérem mesurat
+    - auéretz mesurat
+    - auren mesurat
+    futur:
+    - mesurarè
+    - mesuraràs
+    - mesurarà
+    - mesuraram
+    - mesuraratz
+    - mesuraràn
+    futur anterior:
+    - aurè mesurat
+    - auràs mesurat
+    - aurà mesurat
+    - aurem mesurat
+    - auretz mesurat
+    - auràn mesurat
+  subjunctiu:
+    present:
+    - mesuraria
+    - mesuraries
+    - mesurarie
+    - mesuraríem
+    - mesuraríetz
+    - mesurarien
+    passat compausat:
+    - auria mesurat
+    - auries mesurat
+    - aurie mesurat
+    - auríem mesurat
+    - auríetz mesurat
+    - aurien mesurat
+  imperatiu:
+    present:
+    - mesura
+    - mesures
+    - mesure
+    - mesurem
+    - mesuretz
+    - mesuren
+    passat compausat:
+    - aja mesurat
+    - ages mesurat
+    - age mesurat
+    - ajam mesurat
+    - ajatz mesurat
+    - agen mesurat
+    imperfècte:
+    - mesurèssa
+    - mesurèsses
+    - mesurèsse
+    - mesurèssem
+    - mesurèssetz
+    - mesurèssen
+    plus-que-perfècte:
+    - auessa mesurat
+    - auesses mesurat
+    - auesse mesurat
+    - auéssem mesurat
+    - auéssetz mesurat
+    - auessen mesurat
+notes: ''

@@ -1,0 +1,105 @@
+verb: cordurar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - corduri
+    - cordures
+    - cordure
+    - corduram
+    - corduratz
+    - corduren
+    passat compausat:
+    - è cordurat
+    - as cordurat
+    - a cordurat
+    - auem cordurat
+    - auetz cordurat
+    - an cordurat
+    imperfècte:
+    - corduraua o cordurava
+    - corduraues o corduraves
+    - corduraue o cordurave
+    - corduràuem o corduràvem
+    - corduràuetz o corduràvetz
+    - cordurauen o corduraven
+    plus-que-perfècte:
+    - auia cordurat
+    - auies cordurat
+    - auie cordurat
+    - auíem cordurat
+    - auíetz cordurat
+    - auien cordurat
+    preterit:
+    - cordurè
+    - cordurès o cordurères
+    - cordurèc
+    - cordurèrem
+    - cordurèretz
+    - cordurèren
+    preterit anterior:
+    - auí cordurat
+    - auís cordurat
+    - auec cordurat
+    - auérem cordurat
+    - auéretz cordurat
+    - auren cordurat
+    futur:
+    - cordurarè
+    - corduraràs
+    - cordurarà
+    - corduraram
+    - corduraratz
+    - corduraràn
+    futur anterior:
+    - aurè cordurat
+    - auràs cordurat
+    - aurà cordurat
+    - aurem cordurat
+    - auretz cordurat
+    - auràn cordurat
+  subjunctiu:
+    present:
+    - corduraria
+    - corduraries
+    - cordurarie
+    - corduraríem
+    - corduraríetz
+    - cordurarien
+    passat compausat:
+    - auria cordurat
+    - auries cordurat
+    - aurie cordurat
+    - auríem cordurat
+    - auríetz cordurat
+    - aurien cordurat
+  imperatiu:
+    present:
+    - cordura
+    - cordures
+    - cordure
+    - cordurem
+    - corduretz
+    - corduren
+    passat compausat:
+    - aja cordurat
+    - ages cordurat
+    - age cordurat
+    - ajam cordurat
+    - ajatz cordurat
+    - agen cordurat
+    imperfècte:
+    - cordurèssa
+    - cordurèsses
+    - cordurèsse
+    - cordurèssem
+    - cordurèssetz
+    - cordurèssen
+    plus-que-perfècte:
+    - auessa cordurat
+    - auesses cordurat
+    - auesse cordurat
+    - auéssem cordurat
+    - auéssetz cordurat
+    - auessen cordurat
+notes: ''

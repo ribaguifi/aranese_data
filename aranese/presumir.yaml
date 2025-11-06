@@ -1,0 +1,105 @@
+verb: presumir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - presumisqui
+    - presumisses
+    - presumís
+    - presumim
+    - presumitz
+    - presumissen
+    passat compausat:
+    - è presumit
+    - as presumit
+    - a presumit
+    - auem presumit
+    - auetz presumit
+    - an presumit
+    imperfècte:
+    - presumia o presumiva
+    - presumies o presumives
+    - presumie o presumive
+    - presumíem o presumívem
+    - presumíetz o presumívetz
+    - presumien o presumiven
+    plus-que-perfècte:
+    - auia presumit
+    - auies presumit
+    - auie presumit
+    - auíem presumit
+    - auíetz presumit
+    - auien presumit
+    preterit:
+    - presumí
+    - presumís o presumires
+    - presumic
+    - presumírem
+    - presumíretz
+    - presumiren
+    preterit anterior:
+    - auí presumit
+    - auís presumit
+    - auec presumit
+    - auérem presumit
+    - auéretz presumit
+    - auren presumit
+    futur:
+    - presumirè
+    - presumiràs
+    - presumirà
+    - presumiram
+    - presumiratz
+    - presumiràn
+    futur anterior:
+    - aurè presumit
+    - auràs presumit
+    - aurà presumit
+    - aurem presumit
+    - auretz presumit
+    - auràn presumit
+  subjunctiu:
+    present:
+    - presumiria
+    - presumiries
+    - presumirie
+    - presumiríem
+    - presumiríetz
+    - presumirien
+    passat compausat:
+    - auria presumit
+    - auries presumit
+    - aurie presumit
+    - auríem presumit
+    - auríetz presumit
+    - aurien presumit
+  imperatiu:
+    present:
+    - presumisca
+    - presumisques
+    - presumisque
+    - presumigam
+    - presumigatz
+    - presumisquen
+    passat compausat:
+    - aja presumit
+    - ages presumit
+    - age presumit
+    - ajam presumit
+    - ajatz presumit
+    - agen presumit
+    imperfècte:
+    - presumissa
+    - presumisses
+    - presumisse
+    - presumíssem
+    - presumíssetz
+    - presumissen
+    plus-que-perfècte:
+    - auessa presumit
+    - auesses presumit
+    - auesse presumit
+    - auéssem presumit
+    - auéssetz presumit
+    - auessen presumit
+notes: ''

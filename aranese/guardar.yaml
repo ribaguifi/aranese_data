@@ -1,0 +1,105 @@
+verb: guardar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - guardi
+    - guardes
+    - guarde
+    - guardam
+    - guardatz
+    - guarden
+    passat compausat:
+    - è guardat
+    - as guardat
+    - a guardat
+    - auem guardat
+    - auetz guardat
+    - an guardat
+    imperfècte:
+    - guardaua o guardava
+    - guardaues o guardaves
+    - guardaue o guardave
+    - guardàuem o guardàvem
+    - guardàuetz o guardàvetz
+    - guardauen o guardaven
+    plus-que-perfècte:
+    - auia guardat
+    - auies guardat
+    - auie guardat
+    - auíem guardat
+    - auíetz guardat
+    - auien guardat
+    preterit:
+    - guardè
+    - guardès o guardères
+    - guardèc
+    - guardèrem
+    - guardèretz
+    - guardèren
+    preterit anterior:
+    - auí guardat
+    - auís guardat
+    - auec guardat
+    - auérem guardat
+    - auéretz guardat
+    - auren guardat
+    futur:
+    - guardarè
+    - guardaràs
+    - guardarà
+    - guardaram
+    - guardaratz
+    - guardaràn
+    futur anterior:
+    - aurè guardat
+    - auràs guardat
+    - aurà guardat
+    - aurem guardat
+    - auretz guardat
+    - auràn guardat
+  subjunctiu:
+    present:
+    - guardaria
+    - guardaries
+    - guardarie
+    - guardaríem
+    - guardaríetz
+    - guardarien
+    passat compausat:
+    - auria guardat
+    - auries guardat
+    - aurie guardat
+    - auríem guardat
+    - auríetz guardat
+    - aurien guardat
+  imperatiu:
+    present:
+    - guarda
+    - guardes
+    - guarde
+    - guardem
+    - guardetz
+    - guarden
+    passat compausat:
+    - aja guardat
+    - ages guardat
+    - age guardat
+    - ajam guardat
+    - ajatz guardat
+    - agen guardat
+    imperfècte:
+    - guardèssa
+    - guardèsses
+    - guardèsse
+    - guardèssem
+    - guardèssetz
+    - guardèssen
+    plus-que-perfècte:
+    - auessa guardat
+    - auesses guardat
+    - auesse guardat
+    - auéssem guardat
+    - auéssetz guardat
+    - auessen guardat
+notes: ''

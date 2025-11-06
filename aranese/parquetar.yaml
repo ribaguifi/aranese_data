@@ -1,0 +1,105 @@
+verb: parquetar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - parqueti
+    - parquetes
+    - parquete
+    - parquetam
+    - parquetatz
+    - parqueten
+    passat compausat:
+    - è parquetat
+    - as parquetat
+    - a parquetat
+    - auem parquetat
+    - auetz parquetat
+    - an parquetat
+    imperfècte:
+    - parquetaua o parquetava
+    - parquetaues o parquetaves
+    - parquetaue o parquetave
+    - parquetàuem o parquetàvem
+    - parquetàuetz o parquetàvetz
+    - parquetauen o parquetaven
+    plus-que-perfècte:
+    - auia parquetat
+    - auies parquetat
+    - auie parquetat
+    - auíem parquetat
+    - auíetz parquetat
+    - auien parquetat
+    preterit:
+    - parquetè
+    - parquetès o parquetères
+    - parquetèc
+    - parquetèrem
+    - parquetèretz
+    - parquetèren
+    preterit anterior:
+    - auí parquetat
+    - auís parquetat
+    - auec parquetat
+    - auérem parquetat
+    - auéretz parquetat
+    - auren parquetat
+    futur:
+    - parquetarè
+    - parquetaràs
+    - parquetarà
+    - parquetaram
+    - parquetaratz
+    - parquetaràn
+    futur anterior:
+    - aurè parquetat
+    - auràs parquetat
+    - aurà parquetat
+    - aurem parquetat
+    - auretz parquetat
+    - auràn parquetat
+  subjunctiu:
+    present:
+    - parquetaria
+    - parquetaries
+    - parquetarie
+    - parquetaríem
+    - parquetaríetz
+    - parquetarien
+    passat compausat:
+    - auria parquetat
+    - auries parquetat
+    - aurie parquetat
+    - auríem parquetat
+    - auríetz parquetat
+    - aurien parquetat
+  imperatiu:
+    present:
+    - parqueta
+    - parquetes
+    - parquete
+    - parquetem
+    - parquetetz
+    - parqueten
+    passat compausat:
+    - aja parquetat
+    - ages parquetat
+    - age parquetat
+    - ajam parquetat
+    - ajatz parquetat
+    - agen parquetat
+    imperfècte:
+    - parquetèssa
+    - parquetèsses
+    - parquetèsse
+    - parquetèssem
+    - parquetèssetz
+    - parquetèssen
+    plus-que-perfècte:
+    - auessa parquetat
+    - auesses parquetat
+    - auesse parquetat
+    - auéssem parquetat
+    - auéssetz parquetat
+    - auessen parquetat
+notes: ''

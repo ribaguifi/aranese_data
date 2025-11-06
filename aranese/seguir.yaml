@@ -1,0 +1,105 @@
+verb: seguir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - seguisqui
+    - seguisses
+    - seguís
+    - seguim
+    - seguitz
+    - seguissen
+    passat compausat:
+    - è seguit
+    - as seguit
+    - a seguit
+    - auem seguit
+    - auetz seguit
+    - an seguit
+    imperfècte:
+    - seguia o seguiva
+    - seguies o seguives
+    - seguie o seguive
+    - seguíem o seguívem
+    - seguíetz o seguívetz
+    - seguien o seguiven
+    plus-que-perfècte:
+    - auia seguit
+    - auies seguit
+    - auie seguit
+    - auíem seguit
+    - auíetz seguit
+    - auien seguit
+    preterit:
+    - seguí
+    - seguís o seguires
+    - seguic
+    - seguírem
+    - seguíretz
+    - seguiren
+    preterit anterior:
+    - auí seguit
+    - auís seguit
+    - auec seguit
+    - auérem seguit
+    - auéretz seguit
+    - auren seguit
+    futur:
+    - seguirè
+    - seguiràs
+    - seguirà
+    - seguiram
+    - seguiratz
+    - seguiràn
+    futur anterior:
+    - aurè seguit
+    - auràs seguit
+    - aurà seguit
+    - aurem seguit
+    - auretz seguit
+    - auràn seguit
+  subjunctiu:
+    present:
+    - seguiria
+    - seguiries
+    - seguirie
+    - seguiríem
+    - seguiríetz
+    - seguirien
+    passat compausat:
+    - auria seguit
+    - auries seguit
+    - aurie seguit
+    - auríem seguit
+    - auríetz seguit
+    - aurien seguit
+  imperatiu:
+    present:
+    - seguisca
+    - seguisques
+    - seguisque
+    - seguigam
+    - seguigatz
+    - seguisquen
+    passat compausat:
+    - aja seguit
+    - ages seguit
+    - age seguit
+    - ajam seguit
+    - ajatz seguit
+    - agen seguit
+    imperfècte:
+    - seguissa
+    - seguisses
+    - seguisse
+    - seguíssem
+    - seguíssetz
+    - seguissen
+    plus-que-perfècte:
+    - auessa seguit
+    - auesses seguit
+    - auesse seguit
+    - auéssem seguit
+    - auéssetz seguit
+    - auessen seguit
+notes: ''

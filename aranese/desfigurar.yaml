@@ -1,0 +1,105 @@
+verb: desfigurar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desfiguri
+    - desfigures
+    - desfigure
+    - desfiguram
+    - desfiguratz
+    - desfiguren
+    passat compausat:
+    - è desfigurat
+    - as desfigurat
+    - a desfigurat
+    - auem desfigurat
+    - auetz desfigurat
+    - an desfigurat
+    imperfècte:
+    - desfiguraua o desfigurava
+    - desfiguraues o desfiguraves
+    - desfiguraue o desfigurave
+    - desfiguràuem o desfiguràvem
+    - desfiguràuetz o desfiguràvetz
+    - desfigurauen o desfiguraven
+    plus-que-perfècte:
+    - auia desfigurat
+    - auies desfigurat
+    - auie desfigurat
+    - auíem desfigurat
+    - auíetz desfigurat
+    - auien desfigurat
+    preterit:
+    - desfigurè
+    - desfigurès o desfigurères
+    - desfigurèc
+    - desfigurèrem
+    - desfigurèretz
+    - desfigurèren
+    preterit anterior:
+    - auí desfigurat
+    - auís desfigurat
+    - auec desfigurat
+    - auérem desfigurat
+    - auéretz desfigurat
+    - auren desfigurat
+    futur:
+    - desfigurarè
+    - desfiguraràs
+    - desfigurarà
+    - desfiguraram
+    - desfiguraratz
+    - desfiguraràn
+    futur anterior:
+    - aurè desfigurat
+    - auràs desfigurat
+    - aurà desfigurat
+    - aurem desfigurat
+    - auretz desfigurat
+    - auràn desfigurat
+  subjunctiu:
+    present:
+    - desfiguraria
+    - desfiguraries
+    - desfigurarie
+    - desfiguraríem
+    - desfiguraríetz
+    - desfigurarien
+    passat compausat:
+    - auria desfigurat
+    - auries desfigurat
+    - aurie desfigurat
+    - auríem desfigurat
+    - auríetz desfigurat
+    - aurien desfigurat
+  imperatiu:
+    present:
+    - desfigura
+    - desfigures
+    - desfigure
+    - desfigurem
+    - desfiguretz
+    - desfiguren
+    passat compausat:
+    - aja desfigurat
+    - ages desfigurat
+    - age desfigurat
+    - ajam desfigurat
+    - ajatz desfigurat
+    - agen desfigurat
+    imperfècte:
+    - desfigurèssa
+    - desfigurèsses
+    - desfigurèsse
+    - desfigurèssem
+    - desfigurèssetz
+    - desfigurèssen
+    plus-que-perfècte:
+    - auessa desfigurat
+    - auesses desfigurat
+    - auesse desfigurat
+    - auéssem desfigurat
+    - auéssetz desfigurat
+    - auessen desfigurat
+notes: ''

@@ -1,0 +1,105 @@
+verb: despassar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - despassi
+    - despasses
+    - despasse
+    - despassam
+    - despassatz
+    - despassen
+    passat compausat:
+    - è despassat
+    - as despassat
+    - a despassat
+    - auem despassat
+    - auetz despassat
+    - an despassat
+    imperfècte:
+    - despassaua o despassava
+    - despassaues o despassaves
+    - despassaue o despassave
+    - despassàuem o despassàvem
+    - despassàuetz o despassàvetz
+    - despassauen o despassaven
+    plus-que-perfècte:
+    - auia despassat
+    - auies despassat
+    - auie despassat
+    - auíem despassat
+    - auíetz despassat
+    - auien despassat
+    preterit:
+    - despassè
+    - despassès o despassères
+    - despassèc
+    - despassèrem
+    - despassèretz
+    - despassèren
+    preterit anterior:
+    - auí despassat
+    - auís despassat
+    - auec despassat
+    - auérem despassat
+    - auéretz despassat
+    - auren despassat
+    futur:
+    - despassarè
+    - despassaràs
+    - despassarà
+    - despassaram
+    - despassaratz
+    - despassaràn
+    futur anterior:
+    - aurè despassat
+    - auràs despassat
+    - aurà despassat
+    - aurem despassat
+    - auretz despassat
+    - auràn despassat
+  subjunctiu:
+    present:
+    - despassaria
+    - despassaries
+    - despassarie
+    - despassaríem
+    - despassaríetz
+    - despassarien
+    passat compausat:
+    - auria despassat
+    - auries despassat
+    - aurie despassat
+    - auríem despassat
+    - auríetz despassat
+    - aurien despassat
+  imperatiu:
+    present:
+    - despassa
+    - despasses
+    - despasse
+    - despassem
+    - despassetz
+    - despassen
+    passat compausat:
+    - aja despassat
+    - ages despassat
+    - age despassat
+    - ajam despassat
+    - ajatz despassat
+    - agen despassat
+    imperfècte:
+    - despassèssa
+    - despassèsses
+    - despassèsse
+    - despassèssem
+    - despassèssetz
+    - despassèssen
+    plus-que-perfècte:
+    - auessa despassat
+    - auesses despassat
+    - auesse despassat
+    - auéssem despassat
+    - auéssetz despassat
+    - auessen despassat
+notes: ''

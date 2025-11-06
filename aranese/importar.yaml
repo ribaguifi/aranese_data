@@ -1,0 +1,105 @@
+verb: importar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - impòrti
+    - impòrtes
+    - impòrte
+    - importam
+    - importatz
+    - impòrten
+    passat compausat:
+    - è importat
+    - as importat
+    - a importat
+    - auem importat
+    - auetz importat
+    - an importat
+    imperfècte:
+    - importaua o importava
+    - importaues o importaves
+    - importaue o importave
+    - importàuem o importàvem
+    - importàuetz o importàvetz
+    - importauen o importaven
+    plus-que-perfècte:
+    - auia importat
+    - auies importat
+    - auie importat
+    - auíem importat
+    - auíetz importat
+    - auien importat
+    preterit:
+    - importè
+    - importès o importères
+    - importèc
+    - importèrem
+    - importèretz
+    - importèren
+    preterit anterior:
+    - auí importat
+    - auís importat
+    - auec importat
+    - auérem importat
+    - auéretz importat
+    - auren importat
+    futur:
+    - importarè
+    - importaràs
+    - importarà
+    - importaram
+    - importaratz
+    - importaràn
+    futur anterior:
+    - aurè importat
+    - auràs importat
+    - aurà importat
+    - aurem importat
+    - auretz importat
+    - auràn importat
+  subjunctiu:
+    present:
+    - importaria
+    - importaries
+    - importarie
+    - importaríem
+    - importaríetz
+    - importarien
+    passat compausat:
+    - auria importat
+    - auries importat
+    - aurie importat
+    - auríem importat
+    - auríetz importat
+    - aurien importat
+  imperatiu:
+    present:
+    - impòrta
+    - impòrtes
+    - impòrte
+    - importem
+    - importetz
+    - impòrten
+    passat compausat:
+    - aja importat
+    - ages importat
+    - age importat
+    - ajam importat
+    - ajatz importat
+    - agen importat
+    imperfècte:
+    - importèssa
+    - importèsses
+    - importèsse
+    - importèssem
+    - importèssetz
+    - importèssen
+    plus-que-perfècte:
+    - auessa importat
+    - auesses importat
+    - auesse importat
+    - auéssem importat
+    - auéssetz importat
+    - auessen importat
+notes: ''

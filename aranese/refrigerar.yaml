@@ -1,0 +1,105 @@
+verb: refrigerar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - refrigèri
+    - refrigères
+    - refrigère
+    - refrigeram
+    - refrigeratz
+    - refrigèren
+    passat compausat:
+    - è refrigerat
+    - as refrigerat
+    - a refrigerat
+    - auem refrigerat
+    - auetz refrigerat
+    - an refrigerat
+    imperfècte:
+    - refrigeraua o refrigerava
+    - refrigeraues o refrigeraves
+    - refrigeraue o refrigerave
+    - refrigeràuem o refrigeràvem
+    - refrigeràuetz o refrigeràvetz
+    - refrigerauen o refrigeraven
+    plus-que-perfècte:
+    - auia refrigerat
+    - auies refrigerat
+    - auie refrigerat
+    - auíem refrigerat
+    - auíetz refrigerat
+    - auien refrigerat
+    preterit:
+    - refrigerè
+    - refrigerès o refrigerères
+    - refrigerèc
+    - refrigerèrem
+    - refrigerèretz
+    - refrigerèren
+    preterit anterior:
+    - auí refrigerat
+    - auís refrigerat
+    - auec refrigerat
+    - auérem refrigerat
+    - auéretz refrigerat
+    - auren refrigerat
+    futur:
+    - refrigerarè
+    - refrigeraràs
+    - refrigerarà
+    - refrigeraram
+    - refrigeraratz
+    - refrigeraràn
+    futur anterior:
+    - aurè refrigerat
+    - auràs refrigerat
+    - aurà refrigerat
+    - aurem refrigerat
+    - auretz refrigerat
+    - auràn refrigerat
+  subjunctiu:
+    present:
+    - refrigeraria
+    - refrigeraries
+    - refrigerarie
+    - refrigeraríem
+    - refrigeraríetz
+    - refrigerarien
+    passat compausat:
+    - auria refrigerat
+    - auries refrigerat
+    - aurie refrigerat
+    - auríem refrigerat
+    - auríetz refrigerat
+    - aurien refrigerat
+  imperatiu:
+    present:
+    - refrigèra
+    - refrigères
+    - refrigère
+    - refrigerem
+    - refrigeretz
+    - refrigèren
+    passat compausat:
+    - aja refrigerat
+    - ages refrigerat
+    - age refrigerat
+    - ajam refrigerat
+    - ajatz refrigerat
+    - agen refrigerat
+    imperfècte:
+    - refrigerèssa
+    - refrigerèsses
+    - refrigerèsse
+    - refrigerèssem
+    - refrigerèssetz
+    - refrigerèssen
+    plus-que-perfècte:
+    - auessa refrigerat
+    - auesses refrigerat
+    - auesse refrigerat
+    - auéssem refrigerat
+    - auéssetz refrigerat
+    - auessen refrigerat
+notes: ''

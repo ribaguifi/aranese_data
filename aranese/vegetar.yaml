@@ -1,0 +1,105 @@
+verb: vegetar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - vegèti
+    - vegètes
+    - vegète
+    - vegetam
+    - vegetatz
+    - vegèten
+    passat compausat:
+    - è vegetat
+    - as vegetat
+    - a vegetat
+    - auem vegetat
+    - auetz vegetat
+    - an vegetat
+    imperfècte:
+    - vegetaua o vegetava
+    - vegetaues o vegetaves
+    - vegetaue o vegetave
+    - vegetàuem o vegetàvem
+    - vegetàuetz o vegetàvetz
+    - vegetauen o vegetaven
+    plus-que-perfècte:
+    - auia vegetat
+    - auies vegetat
+    - auie vegetat
+    - auíem vegetat
+    - auíetz vegetat
+    - auien vegetat
+    preterit:
+    - vegetè
+    - vegetès o vegetères
+    - vegetèc
+    - vegetèrem
+    - vegetèretz
+    - vegetèren
+    preterit anterior:
+    - auí vegetat
+    - auís vegetat
+    - auec vegetat
+    - auérem vegetat
+    - auéretz vegetat
+    - auren vegetat
+    futur:
+    - vegetarè
+    - vegetaràs
+    - vegetarà
+    - vegetaram
+    - vegetaratz
+    - vegetaràn
+    futur anterior:
+    - aurè vegetat
+    - auràs vegetat
+    - aurà vegetat
+    - aurem vegetat
+    - auretz vegetat
+    - auràn vegetat
+  subjunctiu:
+    present:
+    - vegetaria
+    - vegetaries
+    - vegetarie
+    - vegetaríem
+    - vegetaríetz
+    - vegetarien
+    passat compausat:
+    - auria vegetat
+    - auries vegetat
+    - aurie vegetat
+    - auríem vegetat
+    - auríetz vegetat
+    - aurien vegetat
+  imperatiu:
+    present:
+    - vegèta
+    - vegètes
+    - vegète
+    - vegetem
+    - vegetetz
+    - vegèten
+    passat compausat:
+    - aja vegetat
+    - ages vegetat
+    - age vegetat
+    - ajam vegetat
+    - ajatz vegetat
+    - agen vegetat
+    imperfècte:
+    - vegetèssa
+    - vegetèsses
+    - vegetèsse
+    - vegetèssem
+    - vegetèssetz
+    - vegetèssen
+    plus-que-perfècte:
+    - auessa vegetat
+    - auesses vegetat
+    - auesse vegetat
+    - auéssem vegetat
+    - auéssetz vegetat
+    - auessen vegetat
+notes: ''

@@ -1,0 +1,105 @@
+verb: premanir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - premanisqui
+    - premanisses
+    - premanís
+    - premanim
+    - premanitz
+    - premanissen
+    passat compausat:
+    - è premanit
+    - as premanit
+    - a premanit
+    - auem premanit
+    - auetz premanit
+    - an premanit
+    imperfècte:
+    - premania o premaniva
+    - premanies o premanives
+    - premanie o premanive
+    - premaníem o premanívem
+    - premaníetz o premanívetz
+    - premanien o premaniven
+    plus-que-perfècte:
+    - auia premanit
+    - auies premanit
+    - auie premanit
+    - auíem premanit
+    - auíetz premanit
+    - auien premanit
+    preterit:
+    - premaní
+    - premanís o premanires
+    - premanic
+    - premanírem
+    - premaníretz
+    - premaniren
+    preterit anterior:
+    - auí premanit
+    - auís premanit
+    - auec premanit
+    - auérem premanit
+    - auéretz premanit
+    - auren premanit
+    futur:
+    - premanirè
+    - premaniràs
+    - premanirà
+    - premaniram
+    - premaniratz
+    - premaniràn
+    futur anterior:
+    - aurè premanit
+    - auràs premanit
+    - aurà premanit
+    - aurem premanit
+    - auretz premanit
+    - auràn premanit
+  subjunctiu:
+    present:
+    - premaniria
+    - premaniries
+    - premanirie
+    - premaniríem
+    - premaniríetz
+    - premanirien
+    passat compausat:
+    - auria premanit
+    - auries premanit
+    - aurie premanit
+    - auríem premanit
+    - auríetz premanit
+    - aurien premanit
+  imperatiu:
+    present:
+    - premanisca
+    - premanisques
+    - premanisque
+    - premanigam
+    - premanigatz
+    - premanisquen
+    passat compausat:
+    - aja premanit
+    - ages premanit
+    - age premanit
+    - ajam premanit
+    - ajatz premanit
+    - agen premanit
+    imperfècte:
+    - premanissa
+    - premanisses
+    - premanisse
+    - premaníssem
+    - premaníssetz
+    - premanissen
+    plus-que-perfècte:
+    - auessa premanit
+    - auesses premanit
+    - auesse premanit
+    - auéssem premanit
+    - auéssetz premanit
+    - auessen premanit
+notes: ''

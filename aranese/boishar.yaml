@@ -1,0 +1,105 @@
+verb: boishar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - boishi
+    - boishes
+    - boishe
+    - boisham
+    - boishatz
+    - boishen
+    passat compausat:
+    - è boishat
+    - as boishat
+    - a boishat
+    - auem boishat
+    - auetz boishat
+    - an boishat
+    imperfècte:
+    - boishaua o boishava
+    - boishaues o boishaves
+    - boishaue o boishave
+    - boishàuem o boishàvem
+    - boishàuetz o boishàvetz
+    - boishauen o boishaven
+    plus-que-perfècte:
+    - auia boishat
+    - auies boishat
+    - auie boishat
+    - auíem boishat
+    - auíetz boishat
+    - auien boishat
+    preterit:
+    - boishè
+    - boishès o boishères
+    - boishèc
+    - boishèrem
+    - boishèretz
+    - boishèren
+    preterit anterior:
+    - auí boishat
+    - auís boishat
+    - auec boishat
+    - auérem boishat
+    - auéretz boishat
+    - auren boishat
+    futur:
+    - boisharè
+    - boisharàs
+    - boisharà
+    - boisharam
+    - boisharatz
+    - boisharàn
+    futur anterior:
+    - aurè boishat
+    - auràs boishat
+    - aurà boishat
+    - aurem boishat
+    - auretz boishat
+    - auràn boishat
+  subjunctiu:
+    present:
+    - boisharia
+    - boisharies
+    - boisharie
+    - boisharíem
+    - boisharíetz
+    - boisharien
+    passat compausat:
+    - auria boishat
+    - auries boishat
+    - aurie boishat
+    - auríem boishat
+    - auríetz boishat
+    - aurien boishat
+  imperatiu:
+    present:
+    - boisha
+    - boishes
+    - boishe
+    - boishem
+    - boishetz
+    - boishen
+    passat compausat:
+    - aja boishat
+    - ages boishat
+    - age boishat
+    - ajam boishat
+    - ajatz boishat
+    - agen boishat
+    imperfècte:
+    - boishèssa
+    - boishèsses
+    - boishèsse
+    - boishèssem
+    - boishèssetz
+    - boishèssen
+    plus-que-perfècte:
+    - auessa boishat
+    - auesses boishat
+    - auesse boishat
+    - auéssem boishat
+    - auéssetz boishat
+    - auessen boishat
+notes: ''

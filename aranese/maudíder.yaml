@@ -1,0 +1,105 @@
+verb: maudíder
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - maudigui
+    - maudides
+    - mauditz
+    - maudidem
+    - maudidetz
+    - maudiden
+    passat compausat:
+    - è maudit
+    - as maudit
+    - a maudit
+    - auem maudit
+    - auetz maudit
+    - an maudit
+    imperfècte:
+    - maudidia o maudideva
+    - maudidies o maudideves
+    - maudidie o maudideve
+    - maudidíem o maudidévem
+    - maudidíetz o maudidévetz
+    - maudidien o maudideven
+    plus-que-perfècte:
+    - auia maudit
+    - auies maudit
+    - auie maudit
+    - auíem maudit
+    - auíetz maudit
+    - auien maudit
+    preterit:
+    - maudidí
+    - maudidís o maudiguís o maudigueres
+    - maudidec
+    - maudidérem o maudiguérem
+    - maudidéretz o maudiguéretz
+    - maudideren o maudigueren
+    preterit anterior:
+    - auí maudit
+    - auís maudit
+    - auec maudit
+    - auérem maudit
+    - auéretz maudit
+    - auren maudit
+    futur:
+    - maudiderè
+    - maudideràs
+    - maudiderà
+    - maudideram
+    - maudideratz
+    - maudideràn
+    futur anterior:
+    - aurè maudit
+    - auràs maudit
+    - aurà maudit
+    - aurem maudit
+    - auretz maudit
+    - auràn maudit
+  subjunctiu:
+    present:
+    - maudideria
+    - maudideries
+    - maudiderie
+    - maudideríem
+    - maudideríetz
+    - maudiderien
+    passat compausat:
+    - auria maudit
+    - auries maudit
+    - aurie maudit
+    - auríem maudit
+    - auríetz maudit
+    - aurien maudit
+  imperatiu:
+    present:
+    - maudiga
+    - maudigues
+    - maudigue
+    - maudigam
+    - maudigatz
+    - maudiguen
+    passat compausat:
+    - aja maudit
+    - ages maudit
+    - age maudit
+    - ajam maudit
+    - ajatz maudit
+    - agen maudit
+    imperfècte:
+    - maudidessa o maudiguessa
+    - maudidesses o maudiguesses
+    - maudidesse o maudiguesse
+    - maudidéssem o maudiguéssem
+    - maudidéssetz o maudiguéssetz
+    - maudidessen o maudiguessen
+    plus-que-perfècte:
+    - auessa maudit
+    - auesses maudit
+    - auesse maudit
+    - auéssem maudit
+    - auéssetz maudit
+    - auessen maudit
+notes: ''

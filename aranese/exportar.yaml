@@ -1,0 +1,105 @@
+verb: exportar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - expòrti
+    - expòrtes
+    - expòrte
+    - exportam
+    - exportatz
+    - expòrten
+    passat compausat:
+    - è exportat
+    - as exportat
+    - a exportat
+    - auem exportat
+    - auetz exportat
+    - an exportat
+    imperfècte:
+    - exportaua o exportava
+    - exportaues o exportaves
+    - exportaue o exportave
+    - exportàuem o exportàvem
+    - exportàuetz o exportàvetz
+    - exportauen o exportaven
+    plus-que-perfècte:
+    - auia exportat
+    - auies exportat
+    - auie exportat
+    - auíem exportat
+    - auíetz exportat
+    - auien exportat
+    preterit:
+    - exportè
+    - exportès o exportères
+    - exportèc
+    - exportèrem
+    - exportèretz
+    - exportèren
+    preterit anterior:
+    - auí exportat
+    - auís exportat
+    - auec exportat
+    - auérem exportat
+    - auéretz exportat
+    - auren exportat
+    futur:
+    - exportarè
+    - exportaràs
+    - exportarà
+    - exportaram
+    - exportaratz
+    - exportaràn
+    futur anterior:
+    - aurè exportat
+    - auràs exportat
+    - aurà exportat
+    - aurem exportat
+    - auretz exportat
+    - auràn exportat
+  subjunctiu:
+    present:
+    - exportaria
+    - exportaries
+    - exportarie
+    - exportaríem
+    - exportaríetz
+    - exportarien
+    passat compausat:
+    - auria exportat
+    - auries exportat
+    - aurie exportat
+    - auríem exportat
+    - auríetz exportat
+    - aurien exportat
+  imperatiu:
+    present:
+    - expòrta
+    - expòrtes
+    - expòrte
+    - exportem
+    - exportetz
+    - expòrten
+    passat compausat:
+    - aja exportat
+    - ages exportat
+    - age exportat
+    - ajam exportat
+    - ajatz exportat
+    - agen exportat
+    imperfècte:
+    - exportèssa
+    - exportèsses
+    - exportèsse
+    - exportèssem
+    - exportèssetz
+    - exportèssen
+    plus-que-perfècte:
+    - auessa exportat
+    - auesses exportat
+    - auesse exportat
+    - auéssem exportat
+    - auéssetz exportat
+    - auessen exportat
+notes: ''

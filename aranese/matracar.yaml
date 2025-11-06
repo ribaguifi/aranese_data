@@ -1,0 +1,105 @@
+verb: matracar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - matraqui
+    - matraques
+    - matraque
+    - matracam
+    - matracatz
+    - matraquen
+    passat compausat:
+    - è matracat
+    - as matracat
+    - a matracat
+    - auem matracat
+    - auetz matracat
+    - an matracat
+    imperfècte:
+    - matracaua o matracava
+    - matracaues o matracaves
+    - matracaue o matracave
+    - matracàuem o matracàvem
+    - matracàuetz o matracàvetz
+    - matracauen o matracaven
+    plus-que-perfècte:
+    - auia matracat
+    - auies matracat
+    - auie matracat
+    - auíem matracat
+    - auíetz matracat
+    - auien matracat
+    preterit:
+    - matraquè
+    - matraquès o matraquères
+    - matraquèc
+    - matraquèrem
+    - matraquèretz
+    - matraquèren
+    preterit anterior:
+    - auí matracat
+    - auís matracat
+    - auec matracat
+    - auérem matracat
+    - auéretz matracat
+    - auren matracat
+    futur:
+    - matracarè
+    - matracaràs
+    - matracarà
+    - matracaram
+    - matracaratz
+    - matracaràn
+    futur anterior:
+    - aurè matracat
+    - auràs matracat
+    - aurà matracat
+    - aurem matracat
+    - auretz matracat
+    - auràn matracat
+  subjunctiu:
+    present:
+    - matracaria
+    - matracaries
+    - matracarie
+    - matracaríem
+    - matracaríetz
+    - matracarien
+    passat compausat:
+    - auria matracat
+    - auries matracat
+    - aurie matracat
+    - auríem matracat
+    - auríetz matracat
+    - aurien matracat
+  imperatiu:
+    present:
+    - matraca
+    - matraques
+    - matraque
+    - matraquem
+    - matraquetz
+    - matraquen
+    passat compausat:
+    - aja matracat
+    - ages matracat
+    - age matracat
+    - ajam matracat
+    - ajatz matracat
+    - agen matracat
+    imperfècte:
+    - matraquèssa
+    - matraquèsses
+    - matraquèsse
+    - matraquèssem
+    - matraquèssetz
+    - matraquèssen
+    plus-que-perfècte:
+    - auessa matracat
+    - auesses matracat
+    - auesse matracat
+    - auéssem matracat
+    - auéssetz matracat
+    - auessen matracat
+notes: ''

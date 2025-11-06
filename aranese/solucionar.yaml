@@ -1,0 +1,105 @@
+verb: solucionar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - solucioni
+    - soluciones
+    - solucione
+    - solucionam
+    - solucionatz
+    - solucionen
+    passat compausat:
+    - è solucionat
+    - as solucionat
+    - a solucionat
+    - auem solucionat
+    - auetz solucionat
+    - an solucionat
+    imperfècte:
+    - solucionaua o solucionava
+    - solucionaues o solucionaves
+    - solucionaue o solucionave
+    - solucionàuem o solucionàvem
+    - solucionàuetz o solucionàvetz
+    - solucionauen o solucionaven
+    plus-que-perfècte:
+    - auia solucionat
+    - auies solucionat
+    - auie solucionat
+    - auíem solucionat
+    - auíetz solucionat
+    - auien solucionat
+    preterit:
+    - solucionè
+    - solucionès o solucionères
+    - solucionèc
+    - solucionèrem
+    - solucionèretz
+    - solucionèren
+    preterit anterior:
+    - auí solucionat
+    - auís solucionat
+    - auec solucionat
+    - auérem solucionat
+    - auéretz solucionat
+    - auren solucionat
+    futur:
+    - solucionarè
+    - solucionaràs
+    - solucionarà
+    - solucionaram
+    - solucionaratz
+    - solucionaràn
+    futur anterior:
+    - aurè solucionat
+    - auràs solucionat
+    - aurà solucionat
+    - aurem solucionat
+    - auretz solucionat
+    - auràn solucionat
+  subjunctiu:
+    present:
+    - solucionaria
+    - solucionaries
+    - solucionarie
+    - solucionaríem
+    - solucionaríetz
+    - solucionarien
+    passat compausat:
+    - auria solucionat
+    - auries solucionat
+    - aurie solucionat
+    - auríem solucionat
+    - auríetz solucionat
+    - aurien solucionat
+  imperatiu:
+    present:
+    - soluciona
+    - soluciones
+    - solucione
+    - solucionem
+    - solucionetz
+    - solucionen
+    passat compausat:
+    - aja solucionat
+    - ages solucionat
+    - age solucionat
+    - ajam solucionat
+    - ajatz solucionat
+    - agen solucionat
+    imperfècte:
+    - solucionèssa
+    - solucionèsses
+    - solucionèsse
+    - solucionèssem
+    - solucionèssetz
+    - solucionèssen
+    plus-que-perfècte:
+    - auessa solucionat
+    - auesses solucionat
+    - auesse solucionat
+    - auéssem solucionat
+    - auéssetz solucionat
+    - auessen solucionat
+notes: ''

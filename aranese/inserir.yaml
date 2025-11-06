@@ -1,0 +1,105 @@
+verb: inserir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - inserisqui
+    - inserisses
+    - inserís
+    - inserim
+    - inseritz
+    - inserissen
+    passat compausat:
+    - è inserit
+    - as inserit
+    - a inserit
+    - auem inserit
+    - auetz inserit
+    - an inserit
+    imperfècte:
+    - inseria o inseriva
+    - inseries o inserives
+    - inserie o inserive
+    - inseríem o inserívem
+    - inseríetz o inserívetz
+    - inserien o inseriven
+    plus-que-perfècte:
+    - auia inserit
+    - auies inserit
+    - auie inserit
+    - auíem inserit
+    - auíetz inserit
+    - auien inserit
+    preterit:
+    - inserí
+    - inserís o inserires
+    - inseric
+    - inserírem
+    - inseríretz
+    - inseriren
+    preterit anterior:
+    - auí inserit
+    - auís inserit
+    - auec inserit
+    - auérem inserit
+    - auéretz inserit
+    - auren inserit
+    futur:
+    - inserirè
+    - inseriràs
+    - inserirà
+    - inseriram
+    - inseriratz
+    - inseriràn
+    futur anterior:
+    - aurè inserit
+    - auràs inserit
+    - aurà inserit
+    - aurem inserit
+    - auretz inserit
+    - auràn inserit
+  subjunctiu:
+    present:
+    - inseriria
+    - inseriries
+    - inseririe
+    - inseriríem
+    - inseriríetz
+    - inseririen
+    passat compausat:
+    - auria inserit
+    - auries inserit
+    - aurie inserit
+    - auríem inserit
+    - auríetz inserit
+    - aurien inserit
+  imperatiu:
+    present:
+    - inserisca
+    - inserisques
+    - inserisque
+    - inserigam
+    - inserigatz
+    - inserisquen
+    passat compausat:
+    - aja inserit
+    - ages inserit
+    - age inserit
+    - ajam inserit
+    - ajatz inserit
+    - agen inserit
+    imperfècte:
+    - inserissa
+    - inserisses
+    - inserisse
+    - inseríssem
+    - inseríssetz
+    - inserissen
+    plus-que-perfècte:
+    - auessa inserit
+    - auesses inserit
+    - auesse inserit
+    - auéssem inserit
+    - auéssetz inserit
+    - auessen inserit
+notes: ''

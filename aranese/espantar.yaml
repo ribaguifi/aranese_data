@@ -1,0 +1,105 @@
+verb: espantar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - espanti
+    - espantes
+    - espante
+    - espantam
+    - espantatz
+    - espanten
+    passat compausat:
+    - è espantat
+    - as espantat
+    - a espantat
+    - auem espantat
+    - auetz espantat
+    - an espantat
+    imperfècte:
+    - espantaua o espantava
+    - espantaues o espantaves
+    - espantaue o espantave
+    - espantàuem o espantàvem
+    - espantàuetz o espantàvetz
+    - espantauen o espantaven
+    plus-que-perfècte:
+    - auia espantat
+    - auies espantat
+    - auie espantat
+    - auíem espantat
+    - auíetz espantat
+    - auien espantat
+    preterit:
+    - espantè
+    - espantès o espantères
+    - espantèc
+    - espantèrem
+    - espantèretz
+    - espantèren
+    preterit anterior:
+    - auí espantat
+    - auís espantat
+    - auec espantat
+    - auérem espantat
+    - auéretz espantat
+    - auren espantat
+    futur:
+    - espantarè
+    - espantaràs
+    - espantarà
+    - espantaram
+    - espantaratz
+    - espantaràn
+    futur anterior:
+    - aurè espantat
+    - auràs espantat
+    - aurà espantat
+    - aurem espantat
+    - auretz espantat
+    - auràn espantat
+  subjunctiu:
+    present:
+    - espantaria
+    - espantaries
+    - espantarie
+    - espantaríem
+    - espantaríetz
+    - espantarien
+    passat compausat:
+    - auria espantat
+    - auries espantat
+    - aurie espantat
+    - auríem espantat
+    - auríetz espantat
+    - aurien espantat
+  imperatiu:
+    present:
+    - espanta
+    - espantes
+    - espante
+    - espantem
+    - espantetz
+    - espanten
+    passat compausat:
+    - aja espantat
+    - ages espantat
+    - age espantat
+    - ajam espantat
+    - ajatz espantat
+    - agen espantat
+    imperfècte:
+    - espantèssa
+    - espantèsses
+    - espantèsse
+    - espantèssem
+    - espantèssetz
+    - espantèssen
+    plus-que-perfècte:
+    - auessa espantat
+    - auesses espantat
+    - auesse espantat
+    - auéssem espantat
+    - auéssetz espantat
+    - auessen espantat
+notes: ''

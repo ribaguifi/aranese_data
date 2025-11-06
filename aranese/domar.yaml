@@ -1,0 +1,105 @@
+verb: domar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - domi
+    - domes
+    - dome
+    - domam
+    - domatz
+    - domen
+    passat compausat:
+    - è domat
+    - as domat
+    - a domat
+    - auem domat
+    - auetz domat
+    - an domat
+    imperfècte:
+    - domaua o domava
+    - domaues o domaves
+    - domaue o domave
+    - domàuem o domàvem
+    - domàuetz o domàvetz
+    - domauen o domaven
+    plus-que-perfècte:
+    - auia domat
+    - auies domat
+    - auie domat
+    - auíem domat
+    - auíetz domat
+    - auien domat
+    preterit:
+    - domè
+    - domès o domères
+    - domèc
+    - domèrem
+    - domèretz
+    - domèren
+    preterit anterior:
+    - auí domat
+    - auís domat
+    - auec domat
+    - auérem domat
+    - auéretz domat
+    - auren domat
+    futur:
+    - domarè
+    - domaràs
+    - domarà
+    - domaram
+    - domaratz
+    - domaràn
+    futur anterior:
+    - aurè domat
+    - auràs domat
+    - aurà domat
+    - aurem domat
+    - auretz domat
+    - auràn domat
+  subjunctiu:
+    present:
+    - domaria
+    - domaries
+    - domarie
+    - domaríem
+    - domaríetz
+    - domarien
+    passat compausat:
+    - auria domat
+    - auries domat
+    - aurie domat
+    - auríem domat
+    - auríetz domat
+    - aurien domat
+  imperatiu:
+    present:
+    - doma
+    - domes
+    - dome
+    - domem
+    - dometz
+    - domen
+    passat compausat:
+    - aja domat
+    - ages domat
+    - age domat
+    - ajam domat
+    - ajatz domat
+    - agen domat
+    imperfècte:
+    - domèssa
+    - domèsses
+    - domèsse
+    - domèssem
+    - domèssetz
+    - domèssen
+    plus-que-perfècte:
+    - auessa domat
+    - auesses domat
+    - auesse domat
+    - auéssem domat
+    - auéssetz domat
+    - auessen domat
+notes: ''

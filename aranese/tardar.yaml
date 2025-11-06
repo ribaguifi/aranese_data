@@ -1,0 +1,105 @@
+verb: tardar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - tardi
+    - tardes
+    - tarde
+    - tardam
+    - tardatz
+    - tarden
+    passat compausat:
+    - è tardat
+    - as tardat
+    - a tardat
+    - auem tardat
+    - auetz tardat
+    - an tardat
+    imperfècte:
+    - tardaua o tardava
+    - tardaues o tardaves
+    - tardaue o tardave
+    - tardàuem o tardàvem
+    - tardàuetz o tardàvetz
+    - tardauen o tardaven
+    plus-que-perfècte:
+    - auia tardat
+    - auies tardat
+    - auie tardat
+    - auíem tardat
+    - auíetz tardat
+    - auien tardat
+    preterit:
+    - tardè
+    - tardès o tardères
+    - tardèc
+    - tardèrem
+    - tardèretz
+    - tardèren
+    preterit anterior:
+    - auí tardat
+    - auís tardat
+    - auec tardat
+    - auérem tardat
+    - auéretz tardat
+    - auren tardat
+    futur:
+    - tardarè
+    - tardaràs
+    - tardarà
+    - tardaram
+    - tardaratz
+    - tardaràn
+    futur anterior:
+    - aurè tardat
+    - auràs tardat
+    - aurà tardat
+    - aurem tardat
+    - auretz tardat
+    - auràn tardat
+  subjunctiu:
+    present:
+    - tardaria
+    - tardaries
+    - tardarie
+    - tardaríem
+    - tardaríetz
+    - tardarien
+    passat compausat:
+    - auria tardat
+    - auries tardat
+    - aurie tardat
+    - auríem tardat
+    - auríetz tardat
+    - aurien tardat
+  imperatiu:
+    present:
+    - tarda
+    - tardes
+    - tarde
+    - tardem
+    - tardetz
+    - tarden
+    passat compausat:
+    - aja tardat
+    - ages tardat
+    - age tardat
+    - ajam tardat
+    - ajatz tardat
+    - agen tardat
+    imperfècte:
+    - tardèssa
+    - tardèsses
+    - tardèsse
+    - tardèssem
+    - tardèssetz
+    - tardèssen
+    plus-que-perfècte:
+    - auessa tardat
+    - auesses tardat
+    - auesse tardat
+    - auéssem tardat
+    - auéssetz tardat
+    - auessen tardat
+notes: ''

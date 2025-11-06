@@ -1,0 +1,105 @@
+verb: jàder
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - jadi
+    - jades
+    - jatz
+    - jadem
+    - jadetz
+    - jaden
+    passat compausat:
+    - è jadut
+    - as jadut
+    - a jadut
+    - auem jadut
+    - auetz jadut
+    - an jadut
+    imperfècte:
+    - jadia o jadeva
+    - jadies o jadeves
+    - jadie o jadeve
+    - jadíem o jadévem
+    - jadíetz o jadévetz
+    - jadien o jadeven
+    plus-que-perfècte:
+    - auia jadut
+    - auies jadut
+    - auie jadut
+    - auíem jadut
+    - auíetz jadut
+    - auien jadut
+    preterit:
+    - jadí
+    - jadís o jaderes
+    - jadec
+    - jadérem
+    - jadéretz
+    - jaderen
+    preterit anterior:
+    - auí jadut
+    - auís jadut
+    - auec jadut
+    - auérem jadut
+    - auéretz jadut
+    - auren jadut
+    futur:
+    - jaderè
+    - jaderàs
+    - jaderà
+    - jaderam
+    - jaderatz
+    - jaderàn
+    futur anterior:
+    - aurè jadut
+    - auràs jadut
+    - aurà jadut
+    - aurem jadut
+    - auretz jadut
+    - auràn jadut
+  subjunctiu:
+    present:
+    - jaderia
+    - jaderies
+    - jaderie
+    - jaderíem
+    - jaderíetz
+    - jaderien
+    passat compausat:
+    - auria jadut
+    - auries jadut
+    - aurie jadut
+    - auríem jadut
+    - auríetz jadut
+    - aurien jadut
+  imperatiu:
+    present:
+    - jada
+    - jades
+    - jade
+    - jadam
+    - jadatz
+    - jaden
+    passat compausat:
+    - aja jadut
+    - ages jadut
+    - age jadut
+    - ajam jadut
+    - ajatz jadut
+    - agen jadut
+    imperfècte:
+    - jadessa
+    - jadesses
+    - jadesse
+    - jadéssem
+    - jadéssetz
+    - jadessen
+    plus-que-perfècte:
+    - auessa jadut
+    - auesses jadut
+    - auesse jadut
+    - auéssem jadut
+    - auéssetz jadut
+    - auessen jadut
+notes: ''

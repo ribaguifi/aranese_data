@@ -1,0 +1,105 @@
+verb: graduar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - gradui
+    - gradues
+    - gradue
+    - graduam
+    - graduatz
+    - graduen
+    passat compausat:
+    - è graduat
+    - as graduat
+    - a graduat
+    - auem graduat
+    - auetz graduat
+    - an graduat
+    imperfècte:
+    - graduaua o graduava
+    - graduaues o graduaves
+    - graduaue o graduave
+    - graduàuem o graduàvem
+    - graduàuetz o graduàvetz
+    - graduauen o graduaven
+    plus-que-perfècte:
+    - auia graduat
+    - auies graduat
+    - auie graduat
+    - auíem graduat
+    - auíetz graduat
+    - auien graduat
+    preterit:
+    - graduè
+    - graduès o graduères
+    - graduèc
+    - graduèrem
+    - graduèretz
+    - graduèren
+    preterit anterior:
+    - auí graduat
+    - auís graduat
+    - auec graduat
+    - auérem graduat
+    - auéretz graduat
+    - auren graduat
+    futur:
+    - graduarè
+    - graduaràs
+    - graduarà
+    - graduaram
+    - graduaratz
+    - graduaràn
+    futur anterior:
+    - aurè graduat
+    - auràs graduat
+    - aurà graduat
+    - aurem graduat
+    - auretz graduat
+    - auràn graduat
+  subjunctiu:
+    present:
+    - graduaria
+    - graduaries
+    - graduarie
+    - graduaríem
+    - graduaríetz
+    - graduarien
+    passat compausat:
+    - auria graduat
+    - auries graduat
+    - aurie graduat
+    - auríem graduat
+    - auríetz graduat
+    - aurien graduat
+  imperatiu:
+    present:
+    - gradua
+    - gradues
+    - gradue
+    - graduem
+    - graduetz
+    - graduen
+    passat compausat:
+    - aja graduat
+    - ages graduat
+    - age graduat
+    - ajam graduat
+    - ajatz graduat
+    - agen graduat
+    imperfècte:
+    - graduèssa
+    - graduèsses
+    - graduèsse
+    - graduèssem
+    - graduèssetz
+    - graduèssen
+    plus-que-perfècte:
+    - auessa graduat
+    - auesses graduat
+    - auesse graduat
+    - auéssem graduat
+    - auéssetz graduat
+    - auessen graduat
+notes: ''

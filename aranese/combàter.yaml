@@ -1,0 +1,105 @@
+verb: combàter
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - combati
+    - combates
+    - combat
+    - combatem
+    - combatetz
+    - combaten
+    passat compausat:
+    - è combatut
+    - as combatut
+    - a combatut
+    - auem combatut
+    - auetz combatut
+    - an combatut
+    imperfècte:
+    - combatia o combateva
+    - combaties o combateves
+    - combatie o combateve
+    - combatíem o combatévem
+    - combatíetz o combatévetz
+    - combatien o combateven
+    plus-que-perfècte:
+    - auia combatut
+    - auies combatut
+    - auie combatut
+    - auíem combatut
+    - auíetz combatut
+    - auien combatut
+    preterit:
+    - combatí
+    - combatís o combateres
+    - combatec
+    - combatérem
+    - combatéretz
+    - combateren
+    preterit anterior:
+    - auí combatut
+    - auís combatut
+    - auec combatut
+    - auérem combatut
+    - auéretz combatut
+    - auren combatut
+    futur:
+    - combaterè
+    - combateràs
+    - combaterà
+    - combateram
+    - combateratz
+    - combateràn
+    futur anterior:
+    - aurè combatut
+    - auràs combatut
+    - aurà combatut
+    - aurem combatut
+    - auretz combatut
+    - auràn combatut
+  subjunctiu:
+    present:
+    - combateria
+    - combateries
+    - combaterie
+    - combateríem
+    - combateríetz
+    - combaterien
+    passat compausat:
+    - auria combatut
+    - auries combatut
+    - aurie combatut
+    - auríem combatut
+    - auríetz combatut
+    - aurien combatut
+  imperatiu:
+    present:
+    - combata
+    - combates
+    - combate
+    - combatam
+    - combatatz
+    - combaten
+    passat compausat:
+    - aja combatut
+    - ages combatut
+    - age combatut
+    - ajam combatut
+    - ajatz combatut
+    - agen combatut
+    imperfècte:
+    - combatessa
+    - combatesses
+    - combatesse
+    - combatéssem
+    - combatéssetz
+    - combatessen
+    plus-que-perfècte:
+    - auessa combatut
+    - auesses combatut
+    - auesse combatut
+    - auéssem combatut
+    - auéssetz combatut
+    - auessen combatut
+notes: ''

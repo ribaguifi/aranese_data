@@ -1,0 +1,105 @@
+verb: manufacturar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - manufacturi
+    - manufactures
+    - manufacture
+    - manufacturam
+    - manufacturatz
+    - manufacturen
+    passat compausat:
+    - è manufacturat
+    - as manufacturat
+    - a manufacturat
+    - auem manufacturat
+    - auetz manufacturat
+    - an manufacturat
+    imperfècte:
+    - manufacturaua o manufacturava
+    - manufacturaues o manufacturaves
+    - manufacturaue o manufacturave
+    - manufacturàuem o manufacturàvem
+    - manufacturàuetz o manufacturàvetz
+    - manufacturauen o manufacturaven
+    plus-que-perfècte:
+    - auia manufacturat
+    - auies manufacturat
+    - auie manufacturat
+    - auíem manufacturat
+    - auíetz manufacturat
+    - auien manufacturat
+    preterit:
+    - manufacturè
+    - manufacturès o manufacturères
+    - manufacturèc
+    - manufacturèrem
+    - manufacturèretz
+    - manufacturèren
+    preterit anterior:
+    - auí manufacturat
+    - auís manufacturat
+    - auec manufacturat
+    - auérem manufacturat
+    - auéretz manufacturat
+    - auren manufacturat
+    futur:
+    - manufacturarè
+    - manufacturaràs
+    - manufacturarà
+    - manufacturaram
+    - manufacturaratz
+    - manufacturaràn
+    futur anterior:
+    - aurè manufacturat
+    - auràs manufacturat
+    - aurà manufacturat
+    - aurem manufacturat
+    - auretz manufacturat
+    - auràn manufacturat
+  subjunctiu:
+    present:
+    - manufacturaria
+    - manufacturaries
+    - manufacturarie
+    - manufacturaríem
+    - manufacturaríetz
+    - manufacturarien
+    passat compausat:
+    - auria manufacturat
+    - auries manufacturat
+    - aurie manufacturat
+    - auríem manufacturat
+    - auríetz manufacturat
+    - aurien manufacturat
+  imperatiu:
+    present:
+    - manufactura
+    - manufactures
+    - manufacture
+    - manufacturem
+    - manufacturetz
+    - manufacturen
+    passat compausat:
+    - aja manufacturat
+    - ages manufacturat
+    - age manufacturat
+    - ajam manufacturat
+    - ajatz manufacturat
+    - agen manufacturat
+    imperfècte:
+    - manufacturèssa
+    - manufacturèsses
+    - manufacturèsse
+    - manufacturèssem
+    - manufacturèssetz
+    - manufacturèssen
+    plus-que-perfècte:
+    - auessa manufacturat
+    - auesses manufacturat
+    - auesse manufacturat
+    - auéssem manufacturat
+    - auéssetz manufacturat
+    - auessen manufacturat
+notes: ''

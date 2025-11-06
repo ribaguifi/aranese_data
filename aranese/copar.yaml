@@ -1,0 +1,105 @@
+verb: copar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - copi
+    - copes
+    - cope
+    - copam
+    - copatz
+    - copen
+    passat compausat:
+    - è copat
+    - as copat
+    - a copat
+    - auem copat
+    - auetz copat
+    - an copat
+    imperfècte:
+    - copaua o copava
+    - copaues o copaves
+    - copaue o copave
+    - copàuem o copàvem
+    - copàuetz o copàvetz
+    - copauen o copaven
+    plus-que-perfècte:
+    - auia copat
+    - auies copat
+    - auie copat
+    - auíem copat
+    - auíetz copat
+    - auien copat
+    preterit:
+    - copè
+    - copès o copères
+    - copèc
+    - copèrem
+    - copèretz
+    - copèren
+    preterit anterior:
+    - auí copat
+    - auís copat
+    - auec copat
+    - auérem copat
+    - auéretz copat
+    - auren copat
+    futur:
+    - coparè
+    - coparàs
+    - coparà
+    - coparam
+    - coparatz
+    - coparàn
+    futur anterior:
+    - aurè copat
+    - auràs copat
+    - aurà copat
+    - aurem copat
+    - auretz copat
+    - auràn copat
+  subjunctiu:
+    present:
+    - coparia
+    - coparies
+    - coparie
+    - coparíem
+    - coparíetz
+    - coparien
+    passat compausat:
+    - auria copat
+    - auries copat
+    - aurie copat
+    - auríem copat
+    - auríetz copat
+    - aurien copat
+  imperatiu:
+    present:
+    - copa
+    - copes
+    - cope
+    - copem
+    - copetz
+    - copen
+    passat compausat:
+    - aja copat
+    - ages copat
+    - age copat
+    - ajam copat
+    - ajatz copat
+    - agen copat
+    imperfècte:
+    - copèssa
+    - copèsses
+    - copèsse
+    - copèssem
+    - copèssetz
+    - copèssen
+    plus-que-perfècte:
+    - auessa copat
+    - auesses copat
+    - auesse copat
+    - auéssem copat
+    - auéssetz copat
+    - auessen copat
+notes: ''

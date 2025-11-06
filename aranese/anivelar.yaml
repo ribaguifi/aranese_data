@@ -1,0 +1,105 @@
+verb: anivelar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - anivèli
+    - anivèles
+    - anivèle
+    - anivelam
+    - anivelatz
+    - anivèlen
+    passat compausat:
+    - è anivelat
+    - as anivelat
+    - a anivelat
+    - auem anivelat
+    - auetz anivelat
+    - an anivelat
+    imperfècte:
+    - anivelaua o anivelava
+    - anivelaues o anivelaves
+    - anivelaue o anivelave
+    - anivelàuem o anivelàvem
+    - anivelàuetz o anivelàvetz
+    - anivelauen o anivelaven
+    plus-que-perfècte:
+    - auia anivelat
+    - auies anivelat
+    - auie anivelat
+    - auíem anivelat
+    - auíetz anivelat
+    - auien anivelat
+    preterit:
+    - anivelè
+    - anivelès o anivelères
+    - anivelèc
+    - anivelèrem
+    - anivelèretz
+    - anivelèren
+    preterit anterior:
+    - auí anivelat
+    - auís anivelat
+    - auec anivelat
+    - auérem anivelat
+    - auéretz anivelat
+    - auren anivelat
+    futur:
+    - anivelarè
+    - anivelaràs
+    - anivelarà
+    - anivelaram
+    - anivelaratz
+    - anivelaràn
+    futur anterior:
+    - aurè anivelat
+    - auràs anivelat
+    - aurà anivelat
+    - aurem anivelat
+    - auretz anivelat
+    - auràn anivelat
+  subjunctiu:
+    present:
+    - anivelaria
+    - anivelaries
+    - anivelarie
+    - anivelaríem
+    - anivelaríetz
+    - anivelarien
+    passat compausat:
+    - auria anivelat
+    - auries anivelat
+    - aurie anivelat
+    - auríem anivelat
+    - auríetz anivelat
+    - aurien anivelat
+  imperatiu:
+    present:
+    - anivèla
+    - anivèles
+    - anivèle
+    - anivelem
+    - aniveletz
+    - anivèlen
+    passat compausat:
+    - aja anivelat
+    - ages anivelat
+    - age anivelat
+    - ajam anivelat
+    - ajatz anivelat
+    - agen anivelat
+    imperfècte:
+    - anivelèssa
+    - anivelèsses
+    - anivelèsse
+    - anivelèssem
+    - anivelèssetz
+    - anivelèssen
+    plus-que-perfècte:
+    - auessa anivelat
+    - auesses anivelat
+    - auesse anivelat
+    - auéssem anivelat
+    - auéssetz anivelat
+    - auessen anivelat
+notes: ''

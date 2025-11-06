@@ -1,0 +1,105 @@
+verb: compausar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - compausi
+    - compauses
+    - compause
+    - compausam
+    - compausatz
+    - compausen
+    passat compausat:
+    - è compausat
+    - as compausat
+    - a compausat
+    - auem compausat
+    - auetz compausat
+    - an compausat
+    imperfècte:
+    - compausaua o compausava
+    - compausaues o compausaves
+    - compausaue o compausave
+    - compausàuem o compausàvem
+    - compausàuetz o compausàvetz
+    - compausauen o compausaven
+    plus-que-perfècte:
+    - auia compausat
+    - auies compausat
+    - auie compausat
+    - auíem compausat
+    - auíetz compausat
+    - auien compausat
+    preterit:
+    - compausè
+    - compausès o compausères
+    - compausèc
+    - compausèrem
+    - compausèretz
+    - compausèren
+    preterit anterior:
+    - auí compausat
+    - auís compausat
+    - auec compausat
+    - auérem compausat
+    - auéretz compausat
+    - auren compausat
+    futur:
+    - compausarè
+    - compausaràs
+    - compausarà
+    - compausaram
+    - compausaratz
+    - compausaràn
+    futur anterior:
+    - aurè compausat
+    - auràs compausat
+    - aurà compausat
+    - aurem compausat
+    - auretz compausat
+    - auràn compausat
+  subjunctiu:
+    present:
+    - compausaria
+    - compausaries
+    - compausarie
+    - compausaríem
+    - compausaríetz
+    - compausarien
+    passat compausat:
+    - auria compausat
+    - auries compausat
+    - aurie compausat
+    - auríem compausat
+    - auríetz compausat
+    - aurien compausat
+  imperatiu:
+    present:
+    - compausa
+    - compauses
+    - compause
+    - compausem
+    - compausetz
+    - compausen
+    passat compausat:
+    - aja compausat
+    - ages compausat
+    - age compausat
+    - ajam compausat
+    - ajatz compausat
+    - agen compausat
+    imperfècte:
+    - compausèssa
+    - compausèsses
+    - compausèsse
+    - compausèssem
+    - compausèssetz
+    - compausèssen
+    plus-que-perfècte:
+    - auessa compausat
+    - auesses compausat
+    - auesse compausat
+    - auéssem compausat
+    - auéssetz compausat
+    - auessen compausat
+notes: ''

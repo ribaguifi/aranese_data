@@ -1,0 +1,105 @@
+verb: escauhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - escauhi
+    - escauhes
+    - escauhe
+    - escauham
+    - escauhatz
+    - escauhen
+    passat compausat:
+    - è escauhat
+    - as escauhat
+    - a escauhat
+    - auem escauhat
+    - auetz escauhat
+    - an escauhat
+    imperfècte:
+    - escauhaua o escauhava
+    - escauhaues o escauhaves
+    - escauhaue o escauhave
+    - escauhàuem o escauhàvem
+    - escauhàuetz o escauhàvetz
+    - escauhauen o escauhaven
+    plus-que-perfècte:
+    - auia escauhat
+    - auies escauhat
+    - auie escauhat
+    - auíem escauhat
+    - auíetz escauhat
+    - auien escauhat
+    preterit:
+    - escauhè
+    - escauhès o escauhères
+    - escauhèc
+    - escauhèrem
+    - escauhèretz
+    - escauhèren
+    preterit anterior:
+    - auí escauhat
+    - auís escauhat
+    - auec escauhat
+    - auérem escauhat
+    - auéretz escauhat
+    - auren escauhat
+    futur:
+    - escauharè
+    - escauharàs
+    - escauharà
+    - escauharam
+    - escauharatz
+    - escauharàn
+    futur anterior:
+    - aurè escauhat
+    - auràs escauhat
+    - aurà escauhat
+    - aurem escauhat
+    - auretz escauhat
+    - auràn escauhat
+  subjunctiu:
+    present:
+    - escauharia
+    - escauharies
+    - escauharie
+    - escauharíem
+    - escauharíetz
+    - escauharien
+    passat compausat:
+    - auria escauhat
+    - auries escauhat
+    - aurie escauhat
+    - auríem escauhat
+    - auríetz escauhat
+    - aurien escauhat
+  imperatiu:
+    present:
+    - escauha
+    - escauhes
+    - escauhe
+    - escauhem
+    - escauhetz
+    - escauhen
+    passat compausat:
+    - aja escauhat
+    - ages escauhat
+    - age escauhat
+    - ajam escauhat
+    - ajatz escauhat
+    - agen escauhat
+    imperfècte:
+    - escauhèssa
+    - escauhèsses
+    - escauhèsse
+    - escauhèssem
+    - escauhèssetz
+    - escauhèssen
+    plus-que-perfècte:
+    - auessa escauhat
+    - auesses escauhat
+    - auesse escauhat
+    - auéssem escauhat
+    - auéssetz escauhat
+    - auessen escauhat
+notes: ''

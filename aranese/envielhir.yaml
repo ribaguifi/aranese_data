@@ -1,0 +1,105 @@
+verb: envielhir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - envielhisqui
+    - envielhisses
+    - envielhís
+    - envielhim
+    - envielhitz
+    - envielhissen
+    passat compausat:
+    - è envielhit
+    - as envielhit
+    - a envielhit
+    - auem envielhit
+    - auetz envielhit
+    - an envielhit
+    imperfècte:
+    - envielhia o envielhiva
+    - envielhies o envielhives
+    - envielhie o envielhive
+    - envielhíem o envielhívem
+    - envielhíetz o envielhívetz
+    - envielhien o envielhiven
+    plus-que-perfècte:
+    - auia envielhit
+    - auies envielhit
+    - auie envielhit
+    - auíem envielhit
+    - auíetz envielhit
+    - auien envielhit
+    preterit:
+    - envielhí
+    - envielhís o envielhires
+    - envielhic
+    - envielhírem
+    - envielhíretz
+    - envielhiren
+    preterit anterior:
+    - auí envielhit
+    - auís envielhit
+    - auec envielhit
+    - auérem envielhit
+    - auéretz envielhit
+    - auren envielhit
+    futur:
+    - envielhirè
+    - envielhiràs
+    - envielhirà
+    - envielhiram
+    - envielhiratz
+    - envielhiràn
+    futur anterior:
+    - aurè envielhit
+    - auràs envielhit
+    - aurà envielhit
+    - aurem envielhit
+    - auretz envielhit
+    - auràn envielhit
+  subjunctiu:
+    present:
+    - envielhiria
+    - envielhiries
+    - envielhirie
+    - envielhiríem
+    - envielhiríetz
+    - envielhirien
+    passat compausat:
+    - auria envielhit
+    - auries envielhit
+    - aurie envielhit
+    - auríem envielhit
+    - auríetz envielhit
+    - aurien envielhit
+  imperatiu:
+    present:
+    - envielhisca
+    - envielhisques
+    - envielhisque
+    - envielhigam
+    - envielhigatz
+    - envielhisquen
+    passat compausat:
+    - aja envielhit
+    - ages envielhit
+    - age envielhit
+    - ajam envielhit
+    - ajatz envielhit
+    - agen envielhit
+    imperfècte:
+    - envielhissa
+    - envielhisses
+    - envielhisse
+    - envielhíssem
+    - envielhíssetz
+    - envielhissen
+    plus-que-perfècte:
+    - auessa envielhit
+    - auesses envielhit
+    - auesse envielhit
+    - auéssem envielhit
+    - auéssetz envielhit
+    - auessen envielhit
+notes: ''

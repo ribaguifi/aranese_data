@@ -1,0 +1,105 @@
+verb: rebohar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - rebohi
+    - rebohes
+    - rebohe
+    - reboham
+    - rebohatz
+    - rebohen
+    passat compausat:
+    - è rebohat
+    - as rebohat
+    - a rebohat
+    - auem rebohat
+    - auetz rebohat
+    - an rebohat
+    imperfècte:
+    - rebohaua o rebohava
+    - rebohaues o rebohaves
+    - rebohaue o rebohave
+    - rebohàuem o rebohàvem
+    - rebohàuetz o rebohàvetz
+    - rebohauen o rebohaven
+    plus-que-perfècte:
+    - auia rebohat
+    - auies rebohat
+    - auie rebohat
+    - auíem rebohat
+    - auíetz rebohat
+    - auien rebohat
+    preterit:
+    - rebohè
+    - rebohès o rebohères
+    - rebohèc
+    - rebohèrem
+    - rebohèretz
+    - rebohèren
+    preterit anterior:
+    - auí rebohat
+    - auís rebohat
+    - auec rebohat
+    - auérem rebohat
+    - auéretz rebohat
+    - auren rebohat
+    futur:
+    - reboharè
+    - reboharàs
+    - reboharà
+    - reboharam
+    - reboharatz
+    - reboharàn
+    futur anterior:
+    - aurè rebohat
+    - auràs rebohat
+    - aurà rebohat
+    - aurem rebohat
+    - auretz rebohat
+    - auràn rebohat
+  subjunctiu:
+    present:
+    - reboharia
+    - reboharies
+    - reboharie
+    - reboharíem
+    - reboharíetz
+    - reboharien
+    passat compausat:
+    - auria rebohat
+    - auries rebohat
+    - aurie rebohat
+    - auríem rebohat
+    - auríetz rebohat
+    - aurien rebohat
+  imperatiu:
+    present:
+    - reboha
+    - rebohes
+    - rebohe
+    - rebohem
+    - rebohetz
+    - rebohen
+    passat compausat:
+    - aja rebohat
+    - ages rebohat
+    - age rebohat
+    - ajam rebohat
+    - ajatz rebohat
+    - agen rebohat
+    imperfècte:
+    - rebohèssa
+    - rebohèsses
+    - rebohèsse
+    - rebohèssem
+    - rebohèssetz
+    - rebohèssen
+    plus-que-perfècte:
+    - auessa rebohat
+    - auesses rebohat
+    - auesse rebohat
+    - auéssem rebohat
+    - auéssetz rebohat
+    - auessen rebohat
+notes: ''

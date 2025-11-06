@@ -1,0 +1,105 @@
+verb: galhoar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - galhoï
+    - galhoes
+    - galhoe
+    - galhoam
+    - galhoatz
+    - galhoen
+    passat compausat:
+    - è galhoat
+    - as galhoat
+    - a galhoat
+    - auem galhoat
+    - auetz galhoat
+    - an galhoat
+    imperfècte:
+    - galhoaua o galhoava
+    - galhoaues o galhoaves
+    - galhoaue o galhoave
+    - galhoàuem o galhoàvem
+    - galhoàuetz o galhoàvetz
+    - galhoauen o galhoaven
+    plus-que-perfècte:
+    - auia galhoat
+    - auies galhoat
+    - auie galhoat
+    - auíem galhoat
+    - auíetz galhoat
+    - auien galhoat
+    preterit:
+    - galhoè
+    - galhoès o galhoères
+    - galhoèc
+    - galhoèrem
+    - galhoèretz
+    - galhoèren
+    preterit anterior:
+    - auí galhoat
+    - auís galhoat
+    - auec galhoat
+    - auérem galhoat
+    - auéretz galhoat
+    - auren galhoat
+    futur:
+    - galhoarè
+    - galhoaràs
+    - galhoarà
+    - galhoaram
+    - galhoaratz
+    - galhoaràn
+    futur anterior:
+    - aurè galhoat
+    - auràs galhoat
+    - aurà galhoat
+    - aurem galhoat
+    - auretz galhoat
+    - auràn galhoat
+  subjunctiu:
+    present:
+    - galhoaria
+    - galhoaries
+    - galhoarie
+    - galhoaríem
+    - galhoaríetz
+    - galhoarien
+    passat compausat:
+    - auria galhoat
+    - auries galhoat
+    - aurie galhoat
+    - auríem galhoat
+    - auríetz galhoat
+    - aurien galhoat
+  imperatiu:
+    present:
+    - galhoa
+    - galhoes
+    - galhoe
+    - galhoem
+    - galhoetz
+    - galhoen
+    passat compausat:
+    - aja galhoat
+    - ages galhoat
+    - age galhoat
+    - ajam galhoat
+    - ajatz galhoat
+    - agen galhoat
+    imperfècte:
+    - galhoèssa
+    - galhoèsses
+    - galhoèsse
+    - galhoèssem
+    - galhoèssetz
+    - galhoèssen
+    plus-que-perfècte:
+    - auessa galhoat
+    - auesses galhoat
+    - auesse galhoat
+    - auéssem galhoat
+    - auéssetz galhoat
+    - auessen galhoat
+notes: ''

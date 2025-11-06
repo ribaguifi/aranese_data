@@ -1,0 +1,105 @@
+verb: esparrecar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - esparrequi
+    - esparreques
+    - esparreque
+    - esparrecam
+    - esparrecatz
+    - esparrequen
+    passat compausat:
+    - è esparrecat
+    - as esparrecat
+    - a esparrecat
+    - auem esparrecat
+    - auetz esparrecat
+    - an esparrecat
+    imperfècte:
+    - esparrecaua o esparrecava
+    - esparrecaues o esparrecaves
+    - esparrecaue o esparrecave
+    - esparrecàuem o esparrecàvem
+    - esparrecàuetz o esparrecàvetz
+    - esparrecauen o esparrecaven
+    plus-que-perfècte:
+    - auia esparrecat
+    - auies esparrecat
+    - auie esparrecat
+    - auíem esparrecat
+    - auíetz esparrecat
+    - auien esparrecat
+    preterit:
+    - esparrequè
+    - esparrequès o esparrequères
+    - esparrequèc
+    - esparrequèrem
+    - esparrequèretz
+    - esparrequèren
+    preterit anterior:
+    - auí esparrecat
+    - auís esparrecat
+    - auec esparrecat
+    - auérem esparrecat
+    - auéretz esparrecat
+    - auren esparrecat
+    futur:
+    - esparrecarè
+    - esparrecaràs
+    - esparrecarà
+    - esparrecaram
+    - esparrecaratz
+    - esparrecaràn
+    futur anterior:
+    - aurè esparrecat
+    - auràs esparrecat
+    - aurà esparrecat
+    - aurem esparrecat
+    - auretz esparrecat
+    - auràn esparrecat
+  subjunctiu:
+    present:
+    - esparrecaria
+    - esparrecaries
+    - esparrecarie
+    - esparrecaríem
+    - esparrecaríetz
+    - esparrecarien
+    passat compausat:
+    - auria esparrecat
+    - auries esparrecat
+    - aurie esparrecat
+    - auríem esparrecat
+    - auríetz esparrecat
+    - aurien esparrecat
+  imperatiu:
+    present:
+    - esparreca
+    - esparreques
+    - esparreque
+    - esparrequem
+    - esparrequetz
+    - esparrequen
+    passat compausat:
+    - aja esparrecat
+    - ages esparrecat
+    - age esparrecat
+    - ajam esparrecat
+    - ajatz esparrecat
+    - agen esparrecat
+    imperfècte:
+    - esparrequèssa
+    - esparrequèsses
+    - esparrequèsse
+    - esparrequèssem
+    - esparrequèssetz
+    - esparrequèssen
+    plus-que-perfècte:
+    - auessa esparrecat
+    - auesses esparrecat
+    - auesse esparrecat
+    - auéssem esparrecat
+    - auéssetz esparrecat
+    - auessen esparrecat
+notes: ''

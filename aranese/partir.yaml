@@ -1,0 +1,105 @@
+verb: partir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - partisqui
+    - partisses
+    - partís
+    - partim
+    - partitz
+    - partissen
+    passat compausat:
+    - è partit
+    - as partit
+    - a partit
+    - auem partit
+    - auetz partit
+    - an partit
+    imperfècte:
+    - partia o partiva
+    - parties o partives
+    - partie o partive
+    - partíem o partívem
+    - partíetz o partívetz
+    - partien o partiven
+    plus-que-perfècte:
+    - auia partit
+    - auies partit
+    - auie partit
+    - auíem partit
+    - auíetz partit
+    - auien partit
+    preterit:
+    - partí
+    - partís o partires
+    - partic
+    - partírem
+    - partíretz
+    - partiren
+    preterit anterior:
+    - auí partit
+    - auís partit
+    - auec partit
+    - auérem partit
+    - auéretz partit
+    - auren partit
+    futur:
+    - partirè
+    - partiràs
+    - partirà
+    - partiram
+    - partiratz
+    - partiràn
+    futur anterior:
+    - aurè partit
+    - auràs partit
+    - aurà partit
+    - aurem partit
+    - auretz partit
+    - auràn partit
+  subjunctiu:
+    present:
+    - partiria
+    - partiries
+    - partirie
+    - partiríem
+    - partiríetz
+    - partirien
+    passat compausat:
+    - auria partit
+    - auries partit
+    - aurie partit
+    - auríem partit
+    - auríetz partit
+    - aurien partit
+  imperatiu:
+    present:
+    - partisca
+    - partisques
+    - partisque
+    - partigam
+    - partigatz
+    - partisquen
+    passat compausat:
+    - aja partit
+    - ages partit
+    - age partit
+    - ajam partit
+    - ajatz partit
+    - agen partit
+    imperfècte:
+    - partissa
+    - partisses
+    - partisse
+    - partíssem
+    - partíssetz
+    - partissen
+    plus-que-perfècte:
+    - auessa partit
+    - auesses partit
+    - auesse partit
+    - auéssem partit
+    - auéssetz partit
+    - auessen partit
+notes: ''

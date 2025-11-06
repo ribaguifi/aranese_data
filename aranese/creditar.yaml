@@ -1,0 +1,105 @@
+verb: creditar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - crediti
+    - credites
+    - credite
+    - creditam
+    - creditatz
+    - crediten
+    passat compausat:
+    - è creditat
+    - as creditat
+    - a creditat
+    - auem creditat
+    - auetz creditat
+    - an creditat
+    imperfècte:
+    - creditaua o creditava
+    - creditaues o creditaves
+    - creditaue o creditave
+    - creditàuem o creditàvem
+    - creditàuetz o creditàvetz
+    - creditauen o creditaven
+    plus-que-perfècte:
+    - auia creditat
+    - auies creditat
+    - auie creditat
+    - auíem creditat
+    - auíetz creditat
+    - auien creditat
+    preterit:
+    - creditè
+    - creditès o creditères
+    - creditèc
+    - creditèrem
+    - creditèretz
+    - creditèren
+    preterit anterior:
+    - auí creditat
+    - auís creditat
+    - auec creditat
+    - auérem creditat
+    - auéretz creditat
+    - auren creditat
+    futur:
+    - creditarè
+    - creditaràs
+    - creditarà
+    - creditaram
+    - creditaratz
+    - creditaràn
+    futur anterior:
+    - aurè creditat
+    - auràs creditat
+    - aurà creditat
+    - aurem creditat
+    - auretz creditat
+    - auràn creditat
+  subjunctiu:
+    present:
+    - creditaria
+    - creditaries
+    - creditarie
+    - creditaríem
+    - creditaríetz
+    - creditarien
+    passat compausat:
+    - auria creditat
+    - auries creditat
+    - aurie creditat
+    - auríem creditat
+    - auríetz creditat
+    - aurien creditat
+  imperatiu:
+    present:
+    - credita
+    - credites
+    - credite
+    - creditem
+    - creditetz
+    - crediten
+    passat compausat:
+    - aja creditat
+    - ages creditat
+    - age creditat
+    - ajam creditat
+    - ajatz creditat
+    - agen creditat
+    imperfècte:
+    - creditèssa
+    - creditèsses
+    - creditèsse
+    - creditèssem
+    - creditèssetz
+    - creditèssen
+    plus-que-perfècte:
+    - auessa creditat
+    - auesses creditat
+    - auesse creditat
+    - auéssem creditat
+    - auéssetz creditat
+    - auessen creditat
+notes: ''

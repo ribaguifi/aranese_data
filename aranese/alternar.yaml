@@ -1,0 +1,105 @@
+verb: alternar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - altèrni
+    - altèrnes
+    - altèrne
+    - alternam
+    - alternatz
+    - altèrnen
+    passat compausat:
+    - è alternat
+    - as alternat
+    - a alternat
+    - auem alternat
+    - auetz alternat
+    - an alternat
+    imperfècte:
+    - alternaua o alternava
+    - alternaues o alternaves
+    - alternaue o alternave
+    - alternàuem o alternàvem
+    - alternàuetz o alternàvetz
+    - alternauen o alternaven
+    plus-que-perfècte:
+    - auia alternat
+    - auies alternat
+    - auie alternat
+    - auíem alternat
+    - auíetz alternat
+    - auien alternat
+    preterit:
+    - alternè
+    - alternès o alternères
+    - alternèc
+    - alternèrem
+    - alternèretz
+    - alternèren
+    preterit anterior:
+    - auí alternat
+    - auís alternat
+    - auec alternat
+    - auérem alternat
+    - auéretz alternat
+    - auren alternat
+    futur:
+    - alternarè
+    - alternaràs
+    - alternarà
+    - alternaram
+    - alternaratz
+    - alternaràn
+    futur anterior:
+    - aurè alternat
+    - auràs alternat
+    - aurà alternat
+    - aurem alternat
+    - auretz alternat
+    - auràn alternat
+  subjunctiu:
+    present:
+    - alternaria
+    - alternaries
+    - alternarie
+    - alternaríem
+    - alternaríetz
+    - alternarien
+    passat compausat:
+    - auria alternat
+    - auries alternat
+    - aurie alternat
+    - auríem alternat
+    - auríetz alternat
+    - aurien alternat
+  imperatiu:
+    present:
+    - altèrna
+    - altèrnes
+    - altèrne
+    - alternem
+    - alternetz
+    - altèrnen
+    passat compausat:
+    - aja alternat
+    - ages alternat
+    - age alternat
+    - ajam alternat
+    - ajatz alternat
+    - agen alternat
+    imperfècte:
+    - alternèssa
+    - alternèsses
+    - alternèsse
+    - alternèssem
+    - alternèssetz
+    - alternèssen
+    plus-que-perfècte:
+    - auessa alternat
+    - auesses alternat
+    - auesse alternat
+    - auéssem alternat
+    - auéssetz alternat
+    - auessen alternat
+notes: ''

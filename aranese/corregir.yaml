@@ -1,0 +1,105 @@
+verb: corregir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - corregisqui
+    - corregisses
+    - corregís
+    - corregim
+    - corregitz
+    - corregissen
+    passat compausat:
+    - è corregit
+    - as corregit
+    - a corregit
+    - auem corregit
+    - auetz corregit
+    - an corregit
+    imperfècte:
+    - corregia o corregiva
+    - corregies o corregives
+    - corregie o corregive
+    - corregíem o corregívem
+    - corregíetz o corregívetz
+    - corregien o corregiven
+    plus-que-perfècte:
+    - auia corregit
+    - auies corregit
+    - auie corregit
+    - auíem corregit
+    - auíetz corregit
+    - auien corregit
+    preterit:
+    - corregí
+    - corregís o corregires
+    - corregic
+    - corregírem
+    - corregíretz
+    - corregiren
+    preterit anterior:
+    - auí corregit
+    - auís corregit
+    - auec corregit
+    - auérem corregit
+    - auéretz corregit
+    - auren corregit
+    futur:
+    - corregirè
+    - corregiràs
+    - corregirà
+    - corregiram
+    - corregiratz
+    - corregiràn
+    futur anterior:
+    - aurè corregit
+    - auràs corregit
+    - aurà corregit
+    - aurem corregit
+    - auretz corregit
+    - auràn corregit
+  subjunctiu:
+    present:
+    - corregiria
+    - corregiries
+    - corregirie
+    - corregiríem
+    - corregiríetz
+    - corregirien
+    passat compausat:
+    - auria corregit
+    - auries corregit
+    - aurie corregit
+    - auríem corregit
+    - auríetz corregit
+    - aurien corregit
+  imperatiu:
+    present:
+    - corregisca
+    - corregisques
+    - corregisque
+    - corregigam
+    - corregigatz
+    - corregisquen
+    passat compausat:
+    - aja corregit
+    - ages corregit
+    - age corregit
+    - ajam corregit
+    - ajatz corregit
+    - agen corregit
+    imperfècte:
+    - corregissa
+    - corregisses
+    - corregisse
+    - corregíssem
+    - corregíssetz
+    - corregissen
+    plus-que-perfècte:
+    - auessa corregit
+    - auesses corregit
+    - auesse corregit
+    - auéssem corregit
+    - auéssetz corregit
+    - auessen corregit
+notes: ''

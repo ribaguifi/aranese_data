@@ -1,0 +1,105 @@
+verb: arreigar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - arreigui
+    - arreigues
+    - arreigue
+    - arreigam
+    - arreigatz
+    - arreiguen
+    passat compausat:
+    - è arreigat
+    - as arreigat
+    - a arreigat
+    - auem arreigat
+    - auetz arreigat
+    - an arreigat
+    imperfècte:
+    - arreigaua o arreigava
+    - arreigaues o arreigaves
+    - arreigaue o arreigave
+    - arreigàuem o arreigàvem
+    - arreigàuetz o arreigàvetz
+    - arreigauen o arreigaven
+    plus-que-perfècte:
+    - auia arreigat
+    - auies arreigat
+    - auie arreigat
+    - auíem arreigat
+    - auíetz arreigat
+    - auien arreigat
+    preterit:
+    - arreiguè
+    - arreiguès o arreiguères
+    - arreiguèc
+    - arreiguèrem
+    - arreiguèretz
+    - arreiguèren
+    preterit anterior:
+    - auí arreigat
+    - auís arreigat
+    - auec arreigat
+    - auérem arreigat
+    - auéretz arreigat
+    - auren arreigat
+    futur:
+    - arreigarè
+    - arreigaràs
+    - arreigarà
+    - arreigaram
+    - arreigaratz
+    - arreigaràn
+    futur anterior:
+    - aurè arreigat
+    - auràs arreigat
+    - aurà arreigat
+    - aurem arreigat
+    - auretz arreigat
+    - auràn arreigat
+  subjunctiu:
+    present:
+    - arreigaria
+    - arreigaries
+    - arreigarie
+    - arreigaríem
+    - arreigaríetz
+    - arreigarien
+    passat compausat:
+    - auria arreigat
+    - auries arreigat
+    - aurie arreigat
+    - auríem arreigat
+    - auríetz arreigat
+    - aurien arreigat
+  imperatiu:
+    present:
+    - arreiga
+    - arreigues
+    - arreigue
+    - arreiguem
+    - arreiguetz
+    - arreiguen
+    passat compausat:
+    - aja arreigat
+    - ages arreigat
+    - age arreigat
+    - ajam arreigat
+    - ajatz arreigat
+    - agen arreigat
+    imperfècte:
+    - arreiguèssa
+    - arreiguèsses
+    - arreiguèsse
+    - arreiguèssem
+    - arreiguèssetz
+    - arreiguèssen
+    plus-que-perfècte:
+    - auessa arreigat
+    - auesses arreigat
+    - auesse arreigat
+    - auéssem arreigat
+    - auéssetz arreigat
+    - auessen arreigat
+notes: ''

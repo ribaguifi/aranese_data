@@ -1,0 +1,105 @@
+verb: exortar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - exòrti
+    - exòrtes
+    - exòrte
+    - exortam
+    - exortatz
+    - exòrten
+    passat compausat:
+    - è exortat
+    - as exortat
+    - a exortat
+    - auem exortat
+    - auetz exortat
+    - an exortat
+    imperfècte:
+    - exortaua o exortava
+    - exortaues o exortaves
+    - exortaue o exortave
+    - exortàuem o exortàvem
+    - exortàuetz o exortàvetz
+    - exortauen o exortaven
+    plus-que-perfècte:
+    - auia exortat
+    - auies exortat
+    - auie exortat
+    - auíem exortat
+    - auíetz exortat
+    - auien exortat
+    preterit:
+    - exortè
+    - exortès o exortères
+    - exortèc
+    - exortèrem
+    - exortèretz
+    - exortèren
+    preterit anterior:
+    - auí exortat
+    - auís exortat
+    - auec exortat
+    - auérem exortat
+    - auéretz exortat
+    - auren exortat
+    futur:
+    - exortarè
+    - exortaràs
+    - exortarà
+    - exortaram
+    - exortaratz
+    - exortaràn
+    futur anterior:
+    - aurè exortat
+    - auràs exortat
+    - aurà exortat
+    - aurem exortat
+    - auretz exortat
+    - auràn exortat
+  subjunctiu:
+    present:
+    - exortaria
+    - exortaries
+    - exortarie
+    - exortaríem
+    - exortaríetz
+    - exortarien
+    passat compausat:
+    - auria exortat
+    - auries exortat
+    - aurie exortat
+    - auríem exortat
+    - auríetz exortat
+    - aurien exortat
+  imperatiu:
+    present:
+    - exòrta
+    - exòrtes
+    - exòrte
+    - exortem
+    - exortetz
+    - exòrten
+    passat compausat:
+    - aja exortat
+    - ages exortat
+    - age exortat
+    - ajam exortat
+    - ajatz exortat
+    - agen exortat
+    imperfècte:
+    - exortèssa
+    - exortèsses
+    - exortèsse
+    - exortèssem
+    - exortèssetz
+    - exortèssen
+    plus-que-perfècte:
+    - auessa exortat
+    - auesses exortat
+    - auesse exortat
+    - auéssem exortat
+    - auéssetz exortat
+    - auessen exortat
+notes: ''

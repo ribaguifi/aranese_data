@@ -1,0 +1,105 @@
+verb: riblar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ribli
+    - ribles
+    - rible
+    - riblam
+    - riblatz
+    - riblen
+    passat compausat:
+    - è riblat
+    - as riblat
+    - a riblat
+    - auem riblat
+    - auetz riblat
+    - an riblat
+    imperfècte:
+    - riblaua o riblava
+    - riblaues o riblaves
+    - riblaue o riblave
+    - riblàuem o riblàvem
+    - riblàuetz o riblàvetz
+    - riblauen o riblaven
+    plus-que-perfècte:
+    - auia riblat
+    - auies riblat
+    - auie riblat
+    - auíem riblat
+    - auíetz riblat
+    - auien riblat
+    preterit:
+    - riblè
+    - riblès o riblères
+    - riblèc
+    - riblèrem
+    - riblèretz
+    - riblèren
+    preterit anterior:
+    - auí riblat
+    - auís riblat
+    - auec riblat
+    - auérem riblat
+    - auéretz riblat
+    - auren riblat
+    futur:
+    - riblarè
+    - riblaràs
+    - riblarà
+    - riblaram
+    - riblaratz
+    - riblaràn
+    futur anterior:
+    - aurè riblat
+    - auràs riblat
+    - aurà riblat
+    - aurem riblat
+    - auretz riblat
+    - auràn riblat
+  subjunctiu:
+    present:
+    - riblaria
+    - riblaries
+    - riblarie
+    - riblaríem
+    - riblaríetz
+    - riblarien
+    passat compausat:
+    - auria riblat
+    - auries riblat
+    - aurie riblat
+    - auríem riblat
+    - auríetz riblat
+    - aurien riblat
+  imperatiu:
+    present:
+    - ribla
+    - ribles
+    - rible
+    - riblem
+    - ribletz
+    - riblen
+    passat compausat:
+    - aja riblat
+    - ages riblat
+    - age riblat
+    - ajam riblat
+    - ajatz riblat
+    - agen riblat
+    imperfècte:
+    - riblèssa
+    - riblèsses
+    - riblèsse
+    - riblèssem
+    - riblèssetz
+    - riblèssen
+    plus-que-perfècte:
+    - auessa riblat
+    - auesses riblat
+    - auesse riblat
+    - auéssem riblat
+    - auéssetz riblat
+    - auessen riblat
+notes: ''

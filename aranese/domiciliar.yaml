@@ -1,0 +1,105 @@
+verb: domiciliar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - domicílii
+    - domicílies
+    - domicílie
+    - domiciliam
+    - domiciliatz
+    - domicílien
+    passat compausat:
+    - è domiciliat
+    - as domiciliat
+    - a domiciliat
+    - auem domiciliat
+    - auetz domiciliat
+    - an domiciliat
+    imperfècte:
+    - domiciliaua o domiciliava
+    - domiciliaes o domiciliaves
+    - domiciliae o domiciliave
+    - domiciliàuem o domiciliàvem
+    - domiciliàuetz o domiciliàvetz
+    - domiciliauen o domiciliaven
+    plus-que-perfècte:
+    - auia domiciliat
+    - auies domiciliat
+    - auie domiciliat
+    - auíem domiciliat
+    - auíetz domiciliat
+    - auien domiciliat
+    preterit:
+    - domiciliè
+    - domiciliès o domicilières
+    - domicilièc
+    - domicilièrem
+    - domicilièretz
+    - domicilièren
+    preterit anterior:
+    - auí domiciliat
+    - auís domiciliat
+    - auec domiciliat
+    - auérem domiciliat
+    - auéretz domiciliat
+    - auren domiciliat
+    futur:
+    - domiciliarè
+    - domiciliaràs
+    - domiciliarà
+    - domiciliaram
+    - domiciliaratz
+    - domiciliaràn
+    futur anterior:
+    - aurè domiciliat
+    - auràs domiciliat
+    - aurà domiciliat
+    - aurem domiciliat
+    - auretz domiciliat
+    - auràn domiciliat
+  subjunctiu:
+    present:
+    - domiciliaria
+    - domiciliaries
+    - domiciliarie
+    - domiciliaríem
+    - domiciliaríetz
+    - domiciliarien
+    passat compausat:
+    - auria domiciliat
+    - auries domiciliat
+    - aurie domiciliat
+    - auríem domiciliat
+    - auríetz domiciliat
+    - aurien domiciliat
+  imperatiu:
+    present:
+    - domicília
+    - domicílies
+    - domicílie
+    - domiciliem
+    - domicilietz
+    - domicílien
+    passat compausat:
+    - aja domiciliat
+    - ages domiciliat
+    - age domiciliat
+    - ajam domiciliat
+    - ajatz domiciliat
+    - agen domiciliat
+    imperfècte:
+    - domicilièssa
+    - domicilièsses
+    - domicilièsse
+    - domicilièssem
+    - domicilièssetz
+    - domicilièssen
+    plus-que-perfècte:
+    - auessa domiciliat
+    - auesses domiciliat
+    - auesse domiciliat
+    - auéssem domiciliat
+    - auéssetz domiciliat
+    - auessen domiciliat
+notes: ''

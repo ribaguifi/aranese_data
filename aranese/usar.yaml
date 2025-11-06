@@ -1,0 +1,105 @@
+verb: usar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - usi
+    - uses
+    - use
+    - usam
+    - usatz
+    - usen
+    passat compausat:
+    - è usat
+    - as usat
+    - a usat
+    - auem usat
+    - auetz usat
+    - an usat
+    imperfècte:
+    - usaua o usava
+    - usaues o usaves
+    - usaue o usave
+    - usàuem o usàvem
+    - usàuetz o usàvetz
+    - usauen o usaven
+    plus-que-perfècte:
+    - auia usat
+    - auies usat
+    - auie usat
+    - auíem usat
+    - auíetz usat
+    - auien usat
+    preterit:
+    - usè
+    - usès o usères
+    - usèc
+    - usèrem
+    - usèretz
+    - usèren
+    preterit anterior:
+    - auí usat
+    - auís usat
+    - auec usat
+    - auérem usat
+    - auéretz usat
+    - auren usat
+    futur:
+    - usarè
+    - usaràs
+    - usarà
+    - usaram
+    - usaratz
+    - usaràn
+    futur anterior:
+    - aurè usat
+    - auràs usat
+    - aurà usat
+    - aurem usat
+    - auretz usat
+    - auràn usat
+  subjunctiu:
+    present:
+    - usaria
+    - usaries
+    - usarie
+    - usaríem
+    - usaríetz
+    - usarien
+    passat compausat:
+    - auria usat
+    - auries usat
+    - aurie usat
+    - auríem usat
+    - auríetz usat
+    - aurien usat
+  imperatiu:
+    present:
+    - usa
+    - uses
+    - use
+    - usem
+    - usetz
+    - usen
+    passat compausat:
+    - aja usat
+    - ages usat
+    - age usat
+    - ajam usat
+    - ajatz usat
+    - agen usat
+    imperfècte:
+    - usèssa
+    - usèsses
+    - usèsse
+    - usèssem
+    - usèssetz
+    - usèssen
+    plus-que-perfècte:
+    - auessa usat
+    - auesses usat
+    - auesse usat
+    - auéssem usat
+    - auéssetz usat
+    - auessen usat
+notes: ''

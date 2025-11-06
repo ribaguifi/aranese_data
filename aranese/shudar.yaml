@@ -1,0 +1,105 @@
+verb: shudar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - shudi
+    - shudes
+    - shude
+    - shudam
+    - shudatz
+    - shuden
+    passat compausat:
+    - è shudat
+    - as shudat
+    - a shudat
+    - auem shudat
+    - auetz shudat
+    - an shudat
+    imperfècte:
+    - shudaua o shudava
+    - shudaues o shudaves
+    - shudaue o shudave
+    - shudàuem o shudàvem
+    - shudàuetz o shudàvetz
+    - shudauen o shudaven
+    plus-que-perfècte:
+    - auia shudat
+    - auies shudat
+    - auie shudat
+    - auíem shudat
+    - auíetz shudat
+    - auien shudat
+    preterit:
+    - shudè
+    - shudès o shudères
+    - shudèc
+    - shudèrem
+    - shudèretz
+    - shudèren
+    preterit anterior:
+    - auí shudat
+    - auís shudat
+    - auec shudat
+    - auérem shudat
+    - auéretz shudat
+    - auren shudat
+    futur:
+    - shudarè
+    - shudaràs
+    - shudarà
+    - shudaram
+    - shudaratz
+    - shudaràn
+    futur anterior:
+    - aurè shudat
+    - auràs shudat
+    - aurà shudat
+    - aurem shudat
+    - auretz shudat
+    - auràn shudat
+  subjunctiu:
+    present:
+    - shudaria
+    - shudaries
+    - shudarie
+    - shudaríem
+    - shudaríetz
+    - shudarien
+    passat compausat:
+    - auria shudat
+    - auries shudat
+    - aurie shudat
+    - auríem shudat
+    - auríetz shudat
+    - aurien shudat
+  imperatiu:
+    present:
+    - shuda
+    - shudes
+    - shude
+    - shudem
+    - shudetz
+    - shuden
+    passat compausat:
+    - aja shudat
+    - ages shudat
+    - age shudat
+    - ajam shudat
+    - ajatz shudat
+    - agen shudat
+    imperfècte:
+    - shudèssa
+    - shudèsses
+    - shudèsse
+    - shudèssem
+    - shudèssetz
+    - shudèssen
+    plus-que-perfècte:
+    - auessa shudat
+    - auesses shudat
+    - auesse shudat
+    - auéssem shudat
+    - auéssetz shudat
+    - auessen shudat
+notes: ''

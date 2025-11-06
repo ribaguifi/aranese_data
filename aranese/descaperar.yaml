@@ -1,0 +1,105 @@
+verb: descaperar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - descapèri
+    - descapères
+    - descapère
+    - descaperam
+    - descaperatz
+    - descapèren
+    passat compausat:
+    - è descaperat
+    - as descaperat
+    - a descaperat
+    - auem descaperat
+    - auetz descaperat
+    - an descaperat
+    imperfècte:
+    - descaperaua o descaperava
+    - descaperaues o descaperaves
+    - descaperaue o descaperave
+    - descaperàuem o descaperàvem
+    - descaperàuetz o descaperàvetz
+    - descaperauen o descaperaven
+    plus-que-perfècte:
+    - auia descaperat
+    - auies descaperat
+    - auie descaperat
+    - auíem descaperat
+    - auíetz descaperat
+    - auien descaperat
+    preterit:
+    - descaperè
+    - descaperès o descaperères
+    - descaperèc
+    - descaperèrem
+    - descaperèretz
+    - descaperèren
+    preterit anterior:
+    - auí descaperat
+    - auís descaperat
+    - auec descaperat
+    - auérem descaperat
+    - auéretz descaperat
+    - auren descaperat
+    futur:
+    - descaperarè
+    - descaperaràs
+    - descaperarà
+    - descaperaram
+    - descaperaratz
+    - descaperaràn
+    futur anterior:
+    - aurè descaperat
+    - auràs descaperat
+    - aurà descaperat
+    - aurem descaperat
+    - auretz descaperat
+    - auràn descaperat
+  subjunctiu:
+    present:
+    - descaperaria
+    - descaperaries
+    - descaperarie
+    - descaperaríem
+    - descaperaríetz
+    - descaperarien
+    passat compausat:
+    - auria descaperat
+    - auries descaperat
+    - aurie descaperat
+    - auríem descaperat
+    - auríetz descaperat
+    - aurien descaperat
+  imperatiu:
+    present:
+    - descapèra
+    - descapères
+    - descapère
+    - descaperem
+    - descaperetz
+    - descapèren
+    passat compausat:
+    - aja descaperat
+    - ages descaperat
+    - age descaperat
+    - ajam descaperat
+    - ajatz descaperat
+    - agen descaperat
+    imperfècte:
+    - descaperèssa
+    - descaperèsses
+    - descaperèsse
+    - descaperèssem
+    - descaperèssetz
+    - descaperèssen
+    plus-que-perfècte:
+    - auessa descaperat
+    - auesses descaperat
+    - auesse descaperat
+    - auéssem descaperat
+    - auéssetz descaperat
+    - auessen descaperat
+notes: ''

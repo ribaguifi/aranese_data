@@ -1,0 +1,105 @@
+verb: facultar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - faculti
+    - facultes
+    - faculte
+    - facultam
+    - facultatz
+    - faculten
+    passat compausat:
+    - è facultat
+    - as facultat
+    - a facultat
+    - auem facultat
+    - auetz facultat
+    - an facultat
+    imperfècte:
+    - facultaua o facultava
+    - facultaues o facultaves
+    - facultaue o facultave
+    - facultàuem o facultàvem
+    - facultàuetz o facultàvetz
+    - facultauen o facultaven
+    plus-que-perfècte:
+    - auia facultat
+    - auies facultat
+    - auie facultat
+    - auíem facultat
+    - auíetz facultat
+    - auien facultat
+    preterit:
+    - facultè
+    - facultès o facultères
+    - facultèc
+    - facultèrem
+    - facultèretz
+    - facultèren
+    preterit anterior:
+    - auí facultat
+    - auís facultat
+    - auec facultat
+    - auérem facultat
+    - auéretz facultat
+    - auren facultat
+    futur:
+    - facultarè
+    - facultaràs
+    - facultarà
+    - facultaram
+    - facultaratz
+    - facultaràn
+    futur anterior:
+    - aurè facultat
+    - auràs facultat
+    - aurà facultat
+    - aurem facultat
+    - auretz facultat
+    - auràn facultat
+  subjunctiu:
+    present:
+    - facultaria
+    - facultaries
+    - facultarie
+    - facultaríem
+    - facultaríetz
+    - facultarien
+    passat compausat:
+    - auria facultat
+    - auries facultat
+    - aurie facultat
+    - auríem facultat
+    - auríetz facultat
+    - aurien facultat
+  imperatiu:
+    present:
+    - faculta
+    - facultes
+    - faculte
+    - facultem
+    - facultetz
+    - faculten
+    passat compausat:
+    - aja facultat
+    - ages facultat
+    - age facultat
+    - ajam facultat
+    - ajatz facultat
+    - agen facultat
+    imperfècte:
+    - facultèssa
+    - facultèsses
+    - facultèsse
+    - facultèssem
+    - facultèssetz
+    - facultèssen
+    plus-que-perfècte:
+    - auessa facultat
+    - auesses facultat
+    - auesse facultat
+    - auéssem facultat
+    - auéssetz facultat
+    - auessen facultat
+notes: ''

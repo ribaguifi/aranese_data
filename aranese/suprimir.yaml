@@ -1,0 +1,105 @@
+verb: suprimir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - suprimisqui
+    - suprimisses
+    - suprimís
+    - suprimim
+    - suprimitz
+    - suprimissen
+    passat compausat:
+    - è suprimit
+    - as suprimit
+    - a suprimit
+    - auem suprimit
+    - auetz suprimit
+    - an suprimit
+    imperfècte:
+    - suprimia o suprimiva
+    - suprimies o suprimives
+    - suprimie o suprimive
+    - suprimíem o suprimívem
+    - suprimíetz o suprimívetz
+    - suprimien o suprimiven
+    plus-que-perfècte:
+    - auia suprimit
+    - auies suprimit
+    - auie suprimit
+    - auíem suprimit
+    - auíetz suprimit
+    - auien suprimit
+    preterit:
+    - suprimí
+    - suprimís o suprimires
+    - suprimic
+    - suprimírem
+    - suprimíretz
+    - suprimiren
+    preterit anterior:
+    - auí suprimit
+    - auís suprimit
+    - auec suprimit
+    - auérem suprimit
+    - auéretz suprimit
+    - auren suprimit
+    futur:
+    - suprimirè
+    - suprimiràs
+    - suprimirà
+    - suprimiram
+    - suprimiratz
+    - suprimiràn
+    futur anterior:
+    - aurè suprimit
+    - auràs suprimit
+    - aurà suprimit
+    - aurem suprimit
+    - auretz suprimit
+    - auràn suprimit
+  subjunctiu:
+    present:
+    - suprimiria
+    - suprimiries
+    - suprimirie
+    - suprimiríem
+    - suprimiríetz
+    - suprimirien
+    passat compausat:
+    - auria suprimit
+    - auries suprimit
+    - aurie suprimit
+    - auríem suprimit
+    - auríetz suprimit
+    - aurien suprimit
+  imperatiu:
+    present:
+    - suprimisca
+    - suprimisques
+    - suprimisque
+    - suprimigam
+    - suprimigatz
+    - suprimisquen
+    passat compausat:
+    - aja suprimit
+    - ages suprimit
+    - age suprimit
+    - ajam suprimit
+    - ajatz suprimit
+    - agen suprimit
+    imperfècte:
+    - suprimissa
+    - suprimisses
+    - suprimisse
+    - suprimíssem
+    - suprimíssetz
+    - suprimissen
+    plus-que-perfècte:
+    - auessa suprimit
+    - auesses suprimit
+    - auesse suprimit
+    - auéssem suprimit
+    - auéssetz suprimit
+    - auessen suprimit
+notes: ''

@@ -1,0 +1,105 @@
+verb: sacrificar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - sacrifiqui
+    - sacrifiques
+    - sacrifique
+    - sacrificam
+    - sacrificatz
+    - sacrifiquen
+    passat compausat:
+    - è sacrificat
+    - as sacrificat
+    - a sacrificat
+    - auem sacrificat
+    - auetz sacrificat
+    - an sacrificat
+    imperfècte:
+    - sacrificaua o sacrificava
+    - sacrificaues o sacrificaves
+    - sacrificaue o sacrificave
+    - sacrificàuem o sacrificàvem
+    - sacrificàuetz o sacrificàvetz
+    - sacrificauen o sacrificaven
+    plus-que-perfècte:
+    - auia sacrificat
+    - auies sacrificat
+    - auie sacrificat
+    - auíem sacrificat
+    - auíetz sacrificat
+    - auien sacrificat
+    preterit:
+    - sacrifiquè
+    - sacrifiquès o sacrifiquères
+    - sacrifiquèc
+    - sacrifiquèrem
+    - sacrifiquèretz
+    - sacrifiquèren
+    preterit anterior:
+    - auí sacrificat
+    - auís sacrificat
+    - auec sacrificat
+    - auérem sacrificat
+    - auéretz sacrificat
+    - auren sacrificat
+    futur:
+    - sacrificarè
+    - sacrificaràs
+    - sacrificarà
+    - sacrificaram
+    - sacrificaratz
+    - sacrificaràn
+    futur anterior:
+    - aurè sacrificat
+    - auràs sacrificat
+    - aurà sacrificat
+    - aurem sacrificat
+    - auretz sacrificat
+    - auràn sacrificat
+  subjunctiu:
+    present:
+    - sacrificaria
+    - sacrificaries
+    - sacrificarie
+    - sacrificaríem
+    - sacrificaríetz
+    - sacrificarien
+    passat compausat:
+    - auria sacrificat
+    - auries sacrificat
+    - aurie sacrificat
+    - auríem sacrificat
+    - auríetz sacrificat
+    - aurien sacrificat
+  imperatiu:
+    present:
+    - sacrifica
+    - sacrifiques
+    - sacrifique
+    - sacrifiquem
+    - sacrifiquetz
+    - sacrifiquen
+    passat compausat:
+    - aja sacrificat
+    - ages sacrificat
+    - age sacrificat
+    - ajam sacrificat
+    - ajatz sacrificat
+    - agen sacrificat
+    imperfècte:
+    - sacrifiquèssa
+    - sacrifiquèsses
+    - sacrifiquèsse
+    - sacrifiquèssem
+    - sacrifiquèssetz
+    - sacrifiquèssen
+    plus-que-perfècte:
+    - auessa sacrificat
+    - auesses sacrificat
+    - auesse sacrificat
+    - auéssem sacrificat
+    - auéssetz sacrificat
+    - auessen sacrificat
+notes: ''

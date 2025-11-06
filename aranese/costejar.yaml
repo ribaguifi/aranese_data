@@ -1,0 +1,105 @@
+verb: costejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - costegi
+    - costeges
+    - costege
+    - costejam
+    - costejatz
+    - costegen
+    passat compausat:
+    - è costejat
+    - as costejat
+    - a costejat
+    - auem costejat
+    - auetz costejat
+    - an costejat
+    imperfècte:
+    - costejaua o costejava
+    - costejaues o costejaves
+    - costejaue o costejave
+    - costejàuem o costejàvem
+    - costejàuetz o costejàvetz
+    - costejauen o costejaven
+    plus-que-perfècte:
+    - auia costejat
+    - auies costejat
+    - auie costejat
+    - auíem costejat
+    - auíetz costejat
+    - auien costejat
+    preterit:
+    - costegè
+    - costegès o costegères
+    - costegèc
+    - costegèrem
+    - costegèretz
+    - costegèren
+    preterit anterior:
+    - auí costejat
+    - auís costejat
+    - auec costejat
+    - auérem costejat
+    - auéretz costejat
+    - auren costejat
+    futur:
+    - costejarè
+    - costejaràs
+    - costejarà
+    - costejaram
+    - costejaratz
+    - costejaràn
+    futur anterior:
+    - aurè costejat
+    - auràs costejat
+    - aurà costejat
+    - aurem costejat
+    - auretz costejat
+    - auràn costejat
+  subjunctiu:
+    present:
+    - costejaria
+    - costejaries
+    - costejarie
+    - costejaríem
+    - costejaríetz
+    - costejarien
+    passat compausat:
+    - auria costejat
+    - auries costejat
+    - aurie costejat
+    - auríem costejat
+    - auríetz costejat
+    - aurien costejat
+  imperatiu:
+    present:
+    - costeja
+    - costeges
+    - costege
+    - costegem
+    - costegetz
+    - costegen
+    passat compausat:
+    - aja costejat
+    - ages costejat
+    - age costejat
+    - ajam costejat
+    - ajatz costejat
+    - agen costejat
+    imperfècte:
+    - costegèssa
+    - costegèsses
+    - costegèsse
+    - costegèssem
+    - costegèssetz
+    - costegèssen
+    plus-que-perfècte:
+    - auessa costejat
+    - auesses costejat
+    - auesse costejat
+    - auéssem costejat
+    - auéssetz costejat
+    - auessen costejat
+notes: ''

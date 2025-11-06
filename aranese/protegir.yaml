@@ -1,0 +1,105 @@
+verb: protegir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - protegisqui
+    - protegisses
+    - protegís
+    - protegim
+    - protegitz
+    - protegissen
+    passat compausat:
+    - è protegit
+    - as protegit
+    - a protegit
+    - auem protegit
+    - auetz protegit
+    - an protegit
+    imperfècte:
+    - protegia o protegiva
+    - protegies o protegives
+    - protegie o protegive
+    - protegíem o protegívem
+    - protegíetz o protegívetz
+    - protegien o protegiven
+    plus-que-perfècte:
+    - auia protegit
+    - auies protegit
+    - auie protegit
+    - auíem protegit
+    - auíetz protegit
+    - auien protegit
+    preterit:
+    - protegí
+    - protegís o protegires
+    - protegic
+    - protegírem
+    - protegíretz
+    - protegiren
+    preterit anterior:
+    - auí protegit
+    - auís protegit
+    - auec protegit
+    - auérem protegit
+    - auéretz protegit
+    - auren protegit
+    futur:
+    - protegirè
+    - protegiràs
+    - protegirà
+    - protegiram
+    - protegiratz
+    - protegiràn
+    futur anterior:
+    - aurè protegit
+    - auràs protegit
+    - aurà protegit
+    - aurem protegit
+    - auretz protegit
+    - auràn protegit
+  subjunctiu:
+    present:
+    - protegiria
+    - protegiries
+    - protegirie
+    - protegiríem
+    - protegiríetz
+    - protegirien
+    passat compausat:
+    - auria protegit
+    - auries protegit
+    - aurie protegit
+    - auríem protegit
+    - auríetz protegit
+    - aurien protegit
+  imperatiu:
+    present:
+    - protegisca
+    - protegisques
+    - protegisque
+    - protegigam
+    - protegigatz
+    - protegisquen
+    passat compausat:
+    - aja protegit
+    - ages protegit
+    - age protegit
+    - ajam protegit
+    - ajatz protegit
+    - agen protegit
+    imperfècte:
+    - protegissa
+    - protegisses
+    - protegisse
+    - protegíssem
+    - protegíssetz
+    - protegissen
+    plus-que-perfècte:
+    - auessa protegit
+    - auesses protegit
+    - auesse protegit
+    - auéssem protegit
+    - auéssetz protegit
+    - auessen protegit
+notes: ''

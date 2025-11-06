@@ -1,0 +1,105 @@
+verb: pariar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pàrii
+    - pàries
+    - pàrie
+    - pariam
+    - pariatz
+    - pàrien
+    passat compausat:
+    - è pariat
+    - as pariat
+    - a pariat
+    - auem pariat
+    - auetz pariat
+    - an pariat
+    imperfècte:
+    - pariaua o pariava
+    - pariaes o pariaves
+    - pariae o pariave
+    - pariàuem o pariàvem
+    - pariàuetz o pariàvetz
+    - pariauen o pariaven
+    plus-que-perfècte:
+    - auia pariat
+    - auies pariat
+    - auie pariat
+    - auíem pariat
+    - auíetz pariat
+    - auien pariat
+    preterit:
+    - pariè
+    - pariès o parières
+    - parièc
+    - parièrem
+    - parièretz
+    - parièren
+    preterit anterior:
+    - auí pariat
+    - auís pariat
+    - auec pariat
+    - auérem pariat
+    - auéretz pariat
+    - auren pariat
+    futur:
+    - pariarè
+    - pariaràs
+    - pariarà
+    - pariaram
+    - pariaratz
+    - pariaràn
+    futur anterior:
+    - aurè pariat
+    - auràs pariat
+    - aurà pariat
+    - aurem pariat
+    - auretz pariat
+    - auràn pariat
+  subjunctiu:
+    present:
+    - pariaria
+    - pariaries
+    - pariarie
+    - pariaríem
+    - pariaríetz
+    - pariarien
+    passat compausat:
+    - auria pariat
+    - auries pariat
+    - aurie pariat
+    - auríem pariat
+    - auríetz pariat
+    - aurien pariat
+  imperatiu:
+    present:
+    - pària
+    - pàries
+    - pàrie
+    - pariem
+    - parietz
+    - pàrien
+    passat compausat:
+    - aja pariat
+    - ages pariat
+    - age pariat
+    - ajam pariat
+    - ajatz pariat
+    - agen pariat
+    imperfècte:
+    - parièssa
+    - parièsses
+    - parièsse
+    - parièssem
+    - parièssetz
+    - parièssen
+    plus-que-perfècte:
+    - auessa pariat
+    - auesses pariat
+    - auesse pariat
+    - auéssem pariat
+    - auéssetz pariat
+    - auessen pariat
+notes: ''

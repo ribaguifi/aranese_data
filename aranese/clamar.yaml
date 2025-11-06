@@ -1,0 +1,105 @@
+verb: clamar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - clami
+    - clames
+    - clame
+    - clamam
+    - clamatz
+    - clamen
+    passat compausat:
+    - è clamat
+    - as clamat
+    - a clamat
+    - auem clamat
+    - auetz clamat
+    - an clamat
+    imperfècte:
+    - clamaua o clamava
+    - clamaues o clamaves
+    - clamaue o clamave
+    - clamàuem o clamàvem
+    - clamàuetz o clamàvetz
+    - clamauen o clamaven
+    plus-que-perfècte:
+    - auia clamat
+    - auies clamat
+    - auie clamat
+    - auíem clamat
+    - auíetz clamat
+    - auien clamat
+    preterit:
+    - clamè
+    - clamès o clamères
+    - clamèc
+    - clamèrem
+    - clamèretz
+    - clamèren
+    preterit anterior:
+    - auí clamat
+    - auís clamat
+    - auec clamat
+    - auérem clamat
+    - auéretz clamat
+    - auren clamat
+    futur:
+    - clamarè
+    - clamaràs
+    - clamarà
+    - clamaram
+    - clamaratz
+    - clamaràn
+    futur anterior:
+    - aurè clamat
+    - auràs clamat
+    - aurà clamat
+    - aurem clamat
+    - auretz clamat
+    - auràn clamat
+  subjunctiu:
+    present:
+    - clamaria
+    - clamaries
+    - clamarie
+    - clamaríem
+    - clamaríetz
+    - clamarien
+    passat compausat:
+    - auria clamat
+    - auries clamat
+    - aurie clamat
+    - auríem clamat
+    - auríetz clamat
+    - aurien clamat
+  imperatiu:
+    present:
+    - clama
+    - clames
+    - clame
+    - clamem
+    - clametz
+    - clamen
+    passat compausat:
+    - aja clamat
+    - ages clamat
+    - age clamat
+    - ajam clamat
+    - ajatz clamat
+    - agen clamat
+    imperfècte:
+    - clamèssa
+    - clamèsses
+    - clamèsse
+    - clamèssem
+    - clamèssetz
+    - clamèssen
+    plus-que-perfècte:
+    - auessa clamat
+    - auesses clamat
+    - auesse clamat
+    - auéssem clamat
+    - auéssetz clamat
+    - auessen clamat
+notes: ''

@@ -1,0 +1,105 @@
+verb: guanhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - guanhi
+    - guanhes
+    - guanhe
+    - guanham
+    - guanhatz
+    - guanhen
+    passat compausat:
+    - è guanhat
+    - as guanhat
+    - a guanhat
+    - auem guanhat
+    - auetz guanhat
+    - an guanhat
+    imperfècte:
+    - guanhaua o guanhava
+    - guanhaues o guanhaves
+    - guanhaue o guanhave
+    - guanhàuem o guanhàvem
+    - guanhàuetz o guanhàvetz
+    - guanhauen o guanhaven
+    plus-que-perfècte:
+    - auia guanhat
+    - auies guanhat
+    - auie guanhat
+    - auíem guanhat
+    - auíetz guanhat
+    - auien guanhat
+    preterit:
+    - guanhè
+    - guanhès o guanhères
+    - guanhèc
+    - guanhèrem
+    - guanhèretz
+    - guanhèren
+    preterit anterior:
+    - auí guanhat
+    - auís guanhat
+    - auec guanhat
+    - auérem guanhat
+    - auéretz guanhat
+    - auren guanhat
+    futur:
+    - guanharè
+    - guanharàs
+    - guanharà
+    - guanharam
+    - guanharatz
+    - guanharàn
+    futur anterior:
+    - aurè guanhat
+    - auràs guanhat
+    - aurà guanhat
+    - aurem guanhat
+    - auretz guanhat
+    - auràn guanhat
+  subjunctiu:
+    present:
+    - guanharia
+    - guanharies
+    - guanharie
+    - guanharíem
+    - guanharíetz
+    - guanharien
+    passat compausat:
+    - auria guanhat
+    - auries guanhat
+    - aurie guanhat
+    - auríem guanhat
+    - auríetz guanhat
+    - aurien guanhat
+  imperatiu:
+    present:
+    - guanha
+    - guanhes
+    - guanhe
+    - guanhem
+    - guanhetz
+    - guanhen
+    passat compausat:
+    - aja guanhat
+    - ages guanhat
+    - age guanhat
+    - ajam guanhat
+    - ajatz guanhat
+    - agen guanhat
+    imperfècte:
+    - guanhèssa
+    - guanhèsses
+    - guanhèsse
+    - guanhèssem
+    - guanhèssetz
+    - guanhèssen
+    plus-que-perfècte:
+    - auessa guanhat
+    - auesses guanhat
+    - auesse guanhat
+    - auéssem guanhat
+    - auéssetz guanhat
+    - auessen guanhat
+notes: ''

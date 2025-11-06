@@ -1,0 +1,105 @@
+verb: facturar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - facturi
+    - factures
+    - facture
+    - facturam
+    - facturatz
+    - facturen
+    passat compausat:
+    - è facturat
+    - as facturat
+    - a facturat
+    - auem facturat
+    - auetz facturat
+    - an facturat
+    imperfècte:
+    - facturaua o facturava
+    - facturaues o facturaves
+    - facturaue o facturave
+    - facturàuem o facturàvem
+    - facturàuetz o facturàvetz
+    - facturauen o facturaven
+    plus-que-perfècte:
+    - auia facturat
+    - auies facturat
+    - auie facturat
+    - auíem facturat
+    - auíetz facturat
+    - auien facturat
+    preterit:
+    - facturè
+    - facturès o facturères
+    - facturèc
+    - facturèrem
+    - facturèretz
+    - facturèren
+    preterit anterior:
+    - auí facturat
+    - auís facturat
+    - auec facturat
+    - auérem facturat
+    - auéretz facturat
+    - auren facturat
+    futur:
+    - facturarè
+    - facturaràs
+    - facturarà
+    - facturaram
+    - facturaratz
+    - facturaràn
+    futur anterior:
+    - aurè facturat
+    - auràs facturat
+    - aurà facturat
+    - aurem facturat
+    - auretz facturat
+    - auràn facturat
+  subjunctiu:
+    present:
+    - facturaria
+    - facturaries
+    - facturarie
+    - facturaríem
+    - facturaríetz
+    - facturarien
+    passat compausat:
+    - auria facturat
+    - auries facturat
+    - aurie facturat
+    - auríem facturat
+    - auríetz facturat
+    - aurien facturat
+  imperatiu:
+    present:
+    - factura
+    - factures
+    - facture
+    - facturem
+    - facturetz
+    - facturen
+    passat compausat:
+    - aja facturat
+    - ages facturat
+    - age facturat
+    - ajam facturat
+    - ajatz facturat
+    - agen facturat
+    imperfècte:
+    - facturèssa
+    - facturèsses
+    - facturèsse
+    - facturèssem
+    - facturèssetz
+    - facturèssen
+    plus-que-perfècte:
+    - auessa facturat
+    - auesses facturat
+    - auesse facturat
+    - auéssem facturat
+    - auéssetz facturat
+    - auessen facturat
+notes: ''

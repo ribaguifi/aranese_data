@@ -1,0 +1,105 @@
+verb: escorcolhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - escorcolhi
+    - escorcolhes
+    - escorcolhe
+    - escorcolham
+    - escorcolhatz
+    - escorcolhen
+    passat compausat:
+    - è escorcolhat
+    - as escorcolhat
+    - a escorcolhat
+    - auem escorcolhat
+    - auetz escorcolhat
+    - an escorcolhat
+    imperfècte:
+    - escorcolhaua o escorcolhava
+    - escorcolhaues o escorcolhaves
+    - escorcolhaue o escorcolhave
+    - escorcolhàuem o escorcolhàvem
+    - escorcolhàuetz o escorcolhàvetz
+    - escorcolhauen o escorcolhaven
+    plus-que-perfècte:
+    - auia escorcolhat
+    - auies escorcolhat
+    - auie escorcolhat
+    - auíem escorcolhat
+    - auíetz escorcolhat
+    - auien escorcolhat
+    preterit:
+    - escorcolhè
+    - escorcolhès o escorcolhères
+    - escorcolhèc
+    - escorcolhèrem
+    - escorcolhèretz
+    - escorcolhèren
+    preterit anterior:
+    - auí escorcolhat
+    - auís escorcolhat
+    - auec escorcolhat
+    - auérem escorcolhat
+    - auéretz escorcolhat
+    - auren escorcolhat
+    futur:
+    - escorcolharè
+    - escorcolharàs
+    - escorcolharà
+    - escorcolharam
+    - escorcolharatz
+    - escorcolharàn
+    futur anterior:
+    - aurè escorcolhat
+    - auràs escorcolhat
+    - aurà escorcolhat
+    - aurem escorcolhat
+    - auretz escorcolhat
+    - auràn escorcolhat
+  subjunctiu:
+    present:
+    - escorcolharia
+    - escorcolharies
+    - escorcolharie
+    - escorcolharíem
+    - escorcolharíetz
+    - escorcolharien
+    passat compausat:
+    - auria escorcolhat
+    - auries escorcolhat
+    - aurie escorcolhat
+    - auríem escorcolhat
+    - auríetz escorcolhat
+    - aurien escorcolhat
+  imperatiu:
+    present:
+    - escorcolha
+    - escorcolhes
+    - escorcolhe
+    - escorcolhem
+    - escorcolhetz
+    - escorcolhen
+    passat compausat:
+    - aja escorcolhat
+    - ages escorcolhat
+    - age escorcolhat
+    - ajam escorcolhat
+    - ajatz escorcolhat
+    - agen escorcolhat
+    imperfècte:
+    - escorcolhèssa
+    - escorcolhèsses
+    - escorcolhèsse
+    - escorcolhèssem
+    - escorcolhèssetz
+    - escorcolhèssen
+    plus-que-perfècte:
+    - auessa escorcolhat
+    - auesses escorcolhat
+    - auesse escorcolhat
+    - auéssem escorcolhat
+    - auéssetz escorcolhat
+    - auessen escorcolhat
+notes: ''

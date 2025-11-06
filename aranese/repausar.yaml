@@ -1,0 +1,105 @@
+verb: repausar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - repausi
+    - repauses
+    - repause
+    - repausam
+    - repausatz
+    - repausen
+    passat compausat:
+    - è repausat
+    - as repausat
+    - a repausat
+    - auem repausat
+    - auetz repausat
+    - an repausat
+    imperfècte:
+    - repausaua o repausava
+    - repausaues o repausaves
+    - repausaue o repausave
+    - repausàuem o repausàvem
+    - repausàuetz o repausàvetz
+    - repausauen o repausaven
+    plus-que-perfècte:
+    - auia repausat
+    - auies repausat
+    - auie repausat
+    - auíem repausat
+    - auíetz repausat
+    - auien repausat
+    preterit:
+    - repausè
+    - repausès o repausères
+    - repausèc
+    - repausèrem
+    - repausèretz
+    - repausèren
+    preterit anterior:
+    - auí repausat
+    - auís repausat
+    - auec repausat
+    - auérem repausat
+    - auéretz repausat
+    - auren repausat
+    futur:
+    - repausarè
+    - repausaràs
+    - repausarà
+    - repausaram
+    - repausaratz
+    - repausaràn
+    futur anterior:
+    - aurè repausat
+    - auràs repausat
+    - aurà repausat
+    - aurem repausat
+    - auretz repausat
+    - auràn repausat
+  subjunctiu:
+    present:
+    - repausaria
+    - repausaries
+    - repausarie
+    - repausaríem
+    - repausaríetz
+    - repausarien
+    passat compausat:
+    - auria repausat
+    - auries repausat
+    - aurie repausat
+    - auríem repausat
+    - auríetz repausat
+    - aurien repausat
+  imperatiu:
+    present:
+    - repausa
+    - repauses
+    - repause
+    - repausem
+    - repausetz
+    - repausen
+    passat compausat:
+    - aja repausat
+    - ages repausat
+    - age repausat
+    - ajam repausat
+    - ajatz repausat
+    - agen repausat
+    imperfècte:
+    - repausèssa
+    - repausèsses
+    - repausèsse
+    - repausèssem
+    - repausèssetz
+    - repausèssen
+    plus-que-perfècte:
+    - auessa repausat
+    - auesses repausat
+    - auesse repausat
+    - auéssem repausat
+    - auéssetz repausat
+    - auessen repausat
+notes: ''

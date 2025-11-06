@@ -1,0 +1,105 @@
+verb: volcar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - volqui
+    - volques
+    - volque
+    - volcam
+    - volcatz
+    - volquen
+    passat compausat:
+    - è volcat
+    - as volcat
+    - a volcat
+    - auem volcat
+    - auetz volcat
+    - an volcat
+    imperfècte:
+    - volcaua o volcava
+    - volcaues o volcaves
+    - volcaue o volcave
+    - volcàuem o volcàvem
+    - volcàuetz o volcàvetz
+    - volcauen o volcaven
+    plus-que-perfècte:
+    - auia volcat
+    - auies volcat
+    - auie volcat
+    - auíem volcat
+    - auíetz volcat
+    - auien volcat
+    preterit:
+    - volquè
+    - volquès o volquères
+    - volquèc
+    - volquèrem
+    - volquèretz
+    - volquèren
+    preterit anterior:
+    - auí volcat
+    - auís volcat
+    - auec volcat
+    - auérem volcat
+    - auéretz volcat
+    - auren volcat
+    futur:
+    - volcarè
+    - volcaràs
+    - volcarà
+    - volcaram
+    - volcaratz
+    - volcaràn
+    futur anterior:
+    - aurè volcat
+    - auràs volcat
+    - aurà volcat
+    - aurem volcat
+    - auretz volcat
+    - auràn volcat
+  subjunctiu:
+    present:
+    - volcaria
+    - volcaries
+    - volcarie
+    - volcaríem
+    - volcaríetz
+    - volcarien
+    passat compausat:
+    - auria volcat
+    - auries volcat
+    - aurie volcat
+    - auríem volcat
+    - auríetz volcat
+    - aurien volcat
+  imperatiu:
+    present:
+    - volca
+    - volques
+    - volque
+    - volquem
+    - volquetz
+    - volquen
+    passat compausat:
+    - aja volcat
+    - ages volcat
+    - age volcat
+    - ajam volcat
+    - ajatz volcat
+    - agen volcat
+    imperfècte:
+    - volquèssa
+    - volquèsses
+    - volquèsse
+    - volquèssem
+    - volquèssetz
+    - volquèssen
+    plus-que-perfècte:
+    - auessa volcat
+    - auesses volcat
+    - auesse volcat
+    - auéssem volcat
+    - auéssetz volcat
+    - auessen volcat
+notes: ''

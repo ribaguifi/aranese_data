@@ -1,0 +1,105 @@
+verb: repercutir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - repercutisqui
+    - repercutisses
+    - repercutís
+    - repercutim
+    - repercutitz
+    - repercutissen
+    passat compausat:
+    - è repercutit
+    - as repercutit
+    - a repercutit
+    - auem repercutit
+    - auetz repercutit
+    - an repercutit
+    imperfècte:
+    - repercutia o repercutiva
+    - repercuties o repercutives
+    - repercutie o repercutive
+    - repercutíem o repercutívem
+    - repercutíetz o repercutívetz
+    - repercutien o repercutiven
+    plus-que-perfècte:
+    - auia repercutit
+    - auies repercutit
+    - auie repercutit
+    - auíem repercutit
+    - auíetz repercutit
+    - auien repercutit
+    preterit:
+    - repercutí
+    - repercutís o repercutires
+    - repercutic
+    - repercutírem
+    - repercutíretz
+    - repercutiren
+    preterit anterior:
+    - auí repercutit
+    - auís repercutit
+    - auec repercutit
+    - auérem repercutit
+    - auéretz repercutit
+    - auren repercutit
+    futur:
+    - repercutirè
+    - repercutiràs
+    - repercutirà
+    - repercutiram
+    - repercutiratz
+    - repercutiràn
+    futur anterior:
+    - aurè repercutit
+    - auràs repercutit
+    - aurà repercutit
+    - aurem repercutit
+    - auretz repercutit
+    - auràn repercutit
+  subjunctiu:
+    present:
+    - repercutiria
+    - repercutiries
+    - repercutirie
+    - repercutiríem
+    - repercutiríetz
+    - repercutirien
+    passat compausat:
+    - auria repercutit
+    - auries repercutit
+    - aurie repercutit
+    - auríem repercutit
+    - auríetz repercutit
+    - aurien repercutit
+  imperatiu:
+    present:
+    - repercutisca
+    - repercutisques
+    - repercutisque
+    - repercutigam
+    - repercutigatz
+    - repercutisquen
+    passat compausat:
+    - aja repercutit
+    - ages repercutit
+    - age repercutit
+    - ajam repercutit
+    - ajatz repercutit
+    - agen repercutit
+    imperfècte:
+    - repercutissa
+    - repercutisses
+    - repercutisse
+    - repercutíssem
+    - repercutíssetz
+    - repercutissen
+    plus-que-perfècte:
+    - auessa repercutit
+    - auesses repercutit
+    - auesse repercutit
+    - auéssem repercutit
+    - auéssetz repercutit
+    - auessen repercutit
+notes: ''

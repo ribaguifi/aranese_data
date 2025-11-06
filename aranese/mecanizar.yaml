@@ -1,0 +1,105 @@
+verb: mecanizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - mecanizi
+    - mecanizes
+    - mecanize
+    - mecanizam
+    - mecanizatz
+    - mecanizen
+    passat compausat:
+    - è mecanizat
+    - as mecanizat
+    - a mecanizat
+    - auem mecanizat
+    - auetz mecanizat
+    - an mecanizat
+    imperfècte:
+    - mecanizaua o mecanizava
+    - mecanizaues o mecanizaves
+    - mecanizaue o mecanizave
+    - mecanizàuem o mecanizàvem
+    - mecanizàuetz o mecanizàvetz
+    - mecanizauen o mecanizaven
+    plus-que-perfècte:
+    - auia mecanizat
+    - auies mecanizat
+    - auie mecanizat
+    - auíem mecanizat
+    - auíetz mecanizat
+    - auien mecanizat
+    preterit:
+    - mecanizè
+    - mecanizès o mecanizères
+    - mecanizèc
+    - mecanizèrem
+    - mecanizèretz
+    - mecanizèren
+    preterit anterior:
+    - auí mecanizat
+    - auís mecanizat
+    - auec mecanizat
+    - auérem mecanizat
+    - auéretz mecanizat
+    - auren mecanizat
+    futur:
+    - mecanizarè
+    - mecanizaràs
+    - mecanizarà
+    - mecanizaram
+    - mecanizaratz
+    - mecanizaràn
+    futur anterior:
+    - aurè mecanizat
+    - auràs mecanizat
+    - aurà mecanizat
+    - aurem mecanizat
+    - auretz mecanizat
+    - auràn mecanizat
+  subjunctiu:
+    present:
+    - mecanizaria
+    - mecanizaries
+    - mecanizarie
+    - mecanizaríem
+    - mecanizaríetz
+    - mecanizarien
+    passat compausat:
+    - auria mecanizat
+    - auries mecanizat
+    - aurie mecanizat
+    - auríem mecanizat
+    - auríetz mecanizat
+    - aurien mecanizat
+  imperatiu:
+    present:
+    - mecaniza
+    - mecanizes
+    - mecanize
+    - mecanizem
+    - mecanizetz
+    - mecanizen
+    passat compausat:
+    - aja mecanizat
+    - ages mecanizat
+    - age mecanizat
+    - ajam mecanizat
+    - ajatz mecanizat
+    - agen mecanizat
+    imperfècte:
+    - mecanizèssa
+    - mecanizèsses
+    - mecanizèsse
+    - mecanizèssem
+    - mecanizèssetz
+    - mecanizèssen
+    plus-que-perfècte:
+    - auessa mecanizat
+    - auesses mecanizat
+    - auesse mecanizat
+    - auéssem mecanizat
+    - auéssetz mecanizat
+    - auessen mecanizat
+notes: ''

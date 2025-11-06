@@ -1,0 +1,105 @@
+verb: enriquir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - enriquisqui
+    - enriquisses
+    - enriquís
+    - enriquim
+    - enriquitz
+    - enriquissen
+    passat compausat:
+    - è enriquit
+    - as enriquit
+    - a enriquit
+    - auem enriquit
+    - auetz enriquit
+    - an enriquit
+    imperfècte:
+    - enriquia o enriquiva
+    - enriquies o enriquives
+    - enriquie o enriquive
+    - enriquíem o enriquívem
+    - enriquíetz o enriquívetz
+    - enriquien o enriquiven
+    plus-que-perfècte:
+    - auia enriquit
+    - auies enriquit
+    - auie enriquit
+    - auíem enriquit
+    - auíetz enriquit
+    - auien enriquit
+    preterit:
+    - enriquí
+    - enriquís o enriquires
+    - enriquic
+    - enriquírem
+    - enriquíretz
+    - enriquiren
+    preterit anterior:
+    - auí enriquit
+    - auís enriquit
+    - auec enriquit
+    - auérem enriquit
+    - auéretz enriquit
+    - auren enriquit
+    futur:
+    - enriquirè
+    - enriquiràs
+    - enriquirà
+    - enriquiram
+    - enriquiratz
+    - enriquiràn
+    futur anterior:
+    - aurè enriquit
+    - auràs enriquit
+    - aurà enriquit
+    - aurem enriquit
+    - auretz enriquit
+    - auràn enriquit
+  subjunctiu:
+    present:
+    - enriquiria
+    - enriquiries
+    - enriquirie
+    - enriquiríem
+    - enriquiríetz
+    - enriquirien
+    passat compausat:
+    - auria enriquit
+    - auries enriquit
+    - aurie enriquit
+    - auríem enriquit
+    - auríetz enriquit
+    - aurien enriquit
+  imperatiu:
+    present:
+    - enriquisca
+    - enriquisques
+    - enriquisque
+    - enriquigam
+    - enriquigatz
+    - enriquisquen
+    passat compausat:
+    - aja enriquit
+    - ages enriquit
+    - age enriquit
+    - ajam enriquit
+    - ajatz enriquit
+    - agen enriquit
+    imperfècte:
+    - enriquissa
+    - enriquisses
+    - enriquisse
+    - enriquíssem
+    - enriquíssetz
+    - enriquissen
+    plus-que-perfècte:
+    - auessa enriquit
+    - auesses enriquit
+    - auesse enriquit
+    - auéssem enriquit
+    - auéssetz enriquit
+    - auessen enriquit
+notes: ''

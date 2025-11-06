@@ -1,0 +1,105 @@
+verb: abàter
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - abati
+    - abates
+    - abat
+    - abatem
+    - abatetz
+    - abaten
+    passat compausat:
+    - è abatut
+    - as abatut
+    - a abatut
+    - auem abatut
+    - auetz abatut
+    - an abatut
+    imperfècte:
+    - abatia o abateva
+    - abaties o abateves
+    - abatie o abateve
+    - abatíem o abatévem
+    - abatíetz o abatévetz
+    - abatien o abateven
+    plus-que-perfècte:
+    - auia abatut
+    - auies abatut
+    - auie abatut
+    - auíem abatut
+    - auíetz abatut
+    - auien abatut
+    preterit:
+    - abatí
+    - abatís o abateres
+    - abatec
+    - abatérem
+    - abatéretz
+    - abateren
+    preterit anterior:
+    - auí abatut
+    - auís abatut
+    - auec abatut
+    - auérem abatut
+    - auéretz abatut
+    - auren abatut
+    futur:
+    - abaterè
+    - abateràs
+    - abaterà
+    - abateram
+    - abateratz
+    - abateràn
+    futur anterior:
+    - aurè abatut
+    - auràs abatut
+    - aurà abatut
+    - aurem abatut
+    - auretz abatut
+    - auràn abatut
+  subjunctiu:
+    present:
+    - abateria
+    - abateries
+    - abaterie
+    - abateríem
+    - abateríetz
+    - abaterien
+    passat compausat:
+    - auria abatut
+    - auries abatut
+    - aurie abatut
+    - auríem abatut
+    - auríetz abatut
+    - aurien abatut
+  imperatiu:
+    present:
+    - abata
+    - abates
+    - abate
+    - abatam
+    - abatatz
+    - abaten
+    passat compausat:
+    - aja abatut
+    - ages abatut
+    - age abatut
+    - ajam abatut
+    - ajatz abatut
+    - agen abatut
+    imperfècte:
+    - abatessa
+    - abatesses
+    - abatesse
+    - abatéssem
+    - abatéssetz
+    - abatessen
+    plus-que-perfècte:
+    - auessa abatut
+    - auesses abatut
+    - auesse abatut
+    - auéssem abatut
+    - auéssetz abatut
+    - auessen abatut
+notes: ''

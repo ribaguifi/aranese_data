@@ -1,0 +1,105 @@
+verb: titolar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - titoli
+    - titoles
+    - titole
+    - titolam
+    - titolatz
+    - titolen
+    passat compausat:
+    - è titolat
+    - as titolat
+    - a titolat
+    - auem titolat
+    - auetz titolat
+    - an titolat
+    imperfècte:
+    - titolaua o titolava
+    - titolaues o titolaves
+    - titolaue o titolave
+    - titolàuem o titolàvem
+    - titolàuetz o titolàvetz
+    - titolauen o titolaven
+    plus-que-perfècte:
+    - auia titolat
+    - auies titolat
+    - auie titolat
+    - auíem titolat
+    - auíetz titolat
+    - auien titolat
+    preterit:
+    - titolè
+    - titolès o titolères
+    - titolèc
+    - titolèrem
+    - titolèretz
+    - titolèren
+    preterit anterior:
+    - auí titolat
+    - auís titolat
+    - auec titolat
+    - auérem titolat
+    - auéretz titolat
+    - auren titolat
+    futur:
+    - titolarè
+    - titolaràs
+    - titolarà
+    - titolaram
+    - titolaratz
+    - titolaràn
+    futur anterior:
+    - aurè titolat
+    - auràs titolat
+    - aurà titolat
+    - aurem titolat
+    - auretz titolat
+    - auràn titolat
+  subjunctiu:
+    present:
+    - titolaria
+    - titolaries
+    - titolarie
+    - titolaríem
+    - titolaríetz
+    - titolarien
+    passat compausat:
+    - auria titolat
+    - auries titolat
+    - aurie titolat
+    - auríem titolat
+    - auríetz titolat
+    - aurien titolat
+  imperatiu:
+    present:
+    - titola
+    - titoles
+    - titole
+    - titolem
+    - titoletz
+    - titolen
+    passat compausat:
+    - aja titolat
+    - ages titolat
+    - age titolat
+    - ajam titolat
+    - ajatz titolat
+    - agen titolat
+    imperfècte:
+    - titolèssa
+    - titolèsses
+    - titolèsse
+    - titolèssem
+    - titolèssetz
+    - titolèssen
+    plus-que-perfècte:
+    - auessa titolat
+    - auesses titolat
+    - auesse titolat
+    - auéssem titolat
+    - auéssetz titolat
+    - auessen titolat
+notes: ''

@@ -1,0 +1,105 @@
+verb: extirpar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - extirpi
+    - extirpes
+    - extirpe
+    - extirpam
+    - extirpatz
+    - extirpen
+    passat compausat:
+    - è extirpat
+    - as extirpat
+    - a extirpat
+    - auem extirpat
+    - auetz extirpat
+    - an extirpat
+    imperfècte:
+    - extirpaua o extirpava
+    - extirpaues o extirpaves
+    - extirpaue o extirpave
+    - extirpàuem o extirpàvem
+    - extirpàuetz o extirpàvetz
+    - extirpauen o extirpaven
+    plus-que-perfècte:
+    - auia extirpat
+    - auies extirpat
+    - auie extirpat
+    - auíem extirpat
+    - auíetz extirpat
+    - auien extirpat
+    preterit:
+    - extirpè
+    - extirpès o extirpères
+    - extirpèc
+    - extirpèrem
+    - extirpèretz
+    - extirpèren
+    preterit anterior:
+    - auí extirpat
+    - auís extirpat
+    - auec extirpat
+    - auérem extirpat
+    - auéretz extirpat
+    - auren extirpat
+    futur:
+    - extirparè
+    - extirparàs
+    - extirparà
+    - extirparam
+    - extirparatz
+    - extirparàn
+    futur anterior:
+    - aurè extirpat
+    - auràs extirpat
+    - aurà extirpat
+    - aurem extirpat
+    - auretz extirpat
+    - auràn extirpat
+  subjunctiu:
+    present:
+    - extirparia
+    - extirparies
+    - extirparie
+    - extirparíem
+    - extirparíetz
+    - extirparien
+    passat compausat:
+    - auria extirpat
+    - auries extirpat
+    - aurie extirpat
+    - auríem extirpat
+    - auríetz extirpat
+    - aurien extirpat
+  imperatiu:
+    present:
+    - extirpa
+    - extirpes
+    - extirpe
+    - extirpem
+    - extirpetz
+    - extirpen
+    passat compausat:
+    - aja extirpat
+    - ages extirpat
+    - age extirpat
+    - ajam extirpat
+    - ajatz extirpat
+    - agen extirpat
+    imperfècte:
+    - extirpèssa
+    - extirpèsses
+    - extirpèsse
+    - extirpèssem
+    - extirpèssetz
+    - extirpèssen
+    plus-que-perfècte:
+    - auessa extirpat
+    - auesses extirpat
+    - auesse extirpat
+    - auéssem extirpat
+    - auéssetz extirpat
+    - auessen extirpat
+notes: ''

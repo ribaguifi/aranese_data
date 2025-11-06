@@ -1,0 +1,105 @@
+verb: revíuer
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - reviui o revisqui
+    - reviues
+    - reviu
+    - reviuem
+    - reviuetz
+    - reviuen
+    passat compausat:
+    - è reviscut o reviuut
+    - as reviscut o reviuut
+    - a reviscut o reviuut
+    - auem reviscut o reviuut
+    - auetz reviscut o reviuut
+    - an reviscut o reviuut
+    imperfècte:
+    - reviuia o reviveva
+    - reviuies o reviveves
+    - reviuie o reviveve
+    - reviuíem o revivévem
+    - reviuíetz o revivévetz
+    - reviuien o reviveven
+    plus-que-perfècte:
+    - auia reviscut o reviuut
+    - auies reviscut o reviuut
+    - auie reviscut o reviuut
+    - auíem reviscut o reviuut
+    - auíetz reviscut o reviuut
+    - auien reviscut o reviuut
+    preterit:
+    - reviuí o revisquí
+    - reviuís o revisquís o revisqueres
+    - reviuec
+    - reviuérem o revisquérem
+    - reviuéretz o revisquéretz
+    - reviuéren o revisqueren
+    preterit anterior:
+    - auí reviscut o reviuut
+    - auís reviscut o reviuut
+    - auec reviscut o reviuut
+    - auérem reviscut o reviuut
+    - auéretz reviscut o reviuut
+    - auren reviscut o reviuut
+    futur:
+    - reviuerè
+    - reviueràs
+    - reviuerà
+    - reviueram
+    - reviueratz
+    - reviueràn
+    futur anterior:
+    - aurè reviscut o reviuut
+    - auràs reviscut o reviuut
+    - aurà reviscut o reviuut
+    - aurem reviscut o reviuut
+    - auretz reviscut o reviuut
+    - auràn reviscut o reviuut
+  subjunctiu:
+    present:
+    - reviueria
+    - reviueries
+    - reviuerie
+    - reviueríem
+    - reviueríeuz
+    - reviuerien
+    passat compausat:
+    - auria reviscut o reviuut
+    - auries reviscut o reviuut
+    - aurie reviscut o reviuut
+    - auríem reviscut o reviuut
+    - auríetz reviscut o reviuut
+    - aurien reviscut o reviuut
+  imperatiu:
+    present:
+    - revisca o reviua
+    - revisques o reviues
+    - revisque o reviue
+    - reviscam o reviuam
+    - reviscatz o reviuatz
+    - revisquen o reviuen
+    passat compausat:
+    - aja reviscut o reviuut
+    - ages reviscut o reviuut
+    - age reviscut o reviuut
+    - ajam reviscut o reviuut
+    - ajatz reviscut o reviuut
+    - agen reviscut o reviuut
+    imperfècte:
+    - reviuessa o revisquessa
+    - reviuesses o revisquesses
+    - reviuesse o revisquesse
+    - reviuéssem o revisquéssem
+    - reviuéssetz o revisquéssetz
+    - reviuessen o revisquessen
+    plus-que-perfècte:
+    - auessa reviscut o reviuut
+    - auesses reviscut o reviuut
+    - auesse reviscut o reviuut
+    - auéssem reviscut o reviuut
+    - auéssetz reviscut o reviuut
+    - auessen reviscut o reviuut
+notes: ''

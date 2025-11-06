@@ -1,0 +1,105 @@
+verb: coishejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - coishegi
+    - coisheges
+    - coishege
+    - coishejam
+    - coishejatz
+    - coishegen
+    passat compausat:
+    - è coishejat
+    - as coishejat
+    - a coishejat
+    - auem coishejat
+    - auetz coishejat
+    - an coishejat
+    imperfècte:
+    - coishejaua o coishejava
+    - coishejaues o coishejaves
+    - coishejaue o coishejave
+    - coishejàuem o coishejàvem
+    - coishejàuetz o coishejàvetz
+    - coishejauen o coishejaven
+    plus-que-perfècte:
+    - auia coishejat
+    - auies coishejat
+    - auie coishejat
+    - auíem coishejat
+    - auíetz coishejat
+    - auien coishejat
+    preterit:
+    - coishegè
+    - coishegès o coishegères
+    - coishegèc
+    - coishegèrem
+    - coishegèretz
+    - coishegèren
+    preterit anterior:
+    - auí coishejat
+    - auís coishejat
+    - auec coishejat
+    - auérem coishejat
+    - auéretz coishejat
+    - auren coishejat
+    futur:
+    - coishejarè
+    - coishejaràs
+    - coishejarà
+    - coishejaram
+    - coishejaratz
+    - coishejaràn
+    futur anterior:
+    - aurè coishejat
+    - auràs coishejat
+    - aurà coishejat
+    - aurem coishejat
+    - auretz coishejat
+    - auràn coishejat
+  subjunctiu:
+    present:
+    - coishejaria
+    - coishejaries
+    - coishejarie
+    - coishejaríem
+    - coishejaríetz
+    - coishejarien
+    passat compausat:
+    - auria coishejat
+    - auries coishejat
+    - aurie coishejat
+    - auríem coishejat
+    - auríetz coishejat
+    - aurien coishejat
+  imperatiu:
+    present:
+    - coisheja
+    - coisheges
+    - coishege
+    - coishegem
+    - coishegetz
+    - coishegen
+    passat compausat:
+    - aja coishejat
+    - ages coishejat
+    - age coishejat
+    - ajam coishejat
+    - ajatz coishejat
+    - agen coishejat
+    imperfècte:
+    - coishegèssa
+    - coishegèsses
+    - coishegèsse
+    - coishegèssem
+    - coishegèssetz
+    - coishegèssen
+    plus-que-perfècte:
+    - auessa coishejat
+    - auesses coishejat
+    - auesse coishejat
+    - auéssem coishejat
+    - auéssetz coishejat
+    - auessen coishejat
+notes: ''

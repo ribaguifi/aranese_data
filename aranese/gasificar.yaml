@@ -1,0 +1,105 @@
+verb: gasificar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - gasifiqui
+    - gasifiques
+    - gasifique
+    - gasificam
+    - gasificatz
+    - gasifiquen
+    passat compausat:
+    - è gasificat
+    - as gasificat
+    - a gasificat
+    - auem gasificat
+    - auetz gasificat
+    - an gasificat
+    imperfècte:
+    - gasificaua o gasificava
+    - gasificaues o gasificaves
+    - gasificaue o gasificave
+    - gasificàuem o gasificàvem
+    - gasificàuetz o gasificàvetz
+    - gasificauen o gasificaven
+    plus-que-perfècte:
+    - auia gasificat
+    - auies gasificat
+    - auie gasificat
+    - auíem gasificat
+    - auíetz gasificat
+    - auien gasificat
+    preterit:
+    - gasifiquè
+    - gasifiquès o gasifiquères
+    - gasifiquèc
+    - gasifiquèrem
+    - gasifiquèretz
+    - gasifiquèren
+    preterit anterior:
+    - auí gasificat
+    - auís gasificat
+    - auec gasificat
+    - auérem gasificat
+    - auéretz gasificat
+    - auren gasificat
+    futur:
+    - gasificarè
+    - gasificaràs
+    - gasificarà
+    - gasificaram
+    - gasificaratz
+    - gasificaràn
+    futur anterior:
+    - aurè gasificat
+    - auràs gasificat
+    - aurà gasificat
+    - aurem gasificat
+    - auretz gasificat
+    - auràn gasificat
+  subjunctiu:
+    present:
+    - gasificaria
+    - gasificaries
+    - gasificarie
+    - gasificaríem
+    - gasificaríetz
+    - gasificarien
+    passat compausat:
+    - auria gasificat
+    - auries gasificat
+    - aurie gasificat
+    - auríem gasificat
+    - auríetz gasificat
+    - aurien gasificat
+  imperatiu:
+    present:
+    - gasifica
+    - gasifiques
+    - gasifique
+    - gasifiquem
+    - gasifiquetz
+    - gasifiquen
+    passat compausat:
+    - aja gasificat
+    - ages gasificat
+    - age gasificat
+    - ajam gasificat
+    - ajatz gasificat
+    - agen gasificat
+    imperfècte:
+    - gasifiquèssa
+    - gasifiquèsses
+    - gasifiquèsse
+    - gasifiquèssem
+    - gasifiquèssetz
+    - gasifiquèssen
+    plus-que-perfècte:
+    - auessa gasificat
+    - auesses gasificat
+    - auesse gasificat
+    - auéssem gasificat
+    - auéssetz gasificat
+    - auessen gasificat
+notes: ''

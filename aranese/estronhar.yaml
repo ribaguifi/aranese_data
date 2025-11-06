@@ -1,0 +1,105 @@
+verb: estronhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - estronhi
+    - estronhes
+    - estronhe
+    - estronham
+    - estronhatz
+    - estronhen
+    passat compausat:
+    - è estronhat
+    - as estronhat
+    - a estronhat
+    - auem estronhat
+    - auetz estronhat
+    - an estronhat
+    imperfècte:
+    - estronhaua o estronhava
+    - estronhaues o estronhaves
+    - estronhaue o estronhave
+    - estronhàuem o estronhàvem
+    - estronhàuetz o estronhàvetz
+    - estronhauen o estronhaven
+    plus-que-perfècte:
+    - auia estronhat
+    - auies estronhat
+    - auie estronhat
+    - auíem estronhat
+    - auíetz estronhat
+    - auien estronhat
+    preterit:
+    - estronhè
+    - estronhès o estronhères
+    - estronhèc
+    - estronhèrem
+    - estronhèretz
+    - estronhèren
+    preterit anterior:
+    - auí estronhat
+    - auís estronhat
+    - auec estronhat
+    - auérem estronhat
+    - auéretz estronhat
+    - auren estronhat
+    futur:
+    - estronharè
+    - estronharàs
+    - estronharà
+    - estronharam
+    - estronharatz
+    - estronharàn
+    futur anterior:
+    - aurè estronhat
+    - auràs estronhat
+    - aurà estronhat
+    - aurem estronhat
+    - auretz estronhat
+    - auràn estronhat
+  subjunctiu:
+    present:
+    - estronharia
+    - estronharies
+    - estronharie
+    - estronharíem
+    - estronharíetz
+    - estronharien
+    passat compausat:
+    - auria estronhat
+    - auries estronhat
+    - aurie estronhat
+    - auríem estronhat
+    - auríetz estronhat
+    - aurien estronhat
+  imperatiu:
+    present:
+    - estronha
+    - estronhes
+    - estronhe
+    - estronhem
+    - estronhetz
+    - estronhen
+    passat compausat:
+    - aja estronhat
+    - ages estronhat
+    - age estronhat
+    - ajam estronhat
+    - ajatz estronhat
+    - agen estronhat
+    imperfècte:
+    - estronhèssa
+    - estronhèsses
+    - estronhèsse
+    - estronhèssem
+    - estronhèssetz
+    - estronhèssen
+    plus-que-perfècte:
+    - auessa estronhat
+    - auesses estronhat
+    - auesse estronhat
+    - auéssem estronhat
+    - auéssetz estronhat
+    - auessen estronhat
+notes: ''

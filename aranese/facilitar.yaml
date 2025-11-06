@@ -1,0 +1,105 @@
+verb: facilitar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - faciliti
+    - facilites
+    - facilite
+    - facilitam
+    - facilitatz
+    - faciliten
+    passat compausat:
+    - è facilitat
+    - as facilitat
+    - a facilitat
+    - auem facilitat
+    - auetz facilitat
+    - an facilitat
+    imperfècte:
+    - facilitaua o facilitava
+    - facilitaues o facilitaves
+    - facilitaue o facilitave
+    - facilitàuem o facilitàvem
+    - facilitàuetz o facilitàvetz
+    - facilitauen o facilitaven
+    plus-que-perfècte:
+    - auia facilitat
+    - auies facilitat
+    - auie facilitat
+    - auíem facilitat
+    - auíetz facilitat
+    - auien facilitat
+    preterit:
+    - facilitè
+    - facilitès o facilitères
+    - facilitèc
+    - facilitèrem
+    - facilitèretz
+    - facilitèren
+    preterit anterior:
+    - auí facilitat
+    - auís facilitat
+    - auec facilitat
+    - auérem facilitat
+    - auéretz facilitat
+    - auren facilitat
+    futur:
+    - facilitarè
+    - facilitaràs
+    - facilitarà
+    - facilitaram
+    - facilitaratz
+    - facilitaràn
+    futur anterior:
+    - aurè facilitat
+    - auràs facilitat
+    - aurà facilitat
+    - aurem facilitat
+    - auretz facilitat
+    - auràn facilitat
+  subjunctiu:
+    present:
+    - facilitaria
+    - facilitaries
+    - facilitarie
+    - facilitaríem
+    - facilitaríetz
+    - facilitarien
+    passat compausat:
+    - auria facilitat
+    - auries facilitat
+    - aurie facilitat
+    - auríem facilitat
+    - auríetz facilitat
+    - aurien facilitat
+  imperatiu:
+    present:
+    - facilita
+    - facilites
+    - facilite
+    - facilitem
+    - facilitetz
+    - faciliten
+    passat compausat:
+    - aja facilitat
+    - ages facilitat
+    - age facilitat
+    - ajam facilitat
+    - ajatz facilitat
+    - agen facilitat
+    imperfècte:
+    - facilitèssa
+    - facilitèsses
+    - facilitèsse
+    - facilitèssem
+    - facilitèssetz
+    - facilitèssen
+    plus-que-perfècte:
+    - auessa facilitat
+    - auesses facilitat
+    - auesse facilitat
+    - auéssem facilitat
+    - auéssetz facilitat
+    - auessen facilitat
+notes: ''

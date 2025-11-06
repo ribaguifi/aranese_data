@@ -1,0 +1,105 @@
+verb: classificar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - classifiqui
+    - classifiques
+    - classifique
+    - classificam
+    - classificatz
+    - classifiquen
+    passat compausat:
+    - è classificat
+    - as classificat
+    - a classificat
+    - auem classificat
+    - auetz classificat
+    - an classificat
+    imperfècte:
+    - classificaua o classificava
+    - classificaues o classificaves
+    - classificaue o classificave
+    - classificàuem o classificàvem
+    - classificàuetz o classificàvetz
+    - classificauen o classificaven
+    plus-que-perfècte:
+    - auia classificat
+    - auies classificat
+    - auie classificat
+    - auíem classificat
+    - auíetz classificat
+    - auien classificat
+    preterit:
+    - classifiquè
+    - classifiquès o classifiquères
+    - classifiquèc
+    - classifiquèrem
+    - classifiquèretz
+    - classifiquèren
+    preterit anterior:
+    - auí classificat
+    - auís classificat
+    - auec classificat
+    - auérem classificat
+    - auéretz classificat
+    - auren classificat
+    futur:
+    - classificarè
+    - classificaràs
+    - classificarà
+    - classificaram
+    - classificaratz
+    - classificaràn
+    futur anterior:
+    - aurè classificat
+    - auràs classificat
+    - aurà classificat
+    - aurem classificat
+    - auretz classificat
+    - auràn classificat
+  subjunctiu:
+    present:
+    - classificaria
+    - classificaries
+    - classificarie
+    - classificaríem
+    - classificaríetz
+    - classificarien
+    passat compausat:
+    - auria classificat
+    - auries classificat
+    - aurie classificat
+    - auríem classificat
+    - auríetz classificat
+    - aurien classificat
+  imperatiu:
+    present:
+    - classifica
+    - classifiques
+    - classifique
+    - classifiquem
+    - classifiquetz
+    - classifiquen
+    passat compausat:
+    - aja classificat
+    - ages classificat
+    - age classificat
+    - ajam classificat
+    - ajatz classificat
+    - agen classificat
+    imperfècte:
+    - classifiquèssa
+    - classifiquèsses
+    - classifiquèsse
+    - classifiquèssem
+    - classifiquèssetz
+    - classifiquèssen
+    plus-que-perfècte:
+    - auessa classificat
+    - auesses classificat
+    - auesse classificat
+    - auéssem classificat
+    - auéssetz classificat
+    - auessen classificat
+notes: ''

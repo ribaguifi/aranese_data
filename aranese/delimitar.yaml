@@ -1,0 +1,105 @@
+verb: delimitar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - delimiti
+    - delimites
+    - delimite
+    - delimitam
+    - delimitatz
+    - delimiten
+    passat compausat:
+    - è delimitat
+    - as delimitat
+    - a delimitat
+    - auem delimitat
+    - auetz delimitat
+    - an delimitat
+    imperfècte:
+    - delimitaua o delimitava
+    - delimitaues o delimitaves
+    - delimitaue o delimitave
+    - delimitàuem o delimitàvem
+    - delimitàuetz o delimitàvetz
+    - delimitauen o delimitaven
+    plus-que-perfècte:
+    - auia delimitat
+    - auies delimitat
+    - auie delimitat
+    - auíem delimitat
+    - auíetz delimitat
+    - auien delimitat
+    preterit:
+    - delimitè
+    - delimitès o delimitères
+    - delimitèc
+    - delimitèrem
+    - delimitèretz
+    - delimitèren
+    preterit anterior:
+    - auí delimitat
+    - auís delimitat
+    - auec delimitat
+    - auérem delimitat
+    - auéretz delimitat
+    - auren delimitat
+    futur:
+    - delimitarè
+    - delimitaràs
+    - delimitarà
+    - delimitaram
+    - delimitaratz
+    - delimitaràn
+    futur anterior:
+    - aurè delimitat
+    - auràs delimitat
+    - aurà delimitat
+    - aurem delimitat
+    - auretz delimitat
+    - auràn delimitat
+  subjunctiu:
+    present:
+    - delimitaria
+    - delimitaries
+    - delimitarie
+    - delimitaríem
+    - delimitaríetz
+    - delimitarien
+    passat compausat:
+    - auria delimitat
+    - auries delimitat
+    - aurie delimitat
+    - auríem delimitat
+    - auríetz delimitat
+    - aurien delimitat
+  imperatiu:
+    present:
+    - delimita
+    - delimites
+    - delimite
+    - delimitem
+    - delimitetz
+    - delimiten
+    passat compausat:
+    - aja delimitat
+    - ages delimitat
+    - age delimitat
+    - ajam delimitat
+    - ajatz delimitat
+    - agen delimitat
+    imperfècte:
+    - delimitèssa
+    - delimitèsses
+    - delimitèsse
+    - delimitèssem
+    - delimitèssetz
+    - delimitèssen
+    plus-que-perfècte:
+    - auessa delimitat
+    - auesses delimitat
+    - auesse delimitat
+    - auéssem delimitat
+    - auéssetz delimitat
+    - auessen delimitat
+notes: ''

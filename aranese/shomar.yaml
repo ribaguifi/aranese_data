@@ -1,0 +1,105 @@
+verb: shomar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - shomi
+    - shomes
+    - shome
+    - shomam
+    - shomatz
+    - shomen
+    passat compausat:
+    - è shomat
+    - as shomat
+    - a shomat
+    - auem shomat
+    - auetz shomat
+    - an shomat
+    imperfècte:
+    - shomaua o shomava
+    - shomaues o shomaves
+    - shomaue o shomave
+    - shomàuem o shomàvem
+    - shomàuetz o shomàvetz
+    - shomauen o shomaven
+    plus-que-perfècte:
+    - auia shomat
+    - auies shomat
+    - auie shomat
+    - auíem shomat
+    - auíetz shomat
+    - auien shomat
+    preterit:
+    - shomè
+    - shomès o shomères
+    - shomèc
+    - shomèrem
+    - shomèretz
+    - shomèren
+    preterit anterior:
+    - auí shomat
+    - auís shomat
+    - auec shomat
+    - auérem shomat
+    - auéretz shomat
+    - auren shomat
+    futur:
+    - shomarè
+    - shomaràs
+    - shomarà
+    - shomaram
+    - shomaratz
+    - shomaràn
+    futur anterior:
+    - aurè shomat
+    - auràs shomat
+    - aurà shomat
+    - aurem shomat
+    - auretz shomat
+    - auràn shomat
+  subjunctiu:
+    present:
+    - shomaria
+    - shomaries
+    - shomarie
+    - shomaríem
+    - shomaríetz
+    - shomarien
+    passat compausat:
+    - auria shomat
+    - auries shomat
+    - aurie shomat
+    - auríem shomat
+    - auríetz shomat
+    - aurien shomat
+  imperatiu:
+    present:
+    - shoma
+    - shomes
+    - shome
+    - shomem
+    - shometz
+    - shomen
+    passat compausat:
+    - aja shomat
+    - ages shomat
+    - age shomat
+    - ajam shomat
+    - ajatz shomat
+    - agen shomat
+    imperfècte:
+    - shomèssa
+    - shomèsses
+    - shomèsse
+    - shomèssem
+    - shomèssetz
+    - shomèssen
+    plus-que-perfècte:
+    - auessa shomat
+    - auesses shomat
+    - auesse shomat
+    - auéssem shomat
+    - auéssetz shomat
+    - auessen shomat
+notes: ''

@@ -1,0 +1,105 @@
+verb: arrendar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - arrendi
+    - arrendes
+    - arrende
+    - arrendam
+    - arrendatz
+    - arrenden
+    passat compausat:
+    - è arrendat
+    - as arrendat
+    - a arrendat
+    - auem arrendat
+    - auetz arrendat
+    - an arrendat
+    imperfècte:
+    - arrendaua o arrendava
+    - arrendaues o arrendaves
+    - arrendaue o arrendave
+    - arrendàuem o arrendàvem
+    - arrendàuetz o arrendàvetz
+    - arrendauen o arrendaven
+    plus-que-perfècte:
+    - auia arrendat
+    - auies arrendat
+    - auie arrendat
+    - auíem arrendat
+    - auíetz arrendat
+    - auien arrendat
+    preterit:
+    - arrendè
+    - arrendès o arrendères
+    - arrendèc
+    - arrendèrem
+    - arrendèretz
+    - arrendèren
+    preterit anterior:
+    - auí arrendat
+    - auís arrendat
+    - auec arrendat
+    - auérem arrendat
+    - auéretz arrendat
+    - auren arrendat
+    futur:
+    - arrendarè
+    - arrendaràs
+    - arrendarà
+    - arrendaram
+    - arrendaratz
+    - arrendaràn
+    futur anterior:
+    - aurè arrendat
+    - auràs arrendat
+    - aurà arrendat
+    - aurem arrendat
+    - auretz arrendat
+    - auràn arrendat
+  subjunctiu:
+    present:
+    - arrendaria
+    - arrendaries
+    - arrendarie
+    - arrendaríem
+    - arrendaríetz
+    - arrendarien
+    passat compausat:
+    - auria arrendat
+    - auries arrendat
+    - aurie arrendat
+    - auríem arrendat
+    - auríetz arrendat
+    - aurien arrendat
+  imperatiu:
+    present:
+    - arrenda
+    - arrendes
+    - arrende
+    - arrendem
+    - arrendetz
+    - arrenden
+    passat compausat:
+    - aja arrendat
+    - ages arrendat
+    - age arrendat
+    - ajam arrendat
+    - ajatz arrendat
+    - agen arrendat
+    imperfècte:
+    - arrendèssa
+    - arrendèsses
+    - arrendèsse
+    - arrendèssem
+    - arrendèssetz
+    - arrendèssen
+    plus-que-perfècte:
+    - auessa arrendat
+    - auesses arrendat
+    - auesse arrendat
+    - auéssem arrendat
+    - auéssetz arrendat
+    - auessen arrendat
+notes: ''

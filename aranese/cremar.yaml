@@ -1,0 +1,105 @@
+verb: cremar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - cremi
+    - cremes
+    - creme
+    - cremam
+    - crematz
+    - cremen
+    passat compausat:
+    - è cremat
+    - as cremat
+    - a cremat
+    - auem cremat
+    - auetz cremat
+    - an cremat
+    imperfècte:
+    - cremaua o cremava
+    - cremaues o cremaves
+    - cremaue o cremave
+    - cremàuem o cremàvem
+    - cremàuetz o cremàvetz
+    - cremauen o cremaven
+    plus-que-perfècte:
+    - auia cremat
+    - auies cremat
+    - auie cremat
+    - auíem cremat
+    - auíetz cremat
+    - auien cremat
+    preterit:
+    - cremè
+    - cremès o cremères
+    - cremèc
+    - cremèrem
+    - cremèretz
+    - cremèren
+    preterit anterior:
+    - auí cremat
+    - auís cremat
+    - auec cremat
+    - auérem cremat
+    - auéretz cremat
+    - auren cremat
+    futur:
+    - cremarè
+    - cremaràs
+    - cremarà
+    - cremaram
+    - cremaratz
+    - cremaràn
+    futur anterior:
+    - aurè cremat
+    - auràs cremat
+    - aurà cremat
+    - aurem cremat
+    - auretz cremat
+    - auràn cremat
+  subjunctiu:
+    present:
+    - cremaria
+    - cremaries
+    - cremarie
+    - cremaríem
+    - cremaríetz
+    - cremarien
+    passat compausat:
+    - auria cremat
+    - auries cremat
+    - aurie cremat
+    - auríem cremat
+    - auríetz cremat
+    - aurien cremat
+  imperatiu:
+    present:
+    - crema
+    - cremes
+    - creme
+    - cremem
+    - cremetz
+    - cremen
+    passat compausat:
+    - aja cremat
+    - ages cremat
+    - age cremat
+    - ajam cremat
+    - ajatz cremat
+    - agen cremat
+    imperfècte:
+    - cremèssa
+    - cremèsses
+    - cremèsse
+    - cremèssem
+    - cremèssetz
+    - cremèssen
+    plus-que-perfècte:
+    - auessa cremat
+    - auesses cremat
+    - auesse cremat
+    - auéssem cremat
+    - auéssetz cremat
+    - auessen cremat
+notes: ''

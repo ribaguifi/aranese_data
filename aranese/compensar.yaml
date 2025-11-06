@@ -1,0 +1,105 @@
+verb: compensar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - compensi
+    - compenses
+    - compense
+    - compensam
+    - compensatz
+    - compensen
+    passat compausat:
+    - è compensat
+    - as compensat
+    - a compensat
+    - auem compensat
+    - auetz compensat
+    - an compensat
+    imperfècte:
+    - compensaua o compensava
+    - compensaues o compensaves
+    - compensaue o compensave
+    - compensàuem o compensàvem
+    - compensàuetz o compensàvetz
+    - compensauen o compensaven
+    plus-que-perfècte:
+    - auia compensat
+    - auies compensat
+    - auie compensat
+    - auíem compensat
+    - auíetz compensat
+    - auien compensat
+    preterit:
+    - compensè
+    - compensès o compensères
+    - compensèc
+    - compensèrem
+    - compensèretz
+    - compensèren
+    preterit anterior:
+    - auí compensat
+    - auís compensat
+    - auec compensat
+    - auérem compensat
+    - auéretz compensat
+    - auren compensat
+    futur:
+    - compensarè
+    - compensaràs
+    - compensarà
+    - compensaram
+    - compensaratz
+    - compensaràn
+    futur anterior:
+    - aurè compensat
+    - auràs compensat
+    - aurà compensat
+    - aurem compensat
+    - auretz compensat
+    - auràn compensat
+  subjunctiu:
+    present:
+    - compensaria
+    - compensaries
+    - compensarie
+    - compensaríem
+    - compensaríetz
+    - compensarien
+    passat compausat:
+    - auria compensat
+    - auries compensat
+    - aurie compensat
+    - auríem compensat
+    - auríetz compensat
+    - aurien compensat
+  imperatiu:
+    present:
+    - compensa
+    - compenses
+    - compense
+    - compensem
+    - compensetz
+    - compensen
+    passat compausat:
+    - aja compensat
+    - ages compensat
+    - age compensat
+    - ajam compensat
+    - ajatz compensat
+    - agen compensat
+    imperfècte:
+    - compensèssa
+    - compensèsses
+    - compensèsse
+    - compensèssem
+    - compensèssetz
+    - compensèssen
+    plus-que-perfècte:
+    - auessa compensat
+    - auesses compensat
+    - auesse compensat
+    - auéssem compensat
+    - auéssetz compensat
+    - auessen compensat
+notes: ''

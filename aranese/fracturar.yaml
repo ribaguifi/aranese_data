@@ -1,0 +1,105 @@
+verb: fracturar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - fracturi
+    - fractures
+    - fracture
+    - fracturam
+    - fracturatz
+    - fracturen
+    passat compausat:
+    - è fracturat
+    - as fracturat
+    - a fracturat
+    - auem fracturat
+    - auetz fracturat
+    - an fracturat
+    imperfècte:
+    - fracturaua o fracturava
+    - fracturaues o fracturaves
+    - fracturaue o fracturave
+    - fracturàuem o fracturàvem
+    - fracturàuetz o fracturàvetz
+    - fracturauen o fracturaven
+    plus-que-perfècte:
+    - auia fracturat
+    - auies fracturat
+    - auie fracturat
+    - auíem fracturat
+    - auíetz fracturat
+    - auien fracturat
+    preterit:
+    - fracturè
+    - fracturès o fracturères
+    - fracturèc
+    - fracturèrem
+    - fracturèretz
+    - fracturèren
+    preterit anterior:
+    - auí fracturat
+    - auís fracturat
+    - auec fracturat
+    - auérem fracturat
+    - auéretz fracturat
+    - auren fracturat
+    futur:
+    - fracturarè
+    - fracturaràs
+    - fracturarà
+    - fracturaram
+    - fracturaratz
+    - fracturaràn
+    futur anterior:
+    - aurè fracturat
+    - auràs fracturat
+    - aurà fracturat
+    - aurem fracturat
+    - auretz fracturat
+    - auràn fracturat
+  subjunctiu:
+    present:
+    - fracturaria
+    - fracturaries
+    - fracturarie
+    - fracturaríem
+    - fracturaríetz
+    - fracturarien
+    passat compausat:
+    - auria fracturat
+    - auries fracturat
+    - aurie fracturat
+    - auríem fracturat
+    - auríetz fracturat
+    - aurien fracturat
+  imperatiu:
+    present:
+    - fractura
+    - fractures
+    - fracture
+    - fracturem
+    - fracturetz
+    - fracturen
+    passat compausat:
+    - aja fracturat
+    - ages fracturat
+    - age fracturat
+    - ajam fracturat
+    - ajatz fracturat
+    - agen fracturat
+    imperfècte:
+    - fracturèssa
+    - fracturèsses
+    - fracturèsse
+    - fracturèssem
+    - fracturèssetz
+    - fracturèssen
+    plus-que-perfècte:
+    - auessa fracturat
+    - auesses fracturat
+    - auesse fracturat
+    - auéssem fracturat
+    - auéssetz fracturat
+    - auessen fracturat
+notes: ''

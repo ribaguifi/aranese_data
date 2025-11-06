@@ -1,0 +1,105 @@
+verb: perfilar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - perfili
+    - perfiles
+    - perfile
+    - perfilam
+    - perfilatz
+    - perfilen
+    passat compausat:
+    - è perfilat
+    - as perfilat
+    - a perfilat
+    - auem perfilat
+    - auetz perfilat
+    - an perfilat
+    imperfècte:
+    - perfilaua o perfilava
+    - perfilaues o perfilaves
+    - perfilaue o perfilave
+    - perfilàuem o perfilàvem
+    - perfilàuetz o perfilàvetz
+    - perfilauen o perfilaven
+    plus-que-perfècte:
+    - auia perfilat
+    - auies perfilat
+    - auie perfilat
+    - auíem perfilat
+    - auíetz perfilat
+    - auien perfilat
+    preterit:
+    - perfilè
+    - perfilès o perfilères
+    - perfilèc
+    - perfilèrem
+    - perfilèretz
+    - perfilèren
+    preterit anterior:
+    - auí perfilat
+    - auís perfilat
+    - auec perfilat
+    - auérem perfilat
+    - auéretz perfilat
+    - auren perfilat
+    futur:
+    - perfilarè
+    - perfilaràs
+    - perfilarà
+    - perfilaram
+    - perfilaratz
+    - perfilaràn
+    futur anterior:
+    - aurè perfilat
+    - auràs perfilat
+    - aurà perfilat
+    - aurem perfilat
+    - auretz perfilat
+    - auràn perfilat
+  subjunctiu:
+    present:
+    - perfilaria
+    - perfilaries
+    - perfilarie
+    - perfilaríem
+    - perfilaríetz
+    - perfilarien
+    passat compausat:
+    - auria perfilat
+    - auries perfilat
+    - aurie perfilat
+    - auríem perfilat
+    - auríetz perfilat
+    - aurien perfilat
+  imperatiu:
+    present:
+    - perfila
+    - perfiles
+    - perfile
+    - perfilem
+    - perfiletz
+    - perfilen
+    passat compausat:
+    - aja perfilat
+    - ages perfilat
+    - age perfilat
+    - ajam perfilat
+    - ajatz perfilat
+    - agen perfilat
+    imperfècte:
+    - perfilèssa
+    - perfilèsses
+    - perfilèsse
+    - perfilèssem
+    - perfilèssetz
+    - perfilèssen
+    plus-que-perfècte:
+    - auessa perfilat
+    - auesses perfilat
+    - auesse perfilat
+    - auéssem perfilat
+    - auéssetz perfilat
+    - auessen perfilat
+notes: ''

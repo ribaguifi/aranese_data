@@ -1,0 +1,105 @@
+verb: conjurar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - conjuri
+    - conjures
+    - conjure
+    - conjuram
+    - conjuratz
+    - conjuren
+    passat compausat:
+    - è conjurat
+    - as conjurat
+    - a conjurat
+    - auem conjurat
+    - auetz conjurat
+    - an conjurat
+    imperfècte:
+    - conjuraua o conjurava
+    - conjuraues o conjuraves
+    - conjuraue o conjurave
+    - conjuràuem o conjuràvem
+    - conjuràuetz o conjuràvetz
+    - conjurauen o conjuraven
+    plus-que-perfècte:
+    - auia conjurat
+    - auies conjurat
+    - auie conjurat
+    - auíem conjurat
+    - auíetz conjurat
+    - auien conjurat
+    preterit:
+    - conjurè
+    - conjurès o conjurères
+    - conjurèc
+    - conjurèrem
+    - conjurèretz
+    - conjurèren
+    preterit anterior:
+    - auí conjurat
+    - auís conjurat
+    - auec conjurat
+    - auérem conjurat
+    - auéretz conjurat
+    - auren conjurat
+    futur:
+    - conjurarè
+    - conjuraràs
+    - conjurarà
+    - conjuraram
+    - conjuraratz
+    - conjuraràn
+    futur anterior:
+    - aurè conjurat
+    - auràs conjurat
+    - aurà conjurat
+    - aurem conjurat
+    - auretz conjurat
+    - auràn conjurat
+  subjunctiu:
+    present:
+    - conjuraria
+    - conjuraries
+    - conjurarie
+    - conjuraríem
+    - conjuraríetz
+    - conjurarien
+    passat compausat:
+    - auria conjurat
+    - auries conjurat
+    - aurie conjurat
+    - auríem conjurat
+    - auríetz conjurat
+    - aurien conjurat
+  imperatiu:
+    present:
+    - conjura
+    - conjures
+    - conjure
+    - conjurem
+    - conjuretz
+    - conjuren
+    passat compausat:
+    - aja conjurat
+    - ages conjurat
+    - age conjurat
+    - ajam conjurat
+    - ajatz conjurat
+    - agen conjurat
+    imperfècte:
+    - conjurèssa
+    - conjurèsses
+    - conjurèsse
+    - conjurèssem
+    - conjurèssetz
+    - conjurèssen
+    plus-que-perfècte:
+    - auessa conjurat
+    - auesses conjurat
+    - auesse conjurat
+    - auéssem conjurat
+    - auéssetz conjurat
+    - auessen conjurat
+notes: ''

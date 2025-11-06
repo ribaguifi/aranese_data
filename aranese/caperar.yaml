@@ -1,0 +1,105 @@
+verb: caperar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - capèri
+    - capères
+    - capère
+    - caperam
+    - caperatz
+    - capèren
+    passat compausat:
+    - è caperat
+    - as caperat
+    - a caperat
+    - auem caperat
+    - auetz caperat
+    - an caperat
+    imperfècte:
+    - caperaua o caperava
+    - caperaues o caperaves
+    - caperaue o caperave
+    - caperàuem o caperàvem
+    - caperàuetz o caperàvetz
+    - caperauen o caperaven
+    plus-que-perfècte:
+    - auia caperat
+    - auies caperat
+    - auie caperat
+    - auíem caperat
+    - auíetz caperat
+    - auien caperat
+    preterit:
+    - caperè
+    - caperès o caperères
+    - caperèc
+    - caperèrem
+    - caperèretz
+    - caperèren
+    preterit anterior:
+    - auí caperat
+    - auís caperat
+    - auec caperat
+    - auérem caperat
+    - auéretz caperat
+    - auren caperat
+    futur:
+    - caperarè
+    - caperaràs
+    - caperarà
+    - caperaram
+    - caperaratz
+    - caperaràn
+    futur anterior:
+    - aurè caperat
+    - auràs caperat
+    - aurà caperat
+    - aurem caperat
+    - auretz caperat
+    - auràn caperat
+  subjunctiu:
+    present:
+    - caperaria
+    - caperaries
+    - caperarie
+    - caperaríem
+    - caperaríetz
+    - caperarien
+    passat compausat:
+    - auria caperat
+    - auries caperat
+    - aurie caperat
+    - auríem caperat
+    - auríetz caperat
+    - aurien caperat
+  imperatiu:
+    present:
+    - capèra
+    - capères
+    - capère
+    - caperem
+    - caperetz
+    - capèren
+    passat compausat:
+    - aja caperat
+    - ages caperat
+    - age caperat
+    - ajam caperat
+    - ajatz caperat
+    - agen caperat
+    imperfècte:
+    - caperèssa
+    - caperèsses
+    - caperèsse
+    - caperèssem
+    - caperèssetz
+    - caperèssen
+    plus-que-perfècte:
+    - auessa caperat
+    - auesses caperat
+    - auesse caperat
+    - auéssem caperat
+    - auéssetz caperat
+    - auessen caperat
+notes: ''

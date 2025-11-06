@@ -1,0 +1,105 @@
+verb: parar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pari
+    - pares
+    - pare
+    - param
+    - paratz
+    - paren
+    passat compausat:
+    - è parat
+    - as parat
+    - a parat
+    - auem parat
+    - auetz parat
+    - an parat
+    imperfècte:
+    - paraua o parava
+    - paraues o paraves
+    - paraue o parave
+    - paràuem o paràvem
+    - paràuetz o paràvetz
+    - parauen o paraven
+    plus-que-perfècte:
+    - auia parat
+    - auies parat
+    - auie parat
+    - auíem parat
+    - auíetz parat
+    - auien parat
+    preterit:
+    - parè
+    - parès o parères
+    - parèc
+    - parèrem
+    - parèretz
+    - parèren
+    preterit anterior:
+    - auí parat
+    - auís parat
+    - auec parat
+    - auérem parat
+    - auéretz parat
+    - auren parat
+    futur:
+    - pararè
+    - pararàs
+    - pararà
+    - pararam
+    - pararatz
+    - pararàn
+    futur anterior:
+    - aurè parat
+    - auràs parat
+    - aurà parat
+    - aurem parat
+    - auretz parat
+    - auràn parat
+  subjunctiu:
+    present:
+    - pararia
+    - pararies
+    - pararie
+    - pararíem
+    - pararíetz
+    - pararien
+    passat compausat:
+    - auria parat
+    - auries parat
+    - aurie parat
+    - auríem parat
+    - auríetz parat
+    - aurien parat
+  imperatiu:
+    present:
+    - para
+    - pares
+    - pare
+    - parem
+    - paretz
+    - paren
+    passat compausat:
+    - aja parat
+    - ages parat
+    - age parat
+    - ajam parat
+    - ajatz parat
+    - agen parat
+    imperfècte:
+    - parèssa
+    - parèsses
+    - parèsse
+    - parèssem
+    - parèssetz
+    - parèssen
+    plus-que-perfècte:
+    - auessa parat
+    - auesses parat
+    - auesse parat
+    - auéssem parat
+    - auéssetz parat
+    - auessen parat
+notes: ''

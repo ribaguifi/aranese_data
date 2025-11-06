@@ -1,0 +1,105 @@
+verb: canerar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - canèri
+    - canères
+    - canère
+    - caneram
+    - caneratz
+    - canèren
+    passat compausat:
+    - è canerat
+    - as canerat
+    - a canerat
+    - auem canerat
+    - auetz canerat
+    - an canerat
+    imperfècte:
+    - caneraua o canerava
+    - caneraues o caneraves
+    - caneraue o canerave
+    - caneràuem o caneràvem
+    - caneràuetz o caneràvetz
+    - canerauen o caneraven
+    plus-que-perfècte:
+    - auia canerat
+    - auies canerat
+    - auie canerat
+    - auíem canerat
+    - auíetz canerat
+    - auien canerat
+    preterit:
+    - canerè
+    - canerès o canerères
+    - canerèc
+    - canerèrem
+    - canerèretz
+    - canerèren
+    preterit anterior:
+    - auí canerat
+    - auís canerat
+    - auec canerat
+    - auérem canerat
+    - auéretz canerat
+    - auren canerat
+    futur:
+    - canerarè
+    - caneraràs
+    - canerarà
+    - caneraram
+    - caneraratz
+    - caneraràn
+    futur anterior:
+    - aurè canerat
+    - auràs canerat
+    - aurà canerat
+    - aurem canerat
+    - auretz canerat
+    - auràn canerat
+  subjunctiu:
+    present:
+    - caneraria
+    - caneraries
+    - canerarie
+    - caneraríem
+    - caneraríetz
+    - canerarien
+    passat compausat:
+    - auria canerat
+    - auries canerat
+    - aurie canerat
+    - auríem canerat
+    - auríetz canerat
+    - aurien canerat
+  imperatiu:
+    present:
+    - canèra
+    - canères
+    - canère
+    - canerem
+    - caneretz
+    - canèren
+    passat compausat:
+    - aja canerat
+    - ages canerat
+    - age canerat
+    - ajam canerat
+    - ajatz canerat
+    - agen canerat
+    imperfècte:
+    - canerèssa
+    - canerèsses
+    - canerèsse
+    - canerèssem
+    - canerèssetz
+    - canerèssen
+    plus-que-perfècte:
+    - auessa canerat
+    - auesses canerat
+    - auesse canerat
+    - auéssem canerat
+    - auéssetz canerat
+    - auessen canerat
+notes: ''

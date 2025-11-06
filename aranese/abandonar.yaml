@@ -1,0 +1,105 @@
+verb: abandonar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - abandoni
+    - abandones
+    - abandone
+    - abandonam
+    - abandonatz
+    - abandonen
+    passat compausat:
+    - è abandonat
+    - as abandonat
+    - a abandonat
+    - auem abandonat
+    - auetz abandonat
+    - an abandonat
+    imperfècte:
+    - abandonaua o abandonava
+    - abandonaues o abandonaves
+    - abandonaue o abandonave
+    - abandonàuem o abandonàvem
+    - abandonàuetz o abandonàvetz
+    - abandonauen o abandonaven
+    plus-que-perfècte:
+    - auia abandonat
+    - auies abandonat
+    - auie abandonat
+    - auíem abandonat
+    - auíetz abandonat
+    - auien abandonat
+    preterit:
+    - abandonè
+    - abandonès o abandonères
+    - abandonèc
+    - abandonèrem
+    - abandonèretz
+    - abandonèren
+    preterit anterior:
+    - auí abandonat
+    - auís abandonat
+    - auec abandonat
+    - auérem abandonat
+    - auéretz abandonat
+    - auren abandonat
+    futur:
+    - abandonarè
+    - abandonaràs
+    - abandonarà
+    - abandonaram
+    - abandonaratz
+    - abandonaràn
+    futur anterior:
+    - aurè abandonat
+    - auràs abandonat
+    - aurà abandonat
+    - aurem abandonat
+    - auretz abandonat
+    - auràn abandonat
+  subjunctiu:
+    present:
+    - abandonaria
+    - abandonaries
+    - abandonarie
+    - abandonaríem
+    - abandonaríetz
+    - abandonarien
+    passat compausat:
+    - auria abandonat
+    - auries abandonat
+    - aurie abandonat
+    - auríem abandonat
+    - auríetz abandonat
+    - aurien abandonat
+  imperatiu:
+    present:
+    - abandona
+    - abandones
+    - abandone
+    - abandonem
+    - abandonetz
+    - abandonen
+    passat compausat:
+    - aja abandonat
+    - ages abandonat
+    - age abandonat
+    - ajam abandonat
+    - ajatz abandonat
+    - agen abandonat
+    imperfècte:
+    - abandonèssa
+    - abandonèsses
+    - abandonèsse
+    - abandonèssem
+    - abandonèssetz
+    - abandonèssen
+    plus-que-perfècte:
+    - auessa abandonat
+    - auesses abandonat
+    - auesse abandonat
+    - auéssem abandonat
+    - auéssetz abandonat
+    - auessen abandonat
+notes: ''

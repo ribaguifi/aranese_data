@@ -1,0 +1,105 @@
+verb: uniformizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - uniformizi
+    - uniformizes
+    - uniformize
+    - uniformizam
+    - uniformizatz
+    - uniformizen
+    passat compausat:
+    - è uniformizat
+    - as uniformizat
+    - a uniformizat
+    - auem uniformizat
+    - auetz uniformizat
+    - an uniformizat
+    imperfècte:
+    - uniformizaua o uniformizava
+    - uniformizaues o uniformizaves
+    - uniformizaue o uniformizave
+    - uniformizàuem o uniformizàvem
+    - uniformizàuetz o uniformizàvetz
+    - uniformizauen o uniformizaven
+    plus-que-perfècte:
+    - auia uniformizat
+    - auies uniformizat
+    - auie uniformizat
+    - auíem uniformizat
+    - auíetz uniformizat
+    - auien uniformizat
+    preterit:
+    - uniformizè
+    - uniformizès o uniformizères
+    - uniformizèc
+    - uniformizèrem
+    - uniformizèretz
+    - uniformizèren
+    preterit anterior:
+    - auí uniformizat
+    - auís uniformizat
+    - auec uniformizat
+    - auérem uniformizat
+    - auéretz uniformizat
+    - auren uniformizat
+    futur:
+    - uniformizarè
+    - uniformizaràs
+    - uniformizarà
+    - uniformizaram
+    - uniformizaratz
+    - uniformizaràn
+    futur anterior:
+    - aurè uniformizat
+    - auràs uniformizat
+    - aurà uniformizat
+    - aurem uniformizat
+    - auretz uniformizat
+    - auràn uniformizat
+  subjunctiu:
+    present:
+    - uniformizaria
+    - uniformizaries
+    - uniformizarie
+    - uniformizaríem
+    - uniformizaríetz
+    - uniformizarien
+    passat compausat:
+    - auria uniformizat
+    - auries uniformizat
+    - aurie uniformizat
+    - auríem uniformizat
+    - auríetz uniformizat
+    - aurien uniformizat
+  imperatiu:
+    present:
+    - uniformiza
+    - uniformizes
+    - uniformize
+    - uniformizem
+    - uniformizetz
+    - uniformizen
+    passat compausat:
+    - aja uniformizat
+    - ages uniformizat
+    - age uniformizat
+    - ajam uniformizat
+    - ajatz uniformizat
+    - agen uniformizat
+    imperfècte:
+    - uniformizèssa
+    - uniformizèsses
+    - uniformizèsse
+    - uniformizèssem
+    - uniformizèssetz
+    - uniformizèssen
+    plus-que-perfècte:
+    - auessa uniformizat
+    - auesses uniformizat
+    - auesse uniformizat
+    - auéssem uniformizat
+    - auéssetz uniformizat
+    - auessen uniformizat
+notes: ''

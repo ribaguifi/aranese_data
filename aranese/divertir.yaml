@@ -1,0 +1,105 @@
+verb: divertir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - divertisqui
+    - divertisses
+    - divertís
+    - divertim
+    - divertitz
+    - divertissen
+    passat compausat:
+    - è divertit
+    - as divertit
+    - a divertit
+    - auem divertit
+    - auetz divertit
+    - an divertit
+    imperfècte:
+    - divertia o divertiva
+    - diverties o divertives
+    - divertie o divertive
+    - divertíem o divertívem
+    - divertíetz o divertívetz
+    - divertien o divertiven
+    plus-que-perfècte:
+    - auia divertit
+    - auies divertit
+    - auie divertit
+    - auíem divertit
+    - auíetz divertit
+    - auien divertit
+    preterit:
+    - divertí
+    - divertís o divertires
+    - divertic
+    - divertírem
+    - divertíretz
+    - divertiren
+    preterit anterior:
+    - auí divertit
+    - auís divertit
+    - auec divertit
+    - auérem divertit
+    - auéretz divertit
+    - auren divertit
+    futur:
+    - divertirè
+    - divertiràs
+    - divertirà
+    - divertiram
+    - divertiratz
+    - divertiràn
+    futur anterior:
+    - aurè divertit
+    - auràs divertit
+    - aurà divertit
+    - aurem divertit
+    - auretz divertit
+    - auràn divertit
+  subjunctiu:
+    present:
+    - divertiria
+    - divertiries
+    - divertirie
+    - divertiríem
+    - divertiríetz
+    - divertirien
+    passat compausat:
+    - auria divertit
+    - auries divertit
+    - aurie divertit
+    - auríem divertit
+    - auríetz divertit
+    - aurien divertit
+  imperatiu:
+    present:
+    - divertisca
+    - divertisques
+    - divertisque
+    - divertigam
+    - divertigatz
+    - divertisquen
+    passat compausat:
+    - aja divertit
+    - ages divertit
+    - age divertit
+    - ajam divertit
+    - ajatz divertit
+    - agen divertit
+    imperfècte:
+    - divertissa
+    - divertisses
+    - divertisse
+    - divertíssem
+    - divertíssetz
+    - divertissen
+    plus-que-perfècte:
+    - auessa divertit
+    - auesses divertit
+    - auesse divertit
+    - auéssem divertit
+    - auéssetz divertit
+    - auessen divertit
+notes: ''

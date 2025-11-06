@@ -1,0 +1,105 @@
+verb: mòir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - mòigui
+    - mòs
+    - mò
+    - moiguem
+    - moiguetz
+    - mòn
+    passat compausat:
+    - è moigut
+    - as moigut
+    - a moigut
+    - auem moigut
+    - auetz moigut
+    - an moigut
+    imperfècte:
+    - moiguia
+    - moiguies
+    - moiguie
+    - moiguíem
+    - moiguíetz
+    - moiguien
+    plus-que-perfècte:
+    - auia moigut
+    - auies moigut
+    - auie moigut
+    - auíem moigut
+    - auíetz moigut
+    - auien moigut
+    preterit:
+    - moiguí
+    - moiguís o moigueres
+    - moiguec
+    - moiguérem
+    - moiguéretz
+    - moigueren
+    preterit anterior:
+    - auí moigut
+    - auís moigut
+    - auec moigut
+    - auérem moigut
+    - auéretz moigut
+    - auren moigut
+    futur:
+    - moirè
+    - moiràs
+    - moirà
+    - moiram
+    - moiratz
+    - moiràn
+    futur anterior:
+    - aurè moigut
+    - auràs moigut
+    - aurà moigut
+    - aurem moigut
+    - auretz moigut
+    - auràn moigut
+  subjunctiu:
+    present:
+    - moiria
+    - moiries
+    - moirie
+    - moiríem
+    - moiríetz
+    - moirien
+    passat compausat:
+    - auria moigut
+    - auries moigut
+    - aurie moigut
+    - auríem moigut
+    - auríetz moigut
+    - aurien moigut
+  imperatiu:
+    present:
+    - mòiga
+    - mòiges
+    - mòige
+    - moigam o moiguésquem
+    - moigatz o moiguésquetz
+    - mòiguen
+    passat compausat:
+    - aja moigut
+    - ages moigut
+    - age moigut
+    - ajam moigut
+    - ajatz moigut
+    - agen moigut
+    imperfècte:
+    - moiguessa
+    - moiguesses
+    - moiguesse
+    - moiguéssem
+    - moiguéssetz
+    - moiguessen
+    plus-que-perfècte:
+    - auessa moigut
+    - auesses moigut
+    - auesse moigut
+    - auéssem moigut
+    - auéssetz moigut
+    - auessen moigut
+notes: ''

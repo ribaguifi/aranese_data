@@ -1,0 +1,105 @@
+verb: panar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pani
+    - panes
+    - pane
+    - panam
+    - panatz
+    - panen
+    passat compausat:
+    - è panat
+    - as panat
+    - a panat
+    - auem panat
+    - auetz panat
+    - an panat
+    imperfècte:
+    - panaua o panava
+    - panaues o panaves
+    - panaue o panave
+    - panàuem o panàvem
+    - panàuetz o panàvetz
+    - panauen o panaven
+    plus-que-perfècte:
+    - auia panat
+    - auies panat
+    - auie panat
+    - auíem panat
+    - auíetz panat
+    - auien panat
+    preterit:
+    - panè
+    - panès o panères
+    - panèc
+    - panèrem
+    - panèretz
+    - panèren
+    preterit anterior:
+    - auí panat
+    - auís panat
+    - auec panat
+    - auérem panat
+    - auéretz panat
+    - auren panat
+    futur:
+    - panarè
+    - panaràs
+    - panarà
+    - panaram
+    - panaratz
+    - panaràn
+    futur anterior:
+    - aurè panat
+    - auràs panat
+    - aurà panat
+    - aurem panat
+    - auretz panat
+    - auràn panat
+  subjunctiu:
+    present:
+    - panaria
+    - panaries
+    - panarie
+    - panaríem
+    - panaríetz
+    - panarien
+    passat compausat:
+    - auria panat
+    - auries panat
+    - aurie panat
+    - auríem panat
+    - auríetz panat
+    - aurien panat
+  imperatiu:
+    present:
+    - pana
+    - panes
+    - pane
+    - panem
+    - panetz
+    - panen
+    passat compausat:
+    - aja panat
+    - ages panat
+    - age panat
+    - ajam panat
+    - ajatz panat
+    - agen panat
+    imperfècte:
+    - panèssa
+    - panèsses
+    - panèsse
+    - panèssem
+    - panèssetz
+    - panèssen
+    plus-que-perfècte:
+    - auessa panat
+    - auesses panat
+    - auesse panat
+    - auéssem panat
+    - auéssetz panat
+    - auessen panat
+notes: ''

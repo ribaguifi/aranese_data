@@ -1,0 +1,105 @@
+verb: escandalizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - escandalizi
+    - escandalizes
+    - escandalize
+    - escandalizam
+    - escandalizatz
+    - escandalizen
+    passat compausat:
+    - è escandalizat
+    - as escandalizat
+    - a escandalizat
+    - auem escandalizat
+    - auetz escandalizat
+    - an escandalizat
+    imperfècte:
+    - escandalizaua o escandalizava
+    - escandalizaues o escandalizaves
+    - escandalizaue o escandalizave
+    - escandalizàuem o escandalizàvem
+    - escandalizàuetz o escandalizàvetz
+    - escandalizauen o escandalizaven
+    plus-que-perfècte:
+    - auia escandalizat
+    - auies escandalizat
+    - auie escandalizat
+    - auíem escandalizat
+    - auíetz escandalizat
+    - auien escandalizat
+    preterit:
+    - escandalizè
+    - escandalizès o escandalizères
+    - escandalizèc
+    - escandalizèrem
+    - escandalizèretz
+    - escandalizèren
+    preterit anterior:
+    - auí escandalizat
+    - auís escandalizat
+    - auec escandalizat
+    - auérem escandalizat
+    - auéretz escandalizat
+    - auren escandalizat
+    futur:
+    - escandalizarè
+    - escandalizaràs
+    - escandalizarà
+    - escandalizaram
+    - escandalizaratz
+    - escandalizaràn
+    futur anterior:
+    - aurè escandalizat
+    - auràs escandalizat
+    - aurà escandalizat
+    - aurem escandalizat
+    - auretz escandalizat
+    - auràn escandalizat
+  subjunctiu:
+    present:
+    - escandalizaria
+    - escandalizaries
+    - escandalizarie
+    - escandalizaríem
+    - escandalizaríetz
+    - escandalizarien
+    passat compausat:
+    - auria escandalizat
+    - auries escandalizat
+    - aurie escandalizat
+    - auríem escandalizat
+    - auríetz escandalizat
+    - aurien escandalizat
+  imperatiu:
+    present:
+    - escandaliza
+    - escandalizes
+    - escandalize
+    - escandalizem
+    - escandalizetz
+    - escandalizen
+    passat compausat:
+    - aja escandalizat
+    - ages escandalizat
+    - age escandalizat
+    - ajam escandalizat
+    - ajatz escandalizat
+    - agen escandalizat
+    imperfècte:
+    - escandalizèssa
+    - escandalizèsses
+    - escandalizèsse
+    - escandalizèssem
+    - escandalizèssetz
+    - escandalizèssen
+    plus-que-perfècte:
+    - auessa escandalizat
+    - auesses escandalizat
+    - auesse escandalizat
+    - auéssem escandalizat
+    - auéssetz escandalizat
+    - auessen escandalizat
+notes: ''

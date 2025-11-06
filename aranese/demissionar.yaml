@@ -1,0 +1,105 @@
+verb: demissionar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - demissioni
+    - demissiones
+    - demissione
+    - demissionam
+    - demissionatz
+    - demissionen
+    passat compausat:
+    - è demissionat
+    - as demissionat
+    - a demissionat
+    - auem demissionat
+    - auetz demissionat
+    - an demissionat
+    imperfècte:
+    - demissionaua o demissionava
+    - demissionaues o demissionaves
+    - demissionaue o demissionave
+    - demissionàuem o demissionàvem
+    - demissionàuetz o demissionàvetz
+    - demissionauen o demissionaven
+    plus-que-perfècte:
+    - auia demissionat
+    - auies demissionat
+    - auie demissionat
+    - auíem demissionat
+    - auíetz demissionat
+    - auien demissionat
+    preterit:
+    - demissionè
+    - demissionès o demissionères
+    - demissionèc
+    - demissionèrem
+    - demissionèretz
+    - demissionèren
+    preterit anterior:
+    - auí demissionat
+    - auís demissionat
+    - auec demissionat
+    - auérem demissionat
+    - auéretz demissionat
+    - auren demissionat
+    futur:
+    - demissionarè
+    - demissionaràs
+    - demissionarà
+    - demissionaram
+    - demissionaratz
+    - demissionaràn
+    futur anterior:
+    - aurè demissionat
+    - auràs demissionat
+    - aurà demissionat
+    - aurem demissionat
+    - auretz demissionat
+    - auràn demissionat
+  subjunctiu:
+    present:
+    - demissionaria
+    - demissionaries
+    - demissionarie
+    - demissionaríem
+    - demissionaríetz
+    - demissionarien
+    passat compausat:
+    - auria demissionat
+    - auries demissionat
+    - aurie demissionat
+    - auríem demissionat
+    - auríetz demissionat
+    - aurien demissionat
+  imperatiu:
+    present:
+    - demissiona
+    - demissiones
+    - demissione
+    - demissionem
+    - demissionetz
+    - demissionen
+    passat compausat:
+    - aja demissionat
+    - ages demissionat
+    - age demissionat
+    - ajam demissionat
+    - ajatz demissionat
+    - agen demissionat
+    imperfècte:
+    - demissionèssa
+    - demissionèsses
+    - demissionèsse
+    - demissionèssem
+    - demissionèssetz
+    - demissionèssen
+    plus-que-perfècte:
+    - auessa demissionat
+    - auesses demissionat
+    - auesse demissionat
+    - auéssem demissionat
+    - auéssetz demissionat
+    - auessen demissionat
+notes: ''

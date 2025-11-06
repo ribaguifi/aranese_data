@@ -1,0 +1,105 @@
+verb: shordar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - shòrdi
+    - shòrdes
+    - shòrde
+    - shordam
+    - shordatz
+    - shòrden
+    passat compausat:
+    - è shordat
+    - as shordat
+    - a shordat
+    - auem shordat
+    - auetz shordat
+    - an shordat
+    imperfècte:
+    - shordaua o shordava
+    - shordaues o shordaves
+    - shordaue o shordave
+    - shordàuem o shordàvem
+    - shordàuetz o shordàvetz
+    - shordauen o shordaven
+    plus-que-perfècte:
+    - auia shordat
+    - auies shordat
+    - auie shordat
+    - auíem shordat
+    - auíetz shordat
+    - auien shordat
+    preterit:
+    - shordè
+    - shordès o shordères
+    - shordèc
+    - shordèrem
+    - shordèretz
+    - shordèren
+    preterit anterior:
+    - auí shordat
+    - auís shordat
+    - auec shordat
+    - auérem shordat
+    - auéretz shordat
+    - auren shordat
+    futur:
+    - shordarè
+    - shordaràs
+    - shordarà
+    - shordaram
+    - shordaratz
+    - shordaràn
+    futur anterior:
+    - aurè shordat
+    - auràs shordat
+    - aurà shordat
+    - aurem shordat
+    - auretz shordat
+    - auràn shordat
+  subjunctiu:
+    present:
+    - shordaria
+    - shordaries
+    - shordarie
+    - shordaríem
+    - shordaríetz
+    - shordarien
+    passat compausat:
+    - auria shordat
+    - auries shordat
+    - aurie shordat
+    - auríem shordat
+    - auríetz shordat
+    - aurien shordat
+  imperatiu:
+    present:
+    - shòrda
+    - shòrdes
+    - shòrde
+    - shordem
+    - shordetz
+    - shòrden
+    passat compausat:
+    - aja shordat
+    - ages shordat
+    - age shordat
+    - ajam shordat
+    - ajatz shordat
+    - agen shordat
+    imperfècte:
+    - shordèssa
+    - shordèsses
+    - shordèsse
+    - shordèssem
+    - shordèssetz
+    - shordèssen
+    plus-que-perfècte:
+    - auessa shordat
+    - auesses shordat
+    - auesse shordat
+    - auéssem shordat
+    - auéssetz shordat
+    - auessen shordat
+notes: ''

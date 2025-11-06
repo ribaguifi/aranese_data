@@ -1,0 +1,105 @@
+verb: saludar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - saludi
+    - saludes
+    - salude
+    - saludam
+    - saludatz
+    - saluden
+    passat compausat:
+    - è saludat
+    - as saludat
+    - a saludat
+    - auem saludat
+    - auetz saludat
+    - an saludat
+    imperfècte:
+    - saludaua o saludava
+    - saludaues o saludaves
+    - saludaue o saludave
+    - saludàuem o saludàvem
+    - saludàuetz o saludàvetz
+    - saludauen o saludaven
+    plus-que-perfècte:
+    - auia saludat
+    - auies saludat
+    - auie saludat
+    - auíem saludat
+    - auíetz saludat
+    - auien saludat
+    preterit:
+    - saludè
+    - saludès o saludères
+    - saludèc
+    - saludèrem
+    - saludèretz
+    - saludèren
+    preterit anterior:
+    - auí saludat
+    - auís saludat
+    - auec saludat
+    - auérem saludat
+    - auéretz saludat
+    - auren saludat
+    futur:
+    - saludarè
+    - saludaràs
+    - saludarà
+    - saludaram
+    - saludaratz
+    - saludaràn
+    futur anterior:
+    - aurè saludat
+    - auràs saludat
+    - aurà saludat
+    - aurem saludat
+    - auretz saludat
+    - auràn saludat
+  subjunctiu:
+    present:
+    - saludaria
+    - saludaries
+    - saludarie
+    - saludaríem
+    - saludaríetz
+    - saludarien
+    passat compausat:
+    - auria saludat
+    - auries saludat
+    - aurie saludat
+    - auríem saludat
+    - auríetz saludat
+    - aurien saludat
+  imperatiu:
+    present:
+    - saluda
+    - saludes
+    - salude
+    - saludem
+    - saludetz
+    - saluden
+    passat compausat:
+    - aja saludat
+    - ages saludat
+    - age saludat
+    - ajam saludat
+    - ajatz saludat
+    - agen saludat
+    imperfècte:
+    - saludèssa
+    - saludèsses
+    - saludèsse
+    - saludèssem
+    - saludèssetz
+    - saludèssen
+    plus-que-perfècte:
+    - auessa saludat
+    - auesses saludat
+    - auesse saludat
+    - auéssem saludat
+    - auéssetz saludat
+    - auessen saludat
+notes: ''

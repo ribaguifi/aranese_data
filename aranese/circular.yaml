@@ -1,0 +1,105 @@
+verb: circular
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - circuli
+    - circules
+    - circule
+    - circulam
+    - circulatz
+    - circulen
+    passat compausat:
+    - è circulat
+    - as circulat
+    - a circulat
+    - auem circulat
+    - auetz circulat
+    - an circulat
+    imperfècte:
+    - circulaua o circulava
+    - circulaues o circulaves
+    - circulaue o circulave
+    - circulàuem o circulàvem
+    - circulàuetz o circulàvetz
+    - circulauen o circulaven
+    plus-que-perfècte:
+    - auia circulat
+    - auies circulat
+    - auie circulat
+    - auíem circulat
+    - auíetz circulat
+    - auien circulat
+    preterit:
+    - circulè
+    - circulès o circulères
+    - circulèc
+    - circulèrem
+    - circulèretz
+    - circulèren
+    preterit anterior:
+    - auí circulat
+    - auís circulat
+    - auec circulat
+    - auérem circulat
+    - auéretz circulat
+    - auren circulat
+    futur:
+    - circularè
+    - circularàs
+    - circularà
+    - circularam
+    - circularatz
+    - circularàn
+    futur anterior:
+    - aurè circulat
+    - auràs circulat
+    - aurà circulat
+    - aurem circulat
+    - auretz circulat
+    - auràn circulat
+  subjunctiu:
+    present:
+    - circularia
+    - circularies
+    - circularie
+    - circularíem
+    - circularíetz
+    - circularien
+    passat compausat:
+    - auria circulat
+    - auries circulat
+    - aurie circulat
+    - auríem circulat
+    - auríetz circulat
+    - aurien circulat
+  imperatiu:
+    present:
+    - circula
+    - circules
+    - circule
+    - circulem
+    - circuletz
+    - circulen
+    passat compausat:
+    - aja circulat
+    - ages circulat
+    - age circulat
+    - ajam circulat
+    - ajatz circulat
+    - agen circulat
+    imperfècte:
+    - circulèssa
+    - circulèsses
+    - circulèsse
+    - circulèssem
+    - circulèssetz
+    - circulèssen
+    plus-que-perfècte:
+    - auessa circulat
+    - auesses circulat
+    - auesse circulat
+    - auéssem circulat
+    - auéssetz circulat
+    - auessen circulat
+notes: ''

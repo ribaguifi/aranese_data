@@ -1,0 +1,105 @@
+verb: assasonar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - assasoni
+    - assasones
+    - assasone
+    - assasonam
+    - assasonatz
+    - assasonen
+    passat compausat:
+    - è assasonat
+    - as assasonat
+    - a assasonat
+    - auem assasonat
+    - auetz assasonat
+    - an assasonat
+    imperfècte:
+    - assasonaua o assasonava
+    - assasonaues o assasonaves
+    - assasonaue o assasonave
+    - assasonàuem o assasonàvem
+    - assasonàuetz o assasonàvetz
+    - assasonauen o assasonaven
+    plus-que-perfècte:
+    - auia assasonat
+    - auies assasonat
+    - auie assasonat
+    - auíem assasonat
+    - auíetz assasonat
+    - auien assasonat
+    preterit:
+    - assasonè
+    - assasonès o assasonères
+    - assasonèc
+    - assasonèrem
+    - assasonèretz
+    - assasonèren
+    preterit anterior:
+    - auí assasonat
+    - auís assasonat
+    - auec assasonat
+    - auérem assasonat
+    - auéretz assasonat
+    - auren assasonat
+    futur:
+    - assasonarè
+    - assasonaràs
+    - assasonarà
+    - assasonaram
+    - assasonaratz
+    - assasonaràn
+    futur anterior:
+    - aurè assasonat
+    - auràs assasonat
+    - aurà assasonat
+    - aurem assasonat
+    - auretz assasonat
+    - auràn assasonat
+  subjunctiu:
+    present:
+    - assasonaria
+    - assasonaries
+    - assasonarie
+    - assasonaríem
+    - assasonaríetz
+    - assasonarien
+    passat compausat:
+    - auria assasonat
+    - auries assasonat
+    - aurie assasonat
+    - auríem assasonat
+    - auríetz assasonat
+    - aurien assasonat
+  imperatiu:
+    present:
+    - assasona
+    - assasones
+    - assasone
+    - assasonem
+    - assasonetz
+    - assasonen
+    passat compausat:
+    - aja assasonat
+    - ages assasonat
+    - age assasonat
+    - ajam assasonat
+    - ajatz assasonat
+    - agen assasonat
+    imperfècte:
+    - assasonèssa
+    - assasonèsses
+    - assasonèsse
+    - assasonèssem
+    - assasonèssetz
+    - assasonèssen
+    plus-que-perfècte:
+    - auessa assasonat
+    - auesses assasonat
+    - auesse assasonat
+    - auéssem assasonat
+    - auéssetz assasonat
+    - auessen assasonat
+notes: ''

@@ -1,0 +1,105 @@
+verb: resignar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - resigni
+    - resignes
+    - resigne
+    - resignam
+    - resignatz
+    - resignen
+    passat compausat:
+    - è resignat
+    - as resignat
+    - a resignat
+    - auem resignat
+    - auetz resignat
+    - an resignat
+    imperfècte:
+    - resignaua o resignava
+    - resignaues o resignaves
+    - resignaue o resignave
+    - resignàuem o resignàvem
+    - resignàuetz o resignàvetz
+    - resignauen o resignaven
+    plus-que-perfècte:
+    - auia resignat
+    - auies resignat
+    - auie resignat
+    - auíem resignat
+    - auíetz resignat
+    - auien resignat
+    preterit:
+    - resignè
+    - resignès o resignères
+    - resignèc
+    - resignèrem
+    - resignèretz
+    - resignèren
+    preterit anterior:
+    - auí resignat
+    - auís resignat
+    - auec resignat
+    - auérem resignat
+    - auéretz resignat
+    - auren resignat
+    futur:
+    - resignarè
+    - resignaràs
+    - resignarà
+    - resignaram
+    - resignaratz
+    - resignaràn
+    futur anterior:
+    - aurè resignat
+    - auràs resignat
+    - aurà resignat
+    - aurem resignat
+    - auretz resignat
+    - auràn resignat
+  imperatiu:
+    present:
+    - resigna
+    - resignes
+    - resigne
+    - resignem
+    - resignetz
+    - resignen
+    passat compausat:
+    - aja resignat
+    - ages resignat
+    - age resignat
+    - ajam resignat
+    - ajatz resignat
+    - agen resignat
+    imperfècte:
+    - resignèssa
+    - resignèsses
+    - resignèsse
+    - resignèssem
+    - resignèssetz
+    - resignèssen
+    plus-que-perfècte:
+    - auessa resignat
+    - auesses resignat
+    - auesse resignat
+    - auéssem resignat
+    - auéssetz resignat
+    - auessen resignat
+  subjunctiu:
+    present:
+    - resignaria
+    - resignaries
+    - resignarie
+    - resignaríem
+    - resignaríetz
+    - resignarien
+    passat compausat:
+    - auria resignat
+    - auries resignat
+    - aurie resignat
+    - auríem resignat
+    - auríetz resignat
+    - aurien resignat
+notes: ''

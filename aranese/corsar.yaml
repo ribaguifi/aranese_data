@@ -1,0 +1,105 @@
+verb: corsar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - corsi
+    - corses
+    - corse
+    - corsam
+    - corsatz
+    - corsen
+    passat compausat:
+    - è corsat
+    - as corsat
+    - a corsat
+    - auem corsat
+    - auetz corsat
+    - an corsat
+    imperfècte:
+    - corsaua o corsava
+    - corsaues o corsaves
+    - corsaue o corsave
+    - corsàuem o corsàvem
+    - corsàuetz o corsàvetz
+    - corsauen o corsaven
+    plus-que-perfècte:
+    - auia corsat
+    - auies corsat
+    - auie corsat
+    - auíem corsat
+    - auíetz corsat
+    - auien corsat
+    preterit:
+    - corsè
+    - corsès o corsères
+    - corsèc
+    - corsèrem
+    - corsèretz
+    - corsèren
+    preterit anterior:
+    - auí corsat
+    - auís corsat
+    - auec corsat
+    - auérem corsat
+    - auéretz corsat
+    - auren corsat
+    futur:
+    - corsarè
+    - corsaràs
+    - corsarà
+    - corsaram
+    - corsaratz
+    - corsaràn
+    futur anterior:
+    - aurè corsat
+    - auràs corsat
+    - aurà corsat
+    - aurem corsat
+    - auretz corsat
+    - auràn corsat
+  subjunctiu:
+    present:
+    - corsaria
+    - corsaries
+    - corsarie
+    - corsaríem
+    - corsaríetz
+    - corsarien
+    passat compausat:
+    - auria corsat
+    - auries corsat
+    - aurie corsat
+    - auríem corsat
+    - auríetz corsat
+    - aurien corsat
+  imperatiu:
+    present:
+    - corsa
+    - corses
+    - corse
+    - corsem
+    - corsetz
+    - corsen
+    passat compausat:
+    - aja corsat
+    - ages corsat
+    - age corsat
+    - ajam corsat
+    - ajatz corsat
+    - agen corsat
+    imperfècte:
+    - corsèssa
+    - corsèsses
+    - corsèsse
+    - corsèssem
+    - corsèssetz
+    - corsèssen
+    plus-que-perfècte:
+    - auessa corsat
+    - auesses corsat
+    - auesse corsat
+    - auéssem corsat
+    - auéssetz corsat
+    - auessen corsat
+notes: ''

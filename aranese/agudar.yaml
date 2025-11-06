@@ -1,0 +1,105 @@
+verb: agudar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - agudi
+    - agudes
+    - agude
+    - agudam
+    - agudatz
+    - aguden
+    passat compausat:
+    - è agudat
+    - as agudat
+    - a agudat
+    - auem agudat
+    - auetz agudat
+    - an agudat
+    imperfècte:
+    - agudaua o agudava
+    - agudaues o agudaves
+    - agudaue o agudave
+    - agudàuem o agudàvem
+    - agudàuetz o agudàvetz
+    - agudauen o agudaven
+    plus-que-perfècte:
+    - auia agudat
+    - auies agudat
+    - auie agudat
+    - auíem agudat
+    - auíetz agudat
+    - auien agudat
+    preterit:
+    - agudè
+    - agudès o agudères
+    - agudèc
+    - agudèrem
+    - agudèretz
+    - agudèren
+    preterit anterior:
+    - auí agudat
+    - auís agudat
+    - auec agudat
+    - auérem agudat
+    - auéretz agudat
+    - auren agudat
+    futur:
+    - agudarè
+    - agudaràs
+    - agudarà
+    - agudaram
+    - agudaratz
+    - agudaràn
+    futur anterior:
+    - aurè agudat
+    - auràs agudat
+    - aurà agudat
+    - aurem agudat
+    - auretz agudat
+    - auràn agudat
+  subjunctiu:
+    present:
+    - agudaria
+    - agudaries
+    - agudarie
+    - agudaríem
+    - agudaríetz
+    - agudarien
+    passat compausat:
+    - auria agudat
+    - auries agudat
+    - aurie agudat
+    - auríem agudat
+    - auríetz agudat
+    - aurien agudat
+  imperatiu:
+    present:
+    - aguda
+    - agudes
+    - agude
+    - agudem
+    - agudetz
+    - aguden
+    passat compausat:
+    - aja agudat
+    - ages agudat
+    - age agudat
+    - ajam agudat
+    - ajatz agudat
+    - agen agudat
+    imperfècte:
+    - agudèssa
+    - agudèsses
+    - agudèsse
+    - agudèssem
+    - agudèssetz
+    - agudèssen
+    plus-que-perfècte:
+    - auessa agudat
+    - auesses agudat
+    - auesse agudat
+    - auéssem agudat
+    - auéssetz agudat
+    - auessen agudat
+notes: ''

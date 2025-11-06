@@ -1,0 +1,105 @@
+verb: diboishar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - diboishi
+    - diboishes
+    - diboishe
+    - diboisham
+    - diboishatz
+    - diboishen
+    passat compausat:
+    - è diboishat
+    - as diboishat
+    - a diboishat
+    - auem diboishat
+    - auetz diboishat
+    - an diboishat
+    imperfècte:
+    - diboishaua o diboishava
+    - diboishaues o diboishaves
+    - diboishaue o diboishave
+    - diboishàuem o diboishàvem
+    - diboishàuetz o diboishàvetz
+    - diboishauen o diboishaven
+    plus-que-perfècte:
+    - auia diboishat
+    - auies diboishat
+    - auie diboishat
+    - auíem diboishat
+    - auíetz diboishat
+    - auien diboishat
+    preterit:
+    - diboishè
+    - diboishès o diboishères
+    - diboishèc
+    - diboishèrem
+    - diboishèretz
+    - diboishèren
+    preterit anterior:
+    - auí diboishat
+    - auís diboishat
+    - auec diboishat
+    - auérem diboishat
+    - auéretz diboishat
+    - auren diboishat
+    futur:
+    - diboisharè
+    - diboisharàs
+    - diboisharà
+    - diboisharam
+    - diboisharatz
+    - diboisharàn
+    futur anterior:
+    - aurè diboishat
+    - auràs diboishat
+    - aurà diboishat
+    - aurem diboishat
+    - auretz diboishat
+    - auràn diboishat
+  subjunctiu:
+    present:
+    - diboisharia
+    - diboisharies
+    - diboisharie
+    - diboisharíem
+    - diboisharíetz
+    - diboisharien
+    passat compausat:
+    - auria diboishat
+    - auries diboishat
+    - aurie diboishat
+    - auríem diboishat
+    - auríetz diboishat
+    - aurien diboishat
+  imperatiu:
+    present:
+    - diboisha
+    - diboishes
+    - diboishe
+    - diboishem
+    - diboishetz
+    - diboishen
+    passat compausat:
+    - aja diboishat
+    - ages diboishat
+    - age diboishat
+    - ajam diboishat
+    - ajatz diboishat
+    - agen diboishat
+    imperfècte:
+    - diboishèssa
+    - diboishèsses
+    - diboishèsse
+    - diboishèssem
+    - diboishèssetz
+    - diboishèssen
+    plus-que-perfècte:
+    - auessa diboishat
+    - auesses diboishat
+    - auesse diboishat
+    - auéssem diboishat
+    - auéssetz diboishat
+    - auessen diboishat
+notes: ''

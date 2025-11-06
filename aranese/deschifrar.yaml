@@ -1,0 +1,105 @@
+verb: deschifrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - deschifri
+    - deschifres
+    - deschifre
+    - deschifram
+    - deschifratz
+    - deschifren
+    passat compausat:
+    - è deschifrat
+    - as deschifrat
+    - a deschifrat
+    - auem deschifrat
+    - auetz deschifrat
+    - an deschifrat
+    imperfècte:
+    - deschifraua o deschifrava
+    - deschifraues o deschifraves
+    - deschifraue o deschifrave
+    - deschifràuem o deschifràvem
+    - deschifràuetz o deschifràvetz
+    - deschifrauen o deschifraven
+    plus-que-perfècte:
+    - auia deschifrat
+    - auies deschifrat
+    - auie deschifrat
+    - auíem deschifrat
+    - auíetz deschifrat
+    - auien deschifrat
+    preterit:
+    - deschifrè
+    - deschifrès o deschifrères
+    - deschifrèc
+    - deschifrèrem
+    - deschifrèretz
+    - deschifrèren
+    preterit anterior:
+    - auí deschifrat
+    - auís deschifrat
+    - auec deschifrat
+    - auérem deschifrat
+    - auéretz deschifrat
+    - auren deschifrat
+    futur:
+    - deschifrarè
+    - deschifraràs
+    - deschifrarà
+    - deschifraram
+    - deschifraratz
+    - deschifraràn
+    futur anterior:
+    - aurè deschifrat
+    - auràs deschifrat
+    - aurà deschifrat
+    - aurem deschifrat
+    - auretz deschifrat
+    - auràn deschifrat
+  subjunctiu:
+    present:
+    - deschifraria
+    - deschifraries
+    - deschifrarie
+    - deschifraríem
+    - deschifraríetz
+    - deschifrarien
+    passat compausat:
+    - auria deschifrat
+    - auries deschifrat
+    - aurie deschifrat
+    - auríem deschifrat
+    - auríetz deschifrat
+    - aurien deschifrat
+  imperatiu:
+    present:
+    - deschifra
+    - deschifres
+    - deschifre
+    - deschifrem
+    - deschifretz
+    - deschifren
+    passat compausat:
+    - aja deschifrat
+    - ages deschifrat
+    - age deschifrat
+    - ajam deschifrat
+    - ajatz deschifrat
+    - agen deschifrat
+    imperfècte:
+    - deschifrèssa
+    - deschifrèsses
+    - deschifrèsse
+    - deschifrèssem
+    - deschifrèssetz
+    - deschifrèssen
+    plus-que-perfècte:
+    - auessa deschifrat
+    - auesses deschifrat
+    - auesse deschifrat
+    - auéssem deschifrat
+    - auéssetz deschifrat
+    - auessen deschifrat
+notes: ''

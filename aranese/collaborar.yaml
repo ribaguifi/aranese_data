@@ -1,0 +1,105 @@
+verb: collaborar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - collabòri
+    - collabòres
+    - collabòre
+    - collaboram
+    - collaboratz
+    - collabòren
+    passat compausat:
+    - è collaborat
+    - as collaborat
+    - a collaborat
+    - auem collaborat
+    - auetz collaborat
+    - an collaborat
+    imperfècte:
+    - collaboraua o collaborava
+    - collaboraues o collaboraves
+    - collaboraue o collaborave
+    - collaboràuem o collaboràvem
+    - collaboràuetz o collaboràvetz
+    - collaborauen o collaboraven
+    plus-que-perfècte:
+    - auia collaborat
+    - auies collaborat
+    - auie collaborat
+    - auíem collaborat
+    - auíetz collaborat
+    - auien collaborat
+    preterit:
+    - collaborè
+    - collaborès o collaborères
+    - collaborèc
+    - collaborèrem
+    - collaborèretz
+    - collaborèren
+    preterit anterior:
+    - auí collaborat
+    - auís collaborat
+    - auec collaborat
+    - auérem collaborat
+    - auéretz collaborat
+    - auren collaborat
+    futur:
+    - collaborarè
+    - collaboraràs
+    - collaborarà
+    - collaboraram
+    - collaboraratz
+    - collaboraràn
+    futur anterior:
+    - aurè collaborat
+    - auràs collaborat
+    - aurà collaborat
+    - aurem collaborat
+    - auretz collaborat
+    - auràn collaborat
+  subjunctiu:
+    present:
+    - collaboraria
+    - collaboraries
+    - collaborarie
+    - collaboraríem
+    - collaboraríetz
+    - collaborarien
+    passat compausat:
+    - auria collaborat
+    - auries collaborat
+    - aurie collaborat
+    - auríem collaborat
+    - auríetz collaborat
+    - aurien collaborat
+  imperatiu:
+    present:
+    - collabòra
+    - collabòres
+    - collabòre
+    - collaborem
+    - collaboretz
+    - collabòren
+    passat compausat:
+    - aja collaborat
+    - ages collaborat
+    - age collaborat
+    - ajam collaborat
+    - ajatz collaborat
+    - agen collaborat
+    imperfècte:
+    - collaborèssa
+    - collaborèsses
+    - collaborèsse
+    - collaborèssem
+    - collaborèssetz
+    - collaborèssen
+    plus-que-perfècte:
+    - auessa collaborat
+    - auesses collaborat
+    - auesse collaborat
+    - auéssem collaborat
+    - auéssetz collaborat
+    - auessen collaborat
+notes: ''

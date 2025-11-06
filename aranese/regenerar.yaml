@@ -1,0 +1,105 @@
+verb: regenerar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - regenèri
+    - regenères
+    - regenère
+    - regeneram
+    - regeneratz
+    - regenèren
+    passat compausat:
+    - è regenerat
+    - as regenerat
+    - a regenerat
+    - auem regenerat
+    - auetz regenerat
+    - an regenerat
+    imperfècte:
+    - regeneraua o regenerava
+    - regeneraues o regeneraves
+    - regeneraue o regenerave
+    - regeneràuem o regeneràvem
+    - regeneràuetz o regeneràvetz
+    - regenerauen o regeneraven
+    plus-que-perfècte:
+    - auia regenerat
+    - auies regenerat
+    - auie regenerat
+    - auíem regenerat
+    - auíetz regenerat
+    - auien regenerat
+    preterit:
+    - regenerè
+    - regenerès o regenerères
+    - regenerèc
+    - regenerèrem
+    - regenerèretz
+    - regenerèren
+    preterit anterior:
+    - auí regenerat
+    - auís regenerat
+    - auec regenerat
+    - auérem regenerat
+    - auéretz regenerat
+    - auren regenerat
+    futur:
+    - regenerarè
+    - regeneraràs
+    - regenerarà
+    - regeneraram
+    - regeneraratz
+    - regeneraràn
+    futur anterior:
+    - aurè regenerat
+    - auràs regenerat
+    - aurà regenerat
+    - aurem regenerat
+    - auretz regenerat
+    - auràn regenerat
+  subjunctiu:
+    present:
+    - regeneraria
+    - regeneraries
+    - regenerarie
+    - regeneraríem
+    - regeneraríetz
+    - regenerarien
+    passat compausat:
+    - auria regenerat
+    - auries regenerat
+    - aurie regenerat
+    - auríem regenerat
+    - auríetz regenerat
+    - aurien regenerat
+  imperatiu:
+    present:
+    - regenèra
+    - regenères
+    - regenère
+    - regenerem
+    - regeneretz
+    - regenèren
+    passat compausat:
+    - aja regenerat
+    - ages regenerat
+    - age regenerat
+    - ajam regenerat
+    - ajatz regenerat
+    - agen regenerat
+    imperfècte:
+    - regenerèssa
+    - regenerèsses
+    - regenerèsse
+    - regenerèssem
+    - regenerèssetz
+    - regenerèssen
+    plus-que-perfècte:
+    - auessa regenerat
+    - auesses regenerat
+    - auesse regenerat
+    - auéssem regenerat
+    - auéssetz regenerat
+    - auessen regenerat
+notes: ''

@@ -1,0 +1,105 @@
+verb: cardar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - cardi
+    - cardes
+    - carde
+    - cardam
+    - cardatz
+    - carden
+    passat compausat:
+    - è cardat
+    - as cardat
+    - a cardat
+    - auem cardat
+    - auetz cardat
+    - an cardat
+    imperfècte:
+    - cardaua o cardava
+    - cardaues o cardaves
+    - cardaue o cardave
+    - cardàuem o cardàvem
+    - cardàuetz o cardàvetz
+    - cardauen o cardaven
+    plus-que-perfècte:
+    - auia cardat
+    - auies cardat
+    - auie cardat
+    - auíem cardat
+    - auíetz cardat
+    - auien cardat
+    preterit:
+    - cardè
+    - cardès o cardères
+    - cardèc
+    - cardèrem
+    - cardèretz
+    - cardèren
+    preterit anterior:
+    - auí cardat
+    - auís cardat
+    - auec cardat
+    - auérem cardat
+    - auéretz cardat
+    - auren cardat
+    futur:
+    - cardarè
+    - cardaràs
+    - cardarà
+    - cardaram
+    - cardaratz
+    - cardaràn
+    futur anterior:
+    - aurè cardat
+    - auràs cardat
+    - aurà cardat
+    - aurem cardat
+    - auretz cardat
+    - auràn cardat
+  subjunctiu:
+    present:
+    - cardaria
+    - cardaries
+    - cardarie
+    - cardaríem
+    - cardaríetz
+    - cardarien
+    passat compausat:
+    - auria cardat
+    - auries cardat
+    - aurie cardat
+    - auríem cardat
+    - auríetz cardat
+    - aurien cardat
+  imperatiu:
+    present:
+    - carda
+    - cardes
+    - carde
+    - cardem
+    - cardetz
+    - carden
+    passat compausat:
+    - aja cardat
+    - ages cardat
+    - age cardat
+    - ajam cardat
+    - ajatz cardat
+    - agen cardat
+    imperfècte:
+    - cardèssa
+    - cardèsses
+    - cardèsse
+    - cardèssem
+    - cardèssetz
+    - cardèssen
+    plus-que-perfècte:
+    - auessa cardat
+    - auesses cardat
+    - auesse cardat
+    - auéssem cardat
+    - auéssetz cardat
+    - auessen cardat
+notes: ''

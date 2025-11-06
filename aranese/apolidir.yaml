@@ -1,0 +1,105 @@
+verb: apolidir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - apolidisqui
+    - apolidisses
+    - apolidís
+    - apolidim
+    - apoliditz
+    - apolidissen
+    passat compausat:
+    - è apolidit
+    - as apolidit
+    - a apolidit
+    - auem apolidit
+    - auetz apolidit
+    - an apolidit
+    imperfècte:
+    - apolidia o apolidiva
+    - apolidies o apolidives
+    - apolidie o apolidive
+    - apolidíem o apolidívem
+    - apolidíetz o apolidívetz
+    - apolidien o apolidiven
+    plus-que-perfècte:
+    - auia apolidit
+    - auies apolidit
+    - auie apolidit
+    - auíem apolidit
+    - auíetz apolidit
+    - auien apolidit
+    preterit:
+    - apolidí
+    - apolidís o apolidires
+    - apolidic
+    - apolidírem
+    - apolidíretz
+    - apolidiren
+    preterit anterior:
+    - auí apolidit
+    - auís apolidit
+    - auec apolidit
+    - auérem apolidit
+    - auéretz apolidit
+    - auren apolidit
+    futur:
+    - apolidirè
+    - apolidiràs
+    - apolidirà
+    - apolidiram
+    - apolidiratz
+    - apolidiràn
+    futur anterior:
+    - aurè apolidit
+    - auràs apolidit
+    - aurà apolidit
+    - aurem apolidit
+    - auretz apolidit
+    - auràn apolidit
+  subjunctiu:
+    present:
+    - apolidiria
+    - apolidiries
+    - apolidirie
+    - apolidiríem
+    - apolidiríetz
+    - apolidirien
+    passat compausat:
+    - auria apolidit
+    - auries apolidit
+    - aurie apolidit
+    - auríem apolidit
+    - auríetz apolidit
+    - aurien apolidit
+  imperatiu:
+    present:
+    - apolidisca
+    - apolidisques
+    - apolidisque
+    - apolidigam
+    - apolidigatz
+    - apolidisquen
+    passat compausat:
+    - aja apolidit
+    - ages apolidit
+    - age apolidit
+    - ajam apolidit
+    - ajatz apolidit
+    - agen apolidit
+    imperfècte:
+    - apolidissa
+    - apolidisses
+    - apolidisse
+    - apolidíssem
+    - apolidíssetz
+    - apolidissen
+    plus-que-perfècte:
+    - auessa apolidit
+    - auesses apolidit
+    - auesse apolidit
+    - auéssem apolidit
+    - auéssetz apolidit
+    - auessen apolidit
+notes: ''

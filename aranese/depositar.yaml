@@ -1,0 +1,105 @@
+verb: depositar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - depositi
+    - deposites
+    - deposite
+    - depositam
+    - depositatz
+    - depositen
+    passat compausat:
+    - è depositat
+    - as depositat
+    - a depositat
+    - auem depositat
+    - auetz depositat
+    - an depositat
+    imperfècte:
+    - depositaua o depositava
+    - depositaues o depositaves
+    - depositaue o depositave
+    - depositàuem o depositàvem
+    - depositàuetz o depositàvetz
+    - depositauen o depositaven
+    plus-que-perfècte:
+    - auia depositat
+    - auies depositat
+    - auie depositat
+    - auíem depositat
+    - auíetz depositat
+    - auien depositat
+    preterit:
+    - depositè
+    - depositès o depositères
+    - depositèc
+    - depositèrem
+    - depositèretz
+    - depositèren
+    preterit anterior:
+    - auí depositat
+    - auís depositat
+    - auec depositat
+    - auérem depositat
+    - auéretz depositat
+    - auren depositat
+    futur:
+    - depositarè
+    - depositaràs
+    - depositarà
+    - depositaram
+    - depositaratz
+    - depositaràn
+    futur anterior:
+    - aurè depositat
+    - auràs depositat
+    - aurà depositat
+    - aurem depositat
+    - auretz depositat
+    - auràn depositat
+  subjunctiu:
+    present:
+    - depositaria
+    - depositaries
+    - depositarie
+    - depositaríem
+    - depositaríetz
+    - depositarien
+    passat compausat:
+    - auria depositat
+    - auries depositat
+    - aurie depositat
+    - auríem depositat
+    - auríetz depositat
+    - aurien depositat
+  imperatiu:
+    present:
+    - deposita
+    - deposites
+    - deposite
+    - depositem
+    - depositetz
+    - depositen
+    passat compausat:
+    - aja depositat
+    - ages depositat
+    - age depositat
+    - ajam depositat
+    - ajatz depositat
+    - agen depositat
+    imperfècte:
+    - depositèssa
+    - depositèsses
+    - depositèsse
+    - depositèssem
+    - depositèssetz
+    - depositèssen
+    plus-que-perfècte:
+    - auessa depositat
+    - auesses depositat
+    - auesse depositat
+    - auéssem depositat
+    - auéssetz depositat
+    - auessen depositat
+notes: ''

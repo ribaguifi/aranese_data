@@ -1,0 +1,105 @@
+verb: seccionar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - seccioni
+    - secciones
+    - seccione
+    - seccionam
+    - seccionatz
+    - seccionen
+    passat compausat:
+    - è seccionat
+    - as seccionat
+    - a seccionat
+    - auem seccionat
+    - auetz seccionat
+    - an seccionat
+    imperfècte:
+    - seccionaua o seccionava
+    - seccionaues o seccionaves
+    - seccionaue o seccionave
+    - seccionàuem o seccionàvem
+    - seccionàuetz o seccionàvetz
+    - seccionauen o seccionaven
+    plus-que-perfècte:
+    - auia seccionat
+    - auies seccionat
+    - auie seccionat
+    - auíem seccionat
+    - auíetz seccionat
+    - auien seccionat
+    preterit:
+    - seccionè
+    - seccionès o seccionères
+    - seccionèc
+    - seccionèrem
+    - seccionèretz
+    - seccionèren
+    preterit anterior:
+    - auí seccionat
+    - auís seccionat
+    - auec seccionat
+    - auérem seccionat
+    - auéretz seccionat
+    - auren seccionat
+    futur:
+    - seccionarè
+    - seccionaràs
+    - seccionarà
+    - seccionaram
+    - seccionaratz
+    - seccionaràn
+    futur anterior:
+    - aurè seccionat
+    - auràs seccionat
+    - aurà seccionat
+    - aurem seccionat
+    - auretz seccionat
+    - auràn seccionat
+  subjunctiu:
+    present:
+    - seccionaria
+    - seccionaries
+    - seccionarie
+    - seccionaríem
+    - seccionaríetz
+    - seccionarien
+    passat compausat:
+    - auria seccionat
+    - auries seccionat
+    - aurie seccionat
+    - auríem seccionat
+    - auríetz seccionat
+    - aurien seccionat
+  imperatiu:
+    present:
+    - secciona
+    - secciones
+    - seccione
+    - seccionem
+    - seccionetz
+    - seccionen
+    passat compausat:
+    - aja seccionat
+    - ages seccionat
+    - age seccionat
+    - ajam seccionat
+    - ajatz seccionat
+    - agen seccionat
+    imperfècte:
+    - seccionèssa
+    - seccionèsses
+    - seccionèsse
+    - seccionèssem
+    - seccionèssetz
+    - seccionèssen
+    plus-que-perfècte:
+    - auessa seccionat
+    - auesses seccionat
+    - auesse seccionat
+    - auéssem seccionat
+    - auéssetz seccionat
+    - auessen seccionat
+notes: ''

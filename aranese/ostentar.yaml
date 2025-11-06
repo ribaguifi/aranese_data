@@ -1,0 +1,105 @@
+verb: ostentar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ostenti
+    - ostentes
+    - ostente
+    - ostentam
+    - ostentatz
+    - ostenten
+    passat compausat:
+    - è ostentat
+    - as ostentat
+    - a ostentat
+    - auem ostentat
+    - auetz ostentat
+    - an ostentat
+    imperfècte:
+    - ostentaua o ostentava
+    - ostentaues o ostentaves
+    - ostentaue o ostentave
+    - ostentàuem o ostentàvem
+    - ostentàuetz o ostentàvetz
+    - ostentauen o ostentaven
+    plus-que-perfècte:
+    - auia ostentat
+    - auies ostentat
+    - auie ostentat
+    - auíem ostentat
+    - auíetz ostentat
+    - auien ostentat
+    preterit:
+    - ostentè
+    - ostentès o ostentères
+    - ostentèc
+    - ostentèrem
+    - ostentèretz
+    - ostentèren
+    preterit anterior:
+    - auí ostentat
+    - auís ostentat
+    - auec ostentat
+    - auérem ostentat
+    - auéretz ostentat
+    - auren ostentat
+    futur:
+    - ostentarè
+    - ostentaràs
+    - ostentarà
+    - ostentaram
+    - ostentaratz
+    - ostentaràn
+    futur anterior:
+    - aurè ostentat
+    - auràs ostentat
+    - aurà ostentat
+    - aurem ostentat
+    - auretz ostentat
+    - auràn ostentat
+  subjunctiu:
+    present:
+    - ostentaria
+    - ostentaries
+    - ostentarie
+    - ostentaríem
+    - ostentaríetz
+    - ostentarien
+    passat compausat:
+    - auria ostentat
+    - auries ostentat
+    - aurie ostentat
+    - auríem ostentat
+    - auríetz ostentat
+    - aurien ostentat
+  imperatiu:
+    present:
+    - ostenta
+    - ostentes
+    - ostente
+    - ostentem
+    - ostentetz
+    - ostenten
+    passat compausat:
+    - aja ostentat
+    - ages ostentat
+    - age ostentat
+    - ajam ostentat
+    - ajatz ostentat
+    - agen ostentat
+    imperfècte:
+    - ostentèssa
+    - ostentèsses
+    - ostentèsse
+    - ostentèssem
+    - ostentèssetz
+    - ostentèssen
+    plus-que-perfècte:
+    - auessa ostentat
+    - auesses ostentat
+    - auesse ostentat
+    - auéssem ostentat
+    - auéssetz ostentat
+    - auessen ostentat
+notes: ''

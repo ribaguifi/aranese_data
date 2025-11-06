@@ -1,0 +1,105 @@
+verb: mestrejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - mestregi
+    - mestreges
+    - mestrege
+    - mestrejam
+    - mestrejatz
+    - mestregen
+    passat compausat:
+    - è mestrejat
+    - as mestrejat
+    - a mestrejat
+    - auem mestrejat
+    - auetz mestrejat
+    - an mestrejat
+    imperfècte:
+    - mestrejaua o mestrejava
+    - mestrejaues o mestrejaves
+    - mestrejaue o mestrejave
+    - mestrejàuem o mestrejàvem
+    - mestrejàuetz o mestrejàvetz
+    - mestrejauen o mestrejaven
+    plus-que-perfècte:
+    - auia mestrejat
+    - auies mestrejat
+    - auie mestrejat
+    - auíem mestrejat
+    - auíetz mestrejat
+    - auien mestrejat
+    preterit:
+    - mestregè
+    - mestregès o mestregères
+    - mestregèc
+    - mestregèrem
+    - mestregèretz
+    - mestregèren
+    preterit anterior:
+    - auí mestrejat
+    - auís mestrejat
+    - auec mestrejat
+    - auérem mestrejat
+    - auéretz mestrejat
+    - auren mestrejat
+    futur:
+    - mestrejarè
+    - mestrejaràs
+    - mestrejarà
+    - mestrejaram
+    - mestrejaratz
+    - mestrejaràn
+    futur anterior:
+    - aurè mestrejat
+    - auràs mestrejat
+    - aurà mestrejat
+    - aurem mestrejat
+    - auretz mestrejat
+    - auràn mestrejat
+  subjunctiu:
+    present:
+    - mestrejaria
+    - mestrejaries
+    - mestrejarie
+    - mestrejaríem
+    - mestrejaríetz
+    - mestrejarien
+    passat compausat:
+    - auria mestrejat
+    - auries mestrejat
+    - aurie mestrejat
+    - auríem mestrejat
+    - auríetz mestrejat
+    - aurien mestrejat
+  imperatiu:
+    present:
+    - mestreja
+    - mestreges
+    - mestrege
+    - mestregem
+    - mestregetz
+    - mestregen
+    passat compausat:
+    - aja mestrejat
+    - ages mestrejat
+    - age mestrejat
+    - ajam mestrejat
+    - ajatz mestrejat
+    - agen mestrejat
+    imperfècte:
+    - mestregèssa
+    - mestregèsses
+    - mestregèsse
+    - mestregèssem
+    - mestregèssetz
+    - mestregèssen
+    plus-que-perfècte:
+    - auessa mestrejat
+    - auesses mestrejat
+    - auesse mestrejat
+    - auéssem mestrejat
+    - auéssetz mestrejat
+    - auessen mestrejat
+notes: ''

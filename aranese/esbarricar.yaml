@@ -1,0 +1,105 @@
+verb: esbarricar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - esbarriqui
+    - esbarriques
+    - esbarrique
+    - esbarricam
+    - esbarricatz
+    - esbarriquen
+    passat compausat:
+    - è esbarricat
+    - as esbarricat
+    - a esbarricat
+    - auem esbarricat
+    - auetz esbarricat
+    - an esbarricat
+    imperfècte:
+    - esbarricaua o esbarricava
+    - esbarricaues o esbarricaves
+    - esbarricaue o esbarricave
+    - esbarricàuem o esbarricàvem
+    - esbarricàuetz o esbarricàvetz
+    - esbarricauen o esbarricaven
+    plus-que-perfècte:
+    - auia esbarricat
+    - auies esbarricat
+    - auie esbarricat
+    - auíem esbarricat
+    - auíetz esbarricat
+    - auien esbarricat
+    preterit:
+    - esbarriquè
+    - esbarriquès o esbarriquères
+    - esbarriquèc
+    - esbarriquèrem
+    - esbarriquèretz
+    - esbarriquèren
+    preterit anterior:
+    - auí esbarricat
+    - auís esbarricat
+    - auec esbarricat
+    - auérem esbarricat
+    - auéretz esbarricat
+    - auren esbarricat
+    futur:
+    - esbarricarè
+    - esbarricaràs
+    - esbarricarà
+    - esbarricaram
+    - esbarricaratz
+    - esbarricaràn
+    futur anterior:
+    - aurè esbarricat
+    - auràs esbarricat
+    - aurà esbarricat
+    - aurem esbarricat
+    - auretz esbarricat
+    - auràn esbarricat
+  subjunctiu:
+    present:
+    - esbarricaria
+    - esbarricaries
+    - esbarricarie
+    - esbarricaríem
+    - esbarricaríetz
+    - esbarricarien
+    passat compausat:
+    - auria esbarricat
+    - auries esbarricat
+    - aurie esbarricat
+    - auríem esbarricat
+    - auríetz esbarricat
+    - aurien esbarricat
+  imperatiu:
+    present:
+    - esbarrica
+    - esbarriques
+    - esbarrique
+    - esbarriquem
+    - esbarriquetz
+    - esbarriquen
+    passat compausat:
+    - aja esbarricat
+    - ages esbarricat
+    - age esbarricat
+    - ajam esbarricat
+    - ajatz esbarricat
+    - agen esbarricat
+    imperfècte:
+    - esbarriquèssa
+    - esbarriquèsses
+    - esbarriquèsse
+    - esbarriquèssem
+    - esbarriquèssetz
+    - esbarriquèssen
+    plus-que-perfècte:
+    - auessa esbarricat
+    - auesses esbarricat
+    - auesse esbarricat
+    - auéssem esbarricat
+    - auéssetz esbarricat
+    - auessen esbarricat
+notes: ''

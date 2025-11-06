@@ -1,0 +1,105 @@
+verb: sométer
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - someti
+    - sometes
+    - somet
+    - sometem
+    - sometetz
+    - someten
+    passat compausat:
+    - è sometut
+    - as sometut
+    - a sometut
+    - auem sometut
+    - auetz sometut
+    - an sometut
+    imperfècte:
+    - sometia o someteva
+    - someties o someteves
+    - sometie o someteve
+    - sometíem o sometévem
+    - sometíetz o sometévetz
+    - sometien o someteven
+    plus-que-perfècte:
+    - auia sometut
+    - auies sometut
+    - auie sometut
+    - auíem sometut
+    - auíetz sometut
+    - auien sometut
+    preterit:
+    - sometí
+    - sometís o someteres
+    - sometec
+    - sometérem
+    - sometéretz
+    - someteren
+    preterit anterior:
+    - auí sometut
+    - auís sometut
+    - auec sometut
+    - auérem sometut
+    - auéretz sometut
+    - auren sometut
+    futur:
+    - someterè
+    - someteràs
+    - someterà
+    - someteram
+    - someteratz
+    - someteràn
+    futur anterior:
+    - aurè sometut
+    - auràs sometut
+    - aurà sometut
+    - aurem sometut
+    - auretz sometut
+    - auràn sometut
+  subjunctiu:
+    present:
+    - someteria
+    - someteries
+    - someterie
+    - someteríem
+    - someteríetz
+    - someterien
+    passat compausat:
+    - auria sometut
+    - auries sometut
+    - aurie sometut
+    - auríem sometut
+    - auríetz sometut
+    - aurien sometut
+  imperatiu:
+    present:
+    - someta
+    - sometes
+    - somete
+    - sometam
+    - sometatz
+    - someten
+    passat compausat:
+    - aja sometut
+    - ages sometut
+    - age sometut
+    - ajam sometut
+    - ajatz sometut
+    - agen sometut
+    imperfècte:
+    - sometessa
+    - sometesses
+    - sometesse
+    - sometéssem
+    - sometéssetz
+    - sometessen
+    plus-que-perfècte:
+    - auessa sometut
+    - auesses sometut
+    - auesse sometut
+    - auéssem sometut
+    - auéssetz sometut
+    - auessen sometut
+notes: ''

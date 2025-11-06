@@ -1,0 +1,105 @@
+verb: penjar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pengi
+    - penges
+    - penge
+    - penjam
+    - penjatz
+    - pengen
+    passat compausat:
+    - è penjat
+    - as penjat
+    - a penjat
+    - auem penjat
+    - auetz penjat
+    - an penjat
+    imperfècte:
+    - penjaua o penjava
+    - penjaues o penjaves
+    - penjaue o penjave
+    - penjàuem o penjàvem
+    - penjàuetz o penjàvetz
+    - penjauen o penjaven
+    plus-que-perfècte:
+    - auia penjat
+    - auies penjat
+    - auie penjat
+    - auíem penjat
+    - auíetz penjat
+    - auien penjat
+    preterit:
+    - pengè
+    - pengès o pengères
+    - pengèc
+    - pengèrem
+    - pengèretz
+    - pengèren
+    preterit anterior:
+    - auí penjat
+    - auís penjat
+    - auec penjat
+    - auérem penjat
+    - auéretz penjat
+    - auren penjat
+    futur:
+    - penjarè
+    - penjaràs
+    - penjarà
+    - penjaram
+    - penjaratz
+    - penjaràn
+    futur anterior:
+    - aurè penjat
+    - auràs penjat
+    - aurà penjat
+    - aurem penjat
+    - auretz penjat
+    - auràn penjat
+  imperatiu:
+    present:
+    - penja
+    - penges
+    - penge
+    - pengem
+    - pengetz
+    - pengen
+    passat compausat:
+    - aja penjat
+    - ages penjat
+    - age penjat
+    - ajam penjat
+    - ajatz penjat
+    - agen penjat
+    imperfècte:
+    - pengèssa
+    - pengèsses
+    - pengèsse
+    - pengèssem
+    - pengèssetz
+    - pengèssen
+    plus-que-perfècte:
+    - auessa penjat
+    - auesses penjat
+    - auesse penjat
+    - auéssem penjat
+    - auéssetz penjat
+    - auessen penjat
+  subjunctiu:
+    present:
+    - penjaria
+    - penjaries
+    - penjarie
+    - penjaríem
+    - penjaríetz
+    - penjarien
+    passat compausat:
+    - auria penjat
+    - auries penjat
+    - aurie penjat
+    - auríem penjat
+    - auríetz penjat
+    - aurien penjat
+notes: ''

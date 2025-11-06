@@ -1,0 +1,105 @@
+verb: entosiasmar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - entosiasmi
+    - entosiasmes
+    - entosiasme
+    - entosiasmam
+    - entosiasmatz
+    - entosiasmen
+    passat compausat:
+    - è entosiasmat
+    - as entosiasmat
+    - a entosiasmat
+    - auem entosiasmat
+    - auetz entosiasmat
+    - an entosiasmat
+    imperfècte:
+    - entosiasmaua o entosiasmava
+    - entosiasmaues o entosiasmaves
+    - entosiasmaue o entosiasmave
+    - entosiasmàuem o entosiasmàvem
+    - entosiasmàuetz o entosiasmàvetz
+    - entosiasmauen o entosiasmaven
+    plus-que-perfècte:
+    - auia entosiasmat
+    - auies entosiasmat
+    - auie entosiasmat
+    - auíem entosiasmat
+    - auíetz entosiasmat
+    - auien entosiasmat
+    preterit:
+    - entosiasmè
+    - entosiasmès o entosiasmères
+    - entosiasmèc
+    - entosiasmèrem
+    - entosiasmèretz
+    - entosiasmèren
+    preterit anterior:
+    - auí entosiasmat
+    - auís entosiasmat
+    - auec entosiasmat
+    - auérem entosiasmat
+    - auéretz entosiasmat
+    - auren entosiasmat
+    futur:
+    - entosiasmarè
+    - entosiasmaràs
+    - entosiasmarà
+    - entosiasmaram
+    - entosiasmaratz
+    - entosiasmaràn
+    futur anterior:
+    - aurè entosiasmat
+    - auràs entosiasmat
+    - aurà entosiasmat
+    - aurem entosiasmat
+    - auretz entosiasmat
+    - auràn entosiasmat
+  subjunctiu:
+    present:
+    - entosiasmaria
+    - entosiasmaries
+    - entosiasmarie
+    - entosiasmaríem
+    - entosiasmaríetz
+    - entosiasmarien
+    passat compausat:
+    - auria entosiasmat
+    - auries entosiasmat
+    - aurie entosiasmat
+    - auríem entosiasmat
+    - auríetz entosiasmat
+    - aurien entosiasmat
+  imperatiu:
+    present:
+    - entosiasma
+    - entosiasmes
+    - entosiasme
+    - entosiasmem
+    - entosiasmetz
+    - entosiasmen
+    passat compausat:
+    - aja entosiasmat
+    - ages entosiasmat
+    - age entosiasmat
+    - ajam entosiasmat
+    - ajatz entosiasmat
+    - agen entosiasmat
+    imperfècte:
+    - entosiasmèssa
+    - entosiasmèsses
+    - entosiasmèsse
+    - entosiasmèssem
+    - entosiasmèssetz
+    - entosiasmèssen
+    plus-que-perfècte:
+    - auessa entosiasmat
+    - auesses entosiasmat
+    - auesse entosiasmat
+    - auéssem entosiasmat
+    - auéssetz entosiasmat
+    - auessen entosiasmat
+notes: ''

@@ -1,0 +1,105 @@
+verb: disculpar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - disculpi
+    - disculpes
+    - disculpe
+    - disculpam
+    - disculpatz
+    - disculpen
+    passat compausat:
+    - è disculpat
+    - as disculpat
+    - a disculpat
+    - auem disculpat
+    - auetz disculpat
+    - an disculpat
+    imperfècte:
+    - disculpaua o disculpava
+    - disculpaues o disculpaves
+    - disculpaue o disculpave
+    - disculpàuem o disculpàvem
+    - disculpàuetz o disculpàvetz
+    - disculpauen o disculpaven
+    plus-que-perfècte:
+    - auia disculpat
+    - auies disculpat
+    - auie disculpat
+    - auíem disculpat
+    - auíetz disculpat
+    - auien disculpat
+    preterit:
+    - disculpè
+    - disculpès o disculpères
+    - disculpèc
+    - disculpèrem
+    - disculpèretz
+    - disculpèren
+    preterit anterior:
+    - auí disculpat
+    - auís disculpat
+    - auec disculpat
+    - auérem disculpat
+    - auéretz disculpat
+    - auren disculpat
+    futur:
+    - disculparè
+    - disculparàs
+    - disculparà
+    - disculparam
+    - disculparatz
+    - disculparàn
+    futur anterior:
+    - aurè disculpat
+    - auràs disculpat
+    - aurà disculpat
+    - aurem disculpat
+    - auretz disculpat
+    - auràn disculpat
+  subjunctiu:
+    present:
+    - disculparia
+    - disculparies
+    - disculparie
+    - disculparíem
+    - disculparíetz
+    - disculparien
+    passat compausat:
+    - auria disculpat
+    - auries disculpat
+    - aurie disculpat
+    - auríem disculpat
+    - auríetz disculpat
+    - aurien disculpat
+  imperatiu:
+    present:
+    - disculpa
+    - disculpes
+    - disculpe
+    - disculpem
+    - disculpetz
+    - disculpen
+    passat compausat:
+    - aja disculpat
+    - ages disculpat
+    - age disculpat
+    - ajam disculpat
+    - ajatz disculpat
+    - agen disculpat
+    imperfècte:
+    - disculpèssa
+    - disculpèsses
+    - disculpèsse
+    - disculpèssem
+    - disculpèssetz
+    - disculpèssen
+    plus-que-perfècte:
+    - auessa disculpat
+    - auesses disculpat
+    - auesse disculpat
+    - auéssem disculpat
+    - auéssetz disculpat
+    - auessen disculpat
+notes: ''

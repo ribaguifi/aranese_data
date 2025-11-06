@@ -1,0 +1,105 @@
+verb: desencusar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desencusi
+    - desencuses
+    - desencuse
+    - desencusam
+    - desencusatz
+    - desencusen
+    passat compausat:
+    - è desencusat
+    - as desencusat
+    - a desencusat
+    - auem desencusat
+    - auetz desencusat
+    - an desencusat
+    imperfècte:
+    - desencusaua o desencusava
+    - desencusaues o desencusaves
+    - desencusaue o desencusave
+    - desencusàuem o desencusàvem
+    - desencusàuetz o desencusàvetz
+    - desencusauen o desencusaven
+    plus-que-perfècte:
+    - auia desencusat
+    - auies desencusat
+    - auie desencusat
+    - auíem desencusat
+    - auíetz desencusat
+    - auien desencusat
+    preterit:
+    - desencusè
+    - desencusès o desencusères
+    - desencusèc
+    - desencusèrem
+    - desencusèretz
+    - desencusèren
+    preterit anterior:
+    - auí desencusat
+    - auís desencusat
+    - auec desencusat
+    - auérem desencusat
+    - auéretz desencusat
+    - auren desencusat
+    futur:
+    - desencusarè
+    - desencusaràs
+    - desencusarà
+    - desencusaram
+    - desencusaratz
+    - desencusaràn
+    futur anterior:
+    - aurè desencusat
+    - auràs desencusat
+    - aurà desencusat
+    - aurem desencusat
+    - auretz desencusat
+    - auràn desencusat
+  subjunctiu:
+    present:
+    - desencusaria
+    - desencusaries
+    - desencusarie
+    - desencusaríem
+    - desencusaríetz
+    - desencusarien
+    passat compausat:
+    - auria desencusat
+    - auries desencusat
+    - aurie desencusat
+    - auríem desencusat
+    - auríetz desencusat
+    - aurien desencusat
+  imperatiu:
+    present:
+    - desencusa
+    - desencuses
+    - desencuse
+    - desencusem
+    - desencusetz
+    - desencusen
+    passat compausat:
+    - aja desencusat
+    - ages desencusat
+    - age desencusat
+    - ajam desencusat
+    - ajatz desencusat
+    - agen desencusat
+    imperfècte:
+    - desencusèssa
+    - desencusèsses
+    - desencusèsse
+    - desencusèssem
+    - desencusèssetz
+    - desencusèssen
+    plus-que-perfècte:
+    - auessa desencusat
+    - auesses desencusat
+    - auesse desencusat
+    - auéssem desencusat
+    - auéssetz desencusat
+    - auessen desencusat
+notes: ''

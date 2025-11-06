@@ -1,0 +1,105 @@
+verb: aplaudir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aplaudisqui
+    - aplaudisses
+    - aplaudís
+    - aplaudim
+    - aplauditz
+    - aplaudissen
+    passat compausat:
+    - è aplaudit
+    - as aplaudit
+    - a aplaudit
+    - auem aplaudit
+    - auetz aplaudit
+    - an aplaudit
+    imperfècte:
+    - aplaudia o aplaudiva
+    - aplaudies o aplaudives
+    - aplaudie o aplaudive
+    - aplaudíem o aplaudívem
+    - aplaudíetz o aplaudívetz
+    - aplaudien o aplaudiven
+    plus-que-perfècte:
+    - auia aplaudit
+    - auies aplaudit
+    - auie aplaudit
+    - auíem aplaudit
+    - auíetz aplaudit
+    - auien aplaudit
+    preterit:
+    - aplaudí
+    - aplaudís o aplaudires
+    - aplaudic
+    - aplaudírem
+    - aplaudíretz
+    - aplaudiren
+    preterit anterior:
+    - auí aplaudit
+    - auís aplaudit
+    - auec aplaudit
+    - auérem aplaudit
+    - auéretz aplaudit
+    - auren aplaudit
+    futur:
+    - aplaudirè
+    - aplaudiràs
+    - aplaudirà
+    - aplaudiram
+    - aplaudiratz
+    - aplaudiràn
+    futur anterior:
+    - aurè aplaudit
+    - auràs aplaudit
+    - aurà aplaudit
+    - aurem aplaudit
+    - auretz aplaudit
+    - auràn aplaudit
+  subjunctiu:
+    present:
+    - aplaudiria
+    - aplaudiries
+    - aplaudirie
+    - aplaudiríem
+    - aplaudiríetz
+    - aplaudirien
+    passat compausat:
+    - auria aplaudit
+    - auries aplaudit
+    - aurie aplaudit
+    - auríem aplaudit
+    - auríetz aplaudit
+    - aurien aplaudit
+  imperatiu:
+    present:
+    - aplaudisca
+    - aplaudisques
+    - aplaudisque
+    - aplaudigam
+    - aplaudigatz
+    - aplaudisquen
+    passat compausat:
+    - aja aplaudit
+    - ages aplaudit
+    - age aplaudit
+    - ajam aplaudit
+    - ajatz aplaudit
+    - agen aplaudit
+    imperfècte:
+    - aplaudissa
+    - aplaudisses
+    - aplaudisse
+    - aplaudíssem
+    - aplaudíssetz
+    - aplaudissen
+    plus-que-perfècte:
+    - auessa aplaudit
+    - auesses aplaudit
+    - auesse aplaudit
+    - auéssem aplaudit
+    - auéssetz aplaudit
+    - auessen aplaudit
+notes: ''

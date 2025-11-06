@@ -1,0 +1,105 @@
+verb: guarir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - guarisqui
+    - guarisses
+    - guarís
+    - guarim
+    - guaritz
+    - guarissen
+    passat compausat:
+    - è guarit
+    - as guarit
+    - a guarit
+    - auem guarit
+    - auetz guarit
+    - an guarit
+    imperfècte:
+    - guaria o guariva
+    - guaries o guarives
+    - guarie o guarive
+    - guaríem o guarívem
+    - guaríetz o guarívetz
+    - guarien o guariven
+    plus-que-perfècte:
+    - auia guarit
+    - auies guarit
+    - auie guarit
+    - auíem guarit
+    - auíetz guarit
+    - auien guarit
+    preterit:
+    - guarí
+    - guarís o guarires
+    - guaric
+    - guarírem
+    - guaríretz
+    - guariren
+    preterit anterior:
+    - auí guarit
+    - auís guarit
+    - auec guarit
+    - auérem guarit
+    - auéretz guarit
+    - auren guarit
+    futur:
+    - guarirè
+    - guariràs
+    - guarirà
+    - guariram
+    - guariratz
+    - guariràn
+    futur anterior:
+    - aurè guarit
+    - auràs guarit
+    - aurà guarit
+    - aurem guarit
+    - auretz guarit
+    - auràn guarit
+  subjunctiu:
+    present:
+    - guariria
+    - guariries
+    - guaririe
+    - guariríem
+    - guariríetz
+    - guaririen
+    passat compausat:
+    - auria guarit
+    - auries guarit
+    - aurie guarit
+    - auríem guarit
+    - auríetz guarit
+    - aurien guarit
+  imperatiu:
+    present:
+    - guarisca
+    - guarisques
+    - guarisque
+    - guarigam
+    - guarigatz
+    - guarisquen
+    passat compausat:
+    - aja guarit
+    - ages guarit
+    - age guarit
+    - ajam guarit
+    - ajatz guarit
+    - agen guarit
+    imperfècte:
+    - guarissa
+    - guarisses
+    - guarisse
+    - guaríssem
+    - guaríssetz
+    - guarissen
+    plus-que-perfècte:
+    - auessa guarit
+    - auesses guarit
+    - auesse guarit
+    - auéssem guarit
+    - auéssetz guarit
+    - auessen guarit
+notes: ''

@@ -1,0 +1,105 @@
+verb: recuperar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - recupèri
+    - recupères
+    - recupère
+    - recuperam
+    - recuperatz
+    - recupèren
+    passat compausat:
+    - è recuperat
+    - as recuperat
+    - a recuperat
+    - auem recuperat
+    - auetz recuperat
+    - an recuperat
+    imperfècte:
+    - recuperaua o recuperava
+    - recuperaues o recuperaves
+    - recuperaue o recuperave
+    - recuperàuem o recuperàvem
+    - recuperàuetz o recuperàvetz
+    - recuperauen o recuperaven
+    plus-que-perfècte:
+    - auia recuperat
+    - auies recuperat
+    - auie recuperat
+    - auíem recuperat
+    - auíetz recuperat
+    - auien recuperat
+    preterit:
+    - recuperè
+    - recuperès o recuperères
+    - recuperèc
+    - recuperèrem
+    - recuperèretz
+    - recuperèren
+    preterit anterior:
+    - auí recuperat
+    - auís recuperat
+    - auec recuperat
+    - auérem recuperat
+    - auéretz recuperat
+    - auren recuperat
+    futur:
+    - recuperarè
+    - recuperaràs
+    - recuperarà
+    - recuperaram
+    - recuperaratz
+    - recuperaràn
+    futur anterior:
+    - aurè recuperat
+    - auràs recuperat
+    - aurà recuperat
+    - aurem recuperat
+    - auretz recuperat
+    - auràn recuperat
+  subjunctiu:
+    present:
+    - recuperaria
+    - recuperaries
+    - recuperarie
+    - recuperaríem
+    - recuperaríetz
+    - recuperarien
+    passat compausat:
+    - auria recuperat
+    - auries recuperat
+    - aurie recuperat
+    - auríem recuperat
+    - auríetz recuperat
+    - aurien recuperat
+  imperatiu:
+    present:
+    - recupèra
+    - recupères
+    - recupère
+    - recuperem
+    - recuperetz
+    - recupèren
+    passat compausat:
+    - aja recuperat
+    - ages recuperat
+    - age recuperat
+    - ajam recuperat
+    - ajatz recuperat
+    - agen recuperat
+    imperfècte:
+    - recuperèssa
+    - recuperèsses
+    - recuperèsse
+    - recuperèssem
+    - recuperèssetz
+    - recuperèssen
+    plus-que-perfècte:
+    - auessa recuperat
+    - auesses recuperat
+    - auesse recuperat
+    - auéssem recuperat
+    - auéssetz recuperat
+    - auessen recuperat
+notes: ''

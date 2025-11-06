@@ -1,0 +1,105 @@
+verb: tapoar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - tapoï
+    - tapoes
+    - tapoe
+    - tapoam
+    - tapoatz
+    - tapoen
+    passat compausat:
+    - è tapoat
+    - as tapoat
+    - a tapoat
+    - auem tapoat
+    - auetz tapoat
+    - an tapoat
+    imperfècte:
+    - tapoaua o tapoava
+    - tapoaues o tapoaves
+    - tapoaue o tapoave
+    - tapoàuem o tapoàvem
+    - tapoàuetz o tapoàvetz
+    - tapoauen o tapoaven
+    plus-que-perfècte:
+    - auia tapoat
+    - auies tapoat
+    - auie tapoat
+    - auíem tapoat
+    - auíetz tapoat
+    - auien tapoat
+    preterit:
+    - tapoè
+    - tapoès o tapoères
+    - tapoèc
+    - tapoèrem
+    - tapoèretz
+    - tapoèren
+    preterit anterior:
+    - auí tapoat
+    - auís tapoat
+    - auec tapoat
+    - auérem tapoat
+    - auéretz tapoat
+    - auren tapoat
+    futur:
+    - tapoarè
+    - tapoaràs
+    - tapoarà
+    - tapoaram
+    - tapoaratz
+    - tapoaràn
+    futur anterior:
+    - aurè tapoat
+    - auràs tapoat
+    - aurà tapoat
+    - aurem tapoat
+    - auretz tapoat
+    - auràn tapoat
+  subjunctiu:
+    present:
+    - tapoaria
+    - tapoaries
+    - tapoarie
+    - tapoaríem
+    - tapoaríetz
+    - tapoarien
+    passat compausat:
+    - auria tapoat
+    - auries tapoat
+    - aurie tapoat
+    - auríem tapoat
+    - auríetz tapoat
+    - aurien tapoat
+  imperatiu:
+    present:
+    - tapoa
+    - tapoes
+    - tapoe
+    - tapoem
+    - tapoetz
+    - tapoen
+    passat compausat:
+    - aja tapoat
+    - ages tapoat
+    - age tapoat
+    - ajam tapoat
+    - ajatz tapoat
+    - agen tapoat
+    imperfècte:
+    - tapoèssa
+    - tapoèsses
+    - tapoèsse
+    - tapoèssem
+    - tapoèssetz
+    - tapoèssen
+    plus-que-perfècte:
+    - auessa tapoat
+    - auesses tapoat
+    - auesse tapoat
+    - auéssem tapoat
+    - auéssetz tapoat
+    - auessen tapoat
+notes: ''

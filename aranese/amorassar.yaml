@@ -1,0 +1,105 @@
+verb: amorassar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - amorassi
+    - amorasses
+    - amorasse
+    - amorassam
+    - amorassatz
+    - amorassen
+    passat compausat:
+    - è amorassat
+    - as amorassat
+    - a amorassat
+    - auem amorassat
+    - auetz amorassat
+    - an amorassat
+    imperfècte:
+    - amorassaua o amorassava
+    - amorassaues o amorassaves
+    - amorassaue o amorassave
+    - amorassàuem o amorassàvem
+    - amorassàuetz o amorassàvetz
+    - amorassauen o amorassaven
+    plus-que-perfècte:
+    - auia amorassat
+    - auies amorassat
+    - auie amorassat
+    - auíem amorassat
+    - auíetz amorassat
+    - auien amorassat
+    preterit:
+    - amorassè
+    - amorassès o amorassères
+    - amorassèc
+    - amorassèrem
+    - amorassèretz
+    - amorassèren
+    preterit anterior:
+    - auí amorassat
+    - auís amorassat
+    - auec amorassat
+    - auérem amorassat
+    - auéretz amorassat
+    - auren amorassat
+    futur:
+    - amorassarè
+    - amorassaràs
+    - amorassarà
+    - amorassaram
+    - amorassaratz
+    - amorassaràn
+    futur anterior:
+    - aurè amorassat
+    - auràs amorassat
+    - aurà amorassat
+    - aurem amorassat
+    - auretz amorassat
+    - auràn amorassat
+  subjunctiu:
+    present:
+    - amorassaria
+    - amorassaries
+    - amorassarie
+    - amorassaríem
+    - amorassaríetz
+    - amorassarien
+    passat compausat:
+    - auria amorassat
+    - auries amorassat
+    - aurie amorassat
+    - auríem amorassat
+    - auríetz amorassat
+    - aurien amorassat
+  imperatiu:
+    present:
+    - amorassa
+    - amorasses
+    - amorasse
+    - amorassem
+    - amorassetz
+    - amorassen
+    passat compausat:
+    - aja amorassat
+    - ages amorassat
+    - age amorassat
+    - ajam amorassat
+    - ajatz amorassat
+    - agen amorassat
+    imperfècte:
+    - amorassèssa
+    - amorassèsses
+    - amorassèsse
+    - amorassèssem
+    - amorassèssetz
+    - amorassèssen
+    plus-que-perfècte:
+    - auessa amorassat
+    - auesses amorassat
+    - auesse amorassat
+    - auéssem amorassat
+    - auéssetz amorassat
+    - auessen amorassat
+notes: ''

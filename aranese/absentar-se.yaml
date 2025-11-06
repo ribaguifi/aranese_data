@@ -1,0 +1,105 @@
+verb: absentar-se
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - m' absenti
+    - t' absentes
+    - s' absente
+    - mos absentam
+    - vos absentatz
+    - s' absenten
+    passat compausat:
+    - m' è absentat
+    - t' as absentat
+    - s' a absentat
+    - mos auem absentat
+    - vos auetz absentat
+    - s' an absentat
+    imperfècte:
+    - m' absentaua o absentava
+    - t' absentaues o absentaves
+    - s' absentaue o absentave
+    - mos absentàuem o absentàvem
+    - vos absentàuetz o absentàvetz
+    - s' absentauen o absentaven
+    plus-que-perfècte:
+    - m' auia absentat
+    - t' auies absentat
+    - s' auie absentat
+    - mos auíem absentat
+    - vos auíetz absentat
+    - s' auien absentat
+    preterit:
+    - m' absentè
+    - t' absentès o absentères
+    - s' absentèc
+    - mos absentèrem
+    - vos absentèretz
+    - s' absentèren
+    preterit anterior:
+    - m' auí absentat
+    - t' auís absentat
+    - s' auec absentat
+    - mos auérem absentat
+    - vos auéretz absentat
+    - s' auren absentat
+    futur:
+    - m' absentarè
+    - t' absentaràs
+    - s' absentarà
+    - mos absentaram
+    - vos absentaratz
+    - s' absentaràn
+    futur anterior:
+    - m' aurè absentat
+    - t' auràs absentat
+    - s' aurà absentat
+    - mos aurem absentat
+    - vos auretz absentat
+    - s' auràn absentat
+  subjunctiu:
+    present:
+    - m' absentaria
+    - t' absentaries
+    - s' absentarie
+    - mos absentaríem
+    - vos absentaríetz
+    - s' absentarien
+    passat compausat:
+    - m' auria absentat
+    - t' auries absentat
+    - s' aurie absentat
+    - mos auríem absentat
+    - vos auríetz absentat
+    - s' aurien absentat
+  imperatiu:
+    present:
+    - m' absenta
+    - t' absentes
+    - s' absente
+    - mos absentem
+    - vos absentetz
+    - s' absenten
+    passat compausat:
+    - m' aja absentat
+    - t' ages absentat
+    - s' age absentat
+    - mos ajam absentat
+    - vos ajatz absentat
+    - s' agen absentat
+    imperfècte:
+    - m' absentèssa
+    - t' absentèsses
+    - s' absentèsse
+    - mos absentèssem
+    - vos absentèssetz
+    - s' absentèssen
+    plus-que-perfècte:
+    - m' auessa absentat
+    - t' auesses absentat
+    - s' auesse absentat
+    - mos auéssem absentat
+    - vos auéssetz absentat
+    - s' auessen absentat
+notes: ''

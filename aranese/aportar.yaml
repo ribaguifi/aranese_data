@@ -1,0 +1,105 @@
+verb: aportar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - apòrti
+    - apòrtes
+    - apòrte
+    - aportam
+    - aportatz
+    - apòrten
+    passat compausat:
+    - è aportat
+    - as aportat
+    - a aportat
+    - auem aportat
+    - auetz aportat
+    - an aportat
+    imperfècte:
+    - aportaua o aportava
+    - aportaues o aportaves
+    - aportaue o aportave
+    - aportàuem o aportàvem
+    - aportàuetz o aportàvetz
+    - aportauen o aportaven
+    plus-que-perfècte:
+    - auia aportat
+    - auies aportat
+    - auie aportat
+    - auíem aportat
+    - auíetz aportat
+    - auien aportat
+    preterit:
+    - aportè
+    - aportès o aportères
+    - aportèc
+    - aportèrem
+    - aportèretz
+    - aportèren
+    preterit anterior:
+    - auí aportat
+    - auís aportat
+    - auec aportat
+    - auérem aportat
+    - auéretz aportat
+    - auren aportat
+    futur:
+    - aportarè
+    - aportaràs
+    - aportarà
+    - aportaram
+    - aportaratz
+    - aportaràn
+    futur anterior:
+    - aurè aportat
+    - auràs aportat
+    - aurà aportat
+    - aurem aportat
+    - auretz aportat
+    - auràn aportat
+  subjunctiu:
+    present:
+    - aportaria
+    - aportaries
+    - aportarie
+    - aportaríem
+    - aportaríetz
+    - aportarien
+    passat compausat:
+    - auria aportat
+    - auries aportat
+    - aurie aportat
+    - auríem aportat
+    - auríetz aportat
+    - aurien aportat
+  imperatiu:
+    present:
+    - apòrta
+    - apòrtes
+    - apòrte
+    - aportem
+    - aportetz
+    - apòrten
+    passat compausat:
+    - aja aportat
+    - ages aportat
+    - age aportat
+    - ajam aportat
+    - ajatz aportat
+    - agen aportat
+    imperfècte:
+    - aportèssa
+    - aportèsses
+    - aportèsse
+    - aportèssem
+    - aportèssetz
+    - aportèssen
+    plus-que-perfècte:
+    - auessa aportat
+    - auesses aportat
+    - auesse aportat
+    - auéssem aportat
+    - auéssetz aportat
+    - auessen aportat
+notes: ''

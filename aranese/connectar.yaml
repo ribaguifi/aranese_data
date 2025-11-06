@@ -1,0 +1,105 @@
+verb: connectar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - connècti
+    - connèctes
+    - connècte
+    - connectam
+    - connectatz
+    - connècten
+    passat compausat:
+    - è connectat
+    - as connectat
+    - a connectat
+    - auem connectat
+    - auetz connectat
+    - an connectat
+    imperfècte:
+    - connectaua o connectava
+    - connectaues o connectaves
+    - connectaue o connectave
+    - connectàuem o connectàvem
+    - connectàuetz o connectàvetz
+    - connectauen o connectaven
+    plus-que-perfècte:
+    - auia connectat
+    - auies connectat
+    - auie connectat
+    - auíem connectat
+    - auíetz connectat
+    - auien connectat
+    preterit:
+    - connectè
+    - connectès o connectères
+    - connectèc
+    - connectèrem
+    - connectèretz
+    - connectèren
+    preterit anterior:
+    - auí connectat
+    - auís connectat
+    - auec connectat
+    - auérem connectat
+    - auéretz connectat
+    - auren connectat
+    futur:
+    - connectarè
+    - connectaràs
+    - connectarà
+    - connectaram
+    - connectaratz
+    - connectaràn
+    futur anterior:
+    - aurè connectat
+    - auràs connectat
+    - aurà connectat
+    - aurem connectat
+    - auretz connectat
+    - auràn connectat
+  subjunctiu:
+    present:
+    - connectaria
+    - connectaries
+    - connectarie
+    - connectaríem
+    - connectaríetz
+    - connectarien
+    passat compausat:
+    - auria connectat
+    - auries connectat
+    - aurie connectat
+    - auríem connectat
+    - auríetz connectat
+    - aurien connectat
+  imperatiu:
+    present:
+    - connècta
+    - connèctes
+    - connècte
+    - connectem
+    - connectetz
+    - connècten
+    passat compausat:
+    - aja connectat
+    - ages connectat
+    - age connectat
+    - ajam connectat
+    - ajatz connectat
+    - agen connectat
+    imperfècte:
+    - connectèssa
+    - connectèsses
+    - connectèsse
+    - connectèssem
+    - connectèssetz
+    - connectèssen
+    plus-que-perfècte:
+    - auessa connectat
+    - auesses connectat
+    - auesse connectat
+    - auéssem connectat
+    - auéssetz connectat
+    - auessen connectat
+notes: ''

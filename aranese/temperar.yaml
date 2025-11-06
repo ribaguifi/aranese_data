@@ -1,0 +1,105 @@
+verb: temperar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - tempèri
+    - tempères
+    - tempère
+    - temperam
+    - temperatz
+    - tempèren
+    passat compausat:
+    - è temperat
+    - as temperat
+    - a temperat
+    - auem temperat
+    - auetz temperat
+    - an temperat
+    imperfècte:
+    - temperaua o temperava
+    - temperaues o temperaves
+    - temperaue o temperave
+    - temperàuem o temperàvem
+    - temperàuetz o temperàvetz
+    - temperauen o temperaven
+    plus-que-perfècte:
+    - auia temperat
+    - auies temperat
+    - auie temperat
+    - auíem temperat
+    - auíetz temperat
+    - auien temperat
+    preterit:
+    - temperè
+    - temperès o temperères
+    - temperèc
+    - temperèrem
+    - temperèretz
+    - temperèren
+    preterit anterior:
+    - auí temperat
+    - auís temperat
+    - auec temperat
+    - auérem temperat
+    - auéretz temperat
+    - auren temperat
+    futur:
+    - temperarè
+    - temperaràs
+    - temperarà
+    - temperaram
+    - temperaratz
+    - temperaràn
+    futur anterior:
+    - aurè temperat
+    - auràs temperat
+    - aurà temperat
+    - aurem temperat
+    - auretz temperat
+    - auràn temperat
+  subjunctiu:
+    present:
+    - temperaria
+    - temperaries
+    - temperarie
+    - temperaríem
+    - temperaríetz
+    - temperarien
+    passat compausat:
+    - auria temperat
+    - auries temperat
+    - aurie temperat
+    - auríem temperat
+    - auríetz temperat
+    - aurien temperat
+  imperatiu:
+    present:
+    - tempèra
+    - tempères
+    - tempère
+    - temperem
+    - temperetz
+    - tempèren
+    passat compausat:
+    - aja temperat
+    - ages temperat
+    - age temperat
+    - ajam temperat
+    - ajatz temperat
+    - agen temperat
+    imperfècte:
+    - temperèssa
+    - temperèsses
+    - temperèsse
+    - temperèssem
+    - temperèssetz
+    - temperèssen
+    plus-que-perfècte:
+    - auessa temperat
+    - auesses temperat
+    - auesse temperat
+    - auéssem temperat
+    - auéssetz temperat
+    - auessen temperat
+notes: ''

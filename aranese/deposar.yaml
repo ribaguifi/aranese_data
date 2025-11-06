@@ -1,0 +1,105 @@
+verb: deposar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - depòsi
+    - depòses
+    - depòse
+    - deposam
+    - deposatz
+    - depòsen
+    passat compausat:
+    - è deposat
+    - as deposat
+    - a deposat
+    - auem deposat
+    - auetz deposat
+    - an deposat
+    imperfècte:
+    - deposaua o deposava
+    - deposaues o deposaves
+    - deposaue o deposave
+    - deposàuem o deposàvem
+    - deposàuetz o deposàvetz
+    - deposauen o deposaven
+    plus-que-perfècte:
+    - auia deposat
+    - auies deposat
+    - auie deposat
+    - auíem deposat
+    - auíetz deposat
+    - auien deposat
+    preterit:
+    - deposè
+    - deposès o deposères
+    - deposèc
+    - deposèrem
+    - deposèretz
+    - deposèren
+    preterit anterior:
+    - auí deposat
+    - auís deposat
+    - auec deposat
+    - auérem deposat
+    - auéretz deposat
+    - auren deposat
+    futur:
+    - deposarè
+    - deposaràs
+    - deposarà
+    - deposaram
+    - deposaratz
+    - deposaràn
+    futur anterior:
+    - aurè deposat
+    - auràs deposat
+    - aurà deposat
+    - aurem deposat
+    - auretz deposat
+    - auràn deposat
+  subjunctiu:
+    present:
+    - deposaria
+    - deposaries
+    - deposarie
+    - deposaríem
+    - deposaríetz
+    - deposarien
+    passat compausat:
+    - auria deposat
+    - auries deposat
+    - aurie deposat
+    - auríem deposat
+    - auríetz deposat
+    - aurien deposat
+  imperatiu:
+    present:
+    - depòsa
+    - depòses
+    - depòse
+    - deposem
+    - deposetz
+    - depòsen
+    passat compausat:
+    - aja deposat
+    - ages deposat
+    - age deposat
+    - ajam deposat
+    - ajatz deposat
+    - agen deposat
+    imperfècte:
+    - deposèssa
+    - deposèsses
+    - deposèsse
+    - deposèssem
+    - deposèssetz
+    - deposèssen
+    plus-que-perfècte:
+    - auessa deposat
+    - auesses deposat
+    - auesse deposat
+    - auéssem deposat
+    - auéssetz deposat
+    - auessen deposat
+notes: ''

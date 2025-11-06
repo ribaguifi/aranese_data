@@ -1,0 +1,105 @@
+verb: espandir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - espandisqui
+    - espandisses
+    - espandís
+    - espandim
+    - espanditz
+    - espandissen
+    passat compausat:
+    - è espandit
+    - as espandit
+    - a espandit
+    - auem espandit
+    - auetz espandit
+    - an espandit
+    imperfècte:
+    - espandia o espandiva
+    - espandies o espandives
+    - espandie o espandive
+    - espandíem o espandívem
+    - espandíetz o espandívetz
+    - espandien o espandiven
+    plus-que-perfècte:
+    - auia espandit
+    - auies espandit
+    - auie espandit
+    - auíem espandit
+    - auíetz espandit
+    - auien espandit
+    preterit:
+    - espandí
+    - espandís o espandires
+    - espandic
+    - espandírem
+    - espandíretz
+    - espandiren
+    preterit anterior:
+    - auí espandit
+    - auís espandit
+    - auec espandit
+    - auérem espandit
+    - auéretz espandit
+    - auren espandit
+    futur:
+    - espandirè
+    - espandiràs
+    - espandirà
+    - espandiram
+    - espandiratz
+    - espandiràn
+    futur anterior:
+    - aurè espandit
+    - auràs espandit
+    - aurà espandit
+    - aurem espandit
+    - auretz espandit
+    - auràn espandit
+  subjunctiu:
+    present:
+    - espandiria
+    - espandiries
+    - espandirie
+    - espandiríem
+    - espandiríetz
+    - espandirien
+    passat compausat:
+    - auria espandit
+    - auries espandit
+    - aurie espandit
+    - auríem espandit
+    - auríetz espandit
+    - aurien espandit
+  imperatiu:
+    present:
+    - espandisca
+    - espandisques
+    - espandisque
+    - espandigam
+    - espandigatz
+    - espandisquen
+    passat compausat:
+    - aja espandit
+    - ages espandit
+    - age espandit
+    - ajam espandit
+    - ajatz espandit
+    - agen espandit
+    imperfècte:
+    - espandissa
+    - espandisses
+    - espandisse
+    - espandíssem
+    - espandíssetz
+    - espandissen
+    plus-que-perfècte:
+    - auessa espandit
+    - auesses espandit
+    - auesse espandit
+    - auéssem espandit
+    - auéssetz espandit
+    - auessen espandit
+notes: ''

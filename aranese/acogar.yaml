@@ -1,0 +1,105 @@
+verb: acogar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - acògui
+    - acògues
+    - acògue
+    - acogam
+    - acogatz
+    - acòguen
+    passat compausat:
+    - è acogat
+    - as acogat
+    - a acogat
+    - auem acogat
+    - auetz acogat
+    - an acogat
+    imperfècte:
+    - acogaua o acogava
+    - acogaues o acogaves
+    - acogaue o acogave
+    - acogàuem o acogàvem
+    - acogàuetz o acogàvetz
+    - acogauen o acogaven
+    plus-que-perfècte:
+    - auia acogat
+    - auies acogat
+    - auie acogat
+    - auíem acogat
+    - auíetz acogat
+    - auien acogat
+    preterit:
+    - acoguè
+    - acoguès o acoguères
+    - acoguèc
+    - acoguèm
+    - acoguètz
+    - acoguèren
+    preterit anterior:
+    - auí acogat
+    - auís acogat
+    - auec acogat
+    - auérem acogat
+    - auéretz acogat
+    - auren acogat
+    futur:
+    - acogarè
+    - acogaràs
+    - acogarà
+    - acogaram
+    - acogaratz
+    - acogaràn
+    futur anterior:
+    - aurè acogat
+    - auràs acogat
+    - aurà acogat
+    - aurem acogat
+    - auretz acogat
+    - auràn acogat
+  subjunctiu:
+    present:
+    - acogaria
+    - acogaries
+    - acogarie
+    - acogaríem
+    - acogaríetz
+    - acogarien
+    passat compausat:
+    - auria acogat
+    - auries acogat
+    - aurie acogat
+    - auríem acogat
+    - auríetz acogat
+    - aurien acogat
+  imperatiu:
+    present:
+    - acòga
+    - acògues
+    - acògue
+    - acoguem
+    - acoguetz
+    - acòguen
+    passat compausat:
+    - aja acogat
+    - ages acogat
+    - age acogat
+    - ajam acogat
+    - ajatz acogat
+    - agen acogat
+    imperfècte:
+    - acoguèssa
+    - acoguèsses
+    - acoguèsse
+    - acoguèssem
+    - acoguèssetz
+    - acoguèssen
+    plus-que-perfècte:
+    - auessa acogat
+    - auesses acogat
+    - auesse acogat
+    - auéssem acogat
+    - auéssetz acogat
+    - auessen acogat
+notes: ''

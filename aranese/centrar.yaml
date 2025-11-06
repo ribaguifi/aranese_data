@@ -1,0 +1,105 @@
+verb: centrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - centri
+    - centres
+    - centre
+    - centram
+    - centratz
+    - centren
+    passat compausat:
+    - è centrat
+    - as centrat
+    - a centrat
+    - auem centrat
+    - auetz centrat
+    - an centrat
+    imperfècte:
+    - centraua o centrava
+    - centraues o centraves
+    - centraue o centrave
+    - centràuem o centràvem
+    - centràuetz o centràvetz
+    - centrauen o centraven
+    plus-que-perfècte:
+    - auia centrat
+    - auies centrat
+    - auie centrat
+    - auíem centrat
+    - auíetz centrat
+    - auien centrat
+    preterit:
+    - centrè
+    - centrès o centrères
+    - centrèc
+    - centrèrem
+    - centrèretz
+    - centrèren
+    preterit anterior:
+    - auí centrat
+    - auís centrat
+    - auec centrat
+    - auérem centrat
+    - auéretz centrat
+    - auren centrat
+    futur:
+    - centrarè
+    - centraràs
+    - centrarà
+    - centraram
+    - centraratz
+    - centraràn
+    futur anterior:
+    - aurè centrat
+    - auràs centrat
+    - aurà centrat
+    - aurem centrat
+    - auretz centrat
+    - auràn centrat
+  subjunctiu:
+    present:
+    - centraria
+    - centraries
+    - centrarie
+    - centraríem
+    - centraríetz
+    - centrarien
+    passat compausat:
+    - auria centrat
+    - auries centrat
+    - aurie centrat
+    - auríem centrat
+    - auríetz centrat
+    - aurien centrat
+  imperatiu:
+    present:
+    - centra
+    - centres
+    - centre
+    - centrem
+    - centretz
+    - centren
+    passat compausat:
+    - aja centrat
+    - ages centrat
+    - age centrat
+    - ajam centrat
+    - ajatz centrat
+    - agen centrat
+    imperfècte:
+    - centrèssa
+    - centrèsses
+    - centrèsse
+    - centrèssem
+    - centrèssetz
+    - centrèssen
+    plus-que-perfècte:
+    - auessa centrat
+    - auesses centrat
+    - auesse centrat
+    - auéssem centrat
+    - auéssetz centrat
+    - auessen centrat
+notes: ''

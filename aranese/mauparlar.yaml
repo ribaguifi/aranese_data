@@ -1,0 +1,105 @@
+verb: mauparlar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - mauparli
+    - mauparles
+    - mauparle
+    - mauparlam
+    - mauparlatz
+    - mauparlen
+    passat compausat:
+    - è mauparlat
+    - as mauparlat
+    - a mauparlat
+    - auem mauparlat
+    - auetz mauparlat
+    - an mauparlat
+    imperfècte:
+    - mauparlaua o mauparlava
+    - mauparlaues o mauparlaves
+    - mauparlaue o mauparlave
+    - mauparlàuem o mauparlàvem
+    - mauparlàuetz o mauparlàvetz
+    - mauparlauen o mauparlaven
+    plus-que-perfècte:
+    - auia mauparlat
+    - auies mauparlat
+    - auie mauparlat
+    - auíem mauparlat
+    - auíetz mauparlat
+    - auien mauparlat
+    preterit:
+    - mauparlè
+    - mauparlès o mauparlères
+    - mauparlèc
+    - mauparlèrem
+    - mauparlèretz
+    - mauparlèren
+    preterit anterior:
+    - auí mauparlat
+    - auís mauparlat
+    - auec mauparlat
+    - auérem mauparlat
+    - auéretz mauparlat
+    - auren mauparlat
+    futur:
+    - mauparlarè
+    - mauparlaràs
+    - mauparlarà
+    - mauparlaram
+    - mauparlaratz
+    - mauparlaràn
+    futur anterior:
+    - aurè mauparlat
+    - auràs mauparlat
+    - aurà mauparlat
+    - aurem mauparlat
+    - auretz mauparlat
+    - auràn mauparlat
+  subjunctiu:
+    present:
+    - mauparlaria
+    - mauparlaries
+    - mauparlarie
+    - mauparlaríem
+    - mauparlaríetz
+    - mauparlarien
+    passat compausat:
+    - auria mauparlat
+    - auries mauparlat
+    - aurie mauparlat
+    - auríem mauparlat
+    - auríetz mauparlat
+    - aurien mauparlat
+  imperatiu:
+    present:
+    - mauparla
+    - mauparles
+    - mauparle
+    - mauparlem
+    - mauparletz
+    - mauparlen
+    passat compausat:
+    - aja mauparlat
+    - ages mauparlat
+    - age mauparlat
+    - ajam mauparlat
+    - ajatz mauparlat
+    - agen mauparlat
+    imperfècte:
+    - mauparlèssa
+    - mauparlèsses
+    - mauparlèsse
+    - mauparlèssem
+    - mauparlèssetz
+    - mauparlèssen
+    plus-que-perfècte:
+    - auessa mauparlat
+    - auesses mauparlat
+    - auesse mauparlat
+    - auéssem mauparlat
+    - auéssetz mauparlat
+    - auessen mauparlat
+notes: ''

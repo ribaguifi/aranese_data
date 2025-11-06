@@ -1,0 +1,105 @@
+verb: mancar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - manqui
+    - manques
+    - manque
+    - mancam
+    - mancatz
+    - manquen
+    passat compausat:
+    - è mancat
+    - as mancat
+    - a mancat
+    - auem mancat
+    - auetz mancat
+    - an mancat
+    imperfècte:
+    - mancaua o mancava
+    - mancaues o mancaves
+    - mancaue o mancave
+    - mancàuem o mancàvem
+    - mancàuetz o mancàvetz
+    - mancauen o mancaven
+    plus-que-perfècte:
+    - auia mancat
+    - auies mancat
+    - auie mancat
+    - auíem mancat
+    - auíetz mancat
+    - auien mancat
+    preterit:
+    - manquè
+    - manquès o manquères
+    - manquèc
+    - manquèrem
+    - manquèretz
+    - manquèren
+    preterit anterior:
+    - auí mancat
+    - auís mancat
+    - auec mancat
+    - auérem mancat
+    - auéretz mancat
+    - auren mancat
+    futur:
+    - mancarè
+    - mancaràs
+    - mancarà
+    - mancaram
+    - mancaratz
+    - mancaràn
+    futur anterior:
+    - aurè mancat
+    - auràs mancat
+    - aurà mancat
+    - aurem mancat
+    - auretz mancat
+    - auràn mancat
+  subjunctiu:
+    present:
+    - mancaria
+    - mancaries
+    - mancarie
+    - mancaríem
+    - mancaríetz
+    - mancarien
+    passat compausat:
+    - auria mancat
+    - auries mancat
+    - aurie mancat
+    - auríem mancat
+    - auríetz mancat
+    - aurien mancat
+  imperatiu:
+    present:
+    - manca
+    - manques
+    - manque
+    - manquem
+    - manquetz
+    - manquen
+    passat compausat:
+    - aja mancat
+    - ages mancat
+    - age mancat
+    - ajam mancat
+    - ajatz mancat
+    - agen mancat
+    imperfècte:
+    - manquèssa
+    - manquèsses
+    - manquèsse
+    - manquèssem
+    - manquèssetz
+    - manquèssen
+    plus-que-perfècte:
+    - auessa mancat
+    - auesses mancat
+    - auesse mancat
+    - auéssem mancat
+    - auéssetz mancat
+    - auessen mancat
+notes: ''

@@ -1,0 +1,105 @@
+verb: mólher
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - molhi
+    - molhes
+    - molh
+    - molhem
+    - molhetz
+    - molhen
+    passat compausat:
+    - è molhut
+    - as molhut
+    - a molhut
+    - auem molhut
+    - auetz molhut
+    - an molhut
+    imperfècte:
+    - molhia o molheva
+    - molhies o molheves
+    - molhie o molheve
+    - molhíem o molhévem
+    - molhíetz o molhévetz
+    - molhien o molheven
+    plus-que-perfècte:
+    - auia molhut
+    - auies molhut
+    - auie molhut
+    - auíem molhut
+    - auíetz molhut
+    - auien molhut
+    preterit:
+    - molhí
+    - molhís o molheres
+    - molhec
+    - molhérem
+    - molhéretz
+    - molhéren
+    preterit anterior:
+    - auí molhut
+    - auís molhut
+    - auec molhut
+    - auérem molhut
+    - auéretz molhut
+    - auren molhut
+    futur:
+    - molherè
+    - molheràs
+    - molherà
+    - molheram
+    - molheratz
+    - molheràn
+    futur anterior:
+    - aurè molhut
+    - auràs molhut
+    - aurà molhut
+    - aurem molhut
+    - auretz molhut
+    - auràn molhut
+  subjunctiu:
+    present:
+    - molheria
+    - molheries
+    - molherie
+    - molheríem
+    - molheríetz
+    - molherien
+    passat compausat:
+    - auria molhut
+    - auries molhut
+    - aurie molhut
+    - auríem molhut
+    - auríetz molhut
+    - aurien molhut
+  imperatiu:
+    present:
+    - molha
+    - molhes
+    - molhe
+    - molham
+    - molhatz
+    - molhen
+    passat compausat:
+    - aja molhut
+    - ages molhut
+    - age molhut
+    - ajam molhut
+    - ajatz molhut
+    - agen molhut
+    imperfècte:
+    - molhessa
+    - molhesses
+    - molhesse
+    - molhéssem
+    - molhéssetz
+    - molhessen
+    plus-que-perfècte:
+    - auessa molhut
+    - auesses molhut
+    - auesse molhut
+    - auéssem molhut
+    - auéssetz molhut
+    - auessen molhut
+notes: ''

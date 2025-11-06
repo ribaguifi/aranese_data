@@ -1,0 +1,105 @@
+verb: fulminar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - fulmini
+    - fulmines
+    - fulmine
+    - fulminam
+    - fulminatz
+    - fulminen
+    passat compausat:
+    - è fulminat
+    - as fulminat
+    - a fulminat
+    - auem fulminat
+    - auetz fulminat
+    - an fulminat
+    imperfècte:
+    - fulminaua o fulminava
+    - fulminaues o fulminaves
+    - fulminaue o fulminave
+    - fulminàuem o fulminàvem
+    - fulminàuetz o fulminàvetz
+    - fulminauen o fulminaven
+    plus-que-perfècte:
+    - auia fulminat
+    - auies fulminat
+    - auie fulminat
+    - auíem fulminat
+    - auíetz fulminat
+    - auien fulminat
+    preterit:
+    - fulminè
+    - fulminès o fulminères
+    - fulminèc
+    - fulminèrem
+    - fulminèretz
+    - fulminèren
+    preterit anterior:
+    - auí fulminat
+    - auís fulminat
+    - auec fulminat
+    - auérem fulminat
+    - auéretz fulminat
+    - auren fulminat
+    futur:
+    - fulminarè
+    - fulminaràs
+    - fulminarà
+    - fulminaram
+    - fulminaratz
+    - fulminaràn
+    futur anterior:
+    - aurè fulminat
+    - auràs fulminat
+    - aurà fulminat
+    - aurem fulminat
+    - auretz fulminat
+    - auràn fulminat
+  subjunctiu:
+    present:
+    - fulminaria
+    - fulminaries
+    - fulminarie
+    - fulminaríem
+    - fulminaríetz
+    - fulminarien
+    passat compausat:
+    - auria fulminat
+    - auries fulminat
+    - aurie fulminat
+    - auríem fulminat
+    - auríetz fulminat
+    - aurien fulminat
+  imperatiu:
+    present:
+    - fulmina
+    - fulmines
+    - fulmine
+    - fulminem
+    - fulminetz
+    - fulminen
+    passat compausat:
+    - aja fulminat
+    - ages fulminat
+    - age fulminat
+    - ajam fulminat
+    - ajatz fulminat
+    - agen fulminat
+    imperfècte:
+    - fulminèssa
+    - fulminèsses
+    - fulminèsse
+    - fulminèssem
+    - fulminèssetz
+    - fulminèssen
+    plus-que-perfècte:
+    - auessa fulminat
+    - auesses fulminat
+    - auesse fulminat
+    - auéssem fulminat
+    - auéssetz fulminat
+    - auessen fulminat
+notes: ''

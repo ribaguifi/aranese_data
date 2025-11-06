@@ -1,0 +1,105 @@
+verb: frustrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - frustri
+    - frustres
+    - frustre
+    - frustram
+    - frustratz
+    - frustren
+    passat compausat:
+    - è frustrat
+    - as frustrat
+    - a frustrat
+    - auem frustrat
+    - auetz frustrat
+    - an frustrat
+    imperfècte:
+    - frustraua o frustrava
+    - frustraues o frustraves
+    - frustraue o frustrave
+    - frustràuem o frustràvem
+    - frustràuetz o frustràvetz
+    - frustrauen o frustraven
+    plus-que-perfècte:
+    - auia frustrat
+    - auies frustrat
+    - auie frustrat
+    - auíem frustrat
+    - auíetz frustrat
+    - auien frustrat
+    preterit:
+    - frustrè
+    - frustrès o frustrères
+    - frustrèc
+    - frustrèrem
+    - frustrèretz
+    - frustrèren
+    preterit anterior:
+    - auí frustrat
+    - auís frustrat
+    - auec frustrat
+    - auérem frustrat
+    - auéretz frustrat
+    - auren frustrat
+    futur:
+    - frustrarè
+    - frustraràs
+    - frustrarà
+    - frustraram
+    - frustraratz
+    - frustraràn
+    futur anterior:
+    - aurè frustrat
+    - auràs frustrat
+    - aurà frustrat
+    - aurem frustrat
+    - auretz frustrat
+    - auràn frustrat
+  subjunctiu:
+    present:
+    - frustraria
+    - frustraries
+    - frustrarie
+    - frustraríem
+    - frustraríetz
+    - frustrarien
+    passat compausat:
+    - auria frustrat
+    - auries frustrat
+    - aurie frustrat
+    - auríem frustrat
+    - auríetz frustrat
+    - aurien frustrat
+  imperatiu:
+    present:
+    - frustra
+    - frustres
+    - frustre
+    - frustrem
+    - frustretz
+    - frustren
+    passat compausat:
+    - aja frustrat
+    - ages frustrat
+    - age frustrat
+    - ajam frustrat
+    - ajatz frustrat
+    - agen frustrat
+    imperfècte:
+    - frustrèssa
+    - frustrèsses
+    - frustrèsse
+    - frustrèssem
+    - frustrèssetz
+    - frustrèssen
+    plus-que-perfècte:
+    - auessa frustrat
+    - auesses frustrat
+    - auesse frustrat
+    - auéssem frustrat
+    - auéssetz frustrat
+    - auessen frustrat
+notes: ''

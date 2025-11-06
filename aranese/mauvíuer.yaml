@@ -1,0 +1,105 @@
+verb: mauvíuer
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - mauviui o mauvisqui
+    - mauviues
+    - mauviu
+    - mauviuem
+    - mauviuetz
+    - mauviuen
+    passat compausat:
+    - è mauviscut o mauviuut
+    - as mauviscut o mauviuut
+    - a mauviscut o mauviuut
+    - auem mauviscut o mauviuut
+    - auetz mauviscut o mauviuut
+    - an mauviscut o mauviuut
+    imperfècte:
+    - mauviuia o mauviveva
+    - mauviuies o mauviveves
+    - mauviuie o mauviveve
+    - mauviuíem o mauvivévem
+    - mauviuíetz o mauvivévetz
+    - mauviuien o mauviveven
+    plus-que-perfècte:
+    - auia mauviscut o mauviuut
+    - auies mauviscut o mauviuut
+    - auie mauviscut o mauviuut
+    - auíem mauviscut o mauviuut
+    - auíetz mauviscut o mauviuut
+    - auien mauviscut o mauviuut
+    preterit:
+    - mauviuí o mauvisquí
+    - mauviuís o mauvisquís o mauvisqueres
+    - mauviuec
+    - mauviuérem o mauvisquérem
+    - mauviuéretz o mauvisquéretz
+    - mauviuéren o mauvisqueren
+    preterit anterior:
+    - auí mauviscut o mauviuut
+    - auís mauviscut o mauviuut
+    - auec mauviscut o mauviuut
+    - auérem mauviscut o mauviuut
+    - auéretz mauviscut o mauviuut
+    - auren mauviscut o mauviuut
+    futur:
+    - mauviuerè
+    - mauviueràs
+    - mauviuerà
+    - mauviueram
+    - mauviueratz
+    - mauviueràn
+    futur anterior:
+    - aurè mauviscut o mauviuut
+    - auràs mauviscut o mauviuut
+    - aurà mauviscut o mauviuut
+    - aurem mauviscut o mauviuut
+    - auretz mauviscut o mauviuut
+    - auràn mauviscut o mauviuut
+  subjunctiu:
+    present:
+    - mauviueria
+    - mauviueries
+    - mauviuerie
+    - mauviueríem
+    - mauviueríeuz
+    - mauviuerien
+    passat compausat:
+    - auria mauviscut o mauviuut
+    - auries mauviscut o mauviuut
+    - aurie mauviscut o mauviuut
+    - auríem mauviscut o mauviuut
+    - auríetz mauviscut o mauviuut
+    - aurien mauviscut o mauviuut
+  imperatiu:
+    present:
+    - mauvisca o mauviua
+    - mauvisques o mauviues
+    - mauvisque o mauviue
+    - mauviscam o mauviuam
+    - mauviscatz o mauviuatz
+    - mauvisquen o mauviuen
+    passat compausat:
+    - aja mauviscut o mauviuut
+    - ages mauviscut o mauviuut
+    - age mauviscut o mauviuut
+    - ajam mauviscut o mauviuut
+    - ajatz mauviscut o mauviuut
+    - agen mauviscut o mauviuut
+    imperfècte:
+    - mauviuessa o mauvisquessa
+    - mauviuesses o mauvisquesses
+    - mauviuesse o mauvisquesse
+    - mauviuéssem o mauvisquéssem
+    - mauviuéssetz o mauvisquéssetz
+    - mauviuessen o mauvisquessen
+    plus-que-perfècte:
+    - auessa mauviscut o mauviuut
+    - auesses mauviscut o mauviuut
+    - auesse mauviscut o mauviuut
+    - auéssem mauviscut o mauviuut
+    - auéssetz mauviscut o mauviuut
+    - auessen mauviscut o mauviuut
+notes: ''

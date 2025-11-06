@@ -1,0 +1,105 @@
+verb: menaçar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - menaci
+    - menaces
+    - menace
+    - menaçam
+    - menaçatz
+    - menacen
+    passat compausat:
+    - è menaçat
+    - as menaçat
+    - a menaçat
+    - auem menaçat
+    - auetz menaçat
+    - an menaçat
+    imperfècte:
+    - menaçaua o menaçava
+    - menaçaues o menaçaves
+    - menaçaue o menaçave
+    - menaçàuem o menaçàvem
+    - menaçàuetz o menaçàvetz
+    - menaçauen o menaçaven
+    plus-que-perfècte:
+    - auia menaçat
+    - auies menaçat
+    - auie menaçat
+    - auíem menaçat
+    - auíetz menaçat
+    - auien menaçat
+    preterit:
+    - menacè
+    - menacès o menacères
+    - menacèc
+    - menacèrem
+    - menacèretz
+    - menacèren
+    preterit anterior:
+    - auí menaçat
+    - auís menaçat
+    - auec menaçat
+    - auérem menaçat
+    - auéretz menaçat
+    - auren menaçat
+    futur:
+    - menaçarè
+    - menaçaràs
+    - menaçarà
+    - menaçaram
+    - menaçaratz
+    - menaçaràn
+    futur anterior:
+    - aurè menaçat
+    - auràs menaçat
+    - aurà menaçat
+    - aurem menaçat
+    - auretz menaçat
+    - auràn menaçat
+  subjunctiu:
+    present:
+    - menaçaria
+    - menaçaries
+    - menaçarie
+    - menaçaríem
+    - menaçaríetz
+    - menaçarien
+    passat compausat:
+    - auria menaçat
+    - auries menaçat
+    - aurie menaçat
+    - auríem menaçat
+    - auríetz menaçat
+    - aurien menaçat
+  imperatiu:
+    present:
+    - menaça
+    - menaces
+    - menace
+    - menacem
+    - menacetz
+    - menacen
+    passat compausat:
+    - aja menaçat
+    - ages menaçat
+    - age menaçat
+    - ajam menaçat
+    - ajatz menaçat
+    - agen menaçat
+    imperfècte:
+    - menacèssa
+    - menacèsses
+    - menacèsse
+    - menacèssem
+    - menacèssetz
+    - menacèssen
+    plus-que-perfècte:
+    - auessa menaçat
+    - auesses menaçat
+    - auesse menaçat
+    - auéssem menaçat
+    - auéssetz menaçat
+    - auessen menaçat
+notes: ''

@@ -1,0 +1,105 @@
+verb: petrificar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - petrifiqui
+    - petrifiques
+    - petrifique
+    - petrificam
+    - petrificatz
+    - petrifiquen
+    passat compausat:
+    - è petrificat
+    - as petrificat
+    - a petrificat
+    - auem petrificat
+    - auetz petrificat
+    - an petrificat
+    imperfècte:
+    - petrificaua o petrificava
+    - petrificaues o petrificaves
+    - petrificaue o petrificave
+    - petrificàuem o petrificàvem
+    - petrificàuetz o petrificàvetz
+    - petrificauen o petrificaven
+    plus-que-perfècte:
+    - auia petrificat
+    - auies petrificat
+    - auie petrificat
+    - auíem petrificat
+    - auíetz petrificat
+    - auien petrificat
+    preterit:
+    - petrifiquè
+    - petrifiquès o petrifiquères
+    - petrifiquèc
+    - petrifiquèrem
+    - petrifiquèretz
+    - petrifiquèren
+    preterit anterior:
+    - auí petrificat
+    - auís petrificat
+    - auec petrificat
+    - auérem petrificat
+    - auéretz petrificat
+    - auren petrificat
+    futur:
+    - petrificarè
+    - petrificaràs
+    - petrificarà
+    - petrificaram
+    - petrificaratz
+    - petrificaràn
+    futur anterior:
+    - aurè petrificat
+    - auràs petrificat
+    - aurà petrificat
+    - aurem petrificat
+    - auretz petrificat
+    - auràn petrificat
+  subjunctiu:
+    present:
+    - petrificaria
+    - petrificaries
+    - petrificarie
+    - petrificaríem
+    - petrificaríetz
+    - petrificarien
+    passat compausat:
+    - auria petrificat
+    - auries petrificat
+    - aurie petrificat
+    - auríem petrificat
+    - auríetz petrificat
+    - aurien petrificat
+  imperatiu:
+    present:
+    - petrifica
+    - petrifiques
+    - petrifique
+    - petrifiquem
+    - petrifiquetz
+    - petrifiquen
+    passat compausat:
+    - aja petrificat
+    - ages petrificat
+    - age petrificat
+    - ajam petrificat
+    - ajatz petrificat
+    - agen petrificat
+    imperfècte:
+    - petrifiquèssa
+    - petrifiquèsses
+    - petrifiquèsse
+    - petrifiquèssem
+    - petrifiquèssetz
+    - petrifiquèssen
+    plus-que-perfècte:
+    - auessa petrificat
+    - auesses petrificat
+    - auesse petrificat
+    - auéssem petrificat
+    - auéssetz petrificat
+    - auessen petrificat
+notes: ''

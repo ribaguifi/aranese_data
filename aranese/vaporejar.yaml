@@ -1,0 +1,105 @@
+verb: vaporejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - vaporegi
+    - vaporeges
+    - vaporege
+    - vaporejam
+    - vaporejatz
+    - vaporegen
+    passat compausat:
+    - è vaporejat
+    - as vaporejat
+    - a vaporejat
+    - auem vaporejat
+    - auetz vaporejat
+    - an vaporejat
+    imperfècte:
+    - vaporejaua o vaporejava
+    - vaporejaues o vaporejaves
+    - vaporejaue o vaporejave
+    - vaporejàuem o vaporejàvem
+    - vaporejàuetz o vaporejàvetz
+    - vaporejauen o vaporejaven
+    plus-que-perfècte:
+    - auia vaporejat
+    - auies vaporejat
+    - auie vaporejat
+    - auíem vaporejat
+    - auíetz vaporejat
+    - auien vaporejat
+    preterit:
+    - vaporegè
+    - vaporegès o vaporegères
+    - vaporegèc
+    - vaporegèrem
+    - vaporegèretz
+    - vaporegèren
+    preterit anterior:
+    - auí vaporejat
+    - auís vaporejat
+    - auec vaporejat
+    - auérem vaporejat
+    - auéretz vaporejat
+    - auren vaporejat
+    futur:
+    - vaporejarè
+    - vaporejaràs
+    - vaporejarà
+    - vaporejaram
+    - vaporejaratz
+    - vaporejaràn
+    futur anterior:
+    - aurè vaporejat
+    - auràs vaporejat
+    - aurà vaporejat
+    - aurem vaporejat
+    - auretz vaporejat
+    - auràn vaporejat
+  subjunctiu:
+    present:
+    - vaporejaria
+    - vaporejaries
+    - vaporejarie
+    - vaporejaríem
+    - vaporejaríetz
+    - vaporejarien
+    passat compausat:
+    - auria vaporejat
+    - auries vaporejat
+    - aurie vaporejat
+    - auríem vaporejat
+    - auríetz vaporejat
+    - aurien vaporejat
+  imperatiu:
+    present:
+    - vaporeja
+    - vaporeges
+    - vaporege
+    - vaporegem
+    - vaporegetz
+    - vaporegen
+    passat compausat:
+    - aja vaporejat
+    - ages vaporejat
+    - age vaporejat
+    - ajam vaporejat
+    - ajatz vaporejat
+    - agen vaporejat
+    imperfècte:
+    - vaporegèssa
+    - vaporegèsses
+    - vaporegèsse
+    - vaporegèssem
+    - vaporegèssetz
+    - vaporegèssen
+    plus-que-perfècte:
+    - auessa vaporejat
+    - auesses vaporejat
+    - auesse vaporejat
+    - auéssem vaporejat
+    - auéssetz vaporejat
+    - auessen vaporejat
+notes: ''

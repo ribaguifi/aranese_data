@@ -1,0 +1,105 @@
+verb: gravitar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - graviti
+    - gravites
+    - gravite
+    - gravitam
+    - gravitatz
+    - graviten
+    passat compausat:
+    - è gravitat
+    - as gravitat
+    - a gravitat
+    - auem gravitat
+    - auetz gravitat
+    - an gravitat
+    imperfècte:
+    - gravitaua o gravitava
+    - gravitaues o gravitaves
+    - gravitaue o gravitave
+    - gravitàuem o gravitàvem
+    - gravitàuetz o gravitàvetz
+    - gravitauen o gravitaven
+    plus-que-perfècte:
+    - auia gravitat
+    - auies gravitat
+    - auie gravitat
+    - auíem gravitat
+    - auíetz gravitat
+    - auien gravitat
+    preterit:
+    - gravitè
+    - gravitès o gravitères
+    - gravitèc
+    - gravitèrem
+    - gravitèretz
+    - gravitèren
+    preterit anterior:
+    - auí gravitat
+    - auís gravitat
+    - auec gravitat
+    - auérem gravitat
+    - auéretz gravitat
+    - auren gravitat
+    futur:
+    - gravitarè
+    - gravitaràs
+    - gravitarà
+    - gravitaram
+    - gravitaratz
+    - gravitaràn
+    futur anterior:
+    - aurè gravitat
+    - auràs gravitat
+    - aurà gravitat
+    - aurem gravitat
+    - auretz gravitat
+    - auràn gravitat
+  subjunctiu:
+    present:
+    - gravitaria
+    - gravitaries
+    - gravitarie
+    - gravitaríem
+    - gravitaríetz
+    - gravitarien
+    passat compausat:
+    - auria gravitat
+    - auries gravitat
+    - aurie gravitat
+    - auríem gravitat
+    - auríetz gravitat
+    - aurien gravitat
+  imperatiu:
+    present:
+    - gravita
+    - gravites
+    - gravite
+    - gravitem
+    - gravitetz
+    - graviten
+    passat compausat:
+    - aja gravitat
+    - ages gravitat
+    - age gravitat
+    - ajam gravitat
+    - ajatz gravitat
+    - agen gravitat
+    imperfècte:
+    - gravitèssa
+    - gravitèsses
+    - gravitèsse
+    - gravitèssem
+    - gravitèssetz
+    - gravitèssen
+    plus-que-perfècte:
+    - auessa gravitat
+    - auesses gravitat
+    - auesse gravitat
+    - auéssem gravitat
+    - auéssetz gravitat
+    - auessen gravitat
+notes: ''

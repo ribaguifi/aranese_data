@@ -1,0 +1,105 @@
+verb: abolir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - abolisqui
+    - abolisses
+    - abolís
+    - abolim
+    - abolitz
+    - abolissen
+    passat compausat:
+    - è abolit
+    - as abolit
+    - a abolit
+    - auem abolit
+    - auetz abolit
+    - an abolit
+    imperfècte:
+    - abolia o aboliva
+    - abolies o abolives
+    - abolie o abolive
+    - abolíem o abolívem
+    - abolíetz o abolívetz
+    - abolien o aboliven
+    plus-que-perfècte:
+    - auia abolit
+    - auies abolit
+    - auie abolit
+    - auíem abolit
+    - auíetz abolit
+    - auien abolit
+    preterit:
+    - abolí
+    - abolís o abolires
+    - abolic
+    - abolírem
+    - abolíretz
+    - aboliren
+    preterit anterior:
+    - auí abolit
+    - auís abolit
+    - auec abolit
+    - auérem abolit
+    - auéretz abolit
+    - auren abolit
+    futur:
+    - abolirè
+    - aboliràs
+    - abolirà
+    - aboliram
+    - aboliratz
+    - aboliràn
+    futur anterior:
+    - aurè abolit
+    - auràs abolit
+    - aurà abolit
+    - aurem abolit
+    - auretz abolit
+    - auràn abolit
+  subjunctiu:
+    present:
+    - aboliria
+    - aboliries
+    - abolirie
+    - aboliríem
+    - aboliríetz
+    - abolirien
+    passat compausat:
+    - auria abolit
+    - auries abolit
+    - aurie abolit
+    - auríem abolit
+    - auríetz abolit
+    - aurien abolit
+  imperatiu:
+    present:
+    - abolisca
+    - abolisques
+    - abolisque
+    - aboligam
+    - aboligatz
+    - abolisquen
+    passat compausat:
+    - aja abolit
+    - ages abolit
+    - age abolit
+    - ajam abolit
+    - ajatz abolit
+    - agen abolit
+    imperfècte:
+    - abolissa
+    - abolisses
+    - abolisse
+    - abolíssem
+    - abolíssetz
+    - abolissen
+    plus-que-perfècte:
+    - auessa abolit
+    - auesses abolit
+    - auesse abolit
+    - auéssem abolit
+    - auéssetz abolit
+    - auessen abolit
+notes: ''

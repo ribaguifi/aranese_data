@@ -1,0 +1,105 @@
+verb: anestesiar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - anestèsii
+    - anestèsies
+    - anestèsie
+    - anestesiam
+    - anestesiatz
+    - anestèsien
+    passat compausat:
+    - è anestesiat
+    - as anestesiat
+    - a anestesiat
+    - auem anestesiat
+    - auetz anestesiat
+    - an anestesiat
+    imperfècte:
+    - anestesiaua o anestesiava
+    - anestesiaues o anestesiaves
+    - anestesiaue o anestesiave
+    - anestesiàuem o anestesiàvem
+    - anestesiàuetz o anestesiàvetz
+    - anestesiauen o anestesiaven
+    plus-que-perfècte:
+    - auia anestesiat
+    - auies anestesiat
+    - auie anestesiat
+    - auíem anestesiat
+    - auíetz anestesiat
+    - auien anestesiat
+    preterit:
+    - anestesiè
+    - anestesiès o anestesières
+    - anestesièc
+    - anestesièrem
+    - anestesièretz
+    - anestesièren
+    preterit anterior:
+    - auí anestesiat
+    - auís anestesiat
+    - auec anestesiat
+    - auérem anestesiat
+    - auéretz anestesiat
+    - auren anestesiat
+    futur:
+    - anestesiarè
+    - anestesiaràs
+    - anestesiarà
+    - anestesiaram
+    - anestesiaratz
+    - anestesiaràn
+    futur anterior:
+    - aurè anestesiat
+    - auràs anestesiat
+    - aurà anestesiat
+    - aurem anestesiat
+    - auretz anestesiat
+    - auràn anestesiat
+  subjunctiu:
+    present:
+    - anestesiaria
+    - anestesiaries
+    - anestesiarie
+    - anestesiaríem
+    - anestesiaríetz
+    - anestesiarien
+    passat compausat:
+    - auria anestesiat
+    - auries anestesiat
+    - aurie anestesiat
+    - auríem anestesiat
+    - auríetz anestesiat
+    - aurien anestesiat
+  imperatiu:
+    present:
+    - anestèsia
+    - anestèsies
+    - anestèsie
+    - anestesiem
+    - anestesietz
+    - anestèsien
+    passat compausat:
+    - aja anestesiat
+    - ages anestesiat
+    - age anestesiat
+    - ajam anestesiat
+    - ajatz anestesiat
+    - agen anestesiat
+    imperfècte:
+    - anestesièssa
+    - anestesièsses
+    - anestesièsse
+    - anestesièssem
+    - anestesièssetz
+    - anestesièssen
+    plus-que-perfècte:
+    - auessa anestesiat
+    - auesses anestesiat
+    - auesse anestesiat
+    - auéssem anestesiat
+    - auéssetz anestesiat
+    - auessen anestesiat
+notes: ''

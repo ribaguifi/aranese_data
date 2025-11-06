@@ -1,0 +1,105 @@
+verb: netejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - netegi
+    - neteges
+    - netege
+    - netejam
+    - netejatz
+    - netegen
+    passat compausat:
+    - è netejat
+    - as netejat
+    - a netejat
+    - auem netejat
+    - auetz netejat
+    - an netejat
+    imperfècte:
+    - netejaua o netejava
+    - netejaues o netejaves
+    - netejaue o netejave
+    - netejàuem o netejàvem
+    - netejàuetz o netejàvetz
+    - netejauen o netejaven
+    plus-que-perfècte:
+    - auia netejat
+    - auies netejat
+    - auie netejat
+    - auíem netejat
+    - auíetz netejat
+    - auien netejat
+    preterit:
+    - netegè
+    - netegès o netegères
+    - netegèc
+    - netegèrem
+    - netegèretz
+    - netegèren
+    preterit anterior:
+    - auí netejat
+    - auís netejat
+    - auec netejat
+    - auérem netejat
+    - auéretz netejat
+    - auren netejat
+    futur:
+    - netejarè
+    - netejaràs
+    - netejarà
+    - netejaram
+    - netejaratz
+    - netejaràn
+    futur anterior:
+    - aurè netejat
+    - auràs netejat
+    - aurà netejat
+    - aurem netejat
+    - auretz netejat
+    - auràn netejat
+  subjunctiu:
+    present:
+    - netejaria
+    - netejaries
+    - netejarie
+    - netejaríem
+    - netejaríetz
+    - netejarien
+    passat compausat:
+    - auria netejat
+    - auries netejat
+    - aurie netejat
+    - auríem netejat
+    - auríetz netejat
+    - aurien netejat
+  imperatiu:
+    present:
+    - neteja
+    - neteges
+    - netege
+    - netegem
+    - netegetz
+    - netegen
+    passat compausat:
+    - aja netejat
+    - ages netejat
+    - age netejat
+    - ajam netejat
+    - ajatz netejat
+    - agen netejat
+    imperfècte:
+    - netegèssa
+    - netegèsses
+    - netegèsse
+    - netegèssem
+    - netegèssetz
+    - netegèssen
+    plus-que-perfècte:
+    - auessa netejat
+    - auesses netejat
+    - auesse netejat
+    - auéssem netejat
+    - auéssetz netejat
+    - auessen netejat
+notes: ''

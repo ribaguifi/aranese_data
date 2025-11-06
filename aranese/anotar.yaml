@@ -1,0 +1,105 @@
+verb: anotar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - anòti
+    - anòtes
+    - anòte
+    - anotam
+    - anotatz
+    - anòten
+    passat compausat:
+    - è anotat
+    - as anotat
+    - a anotat
+    - auem anotat
+    - auetz anotat
+    - an anotat
+    imperfècte:
+    - anotaua o anotava
+    - anotaues o anotaves
+    - anotaue o anotave
+    - anotàuem o anotàvem
+    - anotàuetz o anotàvetz
+    - anotauen o anotaven
+    plus-que-perfècte:
+    - auia anotat
+    - auies anotat
+    - auie anotat
+    - auíem anotat
+    - auíetz anotat
+    - auien anotat
+    preterit:
+    - anotè
+    - anotès o anotères
+    - anotèc
+    - anotèrem
+    - anotèretz
+    - anotèren
+    preterit anterior:
+    - auí anotat
+    - auís anotat
+    - auec anotat
+    - auérem anotat
+    - auéretz anotat
+    - auren anotat
+    futur:
+    - anotarè
+    - anotaràs
+    - anotarà
+    - anotaram
+    - anotaratz
+    - anotaràn
+    futur anterior:
+    - aurè anotat
+    - auràs anotat
+    - aurà anotat
+    - aurem anotat
+    - auretz anotat
+    - auràn anotat
+  subjunctiu:
+    present:
+    - anotaria
+    - anotaries
+    - anotarie
+    - anotaríem
+    - anotaríetz
+    - anotarien
+    passat compausat:
+    - auria anotat
+    - auries anotat
+    - aurie anotat
+    - auríem anotat
+    - auríetz anotat
+    - aurien anotat
+  imperatiu:
+    present:
+    - anòta
+    - anòtes
+    - anòte
+    - anotem
+    - anotetz
+    - anòten
+    passat compausat:
+    - aja anotat
+    - ages anotat
+    - age anotat
+    - ajam anotat
+    - ajatz anotat
+    - agen anotat
+    imperfècte:
+    - anotèssa
+    - anotèsses
+    - anotèsse
+    - anotèssem
+    - anotèssetz
+    - anotèssen
+    plus-que-perfècte:
+    - auessa anotat
+    - auesses anotat
+    - auesse anotat
+    - auéssem anotat
+    - auéssetz anotat
+    - auessen anotat
+notes: ''

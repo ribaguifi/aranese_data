@@ -1,0 +1,105 @@
+verb: venerar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - venèri
+    - venères
+    - venère
+    - veneram
+    - veneratz
+    - venèren
+    passat compausat:
+    - è venerat
+    - as venerat
+    - a venerat
+    - auem venerat
+    - auetz venerat
+    - an venerat
+    imperfècte:
+    - veneraua o venerava
+    - veneraues o veneraves
+    - veneraue o venerave
+    - veneràuem o veneràvem
+    - veneràuetz o veneràvetz
+    - venerauen o veneraven
+    plus-que-perfècte:
+    - auia venerat
+    - auies venerat
+    - auie venerat
+    - auíem venerat
+    - auíetz venerat
+    - auien venerat
+    preterit:
+    - venerè
+    - venerès o venerères
+    - venerèc
+    - venerèrem
+    - venerèretz
+    - venerèren
+    preterit anterior:
+    - auí venerat
+    - auís venerat
+    - auec venerat
+    - auérem venerat
+    - auéretz venerat
+    - auren venerat
+    futur:
+    - venerarè
+    - veneraràs
+    - venerarà
+    - veneraram
+    - veneraratz
+    - veneraràn
+    futur anterior:
+    - aurè venerat
+    - auràs venerat
+    - aurà venerat
+    - aurem venerat
+    - auretz venerat
+    - auràn venerat
+  subjunctiu:
+    present:
+    - veneraria
+    - veneraries
+    - venerarie
+    - veneraríem
+    - veneraríetz
+    - venerarien
+    passat compausat:
+    - auria venerat
+    - auries venerat
+    - aurie venerat
+    - auríem venerat
+    - auríetz venerat
+    - aurien venerat
+  imperatiu:
+    present:
+    - venèra
+    - venères
+    - venère
+    - venerem
+    - veneretz
+    - venèren
+    passat compausat:
+    - aja venerat
+    - ages venerat
+    - age venerat
+    - ajam venerat
+    - ajatz venerat
+    - agen venerat
+    imperfècte:
+    - venerèssa
+    - venerèsses
+    - venerèsse
+    - venerèssem
+    - venerèssetz
+    - venerèssen
+    plus-que-perfècte:
+    - auessa venerat
+    - auesses venerat
+    - auesse venerat
+    - auéssem venerat
+    - auéssetz venerat
+    - auessen venerat
+notes: ''

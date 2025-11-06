@@ -1,0 +1,105 @@
+verb: manifestar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - manifèsti
+    - manifèstes
+    - manifèste
+    - manifestam
+    - manifestatz
+    - manifèsten
+    passat compausat:
+    - è manifestat
+    - as manifestat
+    - a manifestat
+    - auem manifestat
+    - auetz manifestat
+    - an manifestat
+    imperfècte:
+    - manifestaua o manifestava
+    - manifestaues o manifestaves
+    - manifestaue o manifestave
+    - manifestàuem o manifestàvem
+    - manifestàuetz o manifestàvetz
+    - manifestauen o manifestaven
+    plus-que-perfècte:
+    - auia manifestat
+    - auies manifestat
+    - auie manifestat
+    - auíem manifestat
+    - auíetz manifestat
+    - auien manifestat
+    preterit:
+    - manifestè
+    - manifestès o manifestères
+    - manifestèc
+    - manifestèrem
+    - manifestèretz
+    - manifestèren
+    preterit anterior:
+    - auí manifestat
+    - auís manifestat
+    - auec manifestat
+    - auérem manifestat
+    - auéretz manifestat
+    - auren manifestat
+    futur:
+    - manifestarè
+    - manifestaràs
+    - manifestarà
+    - manifestaram
+    - manifestaratz
+    - manifestaràn
+    futur anterior:
+    - aurè manifestat
+    - auràs manifestat
+    - aurà manifestat
+    - aurem manifestat
+    - auretz manifestat
+    - auràn manifestat
+  subjunctiu:
+    present:
+    - manifestaria
+    - manifestaries
+    - manifestarie
+    - manifestaríem
+    - manifestaríetz
+    - manifestarien
+    passat compausat:
+    - auria manifestat
+    - auries manifestat
+    - aurie manifestat
+    - auríem manifestat
+    - auríetz manifestat
+    - aurien manifestat
+  imperatiu:
+    present:
+    - manifèsta
+    - manifèstes
+    - manifèste
+    - manifestem
+    - manifestetz
+    - manifèsten
+    passat compausat:
+    - aja manifestat
+    - ages manifestat
+    - age manifestat
+    - ajam manifestat
+    - ajatz manifestat
+    - agen manifestat
+    imperfècte:
+    - manifestèssa
+    - manifestèsses
+    - manifestèsse
+    - manifestèssem
+    - manifestèssetz
+    - manifestèssen
+    plus-que-perfècte:
+    - auessa manifestat
+    - auesses manifestat
+    - auesse manifestat
+    - auéssem manifestat
+    - auéssetz manifestat
+    - auessen manifestat
+notes: ''

@@ -1,0 +1,105 @@
+verb: constatar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - constati
+    - constates
+    - constate
+    - constatam
+    - constatatz
+    - constaten
+    passat compausat:
+    - è constatat
+    - as constatat
+    - a constatat
+    - auem constatat
+    - auetz constatat
+    - an constatat
+    imperfècte:
+    - constataua o constatava
+    - constataues o constataves
+    - constataue o constatave
+    - constatàuem o constatàvem
+    - constatàuetz o constatàvetz
+    - constatauen o constataven
+    plus-que-perfècte:
+    - auia constatat
+    - auies constatat
+    - auie constatat
+    - auíem constatat
+    - auíetz constatat
+    - auien constatat
+    preterit:
+    - constatè
+    - constatès o constatères
+    - constatèc
+    - constatèrem
+    - constatèretz
+    - constatèren
+    preterit anterior:
+    - auí constatat
+    - auís constatat
+    - auec constatat
+    - auérem constatat
+    - auéretz constatat
+    - auren constatat
+    futur:
+    - constatarè
+    - constataràs
+    - constatarà
+    - constataram
+    - constataratz
+    - constataràn
+    futur anterior:
+    - aurè constatat
+    - auràs constatat
+    - aurà constatat
+    - aurem constatat
+    - auretz constatat
+    - auràn constatat
+  subjunctiu:
+    present:
+    - constataria
+    - constataries
+    - constatarie
+    - constataríem
+    - constataríetz
+    - constatarien
+    passat compausat:
+    - auria constatat
+    - auries constatat
+    - aurie constatat
+    - auríem constatat
+    - auríetz constatat
+    - aurien constatat
+  imperatiu:
+    present:
+    - constata
+    - constates
+    - constate
+    - constatem
+    - constatetz
+    - constaten
+    passat compausat:
+    - aja constatat
+    - ages constatat
+    - age constatat
+    - ajam constatat
+    - ajatz constatat
+    - agen constatat
+    imperfècte:
+    - constatèssa
+    - constatèsses
+    - constatèsse
+    - constatèssem
+    - constatèssetz
+    - constatèssen
+    plus-que-perfècte:
+    - auessa constatat
+    - auesses constatat
+    - auesse constatat
+    - auéssem constatat
+    - auéssetz constatat
+    - auessen constatat
+notes: ''

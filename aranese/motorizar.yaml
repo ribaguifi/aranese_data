@@ -1,0 +1,105 @@
+verb: motorizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - motorizi
+    - motorizes
+    - motorize
+    - motorizam
+    - motorizatz
+    - motorizen
+    passat compausat:
+    - è motorizat
+    - as motorizat
+    - a motorizat
+    - auem motorizat
+    - auetz motorizat
+    - an motorizat
+    imperfècte:
+    - motorizaua o motorizava
+    - motorizaues o motorizaves
+    - motorizaue o motorizave
+    - motorizàuem o motorizàvem
+    - motorizàuetz o motorizàvetz
+    - motorizauen o motorizaven
+    plus-que-perfècte:
+    - auia motorizat
+    - auies motorizat
+    - auie motorizat
+    - auíem motorizat
+    - auíetz motorizat
+    - auien motorizat
+    preterit:
+    - motorizè
+    - motorizès o motorizères
+    - motorizèc
+    - motorizèrem
+    - motorizèretz
+    - motorizèren
+    preterit anterior:
+    - auí motorizat
+    - auís motorizat
+    - auec motorizat
+    - auérem motorizat
+    - auéretz motorizat
+    - auren motorizat
+    futur:
+    - motorizarè
+    - motorizaràs
+    - motorizarà
+    - motorizaram
+    - motorizaratz
+    - motorizaràn
+    futur anterior:
+    - aurè motorizat
+    - auràs motorizat
+    - aurà motorizat
+    - aurem motorizat
+    - auretz motorizat
+    - auràn motorizat
+  subjunctiu:
+    present:
+    - motorizaria
+    - motorizaries
+    - motorizarie
+    - motorizaríem
+    - motorizaríetz
+    - motorizarien
+    passat compausat:
+    - auria motorizat
+    - auries motorizat
+    - aurie motorizat
+    - auríem motorizat
+    - auríetz motorizat
+    - aurien motorizat
+  imperatiu:
+    present:
+    - motoriza
+    - motorizes
+    - motorize
+    - motorizem
+    - motorizetz
+    - motorizen
+    passat compausat:
+    - aja motorizat
+    - ages motorizat
+    - age motorizat
+    - ajam motorizat
+    - ajatz motorizat
+    - agen motorizat
+    imperfècte:
+    - motorizèssa
+    - motorizèsses
+    - motorizèsse
+    - motorizèssem
+    - motorizèssetz
+    - motorizèssen
+    plus-que-perfècte:
+    - auessa motorizat
+    - auesses motorizat
+    - auesse motorizat
+    - auéssem motorizat
+    - auéssetz motorizat
+    - auessen motorizat
+notes: ''

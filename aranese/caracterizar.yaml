@@ -1,0 +1,105 @@
+verb: caracterizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - caracterizi
+    - caracterizes
+    - caracterize
+    - caracterizam
+    - caracterizatz
+    - caracterizen
+    passat compausat:
+    - è caracterizat
+    - as caracterizat
+    - a caracterizat
+    - auem caracterizat
+    - auetz caracterizat
+    - an caracterizat
+    imperfècte:
+    - caracterizaua o caracterizava
+    - caracterizaues o caracterizaves
+    - caracterizaue o caracterizave
+    - caracterizàuem o caracterizàvem
+    - caracterizàuetz o caracterizàvetz
+    - caracterizauen o caracterizaven
+    plus-que-perfècte:
+    - auia caracterizat
+    - auies caracterizat
+    - auie caracterizat
+    - auíem caracterizat
+    - auíetz caracterizat
+    - auien caracterizat
+    preterit:
+    - caracterizè
+    - caracterizès o caracterizères
+    - caracterizèc
+    - caracterizèrem
+    - caracterizèretz
+    - caracterizèren
+    preterit anterior:
+    - auí caracterizat
+    - auís caracterizat
+    - auec caracterizat
+    - auérem caracterizat
+    - auéretz caracterizat
+    - auren caracterizat
+    futur:
+    - caracterizarè
+    - caracterizaràs
+    - caracterizarà
+    - caracterizaram
+    - caracterizaratz
+    - caracterizaràn
+    futur anterior:
+    - aurè caracterizat
+    - auràs caracterizat
+    - aurà caracterizat
+    - aurem caracterizat
+    - auretz caracterizat
+    - auràn caracterizat
+  subjunctiu:
+    present:
+    - caracterizaria
+    - caracterizaries
+    - caracterizarie
+    - caracterizaríem
+    - caracterizaríetz
+    - caracterizarien
+    passat compausat:
+    - auria caracterizat
+    - auries caracterizat
+    - aurie caracterizat
+    - auríem caracterizat
+    - auríetz caracterizat
+    - aurien caracterizat
+  imperatiu:
+    present:
+    - caracteriza
+    - caracterizes
+    - caracterize
+    - caracterizem
+    - caracterizetz
+    - caracterizen
+    passat compausat:
+    - aja caracterizat
+    - ages caracterizat
+    - age caracterizat
+    - ajam caracterizat
+    - ajatz caracterizat
+    - agen caracterizat
+    imperfècte:
+    - caracterizèssa
+    - caracterizèsses
+    - caracterizèsse
+    - caracterizèssem
+    - caracterizèssetz
+    - caracterizèssen
+    plus-que-perfècte:
+    - auessa caracterizat
+    - auesses caracterizat
+    - auesse caracterizat
+    - auéssem caracterizat
+    - auéssetz caracterizat
+    - auessen caracterizat
+notes: ''

@@ -1,0 +1,105 @@
+verb: guarnir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - guarnisqui
+    - guarnisses
+    - guarnís
+    - guarnim
+    - guarnitz
+    - guarnissen
+    passat compausat:
+    - è guarnit
+    - as guarnit
+    - a guarnit
+    - auem guarnit
+    - auetz guarnit
+    - an guarnit
+    imperfècte:
+    - guarnia o guarniva
+    - guarnies o guarnives
+    - guarnie o guarnive
+    - guarníem o guarnívem
+    - guarníetz o guarnívetz
+    - guarnien o guarniven
+    plus-que-perfècte:
+    - auia guarnit
+    - auies guarnit
+    - auie guarnit
+    - auíem guarnit
+    - auíetz guarnit
+    - auien guarnit
+    preterit:
+    - guarní
+    - guarnís o guarnires
+    - guarnic
+    - guarnírem
+    - guarníretz
+    - guarniren
+    preterit anterior:
+    - auí guarnit
+    - auís guarnit
+    - auec guarnit
+    - auérem guarnit
+    - auéretz guarnit
+    - auren guarnit
+    futur:
+    - guarnirè
+    - guarniràs
+    - guarnirà
+    - guarniram
+    - guarniratz
+    - guarniràn
+    futur anterior:
+    - aurè guarnit
+    - auràs guarnit
+    - aurà guarnit
+    - aurem guarnit
+    - auretz guarnit
+    - auràn guarnit
+  subjunctiu:
+    present:
+    - guarniria
+    - guarniries
+    - guarnirie
+    - guarniríem
+    - guarniríetz
+    - guarnirien
+    passat compausat:
+    - auria guarnit
+    - auries guarnit
+    - aurie guarnit
+    - auríem guarnit
+    - auríetz guarnit
+    - aurien guarnit
+  imperatiu:
+    present:
+    - guarnisca
+    - guarnisques
+    - guarnisque
+    - guarnigam
+    - guarnigatz
+    - guarnisquen
+    passat compausat:
+    - aja guarnit
+    - ages guarnit
+    - age guarnit
+    - ajam guarnit
+    - ajatz guarnit
+    - agen guarnit
+    imperfècte:
+    - guarnissa
+    - guarnisses
+    - guarnisse
+    - guarníssem
+    - guarníssetz
+    - guarnissen
+    plus-que-perfècte:
+    - auessa guarnit
+    - auesses guarnit
+    - auesse guarnit
+    - auéssem guarnit
+    - auéssetz guarnit
+    - auessen guarnit
+notes: ''

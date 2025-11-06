@@ -1,0 +1,105 @@
+verb: visualizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - visualizi
+    - visualizes
+    - visualize
+    - visualizam
+    - visualizatz
+    - visualizen
+    passat compausat:
+    - è visualizat
+    - as visualizat
+    - a visualizat
+    - auem visualizat
+    - auetz visualizat
+    - an visualizat
+    imperfècte:
+    - visualizaua o visualizava
+    - visualizaues o visualizaves
+    - visualizaue o visualizave
+    - visualizàuem o visualizàvem
+    - visualizàuetz o visualizàvetz
+    - visualizauen o visualizaven
+    plus-que-perfècte:
+    - auia visualizat
+    - auies visualizat
+    - auie visualizat
+    - auíem visualizat
+    - auíetz visualizat
+    - auien visualizat
+    preterit:
+    - visualizè
+    - visualizès o visualizères
+    - visualizèc
+    - visualizèrem
+    - visualizèretz
+    - visualizèren
+    preterit anterior:
+    - auí visualizat
+    - auís visualizat
+    - auec visualizat
+    - auérem visualizat
+    - auéretz visualizat
+    - auren visualizat
+    futur:
+    - visualizarè
+    - visualizaràs
+    - visualizarà
+    - visualizaram
+    - visualizaratz
+    - visualizaràn
+    futur anterior:
+    - aurè visualizat
+    - auràs visualizat
+    - aurà visualizat
+    - aurem visualizat
+    - auretz visualizat
+    - auràn visualizat
+  subjunctiu:
+    present:
+    - visualizaria
+    - visualizaries
+    - visualizarie
+    - visualizaríem
+    - visualizaríetz
+    - visualizarien
+    passat compausat:
+    - auria visualizat
+    - auries visualizat
+    - aurie visualizat
+    - auríem visualizat
+    - auríetz visualizat
+    - aurien visualizat
+  imperatiu:
+    present:
+    - visualiza
+    - visualizes
+    - visualize
+    - visualizem
+    - visualizetz
+    - visualizen
+    passat compausat:
+    - aja visualizat
+    - ages visualizat
+    - age visualizat
+    - ajam visualizat
+    - ajatz visualizat
+    - agen visualizat
+    imperfècte:
+    - visualizèssa
+    - visualizèsses
+    - visualizèsse
+    - visualizèssem
+    - visualizèssetz
+    - visualizèssen
+    plus-que-perfècte:
+    - auessa visualizat
+    - auesses visualizat
+    - auesse visualizat
+    - auéssem visualizat
+    - auéssetz visualizat
+    - auessen visualizat
+notes: ''

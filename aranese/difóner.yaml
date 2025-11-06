@@ -1,0 +1,105 @@
+verb: difóner
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - difoni
+    - difones
+    - difon
+    - difonem
+    - difonetz
+    - difonen
+    passat compausat:
+    - è difonut
+    - as difonut
+    - a difonut
+    - auem difonut
+    - auetz difonut
+    - an difonut
+    imperfècte:
+    - difonia o difoneva
+    - difonies o difoneves
+    - difonie o difoneve
+    - difoníem o difonévem
+    - difoníetz o difonévetz
+    - difonien o difoneven
+    plus-que-perfècte:
+    - auia difonut
+    - auies difonut
+    - auie difonut
+    - auíem difonut
+    - auíetz difonut
+    - auien difonut
+    preterit:
+    - difoní
+    - difonís o difoneres
+    - difonec
+    - difonérem
+    - difonéretz
+    - difonéren
+    preterit anterior:
+    - auí difonut
+    - auís difonut
+    - auec difonut
+    - auérem difonut
+    - auéretz difonut
+    - auren difonut
+    futur:
+    - difonerè
+    - difoneràs
+    - difonerà
+    - difoneram
+    - difoneratz
+    - difoneràn
+    futur anterior:
+    - aurè difonut
+    - auràs difonut
+    - aurà difonut
+    - aurem difonut
+    - auretz difonut
+    - auràn difonut
+  subjunctiu:
+    present:
+    - difoneria
+    - difoneries
+    - difonerie
+    - difoneríem
+    - difoneríetz
+    - difonerien
+    passat compausat:
+    - auria difonut
+    - auries difonut
+    - aurie difonut
+    - auríem difonut
+    - auríetz difonut
+    - aurien difonut
+  imperatiu:
+    present:
+    - difona
+    - difones
+    - difone
+    - difonam
+    - difonatz
+    - difonen
+    passat compausat:
+    - aja difonut
+    - ages difonut
+    - age difonut
+    - ajam difonut
+    - ajatz difonut
+    - agen difonut
+    imperfècte:
+    - difonessa
+    - difonesses
+    - difonesse
+    - difonéssem
+    - difonéssetz
+    - difonessen
+    plus-que-perfècte:
+    - auessa difonut
+    - auesses difonut
+    - auesse difonut
+    - auéssem difonut
+    - auéssetz difonut
+    - auessen difonut
+notes: ''

@@ -1,0 +1,105 @@
+verb: empuntalhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - empuntalhi
+    - empuntalhes
+    - empuntalhe
+    - empuntalham
+    - empuntalhatz
+    - empuntalhen
+    passat compausat:
+    - è empuntalhat
+    - as empuntalhat
+    - a empuntalhat
+    - auem empuntalhat
+    - auetz empuntalhat
+    - an empuntalhat
+    imperfècte:
+    - empuntalhaua o empuntalhava
+    - empuntalhaues o empuntalhaves
+    - empuntalhaue o empuntalhave
+    - empuntalhàuem o empuntalhàvem
+    - empuntalhàuetz o empuntalhàvetz
+    - empuntalhauen o empuntalhaven
+    plus-que-perfècte:
+    - auia empuntalhat
+    - auies empuntalhat
+    - auie empuntalhat
+    - auíem empuntalhat
+    - auíetz empuntalhat
+    - auien empuntalhat
+    preterit:
+    - empuntalhè
+    - empuntalhès o empuntalhères
+    - empuntalhèc
+    - empuntalhèrem
+    - empuntalhèretz
+    - empuntalhèren
+    preterit anterior:
+    - auí empuntalhat
+    - auís empuntalhat
+    - auec empuntalhat
+    - auérem empuntalhat
+    - auéretz empuntalhat
+    - auren empuntalhat
+    futur:
+    - empuntalharè
+    - empuntalharàs
+    - empuntalharà
+    - empuntalharam
+    - empuntalharatz
+    - empuntalharàn
+    futur anterior:
+    - aurè empuntalhat
+    - auràs empuntalhat
+    - aurà empuntalhat
+    - aurem empuntalhat
+    - auretz empuntalhat
+    - auràn empuntalhat
+  subjunctiu:
+    present:
+    - empuntalharia
+    - empuntalharies
+    - empuntalharie
+    - empuntalharíem
+    - empuntalharíetz
+    - empuntalharien
+    passat compausat:
+    - auria empuntalhat
+    - auries empuntalhat
+    - aurie empuntalhat
+    - auríem empuntalhat
+    - auríetz empuntalhat
+    - aurien empuntalhat
+  imperatiu:
+    present:
+    - empuntalha
+    - empuntalhes
+    - empuntalhe
+    - empuntalhem
+    - empuntalhetz
+    - empuntalhen
+    passat compausat:
+    - aja empuntalhat
+    - ages empuntalhat
+    - age empuntalhat
+    - ajam empuntalhat
+    - ajatz empuntalhat
+    - agen empuntalhat
+    imperfècte:
+    - empuntalhèssa
+    - empuntalhèsses
+    - empuntalhèsse
+    - empuntalhèssem
+    - empuntalhèssetz
+    - empuntalhèssen
+    plus-que-perfècte:
+    - auessa empuntalhat
+    - auesses empuntalhat
+    - auesse empuntalhat
+    - auéssem empuntalhat
+    - auéssetz empuntalhat
+    - auessen empuntalhat
+notes: ''

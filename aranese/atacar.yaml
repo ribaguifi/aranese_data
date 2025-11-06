@@ -1,0 +1,105 @@
+verb: atacar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ataqui
+    - ataques
+    - ataque
+    - atacam
+    - atacatz
+    - ataquen
+    passat compausat:
+    - è atacat
+    - as atacat
+    - a atacat
+    - auem atacat
+    - auetz atacat
+    - an atacat
+    imperfècte:
+    - atacaua o atacava
+    - atacaues o atacaves
+    - atacaue o atacave
+    - atacàuem o atacàvem
+    - atacàuetz o atacàvetz
+    - atacauen o atacaven
+    plus-que-perfècte:
+    - auia atacat
+    - auies atacat
+    - auie atacat
+    - auíem atacat
+    - auíetz atacat
+    - auien atacat
+    preterit:
+    - ataquè
+    - ataquès o ataquères
+    - ataquèc
+    - ataquèrem
+    - ataquèretz
+    - ataquèren
+    preterit anterior:
+    - auí atacat
+    - auís atacat
+    - auec atacat
+    - auérem atacat
+    - auéretz atacat
+    - auren atacat
+    futur:
+    - atacarè
+    - atacaràs
+    - atacarà
+    - atacaram
+    - atacaratz
+    - atacaràn
+    futur anterior:
+    - aurè atacat
+    - auràs atacat
+    - aurà atacat
+    - aurem atacat
+    - auretz atacat
+    - auràn atacat
+  subjunctiu:
+    present:
+    - atacaria
+    - atacaries
+    - atacarie
+    - atacaríem
+    - atacaríetz
+    - atacarien
+    passat compausat:
+    - auria atacat
+    - auries atacat
+    - aurie atacat
+    - auríem atacat
+    - auríetz atacat
+    - aurien atacat
+  imperatiu:
+    present:
+    - ataca
+    - ataques
+    - ataque
+    - ataquem
+    - ataquetz
+    - ataquen
+    passat compausat:
+    - aja atacat
+    - ages atacat
+    - age atacat
+    - ajam atacat
+    - ajatz atacat
+    - agen atacat
+    imperfècte:
+    - ataquèssa
+    - ataquèsses
+    - ataquèsse
+    - ataquèssem
+    - ataquèssetz
+    - ataquèssen
+    plus-que-perfècte:
+    - auessa atacat
+    - auesses atacat
+    - auesse atacat
+    - auéssem atacat
+    - auéssetz atacat
+    - auessen atacat
+notes: ''

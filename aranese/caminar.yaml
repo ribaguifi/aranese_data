@@ -1,0 +1,105 @@
+verb: caminar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - camini
+    - camines
+    - camine
+    - caminam
+    - caminatz
+    - caminen
+    passat compausat:
+    - è caminat
+    - as caminat
+    - a caminat
+    - auem caminat
+    - auetz caminat
+    - an caminat
+    imperfècte:
+    - caminaua o caminava
+    - caminaues o caminaves
+    - caminaue o caminave
+    - caminàuem o caminàvem
+    - caminàuetz o caminàvetz
+    - caminauen o caminaven
+    plus-que-perfècte:
+    - auia caminat
+    - auies caminat
+    - auie caminat
+    - auíem caminat
+    - auíetz caminat
+    - auien caminat
+    preterit:
+    - caminè
+    - caminès o caminères
+    - caminèc
+    - caminèrem
+    - caminèretz
+    - caminèren
+    preterit anterior:
+    - auí caminat
+    - auís caminat
+    - auec caminat
+    - auérem caminat
+    - auéretz caminat
+    - auren caminat
+    futur:
+    - caminarè
+    - caminaràs
+    - caminarà
+    - caminaram
+    - caminaratz
+    - caminaràn
+    futur anterior:
+    - aurè caminat
+    - auràs caminat
+    - aurà caminat
+    - aurem caminat
+    - auretz caminat
+    - auràn caminat
+  subjunctiu:
+    present:
+    - caminaria
+    - caminaries
+    - caminarie
+    - caminaríem
+    - caminaríetz
+    - caminarien
+    passat compausat:
+    - auria caminat
+    - auries caminat
+    - aurie caminat
+    - auríem caminat
+    - auríetz caminat
+    - aurien caminat
+  imperatiu:
+    present:
+    - camina
+    - camines
+    - camine
+    - caminem
+    - caminetz
+    - caminen
+    passat compausat:
+    - aja caminat
+    - ages caminat
+    - age caminat
+    - ajam caminat
+    - ajatz caminat
+    - agen caminat
+    imperfècte:
+    - caminèssa
+    - caminèsses
+    - caminèsse
+    - caminèssem
+    - caminèssetz
+    - caminèssen
+    plus-que-perfècte:
+    - auessa caminat
+    - auesses caminat
+    - auesse caminat
+    - auéssem caminat
+    - auéssetz caminat
+    - auessen caminat
+notes: ''

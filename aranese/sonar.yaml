@@ -1,0 +1,105 @@
+verb: sonar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - soni
+    - sones
+    - sone
+    - sonam
+    - sonatz
+    - sonen
+    passat compausat:
+    - è sonat
+    - as sonat
+    - a sonat
+    - auem sonat
+    - auetz sonat
+    - an sonat
+    imperfècte:
+    - sonaua o sonava
+    - sonaues o sonaves
+    - sonaue o sonave
+    - sonàuem o sonàvem
+    - sonàuetz o sonàvetz
+    - sonauen o sonaven
+    plus-que-perfècte:
+    - auia sonat
+    - auies sonat
+    - auie sonat
+    - auíem sonat
+    - auíetz sonat
+    - auien sonat
+    preterit:
+    - sonè
+    - sonès o sonères
+    - sonèc
+    - sonèrem
+    - sonèretz
+    - sonèren
+    preterit anterior:
+    - auí sonat
+    - auís sonat
+    - auec sonat
+    - auérem sonat
+    - auéretz sonat
+    - auren sonat
+    futur:
+    - sonarè
+    - sonaràs
+    - sonarà
+    - sonaram
+    - sonaratz
+    - sonaràn
+    futur anterior:
+    - aurè sonat
+    - auràs sonat
+    - aurà sonat
+    - aurem sonat
+    - auretz sonat
+    - auràn sonat
+  subjunctiu:
+    present:
+    - sonaria
+    - sonaries
+    - sonarie
+    - sonaríem
+    - sonaríetz
+    - sonarien
+    passat compausat:
+    - auria sonat
+    - auries sonat
+    - aurie sonat
+    - auríem sonat
+    - auríetz sonat
+    - aurien sonat
+  imperatiu:
+    present:
+    - sona
+    - sones
+    - sone
+    - sonem
+    - sonetz
+    - sonen
+    passat compausat:
+    - aja sonat
+    - ages sonat
+    - age sonat
+    - ajam sonat
+    - ajatz sonat
+    - agen sonat
+    imperfècte:
+    - sonèssa
+    - sonèsses
+    - sonèsse
+    - sonèssem
+    - sonèssetz
+    - sonèssen
+    plus-que-perfècte:
+    - auessa sonat
+    - auesses sonat
+    - auesse sonat
+    - auéssem sonat
+    - auéssetz sonat
+    - auessen sonat
+notes: ''

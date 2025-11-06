@@ -1,0 +1,105 @@
+verb: eliminar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - elimini
+    - elimines
+    - elimine
+    - eliminam
+    - eliminatz
+    - eliminen
+    passat compausat:
+    - è eliminat
+    - as eliminat
+    - a eliminat
+    - auem eliminat
+    - auetz eliminat
+    - an eliminat
+    imperfècte:
+    - eliminaua o eliminava
+    - eliminaues o eliminaves
+    - eliminaue o eliminave
+    - eliminàuem o eliminàvem
+    - eliminàuetz o eliminàvetz
+    - eliminauen o eliminaven
+    plus-que-perfècte:
+    - auia eliminat
+    - auies eliminat
+    - auie eliminat
+    - auíem eliminat
+    - auíetz eliminat
+    - auien eliminat
+    preterit:
+    - eliminè
+    - eliminès o eliminères
+    - eliminèc
+    - eliminèrem
+    - eliminèretz
+    - eliminèren
+    preterit anterior:
+    - auí eliminat
+    - auís eliminat
+    - auec eliminat
+    - auérem eliminat
+    - auéretz eliminat
+    - auren eliminat
+    futur:
+    - eliminarè
+    - eliminaràs
+    - eliminarà
+    - eliminaram
+    - eliminaratz
+    - eliminaràn
+    futur anterior:
+    - aurè eliminat
+    - auràs eliminat
+    - aurà eliminat
+    - aurem eliminat
+    - auretz eliminat
+    - auràn eliminat
+  subjunctiu:
+    present:
+    - eliminaria
+    - eliminaries
+    - eliminarie
+    - eliminaríem
+    - eliminaríetz
+    - eliminarien
+    passat compausat:
+    - auria eliminat
+    - auries eliminat
+    - aurie eliminat
+    - auríem eliminat
+    - auríetz eliminat
+    - aurien eliminat
+  imperatiu:
+    present:
+    - elimina
+    - elimines
+    - elimine
+    - eliminem
+    - eliminetz
+    - eliminen
+    passat compausat:
+    - aja eliminat
+    - ages eliminat
+    - age eliminat
+    - ajam eliminat
+    - ajatz eliminat
+    - agen eliminat
+    imperfècte:
+    - eliminèssa
+    - eliminèsses
+    - eliminèsse
+    - eliminèssem
+    - eliminèssetz
+    - eliminèssen
+    plus-que-perfècte:
+    - auessa eliminat
+    - auesses eliminat
+    - auesse eliminat
+    - auéssem eliminat
+    - auéssetz eliminat
+    - auessen eliminat
+notes: ''

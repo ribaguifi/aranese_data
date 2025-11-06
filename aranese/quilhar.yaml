@@ -1,0 +1,105 @@
+verb: quilhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - quilhi
+    - quilhes
+    - quilhe
+    - quilham
+    - quilhatz
+    - quilhen
+    passat compausat:
+    - è quilhat
+    - as quilhat
+    - a quilhat
+    - auem quilhat
+    - auetz quilhat
+    - an quilhat
+    imperfècte:
+    - quilhaua o quilhava
+    - quilhaues o quilhaves
+    - quilhaue o quilhave
+    - quilhàuem o quilhàvem
+    - quilhàuetz o quilhàvetz
+    - quilhauen o quilhaven
+    plus-que-perfècte:
+    - auia quilhat
+    - auies quilhat
+    - auie quilhat
+    - auíem quilhat
+    - auíetz quilhat
+    - auien quilhat
+    preterit:
+    - quilhè
+    - quilhès o quilhères
+    - quilhèc
+    - quilhèrem
+    - quilhèretz
+    - quilhèren
+    preterit anterior:
+    - auí quilhat
+    - auís quilhat
+    - auec quilhat
+    - auérem quilhat
+    - auéretz quilhat
+    - auren quilhat
+    futur:
+    - quilharè
+    - quilharàs
+    - quilharà
+    - quilharam
+    - quilharatz
+    - quilharàn
+    futur anterior:
+    - aurè quilhat
+    - auràs quilhat
+    - aurà quilhat
+    - aurem quilhat
+    - auretz quilhat
+    - auràn quilhat
+  subjunctiu:
+    present:
+    - quilharia
+    - quilharies
+    - quilharie
+    - quilharíem
+    - quilharíetz
+    - quilharien
+    passat compausat:
+    - auria quilhat
+    - auries quilhat
+    - aurie quilhat
+    - auríem quilhat
+    - auríetz quilhat
+    - aurien quilhat
+  imperatiu:
+    present:
+    - quilha
+    - quilhes
+    - quilhe
+    - quilhem
+    - quilhetz
+    - quilhen
+    passat compausat:
+    - aja quilhat
+    - ages quilhat
+    - age quilhat
+    - ajam quilhat
+    - ajatz quilhat
+    - agen quilhat
+    imperfècte:
+    - quilhèssa
+    - quilhèsses
+    - quilhèsse
+    - quilhèssem
+    - quilhèssetz
+    - quilhèssen
+    plus-que-perfècte:
+    - auessa quilhat
+    - auesses quilhat
+    - auesse quilhat
+    - auéssem quilhat
+    - auéssetz quilhat
+    - auessen quilhat
+notes: ''

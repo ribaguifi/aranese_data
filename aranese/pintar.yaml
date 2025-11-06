@@ -1,0 +1,105 @@
+verb: pintar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pinti
+    - pintes
+    - pinte
+    - pintam
+    - pintatz
+    - pinten
+    passat compausat:
+    - è pintat
+    - as pintat
+    - a pintat
+    - auem pintat
+    - auetz pintat
+    - an pintat
+    imperfècte:
+    - pintaua o pintava
+    - pintaues o pintaves
+    - pintaue o pintave
+    - pintàuem o pintàvem
+    - pintàuetz o pintàvetz
+    - pintauen o pintaven
+    plus-que-perfècte:
+    - auia pintat
+    - auies pintat
+    - auie pintat
+    - auíem pintat
+    - auíetz pintat
+    - auien pintat
+    preterit:
+    - pintè
+    - pintès o pintères
+    - pintèc
+    - pintèrem
+    - pintèretz
+    - pintèren
+    preterit anterior:
+    - auí pintat
+    - auís pintat
+    - auec pintat
+    - auérem pintat
+    - auéretz pintat
+    - auren pintat
+    futur:
+    - pintarè
+    - pintaràs
+    - pintarà
+    - pintaram
+    - pintaratz
+    - pintaràn
+    futur anterior:
+    - aurè pintat
+    - auràs pintat
+    - aurà pintat
+    - aurem pintat
+    - auretz pintat
+    - auràn pintat
+  subjunctiu:
+    present:
+    - pintaria
+    - pintaries
+    - pintarie
+    - pintaríem
+    - pintaríetz
+    - pintarien
+    passat compausat:
+    - auria pintat
+    - auries pintat
+    - aurie pintat
+    - auríem pintat
+    - auríetz pintat
+    - aurien pintat
+  imperatiu:
+    present:
+    - pinta
+    - pintes
+    - pinte
+    - pintem
+    - pintetz
+    - pinten
+    passat compausat:
+    - aja pintat
+    - ages pintat
+    - age pintat
+    - ajam pintat
+    - ajatz pintat
+    - agen pintat
+    imperfècte:
+    - pintèssa
+    - pintèsses
+    - pintèsse
+    - pintèssem
+    - pintèssetz
+    - pintèssen
+    plus-que-perfècte:
+    - auessa pintat
+    - auesses pintat
+    - auesse pintat
+    - auéssem pintat
+    - auéssetz pintat
+    - auessen pintat
+notes: ''

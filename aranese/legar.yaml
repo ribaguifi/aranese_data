@@ -1,0 +1,105 @@
+verb: legar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - lègui
+    - lègues
+    - lègue
+    - legam
+    - legatz
+    - lèguen
+    passat compausat:
+    - è legat
+    - as legat
+    - a legat
+    - auem legat
+    - auetz legat
+    - an legat
+    imperfècte:
+    - legaua o legava
+    - legaues o legaves
+    - legaue o legave
+    - legàuem o legàvem
+    - legàuetz o legàvetz
+    - legauen o legaven
+    plus-que-perfècte:
+    - auia legat
+    - auies legat
+    - auie legat
+    - auíem legat
+    - auíetz legat
+    - auien legat
+    preterit:
+    - leguè
+    - leguès o leguères
+    - leguèc
+    - leguèm
+    - leguètz
+    - leguèren
+    preterit anterior:
+    - auí legat
+    - auís legat
+    - auec legat
+    - auérem legat
+    - auéretz legat
+    - auren legat
+    futur:
+    - legarè
+    - legaràs
+    - legarà
+    - legaram
+    - legaratz
+    - legaràn
+    futur anterior:
+    - aurè legat
+    - auràs legat
+    - aurà legat
+    - aurem legat
+    - auretz legat
+    - auràn legat
+  subjunctiu:
+    present:
+    - legaria
+    - legaries
+    - legarie
+    - legaríem
+    - legaríetz
+    - legarien
+    passat compausat:
+    - auria legat
+    - auries legat
+    - aurie legat
+    - auríem legat
+    - auríetz legat
+    - aurien legat
+  imperatiu:
+    present:
+    - lèga
+    - lègues
+    - lègue
+    - leguem
+    - leguetz
+    - lèguen
+    passat compausat:
+    - aja legat
+    - ages legat
+    - age legat
+    - ajam legat
+    - ajatz legat
+    - agen legat
+    imperfècte:
+    - leguèssa
+    - leguèsses
+    - leguèsse
+    - leguèssem
+    - leguèssetz
+    - leguèssen
+    plus-que-perfècte:
+    - auessa legat
+    - auesses legat
+    - auesse legat
+    - auéssem legat
+    - auéssetz legat
+    - auessen legat
+notes: ''

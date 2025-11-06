@@ -1,0 +1,105 @@
+verb: escandir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - escandisqui
+    - escandisses
+    - escandís
+    - escandim
+    - escanditz
+    - escandissen
+    passat compausat:
+    - è escandit
+    - as escandit
+    - a escandit
+    - auem escandit
+    - auetz escandit
+    - an escandit
+    imperfècte:
+    - escandia o escandiva
+    - escandies o escandives
+    - escandie o escandive
+    - escandíem o escandívem
+    - escandíetz o escandívetz
+    - escandien o escandiven
+    plus-que-perfècte:
+    - auia escandit
+    - auies escandit
+    - auie escandit
+    - auíem escandit
+    - auíetz escandit
+    - auien escandit
+    preterit:
+    - escandí
+    - escandís o escandires
+    - escandic
+    - escandírem
+    - escandíretz
+    - escandiren
+    preterit anterior:
+    - auí escandit
+    - auís escandit
+    - auec escandit
+    - auérem escandit
+    - auéretz escandit
+    - auren escandit
+    futur:
+    - escandirè
+    - escandiràs
+    - escandirà
+    - escandiram
+    - escandiratz
+    - escandiràn
+    futur anterior:
+    - aurè escandit
+    - auràs escandit
+    - aurà escandit
+    - aurem escandit
+    - auretz escandit
+    - auràn escandit
+  subjunctiu:
+    present:
+    - escandiria
+    - escandiries
+    - escandirie
+    - escandiríem
+    - escandiríetz
+    - escandirien
+    passat compausat:
+    - auria escandit
+    - auries escandit
+    - aurie escandit
+    - auríem escandit
+    - auríetz escandit
+    - aurien escandit
+  imperatiu:
+    present:
+    - escandisca
+    - escandisques
+    - escandisque
+    - escandigam
+    - escandigatz
+    - escandisquen
+    passat compausat:
+    - aja escandit
+    - ages escandit
+    - age escandit
+    - ajam escandit
+    - ajatz escandit
+    - agen escandit
+    imperfècte:
+    - escandissa
+    - escandisses
+    - escandisse
+    - escandíssem
+    - escandíssetz
+    - escandissen
+    plus-que-perfècte:
+    - auessa escandit
+    - auesses escandit
+    - auesse escandit
+    - auéssem escandit
+    - auéssetz escandit
+    - auessen escandit
+notes: ''

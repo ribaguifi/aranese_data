@@ -1,0 +1,105 @@
+verb: indicar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - indiqui
+    - indiques
+    - indique
+    - indicam
+    - indicatz
+    - indiquen
+    passat compausat:
+    - è indicat
+    - as indicat
+    - a indicat
+    - auem indicat
+    - auetz indicat
+    - an indicat
+    imperfècte:
+    - indicaua o indicava
+    - indicaues o indicaves
+    - indicaue o indicave
+    - indicàuem o indicàvem
+    - indicàuetz o indicàvetz
+    - indicauen o indicaven
+    plus-que-perfècte:
+    - auia indicat
+    - auies indicat
+    - auie indicat
+    - auíem indicat
+    - auíetz indicat
+    - auien indicat
+    preterit:
+    - indiquè
+    - indiquès o indiquères
+    - indiquèc
+    - indiquèrem
+    - indiquèretz
+    - indiquèren
+    preterit anterior:
+    - auí indicat
+    - auís indicat
+    - auec indicat
+    - auérem indicat
+    - auéretz indicat
+    - auren indicat
+    futur:
+    - indicarè
+    - indicaràs
+    - indicarà
+    - indicaram
+    - indicaratz
+    - indicaràn
+    futur anterior:
+    - aurè indicat
+    - auràs indicat
+    - aurà indicat
+    - aurem indicat
+    - auretz indicat
+    - auràn indicat
+  subjunctiu:
+    present:
+    - indicaria
+    - indicaries
+    - indicarie
+    - indicaríem
+    - indicaríetz
+    - indicarien
+    passat compausat:
+    - auria indicat
+    - auries indicat
+    - aurie indicat
+    - auríem indicat
+    - auríetz indicat
+    - aurien indicat
+  imperatiu:
+    present:
+    - indica
+    - indiques
+    - indique
+    - indiquem
+    - indiquetz
+    - indiquen
+    passat compausat:
+    - aja indicat
+    - ages indicat
+    - age indicat
+    - ajam indicat
+    - ajatz indicat
+    - agen indicat
+    imperfècte:
+    - indiquèssa
+    - indiquèsses
+    - indiquèsse
+    - indiquèssem
+    - indiquèssetz
+    - indiquèssen
+    plus-que-perfècte:
+    - auessa indicat
+    - auesses indicat
+    - auesse indicat
+    - auéssem indicat
+    - auéssetz indicat
+    - auessen indicat
+notes: ''

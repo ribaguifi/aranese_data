@@ -1,0 +1,105 @@
+verb: sopar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - sopi
+    - sopes
+    - sope
+    - sopam
+    - sopatz
+    - sopen
+    passat compausat:
+    - è sopat
+    - as sopat
+    - a sopat
+    - auem sopat
+    - auetz sopat
+    - an sopat
+    imperfècte:
+    - sopaua o sopava
+    - sopaues o sopaves
+    - sopaue o sopave
+    - sopàuem o sopàvem
+    - sopàuetz o sopàvetz
+    - sopauen o sopaven
+    plus-que-perfècte:
+    - auia sopat
+    - auies sopat
+    - auie sopat
+    - auíem sopat
+    - auíetz sopat
+    - auien sopat
+    preterit:
+    - sopè
+    - sopès o sopères
+    - sopèc
+    - sopèrem
+    - sopèretz
+    - sopèren
+    preterit anterior:
+    - auí sopat
+    - auís sopat
+    - auec sopat
+    - auérem sopat
+    - auéretz sopat
+    - auren sopat
+    futur:
+    - soparè
+    - soparàs
+    - soparà
+    - soparam
+    - soparatz
+    - soparàn
+    futur anterior:
+    - aurè sopat
+    - auràs sopat
+    - aurà sopat
+    - aurem sopat
+    - auretz sopat
+    - auràn sopat
+  subjunctiu:
+    present:
+    - soparia
+    - soparies
+    - soparie
+    - soparíem
+    - soparíetz
+    - soparien
+    passat compausat:
+    - auria sopat
+    - auries sopat
+    - aurie sopat
+    - auríem sopat
+    - auríetz sopat
+    - aurien sopat
+  imperatiu:
+    present:
+    - sopa
+    - sopes
+    - sope
+    - sopem
+    - sopetz
+    - sopen
+    passat compausat:
+    - aja sopat
+    - ages sopat
+    - age sopat
+    - ajam sopat
+    - ajatz sopat
+    - agen sopat
+    imperfècte:
+    - sopèssa
+    - sopèsses
+    - sopèsse
+    - sopèssem
+    - sopèssetz
+    - sopèssen
+    plus-que-perfècte:
+    - auessa sopat
+    - auesses sopat
+    - auesse sopat
+    - auéssem sopat
+    - auéssetz sopat
+    - auessen sopat
+notes: ''

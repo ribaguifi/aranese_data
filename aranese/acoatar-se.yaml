@@ -1,0 +1,105 @@
+verb: acoatar-se
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - m' acoati
+    - t' acoates
+    - s' acoate
+    - mos acoatam
+    - vos acoatatz
+    - s' acoaten
+    passat compausat:
+    - m' è acoatat
+    - t' as acoatat
+    - s' a acoatat
+    - mos auem acoatat
+    - vos auetz acoatat
+    - s' an acoatat
+    imperfècte:
+    - m' acoataua o acoatava
+    - t' acoataues o acoataves
+    - s' acoataue o acoatave
+    - mos acoatàuem o acoatàvem
+    - vos acoatàuetz o acoatàvetz
+    - s' acoatauen o acoataven
+    plus-que-perfècte:
+    - m' auia acoatat
+    - t' auies acoatat
+    - s' auie acoatat
+    - mos auíem acoatat
+    - vos auíetz acoatat
+    - s' auien acoatat
+    preterit:
+    - m' acoatè
+    - t' acoatès o acoatères
+    - s' acoatèc
+    - mos acoatèrem
+    - vos acoatèretz
+    - s' acoatèren
+    preterit anterior:
+    - m' auí acoatat
+    - t' auís acoatat
+    - s' auec acoatat
+    - mos auérem acoatat
+    - vos auéretz acoatat
+    - s' auren acoatat
+    futur:
+    - m' acoatarè
+    - t' acoataràs
+    - s' acoatarà
+    - mos acoataram
+    - vos acoataratz
+    - s' acoataràn
+    futur anterior:
+    - m' aurè acoatat
+    - t' auràs acoatat
+    - s' aurà acoatat
+    - mos aurem acoatat
+    - vos auretz acoatat
+    - s' auràn acoatat
+  subjunctiu:
+    present:
+    - m' acoataria
+    - t' acoataries
+    - s' acoatarie
+    - mos acoataríem
+    - vos acoataríetz
+    - s' acoatarien
+    passat compausat:
+    - m' auria acoatat
+    - t' auries acoatat
+    - s' aurie acoatat
+    - mos auríem acoatat
+    - vos auríetz acoatat
+    - s' aurien acoatat
+  imperatiu:
+    present:
+    - m' acoata
+    - t' acoates
+    - s' acoate
+    - mos acoatem
+    - vos acoatetz
+    - s' acoaten
+    passat compausat:
+    - m' aja acoatat
+    - t' ages acoatat
+    - s' age acoatat
+    - mos ajam acoatat
+    - vos ajatz acoatat
+    - s' agen acoatat
+    imperfècte:
+    - m' acoatèssa
+    - t' acoatèsses
+    - s' acoatèsse
+    - mos acoatèssem
+    - vos acoatèssetz
+    - s' acoatèssen
+    plus-que-perfècte:
+    - m' auessa acoatat
+    - t' auesses acoatat
+    - s' auesse acoatat
+    - mos auéssem acoatat
+    - vos auéssetz acoatat
+    - s' auessen acoatat
+notes: ''

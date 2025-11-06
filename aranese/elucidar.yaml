@@ -1,0 +1,105 @@
+verb: elucidar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - elucidi
+    - elucides
+    - elucide
+    - elucidam
+    - elucidatz
+    - eluciden
+    passat compausat:
+    - è elucidat
+    - as elucidat
+    - a elucidat
+    - auem elucidat
+    - auetz elucidat
+    - an elucidat
+    imperfècte:
+    - elucidaua o elucidava
+    - elucidaues o elucidaves
+    - elucidaue o elucidave
+    - elucidàuem o elucidàvem
+    - elucidàuetz o elucidàvetz
+    - elucidauen o elucidaven
+    plus-que-perfècte:
+    - auia elucidat
+    - auies elucidat
+    - auie elucidat
+    - auíem elucidat
+    - auíetz elucidat
+    - auien elucidat
+    preterit:
+    - elucidè
+    - elucidès o elucidères
+    - elucidèc
+    - elucidèrem
+    - elucidèretz
+    - elucidèren
+    preterit anterior:
+    - auí elucidat
+    - auís elucidat
+    - auec elucidat
+    - auérem elucidat
+    - auéretz elucidat
+    - auren elucidat
+    futur:
+    - elucidarè
+    - elucidaràs
+    - elucidarà
+    - elucidaram
+    - elucidaratz
+    - elucidaràn
+    futur anterior:
+    - aurè elucidat
+    - auràs elucidat
+    - aurà elucidat
+    - aurem elucidat
+    - auretz elucidat
+    - auràn elucidat
+  subjunctiu:
+    present:
+    - elucidaria
+    - elucidaries
+    - elucidarie
+    - elucidaríem
+    - elucidaríetz
+    - elucidarien
+    passat compausat:
+    - auria elucidat
+    - auries elucidat
+    - aurie elucidat
+    - auríem elucidat
+    - auríetz elucidat
+    - aurien elucidat
+  imperatiu:
+    present:
+    - elucida
+    - elucides
+    - elucide
+    - elucidem
+    - elucidetz
+    - eluciden
+    passat compausat:
+    - aja elucidat
+    - ages elucidat
+    - age elucidat
+    - ajam elucidat
+    - ajatz elucidat
+    - agen elucidat
+    imperfècte:
+    - elucidèssa
+    - elucidèsses
+    - elucidèsse
+    - elucidèssem
+    - elucidèssetz
+    - elucidèssen
+    plus-que-perfècte:
+    - auessa elucidat
+    - auesses elucidat
+    - auesse elucidat
+    - auéssem elucidat
+    - auéssetz elucidat
+    - auessen elucidat
+notes: ''

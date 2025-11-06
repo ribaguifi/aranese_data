@@ -1,0 +1,105 @@
+verb: shamar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - shami
+    - shames
+    - shame
+    - shamam
+    - shamatz
+    - shamen
+    passat compausat:
+    - è shamat
+    - as shamat
+    - a shamat
+    - auem shamat
+    - auetz shamat
+    - an shamat
+    imperfècte:
+    - shamaua o shamava
+    - shamaues o shamaves
+    - shamaue o shamave
+    - shamàuem o shamàvem
+    - shamàuetz o shamàvetz
+    - shamauen o shamaven
+    plus-que-perfècte:
+    - auia shamat
+    - auies shamat
+    - auie shamat
+    - auíem shamat
+    - auíetz shamat
+    - auien shamat
+    preterit:
+    - shamè
+    - shamès o shamères
+    - shamèc
+    - shamèrem
+    - shamèretz
+    - shamèren
+    preterit anterior:
+    - auí shamat
+    - auís shamat
+    - auec shamat
+    - auérem shamat
+    - auéretz shamat
+    - auren shamat
+    futur:
+    - shamarè
+    - shamaràs
+    - shamarà
+    - shamaram
+    - shamaratz
+    - shamaràn
+    futur anterior:
+    - aurè shamat
+    - auràs shamat
+    - aurà shamat
+    - aurem shamat
+    - auretz shamat
+    - auràn shamat
+  subjunctiu:
+    present:
+    - shamaria
+    - shamaries
+    - shamarie
+    - shamaríem
+    - shamaríetz
+    - shamarien
+    passat compausat:
+    - auria shamat
+    - auries shamat
+    - aurie shamat
+    - auríem shamat
+    - auríetz shamat
+    - aurien shamat
+  imperatiu:
+    present:
+    - shama
+    - shames
+    - shame
+    - shamem
+    - shametz
+    - shamen
+    passat compausat:
+    - aja shamat
+    - ages shamat
+    - age shamat
+    - ajam shamat
+    - ajatz shamat
+    - agen shamat
+    imperfècte:
+    - shamèssa
+    - shamèsses
+    - shamèsse
+    - shamèssem
+    - shamèssetz
+    - shamèssen
+    plus-que-perfècte:
+    - auessa shamat
+    - auesses shamat
+    - auesse shamat
+    - auéssem shamat
+    - auéssetz shamat
+    - auessen shamat
+notes: ''

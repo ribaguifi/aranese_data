@@ -1,0 +1,105 @@
+verb: dificultar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - dificulti
+    - dificultes
+    - dificulte
+    - dificultam
+    - dificultatz
+    - dificulten
+    passat compausat:
+    - è dificultat
+    - as dificultat
+    - a dificultat
+    - auem dificultat
+    - auetz dificultat
+    - an dificultat
+    imperfècte:
+    - dificultaua o dificultava
+    - dificultaues o dificultaves
+    - dificultaue o dificultave
+    - dificultàuem o dificultàvem
+    - dificultàuetz o dificultàvetz
+    - dificultauen o dificultaven
+    plus-que-perfècte:
+    - auia dificultat
+    - auies dificultat
+    - auie dificultat
+    - auíem dificultat
+    - auíetz dificultat
+    - auien dificultat
+    preterit:
+    - dificultè
+    - dificultès o dificultères
+    - dificultèc
+    - dificultèrem
+    - dificultèretz
+    - dificultèren
+    preterit anterior:
+    - auí dificultat
+    - auís dificultat
+    - auec dificultat
+    - auérem dificultat
+    - auéretz dificultat
+    - auren dificultat
+    futur:
+    - dificultarè
+    - dificultaràs
+    - dificultarà
+    - dificultaram
+    - dificultaratz
+    - dificultaràn
+    futur anterior:
+    - aurè dificultat
+    - auràs dificultat
+    - aurà dificultat
+    - aurem dificultat
+    - auretz dificultat
+    - auràn dificultat
+  subjunctiu:
+    present:
+    - dificultaria
+    - dificultaries
+    - dificultarie
+    - dificultaríem
+    - dificultaríetz
+    - dificultarien
+    passat compausat:
+    - auria dificultat
+    - auries dificultat
+    - aurie dificultat
+    - auríem dificultat
+    - auríetz dificultat
+    - aurien dificultat
+  imperatiu:
+    present:
+    - dificulta
+    - dificultes
+    - dificulte
+    - dificultem
+    - dificultetz
+    - dificulten
+    passat compausat:
+    - aja dificultat
+    - ages dificultat
+    - age dificultat
+    - ajam dificultat
+    - ajatz dificultat
+    - agen dificultat
+    imperfècte:
+    - dificultèssa
+    - dificultèsses
+    - dificultèsse
+    - dificultèssem
+    - dificultèssetz
+    - dificultèssen
+    plus-que-perfècte:
+    - auessa dificultat
+    - auesses dificultat
+    - auesse dificultat
+    - auéssem dificultat
+    - auéssetz dificultat
+    - auessen dificultat
+notes: ''

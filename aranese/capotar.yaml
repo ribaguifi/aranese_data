@@ -1,0 +1,105 @@
+verb: capotar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - capòti
+    - capòtes
+    - capòte
+    - capotam
+    - capotatz
+    - capòten
+    passat compausat:
+    - è capotat
+    - as capotat
+    - a capotat
+    - auem capotat
+    - auetz capotat
+    - an capotat
+    imperfècte:
+    - capotaua o capotava
+    - capotaues o capotaves
+    - capotaue o capotave
+    - capotàuem o capotàvem
+    - capotàuetz o capotàvetz
+    - capotauen o capotaven
+    plus-que-perfècte:
+    - auia capotat
+    - auies capotat
+    - auie capotat
+    - auíem capotat
+    - auíetz capotat
+    - auien capotat
+    preterit:
+    - capotè
+    - capotès o capotères
+    - capotèc
+    - capotèrem
+    - capotèretz
+    - capotèren
+    preterit anterior:
+    - auí capotat
+    - auís capotat
+    - auec capotat
+    - auérem capotat
+    - auéretz capotat
+    - auren capotat
+    futur:
+    - capotarè
+    - capotaràs
+    - capotarà
+    - capotaram
+    - capotaratz
+    - capotaràn
+    futur anterior:
+    - aurè capotat
+    - auràs capotat
+    - aurà capotat
+    - aurem capotat
+    - auretz capotat
+    - auràn capotat
+  subjunctiu:
+    present:
+    - capotaria
+    - capotaries
+    - capotarie
+    - capotaríem
+    - capotaríetz
+    - capotarien
+    passat compausat:
+    - auria capotat
+    - auries capotat
+    - aurie capotat
+    - auríem capotat
+    - auríetz capotat
+    - aurien capotat
+  imperatiu:
+    present:
+    - capòta
+    - capòtes
+    - capòte
+    - capotem
+    - capotetz
+    - capòten
+    passat compausat:
+    - aja capotat
+    - ages capotat
+    - age capotat
+    - ajam capotat
+    - ajatz capotat
+    - agen capotat
+    imperfècte:
+    - capotèssa
+    - capotèsses
+    - capotèsse
+    - capotèssem
+    - capotèssetz
+    - capotèssen
+    plus-que-perfècte:
+    - auessa capotat
+    - auesses capotat
+    - auesse capotat
+    - auéssem capotat
+    - auéssetz capotat
+    - auessen capotat
+notes: ''

@@ -1,0 +1,105 @@
+verb: inibir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - inibisqui
+    - inibisses
+    - inibís
+    - inibim
+    - inibitz
+    - inibissen
+    passat compausat:
+    - è inibit
+    - as inibit
+    - a inibit
+    - auem inibit
+    - auetz inibit
+    - an inibit
+    imperfècte:
+    - inibia o inibiva
+    - inibies o inibives
+    - inibie o inibive
+    - inibíem o inibívem
+    - inibíetz o inibívetz
+    - inibien o inibiven
+    plus-que-perfècte:
+    - auia inibit
+    - auies inibit
+    - auie inibit
+    - auíem inibit
+    - auíetz inibit
+    - auien inibit
+    preterit:
+    - inibí
+    - inibís o inibires
+    - inibic
+    - inibírem
+    - inibíretz
+    - inibiren
+    preterit anterior:
+    - auí inibit
+    - auís inibit
+    - auec inibit
+    - auérem inibit
+    - auéretz inibit
+    - auren inibit
+    futur:
+    - inibirè
+    - inibiràs
+    - inibirà
+    - inibiram
+    - inibiratz
+    - inibiràn
+    futur anterior:
+    - aurè inibit
+    - auràs inibit
+    - aurà inibit
+    - aurem inibit
+    - auretz inibit
+    - auràn inibit
+  subjunctiu:
+    present:
+    - inibiria
+    - inibiries
+    - inibirie
+    - inibiríem
+    - inibiríetz
+    - inibirien
+    passat compausat:
+    - auria inibit
+    - auries inibit
+    - aurie inibit
+    - auríem inibit
+    - auríetz inibit
+    - aurien inibit
+  imperatiu:
+    present:
+    - inibisca
+    - inibisques
+    - inibisque
+    - inibigam
+    - inibigatz
+    - inibisquen
+    passat compausat:
+    - aja inibit
+    - ages inibit
+    - age inibit
+    - ajam inibit
+    - ajatz inibit
+    - agen inibit
+    imperfècte:
+    - inibissa
+    - inibisses
+    - inibisse
+    - inibíssem
+    - inibíssetz
+    - inibissen
+    plus-que-perfècte:
+    - auessa inibit
+    - auesses inibit
+    - auesse inibit
+    - auéssem inibit
+    - auéssetz inibit
+    - auessen inibit
+notes: ''

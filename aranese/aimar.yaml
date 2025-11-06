@@ -1,0 +1,105 @@
+verb: aimar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aimi
+    - aimes
+    - aime
+    - aimam
+    - aimatz
+    - aimen
+    passat compausat:
+    - è aimat
+    - as aimat
+    - a aimat
+    - auem aimat
+    - auetz aimat
+    - an aimat
+    imperfècte:
+    - aimaua o aimava
+    - aimaues o aimaves
+    - aimaue o aimave
+    - aimàuem o aimàvem
+    - aimàuetz o aimàvetz
+    - aimauen o aimaven
+    plus-que-perfècte:
+    - auia aimat
+    - auies aimat
+    - auie aimat
+    - auíem aimat
+    - auíetz aimat
+    - auien aimat
+    preterit:
+    - aimè
+    - aimès o aimères
+    - aimèc
+    - aimèrem
+    - aimèretz
+    - aimèren
+    preterit anterior:
+    - auí aimat
+    - auís aimat
+    - auec aimat
+    - auérem aimat
+    - auéretz aimat
+    - auren aimat
+    futur:
+    - aimarè
+    - aimaràs
+    - aimarà
+    - aimaram
+    - aimaratz
+    - aimaràn
+    futur anterior:
+    - aurè aimat
+    - auràs aimat
+    - aurà aimat
+    - aurem aimat
+    - auretz aimat
+    - auràn aimat
+  subjunctiu:
+    present:
+    - aimaria
+    - aimaries
+    - aimarie
+    - aimaríem
+    - aimaríetz
+    - aimarien
+    passat compausat:
+    - auria aimat
+    - auries aimat
+    - aurie aimat
+    - auríem aimat
+    - auríetz aimat
+    - aurien aimat
+  imperatiu:
+    present:
+    - aima
+    - aimes
+    - aime
+    - aimem
+    - aimetz
+    - aimen
+    passat compausat:
+    - aja aimat
+    - ages aimat
+    - age aimat
+    - ajam aimat
+    - ajatz aimat
+    - agen aimat
+    imperfècte:
+    - aimèssa
+    - aimèsses
+    - aimèsse
+    - aimèssem
+    - aimèssetz
+    - aimèssen
+    plus-que-perfècte:
+    - auessa aimat
+    - auesses aimat
+    - auesse aimat
+    - auéssem aimat
+    - auéssetz aimat
+    - auessen aimat
+notes: ''

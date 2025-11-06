@@ -1,0 +1,105 @@
+verb: guinhauetejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - guinhauetegi
+    - guinhaueteges
+    - guinhauetege
+    - guinhauetejam
+    - guinhauetejatz
+    - guinhauetegen
+    passat compausat:
+    - è guinhauetejat
+    - as guinhauetejat
+    - a guinhauetejat
+    - auem guinhauetejat
+    - auetz guinhauetejat
+    - an guinhauetejat
+    imperfècte:
+    - guinhauetejaua o guinhauetejava
+    - guinhauetejaues o guinhauetejaves
+    - guinhauetejaue o guinhauetejave
+    - guinhauetejàuem o guinhauetejàvem
+    - guinhauetejàuetz o guinhauetejàvetz
+    - guinhauetejauen o guinhauetejaven
+    plus-que-perfècte:
+    - auia guinhauetejat
+    - auies guinhauetejat
+    - auie guinhauetejat
+    - auíem guinhauetejat
+    - auíetz guinhauetejat
+    - auien guinhauetejat
+    preterit:
+    - guinhauetegè
+    - guinhauetegès o guinhauetegères
+    - guinhauetegèc
+    - guinhauetegèrem
+    - guinhauetegèretz
+    - guinhauetegèren
+    preterit anterior:
+    - auí guinhauetejat
+    - auís guinhauetejat
+    - auec guinhauetejat
+    - auérem guinhauetejat
+    - auéretz guinhauetejat
+    - auren guinhauetejat
+    futur:
+    - guinhauetejarè
+    - guinhauetejaràs
+    - guinhauetejarà
+    - guinhauetejaram
+    - guinhauetejaratz
+    - guinhauetejaràn
+    futur anterior:
+    - aurè guinhauetejat
+    - auràs guinhauetejat
+    - aurà guinhauetejat
+    - aurem guinhauetejat
+    - auretz guinhauetejat
+    - auràn guinhauetejat
+  subjunctiu:
+    present:
+    - guinhauetejaria
+    - guinhauetejaries
+    - guinhauetejarie
+    - guinhauetejaríem
+    - guinhauetejaríetz
+    - guinhauetejarien
+    passat compausat:
+    - auria guinhauetejat
+    - auries guinhauetejat
+    - aurie guinhauetejat
+    - auríem guinhauetejat
+    - auríetz guinhauetejat
+    - aurien guinhauetejat
+  imperatiu:
+    present:
+    - guinhaueteja
+    - guinhaueteges
+    - guinhauetege
+    - guinhauetegem
+    - guinhauetegetz
+    - guinhauetegen
+    passat compausat:
+    - aja guinhauetejat
+    - ages guinhauetejat
+    - age guinhauetejat
+    - ajam guinhauetejat
+    - ajatz guinhauetejat
+    - agen guinhauetejat
+    imperfècte:
+    - guinhauetegèssa
+    - guinhauetegèsses
+    - guinhauetegèsse
+    - guinhauetegèssem
+    - guinhauetegèssetz
+    - guinhauetegèssen
+    plus-que-perfècte:
+    - auessa guinhauetejat
+    - auesses guinhauetejat
+    - auesse guinhauetejat
+    - auéssem guinhauetejat
+    - auéssetz guinhauetejat
+    - auessen guinhauetejat
+notes: ''

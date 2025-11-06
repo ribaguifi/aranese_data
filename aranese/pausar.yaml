@@ -1,0 +1,105 @@
+verb: pausar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pausi
+    - pauses
+    - pause
+    - pausam
+    - pausatz
+    - pausen
+    passat compausat:
+    - è pausat
+    - as pausat
+    - a pausat
+    - auem pausat
+    - auetz pausat
+    - an pausat
+    imperfècte:
+    - pausaua o pausava
+    - pausaues o pausaves
+    - pausaue o pausave
+    - pausàuem o pausàvem
+    - pausàuetz o pausàvetz
+    - pausauen o pausaven
+    plus-que-perfècte:
+    - auia pausat
+    - auies pausat
+    - auie pausat
+    - auíem pausat
+    - auíetz pausat
+    - auien pausat
+    preterit:
+    - pausè
+    - pausès o pausères
+    - pausèc
+    - pausèrem
+    - pausèretz
+    - pausèren
+    preterit anterior:
+    - auí pausat
+    - auís pausat
+    - auec pausat
+    - auérem pausat
+    - auéretz pausat
+    - auren pausat
+    futur:
+    - pausarè
+    - pausaràs
+    - pausarà
+    - pausaram
+    - pausaratz
+    - pausaràn
+    futur anterior:
+    - aurè pausat
+    - auràs pausat
+    - aurà pausat
+    - aurem pausat
+    - auretz pausat
+    - auràn pausat
+  subjunctiu:
+    present:
+    - pausaria
+    - pausaries
+    - pausarie
+    - pausaríem
+    - pausaríetz
+    - pausarien
+    passat compausat:
+    - auria pausat
+    - auries pausat
+    - aurie pausat
+    - auríem pausat
+    - auríetz pausat
+    - aurien pausat
+  imperatiu:
+    present:
+    - pausa
+    - pauses
+    - pause
+    - pausem
+    - pausetz
+    - pausen
+    passat compausat:
+    - aja pausat
+    - ages pausat
+    - age pausat
+    - ajam pausat
+    - ajatz pausat
+    - agen pausat
+    imperfècte:
+    - pausèssa
+    - pausèsses
+    - pausèsse
+    - pausèssem
+    - pausèssetz
+    - pausèssen
+    plus-que-perfècte:
+    - auessa pausat
+    - auesses pausat
+    - auesse pausat
+    - auéssem pausat
+    - auéssetz pausat
+    - auessen pausat
+notes: ''

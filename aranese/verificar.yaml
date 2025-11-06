@@ -1,0 +1,105 @@
+verb: verificar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - verifiqui
+    - verifiques
+    - verifique
+    - verificam
+    - verificatz
+    - verifiquen
+    passat compausat:
+    - è verificat
+    - as verificat
+    - a verificat
+    - auem verificat
+    - auetz verificat
+    - an verificat
+    imperfècte:
+    - verificaua o verificava
+    - verificaues o verificaves
+    - verificaue o verificave
+    - verificàuem o verificàvem
+    - verificàuetz o verificàvetz
+    - verificauen o verificaven
+    plus-que-perfècte:
+    - auia verificat
+    - auies verificat
+    - auie verificat
+    - auíem verificat
+    - auíetz verificat
+    - auien verificat
+    preterit:
+    - verifiquè
+    - verifiquès o verifiquères
+    - verifiquèc
+    - verifiquèrem
+    - verifiquèretz
+    - verifiquèren
+    preterit anterior:
+    - auí verificat
+    - auís verificat
+    - auec verificat
+    - auérem verificat
+    - auéretz verificat
+    - auren verificat
+    futur:
+    - verificarè
+    - verificaràs
+    - verificarà
+    - verificaram
+    - verificaratz
+    - verificaràn
+    futur anterior:
+    - aurè verificat
+    - auràs verificat
+    - aurà verificat
+    - aurem verificat
+    - auretz verificat
+    - auràn verificat
+  subjunctiu:
+    present:
+    - verificaria
+    - verificaries
+    - verificarie
+    - verificaríem
+    - verificaríetz
+    - verificarien
+    passat compausat:
+    - auria verificat
+    - auries verificat
+    - aurie verificat
+    - auríem verificat
+    - auríetz verificat
+    - aurien verificat
+  imperatiu:
+    present:
+    - verifica
+    - verifiques
+    - verifique
+    - verifiquem
+    - verifiquetz
+    - verifiquen
+    passat compausat:
+    - aja verificat
+    - ages verificat
+    - age verificat
+    - ajam verificat
+    - ajatz verificat
+    - agen verificat
+    imperfècte:
+    - verifiquèssa
+    - verifiquèsses
+    - verifiquèsse
+    - verifiquèssem
+    - verifiquèssetz
+    - verifiquèssen
+    plus-que-perfècte:
+    - auessa verificat
+    - auesses verificat
+    - auesse verificat
+    - auéssem verificat
+    - auéssetz verificat
+    - auessen verificat
+notes: ''

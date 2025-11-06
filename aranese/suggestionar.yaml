@@ -1,0 +1,105 @@
+verb: suggestionar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - suggestioni
+    - suggestiones
+    - suggestione
+    - suggestionam
+    - suggestionatz
+    - suggestionen
+    passat compausat:
+    - è suggestionat
+    - as suggestionat
+    - a suggestionat
+    - auem suggestionat
+    - auetz suggestionat
+    - an suggestionat
+    imperfècte:
+    - suggestionaua o suggestionava
+    - suggestionaues o suggestionaves
+    - suggestionaue o suggestionave
+    - suggestionàuem o suggestionàvem
+    - suggestionàuetz o suggestionàvetz
+    - suggestionauen o suggestionaven
+    plus-que-perfècte:
+    - auia suggestionat
+    - auies suggestionat
+    - auie suggestionat
+    - auíem suggestionat
+    - auíetz suggestionat
+    - auien suggestionat
+    preterit:
+    - suggestionè
+    - suggestionès o suggestionères
+    - suggestionèc
+    - suggestionèrem
+    - suggestionèretz
+    - suggestionèren
+    preterit anterior:
+    - auí suggestionat
+    - auís suggestionat
+    - auec suggestionat
+    - auérem suggestionat
+    - auéretz suggestionat
+    - auren suggestionat
+    futur:
+    - suggestionarè
+    - suggestionaràs
+    - suggestionarà
+    - suggestionaram
+    - suggestionaratz
+    - suggestionaràn
+    futur anterior:
+    - aurè suggestionat
+    - auràs suggestionat
+    - aurà suggestionat
+    - aurem suggestionat
+    - auretz suggestionat
+    - auràn suggestionat
+  subjunctiu:
+    present:
+    - suggestionaria
+    - suggestionaries
+    - suggestionarie
+    - suggestionaríem
+    - suggestionaríetz
+    - suggestionarien
+    passat compausat:
+    - auria suggestionat
+    - auries suggestionat
+    - aurie suggestionat
+    - auríem suggestionat
+    - auríetz suggestionat
+    - aurien suggestionat
+  imperatiu:
+    present:
+    - suggestiona
+    - suggestiones
+    - suggestione
+    - suggestionem
+    - suggestionetz
+    - suggestionen
+    passat compausat:
+    - aja suggestionat
+    - ages suggestionat
+    - age suggestionat
+    - ajam suggestionat
+    - ajatz suggestionat
+    - agen suggestionat
+    imperfècte:
+    - suggestionèssa
+    - suggestionèsses
+    - suggestionèsse
+    - suggestionèssem
+    - suggestionèssetz
+    - suggestionèssen
+    plus-que-perfècte:
+    - auessa suggestionat
+    - auesses suggestionat
+    - auesse suggestionat
+    - auéssem suggestionat
+    - auéssetz suggestionat
+    - auessen suggestionat
+notes: ''

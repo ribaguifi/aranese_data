@@ -1,0 +1,105 @@
+verb: despientar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - despienti
+    - despientes
+    - despiente
+    - despientam
+    - despientatz
+    - despienten
+    passat compausat:
+    - è despientat
+    - as despientat
+    - a despientat
+    - auem despientat
+    - auetz despientat
+    - an despientat
+    imperfècte:
+    - despientaua o despientava
+    - despientaues o despientaves
+    - despientaue o despientave
+    - despientàuem o despientàvem
+    - despientàuetz o despientàvetz
+    - despientauen o despientaven
+    plus-que-perfècte:
+    - auia despientat
+    - auies despientat
+    - auie despientat
+    - auíem despientat
+    - auíetz despientat
+    - auien despientat
+    preterit:
+    - despientè
+    - despientès o despientères
+    - despientèc
+    - despientèrem
+    - despientèretz
+    - despientèren
+    preterit anterior:
+    - auí despientat
+    - auís despientat
+    - auec despientat
+    - auérem despientat
+    - auéretz despientat
+    - auren despientat
+    futur:
+    - despientarè
+    - despientaràs
+    - despientarà
+    - despientaram
+    - despientaratz
+    - despientaràn
+    futur anterior:
+    - aurè despientat
+    - auràs despientat
+    - aurà despientat
+    - aurem despientat
+    - auretz despientat
+    - auràn despientat
+  subjunctiu:
+    present:
+    - despientaria
+    - despientaries
+    - despientarie
+    - despientaríem
+    - despientaríetz
+    - despientarien
+    passat compausat:
+    - auria despientat
+    - auries despientat
+    - aurie despientat
+    - auríem despientat
+    - auríetz despientat
+    - aurien despientat
+  imperatiu:
+    present:
+    - despienta
+    - despientes
+    - despiente
+    - despientem
+    - despientetz
+    - despienten
+    passat compausat:
+    - aja despientat
+    - ages despientat
+    - age despientat
+    - ajam despientat
+    - ajatz despientat
+    - agen despientat
+    imperfècte:
+    - despientèssa
+    - despientèsses
+    - despientèsse
+    - despientèssem
+    - despientèssetz
+    - despientèssen
+    plus-que-perfècte:
+    - auessa despientat
+    - auesses despientat
+    - auesse despientat
+    - auéssem despientat
+    - auéssetz despientat
+    - auessen despientat
+notes: ''

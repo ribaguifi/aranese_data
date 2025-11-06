@@ -1,0 +1,105 @@
+verb: enervar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - enèrvi
+    - enèrves
+    - enèrve
+    - enervam
+    - enervatz
+    - enèrven
+    passat compausat:
+    - è enervat
+    - as enervat
+    - a enervat
+    - auem enervat
+    - auetz enervat
+    - an enervat
+    imperfècte:
+    - enervaua o enervava
+    - enervaues o enervaves
+    - enervaue o enervave
+    - enervàuem o enervàvem
+    - enervàuetz o enervàvetz
+    - enervauen o enervaven
+    plus-que-perfècte:
+    - auia enervat
+    - auies enervat
+    - auie enervat
+    - auíem enervat
+    - auíetz enervat
+    - auien enervat
+    preterit:
+    - enervè
+    - enervès o enervères
+    - enervèc
+    - enervèrem
+    - enervèretz
+    - enervèren
+    preterit anterior:
+    - auí enervat
+    - auís enervat
+    - auec enervat
+    - auérem enervat
+    - auéretz enervat
+    - auren enervat
+    futur:
+    - enervarè
+    - enervaràs
+    - enervarà
+    - enervaram
+    - enervaratz
+    - enervaràn
+    futur anterior:
+    - aurè enervat
+    - auràs enervat
+    - aurà enervat
+    - aurem enervat
+    - auretz enervat
+    - auràn enervat
+  subjunctiu:
+    present:
+    - enervaria
+    - enervaries
+    - enervarie
+    - enervaríem
+    - enervaríetz
+    - enervarien
+    passat compausat:
+    - auria enervat
+    - auries enervat
+    - aurie enervat
+    - auríem enervat
+    - auríetz enervat
+    - aurien enervat
+  imperatiu:
+    present:
+    - enèrva
+    - enèrves
+    - enèrve
+    - enervem
+    - enervetz
+    - enèrven
+    passat compausat:
+    - aja enervat
+    - ages enervat
+    - age enervat
+    - ajam enervat
+    - ajatz enervat
+    - agen enervat
+    imperfècte:
+    - enervèssa
+    - enervèsses
+    - enervèsse
+    - enervèssem
+    - enervèssetz
+    - enervèssen
+    plus-que-perfècte:
+    - auessa enervat
+    - auesses enervat
+    - auesse enervat
+    - auéssem enervat
+    - auéssetz enervat
+    - auessen enervat
+notes: ''

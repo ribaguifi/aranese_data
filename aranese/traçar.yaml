@@ -1,0 +1,105 @@
+verb: traçar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - traci
+    - traces
+    - trace
+    - traçam
+    - traçatz
+    - tracen
+    passat compausat:
+    - è traçat
+    - as traçat
+    - a traçat
+    - auem traçat
+    - auetz traçat
+    - an traçat
+    imperfècte:
+    - traçaua o traçava
+    - traçaues o traçaves
+    - traçaue o traçave
+    - traçàuem o traçàvem
+    - traçàuetz o traçàvetz
+    - traçauen o traçaven
+    plus-que-perfècte:
+    - auia traçat
+    - auies traçat
+    - auie traçat
+    - auíem traçat
+    - auíetz traçat
+    - auien traçat
+    preterit:
+    - tracè
+    - tracès o tracères
+    - tracèc
+    - tracèrem
+    - tracèretz
+    - tracèren
+    preterit anterior:
+    - auí traçat
+    - auís traçat
+    - auec traçat
+    - auérem traçat
+    - auéretz traçat
+    - auren traçat
+    futur:
+    - traçarè
+    - traçaràs
+    - traçarà
+    - traçaram
+    - traçaratz
+    - traçaràn
+    futur anterior:
+    - aurè traçat
+    - auràs traçat
+    - aurà traçat
+    - aurem traçat
+    - auretz traçat
+    - auràn traçat
+  subjunctiu:
+    present:
+    - traçaria
+    - traçaries
+    - traçarie
+    - traçaríem
+    - traçaríetz
+    - traçarien
+    passat compausat:
+    - auria traçat
+    - auries traçat
+    - aurie traçat
+    - auríem traçat
+    - auríetz traçat
+    - aurien traçat
+  imperatiu:
+    present:
+    - traça
+    - traces
+    - trace
+    - tracem
+    - tracetz
+    - tracen
+    passat compausat:
+    - aja traçat
+    - ages traçat
+    - age traçat
+    - ajam traçat
+    - ajatz traçat
+    - agen traçat
+    imperfècte:
+    - tracèssa
+    - tracèsses
+    - tracèsse
+    - tracèssem
+    - tracèssetz
+    - tracèssen
+    plus-que-perfècte:
+    - auessa traçat
+    - auesses traçat
+    - auesse traçat
+    - auéssem traçat
+    - auéssetz traçat
+    - auessen traçat
+notes: ''

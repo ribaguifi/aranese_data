@@ -1,0 +1,105 @@
+verb: empacar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - empaqui
+    - empaques
+    - empaque
+    - empacam
+    - empacatz
+    - empaquen
+    passat compausat:
+    - è empacat
+    - as empacat
+    - a empacat
+    - auem empacat
+    - auetz empacat
+    - an empacat
+    imperfècte:
+    - empacaua o empacava
+    - empacaues o empacaves
+    - empacaue o empacave
+    - empacàuem o empacàvem
+    - empacàuetz o empacàvetz
+    - empacauen o empacaven
+    plus-que-perfècte:
+    - auia empacat
+    - auies empacat
+    - auie empacat
+    - auíem empacat
+    - auíetz empacat
+    - auien empacat
+    preterit:
+    - empaquè
+    - empaquès o empaquères
+    - empaquèc
+    - empaquèrem
+    - empaquèretz
+    - empaquèren
+    preterit anterior:
+    - auí empacat
+    - auís empacat
+    - auec empacat
+    - auérem empacat
+    - auéretz empacat
+    - auren empacat
+    futur:
+    - empacarè
+    - empacaràs
+    - empacarà
+    - empacaram
+    - empacaratz
+    - empacaràn
+    futur anterior:
+    - aurè empacat
+    - auràs empacat
+    - aurà empacat
+    - aurem empacat
+    - auretz empacat
+    - auràn empacat
+  subjunctiu:
+    present:
+    - empacaria
+    - empacaries
+    - empacarie
+    - empacaríem
+    - empacaríetz
+    - empacarien
+    passat compausat:
+    - auria empacat
+    - auries empacat
+    - aurie empacat
+    - auríem empacat
+    - auríetz empacat
+    - aurien empacat
+  imperatiu:
+    present:
+    - empaca
+    - empaques
+    - empaque
+    - empaquem
+    - empaquetz
+    - empaquen
+    passat compausat:
+    - aja empacat
+    - ages empacat
+    - age empacat
+    - ajam empacat
+    - ajatz empacat
+    - agen empacat
+    imperfècte:
+    - empaquèssa
+    - empaquèsses
+    - empaquèsse
+    - empaquèssem
+    - empaquèssetz
+    - empaquèssen
+    plus-que-perfècte:
+    - auessa empacat
+    - auesses empacat
+    - auesse empacat
+    - auéssem empacat
+    - auéssetz empacat
+    - auessen empacat
+notes: ''

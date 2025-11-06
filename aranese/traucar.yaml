@@ -1,0 +1,105 @@
+verb: traucar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - trauqui
+    - trauques
+    - trauque
+    - traucam
+    - traucatz
+    - trauquen
+    passat compausat:
+    - è traucat
+    - as traucat
+    - a traucat
+    - auem traucat
+    - auetz traucat
+    - an traucat
+    imperfècte:
+    - traucaua o traucava
+    - traucaues o traucaves
+    - traucaue o traucave
+    - traucàuem o traucàvem
+    - traucàuetz o traucàvetz
+    - traucauen o traucaven
+    plus-que-perfècte:
+    - auia traucat
+    - auies traucat
+    - auie traucat
+    - auíem traucat
+    - auíetz traucat
+    - auien traucat
+    preterit:
+    - trauquè
+    - trauquès o trauquères
+    - trauquèc
+    - trauquèrem
+    - trauquèretz
+    - trauquèren
+    preterit anterior:
+    - auí traucat
+    - auís traucat
+    - auec traucat
+    - auérem traucat
+    - auéretz traucat
+    - auren traucat
+    futur:
+    - traucarè
+    - traucaràs
+    - traucarà
+    - traucaram
+    - traucaratz
+    - traucaràn
+    futur anterior:
+    - aurè traucat
+    - auràs traucat
+    - aurà traucat
+    - aurem traucat
+    - auretz traucat
+    - auràn traucat
+  subjunctiu:
+    present:
+    - traucaria
+    - traucaries
+    - traucarie
+    - traucaríem
+    - traucaríetz
+    - traucarien
+    passat compausat:
+    - auria traucat
+    - auries traucat
+    - aurie traucat
+    - auríem traucat
+    - auríetz traucat
+    - aurien traucat
+  imperatiu:
+    present:
+    - trauca
+    - trauques
+    - trauque
+    - trauquem
+    - trauquetz
+    - trauquen
+    passat compausat:
+    - aja traucat
+    - ages traucat
+    - age traucat
+    - ajam traucat
+    - ajatz traucat
+    - agen traucat
+    imperfècte:
+    - trauquèssa
+    - trauquèsses
+    - trauquèsse
+    - trauquèssem
+    - trauquèssetz
+    - trauquèssen
+    plus-que-perfècte:
+    - auessa traucat
+    - auesses traucat
+    - auesse traucat
+    - auéssem traucat
+    - auéssetz traucat
+    - auessen traucat
+notes: ''

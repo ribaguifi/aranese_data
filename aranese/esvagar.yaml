@@ -1,0 +1,105 @@
+verb: esvagar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - esvagui
+    - esvagues
+    - esvague
+    - esvagam
+    - esvagatz
+    - esvaguen
+    passat compausat:
+    - è esvagat
+    - as esvagat
+    - a esvagat
+    - auem esvagat
+    - auetz esvagat
+    - an esvagat
+    imperfècte:
+    - esvagaua o esvagava
+    - esvagaues o esvagaves
+    - esvagaue o esvagave
+    - esvagàuem o esvagàvem
+    - esvagàuetz o esvagàvetz
+    - esvagauen o esvagaven
+    plus-que-perfècte:
+    - auia esvagat
+    - auies esvagat
+    - auie esvagat
+    - auíem esvagat
+    - auíetz esvagat
+    - auien esvagat
+    preterit:
+    - esvaguè
+    - esvaguès o esvaguères
+    - esvaguèc
+    - esvaguèm
+    - esvaguètz
+    - esvaguèren
+    preterit anterior:
+    - auí esvagat
+    - auís esvagat
+    - auec esvagat
+    - auérem esvagat
+    - auéretz esvagat
+    - auren esvagat
+    futur:
+    - esvagarè
+    - esvagaràs
+    - esvagarà
+    - esvagaram
+    - esvagaratz
+    - esvagaràn
+    futur anterior:
+    - aurè esvagat
+    - auràs esvagat
+    - aurà esvagat
+    - aurem esvagat
+    - auretz esvagat
+    - auràn esvagat
+  subjunctiu:
+    present:
+    - esvagaria
+    - esvagaries
+    - esvagarie
+    - esvagaríem
+    - esvagaríetz
+    - esvagarien
+    passat compausat:
+    - auria esvagat
+    - auries esvagat
+    - aurie esvagat
+    - auríem esvagat
+    - auríetz esvagat
+    - aurien esvagat
+  imperatiu:
+    present:
+    - esvaga
+    - esvagues
+    - esvague
+    - esvaguem
+    - esvaguetz
+    - esvaguen
+    passat compausat:
+    - aja esvagat
+    - ages esvagat
+    - age esvagat
+    - ajam esvagat
+    - ajatz esvagat
+    - agen esvagat
+    imperfècte:
+    - esvaguèssa
+    - esvaguèsses
+    - esvaguèsse
+    - esvaguèssem
+    - esvaguèssetz
+    - esvaguèssen
+    plus-que-perfècte:
+    - auessa esvagat
+    - auesses esvagat
+    - auesse esvagat
+    - auéssem esvagat
+    - auéssetz esvagat
+    - auessen esvagat
+notes: ''

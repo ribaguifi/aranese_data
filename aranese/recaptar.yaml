@@ -1,0 +1,105 @@
+verb: recaptar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - recapti
+    - recaptes
+    - recapte
+    - recaptam
+    - recaptatz
+    - recapten
+    passat compausat:
+    - è recaptat
+    - as recaptat
+    - a recaptat
+    - auem recaptat
+    - auetz recaptat
+    - an recaptat
+    imperfècte:
+    - recaptaua o recaptava
+    - recaptaues o recaptaves
+    - recaptaue o recaptave
+    - recaptàuem o recaptàvem
+    - recaptàuetz o recaptàvetz
+    - recaptauen o recaptaven
+    plus-que-perfècte:
+    - auia recaptat
+    - auies recaptat
+    - auie recaptat
+    - auíem recaptat
+    - auíetz recaptat
+    - auien recaptat
+    preterit:
+    - recaptè
+    - recaptès o recaptères
+    - recaptèc
+    - recaptèrem
+    - recaptèretz
+    - recaptèren
+    preterit anterior:
+    - auí recaptat
+    - auís recaptat
+    - auec recaptat
+    - auérem recaptat
+    - auéretz recaptat
+    - auren recaptat
+    futur:
+    - recaptarè
+    - recaptaràs
+    - recaptarà
+    - recaptaram
+    - recaptaratz
+    - recaptaràn
+    futur anterior:
+    - aurè recaptat
+    - auràs recaptat
+    - aurà recaptat
+    - aurem recaptat
+    - auretz recaptat
+    - auràn recaptat
+  subjunctiu:
+    present:
+    - recaptaria
+    - recaptaries
+    - recaptarie
+    - recaptaríem
+    - recaptaríetz
+    - recaptarien
+    passat compausat:
+    - auria recaptat
+    - auries recaptat
+    - aurie recaptat
+    - auríem recaptat
+    - auríetz recaptat
+    - aurien recaptat
+  imperatiu:
+    present:
+    - recapta
+    - recaptes
+    - recapte
+    - recaptem
+    - recaptetz
+    - recapten
+    passat compausat:
+    - aja recaptat
+    - ages recaptat
+    - age recaptat
+    - ajam recaptat
+    - ajatz recaptat
+    - agen recaptat
+    imperfècte:
+    - recaptèssa
+    - recaptèsses
+    - recaptèsse
+    - recaptèssem
+    - recaptèssetz
+    - recaptèssen
+    plus-que-perfècte:
+    - auessa recaptat
+    - auesses recaptat
+    - auesse recaptat
+    - auéssem recaptat
+    - auéssetz recaptat
+    - auessen recaptat
+notes: ''

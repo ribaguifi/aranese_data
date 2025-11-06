@@ -1,0 +1,105 @@
+verb: enluar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - enlui
+    - enlues
+    - enlue
+    - enluam
+    - enluatz
+    - enluen
+    passat compausat:
+    - è enluat
+    - as enluat
+    - a enluat
+    - auem enluat
+    - auetz enluat
+    - an enluat
+    imperfècte:
+    - enluaua o enluava
+    - enluaues o enluaves
+    - enluaue o enluave
+    - enluàuem o enluàvem
+    - enluàuetz o enluàvetz
+    - enluauen o enluaven
+    plus-que-perfècte:
+    - auia enluat
+    - auies enluat
+    - auie enluat
+    - auíem enluat
+    - auíetz enluat
+    - auien enluat
+    preterit:
+    - enluè
+    - enluès o enluères
+    - enluèc
+    - enluèrem
+    - enluèretz
+    - enluèren
+    preterit anterior:
+    - auí enluat
+    - auís enluat
+    - auec enluat
+    - auérem enluat
+    - auéretz enluat
+    - auren enluat
+    futur:
+    - enluarè
+    - enluaràs
+    - enluarà
+    - enluaram
+    - enluaratz
+    - enluaràn
+    futur anterior:
+    - aurè enluat
+    - auràs enluat
+    - aurà enluat
+    - aurem enluat
+    - auretz enluat
+    - auràn enluat
+  subjunctiu:
+    present:
+    - enluaria
+    - enluaries
+    - enluarie
+    - enluaríem
+    - enluaríetz
+    - enluarien
+    passat compausat:
+    - auria enluat
+    - auries enluat
+    - aurie enluat
+    - auríem enluat
+    - auríetz enluat
+    - aurien enluat
+  imperatiu:
+    present:
+    - enlua
+    - enlues
+    - enlue
+    - enluem
+    - enluetz
+    - enluen
+    passat compausat:
+    - aja enluat
+    - ages enluat
+    - age enluat
+    - ajam enluat
+    - ajatz enluat
+    - agen enluat
+    imperfècte:
+    - enluèssa
+    - enluèsses
+    - enluèsse
+    - enluèssem
+    - enluèssetz
+    - enluèssen
+    plus-que-perfècte:
+    - auessa enluat
+    - auesses enluat
+    - auesse enluat
+    - auéssem enluat
+    - auéssetz enluat
+    - auessen enluat
+notes: ''

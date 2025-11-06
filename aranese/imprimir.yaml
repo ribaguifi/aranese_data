@@ -1,0 +1,105 @@
+verb: imprimir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - imprimisqui
+    - imprimisses
+    - imprimís
+    - imprimim
+    - imprimitz
+    - imprimissen
+    passat compausat:
+    - è imprimit
+    - as imprimit
+    - a imprimit
+    - auem imprimit
+    - auetz imprimit
+    - an imprimit
+    imperfècte:
+    - imprimia o imprimiva
+    - imprimies o imprimives
+    - imprimie o imprimive
+    - imprimíem o imprimívem
+    - imprimíetz o imprimívetz
+    - imprimien o imprimiven
+    plus-que-perfècte:
+    - auia imprimit
+    - auies imprimit
+    - auie imprimit
+    - auíem imprimit
+    - auíetz imprimit
+    - auien imprimit
+    preterit:
+    - imprimí
+    - imprimís o imprimires
+    - imprimic
+    - imprimírem
+    - imprimíretz
+    - imprimiren
+    preterit anterior:
+    - auí imprimit
+    - auís imprimit
+    - auec imprimit
+    - auérem imprimit
+    - auéretz imprimit
+    - auren imprimit
+    futur:
+    - imprimirè
+    - imprimiràs
+    - imprimirà
+    - imprimiram
+    - imprimiratz
+    - imprimiràn
+    futur anterior:
+    - aurè imprimit
+    - auràs imprimit
+    - aurà imprimit
+    - aurem imprimit
+    - auretz imprimit
+    - auràn imprimit
+  subjunctiu:
+    present:
+    - imprimiria
+    - imprimiries
+    - imprimirie
+    - imprimiríem
+    - imprimiríetz
+    - imprimirien
+    passat compausat:
+    - auria imprimit
+    - auries imprimit
+    - aurie imprimit
+    - auríem imprimit
+    - auríetz imprimit
+    - aurien imprimit
+  imperatiu:
+    present:
+    - imprimisca
+    - imprimisques
+    - imprimisque
+    - imprimigam
+    - imprimigatz
+    - imprimisquen
+    passat compausat:
+    - aja imprimit
+    - ages imprimit
+    - age imprimit
+    - ajam imprimit
+    - ajatz imprimit
+    - agen imprimit
+    imperfècte:
+    - imprimissa
+    - imprimisses
+    - imprimisse
+    - imprimíssem
+    - imprimíssetz
+    - imprimissen
+    plus-que-perfècte:
+    - auessa imprimit
+    - auesses imprimit
+    - auesse imprimit
+    - auéssem imprimit
+    - auéssetz imprimit
+    - auessen imprimit
+notes: ''

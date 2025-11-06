@@ -1,0 +1,105 @@
+verb: eludir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - eludisqui
+    - eludisses
+    - eludís
+    - eludim
+    - eluditz
+    - eludissen
+    passat compausat:
+    - è eludit
+    - as eludit
+    - a eludit
+    - auem eludit
+    - auetz eludit
+    - an eludit
+    imperfècte:
+    - eludia o eludiva
+    - eludies o eludives
+    - eludie o eludive
+    - eludíem o eludívem
+    - eludíetz o eludívetz
+    - eludien o eludiven
+    plus-que-perfècte:
+    - auia eludit
+    - auies eludit
+    - auie eludit
+    - auíem eludit
+    - auíetz eludit
+    - auien eludit
+    preterit:
+    - eludí
+    - eludís o eludires
+    - eludic
+    - eludírem
+    - eludíretz
+    - eludiren
+    preterit anterior:
+    - auí eludit
+    - auís eludit
+    - auec eludit
+    - auérem eludit
+    - auéretz eludit
+    - auren eludit
+    futur:
+    - eludirè
+    - eludiràs
+    - eludirà
+    - eludiram
+    - eludiratz
+    - eludiràn
+    futur anterior:
+    - aurè eludit
+    - auràs eludit
+    - aurà eludit
+    - aurem eludit
+    - auretz eludit
+    - auràn eludit
+  subjunctiu:
+    present:
+    - eludiria
+    - eludiries
+    - eludirie
+    - eludiríem
+    - eludiríetz
+    - eludirien
+    passat compausat:
+    - auria eludit
+    - auries eludit
+    - aurie eludit
+    - auríem eludit
+    - auríetz eludit
+    - aurien eludit
+  imperatiu:
+    present:
+    - eludisca
+    - eludisques
+    - eludisque
+    - eludigam
+    - eludigatz
+    - eludisquen
+    passat compausat:
+    - aja eludit
+    - ages eludit
+    - age eludit
+    - ajam eludit
+    - ajatz eludit
+    - agen eludit
+    imperfècte:
+    - eludissa
+    - eludisses
+    - eludisse
+    - eludíssem
+    - eludíssetz
+    - eludissen
+    plus-que-perfècte:
+    - auessa eludit
+    - auesses eludit
+    - auesse eludit
+    - auéssem eludit
+    - auéssetz eludit
+    - auessen eludit
+notes: ''

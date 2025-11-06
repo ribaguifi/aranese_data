@@ -1,0 +1,105 @@
+verb: atapir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - atapisqui
+    - atapisses
+    - atapís
+    - atapim
+    - atapitz
+    - atapissen
+    passat compausat:
+    - è atapit
+    - as atapit
+    - a atapit
+    - auem atapit
+    - auetz atapit
+    - an atapit
+    imperfècte:
+    - atapia o atapiva
+    - atapies o atapives
+    - atapie o atapive
+    - atapíem o atapívem
+    - atapíetz o atapívetz
+    - atapien o atapiven
+    plus-que-perfècte:
+    - auia atapit
+    - auies atapit
+    - auie atapit
+    - auíem atapit
+    - auíetz atapit
+    - auien atapit
+    preterit:
+    - atapí
+    - atapís o atapires
+    - atapic
+    - atapírem
+    - atapíretz
+    - atapiren
+    preterit anterior:
+    - auí atapit
+    - auís atapit
+    - auec atapit
+    - auérem atapit
+    - auéretz atapit
+    - auren atapit
+    futur:
+    - atapirè
+    - atapiràs
+    - atapirà
+    - atapiram
+    - atapiratz
+    - atapiràn
+    futur anterior:
+    - aurè atapit
+    - auràs atapit
+    - aurà atapit
+    - aurem atapit
+    - auretz atapit
+    - auràn atapit
+  subjunctiu:
+    present:
+    - atapiria
+    - atapiries
+    - atapirie
+    - atapiríem
+    - atapiríetz
+    - atapirien
+    passat compausat:
+    - auria atapit
+    - auries atapit
+    - aurie atapit
+    - auríem atapit
+    - auríetz atapit
+    - aurien atapit
+  imperatiu:
+    present:
+    - atapisca
+    - atapisques
+    - atapisque
+    - atapigam
+    - atapigatz
+    - atapisquen
+    passat compausat:
+    - aja atapit
+    - ages atapit
+    - age atapit
+    - ajam atapit
+    - ajatz atapit
+    - agen atapit
+    imperfècte:
+    - atapissa
+    - atapisses
+    - atapisse
+    - atapíssem
+    - atapíssetz
+    - atapissen
+    plus-que-perfècte:
+    - auessa atapit
+    - auesses atapit
+    - auesse atapit
+    - auéssem atapit
+    - auéssetz atapit
+    - auessen atapit
+notes: ''

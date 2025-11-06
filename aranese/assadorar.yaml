@@ -1,0 +1,105 @@
+verb: assadorar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - assadori
+    - assadores
+    - assadore
+    - assadoram
+    - assadoratz
+    - assadoren
+    passat compausat:
+    - è assadorat
+    - as assadorat
+    - a assadorat
+    - auem assadorat
+    - auetz assadorat
+    - an assadorat
+    imperfècte:
+    - assadoraua o assadorava
+    - assadoraues o assadoraves
+    - assadoraue o assadorave
+    - assadoràuem o assadoràvem
+    - assadoràuetz o assadoràvetz
+    - assadorauen o assadoraven
+    plus-que-perfècte:
+    - auia assadorat
+    - auies assadorat
+    - auie assadorat
+    - auíem assadorat
+    - auíetz assadorat
+    - auien assadorat
+    preterit:
+    - assadorè
+    - assadorès o assadorères
+    - assadorèc
+    - assadorèrem
+    - assadorèretz
+    - assadorèren
+    preterit anterior:
+    - auí assadorat
+    - auís assadorat
+    - auec assadorat
+    - auérem assadorat
+    - auéretz assadorat
+    - auren assadorat
+    futur:
+    - assadorarè
+    - assadoraràs
+    - assadorarà
+    - assadoraram
+    - assadoraratz
+    - assadoraràn
+    futur anterior:
+    - aurè assadorat
+    - auràs assadorat
+    - aurà assadorat
+    - aurem assadorat
+    - auretz assadorat
+    - auràn assadorat
+  subjunctiu:
+    present:
+    - assadoraria
+    - assadoraries
+    - assadorarie
+    - assadoraríem
+    - assadoraríetz
+    - assadorarien
+    passat compausat:
+    - auria assadorat
+    - auries assadorat
+    - aurie assadorat
+    - auríem assadorat
+    - auríetz assadorat
+    - aurien assadorat
+  imperatiu:
+    present:
+    - assadora
+    - assadores
+    - assadore
+    - assadorem
+    - assadoretz
+    - assadoren
+    passat compausat:
+    - aja assadorat
+    - ages assadorat
+    - age assadorat
+    - ajam assadorat
+    - ajatz assadorat
+    - agen assadorat
+    imperfècte:
+    - assadorèssa
+    - assadorèsses
+    - assadorèsse
+    - assadorèssem
+    - assadorèssetz
+    - assadorèssen
+    plus-que-perfècte:
+    - auessa assadorat
+    - auesses assadorat
+    - auesse assadorat
+    - auéssem assadorat
+    - auéssetz assadorat
+    - auessen assadorat
+notes: ''

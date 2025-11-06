@@ -1,0 +1,105 @@
+verb: beneficiar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - benefícii
+    - benefícies
+    - benefície
+    - beneficiam
+    - beneficiatz
+    - benefícien
+    passat compausat:
+    - è beneficiat
+    - as beneficiat
+    - a beneficiat
+    - auem beneficiat
+    - auetz beneficiat
+    - an beneficiat
+    imperfècte:
+    - beneficiaua o beneficiava
+    - beneficiaes o beneficiaves
+    - beneficiae o beneficiave
+    - beneficiàuem o beneficiàvem
+    - beneficiàuetz o beneficiàvetz
+    - beneficiauen o beneficiaven
+    plus-que-perfècte:
+    - auia beneficiat
+    - auies beneficiat
+    - auie beneficiat
+    - auíem beneficiat
+    - auíetz beneficiat
+    - auien beneficiat
+    preterit:
+    - beneficiè
+    - beneficiès o beneficières
+    - beneficièc
+    - beneficièrem
+    - beneficièretz
+    - beneficièren
+    preterit anterior:
+    - auí beneficiat
+    - auís beneficiat
+    - auec beneficiat
+    - auérem beneficiat
+    - auéretz beneficiat
+    - auren beneficiat
+    futur:
+    - beneficiarè
+    - beneficiaràs
+    - beneficiarà
+    - beneficiaram
+    - beneficiaratz
+    - beneficiaràn
+    futur anterior:
+    - aurè beneficiat
+    - auràs beneficiat
+    - aurà beneficiat
+    - aurem beneficiat
+    - auretz beneficiat
+    - auràn beneficiat
+  subjunctiu:
+    present:
+    - beneficiaria
+    - beneficiaries
+    - beneficiarie
+    - beneficiaríem
+    - beneficiaríetz
+    - beneficiarien
+    passat compausat:
+    - auria beneficiat
+    - auries beneficiat
+    - aurie beneficiat
+    - auríem beneficiat
+    - auríetz beneficiat
+    - aurien beneficiat
+  imperatiu:
+    present:
+    - benefícia
+    - benefícies
+    - benefície
+    - beneficiem
+    - beneficietz
+    - benefícien
+    passat compausat:
+    - aja beneficiat
+    - ages beneficiat
+    - age beneficiat
+    - ajam beneficiat
+    - ajatz beneficiat
+    - agen beneficiat
+    imperfècte:
+    - beneficièssa
+    - beneficièsses
+    - beneficièsse
+    - beneficièssem
+    - beneficièssetz
+    - beneficièssen
+    plus-que-perfècte:
+    - auessa beneficiat
+    - auesses beneficiat
+    - auesse beneficiat
+    - auéssem beneficiat
+    - auéssetz beneficiat
+    - auessen beneficiat
+notes: ''

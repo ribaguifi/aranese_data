@@ -1,0 +1,105 @@
+verb: fondar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - fondi
+    - fondes
+    - fonde
+    - fondam
+    - fondatz
+    - fonden
+    passat compausat:
+    - è fondat
+    - as fondat
+    - a fondat
+    - auem fondat
+    - auetz fondat
+    - an fondat
+    imperfècte:
+    - fondaua o fondava
+    - fondaues o fondaves
+    - fondaue o fondave
+    - fondàuem o fondàvem
+    - fondàuetz o fondàvetz
+    - fondauen o fondaven
+    plus-que-perfècte:
+    - auia fondat
+    - auies fondat
+    - auie fondat
+    - auíem fondat
+    - auíetz fondat
+    - auien fondat
+    preterit:
+    - fondè
+    - fondès o fondères
+    - fondèc
+    - fondèrem
+    - fondèretz
+    - fondèren
+    preterit anterior:
+    - auí fondat
+    - auís fondat
+    - auec fondat
+    - auérem fondat
+    - auéretz fondat
+    - auren fondat
+    futur:
+    - fondarè
+    - fondaràs
+    - fondarà
+    - fondaram
+    - fondaratz
+    - fondaràn
+    futur anterior:
+    - aurè fondat
+    - auràs fondat
+    - aurà fondat
+    - aurem fondat
+    - auretz fondat
+    - auràn fondat
+  subjunctiu:
+    present:
+    - fondaria
+    - fondaries
+    - fondarie
+    - fondaríem
+    - fondaríetz
+    - fondarien
+    passat compausat:
+    - auria fondat
+    - auries fondat
+    - aurie fondat
+    - auríem fondat
+    - auríetz fondat
+    - aurien fondat
+  imperatiu:
+    present:
+    - fonda
+    - fondes
+    - fonde
+    - fondem
+    - fondetz
+    - fonden
+    passat compausat:
+    - aja fondat
+    - ages fondat
+    - age fondat
+    - ajam fondat
+    - ajatz fondat
+    - agen fondat
+    imperfècte:
+    - fondèssa
+    - fondèsses
+    - fondèsse
+    - fondèssem
+    - fondèssetz
+    - fondèssen
+    plus-que-perfècte:
+    - auessa fondat
+    - auesses fondat
+    - auesse fondat
+    - auéssem fondat
+    - auéssetz fondat
+    - auessen fondat
+notes: ''

@@ -1,0 +1,105 @@
+verb: conservar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - consèrvi
+    - consèrves
+    - consèrve
+    - conservam
+    - conservatz
+    - consèrven
+    passat compausat:
+    - è conservat
+    - as conservat
+    - a conservat
+    - auem conservat
+    - auetz conservat
+    - an conservat
+    imperfècte:
+    - conservaua o conservava
+    - conservaues o conservaves
+    - conservaue o conservave
+    - conservàuem o conservàvem
+    - conservàuetz o conservàvetz
+    - conservauen o conservaven
+    plus-que-perfècte:
+    - auia conservat
+    - auies conservat
+    - auie conservat
+    - auíem conservat
+    - auíetz conservat
+    - auien conservat
+    preterit:
+    - conservè
+    - conservès o conservères
+    - conservèc
+    - conservèrem
+    - conservèretz
+    - conservèren
+    preterit anterior:
+    - auí conservat
+    - auís conservat
+    - auec conservat
+    - auérem conservat
+    - auéretz conservat
+    - auren conservat
+    futur:
+    - conservarè
+    - conservaràs
+    - conservarà
+    - conservaram
+    - conservaratz
+    - conservaràn
+    futur anterior:
+    - aurè conservat
+    - auràs conservat
+    - aurà conservat
+    - aurem conservat
+    - auretz conservat
+    - auràn conservat
+  subjunctiu:
+    present:
+    - conservaria
+    - conservaries
+    - conservarie
+    - conservaríem
+    - conservaríetz
+    - conservarien
+    passat compausat:
+    - auria conservat
+    - auries conservat
+    - aurie conservat
+    - auríem conservat
+    - auríetz conservat
+    - aurien conservat
+  imperatiu:
+    present:
+    - consèrva
+    - consèrves
+    - consèrve
+    - conservem
+    - conservetz
+    - consèrven
+    passat compausat:
+    - aja conservat
+    - ages conservat
+    - age conservat
+    - ajam conservat
+    - ajatz conservat
+    - agen conservat
+    imperfècte:
+    - conservèssa
+    - conservèsses
+    - conservèsse
+    - conservèssem
+    - conservèssetz
+    - conservèssen
+    plus-que-perfècte:
+    - auessa conservat
+    - auesses conservat
+    - auesse conservat
+    - auéssem conservat
+    - auéssetz conservat
+    - auessen conservat
+notes: ''

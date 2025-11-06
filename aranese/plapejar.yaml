@@ -1,0 +1,105 @@
+verb: plapejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - plapegi
+    - plapeges
+    - plapege
+    - plapejam
+    - plapejatz
+    - plapegen
+    passat compausat:
+    - è plapejat
+    - as plapejat
+    - a plapejat
+    - auem plapejat
+    - auetz plapejat
+    - an plapejat
+    imperfècte:
+    - plapejaua o plapejava
+    - plapejaues o plapejaves
+    - plapejaue o plapejave
+    - plapejàuem o plapejàvem
+    - plapejàuetz o plapejàvetz
+    - plapejauen o plapejaven
+    plus-que-perfècte:
+    - auia plapejat
+    - auies plapejat
+    - auie plapejat
+    - auíem plapejat
+    - auíetz plapejat
+    - auien plapejat
+    preterit:
+    - plapegè
+    - plapegès o plapegères
+    - plapegèc
+    - plapegèrem
+    - plapegèretz
+    - plapegèren
+    preterit anterior:
+    - auí plapejat
+    - auís plapejat
+    - auec plapejat
+    - auérem plapejat
+    - auéretz plapejat
+    - auren plapejat
+    futur:
+    - plapejarè
+    - plapejaràs
+    - plapejarà
+    - plapejaram
+    - plapejaratz
+    - plapejaràn
+    futur anterior:
+    - aurè plapejat
+    - auràs plapejat
+    - aurà plapejat
+    - aurem plapejat
+    - auretz plapejat
+    - auràn plapejat
+  subjunctiu:
+    present:
+    - plapejaria
+    - plapejaries
+    - plapejarie
+    - plapejaríem
+    - plapejaríetz
+    - plapejarien
+    passat compausat:
+    - auria plapejat
+    - auries plapejat
+    - aurie plapejat
+    - auríem plapejat
+    - auríetz plapejat
+    - aurien plapejat
+  imperatiu:
+    present:
+    - plapeja
+    - plapeges
+    - plapege
+    - plapegem
+    - plapegetz
+    - plapegen
+    passat compausat:
+    - aja plapejat
+    - ages plapejat
+    - age plapejat
+    - ajam plapejat
+    - ajatz plapejat
+    - agen plapejat
+    imperfècte:
+    - plapegèssa
+    - plapegèsses
+    - plapegèsse
+    - plapegèssem
+    - plapegèssetz
+    - plapegèssen
+    plus-que-perfècte:
+    - auessa plapejat
+    - auesses plapejat
+    - auesse plapejat
+    - auéssem plapejat
+    - auéssetz plapejat
+    - auessen plapejat
+notes: ''

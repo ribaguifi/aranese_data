@@ -1,0 +1,105 @@
+verb: predisposar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - predispòsi
+    - predispòses
+    - predispòse
+    - predisposam
+    - predisposatz
+    - predispòsen
+    passat compausat:
+    - è predisposat
+    - as predisposat
+    - a predisposat
+    - auem predisposat
+    - auetz predisposat
+    - an predisposat
+    imperfècte:
+    - predisposaua o predisposava
+    - predisposaues o predisposaves
+    - predisposaue o predisposave
+    - predisposàuem o predisposàvem
+    - predisposàuetz o predisposàvetz
+    - predisposauen o predisposaven
+    plus-que-perfècte:
+    - auia predisposat
+    - auies predisposat
+    - auie predisposat
+    - auíem predisposat
+    - auíetz predisposat
+    - auien predisposat
+    preterit:
+    - predisposè
+    - predisposès o predisposères
+    - predisposèc
+    - predisposèrem
+    - predisposèretz
+    - predisposèren
+    preterit anterior:
+    - auí predisposat
+    - auís predisposat
+    - auec predisposat
+    - auérem predisposat
+    - auéretz predisposat
+    - auren predisposat
+    futur:
+    - predisposarè
+    - predisposaràs
+    - predisposarà
+    - predisposaram
+    - predisposaratz
+    - predisposaràn
+    futur anterior:
+    - aurè predisposat
+    - auràs predisposat
+    - aurà predisposat
+    - aurem predisposat
+    - auretz predisposat
+    - auràn predisposat
+  subjunctiu:
+    present:
+    - predisposaria
+    - predisposaries
+    - predisposarie
+    - predisposaríem
+    - predisposaríetz
+    - predisposarien
+    passat compausat:
+    - auria predisposat
+    - auries predisposat
+    - aurie predisposat
+    - auríem predisposat
+    - auríetz predisposat
+    - aurien predisposat
+  imperatiu:
+    present:
+    - predispòsa
+    - predispòses
+    - predispòse
+    - predisposem
+    - predisposetz
+    - predispòsen
+    passat compausat:
+    - aja predisposat
+    - ages predisposat
+    - age predisposat
+    - ajam predisposat
+    - ajatz predisposat
+    - agen predisposat
+    imperfècte:
+    - predisposèssa
+    - predisposèsses
+    - predisposèsse
+    - predisposèssem
+    - predisposèssetz
+    - predisposèssen
+    plus-que-perfècte:
+    - auessa predisposat
+    - auesses predisposat
+    - auesse predisposat
+    - auéssem predisposat
+    - auéssetz predisposat
+    - auessen predisposat
+notes: ''

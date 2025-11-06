@@ -1,0 +1,105 @@
+verb: refinar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - refini
+    - refines
+    - refine
+    - refinam
+    - refinatz
+    - refinen
+    passat compausat:
+    - è refinat
+    - as refinat
+    - a refinat
+    - auem refinat
+    - auetz refinat
+    - an refinat
+    imperfècte:
+    - refinaua o refinava
+    - refinaues o refinaves
+    - refinaue o refinave
+    - refinàuem o refinàvem
+    - refinàuetz o refinàvetz
+    - refinauen o refinaven
+    plus-que-perfècte:
+    - auia refinat
+    - auies refinat
+    - auie refinat
+    - auíem refinat
+    - auíetz refinat
+    - auien refinat
+    preterit:
+    - refinè
+    - refinès o refinères
+    - refinèc
+    - refinèrem
+    - refinèretz
+    - refinèren
+    preterit anterior:
+    - auí refinat
+    - auís refinat
+    - auec refinat
+    - auérem refinat
+    - auéretz refinat
+    - auren refinat
+    futur:
+    - refinarè
+    - refinaràs
+    - refinarà
+    - refinaram
+    - refinaratz
+    - refinaràn
+    futur anterior:
+    - aurè refinat
+    - auràs refinat
+    - aurà refinat
+    - aurem refinat
+    - auretz refinat
+    - auràn refinat
+  subjunctiu:
+    present:
+    - refinaria
+    - refinaries
+    - refinarie
+    - refinaríem
+    - refinaríetz
+    - refinarien
+    passat compausat:
+    - auria refinat
+    - auries refinat
+    - aurie refinat
+    - auríem refinat
+    - auríetz refinat
+    - aurien refinat
+  imperatiu:
+    present:
+    - refina
+    - refines
+    - refine
+    - refinem
+    - refinetz
+    - refinen
+    passat compausat:
+    - aja refinat
+    - ages refinat
+    - age refinat
+    - ajam refinat
+    - ajatz refinat
+    - agen refinat
+    imperfècte:
+    - refinèssa
+    - refinèsses
+    - refinèsse
+    - refinèssem
+    - refinèssetz
+    - refinèssen
+    plus-que-perfècte:
+    - auessa refinat
+    - auesses refinat
+    - auesse refinat
+    - auéssem refinat
+    - auéssetz refinat
+    - auessen refinat
+notes: ''

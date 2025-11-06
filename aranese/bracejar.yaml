@@ -1,0 +1,105 @@
+verb: bracejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - bracegi
+    - braceges
+    - bracege
+    - bracejam
+    - bracejatz
+    - bracegen
+    passat compausat:
+    - è bracejat
+    - as bracejat
+    - a bracejat
+    - auem bracejat
+    - auetz bracejat
+    - an bracejat
+    imperfècte:
+    - bracejaua o bracejava
+    - bracejaues o bracejaves
+    - bracejaue o bracejave
+    - bracejàuem o bracejàvem
+    - bracejàuetz o bracejàvetz
+    - bracejauen o bracejaven
+    plus-que-perfècte:
+    - auia bracejat
+    - auies bracejat
+    - auie bracejat
+    - auíem bracejat
+    - auíetz bracejat
+    - auien bracejat
+    preterit:
+    - bracegè
+    - bracegès o bracegères
+    - bracegèc
+    - bracegèrem
+    - bracegèretz
+    - bracegèren
+    preterit anterior:
+    - auí bracejat
+    - auís bracejat
+    - auec bracejat
+    - auérem bracejat
+    - auéretz bracejat
+    - auren bracejat
+    futur:
+    - bracejarè
+    - bracejaràs
+    - bracejarà
+    - bracejaram
+    - bracejaratz
+    - bracejaràn
+    futur anterior:
+    - aurè bracejat
+    - auràs bracejat
+    - aurà bracejat
+    - aurem bracejat
+    - auretz bracejat
+    - auràn bracejat
+  subjunctiu:
+    present:
+    - bracejaria
+    - bracejaries
+    - bracejarie
+    - bracejaríem
+    - bracejaríetz
+    - bracejarien
+    passat compausat:
+    - auria bracejat
+    - auries bracejat
+    - aurie bracejat
+    - auríem bracejat
+    - auríetz bracejat
+    - aurien bracejat
+  imperatiu:
+    present:
+    - braceja
+    - braceges
+    - bracege
+    - bracegem
+    - bracegetz
+    - bracegen
+    passat compausat:
+    - aja bracejat
+    - ages bracejat
+    - age bracejat
+    - ajam bracejat
+    - ajatz bracejat
+    - agen bracejat
+    imperfècte:
+    - bracegèssa
+    - bracegèsses
+    - bracegèsse
+    - bracegèssem
+    - bracegèssetz
+    - bracegèssen
+    plus-que-perfècte:
+    - auessa bracejat
+    - auesses bracejat
+    - auesse bracejat
+    - auéssem bracejat
+    - auéssetz bracejat
+    - auessen bracejat
+notes: ''

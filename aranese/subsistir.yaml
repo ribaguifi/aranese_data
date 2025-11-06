@@ -1,0 +1,105 @@
+verb: subsistir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - subsistisqui
+    - subsistisses
+    - subsistís
+    - subsistim
+    - subsistitz
+    - subsistissen
+    passat compausat:
+    - è subsistit
+    - as subsistit
+    - a subsistit
+    - auem subsistit
+    - auetz subsistit
+    - an subsistit
+    imperfècte:
+    - subsistia o subsistiva
+    - subsisties o subsistives
+    - subsistie o subsistive
+    - subsistíem o subsistívem
+    - subsistíetz o subsistívetz
+    - subsistien o subsistiven
+    plus-que-perfècte:
+    - auia subsistit
+    - auies subsistit
+    - auie subsistit
+    - auíem subsistit
+    - auíetz subsistit
+    - auien subsistit
+    preterit:
+    - subsistí
+    - subsistís o subsistires
+    - subsistic
+    - subsistírem
+    - subsistíretz
+    - subsistiren
+    preterit anterior:
+    - auí subsistit
+    - auís subsistit
+    - auec subsistit
+    - auérem subsistit
+    - auéretz subsistit
+    - auren subsistit
+    futur:
+    - subsistirè
+    - subsistiràs
+    - subsistirà
+    - subsistiram
+    - subsistiratz
+    - subsistiràn
+    futur anterior:
+    - aurè subsistit
+    - auràs subsistit
+    - aurà subsistit
+    - aurem subsistit
+    - auretz subsistit
+    - auràn subsistit
+  subjunctiu:
+    present:
+    - subsistiria
+    - subsistiries
+    - subsistirie
+    - subsistiríem
+    - subsistiríetz
+    - subsistirien
+    passat compausat:
+    - auria subsistit
+    - auries subsistit
+    - aurie subsistit
+    - auríem subsistit
+    - auríetz subsistit
+    - aurien subsistit
+  imperatiu:
+    present:
+    - subsistisca
+    - subsistisques
+    - subsistisque
+    - subsistigam
+    - subsistigatz
+    - subsistisquen
+    passat compausat:
+    - aja subsistit
+    - ages subsistit
+    - age subsistit
+    - ajam subsistit
+    - ajatz subsistit
+    - agen subsistit
+    imperfècte:
+    - subsistissa
+    - subsistisses
+    - subsistisse
+    - subsistíssem
+    - subsistíssetz
+    - subsistissen
+    plus-que-perfècte:
+    - auessa subsistit
+    - auesses subsistit
+    - auesse subsistit
+    - auéssem subsistit
+    - auéssetz subsistit
+    - auessen subsistit
+notes: ''

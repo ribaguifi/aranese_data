@@ -1,0 +1,105 @@
+verb: nudar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - nudi
+    - nudes
+    - nude
+    - nudam
+    - nudatz
+    - nuden
+    passat compausat:
+    - è nudat
+    - as nudat
+    - a nudat
+    - auem nudat
+    - auetz nudat
+    - an nudat
+    imperfècte:
+    - nudaua o nudava
+    - nudaues o nudaves
+    - nudaue o nudave
+    - nudàuem o nudàvem
+    - nudàuetz o nudàvetz
+    - nudauen o nudaven
+    plus-que-perfècte:
+    - auia nudat
+    - auies nudat
+    - auie nudat
+    - auíem nudat
+    - auíetz nudat
+    - auien nudat
+    preterit:
+    - nudè
+    - nudès o nudères
+    - nudèc
+    - nudèrem
+    - nudèretz
+    - nudèren
+    preterit anterior:
+    - auí nudat
+    - auís nudat
+    - auec nudat
+    - auérem nudat
+    - auéretz nudat
+    - auren nudat
+    futur:
+    - nudarè
+    - nudaràs
+    - nudarà
+    - nudaram
+    - nudaratz
+    - nudaràn
+    futur anterior:
+    - aurè nudat
+    - auràs nudat
+    - aurà nudat
+    - aurem nudat
+    - auretz nudat
+    - auràn nudat
+  subjunctiu:
+    present:
+    - nudaria
+    - nudaries
+    - nudarie
+    - nudaríem
+    - nudaríetz
+    - nudarien
+    passat compausat:
+    - auria nudat
+    - auries nudat
+    - aurie nudat
+    - auríem nudat
+    - auríetz nudat
+    - aurien nudat
+  imperatiu:
+    present:
+    - nuda
+    - nudes
+    - nude
+    - nudem
+    - nudetz
+    - nuden
+    passat compausat:
+    - aja nudat
+    - ages nudat
+    - age nudat
+    - ajam nudat
+    - ajatz nudat
+    - agen nudat
+    imperfècte:
+    - nudèssa
+    - nudèsses
+    - nudèsse
+    - nudèssem
+    - nudèssetz
+    - nudèssen
+    plus-que-perfècte:
+    - auessa nudat
+    - auesses nudat
+    - auesse nudat
+    - auéssem nudat
+    - auéssetz nudat
+    - auessen nudat
+notes: ''

@@ -1,0 +1,105 @@
+verb: desocupar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desocupi
+    - desocupes
+    - desocupe
+    - desocupam
+    - desocupatz
+    - desocupen
+    passat compausat:
+    - è desocupat
+    - as desocupat
+    - a desocupat
+    - auem desocupat
+    - auetz desocupat
+    - an desocupat
+    imperfècte:
+    - desocupaua o desocupava
+    - desocupaues o desocupaves
+    - desocupaue o desocupave
+    - desocupàuem o desocupàvem
+    - desocupàuetz o desocupàvetz
+    - desocupauen o desocupaven
+    plus-que-perfècte:
+    - auia desocupat
+    - auies desocupat
+    - auie desocupat
+    - auíem desocupat
+    - auíetz desocupat
+    - auien desocupat
+    preterit:
+    - desocupè
+    - desocupès o desocupères
+    - desocupèc
+    - desocupèrem
+    - desocupèretz
+    - desocupèren
+    preterit anterior:
+    - auí desocupat
+    - auís desocupat
+    - auec desocupat
+    - auérem desocupat
+    - auéretz desocupat
+    - auren desocupat
+    futur:
+    - desocuparè
+    - desocuparàs
+    - desocuparà
+    - desocuparam
+    - desocuparatz
+    - desocuparàn
+    futur anterior:
+    - aurè desocupat
+    - auràs desocupat
+    - aurà desocupat
+    - aurem desocupat
+    - auretz desocupat
+    - auràn desocupat
+  subjunctiu:
+    present:
+    - desocuparia
+    - desocuparies
+    - desocuparie
+    - desocuparíem
+    - desocuparíetz
+    - desocuparien
+    passat compausat:
+    - auria desocupat
+    - auries desocupat
+    - aurie desocupat
+    - auríem desocupat
+    - auríetz desocupat
+    - aurien desocupat
+  imperatiu:
+    present:
+    - desocupa
+    - desocupes
+    - desocupe
+    - desocupem
+    - desocupetz
+    - desocupen
+    passat compausat:
+    - aja desocupat
+    - ages desocupat
+    - age desocupat
+    - ajam desocupat
+    - ajatz desocupat
+    - agen desocupat
+    imperfècte:
+    - desocupèssa
+    - desocupèsses
+    - desocupèsse
+    - desocupèssem
+    - desocupèssetz
+    - desocupèssen
+    plus-que-perfècte:
+    - auessa desocupat
+    - auesses desocupat
+    - auesse desocupat
+    - auéssem desocupat
+    - auéssetz desocupat
+    - auessen desocupat
+notes: ''

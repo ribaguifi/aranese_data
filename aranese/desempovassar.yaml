@@ -1,0 +1,105 @@
+verb: desempovassar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desempovassi
+    - desempovasses
+    - desempovasse
+    - desempovassam
+    - desempovassatz
+    - desempovassen
+    passat compausat:
+    - è desempovassat
+    - as desempovassat
+    - a desempovassat
+    - auem desempovassat
+    - auetz desempovassat
+    - an desempovassat
+    imperfècte:
+    - desempovassaua o desempovassava
+    - desempovassaues o desempovassaves
+    - desempovassaue o desempovassave
+    - desempovassàuem o desempovassàvem
+    - desempovassàuetz o desempovassàvetz
+    - desempovassauen o desempovassaven
+    plus-que-perfècte:
+    - auia desempovassat
+    - auies desempovassat
+    - auie desempovassat
+    - auíem desempovassat
+    - auíetz desempovassat
+    - auien desempovassat
+    preterit:
+    - desempovassè
+    - desempovassès o desempovassères
+    - desempovassèc
+    - desempovassèrem
+    - desempovassèretz
+    - desempovassèren
+    preterit anterior:
+    - auí desempovassat
+    - auís desempovassat
+    - auec desempovassat
+    - auérem desempovassat
+    - auéretz desempovassat
+    - auren desempovassat
+    futur:
+    - desempovassarè
+    - desempovassaràs
+    - desempovassarà
+    - desempovassaram
+    - desempovassaratz
+    - desempovassaràn
+    futur anterior:
+    - aurè desempovassat
+    - auràs desempovassat
+    - aurà desempovassat
+    - aurem desempovassat
+    - auretz desempovassat
+    - auràn desempovassat
+  subjunctiu:
+    present:
+    - desempovassaria
+    - desempovassaries
+    - desempovassarie
+    - desempovassaríem
+    - desempovassaríetz
+    - desempovassarien
+    passat compausat:
+    - auria desempovassat
+    - auries desempovassat
+    - aurie desempovassat
+    - auríem desempovassat
+    - auríetz desempovassat
+    - aurien desempovassat
+  imperatiu:
+    present:
+    - desempovassa
+    - desempovasses
+    - desempovasse
+    - desempovassem
+    - desempovassetz
+    - desempovassen
+    passat compausat:
+    - aja desempovassat
+    - ages desempovassat
+    - age desempovassat
+    - ajam desempovassat
+    - ajatz desempovassat
+    - agen desempovassat
+    imperfècte:
+    - desempovassèssa
+    - desempovassèsses
+    - desempovassèsse
+    - desempovassèssem
+    - desempovassèssetz
+    - desempovassèssen
+    plus-que-perfècte:
+    - auessa desempovassat
+    - auesses desempovassat
+    - auesse desempovassat
+    - auéssem desempovassat
+    - auéssetz desempovassat
+    - auessen desempovassat
+notes: ''

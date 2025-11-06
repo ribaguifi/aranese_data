@@ -1,0 +1,105 @@
+verb: restancar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - restanqui
+    - restanques
+    - restanque
+    - restancam
+    - restancatz
+    - restanquen
+    passat compausat:
+    - è restancat
+    - as restancat
+    - a restancat
+    - auem restancat
+    - auetz restancat
+    - an restancat
+    imperfècte:
+    - restancaua o restancava
+    - restancaues o restancaves
+    - restancaue o restancave
+    - restancàuem o restancàvem
+    - restancàuetz o restancàvetz
+    - restancauen o restancaven
+    plus-que-perfècte:
+    - auia restancat
+    - auies restancat
+    - auie restancat
+    - auíem restancat
+    - auíetz restancat
+    - auien restancat
+    preterit:
+    - restanquè
+    - restanquès o restanquères
+    - restanquèc
+    - restanquèrem
+    - restanquèretz
+    - restanquèren
+    preterit anterior:
+    - auí restancat
+    - auís restancat
+    - auec restancat
+    - auérem restancat
+    - auéretz restancat
+    - auren restancat
+    futur:
+    - restancarè
+    - restancaràs
+    - restancarà
+    - restancaram
+    - restancaratz
+    - restancaràn
+    futur anterior:
+    - aurè restancat
+    - auràs restancat
+    - aurà restancat
+    - aurem restancat
+    - auretz restancat
+    - auràn restancat
+  subjunctiu:
+    present:
+    - restancaria
+    - restancaries
+    - restancarie
+    - restancaríem
+    - restancaríetz
+    - restancarien
+    passat compausat:
+    - auria restancat
+    - auries restancat
+    - aurie restancat
+    - auríem restancat
+    - auríetz restancat
+    - aurien restancat
+  imperatiu:
+    present:
+    - restanca
+    - restanques
+    - restanque
+    - restanquem
+    - restanquetz
+    - restanquen
+    passat compausat:
+    - aja restancat
+    - ages restancat
+    - age restancat
+    - ajam restancat
+    - ajatz restancat
+    - agen restancat
+    imperfècte:
+    - restanquèssa
+    - restanquèsses
+    - restanquèsse
+    - restanquèssem
+    - restanquèssetz
+    - restanquèssen
+    plus-que-perfècte:
+    - auessa restancat
+    - auesses restancat
+    - auesse restancat
+    - auéssem restancat
+    - auéssetz restancat
+    - auessen restancat
+notes: ''

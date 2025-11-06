@@ -1,0 +1,105 @@
+verb: viciar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - vícii
+    - vícies
+    - vície
+    - viciam
+    - viciatz
+    - vícien
+    passat compausat:
+    - è viciat
+    - as viciat
+    - a viciat
+    - auem viciat
+    - auetz viciat
+    - an viciat
+    imperfècte:
+    - viciaua o viciava
+    - viciaes o viciaves
+    - viciae o viciave
+    - viciàuem o viciàvem
+    - viciàuetz o viciàvetz
+    - viciauen o viciaven
+    plus-que-perfècte:
+    - auia viciat
+    - auies viciat
+    - auie viciat
+    - auíem viciat
+    - auíetz viciat
+    - auien viciat
+    preterit:
+    - viciè
+    - viciès o vicières
+    - vicièc
+    - vicièrem
+    - vicièretz
+    - vicièren
+    preterit anterior:
+    - auí viciat
+    - auís viciat
+    - auec viciat
+    - auérem viciat
+    - auéretz viciat
+    - auren viciat
+    futur:
+    - viciarè
+    - viciaràs
+    - viciarà
+    - viciaram
+    - viciaratz
+    - viciaràn
+    futur anterior:
+    - aurè viciat
+    - auràs viciat
+    - aurà viciat
+    - aurem viciat
+    - auretz viciat
+    - auràn viciat
+  subjunctiu:
+    present:
+    - viciaria
+    - viciaries
+    - viciarie
+    - viciaríem
+    - viciaríetz
+    - viciarien
+    passat compausat:
+    - auria viciat
+    - auries viciat
+    - aurie viciat
+    - auríem viciat
+    - auríetz viciat
+    - aurien viciat
+  imperatiu:
+    present:
+    - vícia
+    - vícies
+    - vície
+    - viciem
+    - vicietz
+    - vícien
+    passat compausat:
+    - aja viciat
+    - ages viciat
+    - age viciat
+    - ajam viciat
+    - ajatz viciat
+    - agen viciat
+    imperfècte:
+    - vicièssa
+    - vicièsses
+    - vicièsse
+    - vicièssem
+    - vicièssetz
+    - vicièssen
+    plus-que-perfècte:
+    - auessa viciat
+    - auesses viciat
+    - auesse viciat
+    - auéssem viciat
+    - auéssetz viciat
+    - auessen viciat
+notes: ''

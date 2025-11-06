@@ -1,0 +1,105 @@
+verb: secularizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - secularizi
+    - secularizes
+    - secularize
+    - secularizam
+    - secularizatz
+    - secularizen
+    passat compausat:
+    - è secularizat
+    - as secularizat
+    - a secularizat
+    - auem secularizat
+    - auetz secularizat
+    - an secularizat
+    imperfècte:
+    - secularizaua o secularizava
+    - secularizaues o secularizaves
+    - secularizaue o secularizave
+    - secularizàuem o secularizàvem
+    - secularizàuetz o secularizàvetz
+    - secularizauen o secularizaven
+    plus-que-perfècte:
+    - auia secularizat
+    - auies secularizat
+    - auie secularizat
+    - auíem secularizat
+    - auíetz secularizat
+    - auien secularizat
+    preterit:
+    - secularizè
+    - secularizès o secularizères
+    - secularizèc
+    - secularizèrem
+    - secularizèretz
+    - secularizèren
+    preterit anterior:
+    - auí secularizat
+    - auís secularizat
+    - auec secularizat
+    - auérem secularizat
+    - auéretz secularizat
+    - auren secularizat
+    futur:
+    - secularizarè
+    - secularizaràs
+    - secularizarà
+    - secularizaram
+    - secularizaratz
+    - secularizaràn
+    futur anterior:
+    - aurè secularizat
+    - auràs secularizat
+    - aurà secularizat
+    - aurem secularizat
+    - auretz secularizat
+    - auràn secularizat
+  subjunctiu:
+    present:
+    - secularizaria
+    - secularizaries
+    - secularizarie
+    - secularizaríem
+    - secularizaríetz
+    - secularizarien
+    passat compausat:
+    - auria secularizat
+    - auries secularizat
+    - aurie secularizat
+    - auríem secularizat
+    - auríetz secularizat
+    - aurien secularizat
+  imperatiu:
+    present:
+    - seculariza
+    - secularizes
+    - secularize
+    - secularizem
+    - secularizetz
+    - secularizen
+    passat compausat:
+    - aja secularizat
+    - ages secularizat
+    - age secularizat
+    - ajam secularizat
+    - ajatz secularizat
+    - agen secularizat
+    imperfècte:
+    - secularizèssa
+    - secularizèsses
+    - secularizèsse
+    - secularizèssem
+    - secularizèssetz
+    - secularizèssen
+    plus-que-perfècte:
+    - auessa secularizat
+    - auesses secularizat
+    - auesse secularizat
+    - auéssem secularizat
+    - auéssetz secularizat
+    - auessen secularizat
+notes: ''

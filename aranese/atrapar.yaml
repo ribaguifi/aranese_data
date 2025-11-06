@@ -1,0 +1,105 @@
+verb: atrapar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - atrapi
+    - atrapes
+    - atrape
+    - atrapam
+    - atrapatz
+    - atrapen
+    passat compausat:
+    - è atrapat
+    - as atrapat
+    - a atrapat
+    - auem atrapat
+    - auetz atrapat
+    - an atrapat
+    imperfècte:
+    - atrapaua o atrapava
+    - atrapaues o atrapaves
+    - atrapaue o atrapave
+    - atrapàuem o atrapàvem
+    - atrapàuetz o atrapàvetz
+    - atrapauen o atrapaven
+    plus-que-perfècte:
+    - auia atrapat
+    - auies atrapat
+    - auie atrapat
+    - auíem atrapat
+    - auíetz atrapat
+    - auien atrapat
+    preterit:
+    - atrapè
+    - atrapès o atrapères
+    - atrapèc
+    - atrapèrem
+    - atrapèretz
+    - atrapèren
+    preterit anterior:
+    - auí atrapat
+    - auís atrapat
+    - auec atrapat
+    - auérem atrapat
+    - auéretz atrapat
+    - auren atrapat
+    futur:
+    - atraparè
+    - atraparàs
+    - atraparà
+    - atraparam
+    - atraparatz
+    - atraparàn
+    futur anterior:
+    - aurè atrapat
+    - auràs atrapat
+    - aurà atrapat
+    - aurem atrapat
+    - auretz atrapat
+    - auràn atrapat
+  subjunctiu:
+    present:
+    - atraparia
+    - atraparies
+    - atraparie
+    - atraparíem
+    - atraparíetz
+    - atraparien
+    passat compausat:
+    - auria atrapat
+    - auries atrapat
+    - aurie atrapat
+    - auríem atrapat
+    - auríetz atrapat
+    - aurien atrapat
+  imperatiu:
+    present:
+    - atrapa
+    - atrapes
+    - atrape
+    - atrapem
+    - atrapetz
+    - atrapen
+    passat compausat:
+    - aja atrapat
+    - ages atrapat
+    - age atrapat
+    - ajam atrapat
+    - ajatz atrapat
+    - agen atrapat
+    imperfècte:
+    - atrapèssa
+    - atrapèsses
+    - atrapèsse
+    - atrapèssem
+    - atrapèssetz
+    - atrapèssen
+    plus-que-perfècte:
+    - auessa atrapat
+    - auesses atrapat
+    - auesse atrapat
+    - auéssem atrapat
+    - auéssetz atrapat
+    - auessen atrapat
+notes: ''

@@ -1,0 +1,105 @@
+verb: empesar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - empesi
+    - empeses
+    - empese
+    - empesam
+    - empesatz
+    - empesen
+    passat compausat:
+    - è empesat
+    - as empesat
+    - a empesat
+    - auem empesat
+    - auetz empesat
+    - an empesat
+    imperfècte:
+    - empesaua o empesava
+    - empesaues o empesaves
+    - empesaue o empesave
+    - empesàuem o empesàvem
+    - empesàuetz o empesàvetz
+    - empesauen o empesaven
+    plus-que-perfècte:
+    - auia empesat
+    - auies empesat
+    - auie empesat
+    - auíem empesat
+    - auíetz empesat
+    - auien empesat
+    preterit:
+    - empesè
+    - empesès o empesères
+    - empesèc
+    - empesèrem
+    - empesèretz
+    - empesèren
+    preterit anterior:
+    - auí empesat
+    - auís empesat
+    - auec empesat
+    - auérem empesat
+    - auéretz empesat
+    - auren empesat
+    futur:
+    - empesarè
+    - empesaràs
+    - empesarà
+    - empesaram
+    - empesaratz
+    - empesaràn
+    futur anterior:
+    - aurè empesat
+    - auràs empesat
+    - aurà empesat
+    - aurem empesat
+    - auretz empesat
+    - auràn empesat
+  subjunctiu:
+    present:
+    - empesaria
+    - empesaries
+    - empesarie
+    - empesaríem
+    - empesaríetz
+    - empesarien
+    passat compausat:
+    - auria empesat
+    - auries empesat
+    - aurie empesat
+    - auríem empesat
+    - auríetz empesat
+    - aurien empesat
+  imperatiu:
+    present:
+    - empesa
+    - empeses
+    - empese
+    - empesem
+    - empesetz
+    - empesen
+    passat compausat:
+    - aja empesat
+    - ages empesat
+    - age empesat
+    - ajam empesat
+    - ajatz empesat
+    - agen empesat
+    imperfècte:
+    - empesèssa
+    - empesèsses
+    - empesèsse
+    - empesèssem
+    - empesèssetz
+    - empesèssen
+    plus-que-perfècte:
+    - auessa empesat
+    - auesses empesat
+    - auesse empesat
+    - auéssem empesat
+    - auéssetz empesat
+    - auessen empesat
+notes: ''

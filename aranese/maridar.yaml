@@ -1,0 +1,105 @@
+verb: maridar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - maridi
+    - marides
+    - maride
+    - maridam
+    - maridatz
+    - mariden
+    passat compausat:
+    - è maridat
+    - as maridat
+    - a maridat
+    - auem maridat
+    - auetz maridat
+    - an maridat
+    imperfècte:
+    - maridaua o maridava
+    - maridaues o maridaves
+    - maridaue o maridave
+    - maridàuem o maridàvem
+    - maridàuetz o maridàvetz
+    - maridauen o maridaven
+    plus-que-perfècte:
+    - auia maridat
+    - auies maridat
+    - auie maridat
+    - auíem maridat
+    - auíetz maridat
+    - auien maridat
+    preterit:
+    - maridè
+    - maridès o maridères
+    - maridèc
+    - maridèrem
+    - maridèretz
+    - maridèren
+    preterit anterior:
+    - auí maridat
+    - auís maridat
+    - auec maridat
+    - auérem maridat
+    - auéretz maridat
+    - auren maridat
+    futur:
+    - maridarè
+    - maridaràs
+    - maridarà
+    - maridaram
+    - maridaratz
+    - maridaràn
+    futur anterior:
+    - aurè maridat
+    - auràs maridat
+    - aurà maridat
+    - aurem maridat
+    - auretz maridat
+    - auràn maridat
+  subjunctiu:
+    present:
+    - maridaria
+    - maridaries
+    - maridarie
+    - maridaríem
+    - maridaríetz
+    - maridarien
+    passat compausat:
+    - auria maridat
+    - auries maridat
+    - aurie maridat
+    - auríem maridat
+    - auríetz maridat
+    - aurien maridat
+  imperatiu:
+    present:
+    - marida
+    - marides
+    - maride
+    - maridem
+    - maridetz
+    - mariden
+    passat compausat:
+    - aja maridat
+    - ages maridat
+    - age maridat
+    - ajam maridat
+    - ajatz maridat
+    - agen maridat
+    imperfècte:
+    - maridèssa
+    - maridèsses
+    - maridèsse
+    - maridèssem
+    - maridèssetz
+    - maridèssen
+    plus-que-perfècte:
+    - auessa maridat
+    - auesses maridat
+    - auesse maridat
+    - auéssem maridat
+    - auéssetz maridat
+    - auessen maridat
+notes: ''

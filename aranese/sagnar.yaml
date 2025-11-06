@@ -1,0 +1,105 @@
+verb: sagnar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - sagni
+    - sagnes
+    - sagne
+    - sagnam
+    - sagnatz
+    - sagnen
+    passat compausat:
+    - è sagnat
+    - as sagnat
+    - a sagnat
+    - auem sagnat
+    - auetz sagnat
+    - an sagnat
+    imperfècte:
+    - sagnaua o sagnava
+    - sagnaues o sagnaves
+    - sagnaue o sagnave
+    - sagnàuem o sagnàvem
+    - sagnàuetz o sagnàvetz
+    - sagnauen o sagnaven
+    plus-que-perfècte:
+    - auia sagnat
+    - auies sagnat
+    - auie sagnat
+    - auíem sagnat
+    - auíetz sagnat
+    - auien sagnat
+    preterit:
+    - sagnè
+    - sagnès o sagnères
+    - sagnèc
+    - sagnèrem
+    - sagnèretz
+    - sagnèren
+    preterit anterior:
+    - auí sagnat
+    - auís sagnat
+    - auec sagnat
+    - auérem sagnat
+    - auéretz sagnat
+    - auren sagnat
+    futur:
+    - sagnarè
+    - sagnaràs
+    - sagnarà
+    - sagnaram
+    - sagnaratz
+    - sagnaràn
+    futur anterior:
+    - aurè sagnat
+    - auràs sagnat
+    - aurà sagnat
+    - aurem sagnat
+    - auretz sagnat
+    - auràn sagnat
+  subjunctiu:
+    present:
+    - sagnaria
+    - sagnaries
+    - sagnarie
+    - sagnaríem
+    - sagnaríetz
+    - sagnarien
+    passat compausat:
+    - auria sagnat
+    - auries sagnat
+    - aurie sagnat
+    - auríem sagnat
+    - auríetz sagnat
+    - aurien sagnat
+  imperatiu:
+    present:
+    - sagna
+    - sagnes
+    - sagne
+    - sagnem
+    - sagnetz
+    - sagnen
+    passat compausat:
+    - aja sagnat
+    - ages sagnat
+    - age sagnat
+    - ajam sagnat
+    - ajatz sagnat
+    - agen sagnat
+    imperfècte:
+    - sagnèssa
+    - sagnèsses
+    - sagnèsse
+    - sagnèssem
+    - sagnèssetz
+    - sagnèssen
+    plus-que-perfècte:
+    - auessa sagnat
+    - auesses sagnat
+    - auesse sagnat
+    - auéssem sagnat
+    - auéssetz sagnat
+    - auessen sagnat
+notes: ''

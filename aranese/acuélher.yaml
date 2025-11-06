@@ -1,0 +1,105 @@
+verb: acuélher
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - acuelhi
+    - acuelhes
+    - acuelh
+    - acuelhem
+    - acuelhetz
+    - acuelhen
+    passat compausat:
+    - è acuelhut
+    - as acuelhut
+    - a acuelhut
+    - auem acuelhut
+    - auetz acuelhut
+    - an acuelhut
+    imperfècte:
+    - acuelhia o acuelheva
+    - acuelhies o acuelheves
+    - acuelhie o acuelheve
+    - acuelhíem o acuelhévem
+    - acuelhíetz o acuelhévetz
+    - acuelhien o acuelheven
+    plus-que-perfècte:
+    - auia acuelhut
+    - auies acuelhut
+    - auie acuelhut
+    - auíem acuelhut
+    - auíetz acuelhut
+    - auien acuelhut
+    preterit:
+    - acuelhí
+    - acuelhís o acuelheres
+    - acuelhec
+    - acuelhérem
+    - acuelhéretz
+    - acuelhéren
+    preterit anterior:
+    - auí acuelhut
+    - auís acuelhut
+    - auec acuelhut
+    - auérem acuelhut
+    - auéretz acuelhut
+    - auren acuelhut
+    futur:
+    - acuelherè
+    - acuelheràs
+    - acuelherà
+    - acuelheram
+    - acuelheratz
+    - acuelheràn
+    futur anterior:
+    - aurè acuelhut
+    - auràs acuelhut
+    - aurà acuelhut
+    - aurem acuelhut
+    - auretz acuelhut
+    - auràn acuelhut
+  subjunctiu:
+    present:
+    - acuelheria
+    - acuelheries
+    - acuelherie
+    - acuelheríem
+    - acuelheríetz
+    - acuelherien
+    passat compausat:
+    - auria acuelhut
+    - auries acuelhut
+    - aurie acuelhut
+    - auríem acuelhut
+    - auríetz acuelhut
+    - aurien acuelhut
+  imperatiu:
+    present:
+    - acuelha
+    - acuelhes
+    - acuelhe
+    - acuelham
+    - acuelhatz
+    - acuelhen
+    passat compausat:
+    - aja acuelhut
+    - ages acuelhut
+    - age acuelhut
+    - ajam acuelhut
+    - ajatz acuelhut
+    - agen acuelhut
+    imperfècte:
+    - acuelhessa
+    - acuelhesses
+    - acuelhesse
+    - acuelhéssem
+    - acuelhéssetz
+    - acuelhessen
+    plus-que-perfècte:
+    - auessa acuelhut
+    - auesses acuelhut
+    - auesse acuelhut
+    - auéssem acuelhut
+    - auéssetz acuelhut
+    - auessen acuelhut
+notes: ''

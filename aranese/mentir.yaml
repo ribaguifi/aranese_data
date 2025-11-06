@@ -1,0 +1,105 @@
+verb: mentir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - mentisqui
+    - mentisses
+    - mentís
+    - mentim
+    - mentitz
+    - mentissen
+    passat compausat:
+    - è mentit
+    - as mentit
+    - a mentit
+    - auem mentit
+    - auetz mentit
+    - an mentit
+    imperfècte:
+    - mentia o mentiva
+    - menties o mentives
+    - mentie o mentive
+    - mentíem o mentívem
+    - mentíetz o mentívetz
+    - mentien o mentiven
+    plus-que-perfècte:
+    - auia mentit
+    - auies mentit
+    - auie mentit
+    - auíem mentit
+    - auíetz mentit
+    - auien mentit
+    preterit:
+    - mentí
+    - mentís o mentires
+    - mentic
+    - mentírem
+    - mentíretz
+    - mentiren
+    preterit anterior:
+    - auí mentit
+    - auís mentit
+    - auec mentit
+    - auérem mentit
+    - auéretz mentit
+    - auren mentit
+    futur:
+    - mentirè
+    - mentiràs
+    - mentirà
+    - mentiram
+    - mentiratz
+    - mentiràn
+    futur anterior:
+    - aurè mentit
+    - auràs mentit
+    - aurà mentit
+    - aurem mentit
+    - auretz mentit
+    - auràn mentit
+  subjunctiu:
+    present:
+    - mentiria
+    - mentiries
+    - mentirie
+    - mentiríem
+    - mentiríetz
+    - mentirien
+    passat compausat:
+    - auria mentit
+    - auries mentit
+    - aurie mentit
+    - auríem mentit
+    - auríetz mentit
+    - aurien mentit
+  imperatiu:
+    present:
+    - mentisca
+    - mentisques
+    - mentisque
+    - mentigam
+    - mentigatz
+    - mentisquen
+    passat compausat:
+    - aja mentit
+    - ages mentit
+    - age mentit
+    - ajam mentit
+    - ajatz mentit
+    - agen mentit
+    imperfècte:
+    - mentissa
+    - mentisses
+    - mentisse
+    - mentíssem
+    - mentíssetz
+    - mentissen
+    plus-que-perfècte:
+    - auessa mentit
+    - auesses mentit
+    - auesse mentit
+    - auéssem mentit
+    - auéssetz mentit
+    - auessen mentit
+notes: ''

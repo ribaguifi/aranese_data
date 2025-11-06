@@ -1,0 +1,105 @@
+verb: escarrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - escarri
+    - escarres
+    - escarre
+    - escarram
+    - escarratz
+    - escarren
+    passat compausat:
+    - è escarrat
+    - as escarrat
+    - a escarrat
+    - auem escarrat
+    - auetz escarrat
+    - an escarrat
+    imperfècte:
+    - escarraua o escarrava
+    - escarraues o escarraves
+    - escarraue o escarrave
+    - escarràuem o escarràvem
+    - escarràuetz o escarràvetz
+    - escarrauen o escarraven
+    plus-que-perfècte:
+    - auia escarrat
+    - auies escarrat
+    - auie escarrat
+    - auíem escarrat
+    - auíetz escarrat
+    - auien escarrat
+    preterit:
+    - escarrè
+    - escarrès o escarrères
+    - escarrèc
+    - escarrèrem
+    - escarrèretz
+    - escarrèren
+    preterit anterior:
+    - auí escarrat
+    - auís escarrat
+    - auec escarrat
+    - auérem escarrat
+    - auéretz escarrat
+    - auren escarrat
+    futur:
+    - escarrarè
+    - escarraràs
+    - escarrarà
+    - escarraram
+    - escarraratz
+    - escarraràn
+    futur anterior:
+    - aurè escarrat
+    - auràs escarrat
+    - aurà escarrat
+    - aurem escarrat
+    - auretz escarrat
+    - auràn escarrat
+  subjunctiu:
+    present:
+    - escarraria
+    - escarraries
+    - escarrarie
+    - escarraríem
+    - escarraríetz
+    - escarrarien
+    passat compausat:
+    - auria escarrat
+    - auries escarrat
+    - aurie escarrat
+    - auríem escarrat
+    - auríetz escarrat
+    - aurien escarrat
+  imperatiu:
+    present:
+    - escarra
+    - escarres
+    - escarre
+    - escarrem
+    - escarretz
+    - escarren
+    passat compausat:
+    - aja escarrat
+    - ages escarrat
+    - age escarrat
+    - ajam escarrat
+    - ajatz escarrat
+    - agen escarrat
+    imperfècte:
+    - escarrèssa
+    - escarrèsses
+    - escarrèsse
+    - escarrèssem
+    - escarrèssetz
+    - escarrèssen
+    plus-que-perfècte:
+    - auessa escarrat
+    - auesses escarrat
+    - auesse escarrat
+    - auéssem escarrat
+    - auéssetz escarrat
+    - auessen escarrat
+notes: ''

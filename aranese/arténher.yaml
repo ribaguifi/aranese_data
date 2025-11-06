@@ -1,0 +1,105 @@
+verb: arténher
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - artenhi
+    - artenhes
+    - artenh
+    - artenhem
+    - artenhetz
+    - artenhen
+    passat compausat:
+    - è artenhut
+    - as artenhut
+    - a artenhut
+    - auem artenhut
+    - auetz artenhut
+    - an artenhut
+    imperfècte:
+    - artenhia o artenheva
+    - artenhies o artenheves
+    - artenhie o artenheve
+    - artenhíem o artenhévem
+    - artenhíetz o artenhévetz
+    - artenhien o artenheven
+    plus-que-perfècte:
+    - auia artenhut
+    - auies artenhut
+    - auie artenhut
+    - auíem artenhut
+    - auíetz artenhut
+    - auien artenhut
+    preterit:
+    - artenhí
+    - artenhís o artenheres
+    - artenhec
+    - artenhérem
+    - artenhéretz
+    - artenhéren
+    preterit anterior:
+    - auí artenhut
+    - auís artenhut
+    - auec artenhut
+    - auérem artenhut
+    - auéretz artenhut
+    - auren artenhut
+    futur:
+    - artenherè
+    - artenheràs
+    - artenherà
+    - artenheram
+    - artenheratz
+    - artenheràn
+    futur anterior:
+    - aurè artenhut
+    - auràs artenhut
+    - aurà artenhut
+    - aurem artenhut
+    - auretz artenhut
+    - auràn artenhut
+  subjunctiu:
+    present:
+    - artenheria
+    - artenheries
+    - artenherie
+    - artenheríem
+    - artenheríetz
+    - artenherien
+    passat compausat:
+    - auria artenhut
+    - auries artenhut
+    - aurie artenhut
+    - auríem artenhut
+    - auríetz artenhut
+    - aurien artenhut
+  imperatiu:
+    present:
+    - artenha
+    - artenhes
+    - artenhe
+    - artenham
+    - artenhatz
+    - artenhen
+    passat compausat:
+    - aja artenhut
+    - ages artenhut
+    - age artenhut
+    - ajam artenhut
+    - ajatz artenhut
+    - agen artenhut
+    imperfècte:
+    - artenhessa
+    - artenhesses
+    - artenhesse
+    - artenhéssem
+    - artenhéssetz
+    - artenhessen
+    plus-que-perfècte:
+    - auessa artenhut
+    - auesses artenhut
+    - auesse artenhut
+    - auéssem artenhut
+    - auéssetz artenhut
+    - auessen artenhut
+notes: ''

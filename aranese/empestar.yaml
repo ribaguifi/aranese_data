@@ -1,0 +1,105 @@
+verb: empestar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - empèsti
+    - empèstes
+    - empèste
+    - empestam
+    - empestatz
+    - empèsten
+    passat compausat:
+    - è empestat
+    - as empestat
+    - a empestat
+    - auem empestat
+    - auetz empestat
+    - an empestat
+    imperfècte:
+    - empestaua o empestava
+    - empestaues o empestaves
+    - empestaue o empestave
+    - empestàuem o empestàvem
+    - empestàuetz o empestàvetz
+    - empestauen o empestaven
+    plus-que-perfècte:
+    - auia empestat
+    - auies empestat
+    - auie empestat
+    - auíem empestat
+    - auíetz empestat
+    - auien empestat
+    preterit:
+    - empestè
+    - empestès o empestères
+    - empestèc
+    - empestèrem
+    - empestèretz
+    - empestèren
+    preterit anterior:
+    - auí empestat
+    - auís empestat
+    - auec empestat
+    - auérem empestat
+    - auéretz empestat
+    - auren empestat
+    futur:
+    - empestarè
+    - empestaràs
+    - empestarà
+    - empestaram
+    - empestaratz
+    - empestaràn
+    futur anterior:
+    - aurè empestat
+    - auràs empestat
+    - aurà empestat
+    - aurem empestat
+    - auretz empestat
+    - auràn empestat
+  subjunctiu:
+    present:
+    - empestaria
+    - empestaries
+    - empestarie
+    - empestaríem
+    - empestaríetz
+    - empestarien
+    passat compausat:
+    - auria empestat
+    - auries empestat
+    - aurie empestat
+    - auríem empestat
+    - auríetz empestat
+    - aurien empestat
+  imperatiu:
+    present:
+    - empèsta
+    - empèstes
+    - empèste
+    - empestem
+    - empestetz
+    - empèsten
+    passat compausat:
+    - aja empestat
+    - ages empestat
+    - age empestat
+    - ajam empestat
+    - ajatz empestat
+    - agen empestat
+    imperfècte:
+    - empestèssa
+    - empestèsses
+    - empestèsse
+    - empestèssem
+    - empestèssetz
+    - empestèssen
+    plus-que-perfècte:
+    - auessa empestat
+    - auesses empestat
+    - auesse empestat
+    - auéssem empestat
+    - auéssetz empestat
+    - auessen empestat
+notes: ''

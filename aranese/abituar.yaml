@@ -1,0 +1,105 @@
+verb: abituar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - abitui
+    - abitues
+    - abitue
+    - abituam
+    - abituatz
+    - abituen
+    passat compausat:
+    - è abituat
+    - as abituat
+    - a abituat
+    - auem abituat
+    - auetz abituat
+    - an abituat
+    imperfècte:
+    - abituaua o abituava
+    - abituaues o abituaves
+    - abituaue o abituave
+    - abituàuem o abituàvem
+    - abituàuetz o abituàvetz
+    - abituauen o abituaven
+    plus-que-perfècte:
+    - auia abituat
+    - auies abituat
+    - auie abituat
+    - auíem abituat
+    - auíetz abituat
+    - auien abituat
+    preterit:
+    - abituè
+    - abituès o abituères
+    - abituèc
+    - abituèrem
+    - abituèretz
+    - abituèren
+    preterit anterior:
+    - auí abituat
+    - auís abituat
+    - auec abituat
+    - auérem abituat
+    - auéretz abituat
+    - auren abituat
+    futur:
+    - abituarè
+    - abituaràs
+    - abituarà
+    - abituaram
+    - abituaratz
+    - abituaràn
+    futur anterior:
+    - aurè abituat
+    - auràs abituat
+    - aurà abituat
+    - aurem abituat
+    - auretz abituat
+    - auràn abituat
+  subjunctiu:
+    present:
+    - abituaria
+    - abituaries
+    - abituarie
+    - abituaríem
+    - abituaríetz
+    - abituarien
+    passat compausat:
+    - auria abituat
+    - auries abituat
+    - aurie abituat
+    - auríem abituat
+    - auríetz abituat
+    - aurien abituat
+  imperatiu:
+    present:
+    - abitua
+    - abitues
+    - abitue
+    - abituem
+    - abituetz
+    - abituen
+    passat compausat:
+    - aja abituat
+    - ages abituat
+    - age abituat
+    - ajam abituat
+    - ajatz abituat
+    - agen abituat
+    imperfècte:
+    - abituèssa
+    - abituèsses
+    - abituèsse
+    - abituèssem
+    - abituèssetz
+    - abituèssen
+    plus-que-perfècte:
+    - auessa abituat
+    - auesses abituat
+    - auesse abituat
+    - auéssem abituat
+    - auéssetz abituat
+    - auessen abituat
+notes: ''

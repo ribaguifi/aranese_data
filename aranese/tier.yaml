@@ -1,0 +1,105 @@
+verb: tier
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - tengui
+    - ties
+    - ten o tie
+    - tiem o tenguem
+    - tietz o tenguetz
+    - tien
+    passat compausat:
+    - è tengut
+    - as tengut
+    - a tengut
+    - auem tengut
+    - auetz tengut
+    - an tengut
+    imperfècte:
+    - tieja o tenguia o tieva
+    - tieges o tenguies o tieves
+    - tiege o tenguie o tieve
+    - tiégem o tenguíem o tiévem
+    - tiégetz o tenguíetz o tiévetz
+    - tiegen o tenguien o tieven
+    plus-que-perfècte:
+    - auia tengut
+    - auies tengut
+    - auie tengut
+    - auíem tengut
+    - auíetz tengut
+    - auien tengut
+    preterit:
+    - tenguí
+    - tenguís o tengueres
+    - tenguec
+    - tenguérem
+    - tenguéretz
+    - tengueren
+    preterit anterior:
+    - auí tengut
+    - auís tengut
+    - auec tengut
+    - auérem tengut
+    - auéretz tengut
+    - auren tengut
+    futur:
+    - tierè
+    - tieràs
+    - tierà
+    - tieram
+    - tieratz
+    - tieràn
+    futur anterior:
+    - aurè tengut
+    - auràs tengut
+    - aurà tengut
+    - aurem tengut
+    - auretz tengut
+    - auràn tengut
+  subjunctiu:
+    present:
+    - tieria
+    - tieries
+    - tierie
+    - tieríem
+    - tieríetz
+    - tierien
+    passat compausat:
+    - auria tengut
+    - auries tengut
+    - aurie tengut
+    - auríem tengut
+    - auríetz tengut
+    - aurien tengut
+  imperatiu:
+    present:
+    - tenga
+    - tengues
+    - tengue
+    - tengam o tenguésquem
+    - tengatz o tenguésquetz
+    - tenguen
+    passat compausat:
+    - aja tengut
+    - ages tengut
+    - age tengut
+    - ajam tengut
+    - ajatz tengut
+    - agen tengut
+    imperfècte:
+    - tenguessa
+    - tenguesses
+    - tenguesse
+    - tenguéssem
+    - tenguéssetz
+    - tenguessen
+    plus-que-perfècte:
+    - auessa tengut
+    - auesses tengut
+    - auesse tengut
+    - auéssem tengut
+    - auéssetz tengut
+    - auessen tengut
+notes: ''

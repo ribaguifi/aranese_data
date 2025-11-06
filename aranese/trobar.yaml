@@ -1,0 +1,105 @@
+verb: trobar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - tròbi
+    - tròbes
+    - tròbe
+    - trobam
+    - trobatz
+    - tròben
+    passat compausat:
+    - è trobat
+    - as trobat
+    - a trobat
+    - auem trobat
+    - auetz trobat
+    - an trobat
+    imperfècte:
+    - trobaua o trobava
+    - trobaues o trobaves
+    - trobaue o trobave
+    - trobàuem o trobàvem
+    - trobàuetz o trobàvetz
+    - trobauen o trobaven
+    plus-que-perfècte:
+    - auia trobat
+    - auies trobat
+    - auie trobat
+    - auíem trobat
+    - auíetz trobat
+    - auien trobat
+    preterit:
+    - trobè
+    - trobès o trobères
+    - trobèc
+    - trobèrem
+    - trobèretz
+    - trobèren
+    preterit anterior:
+    - auí trobat
+    - auís trobat
+    - auec trobat
+    - auérem trobat
+    - auéretz trobat
+    - auren trobat
+    futur:
+    - trobarè
+    - trobaràs
+    - trobarà
+    - trobaram
+    - trobaratz
+    - trobaràn
+    futur anterior:
+    - aurè trobat
+    - auràs trobat
+    - aurà trobat
+    - aurem trobat
+    - auretz trobat
+    - auràn trobat
+  subjunctiu:
+    present:
+    - trobaria
+    - trobaries
+    - trobarie
+    - trobaríem
+    - trobaríetz
+    - trobarien
+    passat compausat:
+    - auria trobat
+    - auries trobat
+    - aurie trobat
+    - auríem trobat
+    - auríetz trobat
+    - aurien trobat
+  imperatiu:
+    present:
+    - tròba
+    - tròbes
+    - tròbe
+    - trobem
+    - trobetz
+    - tròben
+    passat compausat:
+    - aja trobat
+    - ages trobat
+    - age trobat
+    - ajam trobat
+    - ajatz trobat
+    - agen trobat
+    imperfècte:
+    - trobèssa
+    - trobèsses
+    - trobèsse
+    - trobèssem
+    - trobèssetz
+    - trobèssen
+    plus-que-perfècte:
+    - auessa trobat
+    - auesses trobat
+    - auesse trobat
+    - auéssem trobat
+    - auéssetz trobat
+    - auessen trobat
+notes: ''

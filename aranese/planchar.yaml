@@ -1,0 +1,105 @@
+verb: planchar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - planchi
+    - planches
+    - planche
+    - plancham
+    - planchatz
+    - planchen
+    passat compausat:
+    - è planchat
+    - as planchat
+    - a planchat
+    - auem planchat
+    - auetz planchat
+    - an planchat
+    imperfècte:
+    - planchaua o planchava
+    - planchaues o planchaves
+    - planchaue o planchave
+    - planchàuem o planchàvem
+    - planchàuetz o planchàvetz
+    - planchauen o planchaven
+    plus-que-perfècte:
+    - auia planchat
+    - auies planchat
+    - auie planchat
+    - auíem planchat
+    - auíetz planchat
+    - auien planchat
+    preterit:
+    - planchè
+    - planchès o planchères
+    - planchèc
+    - planchèrem
+    - planchèretz
+    - planchèren
+    preterit anterior:
+    - auí planchat
+    - auís planchat
+    - auec planchat
+    - auérem planchat
+    - auéretz planchat
+    - auren planchat
+    futur:
+    - plancharè
+    - plancharàs
+    - plancharà
+    - plancharam
+    - plancharatz
+    - plancharàn
+    futur anterior:
+    - aurè planchat
+    - auràs planchat
+    - aurà planchat
+    - aurem planchat
+    - auretz planchat
+    - auràn planchat
+  subjunctiu:
+    present:
+    - plancharia
+    - plancharies
+    - plancharie
+    - plancharíem
+    - plancharíetz
+    - plancharien
+    passat compausat:
+    - auria planchat
+    - auries planchat
+    - aurie planchat
+    - auríem planchat
+    - auríetz planchat
+    - aurien planchat
+  imperatiu:
+    present:
+    - plancha
+    - planches
+    - planche
+    - planchem
+    - planchetz
+    - planchen
+    passat compausat:
+    - aja planchat
+    - ages planchat
+    - age planchat
+    - ajam planchat
+    - ajatz planchat
+    - agen planchat
+    imperfècte:
+    - planchèssa
+    - planchèsses
+    - planchèsse
+    - planchèssem
+    - planchèssetz
+    - planchèssen
+    plus-que-perfècte:
+    - auessa planchat
+    - auesses planchat
+    - auesse planchat
+    - auéssem planchat
+    - auéssetz planchat
+    - auessen planchat
+notes: ''

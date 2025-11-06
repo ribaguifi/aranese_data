@@ -1,0 +1,105 @@
+verb: escampilhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - escampilhi
+    - escampilhes
+    - escampilhe
+    - escampilham
+    - escampilhatz
+    - escampilhen
+    passat compausat:
+    - è escampilhat
+    - as escampilhat
+    - a escampilhat
+    - auem escampilhat
+    - auetz escampilhat
+    - an escampilhat
+    imperfècte:
+    - escampilhaua o escampilhava
+    - escampilhaues o escampilhaves
+    - escampilhaue o escampilhave
+    - escampilhàuem o escampilhàvem
+    - escampilhàuetz o escampilhàvetz
+    - escampilhauen o escampilhaven
+    plus-que-perfècte:
+    - auia escampilhat
+    - auies escampilhat
+    - auie escampilhat
+    - auíem escampilhat
+    - auíetz escampilhat
+    - auien escampilhat
+    preterit:
+    - escampilhè
+    - escampilhès o escampilhères
+    - escampilhèc
+    - escampilhèrem
+    - escampilhèretz
+    - escampilhèren
+    preterit anterior:
+    - auí escampilhat
+    - auís escampilhat
+    - auec escampilhat
+    - auérem escampilhat
+    - auéretz escampilhat
+    - auren escampilhat
+    futur:
+    - escampilharè
+    - escampilharàs
+    - escampilharà
+    - escampilharam
+    - escampilharatz
+    - escampilharàn
+    futur anterior:
+    - aurè escampilhat
+    - auràs escampilhat
+    - aurà escampilhat
+    - aurem escampilhat
+    - auretz escampilhat
+    - auràn escampilhat
+  subjunctiu:
+    present:
+    - escampilharia
+    - escampilharies
+    - escampilharie
+    - escampilharíem
+    - escampilharíetz
+    - escampilharien
+    passat compausat:
+    - auria escampilhat
+    - auries escampilhat
+    - aurie escampilhat
+    - auríem escampilhat
+    - auríetz escampilhat
+    - aurien escampilhat
+  imperatiu:
+    present:
+    - escampilha
+    - escampilhes
+    - escampilhe
+    - escampilhem
+    - escampilhetz
+    - escampilhen
+    passat compausat:
+    - aja escampilhat
+    - ages escampilhat
+    - age escampilhat
+    - ajam escampilhat
+    - ajatz escampilhat
+    - agen escampilhat
+    imperfècte:
+    - escampilhèssa
+    - escampilhèsses
+    - escampilhèsse
+    - escampilhèssem
+    - escampilhèssetz
+    - escampilhèssen
+    plus-que-perfècte:
+    - auessa escampilhat
+    - auesses escampilhat
+    - auesse escampilhat
+    - auéssem escampilhat
+    - auéssetz escampilhat
+    - auessen escampilhat
+notes: ''

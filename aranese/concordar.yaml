@@ -1,0 +1,105 @@
+verb: concordar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - concòrdi
+    - concòrdes
+    - concòrde
+    - concordam
+    - concordatz
+    - concòrden
+    passat compausat:
+    - è concordat
+    - as concordat
+    - a concordat
+    - auem concordat
+    - auetz concordat
+    - an concordat
+    imperfècte:
+    - concordaua o concordava
+    - concordaues o concordaves
+    - concordaue o concordave
+    - concordàuem o concordàvem
+    - concordàuetz o concordàvetz
+    - concordauen o concordaven
+    plus-que-perfècte:
+    - auia concordat
+    - auies concordat
+    - auie concordat
+    - auíem concordat
+    - auíetz concordat
+    - auien concordat
+    preterit:
+    - concordè
+    - concordès o concordères
+    - concordèc
+    - concordèrem
+    - concordèretz
+    - concordèren
+    preterit anterior:
+    - auí concordat
+    - auís concordat
+    - auec concordat
+    - auérem concordat
+    - auéretz concordat
+    - auren concordat
+    futur:
+    - concordarè
+    - concordaràs
+    - concordarà
+    - concordaram
+    - concordaratz
+    - concordaràn
+    futur anterior:
+    - aurè concordat
+    - auràs concordat
+    - aurà concordat
+    - aurem concordat
+    - auretz concordat
+    - auràn concordat
+  subjunctiu:
+    present:
+    - concordaria
+    - concordaries
+    - concordarie
+    - concordaríem
+    - concordaríetz
+    - concordarien
+    passat compausat:
+    - auria concordat
+    - auries concordat
+    - aurie concordat
+    - auríem concordat
+    - auríetz concordat
+    - aurien concordat
+  imperatiu:
+    present:
+    - concòrda
+    - concòrdes
+    - concòrde
+    - concordem
+    - concordetz
+    - concòrden
+    passat compausat:
+    - aja concordat
+    - ages concordat
+    - age concordat
+    - ajam concordat
+    - ajatz concordat
+    - agen concordat
+    imperfècte:
+    - concordèssa
+    - concordèsses
+    - concordèsse
+    - concordèssem
+    - concordèssetz
+    - concordèssen
+    plus-que-perfècte:
+    - auessa concordat
+    - auesses concordat
+    - auesse concordat
+    - auéssem concordat
+    - auéssetz concordat
+    - auessen concordat
+notes: ''

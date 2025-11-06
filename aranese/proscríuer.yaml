@@ -1,0 +1,105 @@
+verb: proscríuer
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - proscriui
+    - proscriues
+    - proscriu
+    - proscriuem
+    - proscriuetz
+    - proscriuen
+    passat compausat:
+    - è proscrit
+    - as proscrit
+    - a proscrit
+    - auem proscrit
+    - auetz proscrit
+    - an proscrit
+    imperfècte:
+    - proscriuia o proscriveva
+    - proscriuies o proscriveves
+    - proscriuie o proscriveve
+    - proscriuíem o proscrivévem
+    - proscriuíetz o proscrivévetz
+    - proscriuien o proscriveven
+    plus-que-perfècte:
+    - auia proscrit
+    - auies proscrit
+    - auie proscrit
+    - auíem proscrit
+    - auíetz proscrit
+    - auien proscrit
+    preterit:
+    - proscriuí
+    - proscriuís o proscriueres
+    - proscriuec
+    - proscriuérem
+    - proscriuéretz
+    - proscriueren
+    preterit anterior:
+    - auí proscrit
+    - auís proscrit
+    - auec proscrit
+    - auérem proscrit
+    - auéretz proscrit
+    - auren proscrit
+    futur:
+    - proscriuerè
+    - proscriueràs
+    - proscriuerà
+    - proscriueram
+    - proscriueratz
+    - proscriueràn
+    futur anterior:
+    - aurè proscrit
+    - auràs proscrit
+    - aurà proscrit
+    - aurem proscrit
+    - auretz proscrit
+    - auràn proscrit
+  subjunctiu:
+    present:
+    - proscriueria
+    - proscriueries
+    - proscriuerie
+    - proscriueríem
+    - proscriueríetz
+    - proscriuerien
+    passat compausat:
+    - auria proscrit
+    - auries proscrit
+    - aurie proscrit
+    - auríem proscrit
+    - auríetz proscrit
+    - aurien proscrit
+  imperatiu:
+    present:
+    - proscriua o proscriga
+    - proscriues o proscrigues
+    - proscriue o proscrigue
+    - proscriuam o proscrigam
+    - proscriuatz o proscrigatz
+    - proscriuen o proscriguen
+    passat compausat:
+    - aja proscrit
+    - ages proscrit
+    - age proscrit
+    - ajam proscrit
+    - ajatz proscrit
+    - agen proscrit
+    imperfècte:
+    - proscriuessa
+    - proscriuesses
+    - proscriuesse
+    - proscriuéssem
+    - proscriuéssetz
+    - proscriuessen
+    plus-que-perfècte:
+    - auessa proscrit
+    - auesses proscrit
+    - auesse proscrit
+    - auéssem proscrit
+    - auéssetz proscrit
+    - auessen proscrit
+notes: ''

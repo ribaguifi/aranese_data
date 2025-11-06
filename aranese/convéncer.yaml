@@ -1,0 +1,105 @@
+verb: convéncer
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - convenci
+    - convences
+    - convenç
+    - convencem
+    - convencetz
+    - convencen
+    passat compausat:
+    - è convençut
+    - as convençut
+    - a convençut
+    - auem convençut
+    - auetz convençut
+    - an convençut
+    imperfècte:
+    - convencia o convenceva
+    - convencies o convenceves
+    - convencie o convenceve
+    - convencíem o convencévem
+    - convencíetz o convencévetz
+    - convencien o convenceven
+    plus-que-perfècte:
+    - auia convençut
+    - auies convençut
+    - auie convençut
+    - auíem convençut
+    - auíetz convençut
+    - auien convençut
+    preterit:
+    - convencí
+    - convencís o convenceres
+    - convencec
+    - convencérem
+    - convencéretz
+    - convencéren
+    preterit anterior:
+    - auí convençut
+    - auís convençut
+    - auec convençut
+    - auérem convençut
+    - auéretz convençut
+    - auren convençut
+    futur:
+    - convencerè
+    - convenceràs
+    - convencerà
+    - convenceram
+    - convenceratz
+    - convenceràn
+    futur anterior:
+    - aurè convençut
+    - auràs convençut
+    - aurà convençut
+    - aurem convençut
+    - auretz convençut
+    - auràn convençut
+  subjunctiu:
+    present:
+    - convenceria
+    - convenceries
+    - convencerie
+    - convenceríem
+    - convenceríetz
+    - convencerien
+    passat compausat:
+    - auria convençut
+    - auries convençut
+    - aurie convençut
+    - auríem convençut
+    - auríetz convençut
+    - aurien convençut
+  imperatiu:
+    present:
+    - convença
+    - convences
+    - convence
+    - convençam
+    - convençatz
+    - convencen
+    passat compausat:
+    - aja convençut
+    - ages convençut
+    - age convençut
+    - ajam convençut
+    - ajatz convençut
+    - agen convençut
+    imperfècte:
+    - convencessa
+    - convencesses
+    - convencesse
+    - convencéssem
+    - convencéssetz
+    - convencessen
+    plus-que-perfècte:
+    - auessa convençut
+    - auesses convençut
+    - auesse convençut
+    - auéssem convençut
+    - auéssetz convençut
+    - auessen convençut
+notes: ''

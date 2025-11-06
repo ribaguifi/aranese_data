@@ -1,0 +1,105 @@
+verb: especiar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - espècii
+    - espècies
+    - espècie
+    - especiam
+    - especiatz
+    - espècien
+    passat compausat:
+    - è especiat
+    - as especiat
+    - a especiat
+    - auem especiat
+    - auetz especiat
+    - an especiat
+    imperfècte:
+    - especiaua o especiava
+    - especiaues o especiaves
+    - especiaue o especiave
+    - especiàuem o especiàvem
+    - especiàuetz o especiàvetz
+    - especiauen o especiaven
+    plus-que-perfècte:
+    - auia especiat
+    - auies especiat
+    - auie especiat
+    - auíem especiat
+    - auíetz especiat
+    - auien especiat
+    preterit:
+    - especiè
+    - especiès o especières
+    - especièc
+    - especièrem
+    - especièretz
+    - especièren
+    preterit anterior:
+    - auí especiat
+    - auís especiat
+    - auec especiat
+    - auérem especiat
+    - auéretz especiat
+    - auren especiat
+    futur:
+    - especiarè
+    - especiaràs
+    - especiarà
+    - especiaram
+    - especiaratz
+    - especiaràn
+    futur anterior:
+    - aurè especiat
+    - auràs especiat
+    - aurà especiat
+    - aurem especiat
+    - auretz especiat
+    - auràn especiat
+  subjunctiu:
+    present:
+    - especiaria
+    - especiaries
+    - especiarie
+    - especiaríem
+    - especiaríetz
+    - especiarien
+    passat compausat:
+    - auria especiat
+    - auries especiat
+    - aurie especiat
+    - auríem especiat
+    - auríetz especiat
+    - aurien especiat
+  imperatiu:
+    present:
+    - espècia
+    - espècies
+    - espècie
+    - especiem
+    - especietz
+    - espècien
+    passat compausat:
+    - aja especiat
+    - ages especiat
+    - age especiat
+    - ajam especiat
+    - ajatz especiat
+    - agen especiat
+    imperfècte:
+    - especièssa
+    - especièsses
+    - especièsse
+    - especièssem
+    - especièssetz
+    - especièssen
+    plus-que-perfècte:
+    - auessa especiat
+    - auesses especiat
+    - auesse especiat
+    - auéssem especiat
+    - auéssetz especiat
+    - auessen especiat
+notes: ''

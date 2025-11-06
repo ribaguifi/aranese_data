@@ -1,0 +1,105 @@
+verb: acomodar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - acomòdi
+    - acomòdes
+    - acomòde
+    - acomodam
+    - acomodatz
+    - acomòden
+    passat compausat:
+    - è acomodat
+    - as acomodat
+    - a acomodat
+    - auem acomodat
+    - auetz acomodat
+    - an acomodat
+    imperfècte:
+    - acomodaua o acomodava
+    - acomodaues o acomodaves
+    - acomodaue o acomodave
+    - acomodàuem o acomodàvem
+    - acomodàuetz o acomodàvetz
+    - acomodauen o acomodaven
+    plus-que-perfècte:
+    - auia acomodat
+    - auies acomodat
+    - auie acomodat
+    - auíem acomodat
+    - auíetz acomodat
+    - auien acomodat
+    preterit:
+    - acomodè
+    - acomodès o acomodères
+    - acomodèc
+    - acomodèrem
+    - acomodèretz
+    - acomodèren
+    preterit anterior:
+    - auí acomodat
+    - auís acomodat
+    - auec acomodat
+    - auérem acomodat
+    - auéretz acomodat
+    - auren acomodat
+    futur:
+    - acomodarè
+    - acomodaràs
+    - acomodarà
+    - acomodaram
+    - acomodaratz
+    - acomodaràn
+    futur anterior:
+    - aurè acomodat
+    - auràs acomodat
+    - aurà acomodat
+    - aurem acomodat
+    - auretz acomodat
+    - auràn acomodat
+  subjunctiu:
+    present:
+    - acomodaria
+    - acomodaries
+    - acomodarie
+    - acomodaríem
+    - acomodaríetz
+    - acomodarien
+    passat compausat:
+    - auria acomodat
+    - auries acomodat
+    - aurie acomodat
+    - auríem acomodat
+    - auríetz acomodat
+    - aurien acomodat
+  imperatiu:
+    present:
+    - acomòda
+    - acomòdes
+    - acomòde
+    - acomodem
+    - acomodetz
+    - acomòden
+    passat compausat:
+    - aja acomodat
+    - ages acomodat
+    - age acomodat
+    - ajam acomodat
+    - ajatz acomodat
+    - agen acomodat
+    imperfècte:
+    - acomodèssa
+    - acomodèsses
+    - acomodèsse
+    - acomodèssem
+    - acomodèssetz
+    - acomodèssen
+    plus-que-perfècte:
+    - auessa acomodat
+    - auesses acomodat
+    - auesse acomodat
+    - auéssem acomodat
+    - auéssetz acomodat
+    - auessen acomodat
+notes: ''

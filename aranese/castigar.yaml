@@ -1,0 +1,105 @@
+verb: castigar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - castigui
+    - castigues
+    - castigue
+    - castigam
+    - castigatz
+    - castiguen
+    passat compausat:
+    - è castigat
+    - as castigat
+    - a castigat
+    - auem castigat
+    - auetz castigat
+    - an castigat
+    imperfècte:
+    - castigaua o castigava
+    - castigaues o castigaves
+    - castigaue o castigave
+    - castigàuem o castigàvem
+    - castigàuetz o castigàvetz
+    - castigauen o castigaven
+    plus-que-perfècte:
+    - auia castigat
+    - auies castigat
+    - auie castigat
+    - auíem castigat
+    - auíetz castigat
+    - auien castigat
+    preterit:
+    - castiguè
+    - castiguès o castiguères
+    - castiguèc
+    - castiguèm
+    - castiguètz
+    - castiguèren
+    preterit anterior:
+    - auí castigat
+    - auís castigat
+    - auec castigat
+    - auérem castigat
+    - auéretz castigat
+    - auren castigat
+    futur:
+    - castigarè
+    - castigaràs
+    - castigarà
+    - castigaram
+    - castigaratz
+    - castigaràn
+    futur anterior:
+    - aurè castigat
+    - auràs castigat
+    - aurà castigat
+    - aurem castigat
+    - auretz castigat
+    - auràn castigat
+  subjunctiu:
+    present:
+    - castigaria
+    - castigaries
+    - castigarie
+    - castigaríem
+    - castigaríetz
+    - castigarien
+    passat compausat:
+    - auria castigat
+    - auries castigat
+    - aurie castigat
+    - auríem castigat
+    - auríetz castigat
+    - aurien castigat
+  imperatiu:
+    present:
+    - castiga
+    - castigues
+    - castigue
+    - castiguem
+    - castiguetz
+    - castiguen
+    passat compausat:
+    - aja castigat
+    - ages castigat
+    - age castigat
+    - ajam castigat
+    - ajatz castigat
+    - agen castigat
+    imperfècte:
+    - castiguèssa
+    - castiguèsses
+    - castiguèsse
+    - castiguèssem
+    - castiguèssetz
+    - castiguèssen
+    plus-que-perfècte:
+    - auessa castigat
+    - auesses castigat
+    - auesse castigat
+    - auéssem castigat
+    - auéssetz castigat
+    - auessen castigat
+notes: ''

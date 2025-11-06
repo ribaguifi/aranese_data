@@ -1,0 +1,105 @@
+verb: explicar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - expliqui
+    - expliques
+    - explique
+    - explicam
+    - explicatz
+    - expliquen
+    passat compausat:
+    - è explicat
+    - as explicat
+    - a explicat
+    - auem explicat
+    - auetz explicat
+    - an explicat
+    imperfècte:
+    - explicaua o explicava
+    - explicaues o explicaves
+    - explicaue o explicave
+    - explicàuem o explicàvem
+    - explicàuetz o explicàvetz
+    - explicauen o explicaven
+    plus-que-perfècte:
+    - auia explicat
+    - auies explicat
+    - auie explicat
+    - auíem explicat
+    - auíetz explicat
+    - auien explicat
+    preterit:
+    - expliquè
+    - expliquès o expliquères
+    - expliquèc
+    - expliquèrem
+    - expliquèretz
+    - expliquèren
+    preterit anterior:
+    - auí explicat
+    - auís explicat
+    - auec explicat
+    - auérem explicat
+    - auéretz explicat
+    - auren explicat
+    futur:
+    - explicarè
+    - explicaràs
+    - explicarà
+    - explicaram
+    - explicaratz
+    - explicaràn
+    futur anterior:
+    - aurè explicat
+    - auràs explicat
+    - aurà explicat
+    - aurem explicat
+    - auretz explicat
+    - auràn explicat
+  subjunctiu:
+    present:
+    - explicaria
+    - explicaries
+    - explicarie
+    - explicaríem
+    - explicaríetz
+    - explicarien
+    passat compausat:
+    - auria explicat
+    - auries explicat
+    - aurie explicat
+    - auríem explicat
+    - auríetz explicat
+    - aurien explicat
+  imperatiu:
+    present:
+    - explica
+    - expliques
+    - explique
+    - expliquem
+    - expliquetz
+    - expliquen
+    passat compausat:
+    - aja explicat
+    - ages explicat
+    - age explicat
+    - ajam explicat
+    - ajatz explicat
+    - agen explicat
+    imperfècte:
+    - expliquèssa
+    - expliquèsses
+    - expliquèsse
+    - expliquèssem
+    - expliquèssetz
+    - expliquèssen
+    plus-que-perfècte:
+    - auessa explicat
+    - auesses explicat
+    - auesse explicat
+    - auéssem explicat
+    - auéssetz explicat
+    - auessen explicat
+notes: ''

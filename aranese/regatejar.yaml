@@ -1,0 +1,105 @@
+verb: regatejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - regategi
+    - regateges
+    - regatege
+    - regatejam
+    - regatejatz
+    - regategen
+    passat compausat:
+    - è regatejat
+    - as regatejat
+    - a regatejat
+    - auem regatejat
+    - auetz regatejat
+    - an regatejat
+    imperfècte:
+    - regatejaua o regatejava
+    - regatejaues o regatejaves
+    - regatejaue o regatejave
+    - regatejàuem o regatejàvem
+    - regatejàuetz o regatejàvetz
+    - regatejauen o regatejaven
+    plus-que-perfècte:
+    - auia regatejat
+    - auies regatejat
+    - auie regatejat
+    - auíem regatejat
+    - auíetz regatejat
+    - auien regatejat
+    preterit:
+    - regategè
+    - regategès o regategères
+    - regategèc
+    - regategèrem
+    - regategèretz
+    - regategèren
+    preterit anterior:
+    - auí regatejat
+    - auís regatejat
+    - auec regatejat
+    - auérem regatejat
+    - auéretz regatejat
+    - auren regatejat
+    futur:
+    - regatejarè
+    - regatejaràs
+    - regatejarà
+    - regatejaram
+    - regatejaratz
+    - regatejaràn
+    futur anterior:
+    - aurè regatejat
+    - auràs regatejat
+    - aurà regatejat
+    - aurem regatejat
+    - auretz regatejat
+    - auràn regatejat
+  subjunctiu:
+    present:
+    - regatejaria
+    - regatejaries
+    - regatejarie
+    - regatejaríem
+    - regatejaríetz
+    - regatejarien
+    passat compausat:
+    - auria regatejat
+    - auries regatejat
+    - aurie regatejat
+    - auríem regatejat
+    - auríetz regatejat
+    - aurien regatejat
+  imperatiu:
+    present:
+    - regateja
+    - regateges
+    - regatege
+    - regategem
+    - regategetz
+    - regategen
+    passat compausat:
+    - aja regatejat
+    - ages regatejat
+    - age regatejat
+    - ajam regatejat
+    - ajatz regatejat
+    - agen regatejat
+    imperfècte:
+    - regategèssa
+    - regategèsses
+    - regategèsse
+    - regategèssem
+    - regategèssetz
+    - regategèssen
+    plus-que-perfècte:
+    - auessa regatejat
+    - auesses regatejat
+    - auesse regatejat
+    - auéssem regatejat
+    - auéssetz regatejat
+    - auessen regatejat
+notes: ''

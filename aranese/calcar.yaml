@@ -1,0 +1,105 @@
+verb: calcar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - calqui
+    - calques
+    - calque
+    - calcam
+    - calcatz
+    - calquen
+    passat compausat:
+    - è calcat
+    - as calcat
+    - a calcat
+    - auem calcat
+    - auetz calcat
+    - an calcat
+    imperfècte:
+    - calcaua o calcava
+    - calcaues o calcaves
+    - calcaue o calcave
+    - calcàuem o calcàvem
+    - calcàuetz o calcàvetz
+    - calcauen o calcaven
+    plus-que-perfècte:
+    - auia calcat
+    - auies calcat
+    - auie calcat
+    - auíem calcat
+    - auíetz calcat
+    - auien calcat
+    preterit:
+    - calquè
+    - calquès o calquères
+    - calquèc
+    - calquèrem
+    - calquèretz
+    - calquèren
+    preterit anterior:
+    - auí calcat
+    - auís calcat
+    - auec calcat
+    - auérem calcat
+    - auéretz calcat
+    - auren calcat
+    futur:
+    - calcarè
+    - calcaràs
+    - calcarà
+    - calcaram
+    - calcaratz
+    - calcaràn
+    futur anterior:
+    - aurè calcat
+    - auràs calcat
+    - aurà calcat
+    - aurem calcat
+    - auretz calcat
+    - auràn calcat
+  subjunctiu:
+    present:
+    - calcaria
+    - calcaries
+    - calcarie
+    - calcaríem
+    - calcaríetz
+    - calcarien
+    passat compausat:
+    - auria calcat
+    - auries calcat
+    - aurie calcat
+    - auríem calcat
+    - auríetz calcat
+    - aurien calcat
+  imperatiu:
+    present:
+    - calca
+    - calques
+    - calque
+    - calquem
+    - calquetz
+    - calquen
+    passat compausat:
+    - aja calcat
+    - ages calcat
+    - age calcat
+    - ajam calcat
+    - ajatz calcat
+    - agen calcat
+    imperfècte:
+    - calquèssa
+    - calquèsses
+    - calquèsse
+    - calquèssem
+    - calquèssetz
+    - calquèssen
+    plus-que-perfècte:
+    - auessa calcat
+    - auesses calcat
+    - auesse calcat
+    - auéssem calcat
+    - auéssetz calcat
+    - auessen calcat
+notes: ''

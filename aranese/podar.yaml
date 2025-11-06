@@ -1,0 +1,105 @@
+verb: podar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pòdi
+    - pòdes
+    - pòde
+    - podam
+    - podatz
+    - pòden
+    passat compausat:
+    - è podat
+    - as podat
+    - a podat
+    - auem podat
+    - auetz podat
+    - an podat
+    imperfècte:
+    - podaua o podava
+    - podaues o podaves
+    - podaue o podave
+    - podàuem o podàvem
+    - podàuetz o podàvetz
+    - podauen o podaven
+    plus-que-perfècte:
+    - auia podat
+    - auies podat
+    - auie podat
+    - auíem podat
+    - auíetz podat
+    - auien podat
+    preterit:
+    - podè
+    - podès o podères
+    - podèc
+    - podèrem
+    - podèretz
+    - podèren
+    preterit anterior:
+    - auí podat
+    - auís podat
+    - auec podat
+    - auérem podat
+    - auéretz podat
+    - auren podat
+    futur:
+    - podarè
+    - podaràs
+    - podarà
+    - podaram
+    - podaratz
+    - podaràn
+    futur anterior:
+    - aurè podat
+    - auràs podat
+    - aurà podat
+    - aurem podat
+    - auretz podat
+    - auràn podat
+  subjunctiu:
+    present:
+    - podaria
+    - podaries
+    - podarie
+    - podaríem
+    - podaríetz
+    - podarien
+    passat compausat:
+    - auria podat
+    - auries podat
+    - aurie podat
+    - auríem podat
+    - auríetz podat
+    - aurien podat
+  imperatiu:
+    present:
+    - pòda
+    - pòdes
+    - pòde
+    - podem
+    - podetz
+    - pòden
+    passat compausat:
+    - aja podat
+    - ages podat
+    - age podat
+    - ajam podat
+    - ajatz podat
+    - agen podat
+    imperfècte:
+    - podèssa
+    - podèsses
+    - podèsse
+    - podèssem
+    - podèssetz
+    - podèssen
+    plus-que-perfècte:
+    - auessa podat
+    - auesses podat
+    - auesse podat
+    - auéssem podat
+    - auéssetz podat
+    - auessen podat
+notes: ''

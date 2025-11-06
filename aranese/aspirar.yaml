@@ -1,0 +1,105 @@
+verb: aspirar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aspiri
+    - aspires
+    - aspire
+    - aspiram
+    - aspiratz
+    - aspiren
+    passat compausat:
+    - è aspirat
+    - as aspirat
+    - a aspirat
+    - auem aspirat
+    - auetz aspirat
+    - an aspirat
+    imperfècte:
+    - aspiraua o aspirava
+    - aspiraues o aspiraves
+    - aspiraue o aspirave
+    - aspiràuem o aspiràvem
+    - aspiràuetz o aspiràvetz
+    - aspirauen o aspiraven
+    plus-que-perfècte:
+    - auia aspirat
+    - auies aspirat
+    - auie aspirat
+    - auíem aspirat
+    - auíetz aspirat
+    - auien aspirat
+    preterit:
+    - aspirè
+    - aspirès o aspirères
+    - aspirèc
+    - aspirèrem
+    - aspirèretz
+    - aspirèren
+    preterit anterior:
+    - auí aspirat
+    - auís aspirat
+    - auec aspirat
+    - auérem aspirat
+    - auéretz aspirat
+    - auren aspirat
+    futur:
+    - aspirarè
+    - aspiraràs
+    - aspirarà
+    - aspiraram
+    - aspiraratz
+    - aspiraràn
+    futur anterior:
+    - aurè aspirat
+    - auràs aspirat
+    - aurà aspirat
+    - aurem aspirat
+    - auretz aspirat
+    - auràn aspirat
+  subjunctiu:
+    present:
+    - aspiraria
+    - aspiraries
+    - aspirarie
+    - aspiraríem
+    - aspiraríetz
+    - aspirarien
+    passat compausat:
+    - auria aspirat
+    - auries aspirat
+    - aurie aspirat
+    - auríem aspirat
+    - auríetz aspirat
+    - aurien aspirat
+  imperatiu:
+    present:
+    - aspira
+    - aspires
+    - aspire
+    - aspirem
+    - aspiretz
+    - aspiren
+    passat compausat:
+    - aja aspirat
+    - ages aspirat
+    - age aspirat
+    - ajam aspirat
+    - ajatz aspirat
+    - agen aspirat
+    imperfècte:
+    - aspirèssa
+    - aspirèsses
+    - aspirèsse
+    - aspirèssem
+    - aspirèssetz
+    - aspirèssen
+    plus-que-perfècte:
+    - auessa aspirat
+    - auesses aspirat
+    - auesse aspirat
+    - auéssem aspirat
+    - auéssetz aspirat
+    - auessen aspirat
+notes: ''

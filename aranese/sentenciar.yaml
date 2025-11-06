@@ -1,0 +1,105 @@
+verb: sentenciar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - senténcii
+    - senténcies
+    - senténcie
+    - sentenciam
+    - sentenciatz
+    - senténcien
+    passat compausat:
+    - è sentenciat
+    - as sentenciat
+    - a sentenciat
+    - auem sentenciat
+    - auetz sentenciat
+    - an sentenciat
+    imperfècte:
+    - sentenciaua o sentenciava
+    - sentenciaues o sentenciaves
+    - sentenciaue o sentenciave
+    - sentenciàuem o sentenciàvem
+    - sentenciàuetz o sentenciàvetz
+    - sentenciauen o sentenciaven
+    plus-que-perfècte:
+    - auia sentenciat
+    - auies sentenciat
+    - auie sentenciat
+    - auíem sentenciat
+    - auíetz sentenciat
+    - auien sentenciat
+    preterit:
+    - sentenciè
+    - sentenciès o sentencières
+    - sentencièc
+    - sentencièrem
+    - sentencièretz
+    - sentencièren
+    preterit anterior:
+    - auí sentenciat
+    - auís sentenciat
+    - auec sentenciat
+    - auérem sentenciat
+    - auéretz sentenciat
+    - auren sentenciat
+    futur:
+    - sentenciarè
+    - sentenciaràs
+    - sentenciarà
+    - sentenciaram
+    - sentenciaratz
+    - sentenciaràn
+    futur anterior:
+    - aurè sentenciat
+    - auràs sentenciat
+    - aurà sentenciat
+    - aurem sentenciat
+    - auretz sentenciat
+    - auràn sentenciat
+  subjunctiu:
+    present:
+    - sentenciaria
+    - sentenciaries
+    - sentenciarie
+    - sentenciaríem
+    - sentenciaríetz
+    - sentenciarien
+    passat compausat:
+    - auria sentenciat
+    - auries sentenciat
+    - aurie sentenciat
+    - auríem sentenciat
+    - auríetz sentenciat
+    - aurien sentenciat
+  imperatiu:
+    present:
+    - senténcia
+    - senténcies
+    - senténcie
+    - sentenciem
+    - sentencietz
+    - senténcien
+    passat compausat:
+    - aja sentenciat
+    - ages sentenciat
+    - age sentenciat
+    - ajam sentenciat
+    - ajatz sentenciat
+    - agen sentenciat
+    imperfècte:
+    - sentencièssa
+    - sentencièsses
+    - sentencièsse
+    - sentencièssem
+    - sentencièssetz
+    - sentencièssen
+    plus-que-perfècte:
+    - auessa sentenciat
+    - auesses sentenciat
+    - auesse sentenciat
+    - auéssem sentenciat
+    - auéssetz sentenciat
+    - auessen sentenciat
+notes: ''

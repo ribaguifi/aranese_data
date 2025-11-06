@@ -1,0 +1,105 @@
+verb: empedegar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - empedègui
+    - empedègues
+    - empedègue
+    - empedegam
+    - empedegatz
+    - empedèguen
+    passat compausat:
+    - è empedegat
+    - as empedegat
+    - a empedegat
+    - auem empedegat
+    - auetz empedegat
+    - an empedegat
+    imperfècte:
+    - empedegaua o empedegava
+    - empedegaues o empedegaves
+    - empedegaue o empedegave
+    - empedegàuem o empedegàvem
+    - empedegàuetz o empedegàvetz
+    - empedegauen o empedegaven
+    plus-que-perfècte:
+    - auia empedegat
+    - auies empedegat
+    - auie empedegat
+    - auíem empedegat
+    - auíetz empedegat
+    - auien empedegat
+    preterit:
+    - empedeguè
+    - empedeguès o empedeguères
+    - empedeguèc
+    - empedeguèm
+    - empedeguètz
+    - empedeguèren
+    preterit anterior:
+    - auí empedegat
+    - auís empedegat
+    - auec empedegat
+    - auérem empedegat
+    - auéretz empedegat
+    - auren empedegat
+    futur:
+    - empedegarè
+    - empedegaràs
+    - empedegarà
+    - empedegaram
+    - empedegaratz
+    - empedegaràn
+    futur anterior:
+    - aurè empedegat
+    - auràs empedegat
+    - aurà empedegat
+    - aurem empedegat
+    - auretz empedegat
+    - auràn empedegat
+  subjunctiu:
+    present:
+    - empedegaria
+    - empedegaries
+    - empedegarie
+    - empedegaríem
+    - empedegaríetz
+    - empedegarien
+    passat compausat:
+    - auria empedegat
+    - auries empedegat
+    - aurie empedegat
+    - auríem empedegat
+    - auríetz empedegat
+    - aurien empedegat
+  imperatiu:
+    present:
+    - empedèga
+    - empedègues
+    - empedègue
+    - empedeguem
+    - empedeguetz
+    - empedèguen
+    passat compausat:
+    - aja empedegat
+    - ages empedegat
+    - age empedegat
+    - ajam empedegat
+    - ajatz empedegat
+    - agen empedegat
+    imperfècte:
+    - empedeguèssa
+    - empedeguèsses
+    - empedeguèsse
+    - empedeguèssem
+    - empedeguèssetz
+    - empedeguèssen
+    plus-que-perfècte:
+    - auessa empedegat
+    - auesses empedegat
+    - auesse empedegat
+    - auéssem empedegat
+    - auéssetz empedegat
+    - auessen empedegat
+notes: ''

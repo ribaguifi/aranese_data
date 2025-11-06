@@ -1,0 +1,105 @@
+verb: repensar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - repensi
+    - repenses
+    - repense
+    - repensam
+    - repensatz
+    - repensen
+    passat compausat:
+    - è repensat
+    - as repensat
+    - a repensat
+    - auem repensat
+    - auetz repensat
+    - an repensat
+    imperfècte:
+    - repensaua o repensava
+    - repensaues o repensaves
+    - repensaue o repensave
+    - repensàuem o repensàvem
+    - repensàuetz o repensàvetz
+    - repensauen o repensaven
+    plus-que-perfècte:
+    - auia repensat
+    - auies repensat
+    - auie repensat
+    - auíem repensat
+    - auíetz repensat
+    - auien repensat
+    preterit:
+    - repensè
+    - repensès o repensères
+    - repensèc
+    - repensèrem
+    - repensèretz
+    - repensèren
+    preterit anterior:
+    - auí repensat
+    - auís repensat
+    - auec repensat
+    - auérem repensat
+    - auéretz repensat
+    - auren repensat
+    futur:
+    - repensarè
+    - repensaràs
+    - repensarà
+    - repensaram
+    - repensaratz
+    - repensaràn
+    futur anterior:
+    - aurè repensat
+    - auràs repensat
+    - aurà repensat
+    - aurem repensat
+    - auretz repensat
+    - auràn repensat
+  imperatiu:
+    present:
+    - repensa
+    - repenses
+    - repense
+    - repensem
+    - repensetz
+    - repensen
+    passat compausat:
+    - aja repensat
+    - ages repensat
+    - age repensat
+    - ajam repensat
+    - ajatz repensat
+    - agen repensat
+    imperfècte:
+    - repensèssa
+    - repensèsses
+    - repensèsse
+    - repensèssem
+    - repensèssetz
+    - repensèssen
+    plus-que-perfècte:
+    - auessa repensat
+    - auesses repensat
+    - auesse repensat
+    - auéssem repensat
+    - auéssetz repensat
+    - auessen repensat
+  subjunctiu:
+    present:
+    - repensaria
+    - repensaries
+    - repensarie
+    - repensaríem
+    - repensaríetz
+    - repensarien
+    passat compausat:
+    - auria repensat
+    - auries repensat
+    - aurie repensat
+    - auríem repensat
+    - auríetz repensat
+    - aurien repensat
+notes: ''

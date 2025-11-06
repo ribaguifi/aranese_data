@@ -1,0 +1,105 @@
+verb: aluenhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aluenhi
+    - aluenhes
+    - aluenhe
+    - aluenham
+    - aluenhatz
+    - aluenhen
+    passat compausat:
+    - è aluenhat
+    - as aluenhat
+    - a aluenhat
+    - auem aluenhat
+    - auetz aluenhat
+    - an aluenhat
+    imperfècte:
+    - aluenhaua o aluenhava
+    - aluenhaues o aluenhaves
+    - aluenhaue o aluenhave
+    - aluenhàuem o aluenhàvem
+    - aluenhàuetz o aluenhàvetz
+    - aluenhauen o aluenhaven
+    plus-que-perfècte:
+    - auia aluenhat
+    - auies aluenhat
+    - auie aluenhat
+    - auíem aluenhat
+    - auíetz aluenhat
+    - auien aluenhat
+    preterit:
+    - aluenhè
+    - aluenhès o aluenhères
+    - aluenhèc
+    - aluenhèrem
+    - aluenhèretz
+    - aluenhèren
+    preterit anterior:
+    - auí aluenhat
+    - auís aluenhat
+    - auec aluenhat
+    - auérem aluenhat
+    - auéretz aluenhat
+    - auren aluenhat
+    futur:
+    - aluenharè
+    - aluenharàs
+    - aluenharà
+    - aluenharam
+    - aluenharatz
+    - aluenharàn
+    futur anterior:
+    - aurè aluenhat
+    - auràs aluenhat
+    - aurà aluenhat
+    - aurem aluenhat
+    - auretz aluenhat
+    - auràn aluenhat
+  subjunctiu:
+    present:
+    - aluenharia
+    - aluenharies
+    - aluenharie
+    - aluenharíem
+    - aluenharíetz
+    - aluenharien
+    passat compausat:
+    - auria aluenhat
+    - auries aluenhat
+    - aurie aluenhat
+    - auríem aluenhat
+    - auríetz aluenhat
+    - aurien aluenhat
+  imperatiu:
+    present:
+    - aluenha
+    - aluenhes
+    - aluenhe
+    - aluenhem
+    - aluenhetz
+    - aluenhen
+    passat compausat:
+    - aja aluenhat
+    - ages aluenhat
+    - age aluenhat
+    - ajam aluenhat
+    - ajatz aluenhat
+    - agen aluenhat
+    imperfècte:
+    - aluenhèssa
+    - aluenhèsses
+    - aluenhèsse
+    - aluenhèssem
+    - aluenhèssetz
+    - aluenhèssen
+    plus-que-perfècte:
+    - auessa aluenhat
+    - auesses aluenhat
+    - auesse aluenhat
+    - auéssem aluenhat
+    - auéssetz aluenhat
+    - auessen aluenhat
+notes: ''

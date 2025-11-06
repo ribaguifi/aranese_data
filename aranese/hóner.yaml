@@ -1,0 +1,105 @@
+verb: hóner
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - honi
+    - hones
+    - hon
+    - honem
+    - honetz
+    - honen
+    passat compausat:
+    - è honut
+    - as honut
+    - a honut
+    - auem honut
+    - auetz honut
+    - an honut
+    imperfècte:
+    - honia o honeva
+    - honies o honeves
+    - honie o honeve
+    - honíem o honévem
+    - honíetz o honévetz
+    - honien o honeven
+    plus-que-perfècte:
+    - auia honut
+    - auies honut
+    - auie honut
+    - auíem honut
+    - auíetz honut
+    - auien honut
+    preterit:
+    - honí
+    - honís o honeres
+    - honec
+    - honérem
+    - honéretz
+    - honéren
+    preterit anterior:
+    - auí honut
+    - auís honut
+    - auec honut
+    - auérem honut
+    - auéretz honut
+    - auren honut
+    futur:
+    - honerè
+    - honeràs
+    - honerà
+    - honeram
+    - honeratz
+    - honeràn
+    futur anterior:
+    - aurè honut
+    - auràs honut
+    - aurà honut
+    - aurem honut
+    - auretz honut
+    - auràn honut
+  subjunctiu:
+    present:
+    - honeria
+    - honeries
+    - honerie
+    - honeríem
+    - honeríetz
+    - honerien
+    passat compausat:
+    - auria honut
+    - auries honut
+    - aurie honut
+    - auríem honut
+    - auríetz honut
+    - aurien honut
+  imperatiu:
+    present:
+    - hona
+    - hones
+    - hone
+    - honam
+    - honatz
+    - honen
+    passat compausat:
+    - aja honut
+    - ages honut
+    - age honut
+    - ajam honut
+    - ajatz honut
+    - agen honut
+    imperfècte:
+    - honessa
+    - honesses
+    - honesse
+    - honéssem
+    - honéssetz
+    - honessen
+    plus-que-perfècte:
+    - auessa honut
+    - auesses honut
+    - auesse honut
+    - auéssem honut
+    - auéssetz honut
+    - auessen honut
+notes: ''

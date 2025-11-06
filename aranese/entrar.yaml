@@ -1,0 +1,105 @@
+verb: entrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - entri
+    - entres
+    - entre
+    - entram
+    - entratz
+    - entren
+    passat compausat:
+    - è entrat
+    - as entrat
+    - a entrat
+    - auem entrat
+    - auetz entrat
+    - an entrat
+    imperfècte:
+    - entraua o entrava
+    - entraues o entraves
+    - entraue o entrave
+    - entràuem o entràvem
+    - entràuetz o entràvetz
+    - entrauen o entraven
+    plus-que-perfècte:
+    - auia entrat
+    - auies entrat
+    - auie entrat
+    - auíem entrat
+    - auíetz entrat
+    - auien entrat
+    preterit:
+    - entrè
+    - entrès o entrères
+    - entrèc
+    - entrèrem
+    - entrèretz
+    - entrèren
+    preterit anterior:
+    - auí entrat
+    - auís entrat
+    - auec entrat
+    - auérem entrat
+    - auéretz entrat
+    - auren entrat
+    futur:
+    - entrarè
+    - entraràs
+    - entrarà
+    - entraram
+    - entraratz
+    - entraràn
+    futur anterior:
+    - aurè entrat
+    - auràs entrat
+    - aurà entrat
+    - aurem entrat
+    - auretz entrat
+    - auràn entrat
+  subjunctiu:
+    present:
+    - entraria
+    - entraries
+    - entrarie
+    - entraríem
+    - entraríetz
+    - entrarien
+    passat compausat:
+    - auria entrat
+    - auries entrat
+    - aurie entrat
+    - auríem entrat
+    - auríetz entrat
+    - aurien entrat
+  imperatiu:
+    present:
+    - entra
+    - entres
+    - entre
+    - entrem
+    - entretz
+    - entren
+    passat compausat:
+    - aja entrat
+    - ages entrat
+    - age entrat
+    - ajam entrat
+    - ajatz entrat
+    - agen entrat
+    imperfècte:
+    - entrèssa
+    - entrèsses
+    - entrèsse
+    - entrèssem
+    - entrèssetz
+    - entrèssen
+    plus-que-perfècte:
+    - auessa entrat
+    - auesses entrat
+    - auesse entrat
+    - auéssem entrat
+    - auéssetz entrat
+    - auessen entrat
+notes: ''

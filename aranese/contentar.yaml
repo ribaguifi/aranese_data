@@ -1,0 +1,105 @@
+verb: contentar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - contenti
+    - contentes
+    - contente
+    - contentam
+    - contentatz
+    - contenten
+    passat compausat:
+    - è contentat
+    - as contentat
+    - a contentat
+    - auem contentat
+    - auetz contentat
+    - an contentat
+    imperfècte:
+    - contentaua o contentava
+    - contentaues o contentaves
+    - contentaue o contentave
+    - contentàuem o contentàvem
+    - contentàuetz o contentàvetz
+    - contentauen o contentaven
+    plus-que-perfècte:
+    - auia contentat
+    - auies contentat
+    - auie contentat
+    - auíem contentat
+    - auíetz contentat
+    - auien contentat
+    preterit:
+    - contentè
+    - contentès o contentères
+    - contentèc
+    - contentèrem
+    - contentèretz
+    - contentèren
+    preterit anterior:
+    - auí contentat
+    - auís contentat
+    - auec contentat
+    - auérem contentat
+    - auéretz contentat
+    - auren contentat
+    futur:
+    - contentarè
+    - contentaràs
+    - contentarà
+    - contentaram
+    - contentaratz
+    - contentaràn
+    futur anterior:
+    - aurè contentat
+    - auràs contentat
+    - aurà contentat
+    - aurem contentat
+    - auretz contentat
+    - auràn contentat
+  subjunctiu:
+    present:
+    - contentaria
+    - contentaries
+    - contentarie
+    - contentaríem
+    - contentaríetz
+    - contentarien
+    passat compausat:
+    - auria contentat
+    - auries contentat
+    - aurie contentat
+    - auríem contentat
+    - auríetz contentat
+    - aurien contentat
+  imperatiu:
+    present:
+    - contenta
+    - contentes
+    - contente
+    - contentem
+    - contentetz
+    - contenten
+    passat compausat:
+    - aja contentat
+    - ages contentat
+    - age contentat
+    - ajam contentat
+    - ajatz contentat
+    - agen contentat
+    imperfècte:
+    - contentèssa
+    - contentèsses
+    - contentèsse
+    - contentèssem
+    - contentèssetz
+    - contentèssen
+    plus-que-perfècte:
+    - auessa contentat
+    - auesses contentat
+    - auesse contentat
+    - auéssem contentat
+    - auéssetz contentat
+    - auessen contentat
+notes: ''

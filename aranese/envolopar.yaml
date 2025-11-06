@@ -1,0 +1,105 @@
+verb: envolopar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - envolòpi
+    - envolòpes
+    - envolòpe
+    - envolopam
+    - envolopatz
+    - envolòpen
+    passat compausat:
+    - è envolopat
+    - as envolopat
+    - a envolopat
+    - auem envolopat
+    - auetz envolopat
+    - an envolopat
+    imperfècte:
+    - envolopaua o envolopava
+    - envolopaues o envolopaves
+    - envolopaue o envolopave
+    - envolopàuem o envolopàvem
+    - envolopàuetz o envolopàvetz
+    - envolopauen o envolopaven
+    plus-que-perfècte:
+    - auia envolopat
+    - auies envolopat
+    - auie envolopat
+    - auíem envolopat
+    - auíetz envolopat
+    - auien envolopat
+    preterit:
+    - envolopè
+    - envolopès o envolopères
+    - envolopèc
+    - envolopèrem
+    - envolopèretz
+    - envolopèren
+    preterit anterior:
+    - auí envolopat
+    - auís envolopat
+    - auec envolopat
+    - auérem envolopat
+    - auéretz envolopat
+    - auren envolopat
+    futur:
+    - envoloparè
+    - envoloparàs
+    - envoloparà
+    - envoloparam
+    - envoloparatz
+    - envoloparàn
+    futur anterior:
+    - aurè envolopat
+    - auràs envolopat
+    - aurà envolopat
+    - aurem envolopat
+    - auretz envolopat
+    - auràn envolopat
+  subjunctiu:
+    present:
+    - envoloparia
+    - envoloparies
+    - envoloparie
+    - envoloparíem
+    - envoloparíetz
+    - envoloparien
+    passat compausat:
+    - auria envolopat
+    - auries envolopat
+    - aurie envolopat
+    - auríem envolopat
+    - auríetz envolopat
+    - aurien envolopat
+  imperatiu:
+    present:
+    - envolòpa
+    - envolòpes
+    - envolòpe
+    - envolopem
+    - envolopetz
+    - envolòpen
+    passat compausat:
+    - aja envolopat
+    - ages envolopat
+    - age envolopat
+    - ajam envolopat
+    - ajatz envolopat
+    - agen envolopat
+    imperfècte:
+    - envolopèssa
+    - envolopèsses
+    - envolopèsse
+    - envolopèssem
+    - envolopèssetz
+    - envolopèssen
+    plus-que-perfècte:
+    - auessa envolopat
+    - auesses envolopat
+    - auesse envolopat
+    - auéssem envolopat
+    - auéssetz envolopat
+    - auessen envolopat
+notes: ''

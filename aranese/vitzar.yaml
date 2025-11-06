@@ -1,0 +1,105 @@
+verb: vitzar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - vitzi
+    - vitzes
+    - vitze
+    - vitzam
+    - vitzatz
+    - vitzen
+    passat compausat:
+    - è vitzat
+    - as vitzat
+    - a vitzat
+    - auem vitzat
+    - auetz vitzat
+    - an vitzat
+    imperfècte:
+    - vitzaua o vitzava
+    - vitzaues o vitzaves
+    - vitzaue o vitzave
+    - vitzàuem o vitzàvem
+    - vitzàuetz o vitzàvetz
+    - vitzauen o vitzaven
+    plus-que-perfècte:
+    - auia vitzat
+    - auies vitzat
+    - auie vitzat
+    - auíem vitzat
+    - auíetz vitzat
+    - auien vitzat
+    preterit:
+    - vitzè
+    - vitzès o vitzères
+    - vitzèc
+    - vitzèrem
+    - vitzèretz
+    - vitzèren
+    preterit anterior:
+    - auí vitzat
+    - auís vitzat
+    - auec vitzat
+    - auérem vitzat
+    - auéretz vitzat
+    - auren vitzat
+    futur:
+    - vitzarè
+    - vitzaràs
+    - vitzarà
+    - vitzaram
+    - vitzaratz
+    - vitzaràn
+    futur anterior:
+    - aurè vitzat
+    - auràs vitzat
+    - aurà vitzat
+    - aurem vitzat
+    - auretz vitzat
+    - auràn vitzat
+  subjunctiu:
+    present:
+    - vitzaria
+    - vitzaries
+    - vitzarie
+    - vitzaríem
+    - vitzaríetz
+    - vitzarien
+    passat compausat:
+    - auria vitzat
+    - auries vitzat
+    - aurie vitzat
+    - auríem vitzat
+    - auríetz vitzat
+    - aurien vitzat
+  imperatiu:
+    present:
+    - vitza
+    - vitzes
+    - vitze
+    - vitzem
+    - vitzetz
+    - vitzen
+    passat compausat:
+    - aja vitzat
+    - ages vitzat
+    - age vitzat
+    - ajam vitzat
+    - ajatz vitzat
+    - agen vitzat
+    imperfècte:
+    - vitzèssa
+    - vitzèsses
+    - vitzèsse
+    - vitzèssem
+    - vitzèssetz
+    - vitzèssen
+    plus-que-perfècte:
+    - auessa vitzat
+    - auesses vitzat
+    - auesse vitzat
+    - auéssem vitzat
+    - auéssetz vitzat
+    - auessen vitzat
+notes: ''

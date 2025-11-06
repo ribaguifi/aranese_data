@@ -1,0 +1,105 @@
+verb: aleugerir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aleugerisqui
+    - aleugerisses
+    - aleugerís
+    - aleugerim
+    - aleugeritz
+    - aleugerissen
+    passat compausat:
+    - è aleugerit
+    - as aleugerit
+    - a aleugerit
+    - auem aleugerit
+    - auetz aleugerit
+    - an aleugerit
+    imperfècte:
+    - aleugeria o aleugeriva
+    - aleugeries o aleugerives
+    - aleugerie o aleugerive
+    - aleugeríem o aleugerívem
+    - aleugeríetz o aleugerívetz
+    - aleugerien o aleugeriven
+    plus-que-perfècte:
+    - auia aleugerit
+    - auies aleugerit
+    - auie aleugerit
+    - auíem aleugerit
+    - auíetz aleugerit
+    - auien aleugerit
+    preterit:
+    - aleugerí
+    - aleugerís o aleugerires
+    - aleugeric
+    - aleugerírem
+    - aleugeríretz
+    - aleugeriren
+    preterit anterior:
+    - auí aleugerit
+    - auís aleugerit
+    - auec aleugerit
+    - auérem aleugerit
+    - auéretz aleugerit
+    - auren aleugerit
+    futur:
+    - aleugerirè
+    - aleugeriràs
+    - aleugerirà
+    - aleugeriram
+    - aleugeriratz
+    - aleugeriràn
+    futur anterior:
+    - aurè aleugerit
+    - auràs aleugerit
+    - aurà aleugerit
+    - aurem aleugerit
+    - auretz aleugerit
+    - auràn aleugerit
+  subjunctiu:
+    present:
+    - aleugeriria
+    - aleugeriries
+    - aleugeririe
+    - aleugeriríem
+    - aleugeriríetz
+    - aleugeririen
+    passat compausat:
+    - auria aleugerit
+    - auries aleugerit
+    - aurie aleugerit
+    - auríem aleugerit
+    - auríetz aleugerit
+    - aurien aleugerit
+  imperatiu:
+    present:
+    - aleugerisca
+    - aleugerisques
+    - aleugerisque
+    - aleugerigam
+    - aleugerigatz
+    - aleugerisquen
+    passat compausat:
+    - aja aleugerit
+    - ages aleugerit
+    - age aleugerit
+    - ajam aleugerit
+    - ajatz aleugerit
+    - agen aleugerit
+    imperfècte:
+    - aleugerissa
+    - aleugerisses
+    - aleugerisse
+    - aleugeríssem
+    - aleugeríssetz
+    - aleugerissen
+    plus-que-perfècte:
+    - auessa aleugerit
+    - auesses aleugerit
+    - auesse aleugerit
+    - auéssem aleugerit
+    - auéssetz aleugerit
+    - auessen aleugerit
+notes: ''

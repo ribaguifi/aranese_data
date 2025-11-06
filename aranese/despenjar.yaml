@@ -1,0 +1,105 @@
+verb: despenjar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - despengi
+    - despenges
+    - despenge
+    - despenjam
+    - despenjatz
+    - despengen
+    passat compausat:
+    - è despenjat
+    - as despenjat
+    - a despenjat
+    - auem despenjat
+    - auetz despenjat
+    - an despenjat
+    imperfècte:
+    - despenjaua o despenjava
+    - despenjaues o despenjaves
+    - despenjaue o despenjave
+    - despenjàuem o despenjàvem
+    - despenjàuetz o despenjàvetz
+    - despenjauen o despenjaven
+    plus-que-perfècte:
+    - auia despenjat
+    - auies despenjat
+    - auie despenjat
+    - auíem despenjat
+    - auíetz despenjat
+    - auien despenjat
+    preterit:
+    - despengè
+    - despengès o despengères
+    - despengèc
+    - despengèrem
+    - despengèretz
+    - despengèren
+    preterit anterior:
+    - auí despenjat
+    - auís despenjat
+    - auec despenjat
+    - auérem despenjat
+    - auéretz despenjat
+    - auren despenjat
+    futur:
+    - despenjarè
+    - despenjaràs
+    - despenjarà
+    - despenjaram
+    - despenjaratz
+    - despenjaràn
+    futur anterior:
+    - aurè despenjat
+    - auràs despenjat
+    - aurà despenjat
+    - aurem despenjat
+    - auretz despenjat
+    - auràn despenjat
+  subjunctiu:
+    present:
+    - despenjaria
+    - despenjaries
+    - despenjarie
+    - despenjaríem
+    - despenjaríetz
+    - despenjarien
+    passat compausat:
+    - auria despenjat
+    - auries despenjat
+    - aurie despenjat
+    - auríem despenjat
+    - auríetz despenjat
+    - aurien despenjat
+  imperatiu:
+    present:
+    - despenja
+    - despenges
+    - despenge
+    - despengem
+    - despengetz
+    - despengen
+    passat compausat:
+    - aja despenjat
+    - ages despenjat
+    - age despenjat
+    - ajam despenjat
+    - ajatz despenjat
+    - agen despenjat
+    imperfècte:
+    - despengèssa
+    - despengèsses
+    - despengèsse
+    - despengèssem
+    - despengèssetz
+    - despengèssen
+    plus-que-perfècte:
+    - auessa despenjat
+    - auesses despenjat
+    - auesse despenjat
+    - auéssem despenjat
+    - auéssetz despenjat
+    - auessen despenjat
+notes: ''

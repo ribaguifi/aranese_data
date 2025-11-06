@@ -1,0 +1,105 @@
+verb: vagar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - vagui
+    - vagues
+    - vague
+    - vagam
+    - vagatz
+    - vaguen
+    passat compausat:
+    - è vagat
+    - as vagat
+    - a vagat
+    - auem vagat
+    - auetz vagat
+    - an vagat
+    imperfècte:
+    - vagaua o vagava
+    - vagaues o vagaves
+    - vagaue o vagave
+    - vagàuem o vagàvem
+    - vagàuetz o vagàvetz
+    - vagauen o vagaven
+    plus-que-perfècte:
+    - auia vagat
+    - auies vagat
+    - auie vagat
+    - auíem vagat
+    - auíetz vagat
+    - auien vagat
+    preterit:
+    - vaguè
+    - vaguès o vaguères
+    - vaguèc
+    - vaguèm
+    - vaguètz
+    - vaguèren
+    preterit anterior:
+    - auí vagat
+    - auís vagat
+    - auec vagat
+    - auérem vagat
+    - auéretz vagat
+    - auren vagat
+    futur:
+    - vagarè
+    - vagaràs
+    - vagarà
+    - vagaram
+    - vagaratz
+    - vagaràn
+    futur anterior:
+    - aurè vagat
+    - auràs vagat
+    - aurà vagat
+    - aurem vagat
+    - auretz vagat
+    - auràn vagat
+  subjunctiu:
+    present:
+    - vagaria
+    - vagaries
+    - vagarie
+    - vagaríem
+    - vagaríetz
+    - vagarien
+    passat compausat:
+    - auria vagat
+    - auries vagat
+    - aurie vagat
+    - auríem vagat
+    - auríetz vagat
+    - aurien vagat
+  imperatiu:
+    present:
+    - vaga
+    - vagues
+    - vague
+    - vaguem
+    - vaguetz
+    - vaguen
+    passat compausat:
+    - aja vagat
+    - ages vagat
+    - age vagat
+    - ajam vagat
+    - ajatz vagat
+    - agen vagat
+    imperfècte:
+    - vaguèssa
+    - vaguèsses
+    - vaguèsse
+    - vaguèssem
+    - vaguèssetz
+    - vaguèssen
+    plus-que-perfècte:
+    - auessa vagat
+    - auesses vagat
+    - auesse vagat
+    - auéssem vagat
+    - auéssetz vagat
+    - auessen vagat
+notes: ''

@@ -1,0 +1,105 @@
+verb: virar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - viri
+    - vires
+    - vire
+    - viram
+    - viratz
+    - viren
+    passat compausat:
+    - è virat
+    - as virat
+    - a virat
+    - auem virat
+    - auetz virat
+    - an virat
+    imperfècte:
+    - viraua o virava
+    - viraues o viraves
+    - viraue o virave
+    - viràuem o viràvem
+    - viràuetz o viràvetz
+    - virauen o viraven
+    plus-que-perfècte:
+    - auia virat
+    - auies virat
+    - auie virat
+    - auíem virat
+    - auíetz virat
+    - auien virat
+    preterit:
+    - virè
+    - virès o virères
+    - virèc
+    - virèrem
+    - virèretz
+    - virèren
+    preterit anterior:
+    - auí virat
+    - auís virat
+    - auec virat
+    - auérem virat
+    - auéretz virat
+    - auren virat
+    futur:
+    - virarè
+    - viraràs
+    - virarà
+    - viraram
+    - viraratz
+    - viraràn
+    futur anterior:
+    - aurè virat
+    - auràs virat
+    - aurà virat
+    - aurem virat
+    - auretz virat
+    - auràn virat
+  subjunctiu:
+    present:
+    - viraria
+    - viraries
+    - virarie
+    - viraríem
+    - viraríetz
+    - virarien
+    passat compausat:
+    - auria virat
+    - auries virat
+    - aurie virat
+    - auríem virat
+    - auríetz virat
+    - aurien virat
+  imperatiu:
+    present:
+    - vira
+    - vires
+    - vire
+    - virem
+    - viretz
+    - viren
+    passat compausat:
+    - aja virat
+    - ages virat
+    - age virat
+    - ajam virat
+    - ajatz virat
+    - agen virat
+    imperfècte:
+    - virèssa
+    - virèsses
+    - virèsse
+    - virèssem
+    - virèssetz
+    - virèssen
+    plus-que-perfècte:
+    - auessa virat
+    - auesses virat
+    - auesse virat
+    - auéssem virat
+    - auéssetz virat
+    - auessen virat
+notes: ''

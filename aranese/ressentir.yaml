@@ -1,0 +1,105 @@
+verb: ressentir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ressentisqui
+    - ressentisses
+    - ressentís
+    - ressentim
+    - ressentitz
+    - ressentissen
+    passat compausat:
+    - è ressentit
+    - as ressentit
+    - a ressentit
+    - auem ressentit
+    - auetz ressentit
+    - an ressentit
+    imperfècte:
+    - ressentia o ressentiva
+    - ressenties o ressentives
+    - ressentie o ressentive
+    - ressentíem o ressentívem
+    - ressentíetz o ressentívetz
+    - ressentien o ressentiven
+    plus-que-perfècte:
+    - auia ressentit
+    - auies ressentit
+    - auie ressentit
+    - auíem ressentit
+    - auíetz ressentit
+    - auien ressentit
+    preterit:
+    - ressentí
+    - ressentís o ressentires
+    - ressentic
+    - ressentírem
+    - ressentíretz
+    - ressentiren
+    preterit anterior:
+    - auí ressentit
+    - auís ressentit
+    - auec ressentit
+    - auérem ressentit
+    - auéretz ressentit
+    - auren ressentit
+    futur:
+    - ressentirè
+    - ressentiràs
+    - ressentirà
+    - ressentiram
+    - ressentiratz
+    - ressentiràn
+    futur anterior:
+    - aurè ressentit
+    - auràs ressentit
+    - aurà ressentit
+    - aurem ressentit
+    - auretz ressentit
+    - auràn ressentit
+  subjunctiu:
+    present:
+    - ressentiria
+    - ressentiries
+    - ressentirie
+    - ressentiríem
+    - ressentiríetz
+    - ressentirien
+    passat compausat:
+    - auria ressentit
+    - auries ressentit
+    - aurie ressentit
+    - auríem ressentit
+    - auríetz ressentit
+    - aurien ressentit
+  imperatiu:
+    present:
+    - ressentisca
+    - ressentisques
+    - ressentisque
+    - ressentigam
+    - ressentigatz
+    - ressentisquen
+    passat compausat:
+    - aja ressentit
+    - ages ressentit
+    - age ressentit
+    - ajam ressentit
+    - ajatz ressentit
+    - agen ressentit
+    imperfècte:
+    - ressentissa
+    - ressentisses
+    - ressentisse
+    - ressentíssem
+    - ressentíssetz
+    - ressentissen
+    plus-que-perfècte:
+    - auessa ressentit
+    - auesses ressentit
+    - auesse ressentit
+    - auéssem ressentit
+    - auéssetz ressentit
+    - auessen ressentit
+notes: ''

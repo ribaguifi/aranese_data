@@ -1,0 +1,105 @@
+verb: encolar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - encòli
+    - encòles
+    - encòle
+    - encolam
+    - encolatz
+    - encòlen
+    passat compausat:
+    - è encolat
+    - as encolat
+    - a encolat
+    - auem encolat
+    - auetz encolat
+    - an encolat
+    imperfècte:
+    - encolaua o encolava
+    - encolaues o encolaves
+    - encolaue o encolave
+    - encolàuem o encolàvem
+    - encolàuetz o encolàvetz
+    - encolauen o encolaven
+    plus-que-perfècte:
+    - auia encolat
+    - auies encolat
+    - auie encolat
+    - auíem encolat
+    - auíetz encolat
+    - auien encolat
+    preterit:
+    - encolè
+    - encolès o encolères
+    - encolèc
+    - encolèrem
+    - encolèretz
+    - encolèren
+    preterit anterior:
+    - auí encolat
+    - auís encolat
+    - auec encolat
+    - auérem encolat
+    - auéretz encolat
+    - auren encolat
+    futur:
+    - encolarè
+    - encolaràs
+    - encolarà
+    - encolaram
+    - encolaratz
+    - encolaràn
+    futur anterior:
+    - aurè encolat
+    - auràs encolat
+    - aurà encolat
+    - aurem encolat
+    - auretz encolat
+    - auràn encolat
+  subjunctiu:
+    present:
+    - encolaria
+    - encolaries
+    - encolarie
+    - encolaríem
+    - encolaríetz
+    - encolarien
+    passat compausat:
+    - auria encolat
+    - auries encolat
+    - aurie encolat
+    - auríem encolat
+    - auríetz encolat
+    - aurien encolat
+  imperatiu:
+    present:
+    - encòla
+    - encòles
+    - encòle
+    - encolem
+    - encoletz
+    - encòlen
+    passat compausat:
+    - aja encolat
+    - ages encolat
+    - age encolat
+    - ajam encolat
+    - ajatz encolat
+    - agen encolat
+    imperfècte:
+    - encolèssa
+    - encolèsses
+    - encolèsse
+    - encolèssem
+    - encolèssetz
+    - encolèssen
+    plus-que-perfècte:
+    - auessa encolat
+    - auesses encolat
+    - auesse encolat
+    - auéssem encolat
+    - auéssetz encolat
+    - auessen encolat
+notes: ''

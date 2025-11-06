@@ -1,0 +1,105 @@
+verb: mainadar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - mainadi
+    - mainades
+    - mainade
+    - mainadam
+    - mainadatz
+    - mainaden
+    passat compausat:
+    - è mainadat
+    - as mainadat
+    - a mainadat
+    - auem mainadat
+    - auetz mainadat
+    - an mainadat
+    imperfècte:
+    - mainadaua o mainadava
+    - mainadaues o mainadaves
+    - mainadaue o mainadave
+    - mainadàuem o mainadàvem
+    - mainadàuetz o mainadàvetz
+    - mainadauen o mainadaven
+    plus-que-perfècte:
+    - auia mainadat
+    - auies mainadat
+    - auie mainadat
+    - auíem mainadat
+    - auíetz mainadat
+    - auien mainadat
+    preterit:
+    - mainadè
+    - mainadès o mainadères
+    - mainadèc
+    - mainadèrem
+    - mainadèretz
+    - mainadèren
+    preterit anterior:
+    - auí mainadat
+    - auís mainadat
+    - auec mainadat
+    - auérem mainadat
+    - auéretz mainadat
+    - auren mainadat
+    futur:
+    - mainadarè
+    - mainadaràs
+    - mainadarà
+    - mainadaram
+    - mainadaratz
+    - mainadaràn
+    futur anterior:
+    - aurè mainadat
+    - auràs mainadat
+    - aurà mainadat
+    - aurem mainadat
+    - auretz mainadat
+    - auràn mainadat
+  subjunctiu:
+    present:
+    - mainadaria
+    - mainadaries
+    - mainadarie
+    - mainadaríem
+    - mainadaríetz
+    - mainadarien
+    passat compausat:
+    - auria mainadat
+    - auries mainadat
+    - aurie mainadat
+    - auríem mainadat
+    - auríetz mainadat
+    - aurien mainadat
+  imperatiu:
+    present:
+    - mainada
+    - mainades
+    - mainade
+    - mainadem
+    - mainadetz
+    - mainaden
+    passat compausat:
+    - aja mainadat
+    - ages mainadat
+    - age mainadat
+    - ajam mainadat
+    - ajatz mainadat
+    - agen mainadat
+    imperfècte:
+    - mainadèssa
+    - mainadèsses
+    - mainadèsse
+    - mainadèssem
+    - mainadèssetz
+    - mainadèssen
+    plus-que-perfècte:
+    - auessa mainadat
+    - auesses mainadat
+    - auesse mainadat
+    - auéssem mainadat
+    - auéssetz mainadat
+    - auessen mainadat
+notes: ''

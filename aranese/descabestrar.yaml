@@ -1,0 +1,105 @@
+verb: descabestrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - descabestri
+    - descabestres
+    - descabestre
+    - descabestram
+    - descabestratz
+    - descabestren
+    passat compausat:
+    - è descabestrat
+    - as descabestrat
+    - a descabestrat
+    - auem descabestrat
+    - auetz descabestrat
+    - an descabestrat
+    imperfècte:
+    - descabestraua o descabestrava
+    - descabestraues o descabestraves
+    - descabestraue o descabestrave
+    - descabestràuem o descabestràvem
+    - descabestràuetz o descabestràvetz
+    - descabestrauen o descabestraven
+    plus-que-perfècte:
+    - auia descabestrat
+    - auies descabestrat
+    - auie descabestrat
+    - auíem descabestrat
+    - auíetz descabestrat
+    - auien descabestrat
+    preterit:
+    - descabestrè
+    - descabestrès o descabestrères
+    - descabestrèc
+    - descabestrèrem
+    - descabestrèretz
+    - descabestrèren
+    preterit anterior:
+    - auí descabestrat
+    - auís descabestrat
+    - auec descabestrat
+    - auérem descabestrat
+    - auéretz descabestrat
+    - auren descabestrat
+    futur:
+    - descabestrarè
+    - descabestraràs
+    - descabestrarà
+    - descabestraram
+    - descabestraratz
+    - descabestraràn
+    futur anterior:
+    - aurè descabestrat
+    - auràs descabestrat
+    - aurà descabestrat
+    - aurem descabestrat
+    - auretz descabestrat
+    - auràn descabestrat
+  subjunctiu:
+    present:
+    - descabestraria
+    - descabestraries
+    - descabestrarie
+    - descabestraríem
+    - descabestraríetz
+    - descabestrarien
+    passat compausat:
+    - auria descabestrat
+    - auries descabestrat
+    - aurie descabestrat
+    - auríem descabestrat
+    - auríetz descabestrat
+    - aurien descabestrat
+  imperatiu:
+    present:
+    - descabestra
+    - descabestres
+    - descabestre
+    - descabestrem
+    - descabestretz
+    - descabestren
+    passat compausat:
+    - aja descabestrat
+    - ages descabestrat
+    - age descabestrat
+    - ajam descabestrat
+    - ajatz descabestrat
+    - agen descabestrat
+    imperfècte:
+    - descabestrèssa
+    - descabestrèsses
+    - descabestrèsse
+    - descabestrèssem
+    - descabestrèssetz
+    - descabestrèssen
+    plus-que-perfècte:
+    - auessa descabestrat
+    - auesses descabestrat
+    - auesse descabestrat
+    - auéssem descabestrat
+    - auéssetz descabestrat
+    - auessen descabestrat
+notes: ''

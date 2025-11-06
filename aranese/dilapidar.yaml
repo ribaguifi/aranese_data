@@ -1,0 +1,105 @@
+verb: dilapidar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - dilapidi
+    - dilapides
+    - dilapide
+    - dilapidam
+    - dilapidatz
+    - dilapiden
+    passat compausat:
+    - è dilapidat
+    - as dilapidat
+    - a dilapidat
+    - auem dilapidat
+    - auetz dilapidat
+    - an dilapidat
+    imperfècte:
+    - dilapidaua o dilapidava
+    - dilapidaues o dilapidaves
+    - dilapidaue o dilapidave
+    - dilapidàuem o dilapidàvem
+    - dilapidàuetz o dilapidàvetz
+    - dilapidauen o dilapidaven
+    plus-que-perfècte:
+    - auia dilapidat
+    - auies dilapidat
+    - auie dilapidat
+    - auíem dilapidat
+    - auíetz dilapidat
+    - auien dilapidat
+    preterit:
+    - dilapidè
+    - dilapidès o dilapidères
+    - dilapidèc
+    - dilapidèrem
+    - dilapidèretz
+    - dilapidèren
+    preterit anterior:
+    - auí dilapidat
+    - auís dilapidat
+    - auec dilapidat
+    - auérem dilapidat
+    - auéretz dilapidat
+    - auren dilapidat
+    futur:
+    - dilapidarè
+    - dilapidaràs
+    - dilapidarà
+    - dilapidaram
+    - dilapidaratz
+    - dilapidaràn
+    futur anterior:
+    - aurè dilapidat
+    - auràs dilapidat
+    - aurà dilapidat
+    - aurem dilapidat
+    - auretz dilapidat
+    - auràn dilapidat
+  subjunctiu:
+    present:
+    - dilapidaria
+    - dilapidaries
+    - dilapidarie
+    - dilapidaríem
+    - dilapidaríetz
+    - dilapidarien
+    passat compausat:
+    - auria dilapidat
+    - auries dilapidat
+    - aurie dilapidat
+    - auríem dilapidat
+    - auríetz dilapidat
+    - aurien dilapidat
+  imperatiu:
+    present:
+    - dilapida
+    - dilapides
+    - dilapide
+    - dilapidem
+    - dilapidetz
+    - dilapiden
+    passat compausat:
+    - aja dilapidat
+    - ages dilapidat
+    - age dilapidat
+    - ajam dilapidat
+    - ajatz dilapidat
+    - agen dilapidat
+    imperfècte:
+    - dilapidèssa
+    - dilapidèsses
+    - dilapidèsse
+    - dilapidèssem
+    - dilapidèssetz
+    - dilapidèssen
+    plus-que-perfècte:
+    - auessa dilapidat
+    - auesses dilapidat
+    - auesse dilapidat
+    - auéssem dilapidat
+    - auéssetz dilapidat
+    - auessen dilapidat
+notes: ''

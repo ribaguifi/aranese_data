@@ -1,0 +1,105 @@
+verb: autorizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - autorizi
+    - autorizes
+    - autorize
+    - autorizam
+    - autorizatz
+    - autorizen
+    passat compausat:
+    - è autorizat
+    - as autorizat
+    - a autorizat
+    - auem autorizat
+    - auetz autorizat
+    - an autorizat
+    imperfècte:
+    - autorizaua o autorizava
+    - autorizaues o autorizaves
+    - autorizaue o autorizave
+    - autorizàuem o autorizàvem
+    - autorizàuetz o autorizàvetz
+    - autorizauen o autorizaven
+    plus-que-perfècte:
+    - auia autorizat
+    - auies autorizat
+    - auie autorizat
+    - auíem autorizat
+    - auíetz autorizat
+    - auien autorizat
+    preterit:
+    - autorizè
+    - autorizès o autorizères
+    - autorizèc
+    - autorizèrem
+    - autorizèretz
+    - autorizèren
+    preterit anterior:
+    - auí autorizat
+    - auís autorizat
+    - auec autorizat
+    - auérem autorizat
+    - auéretz autorizat
+    - auren autorizat
+    futur:
+    - autorizarè
+    - autorizaràs
+    - autorizarà
+    - autorizaram
+    - autorizaratz
+    - autorizaràn
+    futur anterior:
+    - aurè autorizat
+    - auràs autorizat
+    - aurà autorizat
+    - aurem autorizat
+    - auretz autorizat
+    - auràn autorizat
+  subjunctiu:
+    present:
+    - autorizaria
+    - autorizaries
+    - autorizarie
+    - autorizaríem
+    - autorizaríetz
+    - autorizarien
+    passat compausat:
+    - auria autorizat
+    - auries autorizat
+    - aurie autorizat
+    - auríem autorizat
+    - auríetz autorizat
+    - aurien autorizat
+  imperatiu:
+    present:
+    - autoriza
+    - autorizes
+    - autorize
+    - autorizem
+    - autorizetz
+    - autorizen
+    passat compausat:
+    - aja autorizat
+    - ages autorizat
+    - age autorizat
+    - ajam autorizat
+    - ajatz autorizat
+    - agen autorizat
+    imperfècte:
+    - autorizèssa
+    - autorizèsses
+    - autorizèsse
+    - autorizèssem
+    - autorizèssetz
+    - autorizèssen
+    plus-que-perfècte:
+    - auessa autorizat
+    - auesses autorizat
+    - auesse autorizat
+    - auéssem autorizat
+    - auéssetz autorizat
+    - auessen autorizat
+notes: ''

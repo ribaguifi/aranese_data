@@ -1,0 +1,105 @@
+verb: hotjar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - hotgi
+    - hotges
+    - hotge
+    - hotjam
+    - hotjatz
+    - hotgen
+    passat compausat:
+    - è hotjat
+    - as hotjat
+    - a hotjat
+    - auem hotjat
+    - auetz hotjat
+    - an hotjat
+    imperfècte:
+    - hotjaua o hotjava
+    - hotjaues o hotjaves
+    - hotjaue o hotjave
+    - hotjàuem o hotjàvem
+    - hotjàuetz o hotjàvetz
+    - hotjauen o hotjaven
+    plus-que-perfècte:
+    - auia hotjat
+    - auies hotjat
+    - auie hotjat
+    - auíem hotjat
+    - auíetz hotjat
+    - auien hotjat
+    preterit:
+    - hotgè
+    - hotgès o hotgères
+    - hotgèc
+    - hotgèrem
+    - hotgèretz
+    - hotgèren
+    preterit anterior:
+    - auí hotjat
+    - auís hotjat
+    - auec hotjat
+    - auérem hotjat
+    - auéretz hotjat
+    - auren hotjat
+    futur:
+    - hotjarè
+    - hotjaràs
+    - hotjarà
+    - hotjaram
+    - hotjaratz
+    - hotjaràn
+    futur anterior:
+    - aurè hotjat
+    - auràs hotjat
+    - aurà hotjat
+    - aurem hotjat
+    - auretz hotjat
+    - auràn hotjat
+  subjunctiu:
+    present:
+    - hotjaria
+    - hotjaries
+    - hotjarie
+    - hotjaríem
+    - hotjaríetz
+    - hotjarien
+    passat compausat:
+    - auria hotjat
+    - auries hotjat
+    - aurie hotjat
+    - auríem hotjat
+    - auríetz hotjat
+    - aurien hotjat
+  imperatiu:
+    present:
+    - hotja
+    - hotges
+    - hotge
+    - hotgem
+    - hotgetz
+    - hotgen
+    passat compausat:
+    - aja hotjat
+    - ages hotjat
+    - age hotjat
+    - ajam hotjat
+    - ajatz hotjat
+    - agen hotjat
+    imperfècte:
+    - hotgèssa
+    - hotgèsses
+    - hotgèsse
+    - hotgèssem
+    - hotgèssetz
+    - hotgèssen
+    plus-que-perfècte:
+    - auessa hotjat
+    - auesses hotjat
+    - auesse hotjat
+    - auéssem hotjat
+    - auéssetz hotjat
+    - auessen hotjat
+notes: ''

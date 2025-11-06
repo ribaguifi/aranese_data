@@ -1,0 +1,105 @@
+verb: léger
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - legi
+    - leges
+    - leg
+    - legem
+    - legetz
+    - legen
+    passat compausat:
+    - è lejut
+    - as lejut
+    - a lejut
+    - auem lejut
+    - auetz lejut
+    - an lejut
+    imperfècte:
+    - legia o legeva
+    - legies o legeves
+    - legie o legeve
+    - legíem o legévem
+    - legíetz o legévetz
+    - legien o legeven
+    plus-que-perfècte:
+    - auia lejut
+    - auies lejut
+    - auie lejut
+    - auíem lejut
+    - auíetz lejut
+    - auien lejut
+    preterit:
+    - legí
+    - legís o legeres
+    - legec
+    - legérem
+    - legéretz
+    - legeren
+    preterit anterior:
+    - auí lejut
+    - auís lejut
+    - auec lejut
+    - auérem lejut
+    - auéretz lejut
+    - auren lejut
+    futur:
+    - legerè
+    - legeràs
+    - legerà
+    - legeram
+    - legeratz
+    - legeràn
+    futur anterior:
+    - aurè lejut
+    - auràs lejut
+    - aurà lejut
+    - aurem lejut
+    - auretz lejut
+    - auràn lejut
+  subjunctiu:
+    present:
+    - legeria
+    - legeries
+    - legerie
+    - legeríem
+    - legeríetz
+    - legerien
+    passat compausat:
+    - auria lejut
+    - auries lejut
+    - aurie lejut
+    - auríem lejut
+    - auríetz lejut
+    - aurien lejut
+  imperatiu:
+    present:
+    - leja
+    - leges
+    - lege
+    - lejam
+    - lejatz
+    - legen
+    passat compausat:
+    - aja lejut
+    - ages lejut
+    - age lejut
+    - ajam lejut
+    - ajatz lejut
+    - agen lejut
+    imperfècte:
+    - legessa
+    - legesses
+    - legesse
+    - legéssem
+    - legéssetz
+    - legessen
+    plus-que-perfècte:
+    - auessa lejut
+    - auesses lejut
+    - auesse lejut
+    - auéssem lejut
+    - auéssetz lejut
+    - auessen lejut
+notes: ''

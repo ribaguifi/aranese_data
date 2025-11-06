@@ -1,0 +1,105 @@
+verb: manipular
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - manipuli
+    - manipules
+    - manipule
+    - manipulam
+    - manipulatz
+    - manipulen
+    passat compausat:
+    - è manipulat
+    - as manipulat
+    - a manipulat
+    - auem manipulat
+    - auetz manipulat
+    - an manipulat
+    imperfècte:
+    - manipulaua o manipulava
+    - manipulaues o manipulaves
+    - manipulaue o manipulave
+    - manipulàuem o manipulàvem
+    - manipulàuetz o manipulàvetz
+    - manipulauen o manipulaven
+    plus-que-perfècte:
+    - auia manipulat
+    - auies manipulat
+    - auie manipulat
+    - auíem manipulat
+    - auíetz manipulat
+    - auien manipulat
+    preterit:
+    - manipulè
+    - manipulès o manipulères
+    - manipulèc
+    - manipulèrem
+    - manipulèretz
+    - manipulèren
+    preterit anterior:
+    - auí manipulat
+    - auís manipulat
+    - auec manipulat
+    - auérem manipulat
+    - auéretz manipulat
+    - auren manipulat
+    futur:
+    - manipularè
+    - manipularàs
+    - manipularà
+    - manipularam
+    - manipularatz
+    - manipularàn
+    futur anterior:
+    - aurè manipulat
+    - auràs manipulat
+    - aurà manipulat
+    - aurem manipulat
+    - auretz manipulat
+    - auràn manipulat
+  subjunctiu:
+    present:
+    - manipularia
+    - manipularies
+    - manipularie
+    - manipularíem
+    - manipularíetz
+    - manipularien
+    passat compausat:
+    - auria manipulat
+    - auries manipulat
+    - aurie manipulat
+    - auríem manipulat
+    - auríetz manipulat
+    - aurien manipulat
+  imperatiu:
+    present:
+    - manipula
+    - manipules
+    - manipule
+    - manipulem
+    - manipuletz
+    - manipulen
+    passat compausat:
+    - aja manipulat
+    - ages manipulat
+    - age manipulat
+    - ajam manipulat
+    - ajatz manipulat
+    - agen manipulat
+    imperfècte:
+    - manipulèssa
+    - manipulèsses
+    - manipulèsse
+    - manipulèssem
+    - manipulèssetz
+    - manipulèssen
+    plus-que-perfècte:
+    - auessa manipulat
+    - auesses manipulat
+    - auesse manipulat
+    - auéssem manipulat
+    - auéssetz manipulat
+    - auessen manipulat
+notes: ''

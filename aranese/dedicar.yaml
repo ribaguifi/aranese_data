@@ -1,0 +1,105 @@
+verb: dedicar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - dediqui
+    - dediques
+    - dedique
+    - dedicam
+    - dedicatz
+    - dediquen
+    passat compausat:
+    - è dedicat
+    - as dedicat
+    - a dedicat
+    - auem dedicat
+    - auetz dedicat
+    - an dedicat
+    imperfècte:
+    - dedicaua o dedicava
+    - dedicaues o dedicaves
+    - dedicaue o dedicave
+    - dedicàuem o dedicàvem
+    - dedicàuetz o dedicàvetz
+    - dedicauen o dedicaven
+    plus-que-perfècte:
+    - auia dedicat
+    - auies dedicat
+    - auie dedicat
+    - auíem dedicat
+    - auíetz dedicat
+    - auien dedicat
+    preterit:
+    - dediquè
+    - dediquès o dediquères
+    - dediquèc
+    - dediquèrem
+    - dediquèretz
+    - dediquèren
+    preterit anterior:
+    - auí dedicat
+    - auís dedicat
+    - auec dedicat
+    - auérem dedicat
+    - auéretz dedicat
+    - auren dedicat
+    futur:
+    - dedicarè
+    - dedicaràs
+    - dedicarà
+    - dedicaram
+    - dedicaratz
+    - dedicaràn
+    futur anterior:
+    - aurè dedicat
+    - auràs dedicat
+    - aurà dedicat
+    - aurem dedicat
+    - auretz dedicat
+    - auràn dedicat
+  subjunctiu:
+    present:
+    - dedicaria
+    - dedicaries
+    - dedicarie
+    - dedicaríem
+    - dedicaríetz
+    - dedicarien
+    passat compausat:
+    - auria dedicat
+    - auries dedicat
+    - aurie dedicat
+    - auríem dedicat
+    - auríetz dedicat
+    - aurien dedicat
+  imperatiu:
+    present:
+    - dedica
+    - dediques
+    - dedique
+    - dediquem
+    - dediquetz
+    - dediquen
+    passat compausat:
+    - aja dedicat
+    - ages dedicat
+    - age dedicat
+    - ajam dedicat
+    - ajatz dedicat
+    - agen dedicat
+    imperfècte:
+    - dediquèssa
+    - dediquèsses
+    - dediquèsse
+    - dediquèssem
+    - dediquèssetz
+    - dediquèssen
+    plus-que-perfècte:
+    - auessa dedicat
+    - auesses dedicat
+    - auesse dedicat
+    - auéssem dedicat
+    - auéssetz dedicat
+    - auessen dedicat
+notes: ''

@@ -1,0 +1,105 @@
+verb: reméter
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - remeti
+    - remetes
+    - remet
+    - remetem
+    - remetetz
+    - remeten
+    passat compausat:
+    - è remetut
+    - as remetut
+    - a remetut
+    - auem remetut
+    - auetz remetut
+    - an remetut
+    imperfècte:
+    - remetia o remeteva
+    - remeties o remeteves
+    - remetie o remeteve
+    - remetíem o remetévem
+    - remetíetz o remetévetz
+    - remetien o remeteven
+    plus-que-perfècte:
+    - auia remetut
+    - auies remetut
+    - auie remetut
+    - auíem remetut
+    - auíetz remetut
+    - auien remetut
+    preterit:
+    - remetí
+    - remetís o remeteres
+    - remetec
+    - remetérem
+    - remetéretz
+    - remeteren
+    preterit anterior:
+    - auí remetut
+    - auís remetut
+    - auec remetut
+    - auérem remetut
+    - auéretz remetut
+    - auren remetut
+    futur:
+    - remeterè
+    - remeteràs
+    - remeterà
+    - remeteram
+    - remeteratz
+    - remeteràn
+    futur anterior:
+    - aurè remetut
+    - auràs remetut
+    - aurà remetut
+    - aurem remetut
+    - auretz remetut
+    - auràn remetut
+  imperatiu:
+    present:
+    - remeta
+    - remetes
+    - remete
+    - remetam
+    - remetatz
+    - remeten
+    passat compausat:
+    - aja remetut
+    - ages remetut
+    - age remetut
+    - ajam remetut
+    - ajatz remetut
+    - agen remetut
+    imperfècte:
+    - remetessa
+    - remetesses
+    - remetesse
+    - remetéssem
+    - remetéssetz
+    - remetessen
+    plus-que-perfècte:
+    - auessa remetut
+    - auesses remetut
+    - auesse remetut
+    - auéssem remetut
+    - auéssetz remetut
+    - auessen remetut
+  subjunctiu:
+    present:
+    - remeteria
+    - remeteries
+    - remeterie
+    - remeteríem
+    - remeteríetz
+    - remeterien
+    passat compausat:
+    - auria remetut
+    - auries remetut
+    - aurie remetut
+    - auríem remetut
+    - auríetz remetut
+    - aurien remetut
+notes: ''

@@ -1,0 +1,105 @@
+verb: chaupinar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - chaupini
+    - chaupines
+    - chaupine
+    - chaupinam
+    - chaupinatz
+    - chaupinen
+    passat compausat:
+    - è chaupinat
+    - as chaupinat
+    - a chaupinat
+    - auem chaupinat
+    - auetz chaupinat
+    - an chaupinat
+    imperfècte:
+    - chaupinaua o chaupinava
+    - chaupinaues o chaupinaves
+    - chaupinaue o chaupinave
+    - chaupinàuem o chaupinàvem
+    - chaupinàuetz o chaupinàvetz
+    - chaupinauen o chaupinaven
+    plus-que-perfècte:
+    - auia chaupinat
+    - auies chaupinat
+    - auie chaupinat
+    - auíem chaupinat
+    - auíetz chaupinat
+    - auien chaupinat
+    preterit:
+    - chaupinè
+    - chaupinès o chaupinères
+    - chaupinèc
+    - chaupinèrem
+    - chaupinèretz
+    - chaupinèren
+    preterit anterior:
+    - auí chaupinat
+    - auís chaupinat
+    - auec chaupinat
+    - auérem chaupinat
+    - auéretz chaupinat
+    - auren chaupinat
+    futur:
+    - chaupinarè
+    - chaupinaràs
+    - chaupinarà
+    - chaupinaram
+    - chaupinaratz
+    - chaupinaràn
+    futur anterior:
+    - aurè chaupinat
+    - auràs chaupinat
+    - aurà chaupinat
+    - aurem chaupinat
+    - auretz chaupinat
+    - auràn chaupinat
+  subjunctiu:
+    present:
+    - chaupinaria
+    - chaupinaries
+    - chaupinarie
+    - chaupinaríem
+    - chaupinaríetz
+    - chaupinarien
+    passat compausat:
+    - auria chaupinat
+    - auries chaupinat
+    - aurie chaupinat
+    - auríem chaupinat
+    - auríetz chaupinat
+    - aurien chaupinat
+  imperatiu:
+    present:
+    - chaupina
+    - chaupines
+    - chaupine
+    - chaupinem
+    - chaupinetz
+    - chaupinen
+    passat compausat:
+    - aja chaupinat
+    - ages chaupinat
+    - age chaupinat
+    - ajam chaupinat
+    - ajatz chaupinat
+    - agen chaupinat
+    imperfècte:
+    - chaupinèssa
+    - chaupinèsses
+    - chaupinèsse
+    - chaupinèssem
+    - chaupinèssetz
+    - chaupinèssen
+    plus-que-perfècte:
+    - auessa chaupinat
+    - auesses chaupinat
+    - auesse chaupinat
+    - auéssem chaupinat
+    - auéssetz chaupinat
+    - auessen chaupinat
+notes: ''

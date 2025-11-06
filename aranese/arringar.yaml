@@ -1,0 +1,105 @@
+verb: arringar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - arringui
+    - arringues
+    - arringue
+    - arringam
+    - arringatz
+    - arringuen
+    passat compausat:
+    - è arringat
+    - as arringat
+    - a arringat
+    - auem arringat
+    - auetz arringat
+    - an arringat
+    imperfècte:
+    - arringaua o arringava
+    - arringaues o arringaves
+    - arringaue o arringave
+    - arringàuem o arringàvem
+    - arringàuetz o arringàvetz
+    - arringauen o arringaven
+    plus-que-perfècte:
+    - auia arringat
+    - auies arringat
+    - auie arringat
+    - auíem arringat
+    - auíetz arringat
+    - auien arringat
+    preterit:
+    - arringuè
+    - arringuès o arringuères
+    - arringuèc
+    - arringuèm
+    - arringuètz
+    - arringuèren
+    preterit anterior:
+    - auí arringat
+    - auís arringat
+    - auec arringat
+    - auérem arringat
+    - auéretz arringat
+    - auren arringat
+    futur:
+    - arringarè
+    - arringaràs
+    - arringarà
+    - arringaram
+    - arringaratz
+    - arringaràn
+    futur anterior:
+    - aurè arringat
+    - auràs arringat
+    - aurà arringat
+    - aurem arringat
+    - auretz arringat
+    - auràn arringat
+  subjunctiu:
+    present:
+    - arringaria
+    - arringaries
+    - arringarie
+    - arringaríem
+    - arringaríetz
+    - arringarien
+    passat compausat:
+    - auria arringat
+    - auries arringat
+    - aurie arringat
+    - auríem arringat
+    - auríetz arringat
+    - aurien arringat
+  imperatiu:
+    present:
+    - arringa
+    - arringues
+    - arringue
+    - arringuem
+    - arringuetz
+    - arringuen
+    passat compausat:
+    - aja arringat
+    - ages arringat
+    - age arringat
+    - ajam arringat
+    - ajatz arringat
+    - agen arringat
+    imperfècte:
+    - arringuèssa
+    - arringuèsses
+    - arringuèsse
+    - arringuèssem
+    - arringuèssetz
+    - arringuèssen
+    plus-que-perfècte:
+    - auessa arringat
+    - auesses arringat
+    - auesse arringat
+    - auéssem arringat
+    - auéssetz arringat
+    - auessen arringat
+notes: ''

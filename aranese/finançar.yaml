@@ -1,0 +1,105 @@
+verb: finançar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - financi
+    - finances
+    - finance
+    - finançam
+    - finançatz
+    - financen
+    passat compausat:
+    - è finançat
+    - as finançat
+    - a finançat
+    - auem finançat
+    - auetz finançat
+    - an finançat
+    imperfècte:
+    - finançaua o finançava
+    - finançaues o finançaves
+    - finançaue o finançave
+    - finançàuem o finançàvem
+    - finançàuetz o finançàvetz
+    - finançauen o finançaven
+    plus-que-perfècte:
+    - auia finançat
+    - auies finançat
+    - auie finançat
+    - auíem finançat
+    - auíetz finançat
+    - auien finançat
+    preterit:
+    - financè
+    - financès o financères
+    - financèc
+    - financèrem
+    - financèretz
+    - financèren
+    preterit anterior:
+    - auí finançat
+    - auís finançat
+    - auec finançat
+    - auérem finançat
+    - auéretz finançat
+    - auren finançat
+    futur:
+    - finançarè
+    - finançaràs
+    - finançarà
+    - finançaram
+    - finançaratz
+    - finançaràn
+    futur anterior:
+    - aurè finançat
+    - auràs finançat
+    - aurà finançat
+    - aurem finançat
+    - auretz finançat
+    - auràn finançat
+  subjunctiu:
+    present:
+    - finançaria
+    - finançaries
+    - finançarie
+    - finançaríem
+    - finançaríetz
+    - finançarien
+    passat compausat:
+    - auria finançat
+    - auries finançat
+    - aurie finançat
+    - auríem finançat
+    - auríetz finançat
+    - aurien finançat
+  imperatiu:
+    present:
+    - finança
+    - finances
+    - finance
+    - financem
+    - financetz
+    - financen
+    passat compausat:
+    - aja finançat
+    - ages finançat
+    - age finançat
+    - ajam finançat
+    - ajatz finançat
+    - agen finançat
+    imperfècte:
+    - financèssa
+    - financèsses
+    - financèsse
+    - financèssem
+    - financèssetz
+    - financèssen
+    plus-que-perfècte:
+    - auessa finançat
+    - auesses finançat
+    - auesse finançat
+    - auéssem finançat
+    - auéssetz finançat
+    - auessen finançat
+notes: ''

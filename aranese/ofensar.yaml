@@ -1,0 +1,105 @@
+verb: ofensar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ofensi
+    - ofenses
+    - ofense
+    - ofensam
+    - ofensatz
+    - ofensen
+    passat compausat:
+    - è ofensat
+    - as ofensat
+    - a ofensat
+    - auem ofensat
+    - auetz ofensat
+    - an ofensat
+    imperfècte:
+    - ofensaua o ofensava
+    - ofensaues o ofensaves
+    - ofensaue o ofensave
+    - ofensàuem o ofensàvem
+    - ofensàuetz o ofensàvetz
+    - ofensauen o ofensaven
+    plus-que-perfècte:
+    - auia ofensat
+    - auies ofensat
+    - auie ofensat
+    - auíem ofensat
+    - auíetz ofensat
+    - auien ofensat
+    preterit:
+    - ofensè
+    - ofensès o ofensères
+    - ofensèc
+    - ofensèrem
+    - ofensèretz
+    - ofensèren
+    preterit anterior:
+    - auí ofensat
+    - auís ofensat
+    - auec ofensat
+    - auérem ofensat
+    - auéretz ofensat
+    - auren ofensat
+    futur:
+    - ofensarè
+    - ofensaràs
+    - ofensarà
+    - ofensaram
+    - ofensaratz
+    - ofensaràn
+    futur anterior:
+    - aurè ofensat
+    - auràs ofensat
+    - aurà ofensat
+    - aurem ofensat
+    - auretz ofensat
+    - auràn ofensat
+  subjunctiu:
+    present:
+    - ofensaria
+    - ofensaries
+    - ofensarie
+    - ofensaríem
+    - ofensaríetz
+    - ofensarien
+    passat compausat:
+    - auria ofensat
+    - auries ofensat
+    - aurie ofensat
+    - auríem ofensat
+    - auríetz ofensat
+    - aurien ofensat
+  imperatiu:
+    present:
+    - ofensa
+    - ofenses
+    - ofense
+    - ofensem
+    - ofensetz
+    - ofensen
+    passat compausat:
+    - aja ofensat
+    - ages ofensat
+    - age ofensat
+    - ajam ofensat
+    - ajatz ofensat
+    - agen ofensat
+    imperfècte:
+    - ofensèssa
+    - ofensèsses
+    - ofensèsse
+    - ofensèssem
+    - ofensèssetz
+    - ofensèssen
+    plus-que-perfècte:
+    - auessa ofensat
+    - auesses ofensat
+    - auesse ofensat
+    - auéssem ofensat
+    - auéssetz ofensat
+    - auessen ofensat
+notes: ''

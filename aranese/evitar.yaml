@@ -1,0 +1,105 @@
+verb: evitar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - eviti
+    - evites
+    - evite
+    - evitam
+    - evitatz
+    - eviten
+    passat compausat:
+    - è evitat
+    - as evitat
+    - a evitat
+    - auem evitat
+    - auetz evitat
+    - an evitat
+    imperfècte:
+    - evitaua o evitava
+    - evitaues o evitaves
+    - evitaue o evitave
+    - evitàuem o evitàvem
+    - evitàuetz o evitàvetz
+    - evitauen o evitaven
+    plus-que-perfècte:
+    - auia evitat
+    - auies evitat
+    - auie evitat
+    - auíem evitat
+    - auíetz evitat
+    - auien evitat
+    preterit:
+    - evitè
+    - evitès o evitères
+    - evitèc
+    - evitèrem
+    - evitèretz
+    - evitèren
+    preterit anterior:
+    - auí evitat
+    - auís evitat
+    - auec evitat
+    - auérem evitat
+    - auéretz evitat
+    - auren evitat
+    futur:
+    - evitarè
+    - evitaràs
+    - evitarà
+    - evitaram
+    - evitaratz
+    - evitaràn
+    futur anterior:
+    - aurè evitat
+    - auràs evitat
+    - aurà evitat
+    - aurem evitat
+    - auretz evitat
+    - auràn evitat
+  subjunctiu:
+    present:
+    - evitaria
+    - evitaries
+    - evitarie
+    - evitaríem
+    - evitaríetz
+    - evitarien
+    passat compausat:
+    - auria evitat
+    - auries evitat
+    - aurie evitat
+    - auríem evitat
+    - auríetz evitat
+    - aurien evitat
+  imperatiu:
+    present:
+    - evita
+    - evites
+    - evite
+    - evitem
+    - evitetz
+    - eviten
+    passat compausat:
+    - aja evitat
+    - ages evitat
+    - age evitat
+    - ajam evitat
+    - ajatz evitat
+    - agen evitat
+    imperfècte:
+    - evitèssa
+    - evitèsses
+    - evitèsse
+    - evitèssem
+    - evitèssetz
+    - evitèssen
+    plus-que-perfècte:
+    - auessa evitat
+    - auesses evitat
+    - auesse evitat
+    - auéssem evitat
+    - auéssetz evitat
+    - auessen evitat
+notes: ''

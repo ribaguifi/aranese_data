@@ -1,0 +1,105 @@
+verb: imaginar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - imagini
+    - imagines
+    - imagine
+    - imaginam
+    - imaginatz
+    - imaginen
+    passat compausat:
+    - è imaginat
+    - as imaginat
+    - a imaginat
+    - auem imaginat
+    - auetz imaginat
+    - an imaginat
+    imperfècte:
+    - imaginaua o imaginava
+    - imaginaues o imaginaves
+    - imaginaue o imaginave
+    - imaginàuem o imaginàvem
+    - imaginàuetz o imaginàvetz
+    - imaginauen o imaginaven
+    plus-que-perfècte:
+    - auia imaginat
+    - auies imaginat
+    - auie imaginat
+    - auíem imaginat
+    - auíetz imaginat
+    - auien imaginat
+    preterit:
+    - imaginè
+    - imaginès o imaginères
+    - imaginèc
+    - imaginèrem
+    - imaginèretz
+    - imaginèren
+    preterit anterior:
+    - auí imaginat
+    - auís imaginat
+    - auec imaginat
+    - auérem imaginat
+    - auéretz imaginat
+    - auren imaginat
+    futur:
+    - imaginarè
+    - imaginaràs
+    - imaginarà
+    - imaginaram
+    - imaginaratz
+    - imaginaràn
+    futur anterior:
+    - aurè imaginat
+    - auràs imaginat
+    - aurà imaginat
+    - aurem imaginat
+    - auretz imaginat
+    - auràn imaginat
+  subjunctiu:
+    present:
+    - imaginaria
+    - imaginaries
+    - imaginarie
+    - imaginaríem
+    - imaginaríetz
+    - imaginarien
+    passat compausat:
+    - auria imaginat
+    - auries imaginat
+    - aurie imaginat
+    - auríem imaginat
+    - auríetz imaginat
+    - aurien imaginat
+  imperatiu:
+    present:
+    - imagina
+    - imagines
+    - imagine
+    - imaginem
+    - imaginetz
+    - imaginen
+    passat compausat:
+    - aja imaginat
+    - ages imaginat
+    - age imaginat
+    - ajam imaginat
+    - ajatz imaginat
+    - agen imaginat
+    imperfècte:
+    - imaginèssa
+    - imaginèsses
+    - imaginèsse
+    - imaginèssem
+    - imaginèssetz
+    - imaginèssen
+    plus-que-perfècte:
+    - auessa imaginat
+    - auesses imaginat
+    - auesse imaginat
+    - auéssem imaginat
+    - auéssetz imaginat
+    - auessen imaginat
+notes: ''

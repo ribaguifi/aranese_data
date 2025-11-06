@@ -1,0 +1,105 @@
+verb: embalar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - embali
+    - embales
+    - embale
+    - embalam
+    - embalatz
+    - embalen
+    passat compausat:
+    - è embalat
+    - as embalat
+    - a embalat
+    - auem embalat
+    - auetz embalat
+    - an embalat
+    imperfècte:
+    - embalaua o embalava
+    - embalaues o embalaves
+    - embalaue o embalave
+    - embalàuem o embalàvem
+    - embalàuetz o embalàvetz
+    - embalauen o embalaven
+    plus-que-perfècte:
+    - auia embalat
+    - auies embalat
+    - auie embalat
+    - auíem embalat
+    - auíetz embalat
+    - auien embalat
+    preterit:
+    - embalè
+    - embalès o embalères
+    - embalèc
+    - embalèrem
+    - embalèretz
+    - embalèren
+    preterit anterior:
+    - auí embalat
+    - auís embalat
+    - auec embalat
+    - auérem embalat
+    - auéretz embalat
+    - auren embalat
+    futur:
+    - embalarè
+    - embalaràs
+    - embalarà
+    - embalaram
+    - embalaratz
+    - embalaràn
+    futur anterior:
+    - aurè embalat
+    - auràs embalat
+    - aurà embalat
+    - aurem embalat
+    - auretz embalat
+    - auràn embalat
+  subjunctiu:
+    present:
+    - embalaria
+    - embalaries
+    - embalarie
+    - embalaríem
+    - embalaríetz
+    - embalarien
+    passat compausat:
+    - auria embalat
+    - auries embalat
+    - aurie embalat
+    - auríem embalat
+    - auríetz embalat
+    - aurien embalat
+  imperatiu:
+    present:
+    - embala
+    - embales
+    - embale
+    - embalem
+    - embaletz
+    - embalen
+    passat compausat:
+    - aja embalat
+    - ages embalat
+    - age embalat
+    - ajam embalat
+    - ajatz embalat
+    - agen embalat
+    imperfècte:
+    - embalèssa
+    - embalèsses
+    - embalèsse
+    - embalèssem
+    - embalèssetz
+    - embalèssen
+    plus-que-perfècte:
+    - auessa embalat
+    - auesses embalat
+    - auesse embalat
+    - auéssem embalat
+    - auéssetz embalat
+    - auessen embalat
+notes: ''

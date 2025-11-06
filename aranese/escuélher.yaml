@@ -1,0 +1,105 @@
+verb: escuélher
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - escuelhi
+    - escuelhes
+    - escuelh
+    - escuelhem
+    - escuelhetz
+    - escuelhen
+    passat compausat:
+    - è escuelhut
+    - as escuelhut
+    - a escuelhut
+    - auem escuelhut
+    - auetz escuelhut
+    - an escuelhut
+    imperfècte:
+    - escuelhia o escuelheva
+    - escuelhies o escuelheves
+    - escuelhie o escuelheve
+    - escuelhíem o escuelhévem
+    - escuelhíetz o escuelhévetz
+    - escuelhien o escuelheven
+    plus-que-perfècte:
+    - auia escuelhut
+    - auies escuelhut
+    - auie escuelhut
+    - auíem escuelhut
+    - auíetz escuelhut
+    - auien escuelhut
+    preterit:
+    - escuelhí
+    - escuelhís o escuelheres
+    - escuelhec
+    - escuelhérem
+    - escuelhéretz
+    - escuelhéren
+    preterit anterior:
+    - auí escuelhut
+    - auís escuelhut
+    - auec escuelhut
+    - auérem escuelhut
+    - auéretz escuelhut
+    - auren escuelhut
+    futur:
+    - escuelherè
+    - escuelheràs
+    - escuelherà
+    - escuelheram
+    - escuelheratz
+    - escuelheràn
+    futur anterior:
+    - aurè escuelhut
+    - auràs escuelhut
+    - aurà escuelhut
+    - aurem escuelhut
+    - auretz escuelhut
+    - auràn escuelhut
+  subjunctiu:
+    present:
+    - escuelheria
+    - escuelheries
+    - escuelherie
+    - escuelheríem
+    - escuelheríetz
+    - escuelherien
+    passat compausat:
+    - auria escuelhut
+    - auries escuelhut
+    - aurie escuelhut
+    - auríem escuelhut
+    - auríetz escuelhut
+    - aurien escuelhut
+  imperatiu:
+    present:
+    - escuelha
+    - escuelhes
+    - escuelhe
+    - escuelham
+    - escuelhatz
+    - escuelhen
+    passat compausat:
+    - aja escuelhut
+    - ages escuelhut
+    - age escuelhut
+    - ajam escuelhut
+    - ajatz escuelhut
+    - agen escuelhut
+    imperfècte:
+    - escuelhessa
+    - escuelhesses
+    - escuelhesse
+    - escuelhéssem
+    - escuelhéssetz
+    - escuelhessen
+    plus-que-perfècte:
+    - auessa escuelhut
+    - auesses escuelhut
+    - auesse escuelhut
+    - auéssem escuelhut
+    - auéssetz escuelhut
+    - auessen escuelhut
+notes: ''

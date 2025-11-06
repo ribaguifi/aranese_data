@@ -1,0 +1,105 @@
+verb: reconéisher
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - reconeishi
+    - reconeishes
+    - reconeish
+    - reconeishem
+    - reconeishetz
+    - reconeishen
+    passat compausat:
+    - è reconeishut o reconegut
+    - as reconeishut o reconegut
+    - a reconeishut o reconegut
+    - auem reconeishut o reconegut
+    - auetz reconeishut o reconegut
+    - an reconeishut o reconegut
+    imperfècte:
+    - reconeishia o reconeisheva
+    - reconeishies o reconeisheves
+    - reconeishie o reconeisheve
+    - reconeishíem o reconeishévem
+    - reconeishíetz o reconeishévetz
+    - reconeishien o reconeisheven
+    plus-que-perfècte:
+    - auia reconeishut o reconegut
+    - auies reconeishut o reconegut
+    - auie reconeishut o reconegut
+    - auíem reconeishut o reconegut
+    - auíetz reconeishut o reconegut
+    - auien reconeishut o reconegut
+    preterit:
+    - reconeishí
+    - reconeishís o reconeisheres
+    - reconeishec
+    - reconeishérem
+    - reconeishéretz
+    - reconeisheren
+    preterit anterior:
+    - auí reconeishut o reconegut
+    - auís reconeishut o reconegut
+    - auec reconeishut o reconegut
+    - auérem reconeishut o reconegut
+    - auéretz reconeishut o reconegut
+    - auren reconeishut o reconegut
+    futur:
+    - reconeisherè
+    - reconeisheràs
+    - reconeisherà
+    - reconeisheram
+    - reconeisheratz
+    - reconeisheràn
+    futur anterior:
+    - aurè reconeishut o reconegut
+    - auràs reconeishut o reconegut
+    - aurà reconeishut o reconegut
+    - aurem reconeishut o reconegut
+    - auretz reconeishut o reconegut
+    - auràn reconeishut o reconegut
+  subjunctiu:
+    present:
+    - reconeisheria
+    - reconeisheries
+    - reconeisherie
+    - reconeisheríem
+    - reconeisheríetz
+    - reconeisherien
+    passat compausat:
+    - auria reconeishut o reconegut
+    - auries reconeishut o reconegut
+    - aurie reconeishut o reconegut
+    - auríem reconeishut o reconegut
+    - auríetz reconeishut o reconegut
+    - aurien reconeishut o reconegut
+  imperatiu:
+    present:
+    - reconeisha
+    - reconeishes
+    - reconeishe
+    - reconeisham
+    - reconeishatz
+    - reconeishen
+    passat compausat:
+    - aja reconeishut o reconegut
+    - ages reconeishut o reconegut
+    - age reconeishut o reconegut
+    - ajam reconeishut o reconegut
+    - ajatz reconeishut o reconegut
+    - agen reconeishut o reconegut
+    imperfècte:
+    - reconeishessa
+    - reconeishesses
+    - reconeishesse
+    - reconeishéssem
+    - reconeishéssetz
+    - reconeishessen
+    plus-que-perfècte:
+    - auessa reconeishut o reconegut
+    - auesses reconeishut o reconegut
+    - auesse reconeishut o reconegut
+    - auéssem reconeishut o reconegut
+    - auéssetz reconeishut o reconegut
+    - auessen reconeishut o reconegut
+notes: ''

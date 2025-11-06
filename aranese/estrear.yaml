@@ -1,0 +1,105 @@
+verb: estrear
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - estreï
+    - estrees
+    - estree
+    - estream
+    - estreatz
+    - estreen
+    passat compausat:
+    - è estreat
+    - as estreat
+    - a estreat
+    - auem estreat
+    - auetz estreat
+    - an estreat
+    imperfècte:
+    - estreaua o estreava
+    - estreaues o estreaves
+    - estreaue o estreave
+    - estreàuem o estreàvem
+    - estreàuetz o estreàvetz
+    - estreauen o estreaven
+    plus-que-perfècte:
+    - auia estreat
+    - auies estreat
+    - auie estreat
+    - auíem estreat
+    - auíetz estreat
+    - auien estreat
+    preterit:
+    - estreè
+    - estreès o estreères
+    - estreèc
+    - estreèrem
+    - estreèretz
+    - estreèren
+    preterit anterior:
+    - auí estreat
+    - auís estreat
+    - auec estreat
+    - auérem estreat
+    - auéretz estreat
+    - auren estreat
+    futur:
+    - estrearè
+    - estrearàs
+    - estrearà
+    - estrearam
+    - estrearatz
+    - estrearàn
+    futur anterior:
+    - aurè estreat
+    - auràs estreat
+    - aurà estreat
+    - aurem estreat
+    - auretz estreat
+    - auràn estreat
+  subjunctiu:
+    present:
+    - estrearia
+    - estrearies
+    - estrearie
+    - estrearíem
+    - estrearíetz
+    - estrearien
+    passat compausat:
+    - auria estreat
+    - auries estreat
+    - aurie estreat
+    - auríem estreat
+    - auríetz estreat
+    - aurien estreat
+  imperatiu:
+    present:
+    - estrea
+    - estrees
+    - estree
+    - estreem
+    - estreetz
+    - estreen
+    passat compausat:
+    - aja estreat
+    - ages estreat
+    - age estreat
+    - ajam estreat
+    - ajatz estreat
+    - agen estreat
+    imperfècte:
+    - estreèssa
+    - estreèsses
+    - estreèsse
+    - estreèssem
+    - estreèssetz
+    - estreèssen
+    plus-que-perfècte:
+    - auessa estreat
+    - auesses estreat
+    - auesse estreat
+    - auéssem estreat
+    - auéssetz estreat
+    - auessen estreat
+notes: ''

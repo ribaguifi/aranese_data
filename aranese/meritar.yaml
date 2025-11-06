@@ -1,0 +1,105 @@
+verb: meritar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - meriti
+    - merites
+    - merite
+    - meritam
+    - meritatz
+    - meriten
+    passat compausat:
+    - è meritat
+    - as meritat
+    - a meritat
+    - auem meritat
+    - auetz meritat
+    - an meritat
+    imperfècte:
+    - meritaua o meritava
+    - meritaues o meritaves
+    - meritaue o meritave
+    - meritàuem o meritàvem
+    - meritàuetz o meritàvetz
+    - meritauen o meritaven
+    plus-que-perfècte:
+    - auia meritat
+    - auies meritat
+    - auie meritat
+    - auíem meritat
+    - auíetz meritat
+    - auien meritat
+    preterit:
+    - meritè
+    - meritès o meritères
+    - meritèc
+    - meritèrem
+    - meritèretz
+    - meritèren
+    preterit anterior:
+    - auí meritat
+    - auís meritat
+    - auec meritat
+    - auérem meritat
+    - auéretz meritat
+    - auren meritat
+    futur:
+    - meritarè
+    - meritaràs
+    - meritarà
+    - meritaram
+    - meritaratz
+    - meritaràn
+    futur anterior:
+    - aurè meritat
+    - auràs meritat
+    - aurà meritat
+    - aurem meritat
+    - auretz meritat
+    - auràn meritat
+  subjunctiu:
+    present:
+    - meritaria
+    - meritaries
+    - meritarie
+    - meritaríem
+    - meritaríetz
+    - meritarien
+    passat compausat:
+    - auria meritat
+    - auries meritat
+    - aurie meritat
+    - auríem meritat
+    - auríetz meritat
+    - aurien meritat
+  imperatiu:
+    present:
+    - merita
+    - merites
+    - merite
+    - meritem
+    - meritetz
+    - meriten
+    passat compausat:
+    - aja meritat
+    - ages meritat
+    - age meritat
+    - ajam meritat
+    - ajatz meritat
+    - agen meritat
+    imperfècte:
+    - meritèssa
+    - meritèsses
+    - meritèsse
+    - meritèssem
+    - meritèssetz
+    - meritèssen
+    plus-que-perfècte:
+    - auessa meritat
+    - auesses meritat
+    - auesse meritat
+    - auéssem meritat
+    - auéssetz meritat
+    - auessen meritat
+notes: ''

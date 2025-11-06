@@ -1,0 +1,105 @@
+verb: pretextar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pretèxti
+    - pretèxtes
+    - pretèxte
+    - pretextam
+    - pretextatz
+    - pretèxten
+    passat compausat:
+    - è pretextat
+    - as pretextat
+    - a pretextat
+    - auem pretextat
+    - auetz pretextat
+    - an pretextat
+    imperfècte:
+    - pretextaua o pretextava
+    - pretextaues o pretextaves
+    - pretextaue o pretextave
+    - pretextàuem o pretextàvem
+    - pretextàuetz o pretextàvetz
+    - pretextauen o pretextaven
+    plus-que-perfècte:
+    - auia pretextat
+    - auies pretextat
+    - auie pretextat
+    - auíem pretextat
+    - auíetz pretextat
+    - auien pretextat
+    preterit:
+    - pretextè
+    - pretextès o pretextères
+    - pretextèc
+    - pretextèrem
+    - pretextèretz
+    - pretextèren
+    preterit anterior:
+    - auí pretextat
+    - auís pretextat
+    - auec pretextat
+    - auérem pretextat
+    - auéretz pretextat
+    - auren pretextat
+    futur:
+    - pretextarè
+    - pretextaràs
+    - pretextarà
+    - pretextaram
+    - pretextaratz
+    - pretextaràn
+    futur anterior:
+    - aurè pretextat
+    - auràs pretextat
+    - aurà pretextat
+    - aurem pretextat
+    - auretz pretextat
+    - auràn pretextat
+  subjunctiu:
+    present:
+    - pretextaria
+    - pretextaries
+    - pretextarie
+    - pretextaríem
+    - pretextaríetz
+    - pretextarien
+    passat compausat:
+    - auria pretextat
+    - auries pretextat
+    - aurie pretextat
+    - auríem pretextat
+    - auríetz pretextat
+    - aurien pretextat
+  imperatiu:
+    present:
+    - pretèxta
+    - pretèxtes
+    - pretèxte
+    - pretextem
+    - pretextetz
+    - pretèxten
+    passat compausat:
+    - aja pretextat
+    - ages pretextat
+    - age pretextat
+    - ajam pretextat
+    - ajatz pretextat
+    - agen pretextat
+    imperfècte:
+    - pretextèssa
+    - pretextèsses
+    - pretextèsse
+    - pretextèssem
+    - pretextèssetz
+    - pretextèssen
+    plus-que-perfècte:
+    - auessa pretextat
+    - auesses pretextat
+    - auesse pretextat
+    - auéssem pretextat
+    - auéssetz pretextat
+    - auessen pretextat
+notes: ''

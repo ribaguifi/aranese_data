@@ -1,0 +1,105 @@
+verb: arrupir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - arrupisqui
+    - arrupisses
+    - arrupís
+    - arrupim
+    - arrupitz
+    - arrupissen
+    passat compausat:
+    - è arrupit
+    - as arrupit
+    - a arrupit
+    - auem arrupit
+    - auetz arrupit
+    - an arrupit
+    imperfècte:
+    - arrupia o arrupiva
+    - arrupies o arrupives
+    - arrupie o arrupive
+    - arrupíem o arrupívem
+    - arrupíetz o arrupívetz
+    - arrupien o arrupiven
+    plus-que-perfècte:
+    - auia arrupit
+    - auies arrupit
+    - auie arrupit
+    - auíem arrupit
+    - auíetz arrupit
+    - auien arrupit
+    preterit:
+    - arrupí
+    - arrupís o arrupires
+    - arrupic
+    - arrupírem
+    - arrupíretz
+    - arrupiren
+    preterit anterior:
+    - auí arrupit
+    - auís arrupit
+    - auec arrupit
+    - auérem arrupit
+    - auéretz arrupit
+    - auren arrupit
+    futur:
+    - arrupirè
+    - arrupiràs
+    - arrupirà
+    - arrupiram
+    - arrupiratz
+    - arrupiràn
+    futur anterior:
+    - aurè arrupit
+    - auràs arrupit
+    - aurà arrupit
+    - aurem arrupit
+    - auretz arrupit
+    - auràn arrupit
+  subjunctiu:
+    present:
+    - arrupiria
+    - arrupiries
+    - arrupirie
+    - arrupiríem
+    - arrupiríetz
+    - arrupirien
+    passat compausat:
+    - auria arrupit
+    - auries arrupit
+    - aurie arrupit
+    - auríem arrupit
+    - auríetz arrupit
+    - aurien arrupit
+  imperatiu:
+    present:
+    - arrupisca
+    - arrupisques
+    - arrupisque
+    - arrupigam
+    - arrupigatz
+    - arrupisquen
+    passat compausat:
+    - aja arrupit
+    - ages arrupit
+    - age arrupit
+    - ajam arrupit
+    - ajatz arrupit
+    - agen arrupit
+    imperfècte:
+    - arrupissa
+    - arrupisses
+    - arrupisse
+    - arrupíssem
+    - arrupíssetz
+    - arrupissen
+    plus-que-perfècte:
+    - auessa arrupit
+    - auesses arrupit
+    - auesse arrupit
+    - auéssem arrupit
+    - auéssetz arrupit
+    - auessen arrupit
+notes: ''

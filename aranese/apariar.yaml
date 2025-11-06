@@ -1,0 +1,105 @@
+verb: apariar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - apàrii
+    - apàries
+    - apàrie
+    - apariam
+    - apariatz
+    - apàrien
+    passat compausat:
+    - è apariat
+    - as apariat
+    - a apariat
+    - auem apariat
+    - auetz apariat
+    - an apariat
+    imperfècte:
+    - apariaua o apariava
+    - apariaes o apariaves
+    - apariae o apariave
+    - apariàuem o apariàvem
+    - apariàuetz o apariàvetz
+    - apariauen o apariaven
+    plus-que-perfècte:
+    - auia apariat
+    - auies apariat
+    - auie apariat
+    - auíem apariat
+    - auíetz apariat
+    - auien apariat
+    preterit:
+    - apariè
+    - apariès o aparières
+    - aparièc
+    - aparièrem
+    - aparièretz
+    - aparièren
+    preterit anterior:
+    - auí apariat
+    - auís apariat
+    - auec apariat
+    - auérem apariat
+    - auéretz apariat
+    - auren apariat
+    futur:
+    - apariarè
+    - apariaràs
+    - apariarà
+    - apariaram
+    - apariaratz
+    - apariaràn
+    futur anterior:
+    - aurè apariat
+    - auràs apariat
+    - aurà apariat
+    - aurem apariat
+    - auretz apariat
+    - auràn apariat
+  subjunctiu:
+    present:
+    - apariaria
+    - apariaries
+    - apariarie
+    - apariaríem
+    - apariaríetz
+    - apariarien
+    passat compausat:
+    - auria apariat
+    - auries apariat
+    - aurie apariat
+    - auríem apariat
+    - auríetz apariat
+    - aurien apariat
+  imperatiu:
+    present:
+    - apària
+    - apàries
+    - apàrie
+    - apariem
+    - aparietz
+    - apàrien
+    passat compausat:
+    - aja apariat
+    - ages apariat
+    - age apariat
+    - ajam apariat
+    - ajatz apariat
+    - agen apariat
+    imperfècte:
+    - aparièssa
+    - aparièsses
+    - aparièsse
+    - aparièssem
+    - aparièssetz
+    - aparièssen
+    plus-que-perfècte:
+    - auessa apariat
+    - auesses apariat
+    - auesse apariat
+    - auéssem apariat
+    - auéssetz apariat
+    - auessen apariat
+notes: ''

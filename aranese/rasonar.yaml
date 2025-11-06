@@ -1,0 +1,105 @@
+verb: rasonar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - rasoni
+    - rasones
+    - rasone
+    - rasonam
+    - rasonatz
+    - rasonen
+    passat compausat:
+    - è rasonat
+    - as rasonat
+    - a rasonat
+    - auem rasonat
+    - auetz rasonat
+    - an rasonat
+    imperfècte:
+    - rasonaua o rasonava
+    - rasonaues o rasonaves
+    - rasonaue o rasonave
+    - rasonàuem o rasonàvem
+    - rasonàuetz o rasonàvetz
+    - rasonauen o rasonaven
+    plus-que-perfècte:
+    - auia rasonat
+    - auies rasonat
+    - auie rasonat
+    - auíem rasonat
+    - auíetz rasonat
+    - auien rasonat
+    preterit:
+    - rasonè
+    - rasonès o rasonères
+    - rasonèc
+    - rasonèrem
+    - rasonèretz
+    - rasonèren
+    preterit anterior:
+    - auí rasonat
+    - auís rasonat
+    - auec rasonat
+    - auérem rasonat
+    - auéretz rasonat
+    - auren rasonat
+    futur:
+    - rasonarè
+    - rasonaràs
+    - rasonarà
+    - rasonaram
+    - rasonaratz
+    - rasonaràn
+    futur anterior:
+    - aurè rasonat
+    - auràs rasonat
+    - aurà rasonat
+    - aurem rasonat
+    - auretz rasonat
+    - auràn rasonat
+  subjunctiu:
+    present:
+    - rasonaria
+    - rasonaries
+    - rasonarie
+    - rasonaríem
+    - rasonaríetz
+    - rasonarien
+    passat compausat:
+    - auria rasonat
+    - auries rasonat
+    - aurie rasonat
+    - auríem rasonat
+    - auríetz rasonat
+    - aurien rasonat
+  imperatiu:
+    present:
+    - rasona
+    - rasones
+    - rasone
+    - rasonem
+    - rasonetz
+    - rasonen
+    passat compausat:
+    - aja rasonat
+    - ages rasonat
+    - age rasonat
+    - ajam rasonat
+    - ajatz rasonat
+    - agen rasonat
+    imperfècte:
+    - rasonèssa
+    - rasonèsses
+    - rasonèsse
+    - rasonèssem
+    - rasonèssetz
+    - rasonèssen
+    plus-que-perfècte:
+    - auessa rasonat
+    - auesses rasonat
+    - auesse rasonat
+    - auéssem rasonat
+    - auéssetz rasonat
+    - auessen rasonat
+notes: ''

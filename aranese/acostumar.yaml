@@ -1,0 +1,105 @@
+verb: acostumar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - acostumi
+    - acostumes
+    - acostume
+    - acostumam
+    - acostumatz
+    - acostumen
+    passat compausat:
+    - è acostumat
+    - as acostumat
+    - a acostumat
+    - auem acostumat
+    - auetz acostumat
+    - an acostumat
+    imperfècte:
+    - acostumaua o acostumava
+    - acostumaues o acostumaves
+    - acostumaue o acostumave
+    - acostumàuem o acostumàvem
+    - acostumàuetz o acostumàvetz
+    - acostumauen o acostumaven
+    plus-que-perfècte:
+    - auia acostumat
+    - auies acostumat
+    - auie acostumat
+    - auíem acostumat
+    - auíetz acostumat
+    - auien acostumat
+    preterit:
+    - acostumè
+    - acostumès o acostumères
+    - acostumèc
+    - acostumèrem
+    - acostumèretz
+    - acostumèren
+    preterit anterior:
+    - auí acostumat
+    - auís acostumat
+    - auec acostumat
+    - auérem acostumat
+    - auéretz acostumat
+    - auren acostumat
+    futur:
+    - acostumarè
+    - acostumaràs
+    - acostumarà
+    - acostumaram
+    - acostumaratz
+    - acostumaràn
+    futur anterior:
+    - aurè acostumat
+    - auràs acostumat
+    - aurà acostumat
+    - aurem acostumat
+    - auretz acostumat
+    - auràn acostumat
+  subjunctiu:
+    present:
+    - acostumaria
+    - acostumaries
+    - acostumarie
+    - acostumaríem
+    - acostumaríetz
+    - acostumarien
+    passat compausat:
+    - auria acostumat
+    - auries acostumat
+    - aurie acostumat
+    - auríem acostumat
+    - auríetz acostumat
+    - aurien acostumat
+  imperatiu:
+    present:
+    - acostuma
+    - acostumes
+    - acostume
+    - acostumem
+    - acostumetz
+    - acostumen
+    passat compausat:
+    - aja acostumat
+    - ages acostumat
+    - age acostumat
+    - ajam acostumat
+    - ajatz acostumat
+    - agen acostumat
+    imperfècte:
+    - acostumèssa
+    - acostumèsses
+    - acostumèsse
+    - acostumèssem
+    - acostumèssetz
+    - acostumèssen
+    plus-que-perfècte:
+    - auessa acostumat
+    - auesses acostumat
+    - auesse acostumat
+    - auéssem acostumat
+    - auéssetz acostumat
+    - auessen acostumat
+notes: ''

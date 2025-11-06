@@ -1,0 +1,105 @@
+verb: aubedir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aubedisqui
+    - aubedisses
+    - aubedís
+    - aubedim
+    - aubeditz
+    - aubedissen
+    passat compausat:
+    - è aubedit
+    - as aubedit
+    - a aubedit
+    - auem aubedit
+    - auetz aubedit
+    - an aubedit
+    imperfècte:
+    - aubedia o aubediva
+    - aubedies o aubedives
+    - aubedie o aubedive
+    - aubedíem o aubedívem
+    - aubedíetz o aubedívetz
+    - aubedien o aubediven
+    plus-que-perfècte:
+    - auia aubedit
+    - auies aubedit
+    - auie aubedit
+    - auíem aubedit
+    - auíetz aubedit
+    - auien aubedit
+    preterit:
+    - aubedí
+    - aubedís o aubedires
+    - aubedic
+    - aubedírem
+    - aubedíretz
+    - aubediren
+    preterit anterior:
+    - auí aubedit
+    - auís aubedit
+    - auec aubedit
+    - auérem aubedit
+    - auéretz aubedit
+    - auren aubedit
+    futur:
+    - aubedirè
+    - aubediràs
+    - aubedirà
+    - aubediram
+    - aubediratz
+    - aubediràn
+    futur anterior:
+    - aurè aubedit
+    - auràs aubedit
+    - aurà aubedit
+    - aurem aubedit
+    - auretz aubedit
+    - auràn aubedit
+  subjunctiu:
+    present:
+    - aubediria
+    - aubediries
+    - aubedirie
+    - aubediríem
+    - aubediríetz
+    - aubedirien
+    passat compausat:
+    - auria aubedit
+    - auries aubedit
+    - aurie aubedit
+    - auríem aubedit
+    - auríetz aubedit
+    - aurien aubedit
+  imperatiu:
+    present:
+    - aubedisca
+    - aubedisques
+    - aubedisque
+    - aubedigam
+    - aubedigatz
+    - aubedisquen
+    passat compausat:
+    - aja aubedit
+    - ages aubedit
+    - age aubedit
+    - ajam aubedit
+    - ajatz aubedit
+    - agen aubedit
+    imperfècte:
+    - aubedissa
+    - aubedisses
+    - aubedisse
+    - aubedíssem
+    - aubedíssetz
+    - aubedissen
+    plus-que-perfècte:
+    - auessa aubedit
+    - auesses aubedit
+    - auesse aubedit
+    - auéssem aubedit
+    - auéssetz aubedit
+    - auessen aubedit
+notes: ''

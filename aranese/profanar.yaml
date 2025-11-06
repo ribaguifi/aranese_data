@@ -1,0 +1,105 @@
+verb: profanar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - profani
+    - profanes
+    - profane
+    - profanam
+    - profanatz
+    - profanen
+    passat compausat:
+    - è profanat
+    - as profanat
+    - a profanat
+    - auem profanat
+    - auetz profanat
+    - an profanat
+    imperfècte:
+    - profanaua o profanava
+    - profanaues o profanaves
+    - profanaue o profanave
+    - profanàuem o profanàvem
+    - profanàuetz o profanàvetz
+    - profanauen o profanaven
+    plus-que-perfècte:
+    - auia profanat
+    - auies profanat
+    - auie profanat
+    - auíem profanat
+    - auíetz profanat
+    - auien profanat
+    preterit:
+    - profanè
+    - profanès o profanères
+    - profanèc
+    - profanèrem
+    - profanèretz
+    - profanèren
+    preterit anterior:
+    - auí profanat
+    - auís profanat
+    - auec profanat
+    - auérem profanat
+    - auéretz profanat
+    - auren profanat
+    futur:
+    - profanarè
+    - profanaràs
+    - profanarà
+    - profanaram
+    - profanaratz
+    - profanaràn
+    futur anterior:
+    - aurè profanat
+    - auràs profanat
+    - aurà profanat
+    - aurem profanat
+    - auretz profanat
+    - auràn profanat
+  subjunctiu:
+    present:
+    - profanaria
+    - profanaries
+    - profanarie
+    - profanaríem
+    - profanaríetz
+    - profanarien
+    passat compausat:
+    - auria profanat
+    - auries profanat
+    - aurie profanat
+    - auríem profanat
+    - auríetz profanat
+    - aurien profanat
+  imperatiu:
+    present:
+    - profana
+    - profanes
+    - profane
+    - profanem
+    - profanetz
+    - profanen
+    passat compausat:
+    - aja profanat
+    - ages profanat
+    - age profanat
+    - ajam profanat
+    - ajatz profanat
+    - agen profanat
+    imperfècte:
+    - profanèssa
+    - profanèsses
+    - profanèsse
+    - profanèssem
+    - profanèssetz
+    - profanèssen
+    plus-que-perfècte:
+    - auessa profanat
+    - auesses profanat
+    - auesse profanat
+    - auéssem profanat
+    - auéssetz profanat
+    - auessen profanat
+notes: ''

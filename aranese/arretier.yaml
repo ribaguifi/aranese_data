@@ -1,0 +1,105 @@
+verb: arretier
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - arretengui
+    - arreties
+    - arreten o arretie
+    - arretiem o arretenguem
+    - arretietz o arretenguetz
+    - arretien
+    passat compausat:
+    - è arretengut
+    - as arretengut
+    - a arretengut
+    - auem arretengut
+    - auetz arretengut
+    - an arretengut
+    imperfècte:
+    - arretieja o arretenguia o arretieva
+    - arretieges o arretenguies o arretieves
+    - arretiege o arretenguie o arretieve
+    - arretiégem o arretenguíem o arretiévem
+    - arretiégetz o arretenguíetz o arretiévetz
+    - arretiegen o arretenguien o arretieven
+    plus-que-perfècte:
+    - auia arretengut
+    - auies arretengut
+    - auie arretengut
+    - auíem arretengut
+    - auíetz arretengut
+    - auien arretengut
+    preterit:
+    - arretenguí
+    - arretenguís o arretengueres
+    - arretenguec
+    - arretenguérem
+    - arretenguéretz
+    - arretengueren
+    preterit anterior:
+    - auí arretengut
+    - auís arretengut
+    - auec arretengut
+    - auérem arretengut
+    - auéretz arretengut
+    - auren arretengut
+    futur:
+    - arretierè
+    - arretieràs
+    - arretierà
+    - arretieram
+    - arretieratz
+    - arretieràn
+    futur anterior:
+    - aurè arretengut
+    - auràs arretengut
+    - aurà arretengut
+    - aurem arretengut
+    - auretz arretengut
+    - auràn arretengut
+  subjunctiu:
+    present:
+    - arretieria
+    - arretieries
+    - arretierie
+    - arretieríem
+    - arretieríetz
+    - arretierien
+    passat compausat:
+    - auria arretengut
+    - auries arretengut
+    - aurie arretengut
+    - auríem arretengut
+    - auríetz arretengut
+    - aurien arretengut
+  imperatiu:
+    present:
+    - arretenga
+    - arretengues
+    - arretengue
+    - arretengam o arretenguésquem
+    - arretengatz o arretenguésquetz
+    - arretenguen
+    passat compausat:
+    - aja arretengut
+    - ages arretengut
+    - age arretengut
+    - ajam arretengut
+    - ajatz arretengut
+    - agen arretengut
+    imperfècte:
+    - arretenguessa
+    - arretenguesses
+    - arretenguesse
+    - arretenguéssem
+    - arretenguéssetz
+    - arretenguessen
+    plus-que-perfècte:
+    - auessa arretengut
+    - auesses arretengut
+    - auesse arretengut
+    - auéssem arretengut
+    - auéssetz arretengut
+    - auessen arretengut
+notes: ''

@@ -1,0 +1,105 @@
+verb: professar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - profèssi
+    - profèsses
+    - profèsse
+    - professam
+    - professatz
+    - profèssen
+    passat compausat:
+    - è professat
+    - as professat
+    - a professat
+    - auem professat
+    - auetz professat
+    - an professat
+    imperfècte:
+    - professaua o professava
+    - professaues o professaves
+    - professaue o professave
+    - professàuem o professàvem
+    - professàuetz o professàvetz
+    - professauen o professaven
+    plus-que-perfècte:
+    - auia professat
+    - auies professat
+    - auie professat
+    - auíem professat
+    - auíetz professat
+    - auien professat
+    preterit:
+    - professè
+    - professès o professères
+    - professèc
+    - professèrem
+    - professèretz
+    - professèren
+    preterit anterior:
+    - auí professat
+    - auís professat
+    - auec professat
+    - auérem professat
+    - auéretz professat
+    - auren professat
+    futur:
+    - professarè
+    - professaràs
+    - professarà
+    - professaram
+    - professaratz
+    - professaràn
+    futur anterior:
+    - aurè professat
+    - auràs professat
+    - aurà professat
+    - aurem professat
+    - auretz professat
+    - auràn professat
+  subjunctiu:
+    present:
+    - professaria
+    - professaries
+    - professarie
+    - professaríem
+    - professaríetz
+    - professarien
+    passat compausat:
+    - auria professat
+    - auries professat
+    - aurie professat
+    - auríem professat
+    - auríetz professat
+    - aurien professat
+  imperatiu:
+    present:
+    - profèssa
+    - profèsses
+    - profèsse
+    - professem
+    - professetz
+    - profèssen
+    passat compausat:
+    - aja professat
+    - ages professat
+    - age professat
+    - ajam professat
+    - ajatz professat
+    - agen professat
+    imperfècte:
+    - professèssa
+    - professèsses
+    - professèsse
+    - professèssem
+    - professèssetz
+    - professèssen
+    plus-que-perfècte:
+    - auessa professat
+    - auesses professat
+    - auesse professat
+    - auéssem professat
+    - auéssetz professat
+    - auessen professat
+notes: ''

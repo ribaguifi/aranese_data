@@ -1,0 +1,105 @@
+verb: espleitar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - espleiti
+    - espleites
+    - espleite
+    - espleitam
+    - espleitatz
+    - espleiten
+    passat compausat:
+    - è espleitat
+    - as espleitat
+    - a espleitat
+    - auem espleitat
+    - auetz espleitat
+    - an espleitat
+    imperfècte:
+    - espleitaua o espleitava
+    - espleitaues o espleitaves
+    - espleitaue o espleitave
+    - espleitàuem o espleitàvem
+    - espleitàuetz o espleitàvetz
+    - espleitauen o espleitaven
+    plus-que-perfècte:
+    - auia espleitat
+    - auies espleitat
+    - auie espleitat
+    - auíem espleitat
+    - auíetz espleitat
+    - auien espleitat
+    preterit:
+    - espleitè
+    - espleitès o espleitères
+    - espleitèc
+    - espleitèrem
+    - espleitèretz
+    - espleitèren
+    preterit anterior:
+    - auí espleitat
+    - auís espleitat
+    - auec espleitat
+    - auérem espleitat
+    - auéretz espleitat
+    - auren espleitat
+    futur:
+    - espleitarè
+    - espleitaràs
+    - espleitarà
+    - espleitaram
+    - espleitaratz
+    - espleitaràn
+    futur anterior:
+    - aurè espleitat
+    - auràs espleitat
+    - aurà espleitat
+    - aurem espleitat
+    - auretz espleitat
+    - auràn espleitat
+  subjunctiu:
+    present:
+    - espleitaria
+    - espleitaries
+    - espleitarie
+    - espleitaríem
+    - espleitaríetz
+    - espleitarien
+    passat compausat:
+    - auria espleitat
+    - auries espleitat
+    - aurie espleitat
+    - auríem espleitat
+    - auríetz espleitat
+    - aurien espleitat
+  imperatiu:
+    present:
+    - espleita
+    - espleites
+    - espleite
+    - espleitem
+    - espleitetz
+    - espleiten
+    passat compausat:
+    - aja espleitat
+    - ages espleitat
+    - age espleitat
+    - ajam espleitat
+    - ajatz espleitat
+    - agen espleitat
+    imperfècte:
+    - espleitèssa
+    - espleitèsses
+    - espleitèsse
+    - espleitèssem
+    - espleitèssetz
+    - espleitèssen
+    plus-que-perfècte:
+    - auessa espleitat
+    - auesses espleitat
+    - auesse espleitat
+    - auéssem espleitat
+    - auéssetz espleitat
+    - auessen espleitat
+notes: ''

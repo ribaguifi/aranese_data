@@ -1,0 +1,105 @@
+verb: reivindicar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - reivindiqui
+    - reivindiques
+    - reivindique
+    - reivindicam
+    - reivindicatz
+    - reivindiquen
+    passat compausat:
+    - è reivindicat
+    - as reivindicat
+    - a reivindicat
+    - auem reivindicat
+    - auetz reivindicat
+    - an reivindicat
+    imperfècte:
+    - reivindicaua o reivindicava
+    - reivindicaues o reivindicaves
+    - reivindicaue o reivindicave
+    - reivindicàuem o reivindicàvem
+    - reivindicàuetz o reivindicàvetz
+    - reivindicauen o reivindicaven
+    plus-que-perfècte:
+    - auia reivindicat
+    - auies reivindicat
+    - auie reivindicat
+    - auíem reivindicat
+    - auíetz reivindicat
+    - auien reivindicat
+    preterit:
+    - reivindiquè
+    - reivindiquès o reivindiquères
+    - reivindiquèc
+    - reivindiquèrem
+    - reivindiquèretz
+    - reivindiquèren
+    preterit anterior:
+    - auí reivindicat
+    - auís reivindicat
+    - auec reivindicat
+    - auérem reivindicat
+    - auéretz reivindicat
+    - auren reivindicat
+    futur:
+    - reivindicarè
+    - reivindicaràs
+    - reivindicarà
+    - reivindicaram
+    - reivindicaratz
+    - reivindicaràn
+    futur anterior:
+    - aurè reivindicat
+    - auràs reivindicat
+    - aurà reivindicat
+    - aurem reivindicat
+    - auretz reivindicat
+    - auràn reivindicat
+  subjunctiu:
+    present:
+    - reivindicaria
+    - reivindicaries
+    - reivindicarie
+    - reivindicaríem
+    - reivindicaríetz
+    - reivindicarien
+    passat compausat:
+    - auria reivindicat
+    - auries reivindicat
+    - aurie reivindicat
+    - auríem reivindicat
+    - auríetz reivindicat
+    - aurien reivindicat
+  imperatiu:
+    present:
+    - reivindica
+    - reivindiques
+    - reivindique
+    - reivindiquem
+    - reivindiquetz
+    - reivindiquen
+    passat compausat:
+    - aja reivindicat
+    - ages reivindicat
+    - age reivindicat
+    - ajam reivindicat
+    - ajatz reivindicat
+    - agen reivindicat
+    imperfècte:
+    - reivindiquèssa
+    - reivindiquèsses
+    - reivindiquèsse
+    - reivindiquèssem
+    - reivindiquèssetz
+    - reivindiquèssen
+    plus-que-perfècte:
+    - auessa reivindicat
+    - auesses reivindicat
+    - auesse reivindicat
+    - auéssem reivindicat
+    - auéssetz reivindicat
+    - auessen reivindicat
+notes: ''

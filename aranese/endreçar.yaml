@@ -1,0 +1,105 @@
+verb: endreçar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - endreci
+    - endreces
+    - endrece
+    - endreçam
+    - endreçatz
+    - endrecen
+    passat compausat:
+    - è endreçat
+    - as endreçat
+    - a endreçat
+    - auem endreçat
+    - auetz endreçat
+    - an endreçat
+    imperfècte:
+    - endreçaua o endreçava
+    - endreçaues o endreçaves
+    - endreçaue o endreçave
+    - endreçàuem o endreçàvem
+    - endreçàuetz o endreçàvetz
+    - endreçauen o endreçaven
+    plus-que-perfècte:
+    - auia endreçat
+    - auies endreçat
+    - auie endreçat
+    - auíem endreçat
+    - auíetz endreçat
+    - auien endreçat
+    preterit:
+    - endrecè
+    - endrecès o endrecères
+    - endrecèc
+    - endrecèrem
+    - endrecèretz
+    - endrecèren
+    preterit anterior:
+    - auí endreçat
+    - auís endreçat
+    - auec endreçat
+    - auérem endreçat
+    - auéretz endreçat
+    - auren endreçat
+    futur:
+    - endreçarè
+    - endreçaràs
+    - endreçarà
+    - endreçaram
+    - endreçaratz
+    - endreçaràn
+    futur anterior:
+    - aurè endreçat
+    - auràs endreçat
+    - aurà endreçat
+    - aurem endreçat
+    - auretz endreçat
+    - auràn endreçat
+  subjunctiu:
+    present:
+    - endreçaria
+    - endreçaries
+    - endreçarie
+    - endreçaríem
+    - endreçaríetz
+    - endreçarien
+    passat compausat:
+    - auria endreçat
+    - auries endreçat
+    - aurie endreçat
+    - auríem endreçat
+    - auríetz endreçat
+    - aurien endreçat
+  imperatiu:
+    present:
+    - endreça
+    - endreces
+    - endrece
+    - endrecem
+    - endrecetz
+    - endrecen
+    passat compausat:
+    - aja endreçat
+    - ages endreçat
+    - age endreçat
+    - ajam endreçat
+    - ajatz endreçat
+    - agen endreçat
+    imperfècte:
+    - endrecèssa
+    - endrecèsses
+    - endrecèsse
+    - endrecèssem
+    - endrecèssetz
+    - endrecèssen
+    plus-que-perfècte:
+    - auessa endreçat
+    - auesses endreçat
+    - auesse endreçat
+    - auéssem endreçat
+    - auéssetz endreçat
+    - auessen endreçat
+notes: ''

@@ -1,0 +1,105 @@
+verb: saborejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - saboregi
+    - saboreges
+    - saborege
+    - saborejam
+    - saborejatz
+    - saboregen
+    passat compausat:
+    - è saborejat
+    - as saborejat
+    - a saborejat
+    - auem saborejat
+    - auetz saborejat
+    - an saborejat
+    imperfècte:
+    - saborejaua o saborejava
+    - saborejaues o saborejaves
+    - saborejaue o saborejave
+    - saborejàuem o saborejàvem
+    - saborejàuetz o saborejàvetz
+    - saborejauen o saborejaven
+    plus-que-perfècte:
+    - auia saborejat
+    - auies saborejat
+    - auie saborejat
+    - auíem saborejat
+    - auíetz saborejat
+    - auien saborejat
+    preterit:
+    - saboregè
+    - saboregès o saboregères
+    - saboregèc
+    - saboregèrem
+    - saboregèretz
+    - saboregèren
+    preterit anterior:
+    - auí saborejat
+    - auís saborejat
+    - auec saborejat
+    - auérem saborejat
+    - auéretz saborejat
+    - auren saborejat
+    futur:
+    - saborejarè
+    - saborejaràs
+    - saborejarà
+    - saborejaram
+    - saborejaratz
+    - saborejaràn
+    futur anterior:
+    - aurè saborejat
+    - auràs saborejat
+    - aurà saborejat
+    - aurem saborejat
+    - auretz saborejat
+    - auràn saborejat
+  subjunctiu:
+    present:
+    - saborejaria
+    - saborejaries
+    - saborejarie
+    - saborejaríem
+    - saborejaríetz
+    - saborejarien
+    passat compausat:
+    - auria saborejat
+    - auries saborejat
+    - aurie saborejat
+    - auríem saborejat
+    - auríetz saborejat
+    - aurien saborejat
+  imperatiu:
+    present:
+    - saboreja
+    - saboreges
+    - saborege
+    - saboregem
+    - saboregetz
+    - saboregen
+    passat compausat:
+    - aja saborejat
+    - ages saborejat
+    - age saborejat
+    - ajam saborejat
+    - ajatz saborejat
+    - agen saborejat
+    imperfècte:
+    - saboregèssa
+    - saboregèsses
+    - saboregèsse
+    - saboregèssem
+    - saboregèssetz
+    - saboregèssen
+    plus-que-perfècte:
+    - auessa saborejat
+    - auesses saborejat
+    - auesse saborejat
+    - auéssem saborejat
+    - auéssetz saborejat
+    - auessen saborejat
+notes: ''

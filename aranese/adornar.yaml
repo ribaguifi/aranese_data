@@ -1,0 +1,105 @@
+verb: adornar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - adorni
+    - adornes
+    - adorne
+    - adornam
+    - adornatz
+    - adornen
+    passat compausat:
+    - è adornat
+    - as adornat
+    - a adornat
+    - auem adornat
+    - auetz adornat
+    - an adornat
+    imperfècte:
+    - adornaua o adornava
+    - adornaues o adornaves
+    - adornaue o adornave
+    - adornàuem o adornàvem
+    - adornàuetz o adornàvetz
+    - adornauen o adornaven
+    plus-que-perfècte:
+    - auia adornat
+    - auies adornat
+    - auie adornat
+    - auíem adornat
+    - auíetz adornat
+    - auien adornat
+    preterit:
+    - adornè
+    - adornès o adornères
+    - adornèc
+    - adornèrem
+    - adornèretz
+    - adornèren
+    preterit anterior:
+    - auí adornat
+    - auís adornat
+    - auec adornat
+    - auérem adornat
+    - auéretz adornat
+    - auren adornat
+    futur:
+    - adornarè
+    - adornaràs
+    - adornarà
+    - adornaram
+    - adornaratz
+    - adornaràn
+    futur anterior:
+    - aurè adornat
+    - auràs adornat
+    - aurà adornat
+    - aurem adornat
+    - auretz adornat
+    - auràn adornat
+  subjunctiu:
+    present:
+    - adornaria
+    - adornaries
+    - adornarie
+    - adornaríem
+    - adornaríetz
+    - adornarien
+    passat compausat:
+    - auria adornat
+    - auries adornat
+    - aurie adornat
+    - auríem adornat
+    - auríetz adornat
+    - aurien adornat
+  imperatiu:
+    present:
+    - adorna
+    - adornes
+    - adorne
+    - adornem
+    - adornetz
+    - adornen
+    passat compausat:
+    - aja adornat
+    - ages adornat
+    - age adornat
+    - ajam adornat
+    - ajatz adornat
+    - agen adornat
+    imperfècte:
+    - adornèssa
+    - adornèsses
+    - adornèsse
+    - adornèssem
+    - adornèssetz
+    - adornèssen
+    plus-que-perfècte:
+    - auessa adornat
+    - auesses adornat
+    - auesse adornat
+    - auéssem adornat
+    - auéssetz adornat
+    - auessen adornat
+notes: ''

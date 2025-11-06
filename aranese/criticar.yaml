@@ -1,0 +1,105 @@
+verb: criticar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - critiqui
+    - critiques
+    - critique
+    - criticam
+    - criticatz
+    - critiquen
+    passat compausat:
+    - è criticat
+    - as criticat
+    - a criticat
+    - auem criticat
+    - auetz criticat
+    - an criticat
+    imperfècte:
+    - criticaua o criticava
+    - criticaues o criticaves
+    - criticaue o criticave
+    - criticàuem o criticàvem
+    - criticàuetz o criticàvetz
+    - criticauen o criticaven
+    plus-que-perfècte:
+    - auia criticat
+    - auies criticat
+    - auie criticat
+    - auíem criticat
+    - auíetz criticat
+    - auien criticat
+    preterit:
+    - critiquè
+    - critiquès o critiquères
+    - critiquèc
+    - critiquèrem
+    - critiquèretz
+    - critiquèren
+    preterit anterior:
+    - auí criticat
+    - auís criticat
+    - auec criticat
+    - auérem criticat
+    - auéretz criticat
+    - auren criticat
+    futur:
+    - criticarè
+    - criticaràs
+    - criticarà
+    - criticaram
+    - criticaratz
+    - criticaràn
+    futur anterior:
+    - aurè criticat
+    - auràs criticat
+    - aurà criticat
+    - aurem criticat
+    - auretz criticat
+    - auràn criticat
+  subjunctiu:
+    present:
+    - criticaria
+    - criticaries
+    - criticarie
+    - criticaríem
+    - criticaríetz
+    - criticarien
+    passat compausat:
+    - auria criticat
+    - auries criticat
+    - aurie criticat
+    - auríem criticat
+    - auríetz criticat
+    - aurien criticat
+  imperatiu:
+    present:
+    - critica
+    - critiques
+    - critique
+    - critiquem
+    - critiquetz
+    - critiquen
+    passat compausat:
+    - aja criticat
+    - ages criticat
+    - age criticat
+    - ajam criticat
+    - ajatz criticat
+    - agen criticat
+    imperfècte:
+    - critiquèssa
+    - critiquèsses
+    - critiquèsse
+    - critiquèssem
+    - critiquèssetz
+    - critiquèssen
+    plus-que-perfècte:
+    - auessa criticat
+    - auesses criticat
+    - auesse criticat
+    - auéssem criticat
+    - auéssetz criticat
+    - auessen criticat
+notes: ''

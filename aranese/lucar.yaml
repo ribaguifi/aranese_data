@@ -1,0 +1,105 @@
+verb: lucar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - luqui
+    - luques
+    - luque
+    - lucam
+    - lucatz
+    - luquen
+    passat compausat:
+    - è lucat
+    - as lucat
+    - a lucat
+    - auem lucat
+    - auetz lucat
+    - an lucat
+    imperfècte:
+    - lucaua o lucava
+    - lucaues o lucaves
+    - lucaue o lucave
+    - lucàuem o lucàvem
+    - lucàuetz o lucàvetz
+    - lucauen o lucaven
+    plus-que-perfècte:
+    - auia lucat
+    - auies lucat
+    - auie lucat
+    - auíem lucat
+    - auíetz lucat
+    - auien lucat
+    preterit:
+    - luquè
+    - luquès o luquères
+    - luquèc
+    - luquèrem
+    - luquèretz
+    - luquèren
+    preterit anterior:
+    - auí lucat
+    - auís lucat
+    - auec lucat
+    - auérem lucat
+    - auéretz lucat
+    - auren lucat
+    futur:
+    - lucarè
+    - lucaràs
+    - lucarà
+    - lucaram
+    - lucaratz
+    - lucaràn
+    futur anterior:
+    - aurè lucat
+    - auràs lucat
+    - aurà lucat
+    - aurem lucat
+    - auretz lucat
+    - auràn lucat
+  subjunctiu:
+    present:
+    - lucaria
+    - lucaries
+    - lucarie
+    - lucaríem
+    - lucaríetz
+    - lucarien
+    passat compausat:
+    - auria lucat
+    - auries lucat
+    - aurie lucat
+    - auríem lucat
+    - auríetz lucat
+    - aurien lucat
+  imperatiu:
+    present:
+    - luca
+    - luques
+    - luque
+    - luquem
+    - luquetz
+    - luquen
+    passat compausat:
+    - aja lucat
+    - ages lucat
+    - age lucat
+    - ajam lucat
+    - ajatz lucat
+    - agen lucat
+    imperfècte:
+    - luquèssa
+    - luquèsses
+    - luquèsse
+    - luquèssem
+    - luquèssetz
+    - luquèssen
+    plus-que-perfècte:
+    - auessa lucat
+    - auesses lucat
+    - auesse lucat
+    - auéssem lucat
+    - auéssetz lucat
+    - auessen lucat
+notes: ''

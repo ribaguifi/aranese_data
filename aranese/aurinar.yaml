@@ -1,0 +1,105 @@
+verb: aurinar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aurini
+    - aurines
+    - aurine
+    - aurinam
+    - aurinatz
+    - aurinen
+    passat compausat:
+    - è aurinat
+    - as aurinat
+    - a aurinat
+    - auem aurinat
+    - auetz aurinat
+    - an aurinat
+    imperfècte:
+    - aurinaua o aurinava
+    - aurinaues o aurinaves
+    - aurinaue o aurinave
+    - aurinàuem o aurinàvem
+    - aurinàuetz o aurinàvetz
+    - aurinauen o aurinaven
+    plus-que-perfècte:
+    - auia aurinat
+    - auies aurinat
+    - auie aurinat
+    - auíem aurinat
+    - auíetz aurinat
+    - auien aurinat
+    preterit:
+    - aurinè
+    - aurinès o aurinères
+    - aurinèc
+    - aurinèrem
+    - aurinèretz
+    - aurinèren
+    preterit anterior:
+    - auí aurinat
+    - auís aurinat
+    - auec aurinat
+    - auérem aurinat
+    - auéretz aurinat
+    - auren aurinat
+    futur:
+    - aurinarè
+    - aurinaràs
+    - aurinarà
+    - aurinaram
+    - aurinaratz
+    - aurinaràn
+    futur anterior:
+    - aurè aurinat
+    - auràs aurinat
+    - aurà aurinat
+    - aurem aurinat
+    - auretz aurinat
+    - auràn aurinat
+  subjunctiu:
+    present:
+    - aurinaria
+    - aurinaries
+    - aurinarie
+    - aurinaríem
+    - aurinaríetz
+    - aurinarien
+    passat compausat:
+    - auria aurinat
+    - auries aurinat
+    - aurie aurinat
+    - auríem aurinat
+    - auríetz aurinat
+    - aurien aurinat
+  imperatiu:
+    present:
+    - aurina
+    - aurines
+    - aurine
+    - aurinem
+    - aurinetz
+    - aurinen
+    passat compausat:
+    - aja aurinat
+    - ages aurinat
+    - age aurinat
+    - ajam aurinat
+    - ajatz aurinat
+    - agen aurinat
+    imperfècte:
+    - aurinèssa
+    - aurinèsses
+    - aurinèsse
+    - aurinèssem
+    - aurinèssetz
+    - aurinèssen
+    plus-que-perfècte:
+    - auessa aurinat
+    - auesses aurinat
+    - auesse aurinat
+    - auéssem aurinat
+    - auéssetz aurinat
+    - auessen aurinat
+notes: ''

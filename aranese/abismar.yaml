@@ -1,0 +1,105 @@
+verb: abismar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - abismi
+    - abismes
+    - abisme
+    - abismam
+    - abismatz
+    - abismen
+    passat compausat:
+    - è abismat
+    - as abismat
+    - a abismat
+    - auem abismat
+    - auetz abismat
+    - an abismat
+    imperfècte:
+    - abismaua o abismava
+    - abismaues o abismaves
+    - abismaue o abismave
+    - abismàuem o abismàvem
+    - abismàuetz o abismàvetz
+    - abismauen o abismaven
+    plus-que-perfècte:
+    - auia abismat
+    - auies abismat
+    - auie abismat
+    - auíem abismat
+    - auíetz abismat
+    - auien abismat
+    preterit:
+    - abismè
+    - abismès o abismères
+    - abismèc
+    - abismèrem
+    - abismèretz
+    - abismèren
+    preterit anterior:
+    - auí abismat
+    - auís abismat
+    - auec abismat
+    - auérem abismat
+    - auéretz abismat
+    - auren abismat
+    futur:
+    - abismarè
+    - abismaràs
+    - abismarà
+    - abismaram
+    - abismaratz
+    - abismaràn
+    futur anterior:
+    - aurè abismat
+    - auràs abismat
+    - aurà abismat
+    - aurem abismat
+    - auretz abismat
+    - auràn abismat
+  subjunctiu:
+    present:
+    - abismaria
+    - abismaries
+    - abismarie
+    - abismaríem
+    - abismaríetz
+    - abismarien
+    passat compausat:
+    - auria abismat
+    - auries abismat
+    - aurie abismat
+    - auríem abismat
+    - auríetz abismat
+    - aurien abismat
+  imperatiu:
+    present:
+    - abisma
+    - abismes
+    - abisme
+    - abismem
+    - abismetz
+    - abismen
+    passat compausat:
+    - aja abismat
+    - ages abismat
+    - age abismat
+    - ajam abismat
+    - ajatz abismat
+    - agen abismat
+    imperfècte:
+    - abismèssa
+    - abismèsses
+    - abismèsse
+    - abismèssem
+    - abismèssetz
+    - abismèssen
+    plus-que-perfècte:
+    - auessa abismat
+    - auesses abismat
+    - auesse abismat
+    - auéssem abismat
+    - auéssetz abismat
+    - auessen abismat
+notes: ''

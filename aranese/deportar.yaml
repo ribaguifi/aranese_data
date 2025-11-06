@@ -1,0 +1,105 @@
+verb: deportar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - depòrti
+    - depòrtes
+    - depòrte
+    - deportam
+    - deportatz
+    - depòrten
+    passat compausat:
+    - è deportat
+    - as deportat
+    - a deportat
+    - auem deportat
+    - auetz deportat
+    - an deportat
+    imperfècte:
+    - deportaua o deportava
+    - deportaues o deportaves
+    - deportaue o deportave
+    - deportàuem o deportàvem
+    - deportàuetz o deportàvetz
+    - deportauen o deportaven
+    plus-que-perfècte:
+    - auia deportat
+    - auies deportat
+    - auie deportat
+    - auíem deportat
+    - auíetz deportat
+    - auien deportat
+    preterit:
+    - deportè
+    - deportès o deportères
+    - deportèc
+    - deportèrem
+    - deportèretz
+    - deportèren
+    preterit anterior:
+    - auí deportat
+    - auís deportat
+    - auec deportat
+    - auérem deportat
+    - auéretz deportat
+    - auren deportat
+    futur:
+    - deportarè
+    - deportaràs
+    - deportarà
+    - deportaram
+    - deportaratz
+    - deportaràn
+    futur anterior:
+    - aurè deportat
+    - auràs deportat
+    - aurà deportat
+    - aurem deportat
+    - auretz deportat
+    - auràn deportat
+  subjunctiu:
+    present:
+    - deportaria
+    - deportaries
+    - deportarie
+    - deportaríem
+    - deportaríetz
+    - deportarien
+    passat compausat:
+    - auria deportat
+    - auries deportat
+    - aurie deportat
+    - auríem deportat
+    - auríetz deportat
+    - aurien deportat
+  imperatiu:
+    present:
+    - depòrta
+    - depòrtes
+    - depòrte
+    - deportem
+    - deportetz
+    - depòrten
+    passat compausat:
+    - aja deportat
+    - ages deportat
+    - age deportat
+    - ajam deportat
+    - ajatz deportat
+    - agen deportat
+    imperfècte:
+    - deportèssa
+    - deportèsses
+    - deportèsse
+    - deportèssem
+    - deportèssetz
+    - deportèssen
+    plus-que-perfècte:
+    - auessa deportat
+    - auesses deportat
+    - auesse deportat
+    - auéssem deportat
+    - auéssetz deportat
+    - auessen deportat
+notes: ''

@@ -1,0 +1,105 @@
+verb: recercar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - recerqui
+    - recerques
+    - recerque
+    - recercam
+    - recercatz
+    - recerquen
+    passat compausat:
+    - è recercat
+    - as recercat
+    - a recercat
+    - auem recercat
+    - auetz recercat
+    - an recercat
+    imperfècte:
+    - recercaua o recercava
+    - recercaues o recercaves
+    - recercaue o recercave
+    - recercàuem o recercàvem
+    - recercàuetz o recercàvetz
+    - recercauen o recercaven
+    plus-que-perfècte:
+    - auia recercat
+    - auies recercat
+    - auie recercat
+    - auíem recercat
+    - auíetz recercat
+    - auien recercat
+    preterit:
+    - recerquè
+    - recerquès o recerquères
+    - recerquèc
+    - recerquèrem
+    - recerquèretz
+    - recerquèren
+    preterit anterior:
+    - auí recercat
+    - auís recercat
+    - auec recercat
+    - auérem recercat
+    - auéretz recercat
+    - auren recercat
+    futur:
+    - recercarè
+    - recercaràs
+    - recercarà
+    - recercaram
+    - recercaratz
+    - recercaràn
+    futur anterior:
+    - aurè recercat
+    - auràs recercat
+    - aurà recercat
+    - aurem recercat
+    - auretz recercat
+    - auràn recercat
+  subjunctiu:
+    present:
+    - recercaria
+    - recercaries
+    - recercarie
+    - recercaríem
+    - recercaríetz
+    - recercarien
+    passat compausat:
+    - auria recercat
+    - auries recercat
+    - aurie recercat
+    - auríem recercat
+    - auríetz recercat
+    - aurien recercat
+  imperatiu:
+    present:
+    - recerca
+    - recerques
+    - recerque
+    - recerquem
+    - recerquetz
+    - recerquen
+    passat compausat:
+    - aja recercat
+    - ages recercat
+    - age recercat
+    - ajam recercat
+    - ajatz recercat
+    - agen recercat
+    imperfècte:
+    - recerquèssa
+    - recerquèsses
+    - recerquèsse
+    - recerquèssem
+    - recerquèssetz
+    - recerquèssen
+    plus-que-perfècte:
+    - auessa recercat
+    - auesses recercat
+    - auesse recercat
+    - auéssem recercat
+    - auéssetz recercat
+    - auessen recercat
+notes: ''

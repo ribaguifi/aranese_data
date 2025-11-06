@@ -1,0 +1,105 @@
+verb: agredir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - agredisqui
+    - agredisses
+    - agredís
+    - agredim
+    - agreditz
+    - agredissen
+    passat compausat:
+    - è agredit
+    - as agredit
+    - a agredit
+    - auem agredit
+    - auetz agredit
+    - an agredit
+    imperfècte:
+    - agredia o agrediva
+    - agredies o agredives
+    - agredie o agredive
+    - agredíem o agredívem
+    - agredíetz o agredívetz
+    - agredien o agrediven
+    plus-que-perfècte:
+    - auia agredit
+    - auies agredit
+    - auie agredit
+    - auíem agredit
+    - auíetz agredit
+    - auien agredit
+    preterit:
+    - agredí
+    - agredís o agredires
+    - agredic
+    - agredírem
+    - agredíretz
+    - agrediren
+    preterit anterior:
+    - auí agredit
+    - auís agredit
+    - auec agredit
+    - auérem agredit
+    - auéretz agredit
+    - auren agredit
+    futur:
+    - agredirè
+    - agrediràs
+    - agredirà
+    - agrediram
+    - agrediratz
+    - agrediràn
+    futur anterior:
+    - aurè agredit
+    - auràs agredit
+    - aurà agredit
+    - aurem agredit
+    - auretz agredit
+    - auràn agredit
+  subjunctiu:
+    present:
+    - agrediria
+    - agrediries
+    - agredirie
+    - agrediríem
+    - agrediríetz
+    - agredirien
+    passat compausat:
+    - auria agredit
+    - auries agredit
+    - aurie agredit
+    - auríem agredit
+    - auríetz agredit
+    - aurien agredit
+  imperatiu:
+    present:
+    - agredisca
+    - agredisques
+    - agredisque
+    - agredigam
+    - agredigatz
+    - agredisquen
+    passat compausat:
+    - aja agredit
+    - ages agredit
+    - age agredit
+    - ajam agredit
+    - ajatz agredit
+    - agen agredit
+    imperfècte:
+    - agredissa
+    - agredisses
+    - agredisse
+    - agredíssem
+    - agredíssetz
+    - agredissen
+    plus-que-perfècte:
+    - auessa agredit
+    - auesses agredit
+    - auesse agredit
+    - auéssem agredit
+    - auéssetz agredit
+    - auessen agredit
+notes: ''

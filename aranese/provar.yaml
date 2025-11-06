@@ -1,0 +1,105 @@
+verb: provar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pròvi
+    - pròves
+    - pròve
+    - provam
+    - provatz
+    - pròven
+    passat compausat:
+    - è provat
+    - as provat
+    - a provat
+    - auem provat
+    - auetz provat
+    - an provat
+    imperfècte:
+    - provaua o provava
+    - provaues o provaves
+    - provaue o provave
+    - provàuem o provàvem
+    - provàuetz o provàvetz
+    - provauen o provaven
+    plus-que-perfècte:
+    - auia provat
+    - auies provat
+    - auie provat
+    - auíem provat
+    - auíetz provat
+    - auien provat
+    preterit:
+    - provè
+    - provès o provères
+    - provèc
+    - provèrem
+    - provèretz
+    - provèren
+    preterit anterior:
+    - auí provat
+    - auís provat
+    - auec provat
+    - auérem provat
+    - auéretz provat
+    - auren provat
+    futur:
+    - provarè
+    - provaràs
+    - provarà
+    - provaram
+    - provaratz
+    - provaràn
+    futur anterior:
+    - aurè provat
+    - auràs provat
+    - aurà provat
+    - aurem provat
+    - auretz provat
+    - auràn provat
+  subjunctiu:
+    present:
+    - provaria
+    - provaries
+    - provarie
+    - provaríem
+    - provaríetz
+    - provarien
+    passat compausat:
+    - auria provat
+    - auries provat
+    - aurie provat
+    - auríem provat
+    - auríetz provat
+    - aurien provat
+  imperatiu:
+    present:
+    - pròva
+    - pròves
+    - pròve
+    - provem
+    - provetz
+    - pròven
+    passat compausat:
+    - aja provat
+    - ages provat
+    - age provat
+    - ajam provat
+    - ajatz provat
+    - agen provat
+    imperfècte:
+    - provèssa
+    - provèsses
+    - provèsse
+    - provèssem
+    - provèssetz
+    - provèssen
+    plus-que-perfècte:
+    - auessa provat
+    - auesses provat
+    - auesse provat
+    - auéssem provat
+    - auéssetz provat
+    - auessen provat
+notes: ''

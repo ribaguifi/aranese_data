@@ -1,0 +1,105 @@
+verb: travestir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - travestisqui
+    - travestisses
+    - travestís
+    - travestim
+    - travestitz
+    - travestissen
+    passat compausat:
+    - è travestit
+    - as travestit
+    - a travestit
+    - auem travestit
+    - auetz travestit
+    - an travestit
+    imperfècte:
+    - travestia o travestiva
+    - travesties o travestives
+    - travestie o travestive
+    - travestíem o travestívem
+    - travestíetz o travestívetz
+    - travestien o travestiven
+    plus-que-perfècte:
+    - auia travestit
+    - auies travestit
+    - auie travestit
+    - auíem travestit
+    - auíetz travestit
+    - auien travestit
+    preterit:
+    - travestí
+    - travestís o travestires
+    - travestic
+    - travestírem
+    - travestíretz
+    - travestiren
+    preterit anterior:
+    - auí travestit
+    - auís travestit
+    - auec travestit
+    - auérem travestit
+    - auéretz travestit
+    - auren travestit
+    futur:
+    - travestirè
+    - travestiràs
+    - travestirà
+    - travestiram
+    - travestiratz
+    - travestiràn
+    futur anterior:
+    - aurè travestit
+    - auràs travestit
+    - aurà travestit
+    - aurem travestit
+    - auretz travestit
+    - auràn travestit
+  subjunctiu:
+    present:
+    - travestiria
+    - travestiries
+    - travestirie
+    - travestiríem
+    - travestiríetz
+    - travestirien
+    passat compausat:
+    - auria travestit
+    - auries travestit
+    - aurie travestit
+    - auríem travestit
+    - auríetz travestit
+    - aurien travestit
+  imperatiu:
+    present:
+    - travestisca
+    - travestisques
+    - travestisque
+    - travestigam
+    - travestigatz
+    - travestisquen
+    passat compausat:
+    - aja travestit
+    - ages travestit
+    - age travestit
+    - ajam travestit
+    - ajatz travestit
+    - agen travestit
+    imperfècte:
+    - travestissa
+    - travestisses
+    - travestisse
+    - travestíssem
+    - travestíssetz
+    - travestissen
+    plus-que-perfècte:
+    - auessa travestit
+    - auesses travestit
+    - auesse travestit
+    - auéssem travestit
+    - auéssetz travestit
+    - auessen travestit
+notes: ''

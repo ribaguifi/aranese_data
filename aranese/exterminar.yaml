@@ -1,0 +1,105 @@
+verb: exterminar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - extermini
+    - extermines
+    - extermine
+    - exterminam
+    - exterminatz
+    - exterminen
+    passat compausat:
+    - è exterminat
+    - as exterminat
+    - a exterminat
+    - auem exterminat
+    - auetz exterminat
+    - an exterminat
+    imperfècte:
+    - exterminaua o exterminava
+    - exterminaues o exterminaves
+    - exterminaue o exterminave
+    - exterminàuem o exterminàvem
+    - exterminàuetz o exterminàvetz
+    - exterminauen o exterminaven
+    plus-que-perfècte:
+    - auia exterminat
+    - auies exterminat
+    - auie exterminat
+    - auíem exterminat
+    - auíetz exterminat
+    - auien exterminat
+    preterit:
+    - exterminè
+    - exterminès o exterminères
+    - exterminèc
+    - exterminèrem
+    - exterminèretz
+    - exterminèren
+    preterit anterior:
+    - auí exterminat
+    - auís exterminat
+    - auec exterminat
+    - auérem exterminat
+    - auéretz exterminat
+    - auren exterminat
+    futur:
+    - exterminarè
+    - exterminaràs
+    - exterminarà
+    - exterminaram
+    - exterminaratz
+    - exterminaràn
+    futur anterior:
+    - aurè exterminat
+    - auràs exterminat
+    - aurà exterminat
+    - aurem exterminat
+    - auretz exterminat
+    - auràn exterminat
+  subjunctiu:
+    present:
+    - exterminaria
+    - exterminaries
+    - exterminarie
+    - exterminaríem
+    - exterminaríetz
+    - exterminarien
+    passat compausat:
+    - auria exterminat
+    - auries exterminat
+    - aurie exterminat
+    - auríem exterminat
+    - auríetz exterminat
+    - aurien exterminat
+  imperatiu:
+    present:
+    - extermina
+    - extermines
+    - extermine
+    - exterminem
+    - exterminetz
+    - exterminen
+    passat compausat:
+    - aja exterminat
+    - ages exterminat
+    - age exterminat
+    - ajam exterminat
+    - ajatz exterminat
+    - agen exterminat
+    imperfècte:
+    - exterminèssa
+    - exterminèsses
+    - exterminèsse
+    - exterminèssem
+    - exterminèssetz
+    - exterminèssen
+    plus-que-perfècte:
+    - auessa exterminat
+    - auesses exterminat
+    - auesse exterminat
+    - auéssem exterminat
+    - auéssetz exterminat
+    - auessen exterminat
+notes: ''

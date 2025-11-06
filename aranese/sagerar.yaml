@@ -1,0 +1,105 @@
+verb: sagerar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - sagèri
+    - sagères
+    - sagère
+    - sageram
+    - sageratz
+    - sagèren
+    passat compausat:
+    - è sagerat
+    - as sagerat
+    - a sagerat
+    - auem sagerat
+    - auetz sagerat
+    - an sagerat
+    imperfècte:
+    - sageraua o sagerava
+    - sageraues o sageraves
+    - sageraue o sagerave
+    - sageràuem o sageràvem
+    - sageràuetz o sageràvetz
+    - sagerauen o sageraven
+    plus-que-perfècte:
+    - auia sagerat
+    - auies sagerat
+    - auie sagerat
+    - auíem sagerat
+    - auíetz sagerat
+    - auien sagerat
+    preterit:
+    - sagerè
+    - sagerès o sagerères
+    - sagerèc
+    - sagerèrem
+    - sagerèretz
+    - sagerèren
+    preterit anterior:
+    - auí sagerat
+    - auís sagerat
+    - auec sagerat
+    - auérem sagerat
+    - auéretz sagerat
+    - auren sagerat
+    futur:
+    - sagerarè
+    - sageraràs
+    - sagerarà
+    - sageraram
+    - sageraratz
+    - sageraràn
+    futur anterior:
+    - aurè sagerat
+    - auràs sagerat
+    - aurà sagerat
+    - aurem sagerat
+    - auretz sagerat
+    - auràn sagerat
+  subjunctiu:
+    present:
+    - sageraria
+    - sageraries
+    - sagerarie
+    - sageraríem
+    - sageraríetz
+    - sagerarien
+    passat compausat:
+    - auria sagerat
+    - auries sagerat
+    - aurie sagerat
+    - auríem sagerat
+    - auríetz sagerat
+    - aurien sagerat
+  imperatiu:
+    present:
+    - sagèra
+    - sagères
+    - sagère
+    - sagerem
+    - sageretz
+    - sagèren
+    passat compausat:
+    - aja sagerat
+    - ages sagerat
+    - age sagerat
+    - ajam sagerat
+    - ajatz sagerat
+    - agen sagerat
+    imperfècte:
+    - sagerèssa
+    - sagerèsses
+    - sagerèsse
+    - sagerèssem
+    - sagerèssetz
+    - sagerèssen
+    plus-que-perfècte:
+    - auessa sagerat
+    - auesses sagerat
+    - auesse sagerat
+    - auéssem sagerat
+    - auéssetz sagerat
+    - auessen sagerat
+notes: ''

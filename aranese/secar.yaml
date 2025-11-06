@@ -1,0 +1,105 @@
+verb: secar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - sequi
+    - seques
+    - seque
+    - secam
+    - secatz
+    - sequen
+    passat compausat:
+    - è secat
+    - as secat
+    - a secat
+    - auem secat
+    - auetz secat
+    - an secat
+    imperfècte:
+    - secaua o secava
+    - secaues o secaves
+    - secaue o secave
+    - secàuem o secàvem
+    - secàuetz o secàvetz
+    - secauen o secaven
+    plus-que-perfècte:
+    - auia secat
+    - auies secat
+    - auie secat
+    - auíem secat
+    - auíetz secat
+    - auien secat
+    preterit:
+    - sequè
+    - sequès o sequères
+    - sequèc
+    - sequèrem
+    - sequèretz
+    - sequèren
+    preterit anterior:
+    - auí secat
+    - auís secat
+    - auec secat
+    - auérem secat
+    - auéretz secat
+    - auren secat
+    futur:
+    - secarè
+    - secaràs
+    - secarà
+    - secaram
+    - secaratz
+    - secaràn
+    futur anterior:
+    - aurè secat
+    - auràs secat
+    - aurà secat
+    - aurem secat
+    - auretz secat
+    - auràn secat
+  subjunctiu:
+    present:
+    - secaria
+    - secaries
+    - secarie
+    - secaríem
+    - secaríetz
+    - secarien
+    passat compausat:
+    - auria secat
+    - auries secat
+    - aurie secat
+    - auríem secat
+    - auríetz secat
+    - aurien secat
+  imperatiu:
+    present:
+    - seca
+    - seques
+    - seque
+    - sequem
+    - sequetz
+    - sequen
+    passat compausat:
+    - aja secat
+    - ages secat
+    - age secat
+    - ajam secat
+    - ajatz secat
+    - agen secat
+    imperfècte:
+    - sequèssa
+    - sequèsses
+    - sequèsse
+    - sequèssem
+    - sequèssetz
+    - sequèssen
+    plus-que-perfècte:
+    - auessa secat
+    - auesses secat
+    - auesse secat
+    - auéssem secat
+    - auéssetz secat
+    - auessen secat
+notes: ''

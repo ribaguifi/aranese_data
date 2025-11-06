@@ -1,0 +1,105 @@
+verb: caducar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - caduqui
+    - caduques
+    - caduque
+    - caducam
+    - caducatz
+    - caduquen
+    passat compausat:
+    - è caducat
+    - as caducat
+    - a caducat
+    - auem caducat
+    - auetz caducat
+    - an caducat
+    imperfècte:
+    - caducaua o caducava
+    - caducaues o caducaves
+    - caducaue o caducave
+    - caducàuem o caducàvem
+    - caducàuetz o caducàvetz
+    - caducauen o caducaven
+    plus-que-perfècte:
+    - auia caducat
+    - auies caducat
+    - auie caducat
+    - auíem caducat
+    - auíetz caducat
+    - auien caducat
+    preterit:
+    - caduquè
+    - caduquès o caduquères
+    - caduquèc
+    - caduquèrem
+    - caduquèretz
+    - caduquèren
+    preterit anterior:
+    - auí caducat
+    - auís caducat
+    - auec caducat
+    - auérem caducat
+    - auéretz caducat
+    - auren caducat
+    futur:
+    - caducarè
+    - caducaràs
+    - caducarà
+    - caducaram
+    - caducaratz
+    - caducaràn
+    futur anterior:
+    - aurè caducat
+    - auràs caducat
+    - aurà caducat
+    - aurem caducat
+    - auretz caducat
+    - auràn caducat
+  subjunctiu:
+    present:
+    - caducaria
+    - caducaries
+    - caducarie
+    - caducaríem
+    - caducaríetz
+    - caducarien
+    passat compausat:
+    - auria caducat
+    - auries caducat
+    - aurie caducat
+    - auríem caducat
+    - auríetz caducat
+    - aurien caducat
+  imperatiu:
+    present:
+    - caduca
+    - caduques
+    - caduque
+    - caduquem
+    - caduquetz
+    - caduquen
+    passat compausat:
+    - aja caducat
+    - ages caducat
+    - age caducat
+    - ajam caducat
+    - ajatz caducat
+    - agen caducat
+    imperfècte:
+    - caduquèssa
+    - caduquèsses
+    - caduquèsse
+    - caduquèssem
+    - caduquèssetz
+    - caduquèssen
+    plus-que-perfècte:
+    - auessa caducat
+    - auesses caducat
+    - auesse caducat
+    - auéssem caducat
+    - auéssetz caducat
+    - auessen caducat
+notes: ''

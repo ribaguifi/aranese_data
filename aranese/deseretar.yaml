@@ -1,0 +1,105 @@
+verb: deseretar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desereti
+    - deseretes
+    - deserete
+    - deseretam
+    - deseretatz
+    - desereten
+    passat compausat:
+    - è deseretat
+    - as deseretat
+    - a deseretat
+    - auem deseretat
+    - auetz deseretat
+    - an deseretat
+    imperfècte:
+    - deseretaua o deseretava
+    - deseretaues o deseretaves
+    - deseretaue o deseretave
+    - deseretàuem o deseretàvem
+    - deseretàuetz o deseretàvetz
+    - deseretauen o deseretaven
+    plus-que-perfècte:
+    - auia deseretat
+    - auies deseretat
+    - auie deseretat
+    - auíem deseretat
+    - auíetz deseretat
+    - auien deseretat
+    preterit:
+    - deseretè
+    - deseretès o deseretères
+    - deseretèc
+    - deseretèrem
+    - deseretèretz
+    - deseretèren
+    preterit anterior:
+    - auí deseretat
+    - auís deseretat
+    - auec deseretat
+    - auérem deseretat
+    - auéretz deseretat
+    - auren deseretat
+    futur:
+    - deseretarè
+    - deseretaràs
+    - deseretarà
+    - deseretaram
+    - deseretaratz
+    - deseretaràn
+    futur anterior:
+    - aurè deseretat
+    - auràs deseretat
+    - aurà deseretat
+    - aurem deseretat
+    - auretz deseretat
+    - auràn deseretat
+  subjunctiu:
+    present:
+    - deseretaria
+    - deseretaries
+    - deseretarie
+    - deseretaríem
+    - deseretaríetz
+    - deseretarien
+    passat compausat:
+    - auria deseretat
+    - auries deseretat
+    - aurie deseretat
+    - auríem deseretat
+    - auríetz deseretat
+    - aurien deseretat
+  imperatiu:
+    present:
+    - desereta
+    - deseretes
+    - deserete
+    - deseretem
+    - deseretetz
+    - desereten
+    passat compausat:
+    - aja deseretat
+    - ages deseretat
+    - age deseretat
+    - ajam deseretat
+    - ajatz deseretat
+    - agen deseretat
+    imperfècte:
+    - deseretèssa
+    - deseretèsses
+    - deseretèsse
+    - deseretèssem
+    - deseretèssetz
+    - deseretèssen
+    plus-que-perfècte:
+    - auessa deseretat
+    - auesses deseretat
+    - auesse deseretat
+    - auéssem deseretat
+    - auéssetz deseretat
+    - auessen deseretat
+notes: ''

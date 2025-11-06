@@ -1,0 +1,105 @@
+verb: estroncar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - estronqui
+    - estronques
+    - estronque
+    - estroncam
+    - estroncatz
+    - estronquen
+    passat compausat:
+    - è estroncat
+    - as estroncat
+    - a estroncat
+    - auem estroncat
+    - auetz estroncat
+    - an estroncat
+    imperfècte:
+    - estroncaua o estroncava
+    - estroncaues o estroncaves
+    - estroncaue o estroncave
+    - estroncàuem o estroncàvem
+    - estroncàuetz o estroncàvetz
+    - estroncauen o estroncaven
+    plus-que-perfècte:
+    - auia estroncat
+    - auies estroncat
+    - auie estroncat
+    - auíem estroncat
+    - auíetz estroncat
+    - auien estroncat
+    preterit:
+    - estronquè
+    - estronquès o estronquères
+    - estronquèc
+    - estronquèrem
+    - estronquèretz
+    - estronquèren
+    preterit anterior:
+    - auí estroncat
+    - auís estroncat
+    - auec estroncat
+    - auérem estroncat
+    - auéretz estroncat
+    - auren estroncat
+    futur:
+    - estroncarè
+    - estroncaràs
+    - estroncarà
+    - estroncaram
+    - estroncaratz
+    - estroncaràn
+    futur anterior:
+    - aurè estroncat
+    - auràs estroncat
+    - aurà estroncat
+    - aurem estroncat
+    - auretz estroncat
+    - auràn estroncat
+  subjunctiu:
+    present:
+    - estroncaria
+    - estroncaries
+    - estroncarie
+    - estroncaríem
+    - estroncaríetz
+    - estroncarien
+    passat compausat:
+    - auria estroncat
+    - auries estroncat
+    - aurie estroncat
+    - auríem estroncat
+    - auríetz estroncat
+    - aurien estroncat
+  imperatiu:
+    present:
+    - estronca
+    - estronques
+    - estronque
+    - estronquem
+    - estronquetz
+    - estronquen
+    passat compausat:
+    - aja estroncat
+    - ages estroncat
+    - age estroncat
+    - ajam estroncat
+    - ajatz estroncat
+    - agen estroncat
+    imperfècte:
+    - estronquèssa
+    - estronquèsses
+    - estronquèsse
+    - estronquèssem
+    - estronquèssetz
+    - estronquèssen
+    plus-que-perfècte:
+    - auessa estroncat
+    - auesses estroncat
+    - auesse estroncat
+    - auéssem estroncat
+    - auéssetz estroncat
+    - auessen estroncat
+notes: ''

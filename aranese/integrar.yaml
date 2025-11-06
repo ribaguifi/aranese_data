@@ -1,0 +1,105 @@
+verb: integrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - intègri
+    - intègres
+    - intègre
+    - integram
+    - integratz
+    - intègren
+    passat compausat:
+    - è integrat
+    - as integrat
+    - a integrat
+    - auem integrat
+    - auetz integrat
+    - an integrat
+    imperfècte:
+    - integraua o integrava
+    - integraues o integraves
+    - integraue o integrave
+    - integràuem o integràvem
+    - integràuetz o integràvetz
+    - integrauen o integraven
+    plus-que-perfècte:
+    - auia integrat
+    - auies integrat
+    - auie integrat
+    - auíem integrat
+    - auíetz integrat
+    - auien integrat
+    preterit:
+    - integrè
+    - integrès o integrères
+    - integrèc
+    - integrèrem
+    - integrèretz
+    - integrèren
+    preterit anterior:
+    - auí integrat
+    - auís integrat
+    - auec integrat
+    - auérem integrat
+    - auéretz integrat
+    - auren integrat
+    futur:
+    - integrarè
+    - integraràs
+    - integrarà
+    - integraram
+    - integraratz
+    - integraràn
+    futur anterior:
+    - aurè integrat
+    - auràs integrat
+    - aurà integrat
+    - aurem integrat
+    - auretz integrat
+    - auràn integrat
+  subjunctiu:
+    present:
+    - integraria
+    - integraries
+    - integrarie
+    - integraríem
+    - integraríetz
+    - integrarien
+    passat compausat:
+    - auria integrat
+    - auries integrat
+    - aurie integrat
+    - auríem integrat
+    - auríetz integrat
+    - aurien integrat
+  imperatiu:
+    present:
+    - intègra
+    - intègres
+    - intègre
+    - integrem
+    - integretz
+    - intègren
+    passat compausat:
+    - aja integrat
+    - ages integrat
+    - age integrat
+    - ajam integrat
+    - ajatz integrat
+    - agen integrat
+    imperfècte:
+    - integrèssa
+    - integrèsses
+    - integrèsse
+    - integrèssem
+    - integrèssetz
+    - integrèssen
+    plus-que-perfècte:
+    - auessa integrat
+    - auesses integrat
+    - auesse integrat
+    - auéssem integrat
+    - auéssetz integrat
+    - auessen integrat
+notes: ''

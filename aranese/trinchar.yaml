@@ -1,0 +1,105 @@
+verb: trinchar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - trinchi
+    - trinches
+    - trinche
+    - trincham
+    - trinchatz
+    - trinchen
+    passat compausat:
+    - è trinchat
+    - as trinchat
+    - a trinchat
+    - auem trinchat
+    - auetz trinchat
+    - an trinchat
+    imperfècte:
+    - trinchaua o trinchava
+    - trinchaues o trinchaves
+    - trinchaue o trinchave
+    - trinchàuem o trinchàvem
+    - trinchàuetz o trinchàvetz
+    - trinchauen o trinchaven
+    plus-que-perfècte:
+    - auia trinchat
+    - auies trinchat
+    - auie trinchat
+    - auíem trinchat
+    - auíetz trinchat
+    - auien trinchat
+    preterit:
+    - trinchè
+    - trinchès o trinchères
+    - trinchèc
+    - trinchèrem
+    - trinchèretz
+    - trinchèren
+    preterit anterior:
+    - auí trinchat
+    - auís trinchat
+    - auec trinchat
+    - auérem trinchat
+    - auéretz trinchat
+    - auren trinchat
+    futur:
+    - trincharè
+    - trincharàs
+    - trincharà
+    - trincharam
+    - trincharatz
+    - trincharàn
+    futur anterior:
+    - aurè trinchat
+    - auràs trinchat
+    - aurà trinchat
+    - aurem trinchat
+    - auretz trinchat
+    - auràn trinchat
+  subjunctiu:
+    present:
+    - trincharia
+    - trincharies
+    - trincharie
+    - trincharíem
+    - trincharíetz
+    - trincharien
+    passat compausat:
+    - auria trinchat
+    - auries trinchat
+    - aurie trinchat
+    - auríem trinchat
+    - auríetz trinchat
+    - aurien trinchat
+  imperatiu:
+    present:
+    - trincha
+    - trinches
+    - trinche
+    - trinchem
+    - trinchetz
+    - trinchen
+    passat compausat:
+    - aja trinchat
+    - ages trinchat
+    - age trinchat
+    - ajam trinchat
+    - ajatz trinchat
+    - agen trinchat
+    imperfècte:
+    - trinchèssa
+    - trinchèsses
+    - trinchèsse
+    - trinchèssem
+    - trinchèssetz
+    - trinchèssen
+    plus-que-perfècte:
+    - auessa trinchat
+    - auesses trinchat
+    - auesse trinchat
+    - auéssem trinchat
+    - auéssetz trinchat
+    - auessen trinchat
+notes: ''

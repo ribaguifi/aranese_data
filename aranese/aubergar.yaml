@@ -1,0 +1,105 @@
+verb: aubergar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aubèrgui
+    - aubèrgues
+    - aubèrgue
+    - aubergam
+    - aubergatz
+    - aubèrguen
+    passat compausat:
+    - è aubergat
+    - as aubergat
+    - a aubergat
+    - auem aubergat
+    - auetz aubergat
+    - an aubergat
+    imperfècte:
+    - aubergaua o aubergava
+    - aubergaues o aubergaves
+    - aubergaue o aubergave
+    - aubergàuem o aubergàvem
+    - aubergàuetz o aubergàvetz
+    - aubergauen o aubergaven
+    plus-que-perfècte:
+    - auia aubergat
+    - auies aubergat
+    - auie aubergat
+    - auíem aubergat
+    - auíetz aubergat
+    - auien aubergat
+    preterit:
+    - auberguè
+    - auberguès o auberguères
+    - auberguèc
+    - auberguèm
+    - auberguètz
+    - auberguèren
+    preterit anterior:
+    - auí aubergat
+    - auís aubergat
+    - auec aubergat
+    - auérem aubergat
+    - auéretz aubergat
+    - auren aubergat
+    futur:
+    - aubergarè
+    - aubergaràs
+    - aubergarà
+    - aubergaram
+    - aubergaratz
+    - aubergaràn
+    futur anterior:
+    - aurè aubergat
+    - auràs aubergat
+    - aurà aubergat
+    - aurem aubergat
+    - auretz aubergat
+    - auràn aubergat
+  subjunctiu:
+    present:
+    - aubergaria
+    - aubergaries
+    - aubergarie
+    - aubergaríem
+    - aubergaríetz
+    - aubergarien
+    passat compausat:
+    - auria aubergat
+    - auries aubergat
+    - aurie aubergat
+    - auríem aubergat
+    - auríetz aubergat
+    - aurien aubergat
+  imperatiu:
+    present:
+    - aubèrga
+    - aubèrgues
+    - aubèrgue
+    - auberguem
+    - auberguetz
+    - aubèrguen
+    passat compausat:
+    - aja aubergat
+    - ages aubergat
+    - age aubergat
+    - ajam aubergat
+    - ajatz aubergat
+    - agen aubergat
+    imperfècte:
+    - auberguèssa
+    - auberguèsses
+    - auberguèsse
+    - auberguèssem
+    - auberguèssetz
+    - auberguèssen
+    plus-que-perfècte:
+    - auessa aubergat
+    - auesses aubergat
+    - auesse aubergat
+    - auéssem aubergat
+    - auéssetz aubergat
+    - auessen aubergat
+notes: ''

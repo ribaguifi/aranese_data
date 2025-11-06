@@ -1,0 +1,105 @@
+verb: retornar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - retorni
+    - retornes
+    - retorne
+    - retornam
+    - retornatz
+    - retornen
+    passat compausat:
+    - è retornat
+    - as retornat
+    - a retornat
+    - auem retornat
+    - auetz retornat
+    - an retornat
+    imperfècte:
+    - retornaua o retornava
+    - retornaues o retornaves
+    - retornaue o retornave
+    - retornàuem o retornàvem
+    - retornàuetz o retornàvetz
+    - retornauen o retornaven
+    plus-que-perfècte:
+    - auia retornat
+    - auies retornat
+    - auie retornat
+    - auíem retornat
+    - auíetz retornat
+    - auien retornat
+    preterit:
+    - retornè
+    - retornès o retornères
+    - retornèc
+    - retornèrem
+    - retornèretz
+    - retornèren
+    preterit anterior:
+    - auí retornat
+    - auís retornat
+    - auec retornat
+    - auérem retornat
+    - auéretz retornat
+    - auren retornat
+    futur:
+    - retornarè
+    - retornaràs
+    - retornarà
+    - retornaram
+    - retornaratz
+    - retornaràn
+    futur anterior:
+    - aurè retornat
+    - auràs retornat
+    - aurà retornat
+    - aurem retornat
+    - auretz retornat
+    - auràn retornat
+  subjunctiu:
+    present:
+    - retornaria
+    - retornaries
+    - retornarie
+    - retornaríem
+    - retornaríetz
+    - retornarien
+    passat compausat:
+    - auria retornat
+    - auries retornat
+    - aurie retornat
+    - auríem retornat
+    - auríetz retornat
+    - aurien retornat
+  imperatiu:
+    present:
+    - retorna
+    - retornes
+    - retorne
+    - retornem
+    - retornetz
+    - retornen
+    passat compausat:
+    - aja retornat
+    - ages retornat
+    - age retornat
+    - ajam retornat
+    - ajatz retornat
+    - agen retornat
+    imperfècte:
+    - retornèssa
+    - retornèsses
+    - retornèsse
+    - retornèssem
+    - retornèssetz
+    - retornèssen
+    plus-que-perfècte:
+    - auessa retornat
+    - auesses retornat
+    - auesse retornat
+    - auéssem retornat
+    - auéssetz retornat
+    - auessen retornat
+notes: ''

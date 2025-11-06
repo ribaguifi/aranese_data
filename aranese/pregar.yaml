@@ -1,0 +1,105 @@
+verb: pregar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - prègui
+    - prègues
+    - prègue
+    - pregam
+    - pregatz
+    - prèguen
+    passat compausat:
+    - è pregat
+    - as pregat
+    - a pregat
+    - auem pregat
+    - auetz pregat
+    - an pregat
+    imperfècte:
+    - pregaua o pregava
+    - pregaues o pregaves
+    - pregaue o pregave
+    - pregàuem o pregàvem
+    - pregàuetz o pregàvetz
+    - pregauen o pregaven
+    plus-que-perfècte:
+    - auia pregat
+    - auies pregat
+    - auie pregat
+    - auíem pregat
+    - auíetz pregat
+    - auien pregat
+    preterit:
+    - preguè
+    - preguès o preguères
+    - preguèc
+    - preguèm
+    - preguètz
+    - preguèren
+    preterit anterior:
+    - auí pregat
+    - auís pregat
+    - auec pregat
+    - auérem pregat
+    - auéretz pregat
+    - auren pregat
+    futur:
+    - pregarè
+    - pregaràs
+    - pregarà
+    - pregaram
+    - pregaratz
+    - pregaràn
+    futur anterior:
+    - aurè pregat
+    - auràs pregat
+    - aurà pregat
+    - aurem pregat
+    - auretz pregat
+    - auràn pregat
+  imperatiu:
+    present:
+    - prèga
+    - prègues
+    - prègue
+    - preguem
+    - preguetz
+    - prèguen
+    passat compausat:
+    - aja pregat
+    - ages pregat
+    - age pregat
+    - ajam pregat
+    - ajatz pregat
+    - agen pregat
+    imperfècte:
+    - preguèssa
+    - preguèsses
+    - preguèsse
+    - preguèssem
+    - preguèssetz
+    - preguèssen
+    plus-que-perfècte:
+    - auessa pregat
+    - auesses pregat
+    - auesse pregat
+    - auéssem pregat
+    - auéssetz pregat
+    - auessen pregat
+  subjunctiu:
+    present:
+    - pregaria
+    - pregaries
+    - pregarie
+    - pregaríem
+    - pregaríetz
+    - pregarien
+    passat compausat:
+    - auria pregat
+    - auries pregat
+    - aurie pregat
+    - auríem pregat
+    - auríetz pregat
+    - aurien pregat
+notes: ''

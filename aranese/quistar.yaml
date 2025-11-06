@@ -1,0 +1,105 @@
+verb: quistar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - quisti
+    - quistes
+    - quiste
+    - quistam
+    - quistatz
+    - quisten
+    passat compausat:
+    - è quistat
+    - as quistat
+    - a quistat
+    - auem quistat
+    - auetz quistat
+    - an quistat
+    imperfècte:
+    - quistaua o quistava
+    - quistaues o quistaves
+    - quistaue o quistave
+    - quistàuem o quistàvem
+    - quistàuetz o quistàvetz
+    - quistauen o quistaven
+    plus-que-perfècte:
+    - auia quistat
+    - auies quistat
+    - auie quistat
+    - auíem quistat
+    - auíetz quistat
+    - auien quistat
+    preterit:
+    - quistè
+    - quistès o quistères
+    - quistèc
+    - quistèrem
+    - quistèretz
+    - quistèren
+    preterit anterior:
+    - auí quistat
+    - auís quistat
+    - auec quistat
+    - auérem quistat
+    - auéretz quistat
+    - auren quistat
+    futur:
+    - quistarè
+    - quistaràs
+    - quistarà
+    - quistaram
+    - quistaratz
+    - quistaràn
+    futur anterior:
+    - aurè quistat
+    - auràs quistat
+    - aurà quistat
+    - aurem quistat
+    - auretz quistat
+    - auràn quistat
+  subjunctiu:
+    present:
+    - quistaria
+    - quistaries
+    - quistarie
+    - quistaríem
+    - quistaríetz
+    - quistarien
+    passat compausat:
+    - auria quistat
+    - auries quistat
+    - aurie quistat
+    - auríem quistat
+    - auríetz quistat
+    - aurien quistat
+  imperatiu:
+    present:
+    - quista
+    - quistes
+    - quiste
+    - quistem
+    - quistetz
+    - quisten
+    passat compausat:
+    - aja quistat
+    - ages quistat
+    - age quistat
+    - ajam quistat
+    - ajatz quistat
+    - agen quistat
+    imperfècte:
+    - quistèssa
+    - quistèsses
+    - quistèsse
+    - quistèssem
+    - quistèssetz
+    - quistèssen
+    plus-que-perfècte:
+    - auessa quistat
+    - auesses quistat
+    - auesse quistat
+    - auéssem quistat
+    - auéssetz quistat
+    - auessen quistat
+notes: ''

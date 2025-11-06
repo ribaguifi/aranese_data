@@ -1,0 +1,105 @@
+verb: formular
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - formuli
+    - formules
+    - formule
+    - formulam
+    - formulatz
+    - formulen
+    passat compausat:
+    - è formulat
+    - as formulat
+    - a formulat
+    - auem formulat
+    - auetz formulat
+    - an formulat
+    imperfècte:
+    - formulaua o formulava
+    - formulaues o formulaves
+    - formulaue o formulave
+    - formulàuem o formulàvem
+    - formulàuetz o formulàvetz
+    - formulauen o formulaven
+    plus-que-perfècte:
+    - auia formulat
+    - auies formulat
+    - auie formulat
+    - auíem formulat
+    - auíetz formulat
+    - auien formulat
+    preterit:
+    - formulè
+    - formulès o formulères
+    - formulèc
+    - formulèrem
+    - formulèretz
+    - formulèren
+    preterit anterior:
+    - auí formulat
+    - auís formulat
+    - auec formulat
+    - auérem formulat
+    - auéretz formulat
+    - auren formulat
+    futur:
+    - formularè
+    - formularàs
+    - formularà
+    - formularam
+    - formularatz
+    - formularàn
+    futur anterior:
+    - aurè formulat
+    - auràs formulat
+    - aurà formulat
+    - aurem formulat
+    - auretz formulat
+    - auràn formulat
+  subjunctiu:
+    present:
+    - formularia
+    - formularies
+    - formularie
+    - formularíem
+    - formularíetz
+    - formularien
+    passat compausat:
+    - auria formulat
+    - auries formulat
+    - aurie formulat
+    - auríem formulat
+    - auríetz formulat
+    - aurien formulat
+  imperatiu:
+    present:
+    - formula
+    - formules
+    - formule
+    - formulem
+    - formuletz
+    - formulen
+    passat compausat:
+    - aja formulat
+    - ages formulat
+    - age formulat
+    - ajam formulat
+    - ajatz formulat
+    - agen formulat
+    imperfècte:
+    - formulèssa
+    - formulèsses
+    - formulèsse
+    - formulèssem
+    - formulèssetz
+    - formulèssen
+    plus-que-perfècte:
+    - auessa formulat
+    - auesses formulat
+    - auesse formulat
+    - auéssem formulat
+    - auéssetz formulat
+    - auessen formulat
+notes: ''

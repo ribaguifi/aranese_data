@@ -1,0 +1,105 @@
+verb: expausar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - expausi
+    - expauses
+    - expause
+    - expausam
+    - expausatz
+    - expausen
+    passat compausat:
+    - è expausat
+    - as expausat
+    - a expausat
+    - auem expausat
+    - auetz expausat
+    - an expausat
+    imperfècte:
+    - expausaua o expausava
+    - expausaues o expausaves
+    - expausaue o expausave
+    - expausàuem o expausàvem
+    - expausàuetz o expausàvetz
+    - expausauen o expausaven
+    plus-que-perfècte:
+    - auia expausat
+    - auies expausat
+    - auie expausat
+    - auíem expausat
+    - auíetz expausat
+    - auien expausat
+    preterit:
+    - expausè
+    - expausès o expausères
+    - expausèc
+    - expausèrem
+    - expausèretz
+    - expausèren
+    preterit anterior:
+    - auí expausat
+    - auís expausat
+    - auec expausat
+    - auérem expausat
+    - auéretz expausat
+    - auren expausat
+    futur:
+    - expausarè
+    - expausaràs
+    - expausarà
+    - expausaram
+    - expausaratz
+    - expausaràn
+    futur anterior:
+    - aurè expausat
+    - auràs expausat
+    - aurà expausat
+    - aurem expausat
+    - auretz expausat
+    - auràn expausat
+  subjunctiu:
+    present:
+    - expausaria
+    - expausaries
+    - expausarie
+    - expausaríem
+    - expausaríetz
+    - expausarien
+    passat compausat:
+    - auria expausat
+    - auries expausat
+    - aurie expausat
+    - auríem expausat
+    - auríetz expausat
+    - aurien expausat
+  imperatiu:
+    present:
+    - expausa
+    - expauses
+    - expause
+    - expausem
+    - expausetz
+    - expausen
+    passat compausat:
+    - aja expausat
+    - ages expausat
+    - age expausat
+    - ajam expausat
+    - ajatz expausat
+    - agen expausat
+    imperfècte:
+    - expausèssa
+    - expausèsses
+    - expausèsse
+    - expausèssem
+    - expausèssetz
+    - expausèssen
+    plus-que-perfècte:
+    - auessa expausat
+    - auesses expausat
+    - auesse expausat
+    - auéssem expausat
+    - auéssetz expausat
+    - auessen expausat
+notes: ''

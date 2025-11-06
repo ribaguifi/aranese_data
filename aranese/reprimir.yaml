@@ -1,0 +1,105 @@
+verb: reprimir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - reprimisqui
+    - reprimisses
+    - reprimís
+    - reprimim
+    - reprimitz
+    - reprimissen
+    passat compausat:
+    - è reprimit
+    - as reprimit
+    - a reprimit
+    - auem reprimit
+    - auetz reprimit
+    - an reprimit
+    imperfècte:
+    - reprimia o reprimiva
+    - reprimies o reprimives
+    - reprimie o reprimive
+    - reprimíem o reprimívem
+    - reprimíetz o reprimívetz
+    - reprimien o reprimiven
+    plus-que-perfècte:
+    - auia reprimit
+    - auies reprimit
+    - auie reprimit
+    - auíem reprimit
+    - auíetz reprimit
+    - auien reprimit
+    preterit:
+    - reprimí
+    - reprimís o reprimires
+    - reprimic
+    - reprimírem
+    - reprimíretz
+    - reprimiren
+    preterit anterior:
+    - auí reprimit
+    - auís reprimit
+    - auec reprimit
+    - auérem reprimit
+    - auéretz reprimit
+    - auren reprimit
+    futur:
+    - reprimirè
+    - reprimiràs
+    - reprimirà
+    - reprimiram
+    - reprimiratz
+    - reprimiràn
+    futur anterior:
+    - aurè reprimit
+    - auràs reprimit
+    - aurà reprimit
+    - aurem reprimit
+    - auretz reprimit
+    - auràn reprimit
+  subjunctiu:
+    present:
+    - reprimiria
+    - reprimiries
+    - reprimirie
+    - reprimiríem
+    - reprimiríetz
+    - reprimirien
+    passat compausat:
+    - auria reprimit
+    - auries reprimit
+    - aurie reprimit
+    - auríem reprimit
+    - auríetz reprimit
+    - aurien reprimit
+  imperatiu:
+    present:
+    - reprimisca
+    - reprimisques
+    - reprimisque
+    - reprimigam
+    - reprimigatz
+    - reprimisquen
+    passat compausat:
+    - aja reprimit
+    - ages reprimit
+    - age reprimit
+    - ajam reprimit
+    - ajatz reprimit
+    - agen reprimit
+    imperfècte:
+    - reprimissa
+    - reprimisses
+    - reprimisse
+    - reprimíssem
+    - reprimíssetz
+    - reprimissen
+    plus-que-perfècte:
+    - auessa reprimit
+    - auesses reprimit
+    - auesse reprimit
+    - auéssem reprimit
+    - auéssetz reprimit
+    - auessen reprimit
+notes: ''

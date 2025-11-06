@@ -1,0 +1,105 @@
+verb: simplificar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - simplifiqui
+    - simplifiques
+    - simplifique
+    - simplificam
+    - simplificatz
+    - simplifiquen
+    passat compausat:
+    - è simplificat
+    - as simplificat
+    - a simplificat
+    - auem simplificat
+    - auetz simplificat
+    - an simplificat
+    imperfècte:
+    - simplificaua o simplificava
+    - simplificaues o simplificaves
+    - simplificaue o simplificave
+    - simplificàuem o simplificàvem
+    - simplificàuetz o simplificàvetz
+    - simplificauen o simplificaven
+    plus-que-perfècte:
+    - auia simplificat
+    - auies simplificat
+    - auie simplificat
+    - auíem simplificat
+    - auíetz simplificat
+    - auien simplificat
+    preterit:
+    - simplifiquè
+    - simplifiquès o simplifiquères
+    - simplifiquèc
+    - simplifiquèrem
+    - simplifiquèretz
+    - simplifiquèren
+    preterit anterior:
+    - auí simplificat
+    - auís simplificat
+    - auec simplificat
+    - auérem simplificat
+    - auéretz simplificat
+    - auren simplificat
+    futur:
+    - simplificarè
+    - simplificaràs
+    - simplificarà
+    - simplificaram
+    - simplificaratz
+    - simplificaràn
+    futur anterior:
+    - aurè simplificat
+    - auràs simplificat
+    - aurà simplificat
+    - aurem simplificat
+    - auretz simplificat
+    - auràn simplificat
+  subjunctiu:
+    present:
+    - simplificaria
+    - simplificaries
+    - simplificarie
+    - simplificaríem
+    - simplificaríetz
+    - simplificarien
+    passat compausat:
+    - auria simplificat
+    - auries simplificat
+    - aurie simplificat
+    - auríem simplificat
+    - auríetz simplificat
+    - aurien simplificat
+  imperatiu:
+    present:
+    - simplifica
+    - simplifiques
+    - simplifique
+    - simplifiquem
+    - simplifiquetz
+    - simplifiquen
+    passat compausat:
+    - aja simplificat
+    - ages simplificat
+    - age simplificat
+    - ajam simplificat
+    - ajatz simplificat
+    - agen simplificat
+    imperfècte:
+    - simplifiquèssa
+    - simplifiquèsses
+    - simplifiquèsse
+    - simplifiquèssem
+    - simplifiquèssetz
+    - simplifiquèssen
+    plus-que-perfècte:
+    - auessa simplificat
+    - auesses simplificat
+    - auesse simplificat
+    - auéssem simplificat
+    - auéssetz simplificat
+    - auessen simplificat
+notes: ''

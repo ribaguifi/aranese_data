@@ -1,0 +1,105 @@
+verb: petar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - peti
+    - petes
+    - pete
+    - petam
+    - petatz
+    - peten
+    passat compausat:
+    - è petat
+    - as petat
+    - a petat
+    - auem petat
+    - auetz petat
+    - an petat
+    imperfècte:
+    - petaua o petava
+    - petaues o petaves
+    - petaue o petave
+    - petàuem o petàvem
+    - petàuetz o petàvetz
+    - petauen o petaven
+    plus-que-perfècte:
+    - auia petat
+    - auies petat
+    - auie petat
+    - auíem petat
+    - auíetz petat
+    - auien petat
+    preterit:
+    - petè
+    - petès o petères
+    - petèc
+    - petèrem
+    - petèretz
+    - petèren
+    preterit anterior:
+    - auí petat
+    - auís petat
+    - auec petat
+    - auérem petat
+    - auéretz petat
+    - auren petat
+    futur:
+    - petarè
+    - petaràs
+    - petarà
+    - petaram
+    - petaratz
+    - petaràn
+    futur anterior:
+    - aurè petat
+    - auràs petat
+    - aurà petat
+    - aurem petat
+    - auretz petat
+    - auràn petat
+  subjunctiu:
+    present:
+    - petaria
+    - petaries
+    - petarie
+    - petaríem
+    - petaríetz
+    - petarien
+    passat compausat:
+    - auria petat
+    - auries petat
+    - aurie petat
+    - auríem petat
+    - auríetz petat
+    - aurien petat
+  imperatiu:
+    present:
+    - peta
+    - petes
+    - pete
+    - petem
+    - petetz
+    - peten
+    passat compausat:
+    - aja petat
+    - ages petat
+    - age petat
+    - ajam petat
+    - ajatz petat
+    - agen petat
+    imperfècte:
+    - petèssa
+    - petèsses
+    - petèsse
+    - petèssem
+    - petèssetz
+    - petèssen
+    plus-que-perfècte:
+    - auessa petat
+    - auesses petat
+    - auesse petat
+    - auéssem petat
+    - auéssetz petat
+    - auessen petat
+notes: ''

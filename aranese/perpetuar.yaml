@@ -1,0 +1,105 @@
+verb: perpetuar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - perpetui
+    - perpetues
+    - perpetue
+    - perpetuam
+    - perpetuatz
+    - perpetuen
+    passat compausat:
+    - è perpetuat
+    - as perpetuat
+    - a perpetuat
+    - auem perpetuat
+    - auetz perpetuat
+    - an perpetuat
+    imperfècte:
+    - perpetuaua o perpetuava
+    - perpetuaues o perpetuaves
+    - perpetuaue o perpetuave
+    - perpetuàuem o perpetuàvem
+    - perpetuàuetz o perpetuàvetz
+    - perpetuauen o perpetuaven
+    plus-que-perfècte:
+    - auia perpetuat
+    - auies perpetuat
+    - auie perpetuat
+    - auíem perpetuat
+    - auíetz perpetuat
+    - auien perpetuat
+    preterit:
+    - perpetuè
+    - perpetuès o perpetuères
+    - perpetuèc
+    - perpetuèrem
+    - perpetuèretz
+    - perpetuèren
+    preterit anterior:
+    - auí perpetuat
+    - auís perpetuat
+    - auec perpetuat
+    - auérem perpetuat
+    - auéretz perpetuat
+    - auren perpetuat
+    futur:
+    - perpetuarè
+    - perpetuaràs
+    - perpetuarà
+    - perpetuaram
+    - perpetuaratz
+    - perpetuaràn
+    futur anterior:
+    - aurè perpetuat
+    - auràs perpetuat
+    - aurà perpetuat
+    - aurem perpetuat
+    - auretz perpetuat
+    - auràn perpetuat
+  subjunctiu:
+    present:
+    - perpetuaria
+    - perpetuaries
+    - perpetuarie
+    - perpetuaríem
+    - perpetuaríetz
+    - perpetuarien
+    passat compausat:
+    - auria perpetuat
+    - auries perpetuat
+    - aurie perpetuat
+    - auríem perpetuat
+    - auríetz perpetuat
+    - aurien perpetuat
+  imperatiu:
+    present:
+    - perpetua
+    - perpetues
+    - perpetue
+    - perpetuem
+    - perpetuetz
+    - perpetuen
+    passat compausat:
+    - aja perpetuat
+    - ages perpetuat
+    - age perpetuat
+    - ajam perpetuat
+    - ajatz perpetuat
+    - agen perpetuat
+    imperfècte:
+    - perpetuèssa
+    - perpetuèsses
+    - perpetuèsse
+    - perpetuèssem
+    - perpetuèssetz
+    - perpetuèssen
+    plus-que-perfècte:
+    - auessa perpetuat
+    - auesses perpetuat
+    - auesse perpetuat
+    - auéssem perpetuat
+    - auéssetz perpetuat
+    - auessen perpetuat
+notes: ''

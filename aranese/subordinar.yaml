@@ -1,0 +1,105 @@
+verb: subordinar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - subordini
+    - subordines
+    - subordine
+    - subordinam
+    - subordinatz
+    - subordinen
+    passat compausat:
+    - è subordinat
+    - as subordinat
+    - a subordinat
+    - auem subordinat
+    - auetz subordinat
+    - an subordinat
+    imperfècte:
+    - subordinaua o subordinava
+    - subordinaues o subordinaves
+    - subordinaue o subordinave
+    - subordinàuem o subordinàvem
+    - subordinàuetz o subordinàvetz
+    - subordinauen o subordinaven
+    plus-que-perfècte:
+    - auia subordinat
+    - auies subordinat
+    - auie subordinat
+    - auíem subordinat
+    - auíetz subordinat
+    - auien subordinat
+    preterit:
+    - subordinè
+    - subordinès o subordinères
+    - subordinèc
+    - subordinèrem
+    - subordinèretz
+    - subordinèren
+    preterit anterior:
+    - auí subordinat
+    - auís subordinat
+    - auec subordinat
+    - auérem subordinat
+    - auéretz subordinat
+    - auren subordinat
+    futur:
+    - subordinarè
+    - subordinaràs
+    - subordinarà
+    - subordinaram
+    - subordinaratz
+    - subordinaràn
+    futur anterior:
+    - aurè subordinat
+    - auràs subordinat
+    - aurà subordinat
+    - aurem subordinat
+    - auretz subordinat
+    - auràn subordinat
+  subjunctiu:
+    present:
+    - subordinaria
+    - subordinaries
+    - subordinarie
+    - subordinaríem
+    - subordinaríetz
+    - subordinarien
+    passat compausat:
+    - auria subordinat
+    - auries subordinat
+    - aurie subordinat
+    - auríem subordinat
+    - auríetz subordinat
+    - aurien subordinat
+  imperatiu:
+    present:
+    - subordina
+    - subordines
+    - subordine
+    - subordinem
+    - subordinetz
+    - subordinen
+    passat compausat:
+    - aja subordinat
+    - ages subordinat
+    - age subordinat
+    - ajam subordinat
+    - ajatz subordinat
+    - agen subordinat
+    imperfècte:
+    - subordinèssa
+    - subordinèsses
+    - subordinèsse
+    - subordinèssem
+    - subordinèssetz
+    - subordinèssen
+    plus-que-perfècte:
+    - auessa subordinat
+    - auesses subordinat
+    - auesse subordinat
+    - auéssem subordinat
+    - auéssetz subordinat
+    - auessen subordinat
+notes: ''

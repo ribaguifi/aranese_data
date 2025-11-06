@@ -1,0 +1,105 @@
+verb: laurar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - lauri
+    - laures
+    - laure
+    - lauram
+    - lauratz
+    - lauren
+    passat compausat:
+    - è laurat
+    - as laurat
+    - a laurat
+    - auem laurat
+    - auetz laurat
+    - an laurat
+    imperfècte:
+    - lauraua o laurava
+    - lauraues o lauraves
+    - lauraue o laurave
+    - lauràuem o lauràvem
+    - lauràuetz o lauràvetz
+    - laurauen o lauraven
+    plus-que-perfècte:
+    - auia laurat
+    - auies laurat
+    - auie laurat
+    - auíem laurat
+    - auíetz laurat
+    - auien laurat
+    preterit:
+    - laurè
+    - laurès o laurères
+    - laurèc
+    - laurèrem
+    - laurèretz
+    - laurèren
+    preterit anterior:
+    - auí laurat
+    - auís laurat
+    - auec laurat
+    - auérem laurat
+    - auéretz laurat
+    - auren laurat
+    futur:
+    - laurarè
+    - lauraràs
+    - laurarà
+    - lauraram
+    - lauraratz
+    - lauraràn
+    futur anterior:
+    - aurè laurat
+    - auràs laurat
+    - aurà laurat
+    - aurem laurat
+    - auretz laurat
+    - auràn laurat
+  subjunctiu:
+    present:
+    - lauraria
+    - lauraries
+    - laurarie
+    - lauraríem
+    - lauraríetz
+    - laurarien
+    passat compausat:
+    - auria laurat
+    - auries laurat
+    - aurie laurat
+    - auríem laurat
+    - auríetz laurat
+    - aurien laurat
+  imperatiu:
+    present:
+    - laura
+    - laures
+    - laure
+    - laurem
+    - lauretz
+    - lauren
+    passat compausat:
+    - aja laurat
+    - ages laurat
+    - age laurat
+    - ajam laurat
+    - ajatz laurat
+    - agen laurat
+    imperfècte:
+    - laurèssa
+    - laurèsses
+    - laurèsse
+    - laurèssem
+    - laurèssetz
+    - laurèssen
+    plus-que-perfècte:
+    - auessa laurat
+    - auesses laurat
+    - auesse laurat
+    - auéssem laurat
+    - auéssetz laurat
+    - auessen laurat
+notes: ''

@@ -1,0 +1,105 @@
+verb: inculpar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - inculpi
+    - inculpes
+    - inculpe
+    - inculpam
+    - inculpatz
+    - inculpen
+    passat compausat:
+    - è inculpat
+    - as inculpat
+    - a inculpat
+    - auem inculpat
+    - auetz inculpat
+    - an inculpat
+    imperfècte:
+    - inculpaua o inculpava
+    - inculpaues o inculpaves
+    - inculpaue o inculpave
+    - inculpàuem o inculpàvem
+    - inculpàuetz o inculpàvetz
+    - inculpauen o inculpaven
+    plus-que-perfècte:
+    - auia inculpat
+    - auies inculpat
+    - auie inculpat
+    - auíem inculpat
+    - auíetz inculpat
+    - auien inculpat
+    preterit:
+    - inculpè
+    - inculpès o inculpères
+    - inculpèc
+    - inculpèrem
+    - inculpèretz
+    - inculpèren
+    preterit anterior:
+    - auí inculpat
+    - auís inculpat
+    - auec inculpat
+    - auérem inculpat
+    - auéretz inculpat
+    - auren inculpat
+    futur:
+    - inculparè
+    - inculparàs
+    - inculparà
+    - inculparam
+    - inculparatz
+    - inculparàn
+    futur anterior:
+    - aurè inculpat
+    - auràs inculpat
+    - aurà inculpat
+    - aurem inculpat
+    - auretz inculpat
+    - auràn inculpat
+  subjunctiu:
+    present:
+    - inculparia
+    - inculparies
+    - inculparie
+    - inculparíem
+    - inculparíetz
+    - inculparien
+    passat compausat:
+    - auria inculpat
+    - auries inculpat
+    - aurie inculpat
+    - auríem inculpat
+    - auríetz inculpat
+    - aurien inculpat
+  imperatiu:
+    present:
+    - inculpa
+    - inculpes
+    - inculpe
+    - inculpem
+    - inculpetz
+    - inculpen
+    passat compausat:
+    - aja inculpat
+    - ages inculpat
+    - age inculpat
+    - ajam inculpat
+    - ajatz inculpat
+    - agen inculpat
+    imperfècte:
+    - inculpèssa
+    - inculpèsses
+    - inculpèsse
+    - inculpèssem
+    - inculpèssetz
+    - inculpèssen
+    plus-que-perfècte:
+    - auessa inculpat
+    - auesses inculpat
+    - auesse inculpat
+    - auéssem inculpat
+    - auéssetz inculpat
+    - auessen inculpat
+notes: ''

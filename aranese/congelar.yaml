@@ -1,0 +1,105 @@
+verb: congelar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - congèli
+    - congèles
+    - congèle
+    - congelam
+    - congelatz
+    - congèlen
+    passat compausat:
+    - è congelat
+    - as congelat
+    - a congelat
+    - auem congelat
+    - auetz congelat
+    - an congelat
+    imperfècte:
+    - congelaua o congelava
+    - congelaues o congelaves
+    - congelaue o congelave
+    - congelàuem o congelàvem
+    - congelàuetz o congelàvetz
+    - congelauen o congelaven
+    plus-que-perfècte:
+    - auia congelat
+    - auies congelat
+    - auie congelat
+    - auíem congelat
+    - auíetz congelat
+    - auien congelat
+    preterit:
+    - congelè
+    - congelès o congelères
+    - congelèc
+    - congelèrem
+    - congelèretz
+    - congelèren
+    preterit anterior:
+    - auí congelat
+    - auís congelat
+    - auec congelat
+    - auérem congelat
+    - auéretz congelat
+    - auren congelat
+    futur:
+    - congelarè
+    - congelaràs
+    - congelarà
+    - congelaram
+    - congelaratz
+    - congelaràn
+    futur anterior:
+    - aurè congelat
+    - auràs congelat
+    - aurà congelat
+    - aurem congelat
+    - auretz congelat
+    - auràn congelat
+  subjunctiu:
+    present:
+    - congelaria
+    - congelaries
+    - congelarie
+    - congelaríem
+    - congelaríetz
+    - congelarien
+    passat compausat:
+    - auria congelat
+    - auries congelat
+    - aurie congelat
+    - auríem congelat
+    - auríetz congelat
+    - aurien congelat
+  imperatiu:
+    present:
+    - congèla
+    - congèles
+    - congèle
+    - congelem
+    - congeletz
+    - congèlen
+    passat compausat:
+    - aja congelat
+    - ages congelat
+    - age congelat
+    - ajam congelat
+    - ajatz congelat
+    - agen congelat
+    imperfècte:
+    - congelèssa
+    - congelèsses
+    - congelèsse
+    - congelèssem
+    - congelèssetz
+    - congelèssen
+    plus-que-perfècte:
+    - auessa congelat
+    - auesses congelat
+    - auesse congelat
+    - auéssem congelat
+    - auéssetz congelat
+    - auessen congelat
+notes: ''

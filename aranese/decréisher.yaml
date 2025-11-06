@@ -1,0 +1,105 @@
+verb: decréisher
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - decreishi
+    - decreishes
+    - decreish
+    - decreishem
+    - decreishetz
+    - decreishen
+    passat compausat:
+    - è decreishut o decrescut
+    - as decreishut o decrescut
+    - a decreishut o decrescut
+    - auem decreishut o decrescut
+    - auetz decreishut o decrescut
+    - an decreishut o decrescut
+    imperfècte:
+    - decreishia o decreisheva
+    - decreishies o decreisheves
+    - decreishie o decreisheve
+    - decreishíem o decreishévem
+    - decreishíetz o decreishévetz
+    - decreishien o decreisheven
+    plus-que-perfècte:
+    - auia decreishut o decrescut
+    - auies decreishut o decrescut
+    - auie decreishut o decrescut
+    - auíem decreishut o decrescut
+    - auíetz decreishut o decrescut
+    - auien decreishut o decrescut
+    preterit:
+    - decreishí
+    - decreishís o decreisheres
+    - decreishec
+    - decreishérem
+    - decreishéretz
+    - decreisheren
+    preterit anterior:
+    - auí decreishut o decrescut
+    - auís decreishut o decrescut
+    - auec decreishut o decrescut
+    - auérem decreishut o decrescut
+    - auéretz decreishut o decrescut
+    - auren decreishut o decrescut
+    futur:
+    - decreisherè
+    - decreisheràs
+    - decreisherà
+    - decreisheram
+    - decreisheratz
+    - decreisheràn
+    futur anterior:
+    - aurè decreishut o decrescut
+    - auràs decreishut o decrescut
+    - aurà decreishut o decrescut
+    - aurem decreishut o decrescut
+    - auretz decreishut o decrescut
+    - auràn decreishut o decrescut
+  subjunctiu:
+    present:
+    - decreisheria
+    - decreisheries
+    - decreisherie
+    - decreisheríem
+    - decreisheríetz
+    - decreisherien
+    passat compausat:
+    - auria decreishut o decrescut
+    - auries decreishut o decrescut
+    - aurie decreishut o decrescut
+    - auríem decreishut o decrescut
+    - auríetz decreishut o decrescut
+    - aurien decreishut o decrescut
+  imperatiu:
+    present:
+    - decreisha o decresca
+    - decreishes o decresques
+    - decreishe o decresque
+    - decreisham o decrescam
+    - decreishatz o decrescatz
+    - decreishen o decresquen
+    passat compausat:
+    - aja decreishut o decrescut
+    - ages decreishut o decrescut
+    - age decreishut o decrescut
+    - ajam decreishut o decrescut
+    - ajatz decreishut o decrescut
+    - agen decreishut o decrescut
+    imperfècte:
+    - decreishessa
+    - decreishesses
+    - decreishesse
+    - decreishéssem
+    - decreishéssetz
+    - decreishessen
+    plus-que-perfècte:
+    - auessa decreishut o decrescut
+    - auesses decreishut o decrescut
+    - auesse decreishut o decrescut
+    - auéssem decreishut o decrescut
+    - auéssetz decreishut o decrescut
+    - auessen decreishut o decrescut
+notes: ''

@@ -1,0 +1,105 @@
+verb: desaprovar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desapròvi
+    - desapròves
+    - desapròve
+    - desaprovam
+    - desaprovatz
+    - desapròven
+    passat compausat:
+    - è desaprovat
+    - as desaprovat
+    - a desaprovat
+    - auem desaprovat
+    - auetz desaprovat
+    - an desaprovat
+    imperfècte:
+    - desaprovaua o desaprovava
+    - desaprovaues o desaprovaves
+    - desaprovaue o desaprovave
+    - desaprovàuem o desaprovàvem
+    - desaprovàuetz o desaprovàvetz
+    - desaprovauen o desaprovaven
+    plus-que-perfècte:
+    - auia desaprovat
+    - auies desaprovat
+    - auie desaprovat
+    - auíem desaprovat
+    - auíetz desaprovat
+    - auien desaprovat
+    preterit:
+    - desaprovè
+    - desaprovès o desaprovères
+    - desaprovèc
+    - desaprovèrem
+    - desaprovèretz
+    - desaprovèren
+    preterit anterior:
+    - auí desaprovat
+    - auís desaprovat
+    - auec desaprovat
+    - auérem desaprovat
+    - auéretz desaprovat
+    - auren desaprovat
+    futur:
+    - desaprovarè
+    - desaprovaràs
+    - desaprovarà
+    - desaprovaram
+    - desaprovaratz
+    - desaprovaràn
+    futur anterior:
+    - aurè desaprovat
+    - auràs desaprovat
+    - aurà desaprovat
+    - aurem desaprovat
+    - auretz desaprovat
+    - auràn desaprovat
+  subjunctiu:
+    present:
+    - desaprovaria
+    - desaprovaries
+    - desaprovarie
+    - desaprovaríem
+    - desaprovaríetz
+    - desaprovarien
+    passat compausat:
+    - auria desaprovat
+    - auries desaprovat
+    - aurie desaprovat
+    - auríem desaprovat
+    - auríetz desaprovat
+    - aurien desaprovat
+  imperatiu:
+    present:
+    - desapròva
+    - desapròves
+    - desapròve
+    - desaprovem
+    - desaprovetz
+    - desapròven
+    passat compausat:
+    - aja desaprovat
+    - ages desaprovat
+    - age desaprovat
+    - ajam desaprovat
+    - ajatz desaprovat
+    - agen desaprovat
+    imperfècte:
+    - desaprovèssa
+    - desaprovèsses
+    - desaprovèsse
+    - desaprovèssem
+    - desaprovèssetz
+    - desaprovèssen
+    plus-que-perfècte:
+    - auessa desaprovat
+    - auesses desaprovat
+    - auesse desaprovat
+    - auéssem desaprovat
+    - auéssetz desaprovat
+    - auessen desaprovat
+notes: ''

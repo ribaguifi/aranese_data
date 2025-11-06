@@ -1,0 +1,105 @@
+verb: meditar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - mediti
+    - medites
+    - medite
+    - meditam
+    - meditatz
+    - mediten
+    passat compausat:
+    - è meditat
+    - as meditat
+    - a meditat
+    - auem meditat
+    - auetz meditat
+    - an meditat
+    imperfècte:
+    - meditaua o meditava
+    - meditaues o meditaves
+    - meditaue o meditave
+    - meditàuem o meditàvem
+    - meditàuetz o meditàvetz
+    - meditauen o meditaven
+    plus-que-perfècte:
+    - auia meditat
+    - auies meditat
+    - auie meditat
+    - auíem meditat
+    - auíetz meditat
+    - auien meditat
+    preterit:
+    - meditè
+    - meditès o meditères
+    - meditèc
+    - meditèrem
+    - meditèretz
+    - meditèren
+    preterit anterior:
+    - auí meditat
+    - auís meditat
+    - auec meditat
+    - auérem meditat
+    - auéretz meditat
+    - auren meditat
+    futur:
+    - meditarè
+    - meditaràs
+    - meditarà
+    - meditaram
+    - meditaratz
+    - meditaràn
+    futur anterior:
+    - aurè meditat
+    - auràs meditat
+    - aurà meditat
+    - aurem meditat
+    - auretz meditat
+    - auràn meditat
+  subjunctiu:
+    present:
+    - meditaria
+    - meditaries
+    - meditarie
+    - meditaríem
+    - meditaríetz
+    - meditarien
+    passat compausat:
+    - auria meditat
+    - auries meditat
+    - aurie meditat
+    - auríem meditat
+    - auríetz meditat
+    - aurien meditat
+  imperatiu:
+    present:
+    - medita
+    - medites
+    - medite
+    - meditem
+    - meditetz
+    - mediten
+    passat compausat:
+    - aja meditat
+    - ages meditat
+    - age meditat
+    - ajam meditat
+    - ajatz meditat
+    - agen meditat
+    imperfècte:
+    - meditèssa
+    - meditèsses
+    - meditèsse
+    - meditèssem
+    - meditèssetz
+    - meditèssen
+    plus-que-perfècte:
+    - auessa meditat
+    - auesses meditat
+    - auesse meditat
+    - auéssem meditat
+    - auéssetz meditat
+    - auessen meditat
+notes: ''

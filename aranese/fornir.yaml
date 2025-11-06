@@ -1,0 +1,105 @@
+verb: fornir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - fornisqui
+    - fornisses
+    - fornís
+    - fornim
+    - fornitz
+    - fornissen
+    passat compausat:
+    - è fornit
+    - as fornit
+    - a fornit
+    - auem fornit
+    - auetz fornit
+    - an fornit
+    imperfècte:
+    - fornia o forniva
+    - fornies o fornives
+    - fornie o fornive
+    - forníem o fornívem
+    - forníetz o fornívetz
+    - fornien o forniven
+    plus-que-perfècte:
+    - auia fornit
+    - auies fornit
+    - auie fornit
+    - auíem fornit
+    - auíetz fornit
+    - auien fornit
+    preterit:
+    - forní
+    - fornís o fornires
+    - fornic
+    - fornírem
+    - forníretz
+    - forniren
+    preterit anterior:
+    - auí fornit
+    - auís fornit
+    - auec fornit
+    - auérem fornit
+    - auéretz fornit
+    - auren fornit
+    futur:
+    - fornirè
+    - forniràs
+    - fornirà
+    - forniram
+    - forniratz
+    - forniràn
+    futur anterior:
+    - aurè fornit
+    - auràs fornit
+    - aurà fornit
+    - aurem fornit
+    - auretz fornit
+    - auràn fornit
+  subjunctiu:
+    present:
+    - forniria
+    - forniries
+    - fornirie
+    - forniríem
+    - forniríetz
+    - fornirien
+    passat compausat:
+    - auria fornit
+    - auries fornit
+    - aurie fornit
+    - auríem fornit
+    - auríetz fornit
+    - aurien fornit
+  imperatiu:
+    present:
+    - fornisca
+    - fornisques
+    - fornisque
+    - fornigam
+    - fornigatz
+    - fornisquen
+    passat compausat:
+    - aja fornit
+    - ages fornit
+    - age fornit
+    - ajam fornit
+    - ajatz fornit
+    - agen fornit
+    imperfècte:
+    - fornissa
+    - fornisses
+    - fornisse
+    - forníssem
+    - forníssetz
+    - fornissen
+    plus-que-perfècte:
+    - auessa fornit
+    - auesses fornit
+    - auesse fornit
+    - auéssem fornit
+    - auéssetz fornit
+    - auessen fornit
+notes: ''

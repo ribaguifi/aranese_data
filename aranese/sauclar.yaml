@@ -1,0 +1,105 @@
+verb: sauclar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - saucli
+    - saucles
+    - saucle
+    - sauclam
+    - sauclatz
+    - sauclen
+    passat compausat:
+    - è sauclat
+    - as sauclat
+    - a sauclat
+    - auem sauclat
+    - auetz sauclat
+    - an sauclat
+    imperfècte:
+    - sauclaua o sauclava
+    - sauclaues o sauclaves
+    - sauclaue o sauclave
+    - sauclàuem o sauclàvem
+    - sauclàuetz o sauclàvetz
+    - sauclauen o sauclaven
+    plus-que-perfècte:
+    - auia sauclat
+    - auies sauclat
+    - auie sauclat
+    - auíem sauclat
+    - auíetz sauclat
+    - auien sauclat
+    preterit:
+    - sauclè
+    - sauclès o sauclères
+    - sauclèc
+    - sauclèrem
+    - sauclèretz
+    - sauclèren
+    preterit anterior:
+    - auí sauclat
+    - auís sauclat
+    - auec sauclat
+    - auérem sauclat
+    - auéretz sauclat
+    - auren sauclat
+    futur:
+    - sauclarè
+    - sauclaràs
+    - sauclarà
+    - sauclaram
+    - sauclaratz
+    - sauclaràn
+    futur anterior:
+    - aurè sauclat
+    - auràs sauclat
+    - aurà sauclat
+    - aurem sauclat
+    - auretz sauclat
+    - auràn sauclat
+  subjunctiu:
+    present:
+    - sauclaria
+    - sauclaries
+    - sauclarie
+    - sauclaríem
+    - sauclaríetz
+    - sauclarien
+    passat compausat:
+    - auria sauclat
+    - auries sauclat
+    - aurie sauclat
+    - auríem sauclat
+    - auríetz sauclat
+    - aurien sauclat
+  imperatiu:
+    present:
+    - saucla
+    - saucles
+    - saucle
+    - sauclem
+    - saucletz
+    - sauclen
+    passat compausat:
+    - aja sauclat
+    - ages sauclat
+    - age sauclat
+    - ajam sauclat
+    - ajatz sauclat
+    - agen sauclat
+    imperfècte:
+    - sauclèssa
+    - sauclèsses
+    - sauclèsse
+    - sauclèssem
+    - sauclèssetz
+    - sauclèssen
+    plus-que-perfècte:
+    - auessa sauclat
+    - auesses sauclat
+    - auesse sauclat
+    - auéssem sauclat
+    - auéssetz sauclat
+    - auessen sauclat
+notes: ''

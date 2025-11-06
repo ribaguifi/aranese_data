@@ -1,0 +1,105 @@
+verb: afranquir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - afranquisqui
+    - afranquisses
+    - afranquís
+    - afranquim
+    - afranquitz
+    - afranquissen
+    passat compausat:
+    - è afranquit
+    - as afranquit
+    - a afranquit
+    - auem afranquit
+    - auetz afranquit
+    - an afranquit
+    imperfècte:
+    - afranquia o afranquiva
+    - afranquies o afranquives
+    - afranquie o afranquive
+    - afranquíem o afranquívem
+    - afranquíetz o afranquívetz
+    - afranquien o afranquiven
+    plus-que-perfècte:
+    - auia afranquit
+    - auies afranquit
+    - auie afranquit
+    - auíem afranquit
+    - auíetz afranquit
+    - auien afranquit
+    preterit:
+    - afranquí
+    - afranquís o afranquires
+    - afranquic
+    - afranquírem
+    - afranquíretz
+    - afranquiren
+    preterit anterior:
+    - auí afranquit
+    - auís afranquit
+    - auec afranquit
+    - auérem afranquit
+    - auéretz afranquit
+    - auren afranquit
+    futur:
+    - afranquirè
+    - afranquiràs
+    - afranquirà
+    - afranquiram
+    - afranquiratz
+    - afranquiràn
+    futur anterior:
+    - aurè afranquit
+    - auràs afranquit
+    - aurà afranquit
+    - aurem afranquit
+    - auretz afranquit
+    - auràn afranquit
+  subjunctiu:
+    present:
+    - afranquiria
+    - afranquiries
+    - afranquirie
+    - afranquiríem
+    - afranquiríetz
+    - afranquirien
+    passat compausat:
+    - auria afranquit
+    - auries afranquit
+    - aurie afranquit
+    - auríem afranquit
+    - auríetz afranquit
+    - aurien afranquit
+  imperatiu:
+    present:
+    - afranquisca
+    - afranquisques
+    - afranquisque
+    - afranquigam
+    - afranquigatz
+    - afranquisquen
+    passat compausat:
+    - aja afranquit
+    - ages afranquit
+    - age afranquit
+    - ajam afranquit
+    - ajatz afranquit
+    - agen afranquit
+    imperfècte:
+    - afranquissa
+    - afranquisses
+    - afranquisse
+    - afranquíssem
+    - afranquíssetz
+    - afranquissen
+    plus-que-perfècte:
+    - auessa afranquit
+    - auesses afranquit
+    - auesse afranquit
+    - auéssem afranquit
+    - auéssetz afranquit
+    - auessen afranquit
+notes: ''

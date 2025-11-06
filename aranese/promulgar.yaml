@@ -1,0 +1,105 @@
+verb: promulgar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - promulgui
+    - promulgues
+    - promulgue
+    - promulgam
+    - promulgatz
+    - promulguen
+    passat compausat:
+    - è promulgat
+    - as promulgat
+    - a promulgat
+    - auem promulgat
+    - auetz promulgat
+    - an promulgat
+    imperfècte:
+    - promulgaua o promulgava
+    - promulgaues o promulgaves
+    - promulgaue o promulgave
+    - promulgàuem o promulgàvem
+    - promulgàuetz o promulgàvetz
+    - promulgauen o promulgaven
+    plus-que-perfècte:
+    - auia promulgat
+    - auies promulgat
+    - auie promulgat
+    - auíem promulgat
+    - auíetz promulgat
+    - auien promulgat
+    preterit:
+    - promulguè
+    - promulguès o promulguères
+    - promulguèc
+    - promulguèm
+    - promulguètz
+    - promulguèren
+    preterit anterior:
+    - auí promulgat
+    - auís promulgat
+    - auec promulgat
+    - auérem promulgat
+    - auéretz promulgat
+    - auren promulgat
+    futur:
+    - promulgarè
+    - promulgaràs
+    - promulgarà
+    - promulgaram
+    - promulgaratz
+    - promulgaràn
+    futur anterior:
+    - aurè promulgat
+    - auràs promulgat
+    - aurà promulgat
+    - aurem promulgat
+    - auretz promulgat
+    - auràn promulgat
+  subjunctiu:
+    present:
+    - promulgaria
+    - promulgaries
+    - promulgarie
+    - promulgaríem
+    - promulgaríetz
+    - promulgarien
+    passat compausat:
+    - auria promulgat
+    - auries promulgat
+    - aurie promulgat
+    - auríem promulgat
+    - auríetz promulgat
+    - aurien promulgat
+  imperatiu:
+    present:
+    - promulga
+    - promulgues
+    - promulgue
+    - promulguem
+    - promulguetz
+    - promulguen
+    passat compausat:
+    - aja promulgat
+    - ages promulgat
+    - age promulgat
+    - ajam promulgat
+    - ajatz promulgat
+    - agen promulgat
+    imperfècte:
+    - promulguèssa
+    - promulguèsses
+    - promulguèsse
+    - promulguèssem
+    - promulguèssetz
+    - promulguèssen
+    plus-que-perfècte:
+    - auessa promulgat
+    - auesses promulgat
+    - auesse promulgat
+    - auéssem promulgat
+    - auéssetz promulgat
+    - auessen promulgat
+notes: ''

@@ -1,0 +1,105 @@
+verb: chifrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - chifri
+    - chifres
+    - chifre
+    - chifram
+    - chifratz
+    - chifren
+    passat compausat:
+    - è chifrat
+    - as chifrat
+    - a chifrat
+    - auem chifrat
+    - auetz chifrat
+    - an chifrat
+    imperfècte:
+    - chifraua o chifrava
+    - chifraues o chifraves
+    - chifraue o chifrave
+    - chifràuem o chifràvem
+    - chifràuetz o chifràvetz
+    - chifrauen o chifraven
+    plus-que-perfècte:
+    - auia chifrat
+    - auies chifrat
+    - auie chifrat
+    - auíem chifrat
+    - auíetz chifrat
+    - auien chifrat
+    preterit:
+    - chifrè
+    - chifrès o chifrères
+    - chifrèc
+    - chifrèrem
+    - chifrèretz
+    - chifrèren
+    preterit anterior:
+    - auí chifrat
+    - auís chifrat
+    - auec chifrat
+    - auérem chifrat
+    - auéretz chifrat
+    - auren chifrat
+    futur:
+    - chifrarè
+    - chifraràs
+    - chifrarà
+    - chifraram
+    - chifraratz
+    - chifraràn
+    futur anterior:
+    - aurè chifrat
+    - auràs chifrat
+    - aurà chifrat
+    - aurem chifrat
+    - auretz chifrat
+    - auràn chifrat
+  subjunctiu:
+    present:
+    - chifraria
+    - chifraries
+    - chifrarie
+    - chifraríem
+    - chifraríetz
+    - chifrarien
+    passat compausat:
+    - auria chifrat
+    - auries chifrat
+    - aurie chifrat
+    - auríem chifrat
+    - auríetz chifrat
+    - aurien chifrat
+  imperatiu:
+    present:
+    - chifra
+    - chifres
+    - chifre
+    - chifrem
+    - chifretz
+    - chifren
+    passat compausat:
+    - aja chifrat
+    - ages chifrat
+    - age chifrat
+    - ajam chifrat
+    - ajatz chifrat
+    - agen chifrat
+    imperfècte:
+    - chifrèssa
+    - chifrèsses
+    - chifrèsse
+    - chifrèssem
+    - chifrèssetz
+    - chifrèssen
+    plus-que-perfècte:
+    - auessa chifrat
+    - auesses chifrat
+    - auesse chifrat
+    - auéssem chifrat
+    - auéssetz chifrat
+    - auessen chifrat
+notes: ''

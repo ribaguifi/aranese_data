@@ -1,0 +1,105 @@
+verb: aperar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - apèri
+    - apères
+    - apère
+    - aperam
+    - aperatz
+    - apèren
+    passat compausat:
+    - è aperat
+    - as aperat
+    - a aperat
+    - auem aperat
+    - auetz aperat
+    - an aperat
+    imperfècte:
+    - aperaua o aperava
+    - aperaues o aperaves
+    - aperaue o aperave
+    - aperàuem o aperàvem
+    - aperàuetz o aperàvetz
+    - aperauen o aperaven
+    plus-que-perfècte:
+    - auia aperat
+    - auies aperat
+    - auie aperat
+    - auíem aperat
+    - auíetz aperat
+    - auien aperat
+    preterit:
+    - aperè
+    - aperès o aperères
+    - aperèc
+    - aperèrem
+    - aperèretz
+    - aperèren
+    preterit anterior:
+    - auí aperat
+    - auís aperat
+    - auec aperat
+    - auérem aperat
+    - auéretz aperat
+    - auren aperat
+    futur:
+    - aperarè
+    - aperaràs
+    - aperarà
+    - aperaram
+    - aperaratz
+    - aperaràn
+    futur anterior:
+    - aurè aperat
+    - auràs aperat
+    - aurà aperat
+    - aurem aperat
+    - auretz aperat
+    - auràn aperat
+  subjunctiu:
+    present:
+    - aperaria
+    - aperaries
+    - aperarie
+    - aperaríem
+    - aperaríetz
+    - aperarien
+    passat compausat:
+    - auria aperat
+    - auries aperat
+    - aurie aperat
+    - auríem aperat
+    - auríetz aperat
+    - aurien aperat
+  imperatiu:
+    present:
+    - apèra
+    - apères
+    - apère
+    - aperem
+    - aperetz
+    - apèren
+    passat compausat:
+    - aja aperat
+    - ages aperat
+    - age aperat
+    - ajam aperat
+    - ajatz aperat
+    - agen aperat
+    imperfècte:
+    - aperèssa
+    - aperèsses
+    - aperèsse
+    - aperèssem
+    - aperèssetz
+    - aperèssen
+    plus-que-perfècte:
+    - auessa aperat
+    - auesses aperat
+    - auesse aperat
+    - auéssem aperat
+    - auéssetz aperat
+    - auessen aperat
+notes: ''

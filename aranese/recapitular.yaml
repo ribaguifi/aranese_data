@@ -1,0 +1,105 @@
+verb: recapitular
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - recapituli
+    - recapitules
+    - recapitule
+    - recapitulam
+    - recapitulatz
+    - recapitulen
+    passat compausat:
+    - è recapitulat
+    - as recapitulat
+    - a recapitulat
+    - auem recapitulat
+    - auetz recapitulat
+    - an recapitulat
+    imperfècte:
+    - recapitulaua o recapitulava
+    - recapitulaues o recapitulaves
+    - recapitulaue o recapitulave
+    - recapitulàuem o recapitulàvem
+    - recapitulàuetz o recapitulàvetz
+    - recapitulauen o recapitulaven
+    plus-que-perfècte:
+    - auia recapitulat
+    - auies recapitulat
+    - auie recapitulat
+    - auíem recapitulat
+    - auíetz recapitulat
+    - auien recapitulat
+    preterit:
+    - recapitulè
+    - recapitulès o recapitulères
+    - recapitulèc
+    - recapitulèrem
+    - recapitulèretz
+    - recapitulèren
+    preterit anterior:
+    - auí recapitulat
+    - auís recapitulat
+    - auec recapitulat
+    - auérem recapitulat
+    - auéretz recapitulat
+    - auren recapitulat
+    futur:
+    - recapitularè
+    - recapitularàs
+    - recapitularà
+    - recapitularam
+    - recapitularatz
+    - recapitularàn
+    futur anterior:
+    - aurè recapitulat
+    - auràs recapitulat
+    - aurà recapitulat
+    - aurem recapitulat
+    - auretz recapitulat
+    - auràn recapitulat
+  subjunctiu:
+    present:
+    - recapitularia
+    - recapitularies
+    - recapitularie
+    - recapitularíem
+    - recapitularíetz
+    - recapitularien
+    passat compausat:
+    - auria recapitulat
+    - auries recapitulat
+    - aurie recapitulat
+    - auríem recapitulat
+    - auríetz recapitulat
+    - aurien recapitulat
+  imperatiu:
+    present:
+    - recapitula
+    - recapitules
+    - recapitule
+    - recapitulem
+    - recapituletz
+    - recapitulen
+    passat compausat:
+    - aja recapitulat
+    - ages recapitulat
+    - age recapitulat
+    - ajam recapitulat
+    - ajatz recapitulat
+    - agen recapitulat
+    imperfècte:
+    - recapitulèssa
+    - recapitulèsses
+    - recapitulèsse
+    - recapitulèssem
+    - recapitulèssetz
+    - recapitulèssen
+    plus-que-perfècte:
+    - auessa recapitulat
+    - auesses recapitulat
+    - auesse recapitulat
+    - auéssem recapitulat
+    - auéssetz recapitulat
+    - auessen recapitulat
+notes: ''

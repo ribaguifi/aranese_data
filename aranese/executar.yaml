@@ -1,0 +1,105 @@
+verb: executar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - executi
+    - executes
+    - execute
+    - executam
+    - executatz
+    - executen
+    passat compausat:
+    - è executat
+    - as executat
+    - a executat
+    - auem executat
+    - auetz executat
+    - an executat
+    imperfècte:
+    - executaua o executava
+    - executaues o executaves
+    - executaue o executave
+    - executàuem o executàvem
+    - executàuetz o executàvetz
+    - executauen o executaven
+    plus-que-perfècte:
+    - auia executat
+    - auies executat
+    - auie executat
+    - auíem executat
+    - auíetz executat
+    - auien executat
+    preterit:
+    - executè
+    - executès o executères
+    - executèc
+    - executèrem
+    - executèretz
+    - executèren
+    preterit anterior:
+    - auí executat
+    - auís executat
+    - auec executat
+    - auérem executat
+    - auéretz executat
+    - auren executat
+    futur:
+    - executarè
+    - executaràs
+    - executarà
+    - executaram
+    - executaratz
+    - executaràn
+    futur anterior:
+    - aurè executat
+    - auràs executat
+    - aurà executat
+    - aurem executat
+    - auretz executat
+    - auràn executat
+  subjunctiu:
+    present:
+    - executaria
+    - executaries
+    - executarie
+    - executaríem
+    - executaríetz
+    - executarien
+    passat compausat:
+    - auria executat
+    - auries executat
+    - aurie executat
+    - auríem executat
+    - auríetz executat
+    - aurien executat
+  imperatiu:
+    present:
+    - executa
+    - executes
+    - execute
+    - executem
+    - executetz
+    - executen
+    passat compausat:
+    - aja executat
+    - ages executat
+    - age executat
+    - ajam executat
+    - ajatz executat
+    - agen executat
+    imperfècte:
+    - executèssa
+    - executèsses
+    - executèsse
+    - executèssem
+    - executèssetz
+    - executèssen
+    plus-que-perfècte:
+    - auessa executat
+    - auesses executat
+    - auesse executat
+    - auéssem executat
+    - auéssetz executat
+    - auessen executat
+notes: ''

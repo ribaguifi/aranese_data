@@ -1,0 +1,105 @@
+verb: efectuar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - efectui
+    - efectues
+    - efectue
+    - efectuam
+    - efectuatz
+    - efectuen
+    passat compausat:
+    - è efectuat
+    - as efectuat
+    - a efectuat
+    - auem efectuat
+    - auetz efectuat
+    - an efectuat
+    imperfècte:
+    - efectuaua o efectuava
+    - efectuaues o efectuaves
+    - efectuaue o efectuave
+    - efectuàuem o efectuàvem
+    - efectuàuetz o efectuàvetz
+    - efectuauen o efectuaven
+    plus-que-perfècte:
+    - auia efectuat
+    - auies efectuat
+    - auie efectuat
+    - auíem efectuat
+    - auíetz efectuat
+    - auien efectuat
+    preterit:
+    - efectuè
+    - efectuès o efectuères
+    - efectuèc
+    - efectuèrem
+    - efectuèretz
+    - efectuèren
+    preterit anterior:
+    - auí efectuat
+    - auís efectuat
+    - auec efectuat
+    - auérem efectuat
+    - auéretz efectuat
+    - auren efectuat
+    futur:
+    - efectuarè
+    - efectuaràs
+    - efectuarà
+    - efectuaram
+    - efectuaratz
+    - efectuaràn
+    futur anterior:
+    - aurè efectuat
+    - auràs efectuat
+    - aurà efectuat
+    - aurem efectuat
+    - auretz efectuat
+    - auràn efectuat
+  subjunctiu:
+    present:
+    - efectuaria
+    - efectuaries
+    - efectuarie
+    - efectuaríem
+    - efectuaríetz
+    - efectuarien
+    passat compausat:
+    - auria efectuat
+    - auries efectuat
+    - aurie efectuat
+    - auríem efectuat
+    - auríetz efectuat
+    - aurien efectuat
+  imperatiu:
+    present:
+    - efectua
+    - efectues
+    - efectue
+    - efectuem
+    - efectuetz
+    - efectuen
+    passat compausat:
+    - aja efectuat
+    - ages efectuat
+    - age efectuat
+    - ajam efectuat
+    - ajatz efectuat
+    - agen efectuat
+    imperfècte:
+    - efectuèssa
+    - efectuèsses
+    - efectuèsse
+    - efectuèssem
+    - efectuèssetz
+    - efectuèssen
+    plus-que-perfècte:
+    - auessa efectuat
+    - auesses efectuat
+    - auesse efectuat
+    - auéssem efectuat
+    - auéssetz efectuat
+    - auessen efectuat
+notes: ''

@@ -1,0 +1,105 @@
+verb: previer
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - prevengui
+    - previes
+    - preven o previe
+    - previem o prevenguem
+    - previetz o prevenguetz
+    - previen
+    passat compausat:
+    - è prevengut
+    - as prevengut
+    - a prevengut
+    - auem prevengut
+    - auetz prevengut
+    - an prevengut
+    imperfècte:
+    - previeja o prevenguia o previeva
+    - previeges o prevenguies o previeves
+    - previege o prevenguie o previeve
+    - previégem o prevenguíem o previévem
+    - previégetz o prevenguíetz o previévetz
+    - previegen o prevenguien o previeven
+    plus-que-perfècte:
+    - auia prevengut
+    - auies prevengut
+    - auie prevengut
+    - auíem prevengut
+    - auíetz prevengut
+    - auien prevengut
+    preterit:
+    - prevenguí
+    - prevenguís o prevengueres
+    - prevenguec
+    - prevenguérem
+    - prevenguéretz
+    - prevengueren
+    preterit anterior:
+    - auí prevengut
+    - auís prevengut
+    - auec prevengut
+    - auérem prevengut
+    - auéretz prevengut
+    - auren prevengut
+    futur:
+    - previerè
+    - previeràs
+    - previerà
+    - previeram
+    - previeratz
+    - previeràn
+    futur anterior:
+    - aurè prevengut
+    - auràs prevengut
+    - aurà prevengut
+    - aurem prevengut
+    - auretz prevengut
+    - auràn prevengut
+  subjunctiu:
+    present:
+    - previeria
+    - previeries
+    - previerie
+    - previeríem
+    - previeríetz
+    - previerien
+    passat compausat:
+    - auria prevengut
+    - auries prevengut
+    - aurie prevengut
+    - auríem prevengut
+    - auríetz prevengut
+    - aurien prevengut
+  imperatiu:
+    present:
+    - prevenga
+    - prevengues
+    - prevengue
+    - prevengam o prevenguésquem
+    - prevengatz o prevenguésquetz
+    - prevenguen
+    passat compausat:
+    - aja prevengut
+    - ages prevengut
+    - age prevengut
+    - ajam prevengut
+    - ajatz prevengut
+    - agen prevengut
+    imperfècte:
+    - prevenguessa
+    - prevenguesses
+    - prevenguesse
+    - prevenguéssem
+    - prevenguéssetz
+    - prevenguessen
+    plus-que-perfècte:
+    - auessa prevengut
+    - auesses prevengut
+    - auesse prevengut
+    - auéssem prevengut
+    - auéssetz prevengut
+    - auessen prevengut
+notes: ''

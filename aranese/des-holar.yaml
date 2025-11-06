@@ -1,0 +1,105 @@
+verb: des-holar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - des-holi
+    - des-holes
+    - des-hole
+    - des-holam
+    - des-holatz
+    - des-holen
+    passat compausat:
+    - è des-holat
+    - as des-holat
+    - a des-holat
+    - auem des-holat
+    - auetz des-holat
+    - an des-holat
+    imperfècte:
+    - des-holaua o des-holava
+    - des-holaues o des-holaves
+    - des-holaue o des-holave
+    - des-holàuem o des-holàvem
+    - des-holàuetz o des-holàvetz
+    - des-holauen o des-holaven
+    plus-que-perfècte:
+    - auia des-holat
+    - auies des-holat
+    - auie des-holat
+    - auíem des-holat
+    - auíetz des-holat
+    - auien des-holat
+    preterit:
+    - des-holè
+    - des-holès o des-holères
+    - des-holèc
+    - des-holèrem
+    - des-holèretz
+    - des-holèren
+    preterit anterior:
+    - auí des-holat
+    - auís des-holat
+    - auec des-holat
+    - auérem des-holat
+    - auéretz des-holat
+    - auren des-holat
+    futur:
+    - des-holarè
+    - des-holaràs
+    - des-holarà
+    - des-holaram
+    - des-holaratz
+    - des-holaràn
+    futur anterior:
+    - aurè des-holat
+    - auràs des-holat
+    - aurà des-holat
+    - aurem des-holat
+    - auretz des-holat
+    - auràn des-holat
+  subjunctiu:
+    present:
+    - des-holaria
+    - des-holaries
+    - des-holarie
+    - des-holaríem
+    - des-holaríetz
+    - des-holarien
+    passat compausat:
+    - auria des-holat
+    - auries des-holat
+    - aurie des-holat
+    - auríem des-holat
+    - auríetz des-holat
+    - aurien des-holat
+  imperatiu:
+    present:
+    - des-hola
+    - des-holes
+    - des-hole
+    - des-holem
+    - des-holetz
+    - des-holen
+    passat compausat:
+    - aja des-holat
+    - ages des-holat
+    - age des-holat
+    - ajam des-holat
+    - ajatz des-holat
+    - agen des-holat
+    imperfècte:
+    - des-holèssa
+    - des-holèsses
+    - des-holèsse
+    - des-holèssem
+    - des-holèssetz
+    - des-holèssen
+    plus-que-perfècte:
+    - auessa des-holat
+    - auesses des-holat
+    - auesse des-holat
+    - auéssem des-holat
+    - auéssetz des-holat
+    - auessen des-holat
+notes: ''

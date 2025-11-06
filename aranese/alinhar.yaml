@@ -1,0 +1,105 @@
+verb: alinhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - alinhi
+    - alinhes
+    - alinhe
+    - alinham
+    - alinhatz
+    - alinhen
+    passat compausat:
+    - è alinhat
+    - as alinhat
+    - a alinhat
+    - auem alinhat
+    - auetz alinhat
+    - an alinhat
+    imperfècte:
+    - alinhaua o alinhava
+    - alinhaues o alinhaves
+    - alinhaue o alinhave
+    - alinhàuem o alinhàvem
+    - alinhàuetz o alinhàvetz
+    - alinhauen o alinhaven
+    plus-que-perfècte:
+    - auia alinhat
+    - auies alinhat
+    - auie alinhat
+    - auíem alinhat
+    - auíetz alinhat
+    - auien alinhat
+    preterit:
+    - alinhè
+    - alinhès o alinhères
+    - alinhèc
+    - alinhèrem
+    - alinhèretz
+    - alinhèren
+    preterit anterior:
+    - auí alinhat
+    - auís alinhat
+    - auec alinhat
+    - auérem alinhat
+    - auéretz alinhat
+    - auren alinhat
+    futur:
+    - alinharè
+    - alinharàs
+    - alinharà
+    - alinharam
+    - alinharatz
+    - alinharàn
+    futur anterior:
+    - aurè alinhat
+    - auràs alinhat
+    - aurà alinhat
+    - aurem alinhat
+    - auretz alinhat
+    - auràn alinhat
+  subjunctiu:
+    present:
+    - alinharia
+    - alinharies
+    - alinharie
+    - alinharíem
+    - alinharíetz
+    - alinharien
+    passat compausat:
+    - auria alinhat
+    - auries alinhat
+    - aurie alinhat
+    - auríem alinhat
+    - auríetz alinhat
+    - aurien alinhat
+  imperatiu:
+    present:
+    - alinha
+    - alinhes
+    - alinhe
+    - alinhem
+    - alinhetz
+    - alinhen
+    passat compausat:
+    - aja alinhat
+    - ages alinhat
+    - age alinhat
+    - ajam alinhat
+    - ajatz alinhat
+    - agen alinhat
+    imperfècte:
+    - alinhèssa
+    - alinhèsses
+    - alinhèsse
+    - alinhèssem
+    - alinhèssetz
+    - alinhèssen
+    plus-que-perfècte:
+    - auessa alinhat
+    - auesses alinhat
+    - auesse alinhat
+    - auéssem alinhat
+    - auéssetz alinhat
+    - auessen alinhat
+notes: ''

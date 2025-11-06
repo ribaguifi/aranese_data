@@ -1,0 +1,105 @@
+verb: resquitar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - resquiti
+    - resquites
+    - resquite
+    - resquitam
+    - resquitatz
+    - resquiten
+    passat compausat:
+    - è resquitat
+    - as resquitat
+    - a resquitat
+    - auem resquitat
+    - auetz resquitat
+    - an resquitat
+    imperfècte:
+    - resquitaua o resquitava
+    - resquitaues o resquitaves
+    - resquitaue o resquitave
+    - resquitàuem o resquitàvem
+    - resquitàuetz o resquitàvetz
+    - resquitauen o resquitaven
+    plus-que-perfècte:
+    - auia resquitat
+    - auies resquitat
+    - auie resquitat
+    - auíem resquitat
+    - auíetz resquitat
+    - auien resquitat
+    preterit:
+    - resquitè
+    - resquitès o resquitères
+    - resquitèc
+    - resquitèrem
+    - resquitèretz
+    - resquitèren
+    preterit anterior:
+    - auí resquitat
+    - auís resquitat
+    - auec resquitat
+    - auérem resquitat
+    - auéretz resquitat
+    - auren resquitat
+    futur:
+    - resquitarè
+    - resquitaràs
+    - resquitarà
+    - resquitaram
+    - resquitaratz
+    - resquitaràn
+    futur anterior:
+    - aurè resquitat
+    - auràs resquitat
+    - aurà resquitat
+    - aurem resquitat
+    - auretz resquitat
+    - auràn resquitat
+  subjunctiu:
+    present:
+    - resquitaria
+    - resquitaries
+    - resquitarie
+    - resquitaríem
+    - resquitaríetz
+    - resquitarien
+    passat compausat:
+    - auria resquitat
+    - auries resquitat
+    - aurie resquitat
+    - auríem resquitat
+    - auríetz resquitat
+    - aurien resquitat
+  imperatiu:
+    present:
+    - resquita
+    - resquites
+    - resquite
+    - resquitem
+    - resquitetz
+    - resquiten
+    passat compausat:
+    - aja resquitat
+    - ages resquitat
+    - age resquitat
+    - ajam resquitat
+    - ajatz resquitat
+    - agen resquitat
+    imperfècte:
+    - resquitèssa
+    - resquitèsses
+    - resquitèsse
+    - resquitèssem
+    - resquitèssetz
+    - resquitèssen
+    plus-que-perfècte:
+    - auessa resquitat
+    - auesses resquitat
+    - auesse resquitat
+    - auéssem resquitat
+    - auéssetz resquitat
+    - auessen resquitat
+notes: ''

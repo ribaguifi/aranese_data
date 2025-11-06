@@ -1,0 +1,105 @@
+verb: pautassejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pautassegi
+    - pautasseges
+    - pautassege
+    - pautassejam
+    - pautassejatz
+    - pautassegen
+    passat compausat:
+    - è pautassejat
+    - as pautassejat
+    - a pautassejat
+    - auem pautassejat
+    - auetz pautassejat
+    - an pautassejat
+    imperfècte:
+    - pautassejaua o pautassejava
+    - pautassejaues o pautassejaves
+    - pautassejaue o pautassejave
+    - pautassejàuem o pautassejàvem
+    - pautassejàuetz o pautassejàvetz
+    - pautassejauen o pautassejaven
+    plus-que-perfècte:
+    - auia pautassejat
+    - auies pautassejat
+    - auie pautassejat
+    - auíem pautassejat
+    - auíetz pautassejat
+    - auien pautassejat
+    preterit:
+    - pautassegè
+    - pautassegès o pautassegères
+    - pautassegèc
+    - pautassegèrem
+    - pautassegèretz
+    - pautassegèren
+    preterit anterior:
+    - auí pautassejat
+    - auís pautassejat
+    - auec pautassejat
+    - auérem pautassejat
+    - auéretz pautassejat
+    - auren pautassejat
+    futur:
+    - pautassejarè
+    - pautassejaràs
+    - pautassejarà
+    - pautassejaram
+    - pautassejaratz
+    - pautassejaràn
+    futur anterior:
+    - aurè pautassejat
+    - auràs pautassejat
+    - aurà pautassejat
+    - aurem pautassejat
+    - auretz pautassejat
+    - auràn pautassejat
+  subjunctiu:
+    present:
+    - pautassejaria
+    - pautassejaries
+    - pautassejarie
+    - pautassejaríem
+    - pautassejaríetz
+    - pautassejarien
+    passat compausat:
+    - auria pautassejat
+    - auries pautassejat
+    - aurie pautassejat
+    - auríem pautassejat
+    - auríetz pautassejat
+    - aurien pautassejat
+  imperatiu:
+    present:
+    - pautasseja
+    - pautasseges
+    - pautassege
+    - pautassegem
+    - pautassegetz
+    - pautassegen
+    passat compausat:
+    - aja pautassejat
+    - ages pautassejat
+    - age pautassejat
+    - ajam pautassejat
+    - ajatz pautassejat
+    - agen pautassejat
+    imperfècte:
+    - pautassegèssa
+    - pautassegèsses
+    - pautassegèsse
+    - pautassegèssem
+    - pautassegèssetz
+    - pautassegèssen
+    plus-que-perfècte:
+    - auessa pautassejat
+    - auesses pautassejat
+    - auesse pautassejat
+    - auéssem pautassejat
+    - auéssetz pautassejat
+    - auessen pautassejat
+notes: ''

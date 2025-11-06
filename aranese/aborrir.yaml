@@ -1,0 +1,105 @@
+verb: aborrir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aborrisqui
+    - aborrisses
+    - aborrís
+    - aborrim
+    - aborritz
+    - aborrissen
+    passat compausat:
+    - è aborrit
+    - as aborrit
+    - a aborrit
+    - auem aborrit
+    - auetz aborrit
+    - an aborrit
+    imperfècte:
+    - aborria o aborriva
+    - aborries o aborrives
+    - aborrie o aborrive
+    - aborríem o aborrívem
+    - aborríetz o aborrívetz
+    - aborrien o aborriven
+    plus-que-perfècte:
+    - auia aborrit
+    - auies aborrit
+    - auie aborrit
+    - auíem aborrit
+    - auíetz aborrit
+    - auien aborrit
+    preterit:
+    - aborrí
+    - aborrís o aborrires
+    - aborric
+    - aborrírem
+    - aborríretz
+    - aborriren
+    preterit anterior:
+    - auí aborrit
+    - auís aborrit
+    - auec aborrit
+    - auérem aborrit
+    - auéretz aborrit
+    - auren aborrit
+    futur:
+    - aborrirè
+    - aborriràs
+    - aborrirà
+    - aborriram
+    - aborriratz
+    - aborriràn
+    futur anterior:
+    - aurè aborrit
+    - auràs aborrit
+    - aurà aborrit
+    - aurem aborrit
+    - auretz aborrit
+    - auràn aborrit
+  subjunctiu:
+    present:
+    - aborriria
+    - aborriries
+    - aborririe
+    - aborriríem
+    - aborriríetz
+    - aborririen
+    passat compausat:
+    - auria aborrit
+    - auries aborrit
+    - aurie aborrit
+    - auríem aborrit
+    - auríetz aborrit
+    - aurien aborrit
+  imperatiu:
+    present:
+    - aborrisca
+    - aborrisques
+    - aborrisque
+    - aborrigam
+    - aborrigatz
+    - aborrisquen
+    passat compausat:
+    - aja aborrit
+    - ages aborrit
+    - age aborrit
+    - ajam aborrit
+    - ajatz aborrit
+    - agen aborrit
+    imperfècte:
+    - aborrissa
+    - aborrisses
+    - aborrisse
+    - aborríssem
+    - aborríssetz
+    - aborrissen
+    plus-que-perfècte:
+    - auessa aborrit
+    - auesses aborrit
+    - auesse aborrit
+    - auéssem aborrit
+    - auéssetz aborrit
+    - auessen aborrit
+notes: ''

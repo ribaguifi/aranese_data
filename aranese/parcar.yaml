@@ -1,0 +1,105 @@
+verb: parcar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - parqui
+    - parques
+    - parque
+    - parcam
+    - parcatz
+    - parquen
+    passat compausat:
+    - è parcat
+    - as parcat
+    - a parcat
+    - auem parcat
+    - auetz parcat
+    - an parcat
+    imperfècte:
+    - parcaua o parcava
+    - parcaues o parcaves
+    - parcaue o parcave
+    - parcàuem o parcàvem
+    - parcàuetz o parcàvetz
+    - parcauen o parcaven
+    plus-que-perfècte:
+    - auia parcat
+    - auies parcat
+    - auie parcat
+    - auíem parcat
+    - auíetz parcat
+    - auien parcat
+    preterit:
+    - parquè
+    - parquès o parquères
+    - parquèc
+    - parquèrem
+    - parquèretz
+    - parquèren
+    preterit anterior:
+    - auí parcat
+    - auís parcat
+    - auec parcat
+    - auérem parcat
+    - auéretz parcat
+    - auren parcat
+    futur:
+    - parcarè
+    - parcaràs
+    - parcarà
+    - parcaram
+    - parcaratz
+    - parcaràn
+    futur anterior:
+    - aurè parcat
+    - auràs parcat
+    - aurà parcat
+    - aurem parcat
+    - auretz parcat
+    - auràn parcat
+  subjunctiu:
+    present:
+    - parcaria
+    - parcaries
+    - parcarie
+    - parcaríem
+    - parcaríetz
+    - parcarien
+    passat compausat:
+    - auria parcat
+    - auries parcat
+    - aurie parcat
+    - auríem parcat
+    - auríetz parcat
+    - aurien parcat
+  imperatiu:
+    present:
+    - parca
+    - parques
+    - parque
+    - parquem
+    - parquetz
+    - parquen
+    passat compausat:
+    - aja parcat
+    - ages parcat
+    - age parcat
+    - ajam parcat
+    - ajatz parcat
+    - agen parcat
+    imperfècte:
+    - parquèssa
+    - parquèsses
+    - parquèsse
+    - parquèssem
+    - parquèssetz
+    - parquèssen
+    plus-que-perfècte:
+    - auessa parcat
+    - auesses parcat
+    - auesse parcat
+    - auéssem parcat
+    - auéssetz parcat
+    - auessen parcat
+notes: ''

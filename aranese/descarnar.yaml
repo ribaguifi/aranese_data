@@ -1,0 +1,105 @@
+verb: descarnar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - descarni
+    - descarnes
+    - descarne
+    - descarnam
+    - descarnatz
+    - descarnen
+    passat compausat:
+    - è descarnat
+    - as descarnat
+    - a descarnat
+    - auem descarnat
+    - auetz descarnat
+    - an descarnat
+    imperfècte:
+    - descarnaua o descarnava
+    - descarnaues o descarnaves
+    - descarnaue o descarnave
+    - descarnàuem o descarnàvem
+    - descarnàuetz o descarnàvetz
+    - descarnauen o descarnaven
+    plus-que-perfècte:
+    - auia descarnat
+    - auies descarnat
+    - auie descarnat
+    - auíem descarnat
+    - auíetz descarnat
+    - auien descarnat
+    preterit:
+    - descarnè
+    - descarnès o descarnères
+    - descarnèc
+    - descarnèrem
+    - descarnèretz
+    - descarnèren
+    preterit anterior:
+    - auí descarnat
+    - auís descarnat
+    - auec descarnat
+    - auérem descarnat
+    - auéretz descarnat
+    - auren descarnat
+    futur:
+    - descarnarè
+    - descarnaràs
+    - descarnarà
+    - descarnaram
+    - descarnaratz
+    - descarnaràn
+    futur anterior:
+    - aurè descarnat
+    - auràs descarnat
+    - aurà descarnat
+    - aurem descarnat
+    - auretz descarnat
+    - auràn descarnat
+  subjunctiu:
+    present:
+    - descarnaria
+    - descarnaries
+    - descarnarie
+    - descarnaríem
+    - descarnaríetz
+    - descarnarien
+    passat compausat:
+    - auria descarnat
+    - auries descarnat
+    - aurie descarnat
+    - auríem descarnat
+    - auríetz descarnat
+    - aurien descarnat
+  imperatiu:
+    present:
+    - descarna
+    - descarnes
+    - descarne
+    - descarnem
+    - descarnetz
+    - descarnen
+    passat compausat:
+    - aja descarnat
+    - ages descarnat
+    - age descarnat
+    - ajam descarnat
+    - ajatz descarnat
+    - agen descarnat
+    imperfècte:
+    - descarnèssa
+    - descarnèsses
+    - descarnèsse
+    - descarnèssem
+    - descarnèssetz
+    - descarnèssen
+    plus-que-perfècte:
+    - auessa descarnat
+    - auesses descarnat
+    - auesse descarnat
+    - auéssem descarnat
+    - auéssetz descarnat
+    - auessen descarnat
+notes: ''

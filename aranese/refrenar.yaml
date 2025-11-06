@@ -1,0 +1,105 @@
+verb: refrenar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - refreni
+    - refrenes
+    - refrene
+    - refrenam
+    - refrenatz
+    - refrenen
+    passat compausat:
+    - è refrenat
+    - as refrenat
+    - a refrenat
+    - auem refrenat
+    - auetz refrenat
+    - an refrenat
+    imperfècte:
+    - refrenaua o refrenava
+    - refrenaues o refrenaves
+    - refrenaue o refrenave
+    - refrenàuem o refrenàvem
+    - refrenàuetz o refrenàvetz
+    - refrenauen o refrenaven
+    plus-que-perfècte:
+    - auia refrenat
+    - auies refrenat
+    - auie refrenat
+    - auíem refrenat
+    - auíetz refrenat
+    - auien refrenat
+    preterit:
+    - refrenè
+    - refrenès o refrenères
+    - refrenèc
+    - refrenèrem
+    - refrenèretz
+    - refrenèren
+    preterit anterior:
+    - auí refrenat
+    - auís refrenat
+    - auec refrenat
+    - auérem refrenat
+    - auéretz refrenat
+    - auren refrenat
+    futur:
+    - refrenarè
+    - refrenaràs
+    - refrenarà
+    - refrenaram
+    - refrenaratz
+    - refrenaràn
+    futur anterior:
+    - aurè refrenat
+    - auràs refrenat
+    - aurà refrenat
+    - aurem refrenat
+    - auretz refrenat
+    - auràn refrenat
+  subjunctiu:
+    present:
+    - refrenaria
+    - refrenaries
+    - refrenarie
+    - refrenaríem
+    - refrenaríetz
+    - refrenarien
+    passat compausat:
+    - auria refrenat
+    - auries refrenat
+    - aurie refrenat
+    - auríem refrenat
+    - auríetz refrenat
+    - aurien refrenat
+  imperatiu:
+    present:
+    - refrena
+    - refrenes
+    - refrene
+    - refrenem
+    - refrenetz
+    - refrenen
+    passat compausat:
+    - aja refrenat
+    - ages refrenat
+    - age refrenat
+    - ajam refrenat
+    - ajatz refrenat
+    - agen refrenat
+    imperfècte:
+    - refrenèssa
+    - refrenèsses
+    - refrenèsse
+    - refrenèssem
+    - refrenèssetz
+    - refrenèssen
+    plus-que-perfècte:
+    - auessa refrenat
+    - auesses refrenat
+    - auesse refrenat
+    - auéssem refrenat
+    - auéssetz refrenat
+    - auessen refrenat
+notes: ''

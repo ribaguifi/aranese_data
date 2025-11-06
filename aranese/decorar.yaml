@@ -1,0 +1,105 @@
+verb: decorar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - decòri
+    - decòres
+    - decòre
+    - decoram
+    - decoratz
+    - decòren
+    passat compausat:
+    - è decorat
+    - as decorat
+    - a decorat
+    - auem decorat
+    - auetz decorat
+    - an decorat
+    imperfècte:
+    - decoraua o decorava
+    - decoraues o decoraves
+    - decoraue o decorave
+    - decoràuem o decoràvem
+    - decoràuetz o decoràvetz
+    - decorauen o decoraven
+    plus-que-perfècte:
+    - auia decorat
+    - auies decorat
+    - auie decorat
+    - auíem decorat
+    - auíetz decorat
+    - auien decorat
+    preterit:
+    - decorè
+    - decorès o decorères
+    - decorèc
+    - decorèrem
+    - decorèretz
+    - decorèren
+    preterit anterior:
+    - auí decorat
+    - auís decorat
+    - auec decorat
+    - auérem decorat
+    - auéretz decorat
+    - auren decorat
+    futur:
+    - decorarè
+    - decoraràs
+    - decorarà
+    - decoraram
+    - decoraratz
+    - decoraràn
+    futur anterior:
+    - aurè decorat
+    - auràs decorat
+    - aurà decorat
+    - aurem decorat
+    - auretz decorat
+    - auràn decorat
+  subjunctiu:
+    present:
+    - decoraria
+    - decoraries
+    - decorarie
+    - decoraríem
+    - decoraríetz
+    - decorarien
+    passat compausat:
+    - auria decorat
+    - auries decorat
+    - aurie decorat
+    - auríem decorat
+    - auríetz decorat
+    - aurien decorat
+  imperatiu:
+    present:
+    - decòra
+    - decòres
+    - decòre
+    - decorem
+    - decoretz
+    - decòren
+    passat compausat:
+    - aja decorat
+    - ages decorat
+    - age decorat
+    - ajam decorat
+    - ajatz decorat
+    - agen decorat
+    imperfècte:
+    - decorèssa
+    - decorèsses
+    - decorèsse
+    - decorèssem
+    - decorèssetz
+    - decorèssen
+    plus-que-perfècte:
+    - auessa decorat
+    - auesses decorat
+    - auesse decorat
+    - auéssem decorat
+    - auéssetz decorat
+    - auessen decorat
+notes: ''

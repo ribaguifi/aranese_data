@@ -1,0 +1,105 @@
+verb: ahíger
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ahigi
+    - ahiges
+    - ahig
+    - ahigem
+    - ahigetz
+    - ahigen
+    passat compausat:
+    - è ahijut
+    - as ahijut
+    - a ahijut
+    - auem ahijut
+    - auetz ahijut
+    - an ahijut
+    imperfècte:
+    - ahigia o ahigeva
+    - ahigies o ahigeves
+    - ahigie o ahigeve
+    - ahigíem o ahigévem
+    - ahigíetz o ahigévetz
+    - ahigien o ahigeven
+    plus-que-perfècte:
+    - auia ahijut
+    - auies ahijut
+    - auie ahijut
+    - auíem ahijut
+    - auíetz ahijut
+    - auien ahijut
+    preterit:
+    - ahigí
+    - ahigís o ahigeres
+    - ahigec
+    - ahigérem
+    - ahigéretz
+    - ahigeren
+    preterit anterior:
+    - auí ahijut
+    - auís ahijut
+    - auec ahijut
+    - auérem ahijut
+    - auéretz ahijut
+    - auren ahijut
+    futur:
+    - ahigerè
+    - ahigeràs
+    - ahigerà
+    - ahigeram
+    - ahigeratz
+    - ahigeràn
+    futur anterior:
+    - aurè ahijut
+    - auràs ahijut
+    - aurà ahijut
+    - aurem ahijut
+    - auretz ahijut
+    - auràn ahijut
+  subjunctiu:
+    present:
+    - ahigeria
+    - ahigeries
+    - ahigerie
+    - ahigeríem
+    - ahigeríetz
+    - ahigerien
+    passat compausat:
+    - auria ahijut
+    - auries ahijut
+    - aurie ahijut
+    - auríem ahijut
+    - auríetz ahijut
+    - aurien ahijut
+  imperatiu:
+    present:
+    - ahija
+    - ahiges
+    - ahige
+    - ahijam
+    - ahijatz
+    - ahigen
+    passat compausat:
+    - aja ahijut
+    - ages ahijut
+    - age ahijut
+    - ajam ahijut
+    - ajatz ahijut
+    - agen ahijut
+    imperfècte:
+    - ahigessa
+    - ahigesses
+    - ahigesse
+    - ahigéssem
+    - ahigéssetz
+    - ahigessen
+    plus-que-perfècte:
+    - auessa ahijut
+    - auesses ahijut
+    - auesse ahijut
+    - auéssem ahijut
+    - auéssetz ahijut
+    - auessen ahijut
+notes: ''

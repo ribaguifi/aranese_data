@@ -1,0 +1,105 @@
+verb: confeccionar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - confeccioni
+    - confecciones
+    - confeccione
+    - confeccionam
+    - confeccionatz
+    - confeccionen
+    passat compausat:
+    - è confeccionat
+    - as confeccionat
+    - a confeccionat
+    - auem confeccionat
+    - auetz confeccionat
+    - an confeccionat
+    imperfècte:
+    - confeccionaua o confeccionava
+    - confeccionaues o confeccionaves
+    - confeccionaue o confeccionave
+    - confeccionàuem o confeccionàvem
+    - confeccionàuetz o confeccionàvetz
+    - confeccionauen o confeccionaven
+    plus-que-perfècte:
+    - auia confeccionat
+    - auies confeccionat
+    - auie confeccionat
+    - auíem confeccionat
+    - auíetz confeccionat
+    - auien confeccionat
+    preterit:
+    - confeccionè
+    - confeccionès o confeccionères
+    - confeccionèc
+    - confeccionèrem
+    - confeccionèretz
+    - confeccionèren
+    preterit anterior:
+    - auí confeccionat
+    - auís confeccionat
+    - auec confeccionat
+    - auérem confeccionat
+    - auéretz confeccionat
+    - auren confeccionat
+    futur:
+    - confeccionarè
+    - confeccionaràs
+    - confeccionarà
+    - confeccionaram
+    - confeccionaratz
+    - confeccionaràn
+    futur anterior:
+    - aurè confeccionat
+    - auràs confeccionat
+    - aurà confeccionat
+    - aurem confeccionat
+    - auretz confeccionat
+    - auràn confeccionat
+  subjunctiu:
+    present:
+    - confeccionaria
+    - confeccionaries
+    - confeccionarie
+    - confeccionaríem
+    - confeccionaríetz
+    - confeccionarien
+    passat compausat:
+    - auria confeccionat
+    - auries confeccionat
+    - aurie confeccionat
+    - auríem confeccionat
+    - auríetz confeccionat
+    - aurien confeccionat
+  imperatiu:
+    present:
+    - confecciona
+    - confecciones
+    - confeccione
+    - confeccionem
+    - confeccionetz
+    - confeccionen
+    passat compausat:
+    - aja confeccionat
+    - ages confeccionat
+    - age confeccionat
+    - ajam confeccionat
+    - ajatz confeccionat
+    - agen confeccionat
+    imperfècte:
+    - confeccionèssa
+    - confeccionèsses
+    - confeccionèsse
+    - confeccionèssem
+    - confeccionèssetz
+    - confeccionèssen
+    plus-que-perfècte:
+    - auessa confeccionat
+    - auesses confeccionat
+    - auesse confeccionat
+    - auéssem confeccionat
+    - auéssetz confeccionat
+    - auessen confeccionat
+notes: ''

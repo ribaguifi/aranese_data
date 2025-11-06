@@ -1,0 +1,105 @@
+verb: bolonar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - boloni
+    - bolones
+    - bolone
+    - bolonam
+    - bolonatz
+    - bolonen
+    passat compausat:
+    - è bolonat
+    - as bolonat
+    - a bolonat
+    - auem bolonat
+    - auetz bolonat
+    - an bolonat
+    imperfècte:
+    - bolonaua o bolonava
+    - bolonaues o bolonaves
+    - bolonaue o bolonave
+    - bolonàuem o bolonàvem
+    - bolonàuetz o bolonàvetz
+    - bolonauen o bolonaven
+    plus-que-perfècte:
+    - auia bolonat
+    - auies bolonat
+    - auie bolonat
+    - auíem bolonat
+    - auíetz bolonat
+    - auien bolonat
+    preterit:
+    - bolonè
+    - bolonès o bolonères
+    - bolonèc
+    - bolonèrem
+    - bolonèretz
+    - bolonèren
+    preterit anterior:
+    - auí bolonat
+    - auís bolonat
+    - auec bolonat
+    - auérem bolonat
+    - auéretz bolonat
+    - auren bolonat
+    futur:
+    - bolonarè
+    - bolonaràs
+    - bolonarà
+    - bolonaram
+    - bolonaratz
+    - bolonaràn
+    futur anterior:
+    - aurè bolonat
+    - auràs bolonat
+    - aurà bolonat
+    - aurem bolonat
+    - auretz bolonat
+    - auràn bolonat
+  subjunctiu:
+    present:
+    - bolonaria
+    - bolonaries
+    - bolonarie
+    - bolonaríem
+    - bolonaríetz
+    - bolonarien
+    passat compausat:
+    - auria bolonat
+    - auries bolonat
+    - aurie bolonat
+    - auríem bolonat
+    - auríetz bolonat
+    - aurien bolonat
+  imperatiu:
+    present:
+    - bolona
+    - bolones
+    - bolone
+    - bolonem
+    - bolonetz
+    - bolonen
+    passat compausat:
+    - aja bolonat
+    - ages bolonat
+    - age bolonat
+    - ajam bolonat
+    - ajatz bolonat
+    - agen bolonat
+    imperfècte:
+    - bolonèssa
+    - bolonèsses
+    - bolonèsse
+    - bolonèssem
+    - bolonèssetz
+    - bolonèssen
+    plus-que-perfècte:
+    - auessa bolonat
+    - auesses bolonat
+    - auesse bolonat
+    - auéssem bolonat
+    - auéssetz bolonat
+    - auessen bolonat
+notes: ''

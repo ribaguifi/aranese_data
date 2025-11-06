@@ -1,0 +1,105 @@
+verb: reglamentar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - reglamenti
+    - reglamentes
+    - reglamente
+    - reglamentam
+    - reglamentatz
+    - reglamenten
+    passat compausat:
+    - è reglamentat
+    - as reglamentat
+    - a reglamentat
+    - auem reglamentat
+    - auetz reglamentat
+    - an reglamentat
+    imperfècte:
+    - reglamentaua o reglamentava
+    - reglamentaues o reglamentaves
+    - reglamentaue o reglamentave
+    - reglamentàuem o reglamentàvem
+    - reglamentàuetz o reglamentàvetz
+    - reglamentauen o reglamentaven
+    plus-que-perfècte:
+    - auia reglamentat
+    - auies reglamentat
+    - auie reglamentat
+    - auíem reglamentat
+    - auíetz reglamentat
+    - auien reglamentat
+    preterit:
+    - reglamentè
+    - reglamentès o reglamentères
+    - reglamentèc
+    - reglamentèrem
+    - reglamentèretz
+    - reglamentèren
+    preterit anterior:
+    - auí reglamentat
+    - auís reglamentat
+    - auec reglamentat
+    - auérem reglamentat
+    - auéretz reglamentat
+    - auren reglamentat
+    futur:
+    - reglamentarè
+    - reglamentaràs
+    - reglamentarà
+    - reglamentaram
+    - reglamentaratz
+    - reglamentaràn
+    futur anterior:
+    - aurè reglamentat
+    - auràs reglamentat
+    - aurà reglamentat
+    - aurem reglamentat
+    - auretz reglamentat
+    - auràn reglamentat
+  subjunctiu:
+    present:
+    - reglamentaria
+    - reglamentaries
+    - reglamentarie
+    - reglamentaríem
+    - reglamentaríetz
+    - reglamentarien
+    passat compausat:
+    - auria reglamentat
+    - auries reglamentat
+    - aurie reglamentat
+    - auríem reglamentat
+    - auríetz reglamentat
+    - aurien reglamentat
+  imperatiu:
+    present:
+    - reglamenta
+    - reglamentes
+    - reglamente
+    - reglamentem
+    - reglamentetz
+    - reglamenten
+    passat compausat:
+    - aja reglamentat
+    - ages reglamentat
+    - age reglamentat
+    - ajam reglamentat
+    - ajatz reglamentat
+    - agen reglamentat
+    imperfècte:
+    - reglamentèssa
+    - reglamentèsses
+    - reglamentèsse
+    - reglamentèssem
+    - reglamentèssetz
+    - reglamentèssen
+    plus-que-perfècte:
+    - auessa reglamentat
+    - auesses reglamentat
+    - auesse reglamentat
+    - auéssem reglamentat
+    - auéssetz reglamentat
+    - auessen reglamentat
+notes: ''

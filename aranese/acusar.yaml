@@ -1,0 +1,105 @@
+verb: acusar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - acusi
+    - acuses
+    - acuse
+    - acusam
+    - acusatz
+    - acusen
+    passat compausat:
+    - è acusat
+    - as acusat
+    - a acusat
+    - auem acusat
+    - auetz acusat
+    - an acusat
+    imperfècte:
+    - acusaua o acusava
+    - acusaues o acusaves
+    - acusaue o acusave
+    - acusàuem o acusàvem
+    - acusàuetz o acusàvetz
+    - acusauen o acusaven
+    plus-que-perfècte:
+    - auia acusat
+    - auies acusat
+    - auie acusat
+    - auíem acusat
+    - auíetz acusat
+    - auien acusat
+    preterit:
+    - acusè
+    - acusès o acusères
+    - acusèc
+    - acusèrem
+    - acusèretz
+    - acusèren
+    preterit anterior:
+    - auí acusat
+    - auís acusat
+    - auec acusat
+    - auérem acusat
+    - auéretz acusat
+    - auren acusat
+    futur:
+    - acusarè
+    - acusaràs
+    - acusarà
+    - acusaram
+    - acusaratz
+    - acusaràn
+    futur anterior:
+    - aurè acusat
+    - auràs acusat
+    - aurà acusat
+    - aurem acusat
+    - auretz acusat
+    - auràn acusat
+  subjunctiu:
+    present:
+    - acusaria
+    - acusaries
+    - acusarie
+    - acusaríem
+    - acusaríetz
+    - acusarien
+    passat compausat:
+    - auria acusat
+    - auries acusat
+    - aurie acusat
+    - auríem acusat
+    - auríetz acusat
+    - aurien acusat
+  imperatiu:
+    present:
+    - acusa
+    - acuses
+    - acuse
+    - acusem
+    - acusetz
+    - acusen
+    passat compausat:
+    - aja acusat
+    - ages acusat
+    - age acusat
+    - ajam acusat
+    - ajatz acusat
+    - agen acusat
+    imperfècte:
+    - acusèssa
+    - acusèsses
+    - acusèsse
+    - acusèssem
+    - acusèssetz
+    - acusèssen
+    plus-que-perfècte:
+    - auessa acusat
+    - auesses acusat
+    - auesse acusat
+    - auéssem acusat
+    - auéssetz acusat
+    - auessen acusat
+notes: ''

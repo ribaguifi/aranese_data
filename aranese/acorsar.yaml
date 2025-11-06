@@ -1,0 +1,105 @@
+verb: acorsar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - acorsi
+    - acorses
+    - acorse
+    - acorsam
+    - acorsatz
+    - acorsen
+    passat compausat:
+    - è acorsat
+    - as acorsat
+    - a acorsat
+    - auem acorsat
+    - auetz acorsat
+    - an acorsat
+    imperfècte:
+    - acorsaua o acorsava
+    - acorsaues o acorsaves
+    - acorsaue o acorsave
+    - acorsàuem o acorsàvem
+    - acorsàuetz o acorsàvetz
+    - acorsauen o acorsaven
+    plus-que-perfècte:
+    - auia acorsat
+    - auies acorsat
+    - auie acorsat
+    - auíem acorsat
+    - auíetz acorsat
+    - auien acorsat
+    preterit:
+    - acorsè
+    - acorsès o acorsères
+    - acorsèc
+    - acorsèrem
+    - acorsèretz
+    - acorsèren
+    preterit anterior:
+    - auí acorsat
+    - auís acorsat
+    - auec acorsat
+    - auérem acorsat
+    - auéretz acorsat
+    - auren acorsat
+    futur:
+    - acorsarè
+    - acorsaràs
+    - acorsarà
+    - acorsaram
+    - acorsaratz
+    - acorsaràn
+    futur anterior:
+    - aurè acorsat
+    - auràs acorsat
+    - aurà acorsat
+    - aurem acorsat
+    - auretz acorsat
+    - auràn acorsat
+  subjunctiu:
+    present:
+    - acorsaria
+    - acorsaries
+    - acorsarie
+    - acorsaríem
+    - acorsaríetz
+    - acorsarien
+    passat compausat:
+    - auria acorsat
+    - auries acorsat
+    - aurie acorsat
+    - auríem acorsat
+    - auríetz acorsat
+    - aurien acorsat
+  imperatiu:
+    present:
+    - acorsa
+    - acorses
+    - acorse
+    - acorsem
+    - acorsetz
+    - acorsen
+    passat compausat:
+    - aja acorsat
+    - ages acorsat
+    - age acorsat
+    - ajam acorsat
+    - ajatz acorsat
+    - agen acorsat
+    imperfècte:
+    - acorsèssa
+    - acorsèsses
+    - acorsèsse
+    - acorsèssem
+    - acorsèssetz
+    - acorsèssen
+    plus-que-perfècte:
+    - auessa acorsat
+    - auesses acorsat
+    - auesse acorsat
+    - auéssem acorsat
+    - auéssetz acorsat
+    - auessen acorsat
+notes: ''

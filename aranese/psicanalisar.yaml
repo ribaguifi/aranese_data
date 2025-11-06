@@ -1,0 +1,105 @@
+verb: psicanalisar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - psicanalisi
+    - psicanalises
+    - psicanalise
+    - psicanalisam
+    - psicanalisatz
+    - psicanalisen
+    passat compausat:
+    - è psicanalisat
+    - as psicanalisat
+    - a psicanalisat
+    - auem psicanalisat
+    - auetz psicanalisat
+    - an psicanalisat
+    imperfècte:
+    - psicanalisaua o psicanalisava
+    - psicanalisaues o psicanalisaves
+    - psicanalisaue o psicanalisave
+    - psicanalisàuem o psicanalisàvem
+    - psicanalisàuetz o psicanalisàvetz
+    - psicanalisauen o psicanalisaven
+    plus-que-perfècte:
+    - auia psicanalisat
+    - auies psicanalisat
+    - auie psicanalisat
+    - auíem psicanalisat
+    - auíetz psicanalisat
+    - auien psicanalisat
+    preterit:
+    - psicanalisè
+    - psicanalisès o psicanalisères
+    - psicanalisèc
+    - psicanalisèrem
+    - psicanalisèretz
+    - psicanalisèren
+    preterit anterior:
+    - auí psicanalisat
+    - auís psicanalisat
+    - auec psicanalisat
+    - auérem psicanalisat
+    - auéretz psicanalisat
+    - auren psicanalisat
+    futur:
+    - psicanalisarè
+    - psicanalisaràs
+    - psicanalisarà
+    - psicanalisaram
+    - psicanalisaratz
+    - psicanalisaràn
+    futur anterior:
+    - aurè psicanalisat
+    - auràs psicanalisat
+    - aurà psicanalisat
+    - aurem psicanalisat
+    - auretz psicanalisat
+    - auràn psicanalisat
+  subjunctiu:
+    present:
+    - psicanalisaria
+    - psicanalisaries
+    - psicanalisarie
+    - psicanalisaríem
+    - psicanalisaríetz
+    - psicanalisarien
+    passat compausat:
+    - auria psicanalisat
+    - auries psicanalisat
+    - aurie psicanalisat
+    - auríem psicanalisat
+    - auríetz psicanalisat
+    - aurien psicanalisat
+  imperatiu:
+    present:
+    - psicanalisa
+    - psicanalises
+    - psicanalise
+    - psicanalisem
+    - psicanalisetz
+    - psicanalisen
+    passat compausat:
+    - aja psicanalisat
+    - ages psicanalisat
+    - age psicanalisat
+    - ajam psicanalisat
+    - ajatz psicanalisat
+    - agen psicanalisat
+    imperfècte:
+    - psicanalisèssa
+    - psicanalisèsses
+    - psicanalisèsse
+    - psicanalisèssem
+    - psicanalisèssetz
+    - psicanalisèssen
+    plus-que-perfècte:
+    - auessa psicanalisat
+    - auesses psicanalisat
+    - auesse psicanalisat
+    - auéssem psicanalisat
+    - auéssetz psicanalisat
+    - auessen psicanalisat
+notes: ''

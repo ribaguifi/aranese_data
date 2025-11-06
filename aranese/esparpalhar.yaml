@@ -1,0 +1,105 @@
+verb: esparpalhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - esparpalhi
+    - esparpalhes
+    - esparpalhe
+    - esparpalham
+    - esparpalhatz
+    - esparpalhen
+    passat compausat:
+    - è esparpalhat
+    - as esparpalhat
+    - a esparpalhat
+    - auem esparpalhat
+    - auetz esparpalhat
+    - an esparpalhat
+    imperfècte:
+    - esparpalhaua o esparpalhava
+    - esparpalhaues o esparpalhaves
+    - esparpalhaue o esparpalhave
+    - esparpalhàuem o esparpalhàvem
+    - esparpalhàuetz o esparpalhàvetz
+    - esparpalhauen o esparpalhaven
+    plus-que-perfècte:
+    - auia esparpalhat
+    - auies esparpalhat
+    - auie esparpalhat
+    - auíem esparpalhat
+    - auíetz esparpalhat
+    - auien esparpalhat
+    preterit:
+    - esparpalhè
+    - esparpalhès o esparpalhères
+    - esparpalhèc
+    - esparpalhèrem
+    - esparpalhèretz
+    - esparpalhèren
+    preterit anterior:
+    - auí esparpalhat
+    - auís esparpalhat
+    - auec esparpalhat
+    - auérem esparpalhat
+    - auéretz esparpalhat
+    - auren esparpalhat
+    futur:
+    - esparpalharè
+    - esparpalharàs
+    - esparpalharà
+    - esparpalharam
+    - esparpalharatz
+    - esparpalharàn
+    futur anterior:
+    - aurè esparpalhat
+    - auràs esparpalhat
+    - aurà esparpalhat
+    - aurem esparpalhat
+    - auretz esparpalhat
+    - auràn esparpalhat
+  subjunctiu:
+    present:
+    - esparpalharia
+    - esparpalharies
+    - esparpalharie
+    - esparpalharíem
+    - esparpalharíetz
+    - esparpalharien
+    passat compausat:
+    - auria esparpalhat
+    - auries esparpalhat
+    - aurie esparpalhat
+    - auríem esparpalhat
+    - auríetz esparpalhat
+    - aurien esparpalhat
+  imperatiu:
+    present:
+    - esparpalha
+    - esparpalhes
+    - esparpalhe
+    - esparpalhem
+    - esparpalhetz
+    - esparpalhen
+    passat compausat:
+    - aja esparpalhat
+    - ages esparpalhat
+    - age esparpalhat
+    - ajam esparpalhat
+    - ajatz esparpalhat
+    - agen esparpalhat
+    imperfècte:
+    - esparpalhèssa
+    - esparpalhèsses
+    - esparpalhèsse
+    - esparpalhèssem
+    - esparpalhèssetz
+    - esparpalhèssen
+    plus-que-perfècte:
+    - auessa esparpalhat
+    - auesses esparpalhat
+    - auesse esparpalhat
+    - auéssem esparpalhat
+    - auéssetz esparpalhat
+    - auessen esparpalhat
+notes: ''

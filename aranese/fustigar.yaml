@@ -1,0 +1,105 @@
+verb: fustigar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - fustigui
+    - fustigues
+    - fustigue
+    - fustigam
+    - fustigatz
+    - fustiguen
+    passat compausat:
+    - è fustigat
+    - as fustigat
+    - a fustigat
+    - auem fustigat
+    - auetz fustigat
+    - an fustigat
+    imperfècte:
+    - fustigaua o fustigava
+    - fustigaues o fustigaves
+    - fustigaue o fustigave
+    - fustigàuem o fustigàvem
+    - fustigàuetz o fustigàvetz
+    - fustigauen o fustigaven
+    plus-que-perfècte:
+    - auia fustigat
+    - auies fustigat
+    - auie fustigat
+    - auíem fustigat
+    - auíetz fustigat
+    - auien fustigat
+    preterit:
+    - fustiguè
+    - fustiguès o fustiguères
+    - fustiguèc
+    - fustiguèm
+    - fustiguètz
+    - fustiguèren
+    preterit anterior:
+    - auí fustigat
+    - auís fustigat
+    - auec fustigat
+    - auérem fustigat
+    - auéretz fustigat
+    - auren fustigat
+    futur:
+    - fustigarè
+    - fustigaràs
+    - fustigarà
+    - fustigaram
+    - fustigaratz
+    - fustigaràn
+    futur anterior:
+    - aurè fustigat
+    - auràs fustigat
+    - aurà fustigat
+    - aurem fustigat
+    - auretz fustigat
+    - auràn fustigat
+  subjunctiu:
+    present:
+    - fustigaria
+    - fustigaries
+    - fustigarie
+    - fustigaríem
+    - fustigaríetz
+    - fustigarien
+    passat compausat:
+    - auria fustigat
+    - auries fustigat
+    - aurie fustigat
+    - auríem fustigat
+    - auríetz fustigat
+    - aurien fustigat
+  imperatiu:
+    present:
+    - fustiga
+    - fustigues
+    - fustigue
+    - fustiguem
+    - fustiguetz
+    - fustiguen
+    passat compausat:
+    - aja fustigat
+    - ages fustigat
+    - age fustigat
+    - ajam fustigat
+    - ajatz fustigat
+    - agen fustigat
+    imperfècte:
+    - fustiguèssa
+    - fustiguèsses
+    - fustiguèsse
+    - fustiguèssem
+    - fustiguèssetz
+    - fustiguèssen
+    plus-que-perfècte:
+    - auessa fustigat
+    - auesses fustigat
+    - auesse fustigat
+    - auéssem fustigat
+    - auéssetz fustigat
+    - auessen fustigat
+notes: ''

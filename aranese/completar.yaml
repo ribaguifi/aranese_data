@@ -1,0 +1,105 @@
+verb: completar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - complèti
+    - complètes
+    - complète
+    - completam
+    - completatz
+    - complèten
+    passat compausat:
+    - è completat
+    - as completat
+    - a completat
+    - auem completat
+    - auetz completat
+    - an completat
+    imperfècte:
+    - completaua o completava
+    - completaues o completaves
+    - completaue o completave
+    - completàuem o completàvem
+    - completàuetz o completàvetz
+    - completauen o completaven
+    plus-que-perfècte:
+    - auia completat
+    - auies completat
+    - auie completat
+    - auíem completat
+    - auíetz completat
+    - auien completat
+    preterit:
+    - completè
+    - completès o completères
+    - completèc
+    - completèrem
+    - completèretz
+    - completèren
+    preterit anterior:
+    - auí completat
+    - auís completat
+    - auec completat
+    - auérem completat
+    - auéretz completat
+    - auren completat
+    futur:
+    - completarè
+    - completaràs
+    - completarà
+    - completaram
+    - completaratz
+    - completaràn
+    futur anterior:
+    - aurè completat
+    - auràs completat
+    - aurà completat
+    - aurem completat
+    - auretz completat
+    - auràn completat
+  subjunctiu:
+    present:
+    - completaria
+    - completaries
+    - completarie
+    - completaríem
+    - completaríetz
+    - completarien
+    passat compausat:
+    - auria completat
+    - auries completat
+    - aurie completat
+    - auríem completat
+    - auríetz completat
+    - aurien completat
+  imperatiu:
+    present:
+    - complèta
+    - complètes
+    - complète
+    - completem
+    - completetz
+    - complèten
+    passat compausat:
+    - aja completat
+    - ages completat
+    - age completat
+    - ajam completat
+    - ajatz completat
+    - agen completat
+    imperfècte:
+    - completèssa
+    - completèsses
+    - completèsse
+    - completèssem
+    - completèssetz
+    - completèssen
+    plus-que-perfècte:
+    - auessa completat
+    - auesses completat
+    - auesse completat
+    - auéssem completat
+    - auéssetz completat
+    - auessen completat
+notes: ''

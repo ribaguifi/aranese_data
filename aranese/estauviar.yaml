@@ -1,0 +1,105 @@
+verb: estauviar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - estàuvii
+    - estàuvies
+    - estàuvie
+    - estauviam
+    - estauviatz
+    - estàuvien
+    passat compausat:
+    - è estauviat
+    - as estauviat
+    - a estauviat
+    - auem estauviat
+    - auetz estauviat
+    - an estauviat
+    imperfècte:
+    - estauviaua o estauviava
+    - estauviaes o estauviaves
+    - estauviae o estauviave
+    - estauviàuem o estauviàvem
+    - estauviàuetz o estauviàvetz
+    - estauviauen o estauviaven
+    plus-que-perfècte:
+    - auia estauviat
+    - auies estauviat
+    - auie estauviat
+    - auíem estauviat
+    - auíetz estauviat
+    - auien estauviat
+    preterit:
+    - estauviè
+    - estauviès o estauvières
+    - estauvièc
+    - estauvièrem
+    - estauvièretz
+    - estauvièren
+    preterit anterior:
+    - auí estauviat
+    - auís estauviat
+    - auec estauviat
+    - auérem estauviat
+    - auéretz estauviat
+    - auren estauviat
+    futur:
+    - estauviarè
+    - estauviaràs
+    - estauviarà
+    - estauviaram
+    - estauviaratz
+    - estauviaràn
+    futur anterior:
+    - aurè estauviat
+    - auràs estauviat
+    - aurà estauviat
+    - aurem estauviat
+    - auretz estauviat
+    - auràn estauviat
+  subjunctiu:
+    present:
+    - estauviaria
+    - estauviaries
+    - estauviarie
+    - estauviaríem
+    - estauviaríetz
+    - estauviarien
+    passat compausat:
+    - auria estauviat
+    - auries estauviat
+    - aurie estauviat
+    - auríem estauviat
+    - auríetz estauviat
+    - aurien estauviat
+  imperatiu:
+    present:
+    - estàuvia
+    - estàuvies
+    - estàuvie
+    - estauviem
+    - estauvietz
+    - estàuvien
+    passat compausat:
+    - aja estauviat
+    - ages estauviat
+    - age estauviat
+    - ajam estauviat
+    - ajatz estauviat
+    - agen estauviat
+    imperfècte:
+    - estauvièssa
+    - estauvièsses
+    - estauvièsse
+    - estauvièssem
+    - estauvièssetz
+    - estauvièssen
+    plus-que-perfècte:
+    - auessa estauviat
+    - auesses estauviat
+    - auesse estauviat
+    - auéssem estauviat
+    - auéssetz estauviat
+    - auessen estauviat
+notes: ''

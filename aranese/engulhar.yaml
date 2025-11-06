@@ -1,0 +1,105 @@
+verb: engulhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - engulhi
+    - engulhes
+    - engulhe
+    - engulham
+    - engulhatz
+    - engulhen
+    passat compausat:
+    - è engulhat
+    - as engulhat
+    - a engulhat
+    - auem engulhat
+    - auetz engulhat
+    - an engulhat
+    imperfècte:
+    - engulhaua o engulhava
+    - engulhaues o engulhaves
+    - engulhaue o engulhave
+    - engulhàuem o engulhàvem
+    - engulhàuetz o engulhàvetz
+    - engulhauen o engulhaven
+    plus-que-perfècte:
+    - auia engulhat
+    - auies engulhat
+    - auie engulhat
+    - auíem engulhat
+    - auíetz engulhat
+    - auien engulhat
+    preterit:
+    - engulhè
+    - engulhès o engulhères
+    - engulhèc
+    - engulhèrem
+    - engulhèretz
+    - engulhèren
+    preterit anterior:
+    - auí engulhat
+    - auís engulhat
+    - auec engulhat
+    - auérem engulhat
+    - auéretz engulhat
+    - auren engulhat
+    futur:
+    - engulharè
+    - engulharàs
+    - engulharà
+    - engulharam
+    - engulharatz
+    - engulharàn
+    futur anterior:
+    - aurè engulhat
+    - auràs engulhat
+    - aurà engulhat
+    - aurem engulhat
+    - auretz engulhat
+    - auràn engulhat
+  subjunctiu:
+    present:
+    - engulharia
+    - engulharies
+    - engulharie
+    - engulharíem
+    - engulharíetz
+    - engulharien
+    passat compausat:
+    - auria engulhat
+    - auries engulhat
+    - aurie engulhat
+    - auríem engulhat
+    - auríetz engulhat
+    - aurien engulhat
+  imperatiu:
+    present:
+    - engulha
+    - engulhes
+    - engulhe
+    - engulhem
+    - engulhetz
+    - engulhen
+    passat compausat:
+    - aja engulhat
+    - ages engulhat
+    - age engulhat
+    - ajam engulhat
+    - ajatz engulhat
+    - agen engulhat
+    imperfècte:
+    - engulhèssa
+    - engulhèsses
+    - engulhèsse
+    - engulhèssem
+    - engulhèssetz
+    - engulhèssen
+    plus-que-perfècte:
+    - auessa engulhat
+    - auesses engulhat
+    - auesse engulhat
+    - auéssem engulhat
+    - auéssetz engulhat
+    - auessen engulhat
+notes: ''

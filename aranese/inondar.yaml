@@ -1,0 +1,105 @@
+verb: inondar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - inondi
+    - inondes
+    - inonde
+    - inondam
+    - inondatz
+    - inonden
+    passat compausat:
+    - è inondat
+    - as inondat
+    - a inondat
+    - auem inondat
+    - auetz inondat
+    - an inondat
+    imperfècte:
+    - inondaua o inondava
+    - inondaues o inondaves
+    - inondaue o inondave
+    - inondàuem o inondàvem
+    - inondàuetz o inondàvetz
+    - inondauen o inondaven
+    plus-que-perfècte:
+    - auia inondat
+    - auies inondat
+    - auie inondat
+    - auíem inondat
+    - auíetz inondat
+    - auien inondat
+    preterit:
+    - inondè
+    - inondès o inondères
+    - inondèc
+    - inondèrem
+    - inondèretz
+    - inondèren
+    preterit anterior:
+    - auí inondat
+    - auís inondat
+    - auec inondat
+    - auérem inondat
+    - auéretz inondat
+    - auren inondat
+    futur:
+    - inondarè
+    - inondaràs
+    - inondarà
+    - inondaram
+    - inondaratz
+    - inondaràn
+    futur anterior:
+    - aurè inondat
+    - auràs inondat
+    - aurà inondat
+    - aurem inondat
+    - auretz inondat
+    - auràn inondat
+  subjunctiu:
+    present:
+    - inondaria
+    - inondaries
+    - inondarie
+    - inondaríem
+    - inondaríetz
+    - inondarien
+    passat compausat:
+    - auria inondat
+    - auries inondat
+    - aurie inondat
+    - auríem inondat
+    - auríetz inondat
+    - aurien inondat
+  imperatiu:
+    present:
+    - inonda
+    - inondes
+    - inonde
+    - inondem
+    - inondetz
+    - inonden
+    passat compausat:
+    - aja inondat
+    - ages inondat
+    - age inondat
+    - ajam inondat
+    - ajatz inondat
+    - agen inondat
+    imperfècte:
+    - inondèssa
+    - inondèsses
+    - inondèsse
+    - inondèssem
+    - inondèssetz
+    - inondèssen
+    plus-que-perfècte:
+    - auessa inondat
+    - auesses inondat
+    - auesse inondat
+    - auéssem inondat
+    - auéssetz inondat
+    - auessen inondat
+notes: ''

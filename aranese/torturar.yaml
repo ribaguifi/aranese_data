@@ -1,0 +1,105 @@
+verb: torturar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - torturi
+    - tortures
+    - torture
+    - torturam
+    - torturatz
+    - torturen
+    passat compausat:
+    - è torturat
+    - as torturat
+    - a torturat
+    - auem torturat
+    - auetz torturat
+    - an torturat
+    imperfècte:
+    - torturaua o torturava
+    - torturaues o torturaves
+    - torturaue o torturave
+    - torturàuem o torturàvem
+    - torturàuetz o torturàvetz
+    - torturauen o torturaven
+    plus-que-perfècte:
+    - auia torturat
+    - auies torturat
+    - auie torturat
+    - auíem torturat
+    - auíetz torturat
+    - auien torturat
+    preterit:
+    - torturè
+    - torturès o torturères
+    - torturèc
+    - torturèrem
+    - torturèretz
+    - torturèren
+    preterit anterior:
+    - auí torturat
+    - auís torturat
+    - auec torturat
+    - auérem torturat
+    - auéretz torturat
+    - auren torturat
+    futur:
+    - torturarè
+    - torturaràs
+    - torturarà
+    - torturaram
+    - torturaratz
+    - torturaràn
+    futur anterior:
+    - aurè torturat
+    - auràs torturat
+    - aurà torturat
+    - aurem torturat
+    - auretz torturat
+    - auràn torturat
+  subjunctiu:
+    present:
+    - torturaria
+    - torturaries
+    - torturarie
+    - torturaríem
+    - torturaríetz
+    - torturarien
+    passat compausat:
+    - auria torturat
+    - auries torturat
+    - aurie torturat
+    - auríem torturat
+    - auríetz torturat
+    - aurien torturat
+  imperatiu:
+    present:
+    - tortura
+    - tortures
+    - torture
+    - torturem
+    - torturetz
+    - torturen
+    passat compausat:
+    - aja torturat
+    - ages torturat
+    - age torturat
+    - ajam torturat
+    - ajatz torturat
+    - agen torturat
+    imperfècte:
+    - torturèssa
+    - torturèsses
+    - torturèsse
+    - torturèssem
+    - torturèssetz
+    - torturèssen
+    plus-que-perfècte:
+    - auessa torturat
+    - auesses torturat
+    - auesse torturat
+    - auéssem torturat
+    - auéssetz torturat
+    - auessen torturat
+notes: ''

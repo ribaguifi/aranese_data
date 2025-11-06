@@ -1,0 +1,105 @@
+verb: aplegar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aplegui
+    - aplegues
+    - aplegue
+    - aplegam
+    - aplegatz
+    - apleguen
+    passat compausat:
+    - è aplegat
+    - as aplegat
+    - a aplegat
+    - auem aplegat
+    - auetz aplegat
+    - an aplegat
+    imperfècte:
+    - aplegaua o aplegava
+    - aplegaues o aplegaves
+    - aplegaue o aplegave
+    - aplegàuem o aplegàvem
+    - aplegàuetz o aplegàvetz
+    - aplegauen o aplegaven
+    plus-que-perfècte:
+    - auia aplegat
+    - auies aplegat
+    - auie aplegat
+    - auíem aplegat
+    - auíetz aplegat
+    - auien aplegat
+    preterit:
+    - apleguè
+    - apleguès o apleguères
+    - apleguèc
+    - apleguèrem
+    - apleguèretz
+    - apleguèren
+    preterit anterior:
+    - auí aplegat
+    - auís aplegat
+    - auec aplegat
+    - auérem aplegat
+    - auéretz aplegat
+    - auren aplegat
+    futur:
+    - aplegarè
+    - aplegaràs
+    - aplegarà
+    - aplegaram
+    - aplegaratz
+    - aplegaràn
+    futur anterior:
+    - aurè aplegat
+    - auràs aplegat
+    - aurà aplegat
+    - aurem aplegat
+    - auretz aplegat
+    - auràn aplegat
+  subjunctiu:
+    present:
+    - aplegaria
+    - aplegaries
+    - aplegarie
+    - aplegaríem
+    - aplegaríetz
+    - aplegarien
+    passat compausat:
+    - auria aplegat
+    - auries aplegat
+    - aurie aplegat
+    - auríem aplegat
+    - auríetz aplegat
+    - aurien aplegat
+  imperatiu:
+    present:
+    - aplega
+    - aplegues
+    - aplegue
+    - apleguem
+    - apleguetz
+    - apleguen
+    passat compausat:
+    - aja aplegat
+    - ages aplegat
+    - age aplegat
+    - ajam aplegat
+    - ajatz aplegat
+    - agen aplegat
+    imperfècte:
+    - apleguèssa
+    - apleguèsses
+    - apleguèsse
+    - apleguèssem
+    - apleguèssetz
+    - apleguèssen
+    plus-que-perfècte:
+    - auessa aplegat
+    - auesses aplegat
+    - auesse aplegat
+    - auéssem aplegat
+    - auéssetz aplegat
+    - auessen aplegat
+notes: ''

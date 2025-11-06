@@ -1,0 +1,105 @@
+verb: proclamar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - proclami
+    - proclames
+    - proclame
+    - proclamam
+    - proclamatz
+    - proclamen
+    passat compausat:
+    - è proclamat
+    - as proclamat
+    - a proclamat
+    - auem proclamat
+    - auetz proclamat
+    - an proclamat
+    imperfècte:
+    - proclamaua o proclamava
+    - proclamaues o proclamaves
+    - proclamaue o proclamave
+    - proclamàuem o proclamàvem
+    - proclamàuetz o proclamàvetz
+    - proclamauen o proclamaven
+    plus-que-perfècte:
+    - auia proclamat
+    - auies proclamat
+    - auie proclamat
+    - auíem proclamat
+    - auíetz proclamat
+    - auien proclamat
+    preterit:
+    - proclamè
+    - proclamès o proclamères
+    - proclamèc
+    - proclamèrem
+    - proclamèretz
+    - proclamèren
+    preterit anterior:
+    - auí proclamat
+    - auís proclamat
+    - auec proclamat
+    - auérem proclamat
+    - auéretz proclamat
+    - auren proclamat
+    futur:
+    - proclamarè
+    - proclamaràs
+    - proclamarà
+    - proclamaram
+    - proclamaratz
+    - proclamaràn
+    futur anterior:
+    - aurè proclamat
+    - auràs proclamat
+    - aurà proclamat
+    - aurem proclamat
+    - auretz proclamat
+    - auràn proclamat
+  subjunctiu:
+    present:
+    - proclamaria
+    - proclamaries
+    - proclamarie
+    - proclamaríem
+    - proclamaríetz
+    - proclamarien
+    passat compausat:
+    - auria proclamat
+    - auries proclamat
+    - aurie proclamat
+    - auríem proclamat
+    - auríetz proclamat
+    - aurien proclamat
+  imperatiu:
+    present:
+    - proclama
+    - proclames
+    - proclame
+    - proclamem
+    - proclametz
+    - proclamen
+    passat compausat:
+    - aja proclamat
+    - ages proclamat
+    - age proclamat
+    - ajam proclamat
+    - ajatz proclamat
+    - agen proclamat
+    imperfècte:
+    - proclamèssa
+    - proclamèsses
+    - proclamèsse
+    - proclamèssem
+    - proclamèssetz
+    - proclamèssen
+    plus-que-perfècte:
+    - auessa proclamat
+    - auesses proclamat
+    - auesse proclamat
+    - auéssem proclamat
+    - auéssetz proclamat
+    - auessen proclamat
+notes: ''

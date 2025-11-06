@@ -1,0 +1,105 @@
+verb: endravar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - endravi
+    - endraves
+    - endrave
+    - endravam
+    - endravatz
+    - endraven
+    passat compausat:
+    - è endravat
+    - as endravat
+    - a endravat
+    - auem endravat
+    - auetz endravat
+    - an endravat
+    imperfècte:
+    - endravaua o endravava
+    - endravaues o endravaves
+    - endravaue o endravave
+    - endravàuem o endravàvem
+    - endravàuetz o endravàvetz
+    - endravauen o endravaven
+    plus-que-perfècte:
+    - auia endravat
+    - auies endravat
+    - auie endravat
+    - auíem endravat
+    - auíetz endravat
+    - auien endravat
+    preterit:
+    - endravè
+    - endravès o endravères
+    - endravèc
+    - endravèrem
+    - endravèretz
+    - endravèren
+    preterit anterior:
+    - auí endravat
+    - auís endravat
+    - auec endravat
+    - auérem endravat
+    - auéretz endravat
+    - auren endravat
+    futur:
+    - endravarè
+    - endravaràs
+    - endravarà
+    - endravaram
+    - endravaratz
+    - endravaràn
+    futur anterior:
+    - aurè endravat
+    - auràs endravat
+    - aurà endravat
+    - aurem endravat
+    - auretz endravat
+    - auràn endravat
+  subjunctiu:
+    present:
+    - endravaria
+    - endravaries
+    - endravarie
+    - endravaríem
+    - endravaríetz
+    - endravarien
+    passat compausat:
+    - auria endravat
+    - auries endravat
+    - aurie endravat
+    - auríem endravat
+    - auríetz endravat
+    - aurien endravat
+  imperatiu:
+    present:
+    - endrava
+    - endraves
+    - endrave
+    - endravem
+    - endravetz
+    - endraven
+    passat compausat:
+    - aja endravat
+    - ages endravat
+    - age endravat
+    - ajam endravat
+    - ajatz endravat
+    - agen endravat
+    imperfècte:
+    - endravèssa
+    - endravèsses
+    - endravèsse
+    - endravèssem
+    - endravèssetz
+    - endravèssen
+    plus-que-perfècte:
+    - auessa endravat
+    - auesses endravat
+    - auesse endravat
+    - auéssem endravat
+    - auéssetz endravat
+    - auessen endravat
+notes: ''

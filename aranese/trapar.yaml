@@ -1,0 +1,105 @@
+verb: trapar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - trapi
+    - trapes
+    - trape
+    - trapam
+    - trapatz
+    - trapen
+    passat compausat:
+    - è trapat
+    - as trapat
+    - a trapat
+    - auem trapat
+    - auetz trapat
+    - an trapat
+    imperfècte:
+    - trapaua o trapava
+    - trapaues o trapaves
+    - trapaue o trapave
+    - trapàuem o trapàvem
+    - trapàuetz o trapàvetz
+    - trapauen o trapaven
+    plus-que-perfècte:
+    - auia trapat
+    - auies trapat
+    - auie trapat
+    - auíem trapat
+    - auíetz trapat
+    - auien trapat
+    preterit:
+    - trapè
+    - trapès o trapères
+    - trapèc
+    - trapèrem
+    - trapèretz
+    - trapèren
+    preterit anterior:
+    - auí trapat
+    - auís trapat
+    - auec trapat
+    - auérem trapat
+    - auéretz trapat
+    - auren trapat
+    futur:
+    - traparè
+    - traparàs
+    - traparà
+    - traparam
+    - traparatz
+    - traparàn
+    futur anterior:
+    - aurè trapat
+    - auràs trapat
+    - aurà trapat
+    - aurem trapat
+    - auretz trapat
+    - auràn trapat
+  subjunctiu:
+    present:
+    - traparia
+    - traparies
+    - traparie
+    - traparíem
+    - traparíetz
+    - traparien
+    passat compausat:
+    - auria trapat
+    - auries trapat
+    - aurie trapat
+    - auríem trapat
+    - auríetz trapat
+    - aurien trapat
+  imperatiu:
+    present:
+    - trapa
+    - trapes
+    - trape
+    - trapem
+    - trapetz
+    - trapen
+    passat compausat:
+    - aja trapat
+    - ages trapat
+    - age trapat
+    - ajam trapat
+    - ajatz trapat
+    - agen trapat
+    imperfècte:
+    - trapèssa
+    - trapèsses
+    - trapèsse
+    - trapèssem
+    - trapèssetz
+    - trapèssen
+    plus-que-perfècte:
+    - auessa trapat
+    - auesses trapat
+    - auesse trapat
+    - auéssem trapat
+    - auéssetz trapat
+    - auessen trapat
+notes: ''

@@ -1,0 +1,105 @@
+verb: enrogalhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - enrogalhi
+    - enrogalhes
+    - enrogalhe
+    - enrogalham
+    - enrogalhatz
+    - enrogalhen
+    passat compausat:
+    - è enrogalhat
+    - as enrogalhat
+    - a enrogalhat
+    - auem enrogalhat
+    - auetz enrogalhat
+    - an enrogalhat
+    imperfècte:
+    - enrogalhaua o enrogalhava
+    - enrogalhaues o enrogalhaves
+    - enrogalhaue o enrogalhave
+    - enrogalhàuem o enrogalhàvem
+    - enrogalhàuetz o enrogalhàvetz
+    - enrogalhauen o enrogalhaven
+    plus-que-perfècte:
+    - auia enrogalhat
+    - auies enrogalhat
+    - auie enrogalhat
+    - auíem enrogalhat
+    - auíetz enrogalhat
+    - auien enrogalhat
+    preterit:
+    - enrogalhè
+    - enrogalhès o enrogalhères
+    - enrogalhèc
+    - enrogalhèrem
+    - enrogalhèretz
+    - enrogalhèren
+    preterit anterior:
+    - auí enrogalhat
+    - auís enrogalhat
+    - auec enrogalhat
+    - auérem enrogalhat
+    - auéretz enrogalhat
+    - auren enrogalhat
+    futur:
+    - enrogalharè
+    - enrogalharàs
+    - enrogalharà
+    - enrogalharam
+    - enrogalharatz
+    - enrogalharàn
+    futur anterior:
+    - aurè enrogalhat
+    - auràs enrogalhat
+    - aurà enrogalhat
+    - aurem enrogalhat
+    - auretz enrogalhat
+    - auràn enrogalhat
+  subjunctiu:
+    present:
+    - enrogalharia
+    - enrogalharies
+    - enrogalharie
+    - enrogalharíem
+    - enrogalharíetz
+    - enrogalharien
+    passat compausat:
+    - auria enrogalhat
+    - auries enrogalhat
+    - aurie enrogalhat
+    - auríem enrogalhat
+    - auríetz enrogalhat
+    - aurien enrogalhat
+  imperatiu:
+    present:
+    - enrogalha
+    - enrogalhes
+    - enrogalhe
+    - enrogalhem
+    - enrogalhetz
+    - enrogalhen
+    passat compausat:
+    - aja enrogalhat
+    - ages enrogalhat
+    - age enrogalhat
+    - ajam enrogalhat
+    - ajatz enrogalhat
+    - agen enrogalhat
+    imperfècte:
+    - enrogalhèssa
+    - enrogalhèsses
+    - enrogalhèsse
+    - enrogalhèssem
+    - enrogalhèssetz
+    - enrogalhèssen
+    plus-que-perfècte:
+    - auessa enrogalhat
+    - auesses enrogalhat
+    - auesse enrogalhat
+    - auéssem enrogalhat
+    - auéssetz enrogalhat
+    - auessen enrogalhat
+notes: ''

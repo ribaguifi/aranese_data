@@ -1,0 +1,105 @@
+verb: minjar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - mingi
+    - minges
+    - minge
+    - minjam
+    - minjatz
+    - mingen
+    passat compausat:
+    - è minjat
+    - as minjat
+    - a minjat
+    - auem minjat
+    - auetz minjat
+    - an minjat
+    imperfècte:
+    - minjaua o minjava
+    - minjaues o minjaves
+    - minjaue o minjave
+    - minjàuem o minjàvem
+    - minjàuetz o minjàvetz
+    - minjauen o minjaven
+    plus-que-perfècte:
+    - auia minjat
+    - auies minjat
+    - auie minjat
+    - auíem minjat
+    - auíetz minjat
+    - auien minjat
+    preterit:
+    - mingè
+    - mingès o mingères
+    - mingèc
+    - mingèrem
+    - mingèretz
+    - mingèren
+    preterit anterior:
+    - auí minjat
+    - auís minjat
+    - auec minjat
+    - auérem minjat
+    - auéretz minjat
+    - auren minjat
+    futur:
+    - minjarè
+    - minjaràs
+    - minjarà
+    - minjaram
+    - minjaratz
+    - minjaràn
+    futur anterior:
+    - aurè minjat
+    - auràs minjat
+    - aurà minjat
+    - aurem minjat
+    - auretz minjat
+    - auràn minjat
+  subjunctiu:
+    present:
+    - minjaria
+    - minjaries
+    - minjarie
+    - minjaríem
+    - minjaríetz
+    - minjarien
+    passat compausat:
+    - auria minjat
+    - auries minjat
+    - aurie minjat
+    - auríem minjat
+    - auríetz minjat
+    - aurien minjat
+  imperatiu:
+    present:
+    - minja
+    - minges
+    - minge
+    - mingem
+    - mingetz
+    - mingen
+    passat compausat:
+    - aja minjat
+    - ages minjat
+    - age minjat
+    - ajam minjat
+    - ajatz minjat
+    - agen minjat
+    imperfècte:
+    - mingèssa
+    - mingèsses
+    - mingèsse
+    - mingèssem
+    - mingèssetz
+    - mingèssen
+    plus-que-perfècte:
+    - auessa minjat
+    - auesses minjat
+    - auesse minjat
+    - auéssem minjat
+    - auéssetz minjat
+    - auessen minjat
+notes: ''

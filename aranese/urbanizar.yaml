@@ -1,0 +1,105 @@
+verb: urbanizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - urbanizi
+    - urbanizes
+    - urbanize
+    - urbanizam
+    - urbanizatz
+    - urbanizen
+    passat compausat:
+    - è urbanizat
+    - as urbanizat
+    - a urbanizat
+    - auem urbanizat
+    - auetz urbanizat
+    - an urbanizat
+    imperfècte:
+    - urbanizaua o urbanizava
+    - urbanizaues o urbanizaves
+    - urbanizaue o urbanizave
+    - urbanizàuem o urbanizàvem
+    - urbanizàuetz o urbanizàvetz
+    - urbanizauen o urbanizaven
+    plus-que-perfècte:
+    - auia urbanizat
+    - auies urbanizat
+    - auie urbanizat
+    - auíem urbanizat
+    - auíetz urbanizat
+    - auien urbanizat
+    preterit:
+    - urbanizè
+    - urbanizès o urbanizères
+    - urbanizèc
+    - urbanizèrem
+    - urbanizèretz
+    - urbanizèren
+    preterit anterior:
+    - auí urbanizat
+    - auís urbanizat
+    - auec urbanizat
+    - auérem urbanizat
+    - auéretz urbanizat
+    - auren urbanizat
+    futur:
+    - urbanizarè
+    - urbanizaràs
+    - urbanizarà
+    - urbanizaram
+    - urbanizaratz
+    - urbanizaràn
+    futur anterior:
+    - aurè urbanizat
+    - auràs urbanizat
+    - aurà urbanizat
+    - aurem urbanizat
+    - auretz urbanizat
+    - auràn urbanizat
+  subjunctiu:
+    present:
+    - urbanizaria
+    - urbanizaries
+    - urbanizarie
+    - urbanizaríem
+    - urbanizaríetz
+    - urbanizarien
+    passat compausat:
+    - auria urbanizat
+    - auries urbanizat
+    - aurie urbanizat
+    - auríem urbanizat
+    - auríetz urbanizat
+    - aurien urbanizat
+  imperatiu:
+    present:
+    - urbaniza
+    - urbanizes
+    - urbanize
+    - urbanizem
+    - urbanizetz
+    - urbanizen
+    passat compausat:
+    - aja urbanizat
+    - ages urbanizat
+    - age urbanizat
+    - ajam urbanizat
+    - ajatz urbanizat
+    - agen urbanizat
+    imperfècte:
+    - urbanizèssa
+    - urbanizèsses
+    - urbanizèsse
+    - urbanizèssem
+    - urbanizèssetz
+    - urbanizèssen
+    plus-que-perfècte:
+    - auessa urbanizat
+    - auesses urbanizat
+    - auesse urbanizat
+    - auéssem urbanizat
+    - auéssetz urbanizat
+    - auessen urbanizat
+notes: ''

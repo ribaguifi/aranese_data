@@ -1,0 +1,105 @@
+verb: apuar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - apui
+    - apues
+    - apue
+    - apuam
+    - apuatz
+    - apuen
+    passat compausat:
+    - è apuat
+    - as apuat
+    - a apuat
+    - auem apuat
+    - auetz apuat
+    - an apuat
+    imperfècte:
+    - apuaua o apuava
+    - apuaues o apuaves
+    - apuaue o apuave
+    - apuàuem o apuàvem
+    - apuàuetz o apuàvetz
+    - apuauen o apuaven
+    plus-que-perfècte:
+    - auia apuat
+    - auies apuat
+    - auie apuat
+    - auíem apuat
+    - auíetz apuat
+    - auien apuat
+    preterit:
+    - apuè
+    - apuès o apuères
+    - apuèc
+    - apuèrem
+    - apuèretz
+    - apuèren
+    preterit anterior:
+    - auí apuat
+    - auís apuat
+    - auec apuat
+    - auérem apuat
+    - auéretz apuat
+    - auren apuat
+    futur:
+    - apuarè
+    - apuaràs
+    - apuarà
+    - apuaram
+    - apuaratz
+    - apuaràn
+    futur anterior:
+    - aurè apuat
+    - auràs apuat
+    - aurà apuat
+    - aurem apuat
+    - auretz apuat
+    - auràn apuat
+  subjunctiu:
+    present:
+    - apuaria
+    - apuaries
+    - apuarie
+    - apuaríem
+    - apuaríetz
+    - apuarien
+    passat compausat:
+    - auria apuat
+    - auries apuat
+    - aurie apuat
+    - auríem apuat
+    - auríetz apuat
+    - aurien apuat
+  imperatiu:
+    present:
+    - apua
+    - apues
+    - apue
+    - apuem
+    - apuetz
+    - apuen
+    passat compausat:
+    - aja apuat
+    - ages apuat
+    - age apuat
+    - ajam apuat
+    - ajatz apuat
+    - agen apuat
+    imperfècte:
+    - apuèssa
+    - apuèsses
+    - apuèsse
+    - apuèssem
+    - apuèssetz
+    - apuèssen
+    plus-que-perfècte:
+    - auessa apuat
+    - auesses apuat
+    - auesse apuat
+    - auéssem apuat
+    - auéssetz apuat
+    - auessen apuat
+notes: ''

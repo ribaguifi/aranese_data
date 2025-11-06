@@ -1,0 +1,105 @@
+verb: nuançar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - nuanci
+    - nuances
+    - nuance
+    - nuançam
+    - nuançatz
+    - nuancen
+    passat compausat:
+    - è nuançat
+    - as nuançat
+    - a nuançat
+    - auem nuançat
+    - auetz nuançat
+    - an nuançat
+    imperfècte:
+    - nuançaua o nuançava
+    - nuançaues o nuançaves
+    - nuançaue o nuançave
+    - nuançàuem o nuançàvem
+    - nuançàuetz o nuançàvetz
+    - nuançauen o nuançaven
+    plus-que-perfècte:
+    - auia nuançat
+    - auies nuançat
+    - auie nuançat
+    - auíem nuançat
+    - auíetz nuançat
+    - auien nuançat
+    preterit:
+    - nuancè
+    - nuancès o nuancères
+    - nuancèc
+    - nuancèrem
+    - nuancèretz
+    - nuancèren
+    preterit anterior:
+    - auí nuançat
+    - auís nuançat
+    - auec nuançat
+    - auérem nuançat
+    - auéretz nuançat
+    - auren nuançat
+    futur:
+    - nuançarè
+    - nuançaràs
+    - nuançarà
+    - nuançaram
+    - nuançaratz
+    - nuançaràn
+    futur anterior:
+    - aurè nuançat
+    - auràs nuançat
+    - aurà nuançat
+    - aurem nuançat
+    - auretz nuançat
+    - auràn nuançat
+  subjunctiu:
+    present:
+    - nuançaria
+    - nuançaries
+    - nuançarie
+    - nuançaríem
+    - nuançaríetz
+    - nuançarien
+    passat compausat:
+    - auria nuançat
+    - auries nuançat
+    - aurie nuançat
+    - auríem nuançat
+    - auríetz nuançat
+    - aurien nuançat
+  imperatiu:
+    present:
+    - nuança
+    - nuances
+    - nuance
+    - nuancem
+    - nuancetz
+    - nuancen
+    passat compausat:
+    - aja nuançat
+    - ages nuançat
+    - age nuançat
+    - ajam nuançat
+    - ajatz nuançat
+    - agen nuançat
+    imperfècte:
+    - nuancèssa
+    - nuancèsses
+    - nuancèsse
+    - nuancèssem
+    - nuancèssetz
+    - nuancèssen
+    plus-que-perfècte:
+    - auessa nuançat
+    - auesses nuançat
+    - auesse nuançat
+    - auéssem nuançat
+    - auéssetz nuançat
+    - auessen nuançat
+notes: ''

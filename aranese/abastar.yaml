@@ -1,0 +1,105 @@
+verb: abastar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - abasti
+    - abastes
+    - abaste
+    - abastam
+    - abastatz
+    - abasten
+    passat compausat:
+    - è abastat
+    - as abastat
+    - a abastat
+    - auem abastat
+    - auetz abastat
+    - an abastat
+    imperfècte:
+    - abastaua o abastava
+    - abastaues o abastaves
+    - abastaue o abastave
+    - abastàuem o abastàvem
+    - abastàuetz o abastàvetz
+    - abastauen o abastaven
+    plus-que-perfècte:
+    - auia abastat
+    - auies abastat
+    - auie abastat
+    - auíem abastat
+    - auíetz abastat
+    - auien abastat
+    preterit:
+    - abastè
+    - abastès o abastères
+    - abastèc
+    - abastèrem
+    - abastèretz
+    - abastèren
+    preterit anterior:
+    - auí abastat
+    - auís abastat
+    - auec abastat
+    - auérem abastat
+    - auéretz abastat
+    - auren abastat
+    futur:
+    - abastarè
+    - abastaràs
+    - abastarà
+    - abastaram
+    - abastaratz
+    - abastaràn
+    futur anterior:
+    - aurè abastat
+    - auràs abastat
+    - aurà abastat
+    - aurem abastat
+    - auretz abastat
+    - auràn abastat
+  subjunctiu:
+    present:
+    - abastaria
+    - abastaries
+    - abastarie
+    - abastaríem
+    - abastaríetz
+    - abastarien
+    passat compausat:
+    - auria abastat
+    - auries abastat
+    - aurie abastat
+    - auríem abastat
+    - auríetz abastat
+    - aurien abastat
+  imperatiu:
+    present:
+    - abasta
+    - abastes
+    - abaste
+    - abastem
+    - abastetz
+    - abasten
+    passat compausat:
+    - aja abastat
+    - ages abastat
+    - age abastat
+    - ajam abastat
+    - ajatz abastat
+    - agen abastat
+    imperfècte:
+    - abastèssa
+    - abastèsses
+    - abastèsse
+    - abastèssem
+    - abastèssetz
+    - abastèssen
+    plus-que-perfècte:
+    - auessa abastat
+    - auesses abastat
+    - auesse abastat
+    - auéssem abastat
+    - auéssetz abastat
+    - auessen abastat
+notes: ''

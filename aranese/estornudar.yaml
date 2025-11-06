@@ -1,0 +1,105 @@
+verb: estornudar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - estornudi
+    - estornudes
+    - estornude
+    - estornudam
+    - estornudatz
+    - estornuden
+    passat compausat:
+    - è estornudat
+    - as estornudat
+    - a estornudat
+    - auem estornudat
+    - auetz estornudat
+    - an estornudat
+    imperfècte:
+    - estornudaua o estornudava
+    - estornudaues o estornudaves
+    - estornudaue o estornudave
+    - estornudàuem o estornudàvem
+    - estornudàuetz o estornudàvetz
+    - estornudauen o estornudaven
+    plus-que-perfècte:
+    - auia estornudat
+    - auies estornudat
+    - auie estornudat
+    - auíem estornudat
+    - auíetz estornudat
+    - auien estornudat
+    preterit:
+    - estornudè
+    - estornudès o estornudères
+    - estornudèc
+    - estornudèrem
+    - estornudèretz
+    - estornudèren
+    preterit anterior:
+    - auí estornudat
+    - auís estornudat
+    - auec estornudat
+    - auérem estornudat
+    - auéretz estornudat
+    - auren estornudat
+    futur:
+    - estornudarè
+    - estornudaràs
+    - estornudarà
+    - estornudaram
+    - estornudaratz
+    - estornudaràn
+    futur anterior:
+    - aurè estornudat
+    - auràs estornudat
+    - aurà estornudat
+    - aurem estornudat
+    - auretz estornudat
+    - auràn estornudat
+  subjunctiu:
+    present:
+    - estornudaria
+    - estornudaries
+    - estornudarie
+    - estornudaríem
+    - estornudaríetz
+    - estornudarien
+    passat compausat:
+    - auria estornudat
+    - auries estornudat
+    - aurie estornudat
+    - auríem estornudat
+    - auríetz estornudat
+    - aurien estornudat
+  imperatiu:
+    present:
+    - estornuda
+    - estornudes
+    - estornude
+    - estornudem
+    - estornudetz
+    - estornuden
+    passat compausat:
+    - aja estornudat
+    - ages estornudat
+    - age estornudat
+    - ajam estornudat
+    - ajatz estornudat
+    - agen estornudat
+    imperfècte:
+    - estornudèssa
+    - estornudèsses
+    - estornudèsse
+    - estornudèssem
+    - estornudèssetz
+    - estornudèssen
+    plus-que-perfècte:
+    - auessa estornudat
+    - auesses estornudat
+    - auesse estornudat
+    - auéssem estornudat
+    - auéssetz estornudat
+    - auessen estornudat
+notes: ''

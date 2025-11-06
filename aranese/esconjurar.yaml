@@ -1,0 +1,105 @@
+verb: esconjurar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - esconjuri
+    - esconjures
+    - esconjure
+    - esconjuram
+    - esconjuratz
+    - esconjuren
+    passat compausat:
+    - è esconjurat
+    - as esconjurat
+    - a esconjurat
+    - auem esconjurat
+    - auetz esconjurat
+    - an esconjurat
+    imperfècte:
+    - esconjuraua o esconjurava
+    - esconjuraues o esconjuraves
+    - esconjuraue o esconjurave
+    - esconjuràuem o esconjuràvem
+    - esconjuràuetz o esconjuràvetz
+    - esconjurauen o esconjuraven
+    plus-que-perfècte:
+    - auia esconjurat
+    - auies esconjurat
+    - auie esconjurat
+    - auíem esconjurat
+    - auíetz esconjurat
+    - auien esconjurat
+    preterit:
+    - esconjurè
+    - esconjurès o esconjurères
+    - esconjurèc
+    - esconjurèrem
+    - esconjurèretz
+    - esconjurèren
+    preterit anterior:
+    - auí esconjurat
+    - auís esconjurat
+    - auec esconjurat
+    - auérem esconjurat
+    - auéretz esconjurat
+    - auren esconjurat
+    futur:
+    - esconjurarè
+    - esconjuraràs
+    - esconjurarà
+    - esconjuraram
+    - esconjuraratz
+    - esconjuraràn
+    futur anterior:
+    - aurè esconjurat
+    - auràs esconjurat
+    - aurà esconjurat
+    - aurem esconjurat
+    - auretz esconjurat
+    - auràn esconjurat
+  subjunctiu:
+    present:
+    - esconjuraria
+    - esconjuraries
+    - esconjurarie
+    - esconjuraríem
+    - esconjuraríetz
+    - esconjurarien
+    passat compausat:
+    - auria esconjurat
+    - auries esconjurat
+    - aurie esconjurat
+    - auríem esconjurat
+    - auríetz esconjurat
+    - aurien esconjurat
+  imperatiu:
+    present:
+    - esconjura
+    - esconjures
+    - esconjure
+    - esconjurem
+    - esconjuretz
+    - esconjuren
+    passat compausat:
+    - aja esconjurat
+    - ages esconjurat
+    - age esconjurat
+    - ajam esconjurat
+    - ajatz esconjurat
+    - agen esconjurat
+    imperfècte:
+    - esconjurèssa
+    - esconjurèsses
+    - esconjurèsse
+    - esconjurèssem
+    - esconjurèssetz
+    - esconjurèssen
+    plus-que-perfècte:
+    - auessa esconjurat
+    - auesses esconjurat
+    - auesse esconjurat
+    - auéssem esconjurat
+    - auéssetz esconjurat
+    - auessen esconjurat
+notes: ''

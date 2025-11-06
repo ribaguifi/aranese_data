@@ -1,0 +1,105 @@
+verb: zigzagar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - zigzagui
+    - zigzagues
+    - zigzague
+    - zigzagam
+    - zigzagatz
+    - zigzaguen
+    passat compausat:
+    - è zigzagat
+    - as zigzagat
+    - a zigzagat
+    - auem zigzagat
+    - auetz zigzagat
+    - an zigzagat
+    imperfècte:
+    - zigzagaua o zigzagava
+    - zigzagaues o zigzagaves
+    - zigzagaue o zigzagave
+    - zigzagàuem o zigzagàvem
+    - zigzagàuetz o zigzagàvetz
+    - zigzagauen o zigzagaven
+    plus-que-perfècte:
+    - auia zigzagat
+    - auies zigzagat
+    - auie zigzagat
+    - auíem zigzagat
+    - auíetz zigzagat
+    - auien zigzagat
+    preterit:
+    - zigzaguè
+    - zigzaguès o zigzaguères
+    - zigzaguèc
+    - zigzaguèm
+    - zigzaguètz
+    - zigzaguèren
+    preterit anterior:
+    - auí zigzagat
+    - auís zigzagat
+    - auec zigzagat
+    - auérem zigzagat
+    - auéretz zigzagat
+    - auren zigzagat
+    futur:
+    - zigzagarè
+    - zigzagaràs
+    - zigzagarà
+    - zigzagaram
+    - zigzagaratz
+    - zigzagaràn
+    futur anterior:
+    - aurè zigzagat
+    - auràs zigzagat
+    - aurà zigzagat
+    - aurem zigzagat
+    - auretz zigzagat
+    - auràn zigzagat
+  subjunctiu:
+    present:
+    - zigzagaria
+    - zigzagaries
+    - zigzagarie
+    - zigzagaríem
+    - zigzagaríetz
+    - zigzagarien
+    passat compausat:
+    - auria zigzagat
+    - auries zigzagat
+    - aurie zigzagat
+    - auríem zigzagat
+    - auríetz zigzagat
+    - aurien zigzagat
+  imperatiu:
+    present:
+    - zigzaga
+    - zigzagues
+    - zigzague
+    - zigzaguem
+    - zigzaguetz
+    - zigzaguen
+    passat compausat:
+    - aja zigzagat
+    - ages zigzagat
+    - age zigzagat
+    - ajam zigzagat
+    - ajatz zigzagat
+    - agen zigzagat
+    imperfècte:
+    - zigzaguèssa
+    - zigzaguèsses
+    - zigzaguèsse
+    - zigzaguèssem
+    - zigzaguèssetz
+    - zigzaguèssen
+    plus-que-perfècte:
+    - auessa zigzagat
+    - auesses zigzagat
+    - auesse zigzagat
+    - auéssem zigzagat
+    - auéssetz zigzagat
+    - auessen zigzagat
+notes: ''

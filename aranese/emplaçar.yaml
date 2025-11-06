@@ -1,0 +1,105 @@
+verb: emplaçar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - emplaci
+    - emplaces
+    - emplace
+    - emplaçam
+    - emplaçatz
+    - emplacen
+    passat compausat:
+    - è emplaçat
+    - as emplaçat
+    - a emplaçat
+    - auem emplaçat
+    - auetz emplaçat
+    - an emplaçat
+    imperfècte:
+    - emplaçaua o emplaçava
+    - emplaçaues o emplaçaves
+    - emplaçaue o emplaçave
+    - emplaçàuem o emplaçàvem
+    - emplaçàuetz o emplaçàvetz
+    - emplaçauen o emplaçaven
+    plus-que-perfècte:
+    - auia emplaçat
+    - auies emplaçat
+    - auie emplaçat
+    - auíem emplaçat
+    - auíetz emplaçat
+    - auien emplaçat
+    preterit:
+    - emplacè
+    - emplacès o emplacères
+    - emplacèc
+    - emplacèrem
+    - emplacèretz
+    - emplacèren
+    preterit anterior:
+    - auí emplaçat
+    - auís emplaçat
+    - auec emplaçat
+    - auérem emplaçat
+    - auéretz emplaçat
+    - auren emplaçat
+    futur:
+    - emplaçarè
+    - emplaçaràs
+    - emplaçarà
+    - emplaçaram
+    - emplaçaratz
+    - emplaçaràn
+    futur anterior:
+    - aurè emplaçat
+    - auràs emplaçat
+    - aurà emplaçat
+    - aurem emplaçat
+    - auretz emplaçat
+    - auràn emplaçat
+  subjunctiu:
+    present:
+    - emplaçaria
+    - emplaçaries
+    - emplaçarie
+    - emplaçaríem
+    - emplaçaríetz
+    - emplaçarien
+    passat compausat:
+    - auria emplaçat
+    - auries emplaçat
+    - aurie emplaçat
+    - auríem emplaçat
+    - auríetz emplaçat
+    - aurien emplaçat
+  imperatiu:
+    present:
+    - emplaça
+    - emplaces
+    - emplace
+    - emplacem
+    - emplacetz
+    - emplacen
+    passat compausat:
+    - aja emplaçat
+    - ages emplaçat
+    - age emplaçat
+    - ajam emplaçat
+    - ajatz emplaçat
+    - agen emplaçat
+    imperfècte:
+    - emplacèssa
+    - emplacèsses
+    - emplacèsse
+    - emplacèssem
+    - emplacèssetz
+    - emplacèssen
+    plus-que-perfècte:
+    - auessa emplaçat
+    - auesses emplaçat
+    - auesse emplaçat
+    - auéssem emplaçat
+    - auéssetz emplaçat
+    - auessen emplaçat
+notes: ''

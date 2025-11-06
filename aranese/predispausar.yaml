@@ -1,0 +1,105 @@
+verb: predispausar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - predispausi
+    - predispauses
+    - predispause
+    - predispausam
+    - predispausatz
+    - predispausen
+    passat compausat:
+    - è predispausat
+    - as predispausat
+    - a predispausat
+    - auem predispausat
+    - auetz predispausat
+    - an predispausat
+    imperfècte:
+    - predispausaua o predispausava
+    - predispausaues o predispausaves
+    - predispausaue o predispausave
+    - predispausàuem o predispausàvem
+    - predispausàuetz o predispausàvetz
+    - predispausauen o predispausaven
+    plus-que-perfècte:
+    - auia predispausat
+    - auies predispausat
+    - auie predispausat
+    - auíem predispausat
+    - auíetz predispausat
+    - auien predispausat
+    preterit:
+    - predispausè
+    - predispausès o predispausères
+    - predispausèc
+    - predispausèrem
+    - predispausèretz
+    - predispausèren
+    preterit anterior:
+    - auí predispausat
+    - auís predispausat
+    - auec predispausat
+    - auérem predispausat
+    - auéretz predispausat
+    - auren predispausat
+    futur:
+    - predispausarè
+    - predispausaràs
+    - predispausarà
+    - predispausaram
+    - predispausaratz
+    - predispausaràn
+    futur anterior:
+    - aurè predispausat
+    - auràs predispausat
+    - aurà predispausat
+    - aurem predispausat
+    - auretz predispausat
+    - auràn predispausat
+  subjunctiu:
+    present:
+    - predispausaria
+    - predispausaries
+    - predispausarie
+    - predispausaríem
+    - predispausaríetz
+    - predispausarien
+    passat compausat:
+    - auria predispausat
+    - auries predispausat
+    - aurie predispausat
+    - auríem predispausat
+    - auríetz predispausat
+    - aurien predispausat
+  imperatiu:
+    present:
+    - predispausa
+    - predispauses
+    - predispause
+    - predispausem
+    - predispausetz
+    - predispausen
+    passat compausat:
+    - aja predispausat
+    - ages predispausat
+    - age predispausat
+    - ajam predispausat
+    - ajatz predispausat
+    - agen predispausat
+    imperfècte:
+    - predispausèssa
+    - predispausèsses
+    - predispausèsse
+    - predispausèssem
+    - predispausèssetz
+    - predispausèssen
+    plus-que-perfècte:
+    - auessa predispausat
+    - auesses predispausat
+    - auesse predispausat
+    - auéssem predispausat
+    - auéssetz predispausat
+    - auessen predispausat
+notes: ''

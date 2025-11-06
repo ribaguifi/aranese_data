@@ -1,0 +1,105 @@
+verb: idolatrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - idolatri
+    - idolatres
+    - idolatre
+    - idolatram
+    - idolatratz
+    - idolatren
+    passat compausat:
+    - è idolatrat
+    - as idolatrat
+    - a idolatrat
+    - auem idolatrat
+    - auetz idolatrat
+    - an idolatrat
+    imperfècte:
+    - idolatraua o idolatrava
+    - idolatraues o idolatraves
+    - idolatraue o idolatrave
+    - idolatràuem o idolatràvem
+    - idolatràuetz o idolatràvetz
+    - idolatrauen o idolatraven
+    plus-que-perfècte:
+    - auia idolatrat
+    - auies idolatrat
+    - auie idolatrat
+    - auíem idolatrat
+    - auíetz idolatrat
+    - auien idolatrat
+    preterit:
+    - idolatrè
+    - idolatrès o idolatrères
+    - idolatrèc
+    - idolatrèrem
+    - idolatrèretz
+    - idolatrèren
+    preterit anterior:
+    - auí idolatrat
+    - auís idolatrat
+    - auec idolatrat
+    - auérem idolatrat
+    - auéretz idolatrat
+    - auren idolatrat
+    futur:
+    - idolatrarè
+    - idolatraràs
+    - idolatrarà
+    - idolatraram
+    - idolatraratz
+    - idolatraràn
+    futur anterior:
+    - aurè idolatrat
+    - auràs idolatrat
+    - aurà idolatrat
+    - aurem idolatrat
+    - auretz idolatrat
+    - auràn idolatrat
+  subjunctiu:
+    present:
+    - idolatraria
+    - idolatraries
+    - idolatrarie
+    - idolatraríem
+    - idolatraríetz
+    - idolatrarien
+    passat compausat:
+    - auria idolatrat
+    - auries idolatrat
+    - aurie idolatrat
+    - auríem idolatrat
+    - auríetz idolatrat
+    - aurien idolatrat
+  imperatiu:
+    present:
+    - idolatra
+    - idolatres
+    - idolatre
+    - idolatrem
+    - idolatretz
+    - idolatren
+    passat compausat:
+    - aja idolatrat
+    - ages idolatrat
+    - age idolatrat
+    - ajam idolatrat
+    - ajatz idolatrat
+    - agen idolatrat
+    imperfècte:
+    - idolatrèssa
+    - idolatrèsses
+    - idolatrèsse
+    - idolatrèssem
+    - idolatrèssetz
+    - idolatrèssen
+    plus-que-perfècte:
+    - auessa idolatrat
+    - auesses idolatrat
+    - auesse idolatrat
+    - auéssem idolatrat
+    - auéssetz idolatrat
+    - auessen idolatrat
+notes: ''

@@ -1,0 +1,105 @@
+verb: invertir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - invertisqui
+    - invertisses
+    - invertís
+    - invertim
+    - invertitz
+    - invertissen
+    passat compausat:
+    - è invertit
+    - as invertit
+    - a invertit
+    - auem invertit
+    - auetz invertit
+    - an invertit
+    imperfècte:
+    - invertia o invertiva
+    - inverties o invertives
+    - invertie o invertive
+    - invertíem o invertívem
+    - invertíetz o invertívetz
+    - invertien o invertiven
+    plus-que-perfècte:
+    - auia invertit
+    - auies invertit
+    - auie invertit
+    - auíem invertit
+    - auíetz invertit
+    - auien invertit
+    preterit:
+    - invertí
+    - invertís o invertires
+    - invertic
+    - invertírem
+    - invertíretz
+    - invertiren
+    preterit anterior:
+    - auí invertit
+    - auís invertit
+    - auec invertit
+    - auérem invertit
+    - auéretz invertit
+    - auren invertit
+    futur:
+    - invertirè
+    - invertiràs
+    - invertirà
+    - invertiram
+    - invertiratz
+    - invertiràn
+    futur anterior:
+    - aurè invertit
+    - auràs invertit
+    - aurà invertit
+    - aurem invertit
+    - auretz invertit
+    - auràn invertit
+  subjunctiu:
+    present:
+    - invertiria
+    - invertiries
+    - invertirie
+    - invertiríem
+    - invertiríetz
+    - invertirien
+    passat compausat:
+    - auria invertit
+    - auries invertit
+    - aurie invertit
+    - auríem invertit
+    - auríetz invertit
+    - aurien invertit
+  imperatiu:
+    present:
+    - invertisca
+    - invertisques
+    - invertisque
+    - invertigam
+    - invertigatz
+    - invertisquen
+    passat compausat:
+    - aja invertit
+    - ages invertit
+    - age invertit
+    - ajam invertit
+    - ajatz invertit
+    - agen invertit
+    imperfècte:
+    - invertissa
+    - invertisses
+    - invertisse
+    - invertíssem
+    - invertíssetz
+    - invertissen
+    plus-que-perfècte:
+    - auessa invertit
+    - auesses invertit
+    - auesse invertit
+    - auéssem invertit
+    - auéssetz invertit
+    - auessen invertit
+notes: ''

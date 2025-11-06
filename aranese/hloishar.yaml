@@ -1,0 +1,105 @@
+verb: hloishar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - hloishi
+    - hloishes
+    - hloishe
+    - hloisham
+    - hloishatz
+    - hloishen
+    passat compausat:
+    - è hloishat
+    - as hloishat
+    - a hloishat
+    - auem hloishat
+    - auetz hloishat
+    - an hloishat
+    imperfècte:
+    - hloishaua o hloishava
+    - hloishaues o hloishaves
+    - hloishaue o hloishave
+    - hloishàuem o hloishàvem
+    - hloishàuetz o hloishàvetz
+    - hloishauen o hloishaven
+    plus-que-perfècte:
+    - auia hloishat
+    - auies hloishat
+    - auie hloishat
+    - auíem hloishat
+    - auíetz hloishat
+    - auien hloishat
+    preterit:
+    - hloishè
+    - hloishès o hloishères
+    - hloishèc
+    - hloishèrem
+    - hloishèretz
+    - hloishèren
+    preterit anterior:
+    - auí hloishat
+    - auís hloishat
+    - auec hloishat
+    - auérem hloishat
+    - auéretz hloishat
+    - auren hloishat
+    futur:
+    - hloisharè
+    - hloisharàs
+    - hloisharà
+    - hloisharam
+    - hloisharatz
+    - hloisharàn
+    futur anterior:
+    - aurè hloishat
+    - auràs hloishat
+    - aurà hloishat
+    - aurem hloishat
+    - auretz hloishat
+    - auràn hloishat
+  subjunctiu:
+    present:
+    - hloisharia
+    - hloisharies
+    - hloisharie
+    - hloisharíem
+    - hloisharíetz
+    - hloisharien
+    passat compausat:
+    - auria hloishat
+    - auries hloishat
+    - aurie hloishat
+    - auríem hloishat
+    - auríetz hloishat
+    - aurien hloishat
+  imperatiu:
+    present:
+    - hloisha
+    - hloishes
+    - hloishe
+    - hloishem
+    - hloishetz
+    - hloishen
+    passat compausat:
+    - aja hloishat
+    - ages hloishat
+    - age hloishat
+    - ajam hloishat
+    - ajatz hloishat
+    - agen hloishat
+    imperfècte:
+    - hloishèssa
+    - hloishèsses
+    - hloishèsse
+    - hloishèssem
+    - hloishèssetz
+    - hloishèssen
+    plus-que-perfècte:
+    - auessa hloishat
+    - auesses hloishat
+    - auesse hloishat
+    - auéssem hloishat
+    - auéssetz hloishat
+    - auessen hloishat
+notes: ''

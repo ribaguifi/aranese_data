@@ -1,0 +1,105 @@
+verb: animar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - animi
+    - animes
+    - anime
+    - animam
+    - animatz
+    - animen
+    passat compausat:
+    - è animat
+    - as animat
+    - a animat
+    - auem animat
+    - auetz animat
+    - an animat
+    imperfècte:
+    - animaua o animava
+    - animaues o animaves
+    - animaue o animave
+    - animàuem o animàvem
+    - animàuetz o animàvetz
+    - animauen o animaven
+    plus-que-perfècte:
+    - auia animat
+    - auies animat
+    - auie animat
+    - auíem animat
+    - auíetz animat
+    - auien animat
+    preterit:
+    - animè
+    - animès o animères
+    - animèc
+    - animèrem
+    - animèretz
+    - animèren
+    preterit anterior:
+    - auí animat
+    - auís animat
+    - auec animat
+    - auérem animat
+    - auéretz animat
+    - auren animat
+    futur:
+    - animarè
+    - animaràs
+    - animarà
+    - animaram
+    - animaratz
+    - animaràn
+    futur anterior:
+    - aurè animat
+    - auràs animat
+    - aurà animat
+    - aurem animat
+    - auretz animat
+    - auràn animat
+  subjunctiu:
+    present:
+    - animaria
+    - animaries
+    - animarie
+    - animaríem
+    - animaríetz
+    - animarien
+    passat compausat:
+    - auria animat
+    - auries animat
+    - aurie animat
+    - auríem animat
+    - auríetz animat
+    - aurien animat
+  imperatiu:
+    present:
+    - anima
+    - animes
+    - anime
+    - animem
+    - animetz
+    - animen
+    passat compausat:
+    - aja animat
+    - ages animat
+    - age animat
+    - ajam animat
+    - ajatz animat
+    - agen animat
+    imperfècte:
+    - animèssa
+    - animèsses
+    - animèsse
+    - animèssem
+    - animèssetz
+    - animèssen
+    plus-que-perfècte:
+    - auessa animat
+    - auesses animat
+    - auesse animat
+    - auéssem animat
+    - auéssetz animat
+    - auessen animat
+notes: ''

@@ -1,0 +1,105 @@
+verb: usclar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - uscli
+    - uscles
+    - uscle
+    - usclam
+    - usclatz
+    - usclen
+    passat compausat:
+    - è usclat
+    - as usclat
+    - a usclat
+    - auem usclat
+    - auetz usclat
+    - an usclat
+    imperfècte:
+    - usclaua o usclava
+    - usclaues o usclaves
+    - usclaue o usclave
+    - usclàuem o usclàvem
+    - usclàuetz o usclàvetz
+    - usclauen o usclaven
+    plus-que-perfècte:
+    - auia usclat
+    - auies usclat
+    - auie usclat
+    - auíem usclat
+    - auíetz usclat
+    - auien usclat
+    preterit:
+    - usclè
+    - usclès o usclères
+    - usclèc
+    - usclèrem
+    - usclèretz
+    - usclèren
+    preterit anterior:
+    - auí usclat
+    - auís usclat
+    - auec usclat
+    - auérem usclat
+    - auéretz usclat
+    - auren usclat
+    futur:
+    - usclarè
+    - usclaràs
+    - usclarà
+    - usclaram
+    - usclaratz
+    - usclaràn
+    futur anterior:
+    - aurè usclat
+    - auràs usclat
+    - aurà usclat
+    - aurem usclat
+    - auretz usclat
+    - auràn usclat
+  subjunctiu:
+    present:
+    - usclaria
+    - usclaries
+    - usclarie
+    - usclaríem
+    - usclaríetz
+    - usclarien
+    passat compausat:
+    - auria usclat
+    - auries usclat
+    - aurie usclat
+    - auríem usclat
+    - auríetz usclat
+    - aurien usclat
+  imperatiu:
+    present:
+    - uscla
+    - uscles
+    - uscle
+    - usclem
+    - uscletz
+    - usclen
+    passat compausat:
+    - aja usclat
+    - ages usclat
+    - age usclat
+    - ajam usclat
+    - ajatz usclat
+    - agen usclat
+    imperfècte:
+    - usclèssa
+    - usclèsses
+    - usclèsse
+    - usclèssem
+    - usclèssetz
+    - usclèssen
+    plus-que-perfècte:
+    - auessa usclat
+    - auesses usclat
+    - auesse usclat
+    - auéssem usclat
+    - auéssetz usclat
+    - auessen usclat
+notes: ''

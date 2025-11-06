@@ -1,0 +1,105 @@
+verb: córrer
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - corri
+    - corres
+    - cor
+    - correm
+    - corretz
+    - corren
+    passat compausat:
+    - è corrut o corgut
+    - as corrut o corgut
+    - a corrut o corgut
+    - auem corrut o corgut
+    - auetz corrut o corgut
+    - an corrut o corgut
+    imperfècte:
+    - corria o correva
+    - corries o correves
+    - corrie o correve
+    - corríem o corrévem
+    - corríetz o corrévetz
+    - corrien o correven
+    plus-que-perfècte:
+    - auia corrut o corgut
+    - auies corrut o corgut
+    - auie corrut o corgut
+    - auíem corrut o corgut
+    - auíetz corrut o corgut
+    - auien corrut o corgut
+    preterit:
+    - corrí
+    - corrís o correres
+    - correc
+    - corrérem
+    - corréretz
+    - correren
+    preterit anterior:
+    - auí corrut o corgut
+    - auís corrut o corgut
+    - auec corrut o corgut
+    - auérem corrut o corgut
+    - auéretz corrut o corgut
+    - auren corrut o corgut
+    futur:
+    - correrè
+    - correràs
+    - correrà
+    - correram
+    - correratz
+    - correràn
+    futur anterior:
+    - aurè corrut o corgut
+    - auràs corrut o corgut
+    - aurà corrut o corgut
+    - aurem corrut o corgut
+    - auretz corrut o corgut
+    - auràn corrut o corgut
+  subjunctiu:
+    present:
+    - correria
+    - correries
+    - correrie
+    - correríem
+    - correríetz
+    - correrien
+    passat compausat:
+    - auria corrut o corgut
+    - auries corrut o corgut
+    - aurie corrut o corgut
+    - auríem corrut o corgut
+    - auríetz corrut o corgut
+    - aurien corrut o corgut
+  imperatiu:
+    present:
+    - corra o corga
+    - corres o corgues
+    - corre o corgue
+    - corram o corgam
+    - corratz o corgatz
+    - corren o corguen
+    passat compausat:
+    - aja corrut o corgut
+    - ages corrut o corgut
+    - age corrut o corgut
+    - ajam corrut o corgut
+    - ajatz corrut o corgut
+    - agen corrut o corgut
+    imperfècte:
+    - corressa
+    - corresses
+    - corresse
+    - corréssem
+    - corréssetz
+    - corressen
+    plus-que-perfècte:
+    - auessa corrut o corgut
+    - auesses corrut o corgut
+    - auesse corrut o corgut
+    - auéssem corrut o corgut
+    - auéssetz corrut o corgut
+    - auessen corrut o corgut
+notes: ''

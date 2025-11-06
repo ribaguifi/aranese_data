@@ -1,0 +1,105 @@
+verb: transformar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - transformi
+    - transformes
+    - transforme
+    - transformam
+    - transformatz
+    - transformen
+    passat compausat:
+    - è transformat
+    - as transformat
+    - a transformat
+    - auem transformat
+    - auetz transformat
+    - an transformat
+    imperfècte:
+    - transformaua o transformava
+    - transformaues o transformaves
+    - transformaue o transformave
+    - transformàuem o transformàvem
+    - transformàuetz o transformàvetz
+    - transformauen o transformaven
+    plus-que-perfècte:
+    - auia transformat
+    - auies transformat
+    - auie transformat
+    - auíem transformat
+    - auíetz transformat
+    - auien transformat
+    preterit:
+    - transformè
+    - transformès o transformères
+    - transformèc
+    - transformèrem
+    - transformèretz
+    - transformèren
+    preterit anterior:
+    - auí transformat
+    - auís transformat
+    - auec transformat
+    - auérem transformat
+    - auéretz transformat
+    - auren transformat
+    futur:
+    - transformarè
+    - transformaràs
+    - transformarà
+    - transformaram
+    - transformaratz
+    - transformaràn
+    futur anterior:
+    - aurè transformat
+    - auràs transformat
+    - aurà transformat
+    - aurem transformat
+    - auretz transformat
+    - auràn transformat
+  subjunctiu:
+    present:
+    - transformaria
+    - transformaries
+    - transformarie
+    - transformaríem
+    - transformaríetz
+    - transformarien
+    passat compausat:
+    - auria transformat
+    - auries transformat
+    - aurie transformat
+    - auríem transformat
+    - auríetz transformat
+    - aurien transformat
+  imperatiu:
+    present:
+    - transforma
+    - transformes
+    - transforme
+    - transformem
+    - transformetz
+    - transformen
+    passat compausat:
+    - aja transformat
+    - ages transformat
+    - age transformat
+    - ajam transformat
+    - ajatz transformat
+    - agen transformat
+    imperfècte:
+    - transformèssa
+    - transformèsses
+    - transformèsse
+    - transformèssem
+    - transformèssetz
+    - transformèssen
+    plus-que-perfècte:
+    - auessa transformat
+    - auesses transformat
+    - auesse transformat
+    - auéssem transformat
+    - auéssetz transformat
+    - auessen transformat
+notes: ''

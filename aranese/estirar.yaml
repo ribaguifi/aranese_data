@@ -1,0 +1,105 @@
+verb: estirar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - estiri
+    - estires
+    - estire
+    - estiram
+    - estiratz
+    - estiren
+    passat compausat:
+    - è estirat
+    - as estirat
+    - a estirat
+    - auem estirat
+    - auetz estirat
+    - an estirat
+    imperfècte:
+    - estiraua o estirava
+    - estiraues o estiraves
+    - estiraue o estirave
+    - estiràuem o estiràvem
+    - estiràuetz o estiràvetz
+    - estirauen o estiraven
+    plus-que-perfècte:
+    - auia estirat
+    - auies estirat
+    - auie estirat
+    - auíem estirat
+    - auíetz estirat
+    - auien estirat
+    preterit:
+    - estirè
+    - estirès o estirères
+    - estirèc
+    - estirèrem
+    - estirèretz
+    - estirèren
+    preterit anterior:
+    - auí estirat
+    - auís estirat
+    - auec estirat
+    - auérem estirat
+    - auéretz estirat
+    - auren estirat
+    futur:
+    - estirarè
+    - estiraràs
+    - estirarà
+    - estiraram
+    - estiraratz
+    - estiraràn
+    futur anterior:
+    - aurè estirat
+    - auràs estirat
+    - aurà estirat
+    - aurem estirat
+    - auretz estirat
+    - auràn estirat
+  subjunctiu:
+    present:
+    - estiraria
+    - estiraries
+    - estirarie
+    - estiraríem
+    - estiraríetz
+    - estirarien
+    passat compausat:
+    - auria estirat
+    - auries estirat
+    - aurie estirat
+    - auríem estirat
+    - auríetz estirat
+    - aurien estirat
+  imperatiu:
+    present:
+    - estira
+    - estires
+    - estire
+    - estirem
+    - estiretz
+    - estiren
+    passat compausat:
+    - aja estirat
+    - ages estirat
+    - age estirat
+    - ajam estirat
+    - ajatz estirat
+    - agen estirat
+    imperfècte:
+    - estirèssa
+    - estirèsses
+    - estirèsse
+    - estirèssem
+    - estirèssetz
+    - estirèssen
+    plus-que-perfècte:
+    - auessa estirat
+    - auesses estirat
+    - auesse estirat
+    - auéssem estirat
+    - auéssetz estirat
+    - auessen estirat
+notes: ''

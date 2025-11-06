@@ -1,0 +1,105 @@
+verb: acodir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - acodisqui
+    - acodisses
+    - acodís
+    - acodim
+    - acoditz
+    - acodissen
+    passat compausat:
+    - è acodit
+    - as acodit
+    - a acodit
+    - auem acodit
+    - auetz acodit
+    - an acodit
+    imperfècte:
+    - acodia o acodiva
+    - acodies o acodives
+    - acodie o acodive
+    - acodíem o acodívem
+    - acodíetz o acodívetz
+    - acodien o acodiven
+    plus-que-perfècte:
+    - auia acodit
+    - auies acodit
+    - auie acodit
+    - auíem acodit
+    - auíetz acodit
+    - auien acodit
+    preterit:
+    - acodí
+    - acodís o acodires
+    - acodic
+    - acodírem
+    - acodíretz
+    - acodiren
+    preterit anterior:
+    - auí acodit
+    - auís acodit
+    - auec acodit
+    - auérem acodit
+    - auéretz acodit
+    - auren acodit
+    futur:
+    - acodirè
+    - acodiràs
+    - acodirà
+    - acodiram
+    - acodiratz
+    - acodiràn
+    futur anterior:
+    - aurè acodit
+    - auràs acodit
+    - aurà acodit
+    - aurem acodit
+    - auretz acodit
+    - auràn acodit
+  subjunctiu:
+    present:
+    - acodiria
+    - acodiries
+    - acodirie
+    - acodiríem
+    - acodiríetz
+    - acodirien
+    passat compausat:
+    - auria acodit
+    - auries acodit
+    - aurie acodit
+    - auríem acodit
+    - auríetz acodit
+    - aurien acodit
+  imperatiu:
+    present:
+    - acodisca
+    - acodisques
+    - acodisque
+    - acodigam
+    - acodigatz
+    - acodisquen
+    passat compausat:
+    - aja acodit
+    - ages acodit
+    - age acodit
+    - ajam acodit
+    - ajatz acodit
+    - agen acodit
+    imperfècte:
+    - acodissa
+    - acodisses
+    - acodisse
+    - acodíssem
+    - acodíssetz
+    - acodissen
+    plus-que-perfècte:
+    - auessa acodit
+    - auesses acodit
+    - auesse acodit
+    - auéssem acodit
+    - auéssetz acodit
+    - auessen acodit
+notes: ''

@@ -1,0 +1,105 @@
+verb: espiar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - espii
+    - espies
+    - espie
+    - espiam
+    - espiatz
+    - espien
+    passat compausat:
+    - è espiat
+    - as espiat
+    - a espiat
+    - auem espiat
+    - auetz espiat
+    - an espiat
+    imperfècte:
+    - espiaua o espiava
+    - espiaues o espiaves
+    - espiaue o espiave
+    - espiàuem o espiàvem
+    - espiàuetz o espiàvetz
+    - espiauen o espiaven
+    plus-que-perfècte:
+    - auia espiat
+    - auies espiat
+    - auie espiat
+    - auíem espiat
+    - auíetz espiat
+    - auien espiat
+    preterit:
+    - espiè
+    - espiès o espières
+    - espièc
+    - espièrem
+    - espièretz
+    - espièren
+    preterit anterior:
+    - auí espiat
+    - auís espiat
+    - auec espiat
+    - auérem espiat
+    - auéretz espiat
+    - auren espiat
+    futur:
+    - espiarè
+    - espiaràs
+    - espiarà
+    - espiaram
+    - espiaratz
+    - espiaràn
+    futur anterior:
+    - aurè espiat
+    - auràs espiat
+    - aurà espiat
+    - aurem espiat
+    - auretz espiat
+    - auràn espiat
+  subjunctiu:
+    present:
+    - espiaria
+    - espiaries
+    - espiarie
+    - espiaríem
+    - espiaríetz
+    - espiarien
+    passat compausat:
+    - auria espiat
+    - auries espiat
+    - aurie espiat
+    - auríem espiat
+    - auríetz espiat
+    - aurien espiat
+  imperatiu:
+    present:
+    - espia
+    - espies
+    - espie
+    - espiem
+    - espietz
+    - espien
+    passat compausat:
+    - aja espiat
+    - ages espiat
+    - age espiat
+    - ajam espiat
+    - ajatz espiat
+    - agen espiat
+    imperfècte:
+    - espièssa
+    - espièsses
+    - espièsse
+    - espièssem
+    - espièssetz
+    - espièssen
+    plus-que-perfècte:
+    - auessa espiat
+    - auesses espiat
+    - auesse espiat
+    - auéssem espiat
+    - auéssetz espiat
+    - auessen espiat
+notes: ''

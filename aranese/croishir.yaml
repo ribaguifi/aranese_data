@@ -1,0 +1,105 @@
+verb: croishir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - croishisqui
+    - croishisses
+    - croishís
+    - croishim
+    - croishitz
+    - croishissen
+    passat compausat:
+    - è croishit
+    - as croishit
+    - a croishit
+    - auem croishit
+    - auetz croishit
+    - an croishit
+    imperfècte:
+    - croishia o croishiva
+    - croishies o croishives
+    - croishie o croishive
+    - croishíem o croishívem
+    - croishíetz o croishívetz
+    - croishien o croishiven
+    plus-que-perfècte:
+    - auia croishit
+    - auies croishit
+    - auie croishit
+    - auíem croishit
+    - auíetz croishit
+    - auien croishit
+    preterit:
+    - croishí
+    - croishís o croishires
+    - croishic
+    - croishírem
+    - croishíretz
+    - croishiren
+    preterit anterior:
+    - auí croishit
+    - auís croishit
+    - auec croishit
+    - auérem croishit
+    - auéretz croishit
+    - auren croishit
+    futur:
+    - croishirè
+    - croishiràs
+    - croishirà
+    - croishiram
+    - croishiratz
+    - croishiràn
+    futur anterior:
+    - aurè croishit
+    - auràs croishit
+    - aurà croishit
+    - aurem croishit
+    - auretz croishit
+    - auràn croishit
+  subjunctiu:
+    present:
+    - croishiria
+    - croishiries
+    - croishirie
+    - croishiríem
+    - croishiríetz
+    - croishirien
+    passat compausat:
+    - auria croishit
+    - auries croishit
+    - aurie croishit
+    - auríem croishit
+    - auríetz croishit
+    - aurien croishit
+  imperatiu:
+    present:
+    - croishisca
+    - croishisques
+    - croishisque
+    - croishigam
+    - croishigatz
+    - croishisquen
+    passat compausat:
+    - aja croishit
+    - ages croishit
+    - age croishit
+    - ajam croishit
+    - ajatz croishit
+    - agen croishit
+    imperfècte:
+    - croishissa
+    - croishisses
+    - croishisse
+    - croishíssem
+    - croishíssetz
+    - croishissen
+    plus-que-perfècte:
+    - auessa croishit
+    - auesses croishit
+    - auesse croishit
+    - auéssem croishit
+    - auéssetz croishit
+    - auessen croishit
+notes: ''

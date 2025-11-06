@@ -1,0 +1,105 @@
+verb: porgar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - porgui
+    - porgues
+    - porgue
+    - porgam
+    - porgatz
+    - porguen
+    passat compausat:
+    - è porgat
+    - as porgat
+    - a porgat
+    - auem porgat
+    - auetz porgat
+    - an porgat
+    imperfècte:
+    - porgaua o porgava
+    - porgaues o porgaves
+    - porgaue o porgave
+    - porgàuem o porgàvem
+    - porgàuetz o porgàvetz
+    - porgauen o porgaven
+    plus-que-perfècte:
+    - auia porgat
+    - auies porgat
+    - auie porgat
+    - auíem porgat
+    - auíetz porgat
+    - auien porgat
+    preterit:
+    - porguè
+    - porguès o porguères
+    - porguèc
+    - porguèrem
+    - porguèretz
+    - porguèren
+    preterit anterior:
+    - auí porgat
+    - auís porgat
+    - auec porgat
+    - auérem porgat
+    - auéretz porgat
+    - auren porgat
+    futur:
+    - porgarè
+    - porgaràs
+    - porgarà
+    - porgaram
+    - porgaratz
+    - porgaràn
+    futur anterior:
+    - aurè porgat
+    - auràs porgat
+    - aurà porgat
+    - aurem porgat
+    - auretz porgat
+    - auràn porgat
+  subjunctiu:
+    present:
+    - porgaria
+    - porgaries
+    - porgarie
+    - porgaríem
+    - porgaríetz
+    - porgarien
+    passat compausat:
+    - auria porgat
+    - auries porgat
+    - aurie porgat
+    - auríem porgat
+    - auríetz porgat
+    - aurien porgat
+  imperatiu:
+    present:
+    - porga
+    - porgues
+    - porgue
+    - porguem
+    - porguetz
+    - porguen
+    passat compausat:
+    - aja porgat
+    - ages porgat
+    - age porgat
+    - ajam porgat
+    - ajatz porgat
+    - agen porgat
+    imperfècte:
+    - porguèssa
+    - porguèsses
+    - porguèsse
+    - porguèssem
+    - porguèssetz
+    - porguèssen
+    plus-que-perfècte:
+    - auessa porgat
+    - auesses porgat
+    - auesse porgat
+    - auéssem porgat
+    - auéssetz porgat
+    - auessen porgat
+notes: ''

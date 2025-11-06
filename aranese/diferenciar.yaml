@@ -1,0 +1,105 @@
+verb: diferenciar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - diferéncii
+    - diferéncies
+    - diferéncie
+    - diferenciam
+    - diferenciatz
+    - diferéncien
+    passat compausat:
+    - è diferenciat
+    - as diferenciat
+    - a diferenciat
+    - auem diferenciat
+    - auetz diferenciat
+    - an diferenciat
+    imperfècte:
+    - diferenciaua o diferenciava
+    - diferenciaues o diferenciaves
+    - diferenciaue o diferenciave
+    - diferenciàuem o diferenciàvem
+    - diferenciàuetz o diferenciàvetz
+    - diferenciauen o diferenciaven
+    plus-que-perfècte:
+    - auia diferenciat
+    - auies diferenciat
+    - auie diferenciat
+    - auíem diferenciat
+    - auíetz diferenciat
+    - auien diferenciat
+    preterit:
+    - diferenciè
+    - diferenciès o diferencières
+    - diferencièc
+    - diferencièrem
+    - diferencièretz
+    - diferencièren
+    preterit anterior:
+    - auí diferenciat
+    - auís diferenciat
+    - auec diferenciat
+    - auérem diferenciat
+    - auéretz diferenciat
+    - auren diferenciat
+    futur:
+    - diferenciarè
+    - diferenciaràs
+    - diferenciarà
+    - diferenciaram
+    - diferenciaratz
+    - diferenciaràn
+    futur anterior:
+    - aurè diferenciat
+    - auràs diferenciat
+    - aurà diferenciat
+    - aurem diferenciat
+    - auretz diferenciat
+    - auràn diferenciat
+  subjunctiu:
+    present:
+    - diferenciaria
+    - diferenciaries
+    - diferenciarie
+    - diferenciaríem
+    - diferenciaríetz
+    - diferenciarien
+    passat compausat:
+    - auria diferenciat
+    - auries diferenciat
+    - aurie diferenciat
+    - auríem diferenciat
+    - auríetz diferenciat
+    - aurien diferenciat
+  imperatiu:
+    present:
+    - diferéncia
+    - diferéncies
+    - diferéncie
+    - diferenciem
+    - diferencietz
+    - diferéncien
+    passat compausat:
+    - aja diferenciat
+    - ages diferenciat
+    - age diferenciat
+    - ajam diferenciat
+    - ajatz diferenciat
+    - agen diferenciat
+    imperfècte:
+    - diferencièssa
+    - diferencièsses
+    - diferencièsse
+    - diferencièssem
+    - diferencièssetz
+    - diferencièssen
+    plus-que-perfècte:
+    - auessa diferenciat
+    - auesses diferenciat
+    - auesse diferenciat
+    - auéssem diferenciat
+    - auéssetz diferenciat
+    - auessen diferenciat
+notes: ''

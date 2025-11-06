@@ -1,0 +1,105 @@
+verb: aprigondir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aprigondisqui
+    - aprigondisses
+    - aprigondís
+    - aprigondim
+    - aprigonditz
+    - aprigondissen
+    passat compausat:
+    - è aprigondit
+    - as aprigondit
+    - a aprigondit
+    - auem aprigondit
+    - auetz aprigondit
+    - an aprigondit
+    imperfècte:
+    - aprigondia o aprigondiva
+    - aprigondies o aprigondives
+    - aprigondie o aprigondive
+    - aprigondíem o aprigondívem
+    - aprigondíetz o aprigondívetz
+    - aprigondien o aprigondiven
+    plus-que-perfècte:
+    - auia aprigondit
+    - auies aprigondit
+    - auie aprigondit
+    - auíem aprigondit
+    - auíetz aprigondit
+    - auien aprigondit
+    preterit:
+    - aprigondí
+    - aprigondís o aprigondires
+    - aprigondic
+    - aprigondírem
+    - aprigondíretz
+    - aprigondiren
+    preterit anterior:
+    - auí aprigondit
+    - auís aprigondit
+    - auec aprigondit
+    - auérem aprigondit
+    - auéretz aprigondit
+    - auren aprigondit
+    futur:
+    - aprigondirè
+    - aprigondiràs
+    - aprigondirà
+    - aprigondiram
+    - aprigondiratz
+    - aprigondiràn
+    futur anterior:
+    - aurè aprigondit
+    - auràs aprigondit
+    - aurà aprigondit
+    - aurem aprigondit
+    - auretz aprigondit
+    - auràn aprigondit
+  subjunctiu:
+    present:
+    - aprigondiria
+    - aprigondiries
+    - aprigondirie
+    - aprigondiríem
+    - aprigondiríetz
+    - aprigondirien
+    passat compausat:
+    - auria aprigondit
+    - auries aprigondit
+    - aurie aprigondit
+    - auríem aprigondit
+    - auríetz aprigondit
+    - aurien aprigondit
+  imperatiu:
+    present:
+    - aprigondisca
+    - aprigondisques
+    - aprigondisque
+    - aprigondigam
+    - aprigondigatz
+    - aprigondisquen
+    passat compausat:
+    - aja aprigondit
+    - ages aprigondit
+    - age aprigondit
+    - ajam aprigondit
+    - ajatz aprigondit
+    - agen aprigondit
+    imperfècte:
+    - aprigondissa
+    - aprigondisses
+    - aprigondisse
+    - aprigondíssem
+    - aprigondíssetz
+    - aprigondissen
+    plus-que-perfècte:
+    - auessa aprigondit
+    - auesses aprigondit
+    - auesse aprigondit
+    - auéssem aprigondit
+    - auéssetz aprigondit
+    - auessen aprigondit
+notes: ''

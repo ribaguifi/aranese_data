@@ -1,0 +1,105 @@
+verb: trantalhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - trantalhi
+    - trantalhes
+    - trantalhe
+    - trantalham
+    - trantalhatz
+    - trantalhen
+    passat compausat:
+    - è trantalhat
+    - as trantalhat
+    - a trantalhat
+    - auem trantalhat
+    - auetz trantalhat
+    - an trantalhat
+    imperfècte:
+    - trantalhaua o trantalhava
+    - trantalhaues o trantalhaves
+    - trantalhaue o trantalhave
+    - trantalhàuem o trantalhàvem
+    - trantalhàuetz o trantalhàvetz
+    - trantalhauen o trantalhaven
+    plus-que-perfècte:
+    - auia trantalhat
+    - auies trantalhat
+    - auie trantalhat
+    - auíem trantalhat
+    - auíetz trantalhat
+    - auien trantalhat
+    preterit:
+    - trantalhè
+    - trantalhès o trantalhères
+    - trantalhèc
+    - trantalhèrem
+    - trantalhèretz
+    - trantalhèren
+    preterit anterior:
+    - auí trantalhat
+    - auís trantalhat
+    - auec trantalhat
+    - auérem trantalhat
+    - auéretz trantalhat
+    - auren trantalhat
+    futur:
+    - trantalharè
+    - trantalharàs
+    - trantalharà
+    - trantalharam
+    - trantalharatz
+    - trantalharàn
+    futur anterior:
+    - aurè trantalhat
+    - auràs trantalhat
+    - aurà trantalhat
+    - aurem trantalhat
+    - auretz trantalhat
+    - auràn trantalhat
+  subjunctiu:
+    present:
+    - trantalharia
+    - trantalharies
+    - trantalharie
+    - trantalharíem
+    - trantalharíetz
+    - trantalharien
+    passat compausat:
+    - auria trantalhat
+    - auries trantalhat
+    - aurie trantalhat
+    - auríem trantalhat
+    - auríetz trantalhat
+    - aurien trantalhat
+  imperatiu:
+    present:
+    - trantalha
+    - trantalhes
+    - trantalhe
+    - trantalhem
+    - trantalhetz
+    - trantalhen
+    passat compausat:
+    - aja trantalhat
+    - ages trantalhat
+    - age trantalhat
+    - ajam trantalhat
+    - ajatz trantalhat
+    - agen trantalhat
+    imperfècte:
+    - trantalhèssa
+    - trantalhèsses
+    - trantalhèsse
+    - trantalhèssem
+    - trantalhèssetz
+    - trantalhèssen
+    plus-que-perfècte:
+    - auessa trantalhat
+    - auesses trantalhat
+    - auesse trantalhat
+    - auéssem trantalhat
+    - auéssetz trantalhat
+    - auessen trantalhat
+notes: ''

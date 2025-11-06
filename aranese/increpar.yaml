@@ -1,0 +1,105 @@
+verb: increpar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - incrèpi
+    - incrèpes
+    - incrèpe
+    - increpam
+    - increpatz
+    - incrèpen
+    passat compausat:
+    - è increpat
+    - as increpat
+    - a increpat
+    - auem increpat
+    - auetz increpat
+    - an increpat
+    imperfècte:
+    - increpaua o increpava
+    - increpaues o increpaves
+    - increpaue o increpave
+    - increpàuem o increpàvem
+    - increpàuetz o increpàvetz
+    - increpauen o increpaven
+    plus-que-perfècte:
+    - auia increpat
+    - auies increpat
+    - auie increpat
+    - auíem increpat
+    - auíetz increpat
+    - auien increpat
+    preterit:
+    - increpè
+    - increpès o increpères
+    - increpèc
+    - increpèrem
+    - increpèretz
+    - increpèren
+    preterit anterior:
+    - auí increpat
+    - auís increpat
+    - auec increpat
+    - auérem increpat
+    - auéretz increpat
+    - auren increpat
+    futur:
+    - increparè
+    - increparàs
+    - increparà
+    - increparam
+    - increparatz
+    - increparàn
+    futur anterior:
+    - aurè increpat
+    - auràs increpat
+    - aurà increpat
+    - aurem increpat
+    - auretz increpat
+    - auràn increpat
+  subjunctiu:
+    present:
+    - increparia
+    - increparies
+    - increparie
+    - increparíem
+    - increparíetz
+    - increparien
+    passat compausat:
+    - auria increpat
+    - auries increpat
+    - aurie increpat
+    - auríem increpat
+    - auríetz increpat
+    - aurien increpat
+  imperatiu:
+    present:
+    - incrèpa
+    - incrèpes
+    - incrèpe
+    - increpem
+    - increpetz
+    - incrèpen
+    passat compausat:
+    - aja increpat
+    - ages increpat
+    - age increpat
+    - ajam increpat
+    - ajatz increpat
+    - agen increpat
+    imperfècte:
+    - increpèssa
+    - increpèsses
+    - increpèsse
+    - increpèssem
+    - increpèssetz
+    - increpèssen
+    plus-que-perfècte:
+    - auessa increpat
+    - auesses increpat
+    - auesse increpat
+    - auéssem increpat
+    - auéssetz increpat
+    - auessen increpat
+notes: ''

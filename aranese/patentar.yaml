@@ -1,0 +1,105 @@
+verb: patentar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - patenti
+    - patentes
+    - patente
+    - patentam
+    - patentatz
+    - patenten
+    passat compausat:
+    - è patentat
+    - as patentat
+    - a patentat
+    - auem patentat
+    - auetz patentat
+    - an patentat
+    imperfècte:
+    - patentaua o patentava
+    - patentaues o patentaves
+    - patentaue o patentave
+    - patentàuem o patentàvem
+    - patentàuetz o patentàvetz
+    - patentauen o patentaven
+    plus-que-perfècte:
+    - auia patentat
+    - auies patentat
+    - auie patentat
+    - auíem patentat
+    - auíetz patentat
+    - auien patentat
+    preterit:
+    - patentè
+    - patentès o patentères
+    - patentèc
+    - patentèrem
+    - patentèretz
+    - patentèren
+    preterit anterior:
+    - auí patentat
+    - auís patentat
+    - auec patentat
+    - auérem patentat
+    - auéretz patentat
+    - auren patentat
+    futur:
+    - patentarè
+    - patentaràs
+    - patentarà
+    - patentaram
+    - patentaratz
+    - patentaràn
+    futur anterior:
+    - aurè patentat
+    - auràs patentat
+    - aurà patentat
+    - aurem patentat
+    - auretz patentat
+    - auràn patentat
+  subjunctiu:
+    present:
+    - patentaria
+    - patentaries
+    - patentarie
+    - patentaríem
+    - patentaríetz
+    - patentarien
+    passat compausat:
+    - auria patentat
+    - auries patentat
+    - aurie patentat
+    - auríem patentat
+    - auríetz patentat
+    - aurien patentat
+  imperatiu:
+    present:
+    - patenta
+    - patentes
+    - patente
+    - patentem
+    - patentetz
+    - patenten
+    passat compausat:
+    - aja patentat
+    - ages patentat
+    - age patentat
+    - ajam patentat
+    - ajatz patentat
+    - agen patentat
+    imperfècte:
+    - patentèssa
+    - patentèsses
+    - patentèsse
+    - patentèssem
+    - patentèssetz
+    - patentèssen
+    plus-que-perfècte:
+    - auessa patentat
+    - auesses patentat
+    - auesse patentat
+    - auéssem patentat
+    - auéssetz patentat
+    - auessen patentat
+notes: ''

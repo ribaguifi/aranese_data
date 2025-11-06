@@ -1,0 +1,105 @@
+verb: arridolar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - arridòli
+    - arridòles
+    - arridòle
+    - arridolam
+    - arridolatz
+    - arridòlen
+    passat compausat:
+    - è arridolat
+    - as arridolat
+    - a arridolat
+    - auem arridolat
+    - auetz arridolat
+    - an arridolat
+    imperfècte:
+    - arridolaua o arridolava
+    - arridolaues o arridolaves
+    - arridolaue o arridolave
+    - arridolàuem o arridolàvem
+    - arridolàuetz o arridolàvetz
+    - arridolauen o arridolaven
+    plus-que-perfècte:
+    - auia arridolat
+    - auies arridolat
+    - auie arridolat
+    - auíem arridolat
+    - auíetz arridolat
+    - auien arridolat
+    preterit:
+    - arridolè
+    - arridolès o arridolères
+    - arridolèc
+    - arridolèrem
+    - arridolèretz
+    - arridolèren
+    preterit anterior:
+    - auí arridolat
+    - auís arridolat
+    - auec arridolat
+    - auérem arridolat
+    - auéretz arridolat
+    - auren arridolat
+    futur:
+    - arridolarè
+    - arridolaràs
+    - arridolarà
+    - arridolaram
+    - arridolaratz
+    - arridolaràn
+    futur anterior:
+    - aurè arridolat
+    - auràs arridolat
+    - aurà arridolat
+    - aurem arridolat
+    - auretz arridolat
+    - auràn arridolat
+  subjunctiu:
+    present:
+    - arridolaria
+    - arridolaries
+    - arridolarie
+    - arridolaríem
+    - arridolaríetz
+    - arridolarien
+    passat compausat:
+    - auria arridolat
+    - auries arridolat
+    - aurie arridolat
+    - auríem arridolat
+    - auríetz arridolat
+    - aurien arridolat
+  imperatiu:
+    present:
+    - arridòla
+    - arridòles
+    - arridòle
+    - arridolem
+    - arridoletz
+    - arridòlen
+    passat compausat:
+    - aja arridolat
+    - ages arridolat
+    - age arridolat
+    - ajam arridolat
+    - ajatz arridolat
+    - agen arridolat
+    imperfècte:
+    - arridolèssa
+    - arridolèsses
+    - arridolèsse
+    - arridolèssem
+    - arridolèssetz
+    - arridolèssen
+    plus-que-perfècte:
+    - auessa arridolat
+    - auesses arridolat
+    - auesse arridolat
+    - auéssem arridolat
+    - auéssetz arridolat
+    - auessen arridolat
+notes: ''

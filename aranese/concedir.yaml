@@ -1,0 +1,105 @@
+verb: concedir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - concedisqui
+    - concedisses
+    - concedís
+    - concedim
+    - conceditz
+    - concedissen
+    passat compausat:
+    - è concedit
+    - as concedit
+    - a concedit
+    - auem concedit
+    - auetz concedit
+    - an concedit
+    imperfècte:
+    - concedia o concediva
+    - concedies o concedives
+    - concedie o concedive
+    - concedíem o concedívem
+    - concedíetz o concedívetz
+    - concedien o concediven
+    plus-que-perfècte:
+    - auia concedit
+    - auies concedit
+    - auie concedit
+    - auíem concedit
+    - auíetz concedit
+    - auien concedit
+    preterit:
+    - concedí
+    - concedís o concedires
+    - concedic
+    - concedírem
+    - concedíretz
+    - concediren
+    preterit anterior:
+    - auí concedit
+    - auís concedit
+    - auec concedit
+    - auérem concedit
+    - auéretz concedit
+    - auren concedit
+    futur:
+    - concedirè
+    - concediràs
+    - concedirà
+    - concediram
+    - concediratz
+    - concediràn
+    futur anterior:
+    - aurè concedit
+    - auràs concedit
+    - aurà concedit
+    - aurem concedit
+    - auretz concedit
+    - auràn concedit
+  subjunctiu:
+    present:
+    - concediria
+    - concediries
+    - concedirie
+    - concediríem
+    - concediríetz
+    - concedirien
+    passat compausat:
+    - auria concedit
+    - auries concedit
+    - aurie concedit
+    - auríem concedit
+    - auríetz concedit
+    - aurien concedit
+  imperatiu:
+    present:
+    - concedisca
+    - concedisques
+    - concedisque
+    - concedigam
+    - concedigatz
+    - concedisquen
+    passat compausat:
+    - aja concedit
+    - ages concedit
+    - age concedit
+    - ajam concedit
+    - ajatz concedit
+    - agen concedit
+    imperfècte:
+    - concedissa
+    - concedisses
+    - concedisse
+    - concedíssem
+    - concedíssetz
+    - concedissen
+    plus-que-perfècte:
+    - auessa concedit
+    - auesses concedit
+    - auesse concedit
+    - auéssem concedit
+    - auéssetz concedit
+    - auessen concedit
+notes: ''

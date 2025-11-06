@@ -1,0 +1,105 @@
+verb: horgar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - hòrgui
+    - hòrgues
+    - hòrgue
+    - horgam
+    - horgatz
+    - hòrguen
+    passat compausat:
+    - è horgat
+    - as horgat
+    - a horgat
+    - auem horgat
+    - auetz horgat
+    - an horgat
+    imperfècte:
+    - horgaua o horgava
+    - horgaues o horgaves
+    - horgaue o horgave
+    - horgàuem o horgàvem
+    - horgàuetz o horgàvetz
+    - horgauen o horgaven
+    plus-que-perfècte:
+    - auia horgat
+    - auies horgat
+    - auie horgat
+    - auíem horgat
+    - auíetz horgat
+    - auien horgat
+    preterit:
+    - horguè
+    - horguès o horguères
+    - horguèc
+    - horguèm
+    - horguètz
+    - horguèren
+    preterit anterior:
+    - auí horgat
+    - auís horgat
+    - auec horgat
+    - auérem horgat
+    - auéretz horgat
+    - auren horgat
+    futur:
+    - horgarè
+    - horgaràs
+    - horgarà
+    - horgaram
+    - horgaratz
+    - horgaràn
+    futur anterior:
+    - aurè horgat
+    - auràs horgat
+    - aurà horgat
+    - aurem horgat
+    - auretz horgat
+    - auràn horgat
+  subjunctiu:
+    present:
+    - horgaria
+    - horgaries
+    - horgarie
+    - horgaríem
+    - horgaríetz
+    - horgarien
+    passat compausat:
+    - auria horgat
+    - auries horgat
+    - aurie horgat
+    - auríem horgat
+    - auríetz horgat
+    - aurien horgat
+  imperatiu:
+    present:
+    - hòrga
+    - hòrgues
+    - hòrgue
+    - horguem
+    - horguetz
+    - hòrguen
+    passat compausat:
+    - aja horgat
+    - ages horgat
+    - age horgat
+    - ajam horgat
+    - ajatz horgat
+    - agen horgat
+    imperfècte:
+    - horguèssa
+    - horguèsses
+    - horguèsse
+    - horguèssem
+    - horguèssetz
+    - horguèssen
+    plus-que-perfècte:
+    - auessa horgat
+    - auesses horgat
+    - auesse horgat
+    - auéssem horgat
+    - auéssetz horgat
+    - auessen horgat
+notes: ''

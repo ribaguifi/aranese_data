@@ -1,0 +1,105 @@
+verb: panteishar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pantèishi
+    - pantèishes
+    - pantèishe
+    - panteisham
+    - panteishatz
+    - pantèishen
+    passat compausat:
+    - è panteishat
+    - as panteishat
+    - a panteishat
+    - auem panteishat
+    - auetz panteishat
+    - an panteishat
+    imperfècte:
+    - panteishaua o panteishava
+    - panteishaues o panteishaves
+    - panteishaue o panteishave
+    - panteishàuem o panteishàvem
+    - panteishàuetz o panteishàvetz
+    - panteishauen o panteishaven
+    plus-que-perfècte:
+    - auia panteishat
+    - auies panteishat
+    - auie panteishat
+    - auíem panteishat
+    - auíetz panteishat
+    - auien panteishat
+    preterit:
+    - panteishè
+    - panteishès o panteishères
+    - panteishèc
+    - panteishèrem
+    - panteishèretz
+    - panteishèren
+    preterit anterior:
+    - auí panteishat
+    - auís panteishat
+    - auec panteishat
+    - auérem panteishat
+    - auéretz panteishat
+    - auren panteishat
+    futur:
+    - panteisharè
+    - panteisharàs
+    - panteisharà
+    - panteisharam
+    - panteisharatz
+    - panteisharàn
+    futur anterior:
+    - aurè panteishat
+    - auràs panteishat
+    - aurà panteishat
+    - aurem panteishat
+    - auretz panteishat
+    - auràn panteishat
+  subjunctiu:
+    present:
+    - panteisharia
+    - panteisharies
+    - panteisharie
+    - panteisharíem
+    - panteisharíetz
+    - panteisharien
+    passat compausat:
+    - auria panteishat
+    - auries panteishat
+    - aurie panteishat
+    - auríem panteishat
+    - auríetz panteishat
+    - aurien panteishat
+  imperatiu:
+    present:
+    - pantèisha
+    - pantèishes
+    - pantèishe
+    - panteishem
+    - panteishetz
+    - pantèishen
+    passat compausat:
+    - aja panteishat
+    - ages panteishat
+    - age panteishat
+    - ajam panteishat
+    - ajatz panteishat
+    - agen panteishat
+    imperfècte:
+    - panteishèssa
+    - panteishèsses
+    - panteishèsse
+    - panteishèssem
+    - panteishèssetz
+    - panteishèssen
+    plus-que-perfècte:
+    - auessa panteishat
+    - auesses panteishat
+    - auesse panteishat
+    - auéssem panteishat
+    - auéssetz panteishat
+    - auessen panteishat
+notes: ''

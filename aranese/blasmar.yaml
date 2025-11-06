@@ -1,0 +1,105 @@
+verb: blasmar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - blasmi
+    - blasmes
+    - blasme
+    - blasmam
+    - blasmatz
+    - blasmen
+    passat compausat:
+    - è blasmat
+    - as blasmat
+    - a blasmat
+    - auem blasmat
+    - auetz blasmat
+    - an blasmat
+    imperfècte:
+    - blasmaua o blasmava
+    - blasmaues o blasmaves
+    - blasmaue o blasmave
+    - blasmàuem o blasmàvem
+    - blasmàuetz o blasmàvetz
+    - blasmauen o blasmaven
+    plus-que-perfècte:
+    - auia blasmat
+    - auies blasmat
+    - auie blasmat
+    - auíem blasmat
+    - auíetz blasmat
+    - auien blasmat
+    preterit:
+    - blasmè
+    - blasmès o blasmères
+    - blasmèc
+    - blasmèrem
+    - blasmèretz
+    - blasmèren
+    preterit anterior:
+    - auí blasmat
+    - auís blasmat
+    - auec blasmat
+    - auérem blasmat
+    - auéretz blasmat
+    - auren blasmat
+    futur:
+    - blasmarè
+    - blasmaràs
+    - blasmarà
+    - blasmaram
+    - blasmaratz
+    - blasmaràn
+    futur anterior:
+    - aurè blasmat
+    - auràs blasmat
+    - aurà blasmat
+    - aurem blasmat
+    - auretz blasmat
+    - auràn blasmat
+  subjunctiu:
+    present:
+    - blasmaria
+    - blasmaries
+    - blasmarie
+    - blasmaríem
+    - blasmaríetz
+    - blasmarien
+    passat compausat:
+    - auria blasmat
+    - auries blasmat
+    - aurie blasmat
+    - auríem blasmat
+    - auríetz blasmat
+    - aurien blasmat
+  imperatiu:
+    present:
+    - blasma
+    - blasmes
+    - blasme
+    - blasmem
+    - blasmetz
+    - blasmen
+    passat compausat:
+    - aja blasmat
+    - ages blasmat
+    - age blasmat
+    - ajam blasmat
+    - ajatz blasmat
+    - agen blasmat
+    imperfècte:
+    - blasmèssa
+    - blasmèsses
+    - blasmèsse
+    - blasmèssem
+    - blasmèssetz
+    - blasmèssen
+    plus-que-perfècte:
+    - auessa blasmat
+    - auesses blasmat
+    - auesse blasmat
+    - auéssem blasmat
+    - auéssetz blasmat
+    - auessen blasmat
+notes: ''

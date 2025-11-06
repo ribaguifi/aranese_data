@@ -1,0 +1,105 @@
+verb: manobrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - manòbri
+    - manòbres
+    - manòbre
+    - manobram
+    - manobratz
+    - manòbren
+    passat compausat:
+    - è manobrat
+    - as manobrat
+    - a manobrat
+    - auem manobrat
+    - auetz manobrat
+    - an manobrat
+    imperfècte:
+    - manobraua o manobrava
+    - manobraues o manobraves
+    - manobraue o manobrave
+    - manobràuem o manobràvem
+    - manobràuetz o manobràvetz
+    - manobrauen o manobraven
+    plus-que-perfècte:
+    - auia manobrat
+    - auies manobrat
+    - auie manobrat
+    - auíem manobrat
+    - auíetz manobrat
+    - auien manobrat
+    preterit:
+    - manobrè
+    - manobrès o manobrères
+    - manobrèc
+    - manobrèrem
+    - manobrèretz
+    - manobrèren
+    preterit anterior:
+    - auí manobrat
+    - auís manobrat
+    - auec manobrat
+    - auérem manobrat
+    - auéretz manobrat
+    - auren manobrat
+    futur:
+    - manobrarè
+    - manobraràs
+    - manobrarà
+    - manobraram
+    - manobraratz
+    - manobraràn
+    futur anterior:
+    - aurè manobrat
+    - auràs manobrat
+    - aurà manobrat
+    - aurem manobrat
+    - auretz manobrat
+    - auràn manobrat
+  subjunctiu:
+    present:
+    - manobraria
+    - manobraries
+    - manobrarie
+    - manobraríem
+    - manobraríetz
+    - manobrarien
+    passat compausat:
+    - auria manobrat
+    - auries manobrat
+    - aurie manobrat
+    - auríem manobrat
+    - auríetz manobrat
+    - aurien manobrat
+  imperatiu:
+    present:
+    - manòbra
+    - manòbres
+    - manòbre
+    - manobrem
+    - manobretz
+    - manòbren
+    passat compausat:
+    - aja manobrat
+    - ages manobrat
+    - age manobrat
+    - ajam manobrat
+    - ajatz manobrat
+    - agen manobrat
+    imperfècte:
+    - manobrèssa
+    - manobrèsses
+    - manobrèsse
+    - manobrèssem
+    - manobrèssetz
+    - manobrèssen
+    plus-que-perfècte:
+    - auessa manobrat
+    - auesses manobrat
+    - auesse manobrat
+    - auéssem manobrat
+    - auéssetz manobrat
+    - auessen manobrat
+notes: ''

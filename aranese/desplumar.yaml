@@ -1,0 +1,105 @@
+verb: desplumar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desplumi
+    - desplumes
+    - desplume
+    - desplumam
+    - desplumatz
+    - desplumen
+    passat compausat:
+    - è desplumat
+    - as desplumat
+    - a desplumat
+    - auem desplumat
+    - auetz desplumat
+    - an desplumat
+    imperfècte:
+    - desplumaua o desplumava
+    - desplumaues o desplumaves
+    - desplumaue o desplumave
+    - desplumàuem o desplumàvem
+    - desplumàuetz o desplumàvetz
+    - desplumauen o desplumaven
+    plus-que-perfècte:
+    - auia desplumat
+    - auies desplumat
+    - auie desplumat
+    - auíem desplumat
+    - auíetz desplumat
+    - auien desplumat
+    preterit:
+    - desplumè
+    - desplumès o desplumères
+    - desplumèc
+    - desplumèrem
+    - desplumèretz
+    - desplumèren
+    preterit anterior:
+    - auí desplumat
+    - auís desplumat
+    - auec desplumat
+    - auérem desplumat
+    - auéretz desplumat
+    - auren desplumat
+    futur:
+    - desplumarè
+    - desplumaràs
+    - desplumarà
+    - desplumaram
+    - desplumaratz
+    - desplumaràn
+    futur anterior:
+    - aurè desplumat
+    - auràs desplumat
+    - aurà desplumat
+    - aurem desplumat
+    - auretz desplumat
+    - auràn desplumat
+  subjunctiu:
+    present:
+    - desplumaria
+    - desplumaries
+    - desplumarie
+    - desplumaríem
+    - desplumaríetz
+    - desplumarien
+    passat compausat:
+    - auria desplumat
+    - auries desplumat
+    - aurie desplumat
+    - auríem desplumat
+    - auríetz desplumat
+    - aurien desplumat
+  imperatiu:
+    present:
+    - despluma
+    - desplumes
+    - desplume
+    - desplumem
+    - desplumetz
+    - desplumen
+    passat compausat:
+    - aja desplumat
+    - ages desplumat
+    - age desplumat
+    - ajam desplumat
+    - ajatz desplumat
+    - agen desplumat
+    imperfècte:
+    - desplumèssa
+    - desplumèsses
+    - desplumèsse
+    - desplumèssem
+    - desplumèssetz
+    - desplumèssen
+    plus-que-perfècte:
+    - auessa desplumat
+    - auesses desplumat
+    - auesse desplumat
+    - auéssem desplumat
+    - auéssetz desplumat
+    - auessen desplumat
+notes: ''

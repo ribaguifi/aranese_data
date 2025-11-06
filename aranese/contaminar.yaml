@@ -1,0 +1,105 @@
+verb: contaminar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - contamini
+    - contamines
+    - contamine
+    - contaminam
+    - contaminatz
+    - contaminen
+    passat compausat:
+    - è contaminat
+    - as contaminat
+    - a contaminat
+    - auem contaminat
+    - auetz contaminat
+    - an contaminat
+    imperfècte:
+    - contaminaua o contaminava
+    - contaminaues o contaminaves
+    - contaminaue o contaminave
+    - contaminàuem o contaminàvem
+    - contaminàuetz o contaminàvetz
+    - contaminauen o contaminaven
+    plus-que-perfècte:
+    - auia contaminat
+    - auies contaminat
+    - auie contaminat
+    - auíem contaminat
+    - auíetz contaminat
+    - auien contaminat
+    preterit:
+    - contaminè
+    - contaminès o contaminères
+    - contaminèc
+    - contaminèrem
+    - contaminèretz
+    - contaminèren
+    preterit anterior:
+    - auí contaminat
+    - auís contaminat
+    - auec contaminat
+    - auérem contaminat
+    - auéretz contaminat
+    - auren contaminat
+    futur:
+    - contaminarè
+    - contaminaràs
+    - contaminarà
+    - contaminaram
+    - contaminaratz
+    - contaminaràn
+    futur anterior:
+    - aurè contaminat
+    - auràs contaminat
+    - aurà contaminat
+    - aurem contaminat
+    - auretz contaminat
+    - auràn contaminat
+  subjunctiu:
+    present:
+    - contaminaria
+    - contaminaries
+    - contaminarie
+    - contaminaríem
+    - contaminaríetz
+    - contaminarien
+    passat compausat:
+    - auria contaminat
+    - auries contaminat
+    - aurie contaminat
+    - auríem contaminat
+    - auríetz contaminat
+    - aurien contaminat
+  imperatiu:
+    present:
+    - contamina
+    - contamines
+    - contamine
+    - contaminem
+    - contaminetz
+    - contaminen
+    passat compausat:
+    - aja contaminat
+    - ages contaminat
+    - age contaminat
+    - ajam contaminat
+    - ajatz contaminat
+    - agen contaminat
+    imperfècte:
+    - contaminèssa
+    - contaminèsses
+    - contaminèsse
+    - contaminèssem
+    - contaminèssetz
+    - contaminèssen
+    plus-que-perfècte:
+    - auessa contaminat
+    - auesses contaminat
+    - auesse contaminat
+    - auéssem contaminat
+    - auéssetz contaminat
+    - auessen contaminat
+notes: ''

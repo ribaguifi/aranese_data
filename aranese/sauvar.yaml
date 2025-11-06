@@ -1,0 +1,105 @@
+verb: sauvar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - sauvi
+    - sauves
+    - sauve
+    - sauvam
+    - sauvatz
+    - sauven
+    passat compausat:
+    - è sauvat
+    - as sauvat
+    - a sauvat
+    - auem sauvat
+    - auetz sauvat
+    - an sauvat
+    imperfècte:
+    - sauvaua o sauvava
+    - sauvaues o sauvaves
+    - sauvaue o sauvave
+    - sauvàuem o sauvàvem
+    - sauvàuetz o sauvàvetz
+    - sauvauen o sauvaven
+    plus-que-perfècte:
+    - auia sauvat
+    - auies sauvat
+    - auie sauvat
+    - auíem sauvat
+    - auíetz sauvat
+    - auien sauvat
+    preterit:
+    - sauvè
+    - sauvès o sauvères
+    - sauvèc
+    - sauvèrem
+    - sauvèretz
+    - sauvèren
+    preterit anterior:
+    - auí sauvat
+    - auís sauvat
+    - auec sauvat
+    - auérem sauvat
+    - auéretz sauvat
+    - auren sauvat
+    futur:
+    - sauvarè
+    - sauvaràs
+    - sauvarà
+    - sauvaram
+    - sauvaratz
+    - sauvaràn
+    futur anterior:
+    - aurè sauvat
+    - auràs sauvat
+    - aurà sauvat
+    - aurem sauvat
+    - auretz sauvat
+    - auràn sauvat
+  subjunctiu:
+    present:
+    - sauvaria
+    - sauvaries
+    - sauvarie
+    - sauvaríem
+    - sauvaríetz
+    - sauvarien
+    passat compausat:
+    - auria sauvat
+    - auries sauvat
+    - aurie sauvat
+    - auríem sauvat
+    - auríetz sauvat
+    - aurien sauvat
+  imperatiu:
+    present:
+    - sauva
+    - sauves
+    - sauve
+    - sauvem
+    - sauvetz
+    - sauven
+    passat compausat:
+    - aja sauvat
+    - ages sauvat
+    - age sauvat
+    - ajam sauvat
+    - ajatz sauvat
+    - agen sauvat
+    imperfècte:
+    - sauvèssa
+    - sauvèsses
+    - sauvèsse
+    - sauvèssem
+    - sauvèssetz
+    - sauvèssen
+    plus-que-perfècte:
+    - auessa sauvat
+    - auesses sauvat
+    - auesse sauvat
+    - auéssem sauvat
+    - auéssetz sauvat
+    - auessen sauvat
+notes: ''

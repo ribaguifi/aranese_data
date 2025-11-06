@@ -1,0 +1,105 @@
+verb: ligar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ligui
+    - ligues
+    - ligue
+    - ligam
+    - ligatz
+    - liguen
+    passat compausat:
+    - è ligat
+    - as ligat
+    - a ligat
+    - auem ligat
+    - auetz ligat
+    - an ligat
+    imperfècte:
+    - ligaua o ligava
+    - ligaues o ligaves
+    - ligaue o ligave
+    - ligàuem o ligàvem
+    - ligàuetz o ligàvetz
+    - ligauen o ligaven
+    plus-que-perfècte:
+    - auia ligat
+    - auies ligat
+    - auie ligat
+    - auíem ligat
+    - auíetz ligat
+    - auien ligat
+    preterit:
+    - liguè
+    - liguès o liguères
+    - liguèc
+    - liguèm
+    - liguètz
+    - liguèren
+    preterit anterior:
+    - auí ligat
+    - auís ligat
+    - auec ligat
+    - auérem ligat
+    - auéretz ligat
+    - auren ligat
+    futur:
+    - ligarè
+    - ligaràs
+    - ligarà
+    - ligaram
+    - ligaratz
+    - ligaràn
+    futur anterior:
+    - aurè ligat
+    - auràs ligat
+    - aurà ligat
+    - aurem ligat
+    - auretz ligat
+    - auràn ligat
+  subjunctiu:
+    present:
+    - ligaria
+    - ligaries
+    - ligarie
+    - ligaríem
+    - ligaríetz
+    - ligarien
+    passat compausat:
+    - auria ligat
+    - auries ligat
+    - aurie ligat
+    - auríem ligat
+    - auríetz ligat
+    - aurien ligat
+  imperatiu:
+    present:
+    - liga
+    - ligues
+    - ligue
+    - liguem
+    - liguetz
+    - liguen
+    passat compausat:
+    - aja ligat
+    - ages ligat
+    - age ligat
+    - ajam ligat
+    - ajatz ligat
+    - agen ligat
+    imperfècte:
+    - liguèssa
+    - liguèsses
+    - liguèsse
+    - liguèssem
+    - liguèssetz
+    - liguèssen
+    plus-que-perfècte:
+    - auessa ligat
+    - auesses ligat
+    - auesse ligat
+    - auéssem ligat
+    - auéssetz ligat
+    - auessen ligat
+notes: ''

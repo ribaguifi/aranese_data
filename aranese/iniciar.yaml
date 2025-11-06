@@ -1,0 +1,105 @@
+verb: iniciar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - inícii
+    - inícies
+    - inície
+    - iniciam
+    - iniciatz
+    - inícien
+    passat compausat:
+    - è iniciat
+    - as iniciat
+    - a iniciat
+    - auem iniciat
+    - auetz iniciat
+    - an iniciat
+    imperfècte:
+    - iniciaua o iniciava
+    - iniciaes o iniciaves
+    - iniciae o iniciave
+    - iniciàuem o iniciàvem
+    - iniciàuetz o iniciàvetz
+    - iniciauen o iniciaven
+    plus-que-perfècte:
+    - auia iniciat
+    - auies iniciat
+    - auie iniciat
+    - auíem iniciat
+    - auíetz iniciat
+    - auien iniciat
+    preterit:
+    - iniciè
+    - iniciès o inicières
+    - inicièc
+    - inicièrem
+    - inicièretz
+    - inicièren
+    preterit anterior:
+    - auí iniciat
+    - auís iniciat
+    - auec iniciat
+    - auérem iniciat
+    - auéretz iniciat
+    - auren iniciat
+    futur:
+    - iniciarè
+    - iniciaràs
+    - iniciarà
+    - iniciaram
+    - iniciaratz
+    - iniciaràn
+    futur anterior:
+    - aurè iniciat
+    - auràs iniciat
+    - aurà iniciat
+    - aurem iniciat
+    - auretz iniciat
+    - auràn iniciat
+  subjunctiu:
+    present:
+    - iniciaria
+    - iniciaries
+    - iniciarie
+    - iniciaríem
+    - iniciaríetz
+    - iniciarien
+    passat compausat:
+    - auria iniciat
+    - auries iniciat
+    - aurie iniciat
+    - auríem iniciat
+    - auríetz iniciat
+    - aurien iniciat
+  imperatiu:
+    present:
+    - inícia
+    - inícies
+    - inície
+    - iniciem
+    - inicietz
+    - inícien
+    passat compausat:
+    - aja iniciat
+    - ages iniciat
+    - age iniciat
+    - ajam iniciat
+    - ajatz iniciat
+    - agen iniciat
+    imperfècte:
+    - inicièssa
+    - inicièsses
+    - inicièsse
+    - inicièssem
+    - inicièssetz
+    - inicièssen
+    plus-que-perfècte:
+    - auessa iniciat
+    - auesses iniciat
+    - auesse iniciat
+    - auéssem iniciat
+    - auéssetz iniciat
+    - auessen iniciat
+notes: ''

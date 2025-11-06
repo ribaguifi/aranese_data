@@ -1,0 +1,105 @@
+verb: pressuposar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pressupòsi
+    - pressupòses
+    - pressupòse
+    - pressuposam
+    - pressuposatz
+    - pressupòsen
+    passat compausat:
+    - è pressuposat
+    - as pressuposat
+    - a pressuposat
+    - auem pressuposat
+    - auetz pressuposat
+    - an pressuposat
+    imperfècte:
+    - pressuposaua o pressuposava
+    - pressuposaues o pressuposaves
+    - pressuposaue o pressuposave
+    - pressuposàuem o pressuposàvem
+    - pressuposàuetz o pressuposàvetz
+    - pressuposauen o pressuposaven
+    plus-que-perfècte:
+    - auia pressuposat
+    - auies pressuposat
+    - auie pressuposat
+    - auíem pressuposat
+    - auíetz pressuposat
+    - auien pressuposat
+    preterit:
+    - pressuposè
+    - pressuposès o pressuposères
+    - pressuposèc
+    - pressuposèrem
+    - pressuposèretz
+    - pressuposèren
+    preterit anterior:
+    - auí pressuposat
+    - auís pressuposat
+    - auec pressuposat
+    - auérem pressuposat
+    - auéretz pressuposat
+    - auren pressuposat
+    futur:
+    - pressuposarè
+    - pressuposaràs
+    - pressuposarà
+    - pressuposaram
+    - pressuposaratz
+    - pressuposaràn
+    futur anterior:
+    - aurè pressuposat
+    - auràs pressuposat
+    - aurà pressuposat
+    - aurem pressuposat
+    - auretz pressuposat
+    - auràn pressuposat
+  subjunctiu:
+    present:
+    - pressuposaria
+    - pressuposaries
+    - pressuposarie
+    - pressuposaríem
+    - pressuposaríetz
+    - pressuposarien
+    passat compausat:
+    - auria pressuposat
+    - auries pressuposat
+    - aurie pressuposat
+    - auríem pressuposat
+    - auríetz pressuposat
+    - aurien pressuposat
+  imperatiu:
+    present:
+    - pressupòsa
+    - pressupòses
+    - pressupòse
+    - pressuposem
+    - pressuposetz
+    - pressupòsen
+    passat compausat:
+    - aja pressuposat
+    - ages pressuposat
+    - age pressuposat
+    - ajam pressuposat
+    - ajatz pressuposat
+    - agen pressuposat
+    imperfècte:
+    - pressuposèssa
+    - pressuposèsses
+    - pressuposèsse
+    - pressuposèssem
+    - pressuposèssetz
+    - pressuposèssen
+    plus-que-perfècte:
+    - auessa pressuposat
+    - auesses pressuposat
+    - auesse pressuposat
+    - auéssem pressuposat
+    - auéssetz pressuposat
+    - auessen pressuposat
+notes: ''

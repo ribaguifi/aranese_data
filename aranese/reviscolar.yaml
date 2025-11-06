@@ -1,0 +1,105 @@
+verb: reviscolar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - reviscòli
+    - reviscòles
+    - reviscòle
+    - reviscolam
+    - reviscolatz
+    - reviscòlen
+    passat compausat:
+    - è reviscolat
+    - as reviscolat
+    - a reviscolat
+    - auem reviscolat
+    - auetz reviscolat
+    - an reviscolat
+    imperfècte:
+    - reviscolaua o reviscolava
+    - reviscolaues o reviscolaves
+    - reviscolaue o reviscolave
+    - reviscolàuem o reviscolàvem
+    - reviscolàuetz o reviscolàvetz
+    - reviscolauen o reviscolaven
+    plus-que-perfècte:
+    - auia reviscolat
+    - auies reviscolat
+    - auie reviscolat
+    - auíem reviscolat
+    - auíetz reviscolat
+    - auien reviscolat
+    preterit:
+    - reviscolè
+    - reviscolès o reviscolères
+    - reviscolèc
+    - reviscolèrem
+    - reviscolèretz
+    - reviscolèren
+    preterit anterior:
+    - auí reviscolat
+    - auís reviscolat
+    - auec reviscolat
+    - auérem reviscolat
+    - auéretz reviscolat
+    - auren reviscolat
+    futur:
+    - reviscolarè
+    - reviscolaràs
+    - reviscolarà
+    - reviscolaram
+    - reviscolaratz
+    - reviscolaràn
+    futur anterior:
+    - aurè reviscolat
+    - auràs reviscolat
+    - aurà reviscolat
+    - aurem reviscolat
+    - auretz reviscolat
+    - auràn reviscolat
+  subjunctiu:
+    present:
+    - reviscolaria
+    - reviscolaries
+    - reviscolarie
+    - reviscolaríem
+    - reviscolaríetz
+    - reviscolarien
+    passat compausat:
+    - auria reviscolat
+    - auries reviscolat
+    - aurie reviscolat
+    - auríem reviscolat
+    - auríetz reviscolat
+    - aurien reviscolat
+  imperatiu:
+    present:
+    - reviscòla
+    - reviscòles
+    - reviscòle
+    - reviscolem
+    - reviscoletz
+    - reviscòlen
+    passat compausat:
+    - aja reviscolat
+    - ages reviscolat
+    - age reviscolat
+    - ajam reviscolat
+    - ajatz reviscolat
+    - agen reviscolat
+    imperfècte:
+    - reviscolèssa
+    - reviscolèsses
+    - reviscolèsse
+    - reviscolèssem
+    - reviscolèssetz
+    - reviscolèssen
+    plus-que-perfècte:
+    - auessa reviscolat
+    - auesses reviscolat
+    - auesse reviscolat
+    - auéssem reviscolat
+    - auéssetz reviscolat
+    - auessen reviscolat
+notes: ''

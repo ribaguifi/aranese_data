@@ -1,0 +1,105 @@
+verb: naufragar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - naufragui
+    - naufragues
+    - naufrague
+    - naufragam
+    - naufragatz
+    - naufraguen
+    passat compausat:
+    - è naufragat
+    - as naufragat
+    - a naufragat
+    - auem naufragat
+    - auetz naufragat
+    - an naufragat
+    imperfècte:
+    - naufragaua o naufragava
+    - naufragaues o naufragaves
+    - naufragaue o naufragave
+    - naufragàuem o naufragàvem
+    - naufragàuetz o naufragàvetz
+    - naufragauen o naufragaven
+    plus-que-perfècte:
+    - auia naufragat
+    - auies naufragat
+    - auie naufragat
+    - auíem naufragat
+    - auíetz naufragat
+    - auien naufragat
+    preterit:
+    - naufraguè
+    - naufraguès o naufraguères
+    - naufraguèc
+    - naufraguèm
+    - naufraguètz
+    - naufraguèren
+    preterit anterior:
+    - auí naufragat
+    - auís naufragat
+    - auec naufragat
+    - auérem naufragat
+    - auéretz naufragat
+    - auren naufragat
+    futur:
+    - naufragarè
+    - naufragaràs
+    - naufragarà
+    - naufragaram
+    - naufragaratz
+    - naufragaràn
+    futur anterior:
+    - aurè naufragat
+    - auràs naufragat
+    - aurà naufragat
+    - aurem naufragat
+    - auretz naufragat
+    - auràn naufragat
+  subjunctiu:
+    present:
+    - naufragaria
+    - naufragaries
+    - naufragarie
+    - naufragaríem
+    - naufragaríetz
+    - naufragarien
+    passat compausat:
+    - auria naufragat
+    - auries naufragat
+    - aurie naufragat
+    - auríem naufragat
+    - auríetz naufragat
+    - aurien naufragat
+  imperatiu:
+    present:
+    - naufraga
+    - naufragues
+    - naufrague
+    - naufraguem
+    - naufraguetz
+    - naufraguen
+    passat compausat:
+    - aja naufragat
+    - ages naufragat
+    - age naufragat
+    - ajam naufragat
+    - ajatz naufragat
+    - agen naufragat
+    imperfècte:
+    - naufraguèssa
+    - naufraguèsses
+    - naufraguèsse
+    - naufraguèssem
+    - naufraguèssetz
+    - naufraguèssen
+    plus-que-perfècte:
+    - auessa naufragat
+    - auesses naufragat
+    - auesse naufragat
+    - auéssem naufragat
+    - auéssetz naufragat
+    - auessen naufragat
+notes: ''

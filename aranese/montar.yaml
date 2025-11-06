@@ -1,0 +1,105 @@
+verb: montar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - monti
+    - montes
+    - monte
+    - montam
+    - montatz
+    - monten
+    passat compausat:
+    - è montat
+    - as montat
+    - a montat
+    - auem montat
+    - auetz montat
+    - an montat
+    imperfècte:
+    - montaua o montava
+    - montaues o montaves
+    - montaue o montave
+    - montàuem o montàvem
+    - montàuetz o montàvetz
+    - montauen o montaven
+    plus-que-perfècte:
+    - auia montat
+    - auies montat
+    - auie montat
+    - auíem montat
+    - auíetz montat
+    - auien montat
+    preterit:
+    - montè
+    - montès o montères
+    - montèc
+    - montèrem
+    - montèretz
+    - montèren
+    preterit anterior:
+    - auí montat
+    - auís montat
+    - auec montat
+    - auérem montat
+    - auéretz montat
+    - auren montat
+    futur:
+    - montarè
+    - montaràs
+    - montarà
+    - montaram
+    - montaratz
+    - montaràn
+    futur anterior:
+    - aurè montat
+    - auràs montat
+    - aurà montat
+    - aurem montat
+    - auretz montat
+    - auràn montat
+  subjunctiu:
+    present:
+    - montaria
+    - montaries
+    - montarie
+    - montaríem
+    - montaríetz
+    - montarien
+    passat compausat:
+    - auria montat
+    - auries montat
+    - aurie montat
+    - auríem montat
+    - auríetz montat
+    - aurien montat
+  imperatiu:
+    present:
+    - monta
+    - montes
+    - monte
+    - montem
+    - montetz
+    - monten
+    passat compausat:
+    - aja montat
+    - ages montat
+    - age montat
+    - ajam montat
+    - ajatz montat
+    - agen montat
+    imperfècte:
+    - montèssa
+    - montèsses
+    - montèsse
+    - montèssem
+    - montèssetz
+    - montèssen
+    plus-que-perfècte:
+    - auessa montat
+    - auesses montat
+    - auesse montat
+    - auéssem montat
+    - auéssetz montat
+    - auessen montat
+notes: ''

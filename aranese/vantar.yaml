@@ -1,0 +1,105 @@
+verb: vantar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - vanti
+    - vantes
+    - vante
+    - vantam
+    - vantatz
+    - vanten
+    passat compausat:
+    - è vantat
+    - as vantat
+    - a vantat
+    - auem vantat
+    - auetz vantat
+    - an vantat
+    imperfècte:
+    - vantaua o vantava
+    - vantaues o vantaves
+    - vantaue o vantave
+    - vantàuem o vantàvem
+    - vantàuetz o vantàvetz
+    - vantauen o vantaven
+    plus-que-perfècte:
+    - auia vantat
+    - auies vantat
+    - auie vantat
+    - auíem vantat
+    - auíetz vantat
+    - auien vantat
+    preterit:
+    - vantè
+    - vantès o vantères
+    - vantèc
+    - vantèrem
+    - vantèretz
+    - vantèren
+    preterit anterior:
+    - auí vantat
+    - auís vantat
+    - auec vantat
+    - auérem vantat
+    - auéretz vantat
+    - auren vantat
+    futur:
+    - vantarè
+    - vantaràs
+    - vantarà
+    - vantaram
+    - vantaratz
+    - vantaràn
+    futur anterior:
+    - aurè vantat
+    - auràs vantat
+    - aurà vantat
+    - aurem vantat
+    - auretz vantat
+    - auràn vantat
+  subjunctiu:
+    present:
+    - vantaria
+    - vantaries
+    - vantarie
+    - vantaríem
+    - vantaríetz
+    - vantarien
+    passat compausat:
+    - auria vantat
+    - auries vantat
+    - aurie vantat
+    - auríem vantat
+    - auríetz vantat
+    - aurien vantat
+  imperatiu:
+    present:
+    - vanta
+    - vantes
+    - vante
+    - vantem
+    - vantetz
+    - vanten
+    passat compausat:
+    - aja vantat
+    - ages vantat
+    - age vantat
+    - ajam vantat
+    - ajatz vantat
+    - agen vantat
+    imperfècte:
+    - vantèssa
+    - vantèsses
+    - vantèsse
+    - vantèssem
+    - vantèssetz
+    - vantèssen
+    plus-que-perfècte:
+    - auessa vantat
+    - auesses vantat
+    - auesse vantat
+    - auéssem vantat
+    - auéssetz vantat
+    - auessen vantat
+notes: ''

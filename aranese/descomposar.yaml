@@ -1,0 +1,105 @@
+verb: descomposar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - descompòsi
+    - descompòses
+    - descompòse
+    - descomposam
+    - descomposatz
+    - descompòsen
+    passat compausat:
+    - è descomposat
+    - as descomposat
+    - a descomposat
+    - auem descomposat
+    - auetz descomposat
+    - an descomposat
+    imperfècte:
+    - descomposaua o descomposava
+    - descomposaues o descomposaves
+    - descomposaue o descomposave
+    - descomposàuem o descomposàvem
+    - descomposàuetz o descomposàvetz
+    - descomposauen o descomposaven
+    plus-que-perfècte:
+    - auia descomposat
+    - auies descomposat
+    - auie descomposat
+    - auíem descomposat
+    - auíetz descomposat
+    - auien descomposat
+    preterit:
+    - descomposè
+    - descomposès o descomposères
+    - descomposèc
+    - descomposèrem
+    - descomposèretz
+    - descomposèren
+    preterit anterior:
+    - auí descomposat
+    - auís descomposat
+    - auec descomposat
+    - auérem descomposat
+    - auéretz descomposat
+    - auren descomposat
+    futur:
+    - descomposarè
+    - descomposaràs
+    - descomposarà
+    - descomposaram
+    - descomposaratz
+    - descomposaràn
+    futur anterior:
+    - aurè descomposat
+    - auràs descomposat
+    - aurà descomposat
+    - aurem descomposat
+    - auretz descomposat
+    - auràn descomposat
+  subjunctiu:
+    present:
+    - descomposaria
+    - descomposaries
+    - descomposarie
+    - descomposaríem
+    - descomposaríetz
+    - descomposarien
+    passat compausat:
+    - auria descomposat
+    - auries descomposat
+    - aurie descomposat
+    - auríem descomposat
+    - auríetz descomposat
+    - aurien descomposat
+  imperatiu:
+    present:
+    - descompòsa
+    - descompòses
+    - descompòse
+    - descomposem
+    - descomposetz
+    - descompòsen
+    passat compausat:
+    - aja descomposat
+    - ages descomposat
+    - age descomposat
+    - ajam descomposat
+    - ajatz descomposat
+    - agen descomposat
+    imperfècte:
+    - descomposèssa
+    - descomposèsses
+    - descomposèsse
+    - descomposèssem
+    - descomposèssetz
+    - descomposèssen
+    plus-que-perfècte:
+    - auessa descomposat
+    - auesses descomposat
+    - auesse descomposat
+    - auéssem descomposat
+    - auéssetz descomposat
+    - auessen descomposat
+notes: ''

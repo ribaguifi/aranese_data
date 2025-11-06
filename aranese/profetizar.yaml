@@ -1,0 +1,105 @@
+verb: profetizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - profetizi
+    - profetizes
+    - profetize
+    - profetizam
+    - profetizatz
+    - profetizen
+    passat compausat:
+    - è profetizat
+    - as profetizat
+    - a profetizat
+    - auem profetizat
+    - auetz profetizat
+    - an profetizat
+    imperfècte:
+    - profetizaua o profetizava
+    - profetizaues o profetizaves
+    - profetizaue o profetizave
+    - profetizàuem o profetizàvem
+    - profetizàuetz o profetizàvetz
+    - profetizauen o profetizaven
+    plus-que-perfècte:
+    - auia profetizat
+    - auies profetizat
+    - auie profetizat
+    - auíem profetizat
+    - auíetz profetizat
+    - auien profetizat
+    preterit:
+    - profetizè
+    - profetizès o profetizères
+    - profetizèc
+    - profetizèrem
+    - profetizèretz
+    - profetizèren
+    preterit anterior:
+    - auí profetizat
+    - auís profetizat
+    - auec profetizat
+    - auérem profetizat
+    - auéretz profetizat
+    - auren profetizat
+    futur:
+    - profetizarè
+    - profetizaràs
+    - profetizarà
+    - profetizaram
+    - profetizaratz
+    - profetizaràn
+    futur anterior:
+    - aurè profetizat
+    - auràs profetizat
+    - aurà profetizat
+    - aurem profetizat
+    - auretz profetizat
+    - auràn profetizat
+  subjunctiu:
+    present:
+    - profetizaria
+    - profetizaries
+    - profetizarie
+    - profetizaríem
+    - profetizaríetz
+    - profetizarien
+    passat compausat:
+    - auria profetizat
+    - auries profetizat
+    - aurie profetizat
+    - auríem profetizat
+    - auríetz profetizat
+    - aurien profetizat
+  imperatiu:
+    present:
+    - profetiza
+    - profetizes
+    - profetize
+    - profetizem
+    - profetizetz
+    - profetizen
+    passat compausat:
+    - aja profetizat
+    - ages profetizat
+    - age profetizat
+    - ajam profetizat
+    - ajatz profetizat
+    - agen profetizat
+    imperfècte:
+    - profetizèssa
+    - profetizèsses
+    - profetizèsse
+    - profetizèssem
+    - profetizèssetz
+    - profetizèssen
+    plus-que-perfècte:
+    - auessa profetizat
+    - auesses profetizat
+    - auesse profetizat
+    - auéssem profetizat
+    - auéssetz profetizat
+    - auessen profetizat
+notes: ''

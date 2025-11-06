@@ -1,0 +1,105 @@
+verb: degenerar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - degenèri
+    - degenères
+    - degenère
+    - degeneram
+    - degeneratz
+    - degenèren
+    passat compausat:
+    - è degenerat
+    - as degenerat
+    - a degenerat
+    - auem degenerat
+    - auetz degenerat
+    - an degenerat
+    imperfècte:
+    - degeneraua o degenerava
+    - degeneraues o degeneraves
+    - degeneraue o degenerave
+    - degeneràuem o degeneràvem
+    - degeneràuetz o degeneràvetz
+    - degenerauen o degeneraven
+    plus-que-perfècte:
+    - auia degenerat
+    - auies degenerat
+    - auie degenerat
+    - auíem degenerat
+    - auíetz degenerat
+    - auien degenerat
+    preterit:
+    - degenerè
+    - degenerès o degenerères
+    - degenerèc
+    - degenerèrem
+    - degenerèretz
+    - degenerèren
+    preterit anterior:
+    - auí degenerat
+    - auís degenerat
+    - auec degenerat
+    - auérem degenerat
+    - auéretz degenerat
+    - auren degenerat
+    futur:
+    - degenerarè
+    - degeneraràs
+    - degenerarà
+    - degeneraram
+    - degeneraratz
+    - degeneraràn
+    futur anterior:
+    - aurè degenerat
+    - auràs degenerat
+    - aurà degenerat
+    - aurem degenerat
+    - auretz degenerat
+    - auràn degenerat
+  subjunctiu:
+    present:
+    - degeneraria
+    - degeneraries
+    - degenerarie
+    - degeneraríem
+    - degeneraríetz
+    - degenerarien
+    passat compausat:
+    - auria degenerat
+    - auries degenerat
+    - aurie degenerat
+    - auríem degenerat
+    - auríetz degenerat
+    - aurien degenerat
+  imperatiu:
+    present:
+    - degenèra
+    - degenères
+    - degenère
+    - degenerem
+    - degeneretz
+    - degenèren
+    passat compausat:
+    - aja degenerat
+    - ages degenerat
+    - age degenerat
+    - ajam degenerat
+    - ajatz degenerat
+    - agen degenerat
+    imperfècte:
+    - degenerèssa
+    - degenerèsses
+    - degenerèsse
+    - degenerèssem
+    - degenerèssetz
+    - degenerèssen
+    plus-que-perfècte:
+    - auessa degenerat
+    - auesses degenerat
+    - auesse degenerat
+    - auéssem degenerat
+    - auéssetz degenerat
+    - auessen degenerat
+notes: ''

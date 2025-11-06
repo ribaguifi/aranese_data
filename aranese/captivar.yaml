@@ -1,0 +1,105 @@
+verb: captivar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - captivi
+    - captives
+    - captive
+    - captivam
+    - captivatz
+    - captiven
+    passat compausat:
+    - è captivat
+    - as captivat
+    - a captivat
+    - auem captivat
+    - auetz captivat
+    - an captivat
+    imperfècte:
+    - captivaua o captivava
+    - captivaues o captivaves
+    - captivaue o captivave
+    - captivàuem o captivàvem
+    - captivàuetz o captivàvetz
+    - captivauen o captivaven
+    plus-que-perfècte:
+    - auia captivat
+    - auies captivat
+    - auie captivat
+    - auíem captivat
+    - auíetz captivat
+    - auien captivat
+    preterit:
+    - captivè
+    - captivès o captivères
+    - captivèc
+    - captivèrem
+    - captivèretz
+    - captivèren
+    preterit anterior:
+    - auí captivat
+    - auís captivat
+    - auec captivat
+    - auérem captivat
+    - auéretz captivat
+    - auren captivat
+    futur:
+    - captivarè
+    - captivaràs
+    - captivarà
+    - captivaram
+    - captivaratz
+    - captivaràn
+    futur anterior:
+    - aurè captivat
+    - auràs captivat
+    - aurà captivat
+    - aurem captivat
+    - auretz captivat
+    - auràn captivat
+  subjunctiu:
+    present:
+    - captivaria
+    - captivaries
+    - captivarie
+    - captivaríem
+    - captivaríetz
+    - captivarien
+    passat compausat:
+    - auria captivat
+    - auries captivat
+    - aurie captivat
+    - auríem captivat
+    - auríetz captivat
+    - aurien captivat
+  imperatiu:
+    present:
+    - captiva
+    - captives
+    - captive
+    - captivem
+    - captivetz
+    - captiven
+    passat compausat:
+    - aja captivat
+    - ages captivat
+    - age captivat
+    - ajam captivat
+    - ajatz captivat
+    - agen captivat
+    imperfècte:
+    - captivèssa
+    - captivèsses
+    - captivèsse
+    - captivèssem
+    - captivèssetz
+    - captivèssen
+    plus-que-perfècte:
+    - auessa captivat
+    - auesses captivat
+    - auesse captivat
+    - auéssem captivat
+    - auéssetz captivat
+    - auessen captivat
+notes: ''

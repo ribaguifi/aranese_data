@@ -1,0 +1,105 @@
+verb: escambiar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - escàmbii
+    - escàmbies
+    - escàmbie
+    - escambiam
+    - escambiatz
+    - escàmbien
+    passat compausat:
+    - è escambiat
+    - as escambiat
+    - a escambiat
+    - auem escambiat
+    - auetz escambiat
+    - an escambiat
+    imperfècte:
+    - escambiaua o escambiava
+    - escambiaes o escambiaves
+    - escambiae o escambiave
+    - escambiàuem o escambiàvem
+    - escambiàuetz o escambiàvetz
+    - escambiauen o escambiaven
+    plus-que-perfècte:
+    - auia escambiat
+    - auies escambiat
+    - auie escambiat
+    - auíem escambiat
+    - auíetz escambiat
+    - auien escambiat
+    preterit:
+    - escambiè
+    - escambiès o escambières
+    - escambièc
+    - escambièrem
+    - escambièretz
+    - escambièren
+    preterit anterior:
+    - auí escambiat
+    - auís escambiat
+    - auec escambiat
+    - auérem escambiat
+    - auéretz escambiat
+    - auren escambiat
+    futur:
+    - escambiarè
+    - escambiaràs
+    - escambiarà
+    - escambiaram
+    - escambiaratz
+    - escambiaràn
+    futur anterior:
+    - aurè escambiat
+    - auràs escambiat
+    - aurà escambiat
+    - aurem escambiat
+    - auretz escambiat
+    - auràn escambiat
+  subjunctiu:
+    present:
+    - escambiaria
+    - escambiaries
+    - escambiarie
+    - escambiaríem
+    - escambiaríetz
+    - escambiarien
+    passat compausat:
+    - auria escambiat
+    - auries escambiat
+    - aurie escambiat
+    - auríem escambiat
+    - auríetz escambiat
+    - aurien escambiat
+  imperatiu:
+    present:
+    - escàmbia
+    - escàmbies
+    - escàmbie
+    - escambiem
+    - escambietz
+    - escàmbien
+    passat compausat:
+    - aja escambiat
+    - ages escambiat
+    - age escambiat
+    - ajam escambiat
+    - ajatz escambiat
+    - agen escambiat
+    imperfècte:
+    - escambièssa
+    - escambièsses
+    - escambièsse
+    - escambièssem
+    - escambièssetz
+    - escambièssen
+    plus-que-perfècte:
+    - auessa escambiat
+    - auesses escambiat
+    - auesse escambiat
+    - auéssem escambiat
+    - auéssetz escambiat
+    - auessen escambiat
+notes: ''

@@ -1,0 +1,105 @@
+verb: situar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - situi
+    - situes
+    - situe
+    - situam
+    - situatz
+    - situen
+    passat compausat:
+    - è situat
+    - as situat
+    - a situat
+    - auem situat
+    - auetz situat
+    - an situat
+    imperfècte:
+    - situaua o situava
+    - situaues o situaves
+    - situaue o situave
+    - situàuem o situàvem
+    - situàuetz o situàvetz
+    - situauen o situaven
+    plus-que-perfècte:
+    - auia situat
+    - auies situat
+    - auie situat
+    - auíem situat
+    - auíetz situat
+    - auien situat
+    preterit:
+    - situè
+    - situès o situères
+    - situèc
+    - situèrem
+    - situèretz
+    - situèren
+    preterit anterior:
+    - auí situat
+    - auís situat
+    - auec situat
+    - auérem situat
+    - auéretz situat
+    - auren situat
+    futur:
+    - situarè
+    - situaràs
+    - situarà
+    - situaram
+    - situaratz
+    - situaràn
+    futur anterior:
+    - aurè situat
+    - auràs situat
+    - aurà situat
+    - aurem situat
+    - auretz situat
+    - auràn situat
+  subjunctiu:
+    present:
+    - situaria
+    - situaries
+    - situarie
+    - situaríem
+    - situaríetz
+    - situarien
+    passat compausat:
+    - auria situat
+    - auries situat
+    - aurie situat
+    - auríem situat
+    - auríetz situat
+    - aurien situat
+  imperatiu:
+    present:
+    - situa
+    - situes
+    - situe
+    - situem
+    - situetz
+    - situen
+    passat compausat:
+    - aja situat
+    - ages situat
+    - age situat
+    - ajam situat
+    - ajatz situat
+    - agen situat
+    imperfècte:
+    - situèssa
+    - situèsses
+    - situèsse
+    - situèssem
+    - situèssetz
+    - situèssen
+    plus-que-perfècte:
+    - auessa situat
+    - auesses situat
+    - auesse situat
+    - auéssem situat
+    - auéssetz situat
+    - auessen situat
+notes: ''

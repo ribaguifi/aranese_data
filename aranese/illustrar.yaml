@@ -1,0 +1,105 @@
+verb: illustrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - illustri
+    - illustres
+    - illustre
+    - illustram
+    - illustratz
+    - illustren
+    passat compausat:
+    - è illustrat
+    - as illustrat
+    - a illustrat
+    - auem illustrat
+    - auetz illustrat
+    - an illustrat
+    imperfècte:
+    - illustraua o illustrava
+    - illustraues o illustraves
+    - illustraue o illustrave
+    - illustràuem o illustràvem
+    - illustràuetz o illustràvetz
+    - illustrauen o illustraven
+    plus-que-perfècte:
+    - auia illustrat
+    - auies illustrat
+    - auie illustrat
+    - auíem illustrat
+    - auíetz illustrat
+    - auien illustrat
+    preterit:
+    - illustrè
+    - illustrès o illustrères
+    - illustrèc
+    - illustrèrem
+    - illustrèretz
+    - illustrèren
+    preterit anterior:
+    - auí illustrat
+    - auís illustrat
+    - auec illustrat
+    - auérem illustrat
+    - auéretz illustrat
+    - auren illustrat
+    futur:
+    - illustrarè
+    - illustraràs
+    - illustrarà
+    - illustraram
+    - illustraratz
+    - illustraràn
+    futur anterior:
+    - aurè illustrat
+    - auràs illustrat
+    - aurà illustrat
+    - aurem illustrat
+    - auretz illustrat
+    - auràn illustrat
+  subjunctiu:
+    present:
+    - illustraria
+    - illustraries
+    - illustrarie
+    - illustraríem
+    - illustraríetz
+    - illustrarien
+    passat compausat:
+    - auria illustrat
+    - auries illustrat
+    - aurie illustrat
+    - auríem illustrat
+    - auríetz illustrat
+    - aurien illustrat
+  imperatiu:
+    present:
+    - illustra
+    - illustres
+    - illustre
+    - illustrem
+    - illustretz
+    - illustren
+    passat compausat:
+    - aja illustrat
+    - ages illustrat
+    - age illustrat
+    - ajam illustrat
+    - ajatz illustrat
+    - agen illustrat
+    imperfècte:
+    - illustrèssa
+    - illustrèsses
+    - illustrèsse
+    - illustrèssem
+    - illustrèssetz
+    - illustrèssen
+    plus-que-perfècte:
+    - auessa illustrat
+    - auesses illustrat
+    - auesse illustrat
+    - auéssem illustrat
+    - auéssetz illustrat
+    - auessen illustrat
+notes: ''

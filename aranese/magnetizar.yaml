@@ -1,0 +1,105 @@
+verb: magnetizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - magnetizi
+    - magnetizes
+    - magnetize
+    - magnetizam
+    - magnetizatz
+    - magnetizen
+    passat compausat:
+    - è magnetizat
+    - as magnetizat
+    - a magnetizat
+    - auem magnetizat
+    - auetz magnetizat
+    - an magnetizat
+    imperfècte:
+    - magnetizaua o magnetizava
+    - magnetizaues o magnetizaves
+    - magnetizaue o magnetizave
+    - magnetizàuem o magnetizàvem
+    - magnetizàuetz o magnetizàvetz
+    - magnetizauen o magnetizaven
+    plus-que-perfècte:
+    - auia magnetizat
+    - auies magnetizat
+    - auie magnetizat
+    - auíem magnetizat
+    - auíetz magnetizat
+    - auien magnetizat
+    preterit:
+    - magnetizè
+    - magnetizès o magnetizères
+    - magnetizèc
+    - magnetizèrem
+    - magnetizèretz
+    - magnetizèren
+    preterit anterior:
+    - auí magnetizat
+    - auís magnetizat
+    - auec magnetizat
+    - auérem magnetizat
+    - auéretz magnetizat
+    - auren magnetizat
+    futur:
+    - magnetizarè
+    - magnetizaràs
+    - magnetizarà
+    - magnetizaram
+    - magnetizaratz
+    - magnetizaràn
+    futur anterior:
+    - aurè magnetizat
+    - auràs magnetizat
+    - aurà magnetizat
+    - aurem magnetizat
+    - auretz magnetizat
+    - auràn magnetizat
+  subjunctiu:
+    present:
+    - magnetizaria
+    - magnetizaries
+    - magnetizarie
+    - magnetizaríem
+    - magnetizaríetz
+    - magnetizarien
+    passat compausat:
+    - auria magnetizat
+    - auries magnetizat
+    - aurie magnetizat
+    - auríem magnetizat
+    - auríetz magnetizat
+    - aurien magnetizat
+  imperatiu:
+    present:
+    - magnetiza
+    - magnetizes
+    - magnetize
+    - magnetizem
+    - magnetizetz
+    - magnetizen
+    passat compausat:
+    - aja magnetizat
+    - ages magnetizat
+    - age magnetizat
+    - ajam magnetizat
+    - ajatz magnetizat
+    - agen magnetizat
+    imperfècte:
+    - magnetizèssa
+    - magnetizèsses
+    - magnetizèsse
+    - magnetizèssem
+    - magnetizèssetz
+    - magnetizèssen
+    plus-que-perfècte:
+    - auessa magnetizat
+    - auesses magnetizat
+    - auesse magnetizat
+    - auéssem magnetizat
+    - auéssetz magnetizat
+    - auessen magnetizat
+notes: ''

@@ -1,0 +1,105 @@
+verb: canalizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - canalizi
+    - canalizes
+    - canalize
+    - canalizam
+    - canalizatz
+    - canalizen
+    passat compausat:
+    - è canalizat
+    - as canalizat
+    - a canalizat
+    - auem canalizat
+    - auetz canalizat
+    - an canalizat
+    imperfècte:
+    - canalizaua o canalizava
+    - canalizaues o canalizaves
+    - canalizaue o canalizave
+    - canalizàuem o canalizàvem
+    - canalizàuetz o canalizàvetz
+    - canalizauen o canalizaven
+    plus-que-perfècte:
+    - auia canalizat
+    - auies canalizat
+    - auie canalizat
+    - auíem canalizat
+    - auíetz canalizat
+    - auien canalizat
+    preterit:
+    - canalizè
+    - canalizès o canalizères
+    - canalizèc
+    - canalizèrem
+    - canalizèretz
+    - canalizèren
+    preterit anterior:
+    - auí canalizat
+    - auís canalizat
+    - auec canalizat
+    - auérem canalizat
+    - auéretz canalizat
+    - auren canalizat
+    futur:
+    - canalizarè
+    - canalizaràs
+    - canalizarà
+    - canalizaram
+    - canalizaratz
+    - canalizaràn
+    futur anterior:
+    - aurè canalizat
+    - auràs canalizat
+    - aurà canalizat
+    - aurem canalizat
+    - auretz canalizat
+    - auràn canalizat
+  subjunctiu:
+    present:
+    - canalizaria
+    - canalizaries
+    - canalizarie
+    - canalizaríem
+    - canalizaríetz
+    - canalizarien
+    passat compausat:
+    - auria canalizat
+    - auries canalizat
+    - aurie canalizat
+    - auríem canalizat
+    - auríetz canalizat
+    - aurien canalizat
+  imperatiu:
+    present:
+    - canaliza
+    - canalizes
+    - canalize
+    - canalizem
+    - canalizetz
+    - canalizen
+    passat compausat:
+    - aja canalizat
+    - ages canalizat
+    - age canalizat
+    - ajam canalizat
+    - ajatz canalizat
+    - agen canalizat
+    imperfècte:
+    - canalizèssa
+    - canalizèsses
+    - canalizèsse
+    - canalizèssem
+    - canalizèssetz
+    - canalizèssen
+    plus-que-perfècte:
+    - auessa canalizat
+    - auesses canalizat
+    - auesse canalizat
+    - auéssem canalizat
+    - auéssetz canalizat
+    - auessen canalizat
+notes: ''

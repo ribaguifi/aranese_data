@@ -1,0 +1,105 @@
+verb: empachar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - empachi
+    - empaches
+    - empache
+    - empacham
+    - empachatz
+    - empachen
+    passat compausat:
+    - è empachat
+    - as empachat
+    - a empachat
+    - auem empachat
+    - auetz empachat
+    - an empachat
+    imperfècte:
+    - empachaua o empachava
+    - empachaues o empachaves
+    - empachaue o empachave
+    - empachàuem o empachàvem
+    - empachàuetz o empachàvetz
+    - empachauen o empachaven
+    plus-que-perfècte:
+    - auia empachat
+    - auies empachat
+    - auie empachat
+    - auíem empachat
+    - auíetz empachat
+    - auien empachat
+    preterit:
+    - empachè
+    - empachès o empachères
+    - empachèc
+    - empachèrem
+    - empachèretz
+    - empachèren
+    preterit anterior:
+    - auí empachat
+    - auís empachat
+    - auec empachat
+    - auérem empachat
+    - auéretz empachat
+    - auren empachat
+    futur:
+    - empacharè
+    - empacharàs
+    - empacharà
+    - empacharam
+    - empacharatz
+    - empacharàn
+    futur anterior:
+    - aurè empachat
+    - auràs empachat
+    - aurà empachat
+    - aurem empachat
+    - auretz empachat
+    - auràn empachat
+  subjunctiu:
+    present:
+    - empacharia
+    - empacharies
+    - empacharie
+    - empacharíem
+    - empacharíetz
+    - empacharien
+    passat compausat:
+    - auria empachat
+    - auries empachat
+    - aurie empachat
+    - auríem empachat
+    - auríetz empachat
+    - aurien empachat
+  imperatiu:
+    present:
+    - empacha
+    - empaches
+    - empache
+    - empachem
+    - empachetz
+    - empachen
+    passat compausat:
+    - aja empachat
+    - ages empachat
+    - age empachat
+    - ajam empachat
+    - ajatz empachat
+    - agen empachat
+    imperfècte:
+    - empachèssa
+    - empachèsses
+    - empachèsse
+    - empachèssem
+    - empachèssetz
+    - empachèssen
+    plus-que-perfècte:
+    - auessa empachat
+    - auesses empachat
+    - auesse empachat
+    - auéssem empachat
+    - auéssetz empachat
+    - auessen empachat
+notes: ''

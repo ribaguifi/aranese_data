@@ -1,0 +1,105 @@
+verb: pientar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pienti
+    - pientes
+    - piente
+    - pientam
+    - pientatz
+    - pienten
+    passat compausat:
+    - è pientat
+    - as pientat
+    - a pientat
+    - auem pientat
+    - auetz pientat
+    - an pientat
+    imperfècte:
+    - pientaua o pientava
+    - pientaues o pientaves
+    - pientaue o pientave
+    - pientàuem o pientàvem
+    - pientàuetz o pientàvetz
+    - pientauen o pientaven
+    plus-que-perfècte:
+    - auia pientat
+    - auies pientat
+    - auie pientat
+    - auíem pientat
+    - auíetz pientat
+    - auien pientat
+    preterit:
+    - pientè
+    - pientès o pientères
+    - pientèc
+    - pientèrem
+    - pientèretz
+    - pientèren
+    preterit anterior:
+    - auí pientat
+    - auís pientat
+    - auec pientat
+    - auérem pientat
+    - auéretz pientat
+    - auren pientat
+    futur:
+    - pientarè
+    - pientaràs
+    - pientarà
+    - pientaram
+    - pientaratz
+    - pientaràn
+    futur anterior:
+    - aurè pientat
+    - auràs pientat
+    - aurà pientat
+    - aurem pientat
+    - auretz pientat
+    - auràn pientat
+  subjunctiu:
+    present:
+    - pientaria
+    - pientaries
+    - pientarie
+    - pientaríem
+    - pientaríetz
+    - pientarien
+    passat compausat:
+    - auria pientat
+    - auries pientat
+    - aurie pientat
+    - auríem pientat
+    - auríetz pientat
+    - aurien pientat
+  imperatiu:
+    present:
+    - pienta
+    - pientes
+    - piente
+    - pientem
+    - pientetz
+    - pienten
+    passat compausat:
+    - aja pientat
+    - ages pientat
+    - age pientat
+    - ajam pientat
+    - ajatz pientat
+    - agen pientat
+    imperfècte:
+    - pientèssa
+    - pientèsses
+    - pientèsse
+    - pientèssem
+    - pientèssetz
+    - pientèssen
+    plus-que-perfècte:
+    - auessa pientat
+    - auesses pientat
+    - auesse pientat
+    - auéssem pientat
+    - auéssetz pientat
+    - auessen pientat
+notes: ''

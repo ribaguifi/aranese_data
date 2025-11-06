@@ -1,0 +1,105 @@
+verb: gisclar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - giscli
+    - giscles
+    - giscle
+    - gisclam
+    - gisclatz
+    - gisclen
+    passat compausat:
+    - è gisclat
+    - as gisclat
+    - a gisclat
+    - auem gisclat
+    - auetz gisclat
+    - an gisclat
+    imperfècte:
+    - gisclaua o gisclava
+    - gisclaues o gisclaves
+    - gisclaue o gisclave
+    - gisclàuem o gisclàvem
+    - gisclàuetz o gisclàvetz
+    - gisclauen o gisclaven
+    plus-que-perfècte:
+    - auia gisclat
+    - auies gisclat
+    - auie gisclat
+    - auíem gisclat
+    - auíetz gisclat
+    - auien gisclat
+    preterit:
+    - gisclè
+    - gisclès o gisclères
+    - gisclèc
+    - gisclèrem
+    - gisclèretz
+    - gisclèren
+    preterit anterior:
+    - auí gisclat
+    - auís gisclat
+    - auec gisclat
+    - auérem gisclat
+    - auéretz gisclat
+    - auren gisclat
+    futur:
+    - gisclarè
+    - gisclaràs
+    - gisclarà
+    - gisclaram
+    - gisclaratz
+    - gisclaràn
+    futur anterior:
+    - aurè gisclat
+    - auràs gisclat
+    - aurà gisclat
+    - aurem gisclat
+    - auretz gisclat
+    - auràn gisclat
+  subjunctiu:
+    present:
+    - gisclaria
+    - gisclaries
+    - gisclarie
+    - gisclaríem
+    - gisclaríetz
+    - gisclarien
+    passat compausat:
+    - auria gisclat
+    - auries gisclat
+    - aurie gisclat
+    - auríem gisclat
+    - auríetz gisclat
+    - aurien gisclat
+  imperatiu:
+    present:
+    - giscla
+    - giscles
+    - giscle
+    - gisclem
+    - giscletz
+    - gisclen
+    passat compausat:
+    - aja gisclat
+    - ages gisclat
+    - age gisclat
+    - ajam gisclat
+    - ajatz gisclat
+    - agen gisclat
+    imperfècte:
+    - gisclèssa
+    - gisclèsses
+    - gisclèsse
+    - gisclèssem
+    - gisclèssetz
+    - gisclèssen
+    plus-que-perfècte:
+    - auessa gisclat
+    - auesses gisclat
+    - auesse gisclat
+    - auéssem gisclat
+    - auéssetz gisclat
+    - auessen gisclat
+notes: ''

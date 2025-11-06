@@ -1,0 +1,105 @@
+verb: exposar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - expòsi
+    - expòses
+    - expòse
+    - exposam
+    - exposatz
+    - expòsen
+    passat compausat:
+    - è exposat
+    - as exposat
+    - a exposat
+    - auem exposat
+    - auetz exposat
+    - an exposat
+    imperfècte:
+    - exposaua o exposava
+    - exposaues o exposaves
+    - exposaue o exposave
+    - exposàuem o exposàvem
+    - exposàuetz o exposàvetz
+    - exposauen o exposaven
+    plus-que-perfècte:
+    - auia exposat
+    - auies exposat
+    - auie exposat
+    - auíem exposat
+    - auíetz exposat
+    - auien exposat
+    preterit:
+    - exposè
+    - exposès o exposères
+    - exposèc
+    - exposèrem
+    - exposèretz
+    - exposèren
+    preterit anterior:
+    - auí exposat
+    - auís exposat
+    - auec exposat
+    - auérem exposat
+    - auéretz exposat
+    - auren exposat
+    futur:
+    - exposarè
+    - exposaràs
+    - exposarà
+    - exposaram
+    - exposaratz
+    - exposaràn
+    futur anterior:
+    - aurè exposat
+    - auràs exposat
+    - aurà exposat
+    - aurem exposat
+    - auretz exposat
+    - auràn exposat
+  subjunctiu:
+    present:
+    - exposaria
+    - exposaries
+    - exposarie
+    - exposaríem
+    - exposaríetz
+    - exposarien
+    passat compausat:
+    - auria exposat
+    - auries exposat
+    - aurie exposat
+    - auríem exposat
+    - auríetz exposat
+    - aurien exposat
+  imperatiu:
+    present:
+    - expòsa
+    - expòses
+    - expòse
+    - exposem
+    - exposetz
+    - expòsen
+    passat compausat:
+    - aja exposat
+    - ages exposat
+    - age exposat
+    - ajam exposat
+    - ajatz exposat
+    - agen exposat
+    imperfècte:
+    - exposèssa
+    - exposèsses
+    - exposèsse
+    - exposèssem
+    - exposèssetz
+    - exposèssen
+    plus-que-perfècte:
+    - auessa exposat
+    - auesses exposat
+    - auesse exposat
+    - auéssem exposat
+    - auéssetz exposat
+    - auessen exposat
+notes: ''

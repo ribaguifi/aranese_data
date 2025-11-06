@@ -1,0 +1,105 @@
+verb: dirigir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - digisqui
+    - digisses
+    - digís
+    - digim
+    - digitz
+    - digissen
+    passat compausat:
+    - è digit
+    - as digit
+    - a digit
+    - auem digit
+    - auetz digit
+    - an digit
+    imperfècte:
+    - digia o digiva
+    - digies o digives
+    - digie o digive
+    - digíem o digívem
+    - digíetz o digívetz
+    - digien o digiven
+    plus-que-perfècte:
+    - auia digit
+    - auies digit
+    - auie digit
+    - auíem digit
+    - auíetz digit
+    - auien digit
+    preterit:
+    - digí
+    - digís o digires
+    - digic
+    - digírem
+    - digíretz
+    - digiren
+    preterit anterior:
+    - auí digit
+    - auís digit
+    - auec digit
+    - auérem digit
+    - auéretz digit
+    - auren digit
+    futur:
+    - digirè
+    - digiràs
+    - digirà
+    - digiram
+    - digiratz
+    - digiràn
+    futur anterior:
+    - aurè digit
+    - auràs digit
+    - aurà digit
+    - aurem digit
+    - auretz digit
+    - auràn digit
+  subjunctiu:
+    present:
+    - digiria
+    - digiries
+    - digirie
+    - digiríem
+    - digiríetz
+    - digirien
+    passat compausat:
+    - auria digit
+    - auries digit
+    - aurie digit
+    - auríem digit
+    - auríetz digit
+    - aurien digit
+  imperatiu:
+    present:
+    - digisca
+    - digisques
+    - digisque
+    - digigam
+    - digigatz
+    - digisquen
+    passat compausat:
+    - aja digit
+    - ages digit
+    - age digit
+    - ajam digit
+    - ajatz digit
+    - agen digit
+    imperfècte:
+    - digissa
+    - digisses
+    - digisse
+    - digíssem
+    - digíssetz
+    - digissen
+    plus-que-perfècte:
+    - auessa digit
+    - auesses digit
+    - auesse digit
+    - auéssem digit
+    - auéssetz digit
+    - auessen digit
+notes: ''

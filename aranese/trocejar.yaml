@@ -1,0 +1,105 @@
+verb: trocejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - trocegi
+    - troceges
+    - trocege
+    - trocejam
+    - trocejatz
+    - trocegen
+    passat compausat:
+    - è trocejat
+    - as trocejat
+    - a trocejat
+    - auem trocejat
+    - auetz trocejat
+    - an trocejat
+    imperfècte:
+    - trocejaua o trocejava
+    - trocejaues o trocejaves
+    - trocejaue o trocejave
+    - trocejàuem o trocejàvem
+    - trocejàuetz o trocejàvetz
+    - trocejauen o trocejaven
+    plus-que-perfècte:
+    - auia trocejat
+    - auies trocejat
+    - auie trocejat
+    - auíem trocejat
+    - auíetz trocejat
+    - auien trocejat
+    preterit:
+    - trocegè
+    - trocegès o trocegères
+    - trocegèc
+    - trocegèrem
+    - trocegèretz
+    - trocegèren
+    preterit anterior:
+    - auí trocejat
+    - auís trocejat
+    - auec trocejat
+    - auérem trocejat
+    - auéretz trocejat
+    - auren trocejat
+    futur:
+    - trocejarè
+    - trocejaràs
+    - trocejarà
+    - trocejaram
+    - trocejaratz
+    - trocejaràn
+    futur anterior:
+    - aurè trocejat
+    - auràs trocejat
+    - aurà trocejat
+    - aurem trocejat
+    - auretz trocejat
+    - auràn trocejat
+  subjunctiu:
+    present:
+    - trocejaria
+    - trocejaries
+    - trocejarie
+    - trocejaríem
+    - trocejaríetz
+    - trocejarien
+    passat compausat:
+    - auria trocejat
+    - auries trocejat
+    - aurie trocejat
+    - auríem trocejat
+    - auríetz trocejat
+    - aurien trocejat
+  imperatiu:
+    present:
+    - troceja
+    - troceges
+    - trocege
+    - trocegem
+    - trocegetz
+    - trocegen
+    passat compausat:
+    - aja trocejat
+    - ages trocejat
+    - age trocejat
+    - ajam trocejat
+    - ajatz trocejat
+    - agen trocejat
+    imperfècte:
+    - trocegèssa
+    - trocegèsses
+    - trocegèsse
+    - trocegèssem
+    - trocegèssetz
+    - trocegèssen
+    plus-que-perfècte:
+    - auessa trocejat
+    - auesses trocejat
+    - auesse trocejat
+    - auéssem trocejat
+    - auéssetz trocejat
+    - auessen trocejat
+notes: ''

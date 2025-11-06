@@ -1,0 +1,105 @@
+verb: aucir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aucisqui
+    - aucisses
+    - aucís
+    - aucim
+    - aucitz
+    - aucissen
+    passat compausat:
+    - è aucit
+    - as aucit
+    - a aucit
+    - auem aucit
+    - auetz aucit
+    - an aucit
+    imperfècte:
+    - aucia o auciva
+    - aucies o aucives
+    - aucie o aucive
+    - aucíem o aucívem
+    - aucíetz o aucívetz
+    - aucien o auciven
+    plus-que-perfècte:
+    - auia aucit
+    - auies aucit
+    - auie aucit
+    - auíem aucit
+    - auíetz aucit
+    - auien aucit
+    preterit:
+    - aucí
+    - aucís o aucires
+    - aucic
+    - aucírem
+    - aucíretz
+    - auciren
+    preterit anterior:
+    - auí aucit
+    - auís aucit
+    - auec aucit
+    - auérem aucit
+    - auéretz aucit
+    - auren aucit
+    futur:
+    - aucirè
+    - auciràs
+    - aucirà
+    - auciram
+    - auciratz
+    - auciràn
+    futur anterior:
+    - aurè aucit
+    - auràs aucit
+    - aurà aucit
+    - aurem aucit
+    - auretz aucit
+    - auràn aucit
+  subjunctiu:
+    present:
+    - auciria
+    - auciries
+    - aucirie
+    - auciríem
+    - auciríetz
+    - aucirien
+    passat compausat:
+    - auria aucit
+    - auries aucit
+    - aurie aucit
+    - auríem aucit
+    - auríetz aucit
+    - aurien aucit
+  imperatiu:
+    present:
+    - aucisca
+    - aucisques
+    - aucisque
+    - aucigam
+    - aucigatz
+    - aucisquen
+    passat compausat:
+    - aja aucit
+    - ages aucit
+    - age aucit
+    - ajam aucit
+    - ajatz aucit
+    - agen aucit
+    imperfècte:
+    - aucissa
+    - aucisses
+    - aucisse
+    - aucíssem
+    - aucíssetz
+    - aucissen
+    plus-que-perfècte:
+    - auessa aucit
+    - auesses aucit
+    - auesse aucit
+    - auéssem aucit
+    - auéssetz aucit
+    - auessen aucit
+notes: ''

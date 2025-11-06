@@ -1,0 +1,105 @@
+verb: amoblar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - amòbli
+    - amòbles
+    - amòble
+    - amoblam
+    - amoblatz
+    - amòblen
+    passat compausat:
+    - è amoblat
+    - as amoblat
+    - a amoblat
+    - auem amoblat
+    - auetz amoblat
+    - an amoblat
+    imperfècte:
+    - amoblaua o amoblava
+    - amoblaues o amoblaves
+    - amoblaue o amoblave
+    - amoblàuem o amoblàvem
+    - amoblàuetz o amoblàvetz
+    - amoblauen o amoblaven
+    plus-que-perfècte:
+    - auia amoblat
+    - auies amoblat
+    - auie amoblat
+    - auíem amoblat
+    - auíetz amoblat
+    - auien amoblat
+    preterit:
+    - amoblè
+    - amoblès o amoblères
+    - amoblèc
+    - amoblèrem
+    - amoblèretz
+    - amoblèren
+    preterit anterior:
+    - auí amoblat
+    - auís amoblat
+    - auec amoblat
+    - auérem amoblat
+    - auéretz amoblat
+    - auren amoblat
+    futur:
+    - amoblarè
+    - amoblaràs
+    - amoblarà
+    - amoblaram
+    - amoblaratz
+    - amoblaràn
+    futur anterior:
+    - aurè amoblat
+    - auràs amoblat
+    - aurà amoblat
+    - aurem amoblat
+    - auretz amoblat
+    - auràn amoblat
+  subjunctiu:
+    present:
+    - amoblaria
+    - amoblaries
+    - amoblarie
+    - amoblaríem
+    - amoblaríetz
+    - amoblarien
+    passat compausat:
+    - auria amoblat
+    - auries amoblat
+    - aurie amoblat
+    - auríem amoblat
+    - auríetz amoblat
+    - aurien amoblat
+  imperatiu:
+    present:
+    - amòbla
+    - amòbles
+    - amòble
+    - amoblem
+    - amobletz
+    - amòblen
+    passat compausat:
+    - aja amoblat
+    - ages amoblat
+    - age amoblat
+    - ajam amoblat
+    - ajatz amoblat
+    - agen amoblat
+    imperfècte:
+    - amoblèssa
+    - amoblèsses
+    - amoblèsse
+    - amoblèssem
+    - amoblèssetz
+    - amoblèssen
+    plus-que-perfècte:
+    - auessa amoblat
+    - auesses amoblat
+    - auesse amoblat
+    - auéssem amoblat
+    - auéssetz amoblat
+    - auessen amoblat
+notes: ''

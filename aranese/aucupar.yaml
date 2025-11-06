@@ -1,0 +1,105 @@
+verb: aucupar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aucupi
+    - aucupes
+    - aucupe
+    - aucupam
+    - aucupatz
+    - aucupen
+    passat compausat:
+    - è aucupat
+    - as aucupat
+    - a aucupat
+    - auem aucupat
+    - auetz aucupat
+    - an aucupat
+    imperfècte:
+    - aucupaua o aucupava
+    - aucupaues o aucupaves
+    - aucupaue o aucupave
+    - aucupàuem o aucupàvem
+    - aucupàuetz o aucupàvetz
+    - aucupauen o aucupaven
+    plus-que-perfècte:
+    - auia aucupat
+    - auies aucupat
+    - auie aucupat
+    - auíem aucupat
+    - auíetz aucupat
+    - auien aucupat
+    preterit:
+    - aucupè
+    - aucupès o aucupères
+    - aucupèc
+    - aucupèrem
+    - aucupèretz
+    - aucupèren
+    preterit anterior:
+    - auí aucupat
+    - auís aucupat
+    - auec aucupat
+    - auérem aucupat
+    - auéretz aucupat
+    - auren aucupat
+    futur:
+    - aucuparè
+    - aucuparàs
+    - aucuparà
+    - aucuparam
+    - aucuparatz
+    - aucuparàn
+    futur anterior:
+    - aurè aucupat
+    - auràs aucupat
+    - aurà aucupat
+    - aurem aucupat
+    - auretz aucupat
+    - auràn aucupat
+  subjunctiu:
+    present:
+    - aucuparia
+    - aucuparies
+    - aucuparie
+    - aucuparíem
+    - aucuparíetz
+    - aucuparien
+    passat compausat:
+    - auria aucupat
+    - auries aucupat
+    - aurie aucupat
+    - auríem aucupat
+    - auríetz aucupat
+    - aurien aucupat
+  imperatiu:
+    present:
+    - aucupa
+    - aucupes
+    - aucupe
+    - aucupem
+    - aucupetz
+    - aucupen
+    passat compausat:
+    - aja aucupat
+    - ages aucupat
+    - age aucupat
+    - ajam aucupat
+    - ajatz aucupat
+    - agen aucupat
+    imperfècte:
+    - aucupèssa
+    - aucupèsses
+    - aucupèsse
+    - aucupèssem
+    - aucupèssetz
+    - aucupèssen
+    plus-que-perfècte:
+    - auessa aucupat
+    - auesses aucupat
+    - auesse aucupat
+    - auéssem aucupat
+    - auéssetz aucupat
+    - auessen aucupat
+notes: ''

@@ -1,0 +1,105 @@
+verb: desaunorar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desaunori
+    - desaunores
+    - desaunore
+    - desaunoram
+    - desaunoratz
+    - desaunoren
+    passat compausat:
+    - è desaunorat
+    - as desaunorat
+    - a desaunorat
+    - auem desaunorat
+    - auetz desaunorat
+    - an desaunorat
+    imperfècte:
+    - desaunoraua o desaunorava
+    - desaunoraues o desaunoraves
+    - desaunoraue o desaunorave
+    - desaunoràuem o desaunoràvem
+    - desaunoràuetz o desaunoràvetz
+    - desaunorauen o desaunoraven
+    plus-que-perfècte:
+    - auia desaunorat
+    - auies desaunorat
+    - auie desaunorat
+    - auíem desaunorat
+    - auíetz desaunorat
+    - auien desaunorat
+    preterit:
+    - desaunorè
+    - desaunorès o desaunorères
+    - desaunorèc
+    - desaunorèrem
+    - desaunorèretz
+    - desaunorèren
+    preterit anterior:
+    - auí desaunorat
+    - auís desaunorat
+    - auec desaunorat
+    - auérem desaunorat
+    - auéretz desaunorat
+    - auren desaunorat
+    futur:
+    - desaunorarè
+    - desaunoraràs
+    - desaunorarà
+    - desaunoraram
+    - desaunoraratz
+    - desaunoraràn
+    futur anterior:
+    - aurè desaunorat
+    - auràs desaunorat
+    - aurà desaunorat
+    - aurem desaunorat
+    - auretz desaunorat
+    - auràn desaunorat
+  subjunctiu:
+    present:
+    - desaunoraria
+    - desaunoraries
+    - desaunorarie
+    - desaunoraríem
+    - desaunoraríetz
+    - desaunorarien
+    passat compausat:
+    - auria desaunorat
+    - auries desaunorat
+    - aurie desaunorat
+    - auríem desaunorat
+    - auríetz desaunorat
+    - aurien desaunorat
+  imperatiu:
+    present:
+    - desaunora
+    - desaunores
+    - desaunore
+    - desaunorem
+    - desaunoretz
+    - desaunoren
+    passat compausat:
+    - aja desaunorat
+    - ages desaunorat
+    - age desaunorat
+    - ajam desaunorat
+    - ajatz desaunorat
+    - agen desaunorat
+    imperfècte:
+    - desaunorèssa
+    - desaunorèsses
+    - desaunorèsse
+    - desaunorèssem
+    - desaunorèssetz
+    - desaunorèssen
+    plus-que-perfècte:
+    - auessa desaunorat
+    - auesses desaunorat
+    - auesse desaunorat
+    - auéssem desaunorat
+    - auéssetz desaunorat
+    - auessen desaunorat
+notes: ''

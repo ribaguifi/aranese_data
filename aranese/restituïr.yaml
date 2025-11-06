@@ -1,0 +1,105 @@
+verb: restituïr
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - restituïsqui
+    - restituïsses
+    - restituís
+    - restituïm
+    - restituïtz
+    - restituïssen
+    passat compausat:
+    - è restituït
+    - as restituït
+    - a restituït
+    - auem restituït
+    - auetz restituït
+    - an restituït
+    imperfècte:
+    - restituïa o restituïva
+    - restituïes o restituïves
+    - restituïe o restituïve
+    - restituíem o restituívem
+    - restituíetz o restituívetz
+    - restituïen o restituïven
+    plus-que-perfècte:
+    - auia restituït
+    - auies restituït
+    - auie restituït
+    - auíem restituït
+    - auíetz restituït
+    - auien restituït
+    preterit:
+    - restituí
+    - restituís o restituïres
+    - restituïc
+    - restituírem
+    - restituíretz
+    - restituïren
+    preterit anterior:
+    - auí restituït
+    - auís restituït
+    - auec restituït
+    - auérem restituït
+    - auéretz restituït
+    - auren restituït
+    futur:
+    - restituïré
+    - restituïràs
+    - restituïrà
+    - restituïram
+    - restituïratz
+    - restituïràn
+    futur anterior:
+    - aurè restituït
+    - auràs restituït
+    - aurà restituït
+    - aurem restituït
+    - auretz restituït
+    - auràn restituït
+  subjunctiu:
+    present:
+    - restituïria
+    - restituïries
+    - restituïrie
+    - restituïríem
+    - restituïríetz
+    - restituïrien
+    passat compausat:
+    - auria restituït
+    - auries restituït
+    - aurie restituït
+    - auríem restituït
+    - auríetz restituït
+    - aurien restituït
+  imperatiu:
+    present:
+    - restituïsca
+    - restituïsques
+    - restituïsque
+    - restituïsgam
+    - restituïsgatz
+    - restituïsquen
+    passat compausat:
+    - aja restituït
+    - ages restituït
+    - age restituït
+    - ajam restituït
+    - ajatz restituït
+    - agen restituït
+    imperfècte:
+    - restituïssa
+    - restituïsses
+    - restituïsse
+    - restituíssem
+    - restituíssetz
+    - restituïssen
+    plus-que-perfècte:
+    - auessa restituït
+    - auesses restituït
+    - auesse restituït
+    - auéssem restituït
+    - auéssetz restituït
+    - auessen restituït
+notes: ''

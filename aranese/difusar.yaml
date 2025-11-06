@@ -1,0 +1,105 @@
+verb: difusar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - difusi
+    - difuses
+    - difuse
+    - difusam
+    - difusatz
+    - difusen
+    passat compausat:
+    - è difusat
+    - as difusat
+    - a difusat
+    - auem difusat
+    - auetz difusat
+    - an difusat
+    imperfècte:
+    - difusaua o difusava
+    - difusaues o difusaves
+    - difusaue o difusave
+    - difusàuem o difusàvem
+    - difusàuetz o difusàvetz
+    - difusauen o difusaven
+    plus-que-perfècte:
+    - auia difusat
+    - auies difusat
+    - auie difusat
+    - auíem difusat
+    - auíetz difusat
+    - auien difusat
+    preterit:
+    - difusè
+    - difusès o difusères
+    - difusèc
+    - difusèrem
+    - difusèretz
+    - difusèren
+    preterit anterior:
+    - auí difusat
+    - auís difusat
+    - auec difusat
+    - auérem difusat
+    - auéretz difusat
+    - auren difusat
+    futur:
+    - difusarè
+    - difusaràs
+    - difusarà
+    - difusaram
+    - difusaratz
+    - difusaràn
+    futur anterior:
+    - aurè difusat
+    - auràs difusat
+    - aurà difusat
+    - aurem difusat
+    - auretz difusat
+    - auràn difusat
+  subjunctiu:
+    present:
+    - difusaria
+    - difusaries
+    - difusarie
+    - difusaríem
+    - difusaríetz
+    - difusarien
+    passat compausat:
+    - auria difusat
+    - auries difusat
+    - aurie difusat
+    - auríem difusat
+    - auríetz difusat
+    - aurien difusat
+  imperatiu:
+    present:
+    - difusa
+    - difuses
+    - difuse
+    - difusem
+    - difusetz
+    - difusen
+    passat compausat:
+    - aja difusat
+    - ages difusat
+    - age difusat
+    - ajam difusat
+    - ajatz difusat
+    - agen difusat
+    imperfècte:
+    - difusèssa
+    - difusèsses
+    - difusèsse
+    - difusèssem
+    - difusèssetz
+    - difusèssen
+    plus-que-perfècte:
+    - auessa difusat
+    - auesses difusat
+    - auesse difusat
+    - auéssem difusat
+    - auéssetz difusat
+    - auessen difusat
+notes: ''

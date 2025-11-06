@@ -1,0 +1,105 @@
+verb: pacificar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pacifiqui
+    - pacifiques
+    - pacifique
+    - pacificam
+    - pacificatz
+    - pacifiquen
+    passat compausat:
+    - è pacificat
+    - as pacificat
+    - a pacificat
+    - auem pacificat
+    - auetz pacificat
+    - an pacificat
+    imperfècte:
+    - pacificaua o pacificava
+    - pacificaues o pacificaves
+    - pacificaue o pacificave
+    - pacificàuem o pacificàvem
+    - pacificàuetz o pacificàvetz
+    - pacificauen o pacificaven
+    plus-que-perfècte:
+    - auia pacificat
+    - auies pacificat
+    - auie pacificat
+    - auíem pacificat
+    - auíetz pacificat
+    - auien pacificat
+    preterit:
+    - pacifiquè
+    - pacifiquès o pacifiquères
+    - pacifiquèc
+    - pacifiquèrem
+    - pacifiquèretz
+    - pacifiquèren
+    preterit anterior:
+    - auí pacificat
+    - auís pacificat
+    - auec pacificat
+    - auérem pacificat
+    - auéretz pacificat
+    - auren pacificat
+    futur:
+    - pacificarè
+    - pacificaràs
+    - pacificarà
+    - pacificaram
+    - pacificaratz
+    - pacificaràn
+    futur anterior:
+    - aurè pacificat
+    - auràs pacificat
+    - aurà pacificat
+    - aurem pacificat
+    - auretz pacificat
+    - auràn pacificat
+  subjunctiu:
+    present:
+    - pacificaria
+    - pacificaries
+    - pacificarie
+    - pacificaríem
+    - pacificaríetz
+    - pacificarien
+    passat compausat:
+    - auria pacificat
+    - auries pacificat
+    - aurie pacificat
+    - auríem pacificat
+    - auríetz pacificat
+    - aurien pacificat
+  imperatiu:
+    present:
+    - pacifica
+    - pacifiques
+    - pacifique
+    - pacifiquem
+    - pacifiquetz
+    - pacifiquen
+    passat compausat:
+    - aja pacificat
+    - ages pacificat
+    - age pacificat
+    - ajam pacificat
+    - ajatz pacificat
+    - agen pacificat
+    imperfècte:
+    - pacifiquèssa
+    - pacifiquèsses
+    - pacifiquèsse
+    - pacifiquèssem
+    - pacifiquèssetz
+    - pacifiquèssen
+    plus-que-perfècte:
+    - auessa pacificat
+    - auesses pacificat
+    - auesse pacificat
+    - auéssem pacificat
+    - auéssetz pacificat
+    - auessen pacificat
+notes: ''

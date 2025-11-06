@@ -1,0 +1,105 @@
+verb: pressupausar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pressupausi
+    - pressupauses
+    - pressupause
+    - pressupausam
+    - pressupausatz
+    - pressupausen
+    passat compausat:
+    - è pressupausat
+    - as pressupausat
+    - a pressupausat
+    - auem pressupausat
+    - auetz pressupausat
+    - an pressupausat
+    imperfècte:
+    - pressupausaua o pressupausava
+    - pressupausaues o pressupausaves
+    - pressupausaue o pressupausave
+    - pressupausàuem o pressupausàvem
+    - pressupausàuetz o pressupausàvetz
+    - pressupausauen o pressupausaven
+    plus-que-perfècte:
+    - auia pressupausat
+    - auies pressupausat
+    - auie pressupausat
+    - auíem pressupausat
+    - auíetz pressupausat
+    - auien pressupausat
+    preterit:
+    - pressupausè
+    - pressupausès o pressupausères
+    - pressupausèc
+    - pressupausèrem
+    - pressupausèretz
+    - pressupausèren
+    preterit anterior:
+    - auí pressupausat
+    - auís pressupausat
+    - auec pressupausat
+    - auérem pressupausat
+    - auéretz pressupausat
+    - auren pressupausat
+    futur:
+    - pressupausarè
+    - pressupausaràs
+    - pressupausarà
+    - pressupausaram
+    - pressupausaratz
+    - pressupausaràn
+    futur anterior:
+    - aurè pressupausat
+    - auràs pressupausat
+    - aurà pressupausat
+    - aurem pressupausat
+    - auretz pressupausat
+    - auràn pressupausat
+  subjunctiu:
+    present:
+    - pressupausaria
+    - pressupausaries
+    - pressupausarie
+    - pressupausaríem
+    - pressupausaríetz
+    - pressupausarien
+    passat compausat:
+    - auria pressupausat
+    - auries pressupausat
+    - aurie pressupausat
+    - auríem pressupausat
+    - auríetz pressupausat
+    - aurien pressupausat
+  imperatiu:
+    present:
+    - pressupausa
+    - pressupauses
+    - pressupause
+    - pressupausem
+    - pressupausetz
+    - pressupausen
+    passat compausat:
+    - aja pressupausat
+    - ages pressupausat
+    - age pressupausat
+    - ajam pressupausat
+    - ajatz pressupausat
+    - agen pressupausat
+    imperfècte:
+    - pressupausèssa
+    - pressupausèsses
+    - pressupausèsse
+    - pressupausèssem
+    - pressupausèssetz
+    - pressupausèssen
+    plus-que-perfècte:
+    - auessa pressupausat
+    - auesses pressupausat
+    - auesse pressupausat
+    - auéssem pressupausat
+    - auéssetz pressupausat
+    - auessen pressupausat
+notes: ''

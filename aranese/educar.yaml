@@ -1,0 +1,105 @@
+verb: educar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - eduqui
+    - eduques
+    - eduque
+    - educam
+    - educatz
+    - eduquen
+    passat compausat:
+    - è educat
+    - as educat
+    - a educat
+    - auem educat
+    - auetz educat
+    - an educat
+    imperfècte:
+    - educaua o educava
+    - educaues o educaves
+    - educaue o educave
+    - educàuem o educàvem
+    - educàuetz o educàvetz
+    - educauen o educaven
+    plus-que-perfècte:
+    - auia educat
+    - auies educat
+    - auie educat
+    - auíem educat
+    - auíetz educat
+    - auien educat
+    preterit:
+    - eduquè
+    - eduquès o eduquères
+    - eduquèc
+    - eduquèrem
+    - eduquèretz
+    - eduquèren
+    preterit anterior:
+    - auí educat
+    - auís educat
+    - auec educat
+    - auérem educat
+    - auéretz educat
+    - auren educat
+    futur:
+    - educarè
+    - educaràs
+    - educarà
+    - educaram
+    - educaratz
+    - educaràn
+    futur anterior:
+    - aurè educat
+    - auràs educat
+    - aurà educat
+    - aurem educat
+    - auretz educat
+    - auràn educat
+  subjunctiu:
+    present:
+    - educaria
+    - educaries
+    - educarie
+    - educaríem
+    - educaríetz
+    - educarien
+    passat compausat:
+    - auria educat
+    - auries educat
+    - aurie educat
+    - auríem educat
+    - auríetz educat
+    - aurien educat
+  imperatiu:
+    present:
+    - educa
+    - eduques
+    - eduque
+    - eduquem
+    - eduquetz
+    - eduquen
+    passat compausat:
+    - aja educat
+    - ages educat
+    - age educat
+    - ajam educat
+    - ajatz educat
+    - agen educat
+    imperfècte:
+    - eduquèssa
+    - eduquèsses
+    - eduquèsse
+    - eduquèssem
+    - eduquèssetz
+    - eduquèssen
+    plus-que-perfècte:
+    - auessa educat
+    - auesses educat
+    - auesse educat
+    - auéssem educat
+    - auéssetz educat
+    - auessen educat
+notes: ''

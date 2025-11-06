@@ -1,0 +1,105 @@
+verb: paupar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - paupi
+    - paupes
+    - paupe
+    - paupam
+    - paupatz
+    - paupen
+    passat compausat:
+    - è paupat
+    - as paupat
+    - a paupat
+    - auem paupat
+    - auetz paupat
+    - an paupat
+    imperfècte:
+    - paupaua o paupava
+    - paupaues o paupaves
+    - paupaue o paupave
+    - paupàuem o paupàvem
+    - paupàuetz o paupàvetz
+    - paupauen o paupaven
+    plus-que-perfècte:
+    - auia paupat
+    - auies paupat
+    - auie paupat
+    - auíem paupat
+    - auíetz paupat
+    - auien paupat
+    preterit:
+    - paupè
+    - paupès o paupères
+    - paupèc
+    - paupèrem
+    - paupèretz
+    - paupèren
+    preterit anterior:
+    - auí paupat
+    - auís paupat
+    - auec paupat
+    - auérem paupat
+    - auéretz paupat
+    - auren paupat
+    futur:
+    - pauparè
+    - pauparàs
+    - pauparà
+    - pauparam
+    - pauparatz
+    - pauparàn
+    futur anterior:
+    - aurè paupat
+    - auràs paupat
+    - aurà paupat
+    - aurem paupat
+    - auretz paupat
+    - auràn paupat
+  subjunctiu:
+    present:
+    - pauparia
+    - pauparies
+    - pauparie
+    - pauparíem
+    - pauparíetz
+    - pauparien
+    passat compausat:
+    - auria paupat
+    - auries paupat
+    - aurie paupat
+    - auríem paupat
+    - auríetz paupat
+    - aurien paupat
+  imperatiu:
+    present:
+    - paupa
+    - paupes
+    - paupe
+    - paupem
+    - paupetz
+    - paupen
+    passat compausat:
+    - aja paupat
+    - ages paupat
+    - age paupat
+    - ajam paupat
+    - ajatz paupat
+    - agen paupat
+    imperfècte:
+    - paupèssa
+    - paupèsses
+    - paupèsse
+    - paupèssem
+    - paupèssetz
+    - paupèssen
+    plus-que-perfècte:
+    - auessa paupat
+    - auesses paupat
+    - auesse paupat
+    - auéssem paupat
+    - auéssetz paupat
+    - auessen paupat
+notes: ''

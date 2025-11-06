@@ -1,0 +1,105 @@
+verb: ruscar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - rusqui
+    - rusques
+    - rusque
+    - ruscam
+    - ruscatz
+    - rusquen
+    passat compausat:
+    - è ruscat
+    - as ruscat
+    - a ruscat
+    - auem ruscat
+    - auetz ruscat
+    - an ruscat
+    imperfècte:
+    - ruscaua o ruscava
+    - ruscaues o ruscaves
+    - ruscaue o ruscave
+    - ruscàuem o ruscàvem
+    - ruscàuetz o ruscàvetz
+    - ruscauen o ruscaven
+    plus-que-perfècte:
+    - auia ruscat
+    - auies ruscat
+    - auie ruscat
+    - auíem ruscat
+    - auíetz ruscat
+    - auien ruscat
+    preterit:
+    - rusquè
+    - rusquès o rusquères
+    - rusquèc
+    - rusquèrem
+    - rusquèretz
+    - rusquèren
+    preterit anterior:
+    - auí ruscat
+    - auís ruscat
+    - auec ruscat
+    - auérem ruscat
+    - auéretz ruscat
+    - auren ruscat
+    futur:
+    - ruscarè
+    - ruscaràs
+    - ruscarà
+    - ruscaram
+    - ruscaratz
+    - ruscaràn
+    futur anterior:
+    - aurè ruscat
+    - auràs ruscat
+    - aurà ruscat
+    - aurem ruscat
+    - auretz ruscat
+    - auràn ruscat
+  subjunctiu:
+    present:
+    - ruscaria
+    - ruscaries
+    - ruscarie
+    - ruscaríem
+    - ruscaríetz
+    - ruscarien
+    passat compausat:
+    - auria ruscat
+    - auries ruscat
+    - aurie ruscat
+    - auríem ruscat
+    - auríetz ruscat
+    - aurien ruscat
+  imperatiu:
+    present:
+    - rusca
+    - rusques
+    - rusque
+    - rusquem
+    - rusquetz
+    - rusquen
+    passat compausat:
+    - aja ruscat
+    - ages ruscat
+    - age ruscat
+    - ajam ruscat
+    - ajatz ruscat
+    - agen ruscat
+    imperfècte:
+    - rusquèssa
+    - rusquèsses
+    - rusquèsse
+    - rusquèssem
+    - rusquèssetz
+    - rusquèssen
+    plus-que-perfècte:
+    - auessa ruscat
+    - auesses ruscat
+    - auesse ruscat
+    - auéssem ruscat
+    - auéssetz ruscat
+    - auessen ruscat
+notes: ''

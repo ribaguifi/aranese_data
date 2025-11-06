@@ -1,0 +1,105 @@
+verb: ambicionar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ambicioni
+    - ambiciones
+    - ambicione
+    - ambicionam
+    - ambicionatz
+    - ambicionen
+    passat compausat:
+    - è ambicionat
+    - as ambicionat
+    - a ambicionat
+    - auem ambicionat
+    - auetz ambicionat
+    - an ambicionat
+    imperfècte:
+    - ambicionaua o ambicionava
+    - ambicionaues o ambicionaves
+    - ambicionaue o ambicionave
+    - ambicionàuem o ambicionàvem
+    - ambicionàuetz o ambicionàvetz
+    - ambicionauen o ambicionaven
+    plus-que-perfècte:
+    - auia ambicionat
+    - auies ambicionat
+    - auie ambicionat
+    - auíem ambicionat
+    - auíetz ambicionat
+    - auien ambicionat
+    preterit:
+    - ambicionè
+    - ambicionès o ambicionères
+    - ambicionèc
+    - ambicionèrem
+    - ambicionèretz
+    - ambicionèren
+    preterit anterior:
+    - auí ambicionat
+    - auís ambicionat
+    - auec ambicionat
+    - auérem ambicionat
+    - auéretz ambicionat
+    - auren ambicionat
+    futur:
+    - ambicionarè
+    - ambicionaràs
+    - ambicionarà
+    - ambicionaram
+    - ambicionaratz
+    - ambicionaràn
+    futur anterior:
+    - aurè ambicionat
+    - auràs ambicionat
+    - aurà ambicionat
+    - aurem ambicionat
+    - auretz ambicionat
+    - auràn ambicionat
+  subjunctiu:
+    present:
+    - ambicionaria
+    - ambicionaries
+    - ambicionarie
+    - ambicionaríem
+    - ambicionaríetz
+    - ambicionarien
+    passat compausat:
+    - auria ambicionat
+    - auries ambicionat
+    - aurie ambicionat
+    - auríem ambicionat
+    - auríetz ambicionat
+    - aurien ambicionat
+  imperatiu:
+    present:
+    - ambiciona
+    - ambiciones
+    - ambicione
+    - ambicionem
+    - ambicionetz
+    - ambicionen
+    passat compausat:
+    - aja ambicionat
+    - ages ambicionat
+    - age ambicionat
+    - ajam ambicionat
+    - ajatz ambicionat
+    - agen ambicionat
+    imperfècte:
+    - ambicionèssa
+    - ambicionèsses
+    - ambicionèsse
+    - ambicionèssem
+    - ambicionèssetz
+    - ambicionèssen
+    plus-que-perfècte:
+    - auessa ambicionat
+    - auesses ambicionat
+    - auesse ambicionat
+    - auéssem ambicionat
+    - auéssetz ambicionat
+    - auessen ambicionat
+notes: ''

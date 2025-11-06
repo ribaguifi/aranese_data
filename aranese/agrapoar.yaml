@@ -1,0 +1,105 @@
+verb: agrapoar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - agrapoï
+    - agrapoes
+    - agrapoe
+    - agrapoam
+    - agrapoatz
+    - agrapoen
+    passat compausat:
+    - è agrapoat
+    - as agrapoat
+    - a agrapoat
+    - auem agrapoat
+    - auetz agrapoat
+    - an agrapoat
+    imperfècte:
+    - agrapoaua o agrapoava
+    - agrapoaues o agrapoaves
+    - agrapoaue o agrapoave
+    - agrapoàuem o agrapoàvem
+    - agrapoàuetz o agrapoàvetz
+    - agrapoauen o agrapoaven
+    plus-que-perfècte:
+    - auia agrapoat
+    - auies agrapoat
+    - auie agrapoat
+    - auíem agrapoat
+    - auíetz agrapoat
+    - auien agrapoat
+    preterit:
+    - agrapoè
+    - agrapoès o agrapoères
+    - agrapoèc
+    - agrapoèrem
+    - agrapoèretz
+    - agrapoèren
+    preterit anterior:
+    - auí agrapoat
+    - auís agrapoat
+    - auec agrapoat
+    - auérem agrapoat
+    - auéretz agrapoat
+    - auren agrapoat
+    futur:
+    - agrapoarè
+    - agrapoaràs
+    - agrapoarà
+    - agrapoaram
+    - agrapoaratz
+    - agrapoaràn
+    futur anterior:
+    - aurè agrapoat
+    - auràs agrapoat
+    - aurà agrapoat
+    - aurem agrapoat
+    - auretz agrapoat
+    - auràn agrapoat
+  subjunctiu:
+    present:
+    - agrapoaria
+    - agrapoaries
+    - agrapoarie
+    - agrapoaríem
+    - agrapoaríetz
+    - agrapoarien
+    passat compausat:
+    - auria agrapoat
+    - auries agrapoat
+    - aurie agrapoat
+    - auríem agrapoat
+    - auríetz agrapoat
+    - aurien agrapoat
+  imperatiu:
+    present:
+    - agrapoa
+    - agrapoes
+    - agrapoe
+    - agrapoem
+    - agrapoetz
+    - agrapoen
+    passat compausat:
+    - aja agrapoat
+    - ages agrapoat
+    - age agrapoat
+    - ajam agrapoat
+    - ajatz agrapoat
+    - agen agrapoat
+    imperfècte:
+    - agrapoèssa
+    - agrapoèsses
+    - agrapoèsse
+    - agrapoèssem
+    - agrapoèssetz
+    - agrapoèssen
+    plus-que-perfècte:
+    - auessa agrapoat
+    - auesses agrapoat
+    - auesse agrapoat
+    - auéssem agrapoat
+    - auéssetz agrapoat
+    - auessen agrapoat
+notes: ''

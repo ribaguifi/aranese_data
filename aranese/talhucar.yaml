@@ -1,0 +1,105 @@
+verb: talhucar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - talhuqui
+    - talhuques
+    - talhuque
+    - talhucam
+    - talhucatz
+    - talhuquen
+    passat compausat:
+    - è talhucat
+    - as talhucat
+    - a talhucat
+    - auem talhucat
+    - auetz talhucat
+    - an talhucat
+    imperfècte:
+    - talhucaua o talhucava
+    - talhucaues o talhucaves
+    - talhucaue o talhucave
+    - talhucàuem o talhucàvem
+    - talhucàuetz o talhucàvetz
+    - talhucauen o talhucaven
+    plus-que-perfècte:
+    - auia talhucat
+    - auies talhucat
+    - auie talhucat
+    - auíem talhucat
+    - auíetz talhucat
+    - auien talhucat
+    preterit:
+    - talhuquè
+    - talhuquès o talhuquères
+    - talhuquèc
+    - talhuquèrem
+    - talhuquèretz
+    - talhuquèren
+    preterit anterior:
+    - auí talhucat
+    - auís talhucat
+    - auec talhucat
+    - auérem talhucat
+    - auéretz talhucat
+    - auren talhucat
+    futur:
+    - talhucarè
+    - talhucaràs
+    - talhucarà
+    - talhucaram
+    - talhucaratz
+    - talhucaràn
+    futur anterior:
+    - aurè talhucat
+    - auràs talhucat
+    - aurà talhucat
+    - aurem talhucat
+    - auretz talhucat
+    - auràn talhucat
+  subjunctiu:
+    present:
+    - talhucaria
+    - talhucaries
+    - talhucarie
+    - talhucaríem
+    - talhucaríetz
+    - talhucarien
+    passat compausat:
+    - auria talhucat
+    - auries talhucat
+    - aurie talhucat
+    - auríem talhucat
+    - auríetz talhucat
+    - aurien talhucat
+  imperatiu:
+    present:
+    - talhuca
+    - talhuques
+    - talhuque
+    - talhuquem
+    - talhuquetz
+    - talhuquen
+    passat compausat:
+    - aja talhucat
+    - ages talhucat
+    - age talhucat
+    - ajam talhucat
+    - ajatz talhucat
+    - agen talhucat
+    imperfècte:
+    - talhuquèssa
+    - talhuquèsses
+    - talhuquèsse
+    - talhuquèssem
+    - talhuquèssetz
+    - talhuquèssen
+    plus-que-perfècte:
+    - auessa talhucat
+    - auesses talhucat
+    - auesse talhucat
+    - auéssem talhucat
+    - auéssetz talhucat
+    - auessen talhucat
+notes: ''

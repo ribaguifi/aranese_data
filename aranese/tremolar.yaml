@@ -1,0 +1,105 @@
+verb: tremolar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - tremòli
+    - tremòles
+    - tremòle
+    - tremolam
+    - tremolatz
+    - tremòlen
+    passat compausat:
+    - è tremolat
+    - as tremolat
+    - a tremolat
+    - auem tremolat
+    - auetz tremolat
+    - an tremolat
+    imperfècte:
+    - tremolaua o tremolava
+    - tremolaues o tremolaves
+    - tremolaue o tremolave
+    - tremolàuem o tremolàvem
+    - tremolàuetz o tremolàvetz
+    - tremolauen o tremolaven
+    plus-que-perfècte:
+    - auia tremolat
+    - auies tremolat
+    - auie tremolat
+    - auíem tremolat
+    - auíetz tremolat
+    - auien tremolat
+    preterit:
+    - tremolè
+    - tremolès o tremolères
+    - tremolèc
+    - tremolèrem
+    - tremolèretz
+    - tremolèren
+    preterit anterior:
+    - auí tremolat
+    - auís tremolat
+    - auec tremolat
+    - auérem tremolat
+    - auéretz tremolat
+    - auren tremolat
+    futur:
+    - tremolarè
+    - tremolaràs
+    - tremolarà
+    - tremolaram
+    - tremolaratz
+    - tremolaràn
+    futur anterior:
+    - aurè tremolat
+    - auràs tremolat
+    - aurà tremolat
+    - aurem tremolat
+    - auretz tremolat
+    - auràn tremolat
+  subjunctiu:
+    present:
+    - tremolaria
+    - tremolaries
+    - tremolarie
+    - tremolaríem
+    - tremolaríetz
+    - tremolarien
+    passat compausat:
+    - auria tremolat
+    - auries tremolat
+    - aurie tremolat
+    - auríem tremolat
+    - auríetz tremolat
+    - aurien tremolat
+  imperatiu:
+    present:
+    - tremòla
+    - tremòles
+    - tremòle
+    - tremolem
+    - tremoletz
+    - tremòlen
+    passat compausat:
+    - aja tremolat
+    - ages tremolat
+    - age tremolat
+    - ajam tremolat
+    - ajatz tremolat
+    - agen tremolat
+    imperfècte:
+    - tremolèssa
+    - tremolèsses
+    - tremolèsse
+    - tremolèssem
+    - tremolèssetz
+    - tremolèssen
+    plus-que-perfècte:
+    - auessa tremolat
+    - auesses tremolat
+    - auesse tremolat
+    - auéssem tremolat
+    - auéssetz tremolat
+    - auessen tremolat
+notes: ''

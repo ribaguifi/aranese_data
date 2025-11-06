@@ -1,0 +1,105 @@
+verb: archivar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - archivi
+    - archives
+    - archive
+    - archivam
+    - archivatz
+    - archiven
+    passat compausat:
+    - è archivat
+    - as archivat
+    - a archivat
+    - auem archivat
+    - auetz archivat
+    - an archivat
+    imperfècte:
+    - archivaua o archivava
+    - archivaues o archivaves
+    - archivaue o archivave
+    - archivàuem o archivàvem
+    - archivàuetz o archivàvetz
+    - archivauen o archivaven
+    plus-que-perfècte:
+    - auia archivat
+    - auies archivat
+    - auie archivat
+    - auíem archivat
+    - auíetz archivat
+    - auien archivat
+    preterit:
+    - archivè
+    - archivès o archivères
+    - archivèc
+    - archivèrem
+    - archivèretz
+    - archivèren
+    preterit anterior:
+    - auí archivat
+    - auís archivat
+    - auec archivat
+    - auérem archivat
+    - auéretz archivat
+    - auren archivat
+    futur:
+    - archivarè
+    - archivaràs
+    - archivarà
+    - archivaram
+    - archivaratz
+    - archivaràn
+    futur anterior:
+    - aurè archivat
+    - auràs archivat
+    - aurà archivat
+    - aurem archivat
+    - auretz archivat
+    - auràn archivat
+  subjunctiu:
+    present:
+    - archivaria
+    - archivaries
+    - archivarie
+    - archivaríem
+    - archivaríetz
+    - archivarien
+    passat compausat:
+    - auria archivat
+    - auries archivat
+    - aurie archivat
+    - auríem archivat
+    - auríetz archivat
+    - aurien archivat
+  imperatiu:
+    present:
+    - archiva
+    - archives
+    - archive
+    - archivem
+    - archivetz
+    - archiven
+    passat compausat:
+    - aja archivat
+    - ages archivat
+    - age archivat
+    - ajam archivat
+    - ajatz archivat
+    - agen archivat
+    imperfècte:
+    - archivèssa
+    - archivèsses
+    - archivèsse
+    - archivèssem
+    - archivèssetz
+    - archivèssen
+    plus-que-perfècte:
+    - auessa archivat
+    - auesses archivat
+    - auesse archivat
+    - auéssem archivat
+    - auéssetz archivat
+    - auessen archivat
+notes: ''

@@ -1,0 +1,105 @@
+verb: escanar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - escani
+    - escanes
+    - escane
+    - escanam
+    - escanatz
+    - escanen
+    passat compausat:
+    - è escanat
+    - as escanat
+    - a escanat
+    - auem escanat
+    - auetz escanat
+    - an escanat
+    imperfècte:
+    - escanaua o escanava
+    - escanaues o escanaves
+    - escanaue o escanave
+    - escanàuem o escanàvem
+    - escanàuetz o escanàvetz
+    - escanauen o escanaven
+    plus-que-perfècte:
+    - auia escanat
+    - auies escanat
+    - auie escanat
+    - auíem escanat
+    - auíetz escanat
+    - auien escanat
+    preterit:
+    - escanè
+    - escanès o escanères
+    - escanèc
+    - escanèrem
+    - escanèretz
+    - escanèren
+    preterit anterior:
+    - auí escanat
+    - auís escanat
+    - auec escanat
+    - auérem escanat
+    - auéretz escanat
+    - auren escanat
+    futur:
+    - escanarè
+    - escanaràs
+    - escanarà
+    - escanaram
+    - escanaratz
+    - escanaràn
+    futur anterior:
+    - aurè escanat
+    - auràs escanat
+    - aurà escanat
+    - aurem escanat
+    - auretz escanat
+    - auràn escanat
+  subjunctiu:
+    present:
+    - escanaria
+    - escanaries
+    - escanarie
+    - escanaríem
+    - escanaríetz
+    - escanarien
+    passat compausat:
+    - auria escanat
+    - auries escanat
+    - aurie escanat
+    - auríem escanat
+    - auríetz escanat
+    - aurien escanat
+  imperatiu:
+    present:
+    - escana
+    - escanes
+    - escane
+    - escanem
+    - escanetz
+    - escanen
+    passat compausat:
+    - aja escanat
+    - ages escanat
+    - age escanat
+    - ajam escanat
+    - ajatz escanat
+    - agen escanat
+    imperfècte:
+    - escanèssa
+    - escanèsses
+    - escanèsse
+    - escanèssem
+    - escanèssetz
+    - escanèssen
+    plus-que-perfècte:
+    - auessa escanat
+    - auesses escanat
+    - auesse escanat
+    - auéssem escanat
+    - auéssetz escanat
+    - auessen escanat
+notes: ''

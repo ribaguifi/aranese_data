@@ -1,0 +1,105 @@
+verb: ataular
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - atauli
+    - ataules
+    - ataule
+    - ataulam
+    - ataulatz
+    - ataulen
+    passat compausat:
+    - è ataulat
+    - as ataulat
+    - a ataulat
+    - auem ataulat
+    - auetz ataulat
+    - an ataulat
+    imperfècte:
+    - ataulaua o ataulava
+    - ataulaues o ataulaves
+    - ataulaue o ataulave
+    - ataulàuem o ataulàvem
+    - ataulàuetz o ataulàvetz
+    - ataulauen o ataulaven
+    plus-que-perfècte:
+    - auia ataulat
+    - auies ataulat
+    - auie ataulat
+    - auíem ataulat
+    - auíetz ataulat
+    - auien ataulat
+    preterit:
+    - ataulè
+    - ataulès o ataulères
+    - ataulèc
+    - ataulèrem
+    - ataulèretz
+    - ataulèren
+    preterit anterior:
+    - auí ataulat
+    - auís ataulat
+    - auec ataulat
+    - auérem ataulat
+    - auéretz ataulat
+    - auren ataulat
+    futur:
+    - ataularè
+    - ataularàs
+    - ataularà
+    - ataularam
+    - ataularatz
+    - ataularàn
+    futur anterior:
+    - aurè ataulat
+    - auràs ataulat
+    - aurà ataulat
+    - aurem ataulat
+    - auretz ataulat
+    - auràn ataulat
+  subjunctiu:
+    present:
+    - ataularia
+    - ataularies
+    - ataularie
+    - ataularíem
+    - ataularíetz
+    - ataularien
+    passat compausat:
+    - auria ataulat
+    - auries ataulat
+    - aurie ataulat
+    - auríem ataulat
+    - auríetz ataulat
+    - aurien ataulat
+  imperatiu:
+    present:
+    - ataula
+    - ataules
+    - ataule
+    - ataulem
+    - atauletz
+    - ataulen
+    passat compausat:
+    - aja ataulat
+    - ages ataulat
+    - age ataulat
+    - ajam ataulat
+    - ajatz ataulat
+    - agen ataulat
+    imperfècte:
+    - ataulèssa
+    - ataulèsses
+    - ataulèsse
+    - ataulèssem
+    - ataulèssetz
+    - ataulèssen
+    plus-que-perfècte:
+    - auessa ataulat
+    - auesses ataulat
+    - auesse ataulat
+    - auéssem ataulat
+    - auéssetz ataulat
+    - auessen ataulat
+notes: ''

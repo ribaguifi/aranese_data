@@ -1,0 +1,105 @@
+verb: espurgar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - espurgui
+    - espurgues
+    - espurgue
+    - espurgam
+    - espurgatz
+    - espurguen
+    passat compausat:
+    - è espurgat
+    - as espurgat
+    - a espurgat
+    - auem espurgat
+    - auetz espurgat
+    - an espurgat
+    imperfècte:
+    - espurgaua o espurgava
+    - espurgaues o espurgaves
+    - espurgaue o espurgave
+    - espurgàuem o espurgàvem
+    - espurgàuetz o espurgàvetz
+    - espurgauen o espurgaven
+    plus-que-perfècte:
+    - auia espurgat
+    - auies espurgat
+    - auie espurgat
+    - auíem espurgat
+    - auíetz espurgat
+    - auien espurgat
+    preterit:
+    - espurguè
+    - espurguès o espurguères
+    - espurguèc
+    - espurguèm
+    - espurguètz
+    - espurguèren
+    preterit anterior:
+    - auí espurgat
+    - auís espurgat
+    - auec espurgat
+    - auérem espurgat
+    - auéretz espurgat
+    - auren espurgat
+    futur:
+    - espurgarè
+    - espurgaràs
+    - espurgarà
+    - espurgaram
+    - espurgaratz
+    - espurgaràn
+    futur anterior:
+    - aurè espurgat
+    - auràs espurgat
+    - aurà espurgat
+    - aurem espurgat
+    - auretz espurgat
+    - auràn espurgat
+  subjunctiu:
+    present:
+    - espurgaria
+    - espurgaries
+    - espurgarie
+    - espurgaríem
+    - espurgaríetz
+    - espurgarien
+    passat compausat:
+    - auria espurgat
+    - auries espurgat
+    - aurie espurgat
+    - auríem espurgat
+    - auríetz espurgat
+    - aurien espurgat
+  imperatiu:
+    present:
+    - espurga
+    - espurgues
+    - espurgue
+    - espurguem
+    - espurguetz
+    - espurguen
+    passat compausat:
+    - aja espurgat
+    - ages espurgat
+    - age espurgat
+    - ajam espurgat
+    - ajatz espurgat
+    - agen espurgat
+    imperfècte:
+    - espurguèssa
+    - espurguèsses
+    - espurguèsse
+    - espurguèssem
+    - espurguèssetz
+    - espurguèssen
+    plus-que-perfècte:
+    - auessa espurgat
+    - auesses espurgat
+    - auesse espurgat
+    - auéssem espurgat
+    - auéssetz espurgat
+    - auessen espurgat
+notes: ''

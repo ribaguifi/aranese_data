@@ -1,0 +1,105 @@
+verb: usurpar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - usurpi
+    - usurpes
+    - usurpe
+    - usurpam
+    - usurpatz
+    - usurpen
+    passat compausat:
+    - è usurpat
+    - as usurpat
+    - a usurpat
+    - auem usurpat
+    - auetz usurpat
+    - an usurpat
+    imperfècte:
+    - usurpaua o usurpava
+    - usurpaues o usurpaves
+    - usurpaue o usurpave
+    - usurpàuem o usurpàvem
+    - usurpàuetz o usurpàvetz
+    - usurpauen o usurpaven
+    plus-que-perfècte:
+    - auia usurpat
+    - auies usurpat
+    - auie usurpat
+    - auíem usurpat
+    - auíetz usurpat
+    - auien usurpat
+    preterit:
+    - usurpè
+    - usurpès o usurpères
+    - usurpèc
+    - usurpèrem
+    - usurpèretz
+    - usurpèren
+    preterit anterior:
+    - auí usurpat
+    - auís usurpat
+    - auec usurpat
+    - auérem usurpat
+    - auéretz usurpat
+    - auren usurpat
+    futur:
+    - usurparè
+    - usurparàs
+    - usurparà
+    - usurparam
+    - usurparatz
+    - usurparàn
+    futur anterior:
+    - aurè usurpat
+    - auràs usurpat
+    - aurà usurpat
+    - aurem usurpat
+    - auretz usurpat
+    - auràn usurpat
+  subjunctiu:
+    present:
+    - usurparia
+    - usurparies
+    - usurparie
+    - usurparíem
+    - usurparíetz
+    - usurparien
+    passat compausat:
+    - auria usurpat
+    - auries usurpat
+    - aurie usurpat
+    - auríem usurpat
+    - auríetz usurpat
+    - aurien usurpat
+  imperatiu:
+    present:
+    - usurpa
+    - usurpes
+    - usurpe
+    - usurpem
+    - usurpetz
+    - usurpen
+    passat compausat:
+    - aja usurpat
+    - ages usurpat
+    - age usurpat
+    - ajam usurpat
+    - ajatz usurpat
+    - agen usurpat
+    imperfècte:
+    - usurpèssa
+    - usurpèsses
+    - usurpèsse
+    - usurpèssem
+    - usurpèssetz
+    - usurpèssen
+    plus-que-perfècte:
+    - auessa usurpat
+    - auesses usurpat
+    - auesse usurpat
+    - auéssem usurpat
+    - auéssetz usurpat
+    - auessen usurpat
+notes: ''

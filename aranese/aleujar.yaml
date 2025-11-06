@@ -1,0 +1,105 @@
+verb: aleujar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - alèugi
+    - alèuges
+    - alèuge
+    - aleujam
+    - aleujatz
+    - alèugen
+    passat compausat:
+    - è aleujat
+    - as aleujat
+    - a aleujat
+    - auem aleujat
+    - auetz aleujat
+    - an aleujat
+    imperfècte:
+    - aleujaua o aleujava
+    - aleujaues o aleujaves
+    - aleujaue o aleujave
+    - aleujàuem o aleujàvem
+    - aleujàuetz o aleujàvetz
+    - aleujauen o aleujaven
+    plus-que-perfècte:
+    - auia aleujat
+    - auies aleujat
+    - auie aleujat
+    - auíem aleujat
+    - auíetz aleujat
+    - auien aleujat
+    preterit:
+    - aleugè
+    - aleugès o aleugères
+    - aleugèc
+    - aleugèrem
+    - aleugèretz
+    - aleugèren
+    preterit anterior:
+    - auí aleujat
+    - auís aleujat
+    - auec aleujat
+    - auérem aleujat
+    - auéretz aleujat
+    - auren aleujat
+    futur:
+    - aleujarè
+    - aleujaràs
+    - aleujarà
+    - aleujaram
+    - aleujaratz
+    - aleujaràn
+    futur anterior:
+    - aurè aleujat
+    - auràs aleujat
+    - aurà aleujat
+    - aurem aleujat
+    - auretz aleujat
+    - auràn aleujat
+  subjunctiu:
+    present:
+    - aleujaria
+    - aleujaries
+    - aleujarie
+    - aleujaríem
+    - aleujaríetz
+    - aleujarien
+    passat compausat:
+    - auria aleujat
+    - auries aleujat
+    - aurie aleujat
+    - auríem aleujat
+    - auríetz aleujat
+    - aurien aleujat
+  imperatiu:
+    present:
+    - alèuja
+    - alèuges
+    - alèuge
+    - aleugem
+    - aleugetz
+    - alèugen
+    passat compausat:
+    - aja aleujat
+    - ages aleujat
+    - age aleujat
+    - ajam aleujat
+    - ajatz aleujat
+    - agen aleujat
+    imperfècte:
+    - aleugèssa
+    - aleugèsses
+    - aleugèsse
+    - aleugèssem
+    - aleugèssetz
+    - aleugèssen
+    plus-que-perfècte:
+    - auessa aleujat
+    - auesses aleujat
+    - auesse aleujat
+    - auéssem aleujat
+    - auéssetz aleujat
+    - auessen aleujat
+notes: ''

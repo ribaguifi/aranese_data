@@ -1,0 +1,105 @@
+verb: alongar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - alongui
+    - alongues
+    - alongue
+    - alongam
+    - alongatz
+    - alonguen
+    passat compausat:
+    - è alongat
+    - as alongat
+    - a alongat
+    - auem alongat
+    - auetz alongat
+    - an alongat
+    imperfècte:
+    - alongaua o alongava
+    - alongaues o alongaves
+    - alongaue o alongave
+    - alongàuem o alongàvem
+    - alongàuetz o alongàvetz
+    - alongauen o alongaven
+    plus-que-perfècte:
+    - auia alongat
+    - auies alongat
+    - auie alongat
+    - auíem alongat
+    - auíetz alongat
+    - auien alongat
+    preterit:
+    - alonguè
+    - alonguès o alonguères
+    - alonguèc
+    - alonguèrem
+    - alonguèretz
+    - alonguèren
+    preterit anterior:
+    - auí alongat
+    - auís alongat
+    - auec alongat
+    - auérem alongat
+    - auéretz alongat
+    - auren alongat
+    futur:
+    - alongarè
+    - alongaràs
+    - alongarà
+    - alongaram
+    - alongaratz
+    - alongaràn
+    futur anterior:
+    - aurè alongat
+    - auràs alongat
+    - aurà alongat
+    - aurem alongat
+    - auretz alongat
+    - auràn alongat
+  subjunctiu:
+    present:
+    - alongaria
+    - alongaries
+    - alongarie
+    - alongaríem
+    - alongaríetz
+    - alongarien
+    passat compausat:
+    - auria alongat
+    - auries alongat
+    - aurie alongat
+    - auríem alongat
+    - auríetz alongat
+    - aurien alongat
+  imperatiu:
+    present:
+    - alonga
+    - alongues
+    - alongue
+    - alonguem
+    - alonguetz
+    - alonguen
+    passat compausat:
+    - aja alongat
+    - ages alongat
+    - age alongat
+    - ajam alongat
+    - ajatz alongat
+    - agen alongat
+    imperfècte:
+    - alonguèssa
+    - alonguèsses
+    - alonguèsse
+    - alonguèssem
+    - alonguèssetz
+    - alonguèssen
+    plus-que-perfècte:
+    - auessa alongat
+    - auesses alongat
+    - auesse alongat
+    - auéssem alongat
+    - auéssetz alongat
+    - auessen alongat
+notes: ''

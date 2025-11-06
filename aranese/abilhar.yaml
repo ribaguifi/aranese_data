@@ -1,0 +1,105 @@
+verb: abilhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - abilhi
+    - abilhes
+    - abilhe
+    - abilham
+    - abilhatz
+    - abilhen
+    passat compausat:
+    - è abilhat
+    - as abilhat
+    - a abilhat
+    - auem abilhat
+    - auetz abilhat
+    - an abilhat
+    imperfècte:
+    - abilhaua o abilhava
+    - abilhaues o abilhaves
+    - abilhaue o abilhave
+    - abilhàuem o abilhàvem
+    - abilhàuetz o abilhàvetz
+    - abilhauen o abilhaven
+    plus-que-perfècte:
+    - auia abilhat
+    - auies abilhat
+    - auie abilhat
+    - auíem abilhat
+    - auíetz abilhat
+    - auien abilhat
+    preterit:
+    - abilhè
+    - abilhès o abilhères
+    - abilhèc
+    - abilhèrem
+    - abilhèretz
+    - abilhèren
+    preterit anterior:
+    - auí abilhat
+    - auís abilhat
+    - auec abilhat
+    - auérem abilhat
+    - auéretz abilhat
+    - auren abilhat
+    futur:
+    - abilharè
+    - abilharàs
+    - abilharà
+    - abilharam
+    - abilharatz
+    - abilharàn
+    futur anterior:
+    - aurè abilhat
+    - auràs abilhat
+    - aurà abilhat
+    - aurem abilhat
+    - auretz abilhat
+    - auràn abilhat
+  subjunctiu:
+    present:
+    - abilharia
+    - abilharies
+    - abilharie
+    - abilharíem
+    - abilharíetz
+    - abilharien
+    passat compausat:
+    - auria abilhat
+    - auries abilhat
+    - aurie abilhat
+    - auríem abilhat
+    - auríetz abilhat
+    - aurien abilhat
+  imperatiu:
+    present:
+    - abilha
+    - abilhes
+    - abilhe
+    - abilhem
+    - abilhetz
+    - abilhen
+    passat compausat:
+    - aja abilhat
+    - ages abilhat
+    - age abilhat
+    - ajam abilhat
+    - ajatz abilhat
+    - agen abilhat
+    imperfècte:
+    - abilhèssa
+    - abilhèsses
+    - abilhèsse
+    - abilhèssem
+    - abilhèssetz
+    - abilhèssen
+    plus-que-perfècte:
+    - auessa abilhat
+    - auesses abilhat
+    - auesse abilhat
+    - auéssem abilhat
+    - auéssetz abilhat
+    - auessen abilhat
+notes: ''

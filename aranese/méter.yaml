@@ -1,0 +1,105 @@
+verb: méter
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - meti
+    - metes
+    - met
+    - metem
+    - metetz
+    - meten
+    passat compausat:
+    - è metut
+    - as metut
+    - a metut
+    - auem metut
+    - auetz metut
+    - an metut
+    imperfècte:
+    - metia o meteva
+    - meties o meteves
+    - metie o meteve
+    - metíem o metévem
+    - metíetz o metévetz
+    - metien o meteven
+    plus-que-perfècte:
+    - auia metut
+    - auies metut
+    - auie metut
+    - auíem metut
+    - auíetz metut
+    - auien metut
+    preterit:
+    - metí
+    - metís o meteres
+    - metec
+    - metérem
+    - metéretz
+    - meteren
+    preterit anterior:
+    - auí metut
+    - auís metut
+    - auec metut
+    - auérem metut
+    - auéretz metut
+    - auren metut
+    futur:
+    - meterè
+    - meteràs
+    - meterà
+    - meteram
+    - meteratz
+    - meteràn
+    futur anterior:
+    - aurè metut
+    - auràs metut
+    - aurà metut
+    - aurem metut
+    - auretz metut
+    - auràn metut
+  subjunctiu:
+    present:
+    - meteria
+    - meteries
+    - meterie
+    - meteríem
+    - meteríetz
+    - meterien
+    passat compausat:
+    - auria metut
+    - auries metut
+    - aurie metut
+    - auríem metut
+    - auríetz metut
+    - aurien metut
+  imperatiu:
+    present:
+    - meta
+    - metes
+    - mete
+    - metam
+    - metatz
+    - meten
+    passat compausat:
+    - aja metut
+    - ages metut
+    - age metut
+    - ajam metut
+    - ajatz metut
+    - agen metut
+    imperfècte:
+    - metessa
+    - metesses
+    - metesse
+    - metéssem
+    - metéssetz
+    - metessen
+    plus-que-perfècte:
+    - auessa metut
+    - auesses metut
+    - auesse metut
+    - auéssem metut
+    - auéssetz metut
+    - auessen metut
+notes: ''

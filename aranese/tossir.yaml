@@ -1,0 +1,105 @@
+verb: tossir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - tossisqui
+    - tossisses
+    - tossís
+    - tossim
+    - tossitz
+    - tossissen
+    passat compausat:
+    - è tossit
+    - as tossit
+    - a tossit
+    - auem tossit
+    - auetz tossit
+    - an tossit
+    imperfècte:
+    - tossia o tossiva
+    - tossies o tossives
+    - tossie o tossive
+    - tossíem o tossívem
+    - tossíetz o tossívetz
+    - tossien o tossiven
+    plus-que-perfècte:
+    - auia tossit
+    - auies tossit
+    - auie tossit
+    - auíem tossit
+    - auíetz tossit
+    - auien tossit
+    preterit:
+    - tossí
+    - tossís o tossires
+    - tossic
+    - tossírem
+    - tossíretz
+    - tossiren
+    preterit anterior:
+    - auí tossit
+    - auís tossit
+    - auec tossit
+    - auérem tossit
+    - auéretz tossit
+    - auren tossit
+    futur:
+    - tossirè
+    - tossiràs
+    - tossirà
+    - tossiram
+    - tossiratz
+    - tossiràn
+    futur anterior:
+    - aurè tossit
+    - auràs tossit
+    - aurà tossit
+    - aurem tossit
+    - auretz tossit
+    - auràn tossit
+  subjunctiu:
+    present:
+    - tossiria
+    - tossiries
+    - tossirie
+    - tossiríem
+    - tossiríetz
+    - tossirien
+    passat compausat:
+    - auria tossit
+    - auries tossit
+    - aurie tossit
+    - auríem tossit
+    - auríetz tossit
+    - aurien tossit
+  imperatiu:
+    present:
+    - tossisca
+    - tossisques
+    - tossisque
+    - tossigam
+    - tossigatz
+    - tossisquen
+    passat compausat:
+    - aja tossit
+    - ages tossit
+    - age tossit
+    - ajam tossit
+    - ajatz tossit
+    - agen tossit
+    imperfècte:
+    - tossissa
+    - tossisses
+    - tossisse
+    - tossíssem
+    - tossíssetz
+    - tossissen
+    plus-que-perfècte:
+    - auessa tossit
+    - auesses tossit
+    - auesse tossit
+    - auéssem tossit
+    - auéssetz tossit
+    - auessen tossit
+notes: ''

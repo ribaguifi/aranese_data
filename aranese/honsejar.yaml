@@ -1,0 +1,105 @@
+verb: honsejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - honsegi
+    - honseges
+    - honsege
+    - honsejam
+    - honsejatz
+    - honsegen
+    passat compausat:
+    - è honsejat
+    - as honsejat
+    - a honsejat
+    - auem honsejat
+    - auetz honsejat
+    - an honsejat
+    imperfècte:
+    - honsejaua o honsejava
+    - honsejaues o honsejaves
+    - honsejaue o honsejave
+    - honsejàuem o honsejàvem
+    - honsejàuetz o honsejàvetz
+    - honsejauen o honsejaven
+    plus-que-perfècte:
+    - auia honsejat
+    - auies honsejat
+    - auie honsejat
+    - auíem honsejat
+    - auíetz honsejat
+    - auien honsejat
+    preterit:
+    - honsegè
+    - honsegès o honsegères
+    - honsegèc
+    - honsegèrem
+    - honsegèretz
+    - honsegèren
+    preterit anterior:
+    - auí honsejat
+    - auís honsejat
+    - auec honsejat
+    - auérem honsejat
+    - auéretz honsejat
+    - auren honsejat
+    futur:
+    - honsejarè
+    - honsejaràs
+    - honsejarà
+    - honsejaram
+    - honsejaratz
+    - honsejaràn
+    futur anterior:
+    - aurè honsejat
+    - auràs honsejat
+    - aurà honsejat
+    - aurem honsejat
+    - auretz honsejat
+    - auràn honsejat
+  subjunctiu:
+    present:
+    - honsejaria
+    - honsejaries
+    - honsejarie
+    - honsejaríem
+    - honsejaríetz
+    - honsejarien
+    passat compausat:
+    - auria honsejat
+    - auries honsejat
+    - aurie honsejat
+    - auríem honsejat
+    - auríetz honsejat
+    - aurien honsejat
+  imperatiu:
+    present:
+    - honseja
+    - honseges
+    - honsege
+    - honsegem
+    - honsegetz
+    - honsegen
+    passat compausat:
+    - aja honsejat
+    - ages honsejat
+    - age honsejat
+    - ajam honsejat
+    - ajatz honsejat
+    - agen honsejat
+    imperfècte:
+    - honsegèssa
+    - honsegèsses
+    - honsegèsse
+    - honsegèssem
+    - honsegèssetz
+    - honsegèssen
+    plus-que-perfècte:
+    - auessa honsejat
+    - auesses honsejat
+    - auesse honsejat
+    - auéssem honsejat
+    - auéssetz honsejat
+    - auessen honsejat
+notes: ''

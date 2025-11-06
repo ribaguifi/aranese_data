@@ -1,0 +1,105 @@
+verb: florejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - floregi
+    - floreges
+    - florege
+    - florejam
+    - florejatz
+    - floregen
+    passat compausat:
+    - è florejat
+    - as florejat
+    - a florejat
+    - auem florejat
+    - auetz florejat
+    - an florejat
+    imperfècte:
+    - florejaua o florejava
+    - florejaues o florejaves
+    - florejaue o florejave
+    - florejàuem o florejàvem
+    - florejàuetz o florejàvetz
+    - florejauen o florejaven
+    plus-que-perfècte:
+    - auia florejat
+    - auies florejat
+    - auie florejat
+    - auíem florejat
+    - auíetz florejat
+    - auien florejat
+    preterit:
+    - floregè
+    - floregès o floregères
+    - floregèc
+    - floregèrem
+    - floregèretz
+    - floregèren
+    preterit anterior:
+    - auí florejat
+    - auís florejat
+    - auec florejat
+    - auérem florejat
+    - auéretz florejat
+    - auren florejat
+    futur:
+    - florejarè
+    - florejaràs
+    - florejarà
+    - florejaram
+    - florejaratz
+    - florejaràn
+    futur anterior:
+    - aurè florejat
+    - auràs florejat
+    - aurà florejat
+    - aurem florejat
+    - auretz florejat
+    - auràn florejat
+  subjunctiu:
+    present:
+    - florejaria
+    - florejaries
+    - florejarie
+    - florejaríem
+    - florejaríetz
+    - florejarien
+    passat compausat:
+    - auria florejat
+    - auries florejat
+    - aurie florejat
+    - auríem florejat
+    - auríetz florejat
+    - aurien florejat
+  imperatiu:
+    present:
+    - floreja
+    - floreges
+    - florege
+    - floregem
+    - floregetz
+    - floregen
+    passat compausat:
+    - aja florejat
+    - ages florejat
+    - age florejat
+    - ajam florejat
+    - ajatz florejat
+    - agen florejat
+    imperfècte:
+    - floregèssa
+    - floregèsses
+    - floregèsse
+    - floregèssem
+    - floregèssetz
+    - floregèssen
+    plus-que-perfècte:
+    - auessa florejat
+    - auesses florejat
+    - auesse florejat
+    - auéssem florejat
+    - auéssetz florejat
+    - auessen florejat
+notes: ''

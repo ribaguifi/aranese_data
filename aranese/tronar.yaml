@@ -1,0 +1,105 @@
+verb: tronar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - troni
+    - trones
+    - trone
+    - tronam
+    - tronatz
+    - tronen
+    passat compausat:
+    - è tronat
+    - as tronat
+    - a tronat
+    - auem tronat
+    - auetz tronat
+    - an tronat
+    imperfècte:
+    - tronaua o tronava
+    - tronaues o tronaves
+    - tronaue o tronave
+    - tronàuem o tronàvem
+    - tronàuetz o tronàvetz
+    - tronauen o tronaven
+    plus-que-perfècte:
+    - auia tronat
+    - auies tronat
+    - auie tronat
+    - auíem tronat
+    - auíetz tronat
+    - auien tronat
+    preterit:
+    - tronè
+    - tronès o tronères
+    - tronèc
+    - tronèrem
+    - tronèretz
+    - tronèren
+    preterit anterior:
+    - auí tronat
+    - auís tronat
+    - auec tronat
+    - auérem tronat
+    - auéretz tronat
+    - auren tronat
+    futur:
+    - tronarè
+    - tronaràs
+    - tronarà
+    - tronaram
+    - tronaratz
+    - tronaràn
+    futur anterior:
+    - aurè tronat
+    - auràs tronat
+    - aurà tronat
+    - aurem tronat
+    - auretz tronat
+    - auràn tronat
+  subjunctiu:
+    present:
+    - tronaria
+    - tronaries
+    - tronarie
+    - tronaríem
+    - tronaríetz
+    - tronarien
+    passat compausat:
+    - auria tronat
+    - auries tronat
+    - aurie tronat
+    - auríem tronat
+    - auríetz tronat
+    - aurien tronat
+  imperatiu:
+    present:
+    - trona
+    - trones
+    - trone
+    - tronem
+    - tronetz
+    - tronen
+    passat compausat:
+    - aja tronat
+    - ages tronat
+    - age tronat
+    - ajam tronat
+    - ajatz tronat
+    - agen tronat
+    imperfècte:
+    - tronèssa
+    - tronèsses
+    - tronèsse
+    - tronèssem
+    - tronèssetz
+    - tronèssen
+    plus-que-perfècte:
+    - auessa tronat
+    - auesses tronat
+    - auesse tronat
+    - auéssem tronat
+    - auéssetz tronat
+    - auessen tronat
+notes: ''

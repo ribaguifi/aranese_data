@@ -1,0 +1,105 @@
+verb: calcinar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - calcini
+    - calcines
+    - calcine
+    - calcinam
+    - calcinatz
+    - calcinen
+    passat compausat:
+    - è calcinat
+    - as calcinat
+    - a calcinat
+    - auem calcinat
+    - auetz calcinat
+    - an calcinat
+    imperfècte:
+    - calcinaua o calcinava
+    - calcinaues o calcinaves
+    - calcinaue o calcinave
+    - calcinàuem o calcinàvem
+    - calcinàuetz o calcinàvetz
+    - calcinauen o calcinaven
+    plus-que-perfècte:
+    - auia calcinat
+    - auies calcinat
+    - auie calcinat
+    - auíem calcinat
+    - auíetz calcinat
+    - auien calcinat
+    preterit:
+    - calcinè
+    - calcinès o calcinères
+    - calcinèc
+    - calcinèrem
+    - calcinèretz
+    - calcinèren
+    preterit anterior:
+    - auí calcinat
+    - auís calcinat
+    - auec calcinat
+    - auérem calcinat
+    - auéretz calcinat
+    - auren calcinat
+    futur:
+    - calcinarè
+    - calcinaràs
+    - calcinarà
+    - calcinaram
+    - calcinaratz
+    - calcinaràn
+    futur anterior:
+    - aurè calcinat
+    - auràs calcinat
+    - aurà calcinat
+    - aurem calcinat
+    - auretz calcinat
+    - auràn calcinat
+  subjunctiu:
+    present:
+    - calcinaria
+    - calcinaries
+    - calcinarie
+    - calcinaríem
+    - calcinaríetz
+    - calcinarien
+    passat compausat:
+    - auria calcinat
+    - auries calcinat
+    - aurie calcinat
+    - auríem calcinat
+    - auríetz calcinat
+    - aurien calcinat
+  imperatiu:
+    present:
+    - calcina
+    - calcines
+    - calcine
+    - calcinem
+    - calcinetz
+    - calcinen
+    passat compausat:
+    - aja calcinat
+    - ages calcinat
+    - age calcinat
+    - ajam calcinat
+    - ajatz calcinat
+    - agen calcinat
+    imperfècte:
+    - calcinèssa
+    - calcinèsses
+    - calcinèsse
+    - calcinèssem
+    - calcinèssetz
+    - calcinèssen
+    plus-que-perfècte:
+    - auessa calcinat
+    - auesses calcinat
+    - auesse calcinat
+    - auéssem calcinat
+    - auéssetz calcinat
+    - auessen calcinat
+notes: ''

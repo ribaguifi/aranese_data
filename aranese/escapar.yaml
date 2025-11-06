@@ -1,0 +1,105 @@
+verb: escapar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - escapi
+    - escapes
+    - escape
+    - escapam
+    - escapatz
+    - escapen
+    passat compausat:
+    - è escapat
+    - as escapat
+    - a escapat
+    - auem escapat
+    - auetz escapat
+    - an escapat
+    imperfècte:
+    - escapaua o escapava
+    - escapaues o escapaves
+    - escapaue o escapave
+    - escapàuem o escapàvem
+    - escapàuetz o escapàvetz
+    - escapauen o escapaven
+    plus-que-perfècte:
+    - auia escapat
+    - auies escapat
+    - auie escapat
+    - auíem escapat
+    - auíetz escapat
+    - auien escapat
+    preterit:
+    - escapè
+    - escapès o escapères
+    - escapèc
+    - escapèrem
+    - escapèretz
+    - escapèren
+    preterit anterior:
+    - auí escapat
+    - auís escapat
+    - auec escapat
+    - auérem escapat
+    - auéretz escapat
+    - auren escapat
+    futur:
+    - escaparè
+    - escaparàs
+    - escaparà
+    - escaparam
+    - escaparatz
+    - escaparàn
+    futur anterior:
+    - aurè escapat
+    - auràs escapat
+    - aurà escapat
+    - aurem escapat
+    - auretz escapat
+    - auràn escapat
+  subjunctiu:
+    present:
+    - escaparia
+    - escaparies
+    - escaparie
+    - escaparíem
+    - escaparíetz
+    - escaparien
+    passat compausat:
+    - auria escapat
+    - auries escapat
+    - aurie escapat
+    - auríem escapat
+    - auríetz escapat
+    - aurien escapat
+  imperatiu:
+    present:
+    - escapa
+    - escapes
+    - escape
+    - escapem
+    - escapetz
+    - escapen
+    passat compausat:
+    - aja escapat
+    - ages escapat
+    - age escapat
+    - ajam escapat
+    - ajatz escapat
+    - agen escapat
+    imperfècte:
+    - escapèssa
+    - escapèsses
+    - escapèsse
+    - escapèssem
+    - escapèssetz
+    - escapèssen
+    plus-que-perfècte:
+    - auessa escapat
+    - auesses escapat
+    - auesse escapat
+    - auéssem escapat
+    - auéssetz escapat
+    - auessen escapat
+notes: ''

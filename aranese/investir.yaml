@@ -1,0 +1,105 @@
+verb: investir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - investisqui
+    - investisses
+    - investís
+    - investim
+    - investitz
+    - investissen
+    passat compausat:
+    - è investit
+    - as investit
+    - a investit
+    - auem investit
+    - auetz investit
+    - an investit
+    imperfècte:
+    - investia o investiva
+    - investies o investives
+    - investie o investive
+    - investíem o investívem
+    - investíetz o investívetz
+    - investien o investiven
+    plus-que-perfècte:
+    - auia investit
+    - auies investit
+    - auie investit
+    - auíem investit
+    - auíetz investit
+    - auien investit
+    preterit:
+    - investí
+    - investís o investires
+    - investic
+    - investírem
+    - investíretz
+    - investiren
+    preterit anterior:
+    - auí investit
+    - auís investit
+    - auec investit
+    - auérem investit
+    - auéretz investit
+    - auren investit
+    futur:
+    - investirè
+    - investiràs
+    - investirà
+    - investiram
+    - investiratz
+    - investiràn
+    futur anterior:
+    - aurè investit
+    - auràs investit
+    - aurà investit
+    - aurem investit
+    - auretz investit
+    - auràn investit
+  subjunctiu:
+    present:
+    - investiria
+    - investiries
+    - investirie
+    - investiríem
+    - investiríetz
+    - investirien
+    passat compausat:
+    - auria investit
+    - auries investit
+    - aurie investit
+    - auríem investit
+    - auríetz investit
+    - aurien investit
+  imperatiu:
+    present:
+    - investisca
+    - investisques
+    - investisque
+    - investigam
+    - investigatz
+    - investisquen
+    passat compausat:
+    - aja investit
+    - ages investit
+    - age investit
+    - ajam investit
+    - ajatz investit
+    - agen investit
+    imperfècte:
+    - investissa
+    - investisses
+    - investisse
+    - investíssem
+    - investíssetz
+    - investissen
+    plus-que-perfècte:
+    - auessa investit
+    - auesses investit
+    - auesse investit
+    - auéssem investit
+    - auéssetz investit
+    - auessen investit
+notes: ''

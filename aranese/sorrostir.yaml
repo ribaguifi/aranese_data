@@ -1,0 +1,105 @@
+verb: sorrostir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - sorrostisqui
+    - sorrostisses
+    - sorrostís
+    - sorrostim
+    - sorrostitz
+    - sorrostissen
+    passat compausat:
+    - è sorrostit
+    - as sorrostit
+    - a sorrostit
+    - auem sorrostit
+    - auetz sorrostit
+    - an sorrostit
+    imperfècte:
+    - sorrostia o sorrostiva
+    - sorrosties o sorrostives
+    - sorrostie o sorrostive
+    - sorrostíem o sorrostívem
+    - sorrostíetz o sorrostívetz
+    - sorrostien o sorrostiven
+    plus-que-perfècte:
+    - auia sorrostit
+    - auies sorrostit
+    - auie sorrostit
+    - auíem sorrostit
+    - auíetz sorrostit
+    - auien sorrostit
+    preterit:
+    - sorrostí
+    - sorrostís o sorrostires
+    - sorrostic
+    - sorrostírem
+    - sorrostíretz
+    - sorrostiren
+    preterit anterior:
+    - auí sorrostit
+    - auís sorrostit
+    - auec sorrostit
+    - auérem sorrostit
+    - auéretz sorrostit
+    - auren sorrostit
+    futur:
+    - sorrostirè
+    - sorrostiràs
+    - sorrostirà
+    - sorrostiram
+    - sorrostiratz
+    - sorrostiràn
+    futur anterior:
+    - aurè sorrostit
+    - auràs sorrostit
+    - aurà sorrostit
+    - aurem sorrostit
+    - auretz sorrostit
+    - auràn sorrostit
+  subjunctiu:
+    present:
+    - sorrostiria
+    - sorrostiries
+    - sorrostirie
+    - sorrostiríem
+    - sorrostiríetz
+    - sorrostirien
+    passat compausat:
+    - auria sorrostit
+    - auries sorrostit
+    - aurie sorrostit
+    - auríem sorrostit
+    - auríetz sorrostit
+    - aurien sorrostit
+  imperatiu:
+    present:
+    - sorrostisca
+    - sorrostisques
+    - sorrostisque
+    - sorrostigam
+    - sorrostigatz
+    - sorrostisquen
+    passat compausat:
+    - aja sorrostit
+    - ages sorrostit
+    - age sorrostit
+    - ajam sorrostit
+    - ajatz sorrostit
+    - agen sorrostit
+    imperfècte:
+    - sorrostissa
+    - sorrostisses
+    - sorrostisse
+    - sorrostíssem
+    - sorrostíssetz
+    - sorrostissen
+    plus-que-perfècte:
+    - auessa sorrostit
+    - auesses sorrostit
+    - auesse sorrostit
+    - auéssem sorrostit
+    - auéssetz sorrostit
+    - auessen sorrostit
+notes: ''

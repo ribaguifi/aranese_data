@@ -1,0 +1,105 @@
+verb: declarar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - declari
+    - declares
+    - declare
+    - declaram
+    - declaratz
+    - declaren
+    passat compausat:
+    - è declarat
+    - as declarat
+    - a declarat
+    - auem declarat
+    - auetz declarat
+    - an declarat
+    imperfècte:
+    - declaraua o declarava
+    - declaraues o declaraves
+    - declaraue o declarave
+    - declaràuem o declaràvem
+    - declaràuetz o declaràvetz
+    - declarauen o declaraven
+    plus-que-perfècte:
+    - auia declarat
+    - auies declarat
+    - auie declarat
+    - auíem declarat
+    - auíetz declarat
+    - auien declarat
+    preterit:
+    - declarè
+    - declarès o declarères
+    - declarèc
+    - declarèrem
+    - declarèretz
+    - declarèren
+    preterit anterior:
+    - auí declarat
+    - auís declarat
+    - auec declarat
+    - auérem declarat
+    - auéretz declarat
+    - auren declarat
+    futur:
+    - declararè
+    - declararàs
+    - declararà
+    - declararam
+    - declararatz
+    - declararàn
+    futur anterior:
+    - aurè declarat
+    - auràs declarat
+    - aurà declarat
+    - aurem declarat
+    - auretz declarat
+    - auràn declarat
+  subjunctiu:
+    present:
+    - declararia
+    - declararies
+    - declararie
+    - declararíem
+    - declararíetz
+    - declararien
+    passat compausat:
+    - auria declarat
+    - auries declarat
+    - aurie declarat
+    - auríem declarat
+    - auríetz declarat
+    - aurien declarat
+  imperatiu:
+    present:
+    - declara
+    - declares
+    - declare
+    - declarem
+    - declaretz
+    - declaren
+    passat compausat:
+    - aja declarat
+    - ages declarat
+    - age declarat
+    - ajam declarat
+    - ajatz declarat
+    - agen declarat
+    imperfècte:
+    - declarèssa
+    - declarèsses
+    - declarèsse
+    - declarèssem
+    - declarèssetz
+    - declarèssen
+    plus-que-perfècte:
+    - auessa declarat
+    - auesses declarat
+    - auesse declarat
+    - auéssem declarat
+    - auéssetz declarat
+    - auessen declarat
+notes: ''

@@ -1,0 +1,105 @@
+verb: alugar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - alugui
+    - alugues
+    - alugue
+    - alugam
+    - alugatz
+    - aluguen
+    passat compausat:
+    - è alugat
+    - as alugat
+    - a alugat
+    - auem alugat
+    - auetz alugat
+    - an alugat
+    imperfècte:
+    - alugaua o alugava
+    - alugaues o alugaves
+    - alugaue o alugave
+    - alugàuem o alugàvem
+    - alugàuetz o alugàvetz
+    - alugauen o alugaven
+    plus-que-perfècte:
+    - auia alugat
+    - auies alugat
+    - auie alugat
+    - auíem alugat
+    - auíetz alugat
+    - auien alugat
+    preterit:
+    - aluguè
+    - aluguès o aluguères
+    - aluguèc
+    - aluguèm
+    - aluguètz
+    - aluguèren
+    preterit anterior:
+    - auí alugat
+    - auís alugat
+    - auec alugat
+    - auérem alugat
+    - auéretz alugat
+    - auren alugat
+    futur:
+    - alugarè
+    - alugaràs
+    - alugarà
+    - alugaram
+    - alugaratz
+    - alugaràn
+    futur anterior:
+    - aurè alugat
+    - auràs alugat
+    - aurà alugat
+    - aurem alugat
+    - auretz alugat
+    - auràn alugat
+  subjunctiu:
+    present:
+    - alugaria
+    - alugaries
+    - alugarie
+    - alugaríem
+    - alugaríetz
+    - alugarien
+    passat compausat:
+    - auria alugat
+    - auries alugat
+    - aurie alugat
+    - auríem alugat
+    - auríetz alugat
+    - aurien alugat
+  imperatiu:
+    present:
+    - aluga
+    - alugues
+    - alugue
+    - aluguem
+    - aluguetz
+    - aluguen
+    passat compausat:
+    - aja alugat
+    - ages alugat
+    - age alugat
+    - ajam alugat
+    - ajatz alugat
+    - agen alugat
+    imperfècte:
+    - aluguèssa
+    - aluguèsses
+    - aluguèsse
+    - aluguèssem
+    - aluguèssetz
+    - aluguèssen
+    plus-que-perfècte:
+    - auessa alugat
+    - auesses alugat
+    - auesse alugat
+    - auéssem alugat
+    - auéssetz alugat
+    - auessen alugat
+notes: ''

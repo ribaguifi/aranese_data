@@ -1,0 +1,105 @@
+verb: intoxicar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - intoxiqui
+    - intoxiques
+    - intoxique
+    - intoxicam
+    - intoxicatz
+    - intoxiquen
+    passat compausat:
+    - è intoxicat
+    - as intoxicat
+    - a intoxicat
+    - auem intoxicat
+    - auetz intoxicat
+    - an intoxicat
+    imperfècte:
+    - intoxicaua o intoxicava
+    - intoxicaues o intoxicaves
+    - intoxicaue o intoxicave
+    - intoxicàuem o intoxicàvem
+    - intoxicàuetz o intoxicàvetz
+    - intoxicauen o intoxicaven
+    plus-que-perfècte:
+    - auia intoxicat
+    - auies intoxicat
+    - auie intoxicat
+    - auíem intoxicat
+    - auíetz intoxicat
+    - auien intoxicat
+    preterit:
+    - intoxiquè
+    - intoxiquès o intoxiquères
+    - intoxiquèc
+    - intoxiquèrem
+    - intoxiquèretz
+    - intoxiquèren
+    preterit anterior:
+    - auí intoxicat
+    - auís intoxicat
+    - auec intoxicat
+    - auérem intoxicat
+    - auéretz intoxicat
+    - auren intoxicat
+    futur:
+    - intoxicarè
+    - intoxicaràs
+    - intoxicarà
+    - intoxicaram
+    - intoxicaratz
+    - intoxicaràn
+    futur anterior:
+    - aurè intoxicat
+    - auràs intoxicat
+    - aurà intoxicat
+    - aurem intoxicat
+    - auretz intoxicat
+    - auràn intoxicat
+  subjunctiu:
+    present:
+    - intoxicaria
+    - intoxicaries
+    - intoxicarie
+    - intoxicaríem
+    - intoxicaríetz
+    - intoxicarien
+    passat compausat:
+    - auria intoxicat
+    - auries intoxicat
+    - aurie intoxicat
+    - auríem intoxicat
+    - auríetz intoxicat
+    - aurien intoxicat
+  imperatiu:
+    present:
+    - intoxica
+    - intoxiques
+    - intoxique
+    - intoxiquem
+    - intoxiquetz
+    - intoxiquen
+    passat compausat:
+    - aja intoxicat
+    - ages intoxicat
+    - age intoxicat
+    - ajam intoxicat
+    - ajatz intoxicat
+    - agen intoxicat
+    imperfècte:
+    - intoxiquèssa
+    - intoxiquèsses
+    - intoxiquèsse
+    - intoxiquèssem
+    - intoxiquèssetz
+    - intoxiquèssen
+    plus-que-perfècte:
+    - auessa intoxicat
+    - auesses intoxicat
+    - auesse intoxicat
+    - auéssem intoxicat
+    - auéssetz intoxicat
+    - auessen intoxicat
+notes: ''

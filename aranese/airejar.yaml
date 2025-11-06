@@ -1,0 +1,105 @@
+verb: airejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - airegi
+    - aireges
+    - airege
+    - airejam
+    - airejatz
+    - airegen
+    passat compausat:
+    - è airejat
+    - as airejat
+    - a airejat
+    - auem airejat
+    - auetz airejat
+    - an airejat
+    imperfècte:
+    - airejaua o airejava
+    - airejaues o airejaves
+    - airejaue o airejave
+    - airejàuem o airejàvem
+    - airejàuetz o airejàvetz
+    - airejauen o airejaven
+    plus-que-perfècte:
+    - auia airejat
+    - auies airejat
+    - auie airejat
+    - auíem airejat
+    - auíetz airejat
+    - auien airejat
+    preterit:
+    - airegè
+    - airegès o airegères
+    - airegèc
+    - airegèrem
+    - airegèretz
+    - airegèren
+    preterit anterior:
+    - auí airejat
+    - auís airejat
+    - auec airejat
+    - auérem airejat
+    - auéretz airejat
+    - auren airejat
+    futur:
+    - airejarè
+    - airejaràs
+    - airejarà
+    - airejaram
+    - airejaratz
+    - airejaràn
+    futur anterior:
+    - aurè airejat
+    - auràs airejat
+    - aurà airejat
+    - aurem airejat
+    - auretz airejat
+    - auràn airejat
+  subjunctiu:
+    present:
+    - airejaria
+    - airejaries
+    - airejarie
+    - airejaríem
+    - airejaríetz
+    - airejarien
+    passat compausat:
+    - auria airejat
+    - auries airejat
+    - aurie airejat
+    - auríem airejat
+    - auríetz airejat
+    - aurien airejat
+  imperatiu:
+    present:
+    - aireja
+    - aireges
+    - airege
+    - airegem
+    - airegetz
+    - airegen
+    passat compausat:
+    - aja airejat
+    - ages airejat
+    - age airejat
+    - ajam airejat
+    - ajatz airejat
+    - agen airejat
+    imperfècte:
+    - airegèssa
+    - airegèsses
+    - airegèsse
+    - airegèssem
+    - airegèssetz
+    - airegèssen
+    plus-que-perfècte:
+    - auessa airejat
+    - auesses airejat
+    - auesse airejat
+    - auéssem airejat
+    - auéssetz airejat
+    - auessen airejat
+notes: ''

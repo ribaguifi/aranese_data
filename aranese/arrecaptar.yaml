@@ -1,0 +1,105 @@
+verb: arrecaptar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - arrecapti
+    - arrecaptes
+    - arrecapte
+    - arrecaptam
+    - arrecaptatz
+    - arrecapten
+    passat compausat:
+    - è arrecaptat
+    - as arrecaptat
+    - a arrecaptat
+    - auem arrecaptat
+    - auetz arrecaptat
+    - an arrecaptat
+    imperfècte:
+    - arrecaptaua o arrecaptava
+    - arrecaptaues o arrecaptaves
+    - arrecaptaue o arrecaptave
+    - arrecaptàuem o arrecaptàvem
+    - arrecaptàuetz o arrecaptàvetz
+    - arrecaptauen o arrecaptaven
+    plus-que-perfècte:
+    - auia arrecaptat
+    - auies arrecaptat
+    - auie arrecaptat
+    - auíem arrecaptat
+    - auíetz arrecaptat
+    - auien arrecaptat
+    preterit:
+    - arrecaptè
+    - arrecaptès o arrecaptères
+    - arrecaptèc
+    - arrecaptèrem
+    - arrecaptèretz
+    - arrecaptèren
+    preterit anterior:
+    - auí arrecaptat
+    - auís arrecaptat
+    - auec arrecaptat
+    - auérem arrecaptat
+    - auéretz arrecaptat
+    - auren arrecaptat
+    futur:
+    - arrecaptarè
+    - arrecaptaràs
+    - arrecaptarà
+    - arrecaptaram
+    - arrecaptaratz
+    - arrecaptaràn
+    futur anterior:
+    - aurè arrecaptat
+    - auràs arrecaptat
+    - aurà arrecaptat
+    - aurem arrecaptat
+    - auretz arrecaptat
+    - auràn arrecaptat
+  subjunctiu:
+    present:
+    - arrecaptaria
+    - arrecaptaries
+    - arrecaptarie
+    - arrecaptaríem
+    - arrecaptaríetz
+    - arrecaptarien
+    passat compausat:
+    - auria arrecaptat
+    - auries arrecaptat
+    - aurie arrecaptat
+    - auríem arrecaptat
+    - auríetz arrecaptat
+    - aurien arrecaptat
+  imperatiu:
+    present:
+    - arrecapta
+    - arrecaptes
+    - arrecapte
+    - arrecaptem
+    - arrecaptetz
+    - arrecapten
+    passat compausat:
+    - aja arrecaptat
+    - ages arrecaptat
+    - age arrecaptat
+    - ajam arrecaptat
+    - ajatz arrecaptat
+    - agen arrecaptat
+    imperfècte:
+    - arrecaptèssa
+    - arrecaptèsses
+    - arrecaptèsse
+    - arrecaptèssem
+    - arrecaptèssetz
+    - arrecaptèssen
+    plus-que-perfècte:
+    - auessa arrecaptat
+    - auesses arrecaptat
+    - auesse arrecaptat
+    - auéssem arrecaptat
+    - auéssetz arrecaptat
+    - auessen arrecaptat
+notes: ''

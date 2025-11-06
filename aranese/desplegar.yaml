@@ -1,0 +1,105 @@
+verb: desplegar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desplegui
+    - desplegues
+    - desplegue
+    - desplegam
+    - desplegatz
+    - despleguen
+    passat compausat:
+    - è desplegat
+    - as desplegat
+    - a desplegat
+    - auem desplegat
+    - auetz desplegat
+    - an desplegat
+    imperfècte:
+    - desplegaua o desplegava
+    - desplegaues o desplegaves
+    - desplegaue o desplegave
+    - desplegàuem o desplegàvem
+    - desplegàuetz o desplegàvetz
+    - desplegauen o desplegaven
+    plus-que-perfècte:
+    - auia desplegat
+    - auies desplegat
+    - auie desplegat
+    - auíem desplegat
+    - auíetz desplegat
+    - auien desplegat
+    preterit:
+    - despleguè
+    - despleguès o despleguères
+    - despleguèc
+    - despleguèrem
+    - despleguèretz
+    - despleguèren
+    preterit anterior:
+    - auí desplegat
+    - auís desplegat
+    - auec desplegat
+    - auérem desplegat
+    - auéretz desplegat
+    - auren desplegat
+    futur:
+    - desplegarè
+    - desplegaràs
+    - desplegarà
+    - desplegaram
+    - desplegaratz
+    - desplegaràn
+    futur anterior:
+    - aurè desplegat
+    - auràs desplegat
+    - aurà desplegat
+    - aurem desplegat
+    - auretz desplegat
+    - auràn desplegat
+  subjunctiu:
+    present:
+    - desplegaria
+    - desplegaries
+    - desplegarie
+    - desplegaríem
+    - desplegaríetz
+    - desplegarien
+    passat compausat:
+    - auria desplegat
+    - auries desplegat
+    - aurie desplegat
+    - auríem desplegat
+    - auríetz desplegat
+    - aurien desplegat
+  imperatiu:
+    present:
+    - desplega
+    - desplegues
+    - desplegue
+    - despleguem
+    - despleguetz
+    - despleguen
+    passat compausat:
+    - aja desplegat
+    - ages desplegat
+    - age desplegat
+    - ajam desplegat
+    - ajatz desplegat
+    - agen desplegat
+    imperfècte:
+    - despleguèssa
+    - despleguèsses
+    - despleguèsse
+    - despleguèssem
+    - despleguèssetz
+    - despleguèssen
+    plus-que-perfècte:
+    - auessa desplegat
+    - auesses desplegat
+    - auesse desplegat
+    - auéssem desplegat
+    - auéssetz desplegat
+    - auessen desplegat
+notes: ''

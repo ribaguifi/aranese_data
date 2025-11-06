@@ -1,0 +1,105 @@
+verb: pujar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pugi
+    - puges
+    - puge
+    - pujam
+    - pujatz
+    - pugen
+    passat compausat:
+    - è pujat
+    - as pujat
+    - a pujat
+    - auem pujat
+    - auetz pujat
+    - an pujat
+    imperfècte:
+    - pujaua o pujava
+    - pujaues o pujaves
+    - pujaue o pujave
+    - pujàuem o pujàvem
+    - pujàuetz o pujàvetz
+    - pujauen o pujaven
+    plus-que-perfècte:
+    - auia pujat
+    - auies pujat
+    - auie pujat
+    - auíem pujat
+    - auíetz pujat
+    - auien pujat
+    preterit:
+    - pugè
+    - pugès o pugères
+    - pugèc
+    - pugèrem
+    - pugèretz
+    - pugèren
+    preterit anterior:
+    - auí pujat
+    - auís pujat
+    - auec pujat
+    - auérem pujat
+    - auéretz pujat
+    - auren pujat
+    futur:
+    - pujarè
+    - pujaràs
+    - pujarà
+    - pujaram
+    - pujaratz
+    - pujaràn
+    futur anterior:
+    - aurè pujat
+    - auràs pujat
+    - aurà pujat
+    - aurem pujat
+    - auretz pujat
+    - auràn pujat
+  subjunctiu:
+    present:
+    - pujaria
+    - pujaries
+    - pujarie
+    - pujaríem
+    - pujaríetz
+    - pujarien
+    passat compausat:
+    - auria pujat
+    - auries pujat
+    - aurie pujat
+    - auríem pujat
+    - auríetz pujat
+    - aurien pujat
+  imperatiu:
+    present:
+    - puja
+    - puges
+    - puge
+    - pugem
+    - pugetz
+    - pugen
+    passat compausat:
+    - aja pujat
+    - ages pujat
+    - age pujat
+    - ajam pujat
+    - ajatz pujat
+    - agen pujat
+    imperfècte:
+    - pugèssa
+    - pugèsses
+    - pugèsse
+    - pugèssem
+    - pugèssetz
+    - pugèssen
+    plus-que-perfècte:
+    - auessa pujat
+    - auesses pujat
+    - auesse pujat
+    - auéssem pujat
+    - auéssetz pujat
+    - auessen pujat
+notes: ''

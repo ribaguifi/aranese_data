@@ -1,0 +1,105 @@
+verb: insensibilizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - insensibilizi
+    - insensibilizes
+    - insensibilize
+    - insensibilizam
+    - insensibilizatz
+    - insensibilizen
+    passat compausat:
+    - è insensibilizat
+    - as insensibilizat
+    - a insensibilizat
+    - auem insensibilizat
+    - auetz insensibilizat
+    - an insensibilizat
+    imperfècte:
+    - insensibilizaua o insensibilizava
+    - insensibilizaues o insensibilizaves
+    - insensibilizaue o insensibilizave
+    - insensibilizàuem o insensibilizàvem
+    - insensibilizàuetz o insensibilizàvetz
+    - insensibilizauen o insensibilizaven
+    plus-que-perfècte:
+    - auia insensibilizat
+    - auies insensibilizat
+    - auie insensibilizat
+    - auíem insensibilizat
+    - auíetz insensibilizat
+    - auien insensibilizat
+    preterit:
+    - insensibilizè
+    - insensibilizès o insensibilizères
+    - insensibilizèc
+    - insensibilizèrem
+    - insensibilizèretz
+    - insensibilizèren
+    preterit anterior:
+    - auí insensibilizat
+    - auís insensibilizat
+    - auec insensibilizat
+    - auérem insensibilizat
+    - auéretz insensibilizat
+    - auren insensibilizat
+    futur:
+    - insensibilizarè
+    - insensibilizaràs
+    - insensibilizarà
+    - insensibilizaram
+    - insensibilizaratz
+    - insensibilizaràn
+    futur anterior:
+    - aurè insensibilizat
+    - auràs insensibilizat
+    - aurà insensibilizat
+    - aurem insensibilizat
+    - auretz insensibilizat
+    - auràn insensibilizat
+  subjunctiu:
+    present:
+    - insensibilizaria
+    - insensibilizaries
+    - insensibilizarie
+    - insensibilizaríem
+    - insensibilizaríetz
+    - insensibilizarien
+    passat compausat:
+    - auria insensibilizat
+    - auries insensibilizat
+    - aurie insensibilizat
+    - auríem insensibilizat
+    - auríetz insensibilizat
+    - aurien insensibilizat
+  imperatiu:
+    present:
+    - insensibiliza
+    - insensibilizes
+    - insensibilize
+    - insensibilizem
+    - insensibilizetz
+    - insensibilizen
+    passat compausat:
+    - aja insensibilizat
+    - ages insensibilizat
+    - age insensibilizat
+    - ajam insensibilizat
+    - ajatz insensibilizat
+    - agen insensibilizat
+    imperfècte:
+    - insensibilizèssa
+    - insensibilizèsses
+    - insensibilizèsse
+    - insensibilizèssem
+    - insensibilizèssetz
+    - insensibilizèssen
+    plus-que-perfècte:
+    - auessa insensibilizat
+    - auesses insensibilizat
+    - auesse insensibilizat
+    - auéssem insensibilizat
+    - auéssetz insensibilizat
+    - auessen insensibilizat
+notes: ''

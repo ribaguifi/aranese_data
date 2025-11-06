@@ -1,0 +1,105 @@
+verb: reelegir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - reelegisqui
+    - reelegisses
+    - reelegís
+    - reelegim
+    - reelegitz
+    - reelegissen
+    passat compausat:
+    - è reelegit
+    - as reelegit
+    - a reelegit
+    - auem reelegit
+    - auetz reelegit
+    - an reelegit
+    imperfècte:
+    - reelegia o reelegiva
+    - reelegies o reelegives
+    - reelegie o reelegive
+    - reelegíem o reelegívem
+    - reelegíetz o reelegívetz
+    - reelegien o reelegiven
+    plus-que-perfècte:
+    - auia reelegit
+    - auies reelegit
+    - auie reelegit
+    - auíem reelegit
+    - auíetz reelegit
+    - auien reelegit
+    preterit:
+    - reelegí
+    - reelegís o reelegires
+    - reelegic
+    - reelegírem
+    - reelegíretz
+    - reelegiren
+    preterit anterior:
+    - auí reelegit
+    - auís reelegit
+    - auec reelegit
+    - auérem reelegit
+    - auéretz reelegit
+    - auren reelegit
+    futur:
+    - reelegirè
+    - reelegiràs
+    - reelegirà
+    - reelegiram
+    - reelegiratz
+    - reelegiràn
+    futur anterior:
+    - aurè reelegit
+    - auràs reelegit
+    - aurà reelegit
+    - aurem reelegit
+    - auretz reelegit
+    - auràn reelegit
+  imperatiu:
+    present:
+    - reelegisca
+    - reelegisques
+    - reelegisque
+    - reelegigam
+    - reelegigatz
+    - reelegisquen
+    passat compausat:
+    - aja reelegit
+    - ages reelegit
+    - age reelegit
+    - ajam reelegit
+    - ajatz reelegit
+    - agen reelegit
+    imperfècte:
+    - reelegissa
+    - reelegisses
+    - reelegisse
+    - reelegíssem
+    - reelegíssetz
+    - reelegissen
+    plus-que-perfècte:
+    - auessa reelegit
+    - auesses reelegit
+    - auesse reelegit
+    - auéssem reelegit
+    - auéssetz reelegit
+    - auessen reelegit
+  subjunctiu:
+    present:
+    - reelegiria
+    - reelegiries
+    - reelegirie
+    - reelegiríem
+    - reelegiríetz
+    - reelegirien
+    passat compausat:
+    - auria reelegit
+    - auries reelegit
+    - aurie reelegit
+    - auríem reelegit
+    - auríetz reelegit
+    - aurien reelegit
+notes: ''

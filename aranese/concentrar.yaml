@@ -1,0 +1,105 @@
+verb: concentrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - concentri
+    - concentres
+    - concentre
+    - concentram
+    - concentratz
+    - concentren
+    passat compausat:
+    - è concentrat
+    - as concentrat
+    - a concentrat
+    - auem concentrat
+    - auetz concentrat
+    - an concentrat
+    imperfècte:
+    - concentraua o concentrava
+    - concentraues o concentraves
+    - concentraue o concentrave
+    - concentràuem o concentràvem
+    - concentràuetz o concentràvetz
+    - concentrauen o concentraven
+    plus-que-perfècte:
+    - auia concentrat
+    - auies concentrat
+    - auie concentrat
+    - auíem concentrat
+    - auíetz concentrat
+    - auien concentrat
+    preterit:
+    - concentrè
+    - concentrès o concentrères
+    - concentrèc
+    - concentrèrem
+    - concentrèretz
+    - concentrèren
+    preterit anterior:
+    - auí concentrat
+    - auís concentrat
+    - auec concentrat
+    - auérem concentrat
+    - auéretz concentrat
+    - auren concentrat
+    futur:
+    - concentrarè
+    - concentraràs
+    - concentrarà
+    - concentraram
+    - concentraratz
+    - concentraràn
+    futur anterior:
+    - aurè concentrat
+    - auràs concentrat
+    - aurà concentrat
+    - aurem concentrat
+    - auretz concentrat
+    - auràn concentrat
+  subjunctiu:
+    present:
+    - concentraria
+    - concentraries
+    - concentrarie
+    - concentraríem
+    - concentraríetz
+    - concentrarien
+    passat compausat:
+    - auria concentrat
+    - auries concentrat
+    - aurie concentrat
+    - auríem concentrat
+    - auríetz concentrat
+    - aurien concentrat
+  imperatiu:
+    present:
+    - concentra
+    - concentres
+    - concentre
+    - concentrem
+    - concentretz
+    - concentren
+    passat compausat:
+    - aja concentrat
+    - ages concentrat
+    - age concentrat
+    - ajam concentrat
+    - ajatz concentrat
+    - agen concentrat
+    imperfècte:
+    - concentrèssa
+    - concentrèsses
+    - concentrèsse
+    - concentrèssem
+    - concentrèssetz
+    - concentrèssen
+    plus-que-perfècte:
+    - auessa concentrat
+    - auesses concentrat
+    - auesse concentrat
+    - auéssem concentrat
+    - auéssetz concentrat
+    - auessen concentrat
+notes: ''

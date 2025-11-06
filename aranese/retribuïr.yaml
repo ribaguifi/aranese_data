@@ -1,0 +1,105 @@
+verb: retribuïr
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - retribuïsqui
+    - retribuïsses
+    - retribuís
+    - retribuïm
+    - retribuïtz
+    - retribuïssen
+    passat compausat:
+    - è retribuït
+    - as retribuït
+    - a retribuït
+    - auem retribuït
+    - auetz retribuït
+    - an retribuït
+    imperfècte:
+    - retribuïa o retribuïva
+    - retribuïes o retribuïves
+    - retribuïe o retribuïve
+    - retribuíem o retribuívem
+    - retribuíetz o retribuívetz
+    - retribuïen o retribuïven
+    plus-que-perfècte:
+    - auia retribuït
+    - auies retribuït
+    - auie retribuït
+    - auíem retribuït
+    - auíetz retribuït
+    - auien retribuït
+    preterit:
+    - retribuí
+    - retribuís o retribuïres
+    - retribuïc
+    - retribuírem
+    - retribuíretz
+    - retribuïren
+    preterit anterior:
+    - auí retribuït
+    - auís retribuït
+    - auec retribuït
+    - auérem retribuït
+    - auéretz retribuït
+    - auren retribuït
+    futur:
+    - retribuïré
+    - retribuïràs
+    - retribuïrà
+    - retribuïram
+    - retribuïratz
+    - retribuïràn
+    futur anterior:
+    - aurè retribuït
+    - auràs retribuït
+    - aurà retribuït
+    - aurem retribuït
+    - auretz retribuït
+    - auràn retribuït
+  subjunctiu:
+    present:
+    - retribuïria
+    - retribuïries
+    - retribuïrie
+    - retribuïríem
+    - retribuïríetz
+    - retribuïrien
+    passat compausat:
+    - auria retribuït
+    - auries retribuït
+    - aurie retribuït
+    - auríem retribuït
+    - auríetz retribuït
+    - aurien retribuït
+  imperatiu:
+    present:
+    - retribuïsca
+    - retribuïsques
+    - retribuïsque
+    - retribuïsgam
+    - retribuïsgatz
+    - retribuïsquen
+    passat compausat:
+    - aja retribuït
+    - ages retribuït
+    - age retribuït
+    - ajam retribuït
+    - ajatz retribuït
+    - agen retribuït
+    imperfècte:
+    - retribuïssa
+    - retribuïsses
+    - retribuïsse
+    - retribuíssem
+    - retribuíssetz
+    - retribuïssen
+    plus-que-perfècte:
+    - auessa retribuït
+    - auesses retribuït
+    - auesse retribuït
+    - auéssem retribuït
+    - auéssetz retribuït
+    - auessen retribuït
+notes: ''

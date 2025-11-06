@@ -1,0 +1,105 @@
+verb: excludir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - excludisqui
+    - excludisses
+    - excludís
+    - excludim
+    - excluditz
+    - excludissen
+    passat compausat:
+    - è excludit
+    - as excludit
+    - a excludit
+    - auem excludit
+    - auetz excludit
+    - an excludit
+    imperfècte:
+    - excludia o excludiva
+    - excludies o excludives
+    - excludie o excludive
+    - excludíem o excludívem
+    - excludíetz o excludívetz
+    - excludien o excludiven
+    plus-que-perfècte:
+    - auia excludit
+    - auies excludit
+    - auie excludit
+    - auíem excludit
+    - auíetz excludit
+    - auien excludit
+    preterit:
+    - excludí
+    - excludís o excludires
+    - excludic
+    - excludírem
+    - excludíretz
+    - excludiren
+    preterit anterior:
+    - auí excludit
+    - auís excludit
+    - auec excludit
+    - auérem excludit
+    - auéretz excludit
+    - auren excludit
+    futur:
+    - excludirè
+    - excludiràs
+    - excludirà
+    - excludiram
+    - excludiratz
+    - excludiràn
+    futur anterior:
+    - aurè excludit
+    - auràs excludit
+    - aurà excludit
+    - aurem excludit
+    - auretz excludit
+    - auràn excludit
+  subjunctiu:
+    present:
+    - excludiria
+    - excludiries
+    - excludirie
+    - excludiríem
+    - excludiríetz
+    - excludirien
+    passat compausat:
+    - auria excludit
+    - auries excludit
+    - aurie excludit
+    - auríem excludit
+    - auríetz excludit
+    - aurien excludit
+  imperatiu:
+    present:
+    - excludisca
+    - excludisques
+    - excludisque
+    - excludigam
+    - excludigatz
+    - excludisquen
+    passat compausat:
+    - aja excludit
+    - ages excludit
+    - age excludit
+    - ajam excludit
+    - ajatz excludit
+    - agen excludit
+    imperfècte:
+    - excludissa
+    - excludisses
+    - excludisse
+    - excludíssem
+    - excludíssetz
+    - excludissen
+    plus-que-perfècte:
+    - auessa excludit
+    - auesses excludit
+    - auesse excludit
+    - auéssem excludit
+    - auéssetz excludit
+    - auessen excludit
+notes: ''

@@ -1,0 +1,105 @@
+verb: bauassejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - bauassegi
+    - bauasseges
+    - bauassege
+    - bauassejam
+    - bauassejatz
+    - bauassegen
+    passat compausat:
+    - è bauassejat
+    - as bauassejat
+    - a bauassejat
+    - auem bauassejat
+    - auetz bauassejat
+    - an bauassejat
+    imperfècte:
+    - bauassejaua o bauassejava
+    - bauassejaues o bauassejaves
+    - bauassejaue o bauassejave
+    - bauassejàuem o bauassejàvem
+    - bauassejàuetz o bauassejàvetz
+    - bauassejauen o bauassejaven
+    plus-que-perfècte:
+    - auia bauassejat
+    - auies bauassejat
+    - auie bauassejat
+    - auíem bauassejat
+    - auíetz bauassejat
+    - auien bauassejat
+    preterit:
+    - bauassegè
+    - bauassegès o bauassegères
+    - bauassegèc
+    - bauassegèrem
+    - bauassegèretz
+    - bauassegèren
+    preterit anterior:
+    - auí bauassejat
+    - auís bauassejat
+    - auec bauassejat
+    - auérem bauassejat
+    - auéretz bauassejat
+    - auren bauassejat
+    futur:
+    - bauassejarè
+    - bauassejaràs
+    - bauassejarà
+    - bauassejaram
+    - bauassejaratz
+    - bauassejaràn
+    futur anterior:
+    - aurè bauassejat
+    - auràs bauassejat
+    - aurà bauassejat
+    - aurem bauassejat
+    - auretz bauassejat
+    - auràn bauassejat
+  subjunctiu:
+    present:
+    - bauassejaria
+    - bauassejaries
+    - bauassejarie
+    - bauassejaríem
+    - bauassejaríetz
+    - bauassejarien
+    passat compausat:
+    - auria bauassejat
+    - auries bauassejat
+    - aurie bauassejat
+    - auríem bauassejat
+    - auríetz bauassejat
+    - aurien bauassejat
+  imperatiu:
+    present:
+    - bauasseja
+    - bauasseges
+    - bauassege
+    - bauassegem
+    - bauassegetz
+    - bauassegen
+    passat compausat:
+    - aja bauassejat
+    - ages bauassejat
+    - age bauassejat
+    - ajam bauassejat
+    - ajatz bauassejat
+    - agen bauassejat
+    imperfècte:
+    - bauassegèssa
+    - bauassegèsses
+    - bauassegèsse
+    - bauassegèssem
+    - bauassegèssetz
+    - bauassegèssen
+    plus-que-perfècte:
+    - auessa bauassejat
+    - auesses bauassejat
+    - auesse bauassejat
+    - auéssem bauassejat
+    - auéssetz bauassejat
+    - auessen bauassejat
+notes: ''

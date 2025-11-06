@@ -1,0 +1,105 @@
+verb: persistir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - persistisqui
+    - persistisses
+    - persistís
+    - persistim
+    - persistitz
+    - persistissen
+    passat compausat:
+    - è persistit
+    - as persistit
+    - a persistit
+    - auem persistit
+    - auetz persistit
+    - an persistit
+    imperfècte:
+    - persistia o persistiva
+    - persisties o persistives
+    - persistie o persistive
+    - persistíem o persistívem
+    - persistíetz o persistívetz
+    - persistien o persistiven
+    plus-que-perfècte:
+    - auia persistit
+    - auies persistit
+    - auie persistit
+    - auíem persistit
+    - auíetz persistit
+    - auien persistit
+    preterit:
+    - persistí
+    - persistís o persistires
+    - persistic
+    - persistírem
+    - persistíretz
+    - persistiren
+    preterit anterior:
+    - auí persistit
+    - auís persistit
+    - auec persistit
+    - auérem persistit
+    - auéretz persistit
+    - auren persistit
+    futur:
+    - persistirè
+    - persistiràs
+    - persistirà
+    - persistiram
+    - persistiratz
+    - persistiràn
+    futur anterior:
+    - aurè persistit
+    - auràs persistit
+    - aurà persistit
+    - aurem persistit
+    - auretz persistit
+    - auràn persistit
+  subjunctiu:
+    present:
+    - persistiria
+    - persistiries
+    - persistirie
+    - persistiríem
+    - persistiríetz
+    - persistirien
+    passat compausat:
+    - auria persistit
+    - auries persistit
+    - aurie persistit
+    - auríem persistit
+    - auríetz persistit
+    - aurien persistit
+  imperatiu:
+    present:
+    - persistisca
+    - persistisques
+    - persistisque
+    - persistigam
+    - persistigatz
+    - persistisquen
+    passat compausat:
+    - aja persistit
+    - ages persistit
+    - age persistit
+    - ajam persistit
+    - ajatz persistit
+    - agen persistit
+    imperfècte:
+    - persistissa
+    - persistisses
+    - persistisse
+    - persistíssem
+    - persistíssetz
+    - persistissen
+    plus-que-perfècte:
+    - auessa persistit
+    - auesses persistit
+    - auesse persistit
+    - auéssem persistit
+    - auéssetz persistit
+    - auessen persistit
+notes: ''

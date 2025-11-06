@@ -1,0 +1,105 @@
+verb: perir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - perisqui
+    - perisses
+    - perís
+    - perim
+    - peritz
+    - perissen
+    passat compausat:
+    - è perit
+    - as perit
+    - a perit
+    - auem perit
+    - auetz perit
+    - an perit
+    imperfècte:
+    - peria o periva
+    - peries o perives
+    - perie o perive
+    - períem o perívem
+    - períetz o perívetz
+    - perien o periven
+    plus-que-perfècte:
+    - auia perit
+    - auies perit
+    - auie perit
+    - auíem perit
+    - auíetz perit
+    - auien perit
+    preterit:
+    - perí
+    - perís o perires
+    - peric
+    - perírem
+    - períretz
+    - periren
+    preterit anterior:
+    - auí perit
+    - auís perit
+    - auec perit
+    - auérem perit
+    - auéretz perit
+    - auren perit
+    futur:
+    - perirè
+    - periràs
+    - perirà
+    - periram
+    - periratz
+    - periràn
+    futur anterior:
+    - aurè perit
+    - auràs perit
+    - aurà perit
+    - aurem perit
+    - auretz perit
+    - auràn perit
+  subjunctiu:
+    present:
+    - periria
+    - periries
+    - peririe
+    - periríem
+    - periríetz
+    - peririen
+    passat compausat:
+    - auria perit
+    - auries perit
+    - aurie perit
+    - auríem perit
+    - auríetz perit
+    - aurien perit
+  imperatiu:
+    present:
+    - perisca
+    - perisques
+    - perisque
+    - perigam
+    - perigatz
+    - perisquen
+    passat compausat:
+    - aja perit
+    - ages perit
+    - age perit
+    - ajam perit
+    - ajatz perit
+    - agen perit
+    imperfècte:
+    - perissa
+    - perisses
+    - perisse
+    - períssem
+    - períssetz
+    - perissen
+    plus-que-perfècte:
+    - auessa perit
+    - auesses perit
+    - auesse perit
+    - auéssem perit
+    - auéssetz perit
+    - auessen perit
+notes: ''

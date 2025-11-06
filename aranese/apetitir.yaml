@@ -1,0 +1,105 @@
+verb: apetitir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - apetitisqui
+    - apetitisses
+    - apetitís
+    - apetitim
+    - apetititz
+    - apetitissen
+    passat compausat:
+    - è apetitit
+    - as apetitit
+    - a apetitit
+    - auem apetitit
+    - auetz apetitit
+    - an apetitit
+    imperfècte:
+    - apetitia o apetitiva
+    - apetities o apetitives
+    - apetitie o apetitive
+    - apetitíem o apetitívem
+    - apetitíetz o apetitívetz
+    - apetitien o apetitiven
+    plus-que-perfècte:
+    - auia apetitit
+    - auies apetitit
+    - auie apetitit
+    - auíem apetitit
+    - auíetz apetitit
+    - auien apetitit
+    preterit:
+    - apetití
+    - apetitís o apetitires
+    - apetitic
+    - apetitírem
+    - apetitíretz
+    - apetitiren
+    preterit anterior:
+    - auí apetitit
+    - auís apetitit
+    - auec apetitit
+    - auérem apetitit
+    - auéretz apetitit
+    - auren apetitit
+    futur:
+    - apetitirè
+    - apetitiràs
+    - apetitirà
+    - apetitiram
+    - apetitiratz
+    - apetitiràn
+    futur anterior:
+    - aurè apetitit
+    - auràs apetitit
+    - aurà apetitit
+    - aurem apetitit
+    - auretz apetitit
+    - auràn apetitit
+  subjunctiu:
+    present:
+    - apetitiria
+    - apetitiries
+    - apetitirie
+    - apetitiríem
+    - apetitiríetz
+    - apetitirien
+    passat compausat:
+    - auria apetitit
+    - auries apetitit
+    - aurie apetitit
+    - auríem apetitit
+    - auríetz apetitit
+    - aurien apetitit
+  imperatiu:
+    present:
+    - apetitisca
+    - apetitisques
+    - apetitisque
+    - apetitigam
+    - apetitigatz
+    - apetitisquen
+    passat compausat:
+    - aja apetitit
+    - ages apetitit
+    - age apetitit
+    - ajam apetitit
+    - ajatz apetitit
+    - agen apetitit
+    imperfècte:
+    - apetitissa
+    - apetitisses
+    - apetitisse
+    - apetitíssem
+    - apetitíssetz
+    - apetitissen
+    plus-que-perfècte:
+    - auessa apetitit
+    - auesses apetitit
+    - auesse apetitit
+    - auéssem apetitit
+    - auéssetz apetitit
+    - auessen apetitit
+notes: ''

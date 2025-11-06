@@ -1,0 +1,105 @@
+verb: bolegar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - bolegui
+    - bolegues
+    - bolegue
+    - bolegam
+    - bolegatz
+    - boleguen
+    passat compausat:
+    - è bolegat
+    - as bolegat
+    - a bolegat
+    - auem bolegat
+    - auetz bolegat
+    - an bolegat
+    imperfècte:
+    - bolegaua o bolegava
+    - bolegaues o bolegaves
+    - bolegaue o bolegave
+    - bolegàuem o bolegàvem
+    - bolegàuetz o bolegàvetz
+    - bolegauen o bolegaven
+    plus-que-perfècte:
+    - auia bolegat
+    - auies bolegat
+    - auie bolegat
+    - auíem bolegat
+    - auíetz bolegat
+    - auien bolegat
+    preterit:
+    - boleguè
+    - boleguès o boleguères
+    - boleguèc
+    - boleguèrem
+    - boleguèretz
+    - boleguèren
+    preterit anterior:
+    - auí bolegat
+    - auís bolegat
+    - auec bolegat
+    - auérem bolegat
+    - auéretz bolegat
+    - auren bolegat
+    futur:
+    - bolegarè
+    - bolegaràs
+    - bolegarà
+    - bolegaram
+    - bolegaratz
+    - bolegaràn
+    futur anterior:
+    - aurè bolegat
+    - auràs bolegat
+    - aurà bolegat
+    - aurem bolegat
+    - auretz bolegat
+    - auràn bolegat
+  subjunctiu:
+    present:
+    - bolegaria
+    - bolegaries
+    - bolegarie
+    - bolegaríem
+    - bolegaríetz
+    - bolegarien
+    passat compausat:
+    - auria bolegat
+    - auries bolegat
+    - aurie bolegat
+    - auríem bolegat
+    - auríetz bolegat
+    - aurien bolegat
+  imperatiu:
+    present:
+    - bolega
+    - bolegues
+    - bolegue
+    - boleguem
+    - boleguetz
+    - boleguen
+    passat compausat:
+    - aja bolegat
+    - ages bolegat
+    - age bolegat
+    - ajam bolegat
+    - ajatz bolegat
+    - agen bolegat
+    imperfècte:
+    - boleguèssa
+    - boleguèsses
+    - boleguèsse
+    - boleguèssem
+    - boleguèssetz
+    - boleguèssen
+    plus-que-perfècte:
+    - auessa bolegat
+    - auesses bolegat
+    - auesse bolegat
+    - auéssem bolegat
+    - auéssetz bolegat
+    - auessen bolegat
+notes: ''

@@ -1,0 +1,105 @@
+verb: abdicar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - abdiqui
+    - abdiques
+    - abdique
+    - abdicam
+    - abdicatz
+    - abdiquen
+    passat compausat:
+    - è abdicat
+    - as abdicat
+    - a abdicat
+    - auem abdicat
+    - auetz abdicat
+    - an abdicat
+    imperfècte:
+    - abdicaua o abdicava
+    - abdicaues o abdicaves
+    - abdicaue o abdicave
+    - abdicàuem o abdicàvem
+    - abdicàuetz o abdicàvetz
+    - abdicauen o abdicaven
+    plus-que-perfècte:
+    - auia abdicat
+    - auies abdicat
+    - auie abdicat
+    - auíem abdicat
+    - auíetz abdicat
+    - auien abdicat
+    preterit:
+    - abdiquè
+    - abdiquès o abdiquères
+    - abdiquèc
+    - abdiquèrem
+    - abdiquèretz
+    - abdiquèren
+    preterit anterior:
+    - auí abdicat
+    - auís abdicat
+    - auec abdicat
+    - auérem abdicat
+    - auéretz abdicat
+    - auren abdicat
+    futur:
+    - abdicarè
+    - abdicaràs
+    - abdicarà
+    - abdicaram
+    - abdicaratz
+    - abdicaràn
+    futur anterior:
+    - aurè abdicat
+    - auràs abdicat
+    - aurà abdicat
+    - aurem abdicat
+    - auretz abdicat
+    - auràn abdicat
+  subjunctiu:
+    present:
+    - abdicaria
+    - abdicaries
+    - abdicarie
+    - abdicaríem
+    - abdicaríetz
+    - abdicarien
+    passat compausat:
+    - auria abdicat
+    - auries abdicat
+    - aurie abdicat
+    - auríem abdicat
+    - auríetz abdicat
+    - aurien abdicat
+  imperatiu:
+    present:
+    - abdica
+    - abdiques
+    - abdique
+    - abdiquem
+    - abdiquetz
+    - abdiquen
+    passat compausat:
+    - aja abdicat
+    - ages abdicat
+    - age abdicat
+    - ajam abdicat
+    - ajatz abdicat
+    - agen abdicat
+    imperfècte:
+    - abdiquèssa
+    - abdiquèsses
+    - abdiquèsse
+    - abdiquèssem
+    - abdiquèssetz
+    - abdiquèssen
+    plus-que-perfècte:
+    - auessa abdicat
+    - auesses abdicat
+    - auesse abdicat
+    - auéssem abdicat
+    - auéssetz abdicat
+    - auessen abdicat
+notes: ''

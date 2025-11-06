@@ -1,0 +1,105 @@
+verb: queishar-se
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - me quèishi
+    - te quèishes
+    - se quèishe
+    - mos queisham
+    - vos queishatz
+    - se quèishen
+    passat compausat:
+    - m' è queishat
+    - t' as queishat
+    - s' a queishat
+    - mos auem queishat
+    - vos auetz queishat
+    - s' an queishat
+    imperfècte:
+    - me queishaua o queishava
+    - te queishaues o queishaves
+    - se queishaue o queishave
+    - mos queishàuem o queishàvem
+    - vos queishàuetz o queishàvetz
+    - se queishauen o queishaven
+    plus-que-perfècte:
+    - m' auia queishat
+    - t' auies queishat
+    - s' auie queishat
+    - mos auíem queishat
+    - vos auíetz queishat
+    - s' auien queishat
+    preterit:
+    - me queishè
+    - te queishès o queishères
+    - se queishèc
+    - mos queishèrem
+    - vos queishèretz
+    - se queishèren
+    preterit anterior:
+    - m' auí queishat
+    - t' auís queishat
+    - s' auec queishat
+    - mos auérem queishat
+    - vos auéretz queishat
+    - s' auren queishat
+    futur:
+    - me queisharè
+    - te queisharàs
+    - se queisharà
+    - mos queisharam
+    - vos queisharatz
+    - se queisharàn
+    futur anterior:
+    - m' aurè queishat
+    - t' auràs queishat
+    - s' aurà queishat
+    - mos aurem queishat
+    - vos auretz queishat
+    - s' auràn queishat
+  subjunctiu:
+    present:
+    - me queisharia
+    - te queisharies
+    - se queisharie
+    - mos queisharíem
+    - vos queisharíetz
+    - se queisharien
+    passat compausat:
+    - m' auria queishat
+    - t' auries queishat
+    - s' aurie queishat
+    - mos auríem queishat
+    - vos auríetz queishat
+    - s' aurien queishat
+  imperatiu:
+    present:
+    - me quèisha
+    - te quèishes
+    - se quèishe
+    - mos queishem
+    - vos queishetz
+    - se quèishen
+    passat compausat:
+    - m' aja queishat
+    - t' ages queishat
+    - s' age queishat
+    - mos ajam queishat
+    - vos ajatz queishat
+    - s' agen queishat
+    imperfècte:
+    - me queishèssa
+    - te queishèsses
+    - se queishèsse
+    - mos queishèssem
+    - vos queishèssetz
+    - se queishèssen
+    plus-que-perfècte:
+    - m' auessa queishat
+    - t' auesses queishat
+    - s' auesse queishat
+    - mos auéssem queishat
+    - vos auéssetz queishat
+    - s' auessen queishat
+notes: ''

@@ -1,0 +1,105 @@
+verb: promòir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - promòigui
+    - promòs
+    - promò
+    - promoiguem
+    - promoiguetz
+    - promòn
+    passat compausat:
+    - è promoigut
+    - as promoigut
+    - a promoigut
+    - auem promoigut
+    - auetz promoigut
+    - an promoigut
+    imperfècte:
+    - promoiguia
+    - promoiguies
+    - promoiguie
+    - promoiguíem
+    - promoiguíetz
+    - promoiguien
+    plus-que-perfècte:
+    - auia promoigut
+    - auies promoigut
+    - auie promoigut
+    - auíem promoigut
+    - auíetz promoigut
+    - auien promoigut
+    preterit:
+    - promoiguí
+    - promoiguís o promoigueres
+    - promoiguec
+    - promoiguérem
+    - promoiguéretz
+    - promoigueren
+    preterit anterior:
+    - auí promoigut
+    - auís promoigut
+    - auec promoigut
+    - auérem promoigut
+    - auéretz promoigut
+    - auren promoigut
+    futur:
+    - promoirè
+    - promoiràs
+    - promoirà
+    - promoiram
+    - promoiratz
+    - promoiràn
+    futur anterior:
+    - aurè promoigut
+    - auràs promoigut
+    - aurà promoigut
+    - aurem promoigut
+    - auretz promoigut
+    - auràn promoigut
+  subjunctiu:
+    present:
+    - promoiria
+    - promoiries
+    - promoirie
+    - promoiríem
+    - promoiríetz
+    - promoirien
+    passat compausat:
+    - auria promoigut
+    - auries promoigut
+    - aurie promoigut
+    - auríem promoigut
+    - auríetz promoigut
+    - aurien promoigut
+  imperatiu:
+    present:
+    - promòiga
+    - promòiges
+    - promòige
+    - promoigam o promoiguésquem
+    - promoigatz o promoiguésquetz
+    - promòiguen
+    passat compausat:
+    - aja promoigut
+    - ages promoigut
+    - age promoigut
+    - ajam promoigut
+    - ajatz promoigut
+    - agen promoigut
+    imperfècte:
+    - promoiguessa
+    - promoiguesses
+    - promoiguesse
+    - promoiguéssem
+    - promoiguéssetz
+    - promoiguessen
+    plus-que-perfècte:
+    - auessa promoigut
+    - auesses promoigut
+    - auesse promoigut
+    - auéssem promoigut
+    - auéssetz promoigut
+    - auessen promoigut
+notes: ''

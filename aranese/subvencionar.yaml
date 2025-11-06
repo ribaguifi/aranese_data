@@ -1,0 +1,105 @@
+verb: subvencionar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - subvencioni
+    - subvenciones
+    - subvencione
+    - subvencionam
+    - subvencionatz
+    - subvencionen
+    passat compausat:
+    - è subvencionat
+    - as subvencionat
+    - a subvencionat
+    - auem subvencionat
+    - auetz subvencionat
+    - an subvencionat
+    imperfècte:
+    - subvencionaua o subvencionava
+    - subvencionaues o subvencionaves
+    - subvencionaue o subvencionave
+    - subvencionàuem o subvencionàvem
+    - subvencionàuetz o subvencionàvetz
+    - subvencionauen o subvencionaven
+    plus-que-perfècte:
+    - auia subvencionat
+    - auies subvencionat
+    - auie subvencionat
+    - auíem subvencionat
+    - auíetz subvencionat
+    - auien subvencionat
+    preterit:
+    - subvencionè
+    - subvencionès o subvencionères
+    - subvencionèc
+    - subvencionèrem
+    - subvencionèretz
+    - subvencionèren
+    preterit anterior:
+    - auí subvencionat
+    - auís subvencionat
+    - auec subvencionat
+    - auérem subvencionat
+    - auéretz subvencionat
+    - auren subvencionat
+    futur:
+    - subvencionarè
+    - subvencionaràs
+    - subvencionarà
+    - subvencionaram
+    - subvencionaratz
+    - subvencionaràn
+    futur anterior:
+    - aurè subvencionat
+    - auràs subvencionat
+    - aurà subvencionat
+    - aurem subvencionat
+    - auretz subvencionat
+    - auràn subvencionat
+  subjunctiu:
+    present:
+    - subvencionaria
+    - subvencionaries
+    - subvencionarie
+    - subvencionaríem
+    - subvencionaríetz
+    - subvencionarien
+    passat compausat:
+    - auria subvencionat
+    - auries subvencionat
+    - aurie subvencionat
+    - auríem subvencionat
+    - auríetz subvencionat
+    - aurien subvencionat
+  imperatiu:
+    present:
+    - subvenciona
+    - subvenciones
+    - subvencione
+    - subvencionem
+    - subvencionetz
+    - subvencionen
+    passat compausat:
+    - aja subvencionat
+    - ages subvencionat
+    - age subvencionat
+    - ajam subvencionat
+    - ajatz subvencionat
+    - agen subvencionat
+    imperfècte:
+    - subvencionèssa
+    - subvencionèsses
+    - subvencionèsse
+    - subvencionèssem
+    - subvencionèssetz
+    - subvencionèssen
+    plus-que-perfècte:
+    - auessa subvencionat
+    - auesses subvencionat
+    - auesse subvencionat
+    - auéssem subvencionat
+    - auéssetz subvencionat
+    - auessen subvencionat
+notes: ''

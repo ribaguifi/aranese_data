@@ -1,0 +1,105 @@
+verb: aterrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - atèrri
+    - atèrres
+    - atèrre
+    - aterram
+    - aterratz
+    - atèrren
+    passat compausat:
+    - è aterrat
+    - as aterrat
+    - a aterrat
+    - auem aterrat
+    - auetz aterrat
+    - an aterrat
+    imperfècte:
+    - aterraua o aterrava
+    - aterraues o aterraves
+    - aterraue o aterrave
+    - aterràuem o aterràvem
+    - aterràuetz o aterràvetz
+    - aterrauen o aterraven
+    plus-que-perfècte:
+    - auia aterrat
+    - auies aterrat
+    - auie aterrat
+    - auíem aterrat
+    - auíetz aterrat
+    - auien aterrat
+    preterit:
+    - aterrè
+    - aterrès o aterrères
+    - aterrèc
+    - aterrèrem
+    - aterrèretz
+    - aterrèren
+    preterit anterior:
+    - auí aterrat
+    - auís aterrat
+    - auec aterrat
+    - auérem aterrat
+    - auéretz aterrat
+    - auren aterrat
+    futur:
+    - aterrarè
+    - aterraràs
+    - aterrarà
+    - aterraram
+    - aterraratz
+    - aterraràn
+    futur anterior:
+    - aurè aterrat
+    - auràs aterrat
+    - aurà aterrat
+    - aurem aterrat
+    - auretz aterrat
+    - auràn aterrat
+  subjunctiu:
+    present:
+    - aterraria
+    - aterraries
+    - aterrarie
+    - aterraríem
+    - aterraríetz
+    - aterrarien
+    passat compausat:
+    - auria aterrat
+    - auries aterrat
+    - aurie aterrat
+    - auríem aterrat
+    - auríetz aterrat
+    - aurien aterrat
+  imperatiu:
+    present:
+    - atèrra
+    - atèrres
+    - atèrre
+    - aterrem
+    - aterretz
+    - atèrren
+    passat compausat:
+    - aja aterrat
+    - ages aterrat
+    - age aterrat
+    - ajam aterrat
+    - ajatz aterrat
+    - agen aterrat
+    imperfècte:
+    - aterrèssa
+    - aterrèsses
+    - aterrèsse
+    - aterrèssem
+    - aterrèssetz
+    - aterrèssen
+    plus-que-perfècte:
+    - auessa aterrat
+    - auesses aterrat
+    - auesse aterrat
+    - auéssem aterrat
+    - auéssetz aterrat
+    - auessen aterrat
+notes: ''

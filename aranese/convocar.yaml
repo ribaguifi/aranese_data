@@ -1,0 +1,105 @@
+verb: convocar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - convòqui
+    - convòques
+    - convòque
+    - convocam
+    - convocatz
+    - convòquen
+    passat compausat:
+    - è convocat
+    - as convocat
+    - a convocat
+    - auem convocat
+    - auetz convocat
+    - an convocat
+    imperfècte:
+    - convocaua o convocava
+    - convocaues o convocaves
+    - convocaue o convocave
+    - convocàuem o convocàvem
+    - convocàuetz o convocàvetz
+    - convocauen o convocaven
+    plus-que-perfècte:
+    - auia convocat
+    - auies convocat
+    - auie convocat
+    - auíem convocat
+    - auíetz convocat
+    - auien convocat
+    preterit:
+    - convoquè
+    - convoquès o convoquères
+    - convoquèc
+    - convoquèrem
+    - convoquèretz
+    - convoquèren
+    preterit anterior:
+    - auí convocat
+    - auís convocat
+    - auec convocat
+    - auérem convocat
+    - auéretz convocat
+    - auren convocat
+    futur:
+    - convocarè
+    - convocaràs
+    - convocarà
+    - convocaram
+    - convocaratz
+    - convocaràn
+    futur anterior:
+    - aurè convocat
+    - auràs convocat
+    - aurà convocat
+    - aurem convocat
+    - auretz convocat
+    - auràn convocat
+  subjunctiu:
+    present:
+    - convocaria
+    - convocaries
+    - convocarie
+    - convocaríem
+    - convocaríetz
+    - convocarien
+    passat compausat:
+    - auria convocat
+    - auries convocat
+    - aurie convocat
+    - auríem convocat
+    - auríetz convocat
+    - aurien convocat
+  imperatiu:
+    present:
+    - convòca
+    - convòques
+    - convòque
+    - convoquem
+    - convoquetz
+    - convòquen
+    passat compausat:
+    - aja convocat
+    - ages convocat
+    - age convocat
+    - ajam convocat
+    - ajatz convocat
+    - agen convocat
+    imperfècte:
+    - convoquèssa
+    - convoquèsses
+    - convoquèsse
+    - convoquèssem
+    - convoquèssetz
+    - convoquèssen
+    plus-que-perfècte:
+    - auessa convocat
+    - auesses convocat
+    - auesse convocat
+    - auéssem convocat
+    - auéssetz convocat
+    - auessen convocat
+notes: ''

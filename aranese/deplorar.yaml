@@ -1,0 +1,105 @@
+verb: deplorar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - deplori
+    - deplores
+    - deplore
+    - deploram
+    - deploratz
+    - deploren
+    passat compausat:
+    - è deplorat
+    - as deplorat
+    - a deplorat
+    - auem deplorat
+    - auetz deplorat
+    - an deplorat
+    imperfècte:
+    - deploraua o deplorava
+    - deploraues o deploraves
+    - deploraue o deplorave
+    - deploràuem o deploràvem
+    - deploràuetz o deploràvetz
+    - deplorauen o deploraven
+    plus-que-perfècte:
+    - auia deplorat
+    - auies deplorat
+    - auie deplorat
+    - auíem deplorat
+    - auíetz deplorat
+    - auien deplorat
+    preterit:
+    - deplorè
+    - deplorès o deplorères
+    - deplorèc
+    - deplorèrem
+    - deplorèretz
+    - deplorèren
+    preterit anterior:
+    - auí deplorat
+    - auís deplorat
+    - auec deplorat
+    - auérem deplorat
+    - auéretz deplorat
+    - auren deplorat
+    futur:
+    - deplorarè
+    - deploraràs
+    - deplorarà
+    - deploraram
+    - deploraratz
+    - deploraràn
+    futur anterior:
+    - aurè deplorat
+    - auràs deplorat
+    - aurà deplorat
+    - aurem deplorat
+    - auretz deplorat
+    - auràn deplorat
+  subjunctiu:
+    present:
+    - deploraria
+    - deploraries
+    - deplorarie
+    - deploraríem
+    - deploraríetz
+    - deplorarien
+    passat compausat:
+    - auria deplorat
+    - auries deplorat
+    - aurie deplorat
+    - auríem deplorat
+    - auríetz deplorat
+    - aurien deplorat
+  imperatiu:
+    present:
+    - deplora
+    - deplores
+    - deplore
+    - deplorem
+    - deploretz
+    - deploren
+    passat compausat:
+    - aja deplorat
+    - ages deplorat
+    - age deplorat
+    - ajam deplorat
+    - ajatz deplorat
+    - agen deplorat
+    imperfècte:
+    - deplorèssa
+    - deplorèsses
+    - deplorèsse
+    - deplorèssem
+    - deplorèssetz
+    - deplorèssen
+    plus-que-perfècte:
+    - auessa deplorat
+    - auesses deplorat
+    - auesse deplorat
+    - auéssem deplorat
+    - auéssetz deplorat
+    - auessen deplorat
+notes: ''

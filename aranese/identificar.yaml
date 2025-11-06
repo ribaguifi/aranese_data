@@ -1,0 +1,105 @@
+verb: identificar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - identifiqui
+    - identifiques
+    - identifique
+    - identificam
+    - identificatz
+    - identifiquen
+    passat compausat:
+    - è identificat
+    - as identificat
+    - a identificat
+    - auem identificat
+    - auetz identificat
+    - an identificat
+    imperfècte:
+    - identificaua o identificava
+    - identificaues o identificaves
+    - identificaue o identificave
+    - identificàuem o identificàvem
+    - identificàuetz o identificàvetz
+    - identificauen o identificaven
+    plus-que-perfècte:
+    - auia identificat
+    - auies identificat
+    - auie identificat
+    - auíem identificat
+    - auíetz identificat
+    - auien identificat
+    preterit:
+    - identifiquè
+    - identifiquès o identifiquères
+    - identifiquèc
+    - identifiquèrem
+    - identifiquèretz
+    - identifiquèren
+    preterit anterior:
+    - auí identificat
+    - auís identificat
+    - auec identificat
+    - auérem identificat
+    - auéretz identificat
+    - auren identificat
+    futur:
+    - identificarè
+    - identificaràs
+    - identificarà
+    - identificaram
+    - identificaratz
+    - identificaràn
+    futur anterior:
+    - aurè identificat
+    - auràs identificat
+    - aurà identificat
+    - aurem identificat
+    - auretz identificat
+    - auràn identificat
+  subjunctiu:
+    present:
+    - identificaria
+    - identificaries
+    - identificarie
+    - identificaríem
+    - identificaríetz
+    - identificarien
+    passat compausat:
+    - auria identificat
+    - auries identificat
+    - aurie identificat
+    - auríem identificat
+    - auríetz identificat
+    - aurien identificat
+  imperatiu:
+    present:
+    - identifica
+    - identifiques
+    - identifique
+    - identifiquem
+    - identifiquetz
+    - identifiquen
+    passat compausat:
+    - aja identificat
+    - ages identificat
+    - age identificat
+    - ajam identificat
+    - ajatz identificat
+    - agen identificat
+    imperfècte:
+    - identifiquèssa
+    - identifiquèsses
+    - identifiquèsse
+    - identifiquèssem
+    - identifiquèssetz
+    - identifiquèssen
+    plus-que-perfècte:
+    - auessa identificat
+    - auesses identificat
+    - auesse identificat
+    - auéssem identificat
+    - auéssetz identificat
+    - auessen identificat
+notes: ''

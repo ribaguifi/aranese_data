@@ -1,0 +1,105 @@
+verb: sofrir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - sofrisqui
+    - sofrisses
+    - sofrís
+    - sofrim
+    - sofritz
+    - sofrissen
+    passat compausat:
+    - è sofrit
+    - as sofrit
+    - a sofrit
+    - auem sofrit
+    - auetz sofrit
+    - an sofrit
+    imperfècte:
+    - sofria o sofriva
+    - sofries o sofrives
+    - sofrie o sofrive
+    - sofríem o sofrívem
+    - sofríetz o sofrívetz
+    - sofrien o sofriven
+    plus-que-perfècte:
+    - auia sofrit
+    - auies sofrit
+    - auie sofrit
+    - auíem sofrit
+    - auíetz sofrit
+    - auien sofrit
+    preterit:
+    - sofrí
+    - sofrís o sofrires
+    - sofric
+    - sofrírem
+    - sofríretz
+    - sofriren
+    preterit anterior:
+    - auí sofrit
+    - auís sofrit
+    - auec sofrit
+    - auérem sofrit
+    - auéretz sofrit
+    - auren sofrit
+    futur:
+    - sofrirè
+    - sofriràs
+    - sofrirà
+    - sofriram
+    - sofriratz
+    - sofriràn
+    futur anterior:
+    - aurè sofrit
+    - auràs sofrit
+    - aurà sofrit
+    - aurem sofrit
+    - auretz sofrit
+    - auràn sofrit
+  subjunctiu:
+    present:
+    - sofriria
+    - sofriries
+    - sofririe
+    - sofriríem
+    - sofriríetz
+    - sofririen
+    passat compausat:
+    - auria sofrit
+    - auries sofrit
+    - aurie sofrit
+    - auríem sofrit
+    - auríetz sofrit
+    - aurien sofrit
+  imperatiu:
+    present:
+    - sofrisca
+    - sofrisques
+    - sofrisque
+    - sofrigam
+    - sofrigatz
+    - sofrisquen
+    passat compausat:
+    - aja sofrit
+    - ages sofrit
+    - age sofrit
+    - ajam sofrit
+    - ajatz sofrit
+    - agen sofrit
+    imperfècte:
+    - sofrissa
+    - sofrisses
+    - sofrisse
+    - sofríssem
+    - sofríssetz
+    - sofrissen
+    plus-que-perfècte:
+    - auessa sofrit
+    - auesses sofrit
+    - auesse sofrit
+    - auéssem sofrit
+    - auéssetz sofrit
+    - auessen sofrit
+notes: ''

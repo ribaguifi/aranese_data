@@ -1,0 +1,105 @@
+verb: versificar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - versifiqui
+    - versifiques
+    - versifique
+    - versificam
+    - versificatz
+    - versifiquen
+    passat compausat:
+    - è versificat
+    - as versificat
+    - a versificat
+    - auem versificat
+    - auetz versificat
+    - an versificat
+    imperfècte:
+    - versificaua o versificava
+    - versificaues o versificaves
+    - versificaue o versificave
+    - versificàuem o versificàvem
+    - versificàuetz o versificàvetz
+    - versificauen o versificaven
+    plus-que-perfècte:
+    - auia versificat
+    - auies versificat
+    - auie versificat
+    - auíem versificat
+    - auíetz versificat
+    - auien versificat
+    preterit:
+    - versifiquè
+    - versifiquès o versifiquères
+    - versifiquèc
+    - versifiquèrem
+    - versifiquèretz
+    - versifiquèren
+    preterit anterior:
+    - auí versificat
+    - auís versificat
+    - auec versificat
+    - auérem versificat
+    - auéretz versificat
+    - auren versificat
+    futur:
+    - versificarè
+    - versificaràs
+    - versificarà
+    - versificaram
+    - versificaratz
+    - versificaràn
+    futur anterior:
+    - aurè versificat
+    - auràs versificat
+    - aurà versificat
+    - aurem versificat
+    - auretz versificat
+    - auràn versificat
+  subjunctiu:
+    present:
+    - versificaria
+    - versificaries
+    - versificarie
+    - versificaríem
+    - versificaríetz
+    - versificarien
+    passat compausat:
+    - auria versificat
+    - auries versificat
+    - aurie versificat
+    - auríem versificat
+    - auríetz versificat
+    - aurien versificat
+  imperatiu:
+    present:
+    - versifica
+    - versifiques
+    - versifique
+    - versifiquem
+    - versifiquetz
+    - versifiquen
+    passat compausat:
+    - aja versificat
+    - ages versificat
+    - age versificat
+    - ajam versificat
+    - ajatz versificat
+    - agen versificat
+    imperfècte:
+    - versifiquèssa
+    - versifiquèsses
+    - versifiquèsse
+    - versifiquèssem
+    - versifiquèssetz
+    - versifiquèssen
+    plus-que-perfècte:
+    - auessa versificat
+    - auesses versificat
+    - auesse versificat
+    - auéssem versificat
+    - auéssetz versificat
+    - auessen versificat
+notes: ''

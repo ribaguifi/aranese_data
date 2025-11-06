@@ -1,0 +1,105 @@
+verb: brotoar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - brotoï
+    - brotoes
+    - brotoe
+    - brotoam
+    - brotoatz
+    - brotoen
+    passat compausat:
+    - è brotoat
+    - as brotoat
+    - a brotoat
+    - auem brotoat
+    - auetz brotoat
+    - an brotoat
+    imperfècte:
+    - brotoaua o brotoava
+    - brotoaues o brotoaves
+    - brotoaue o brotoave
+    - brotoàuem o brotoàvem
+    - brotoàuetz o brotoàvetz
+    - brotoauen o brotoaven
+    plus-que-perfècte:
+    - auia brotoat
+    - auies brotoat
+    - auie brotoat
+    - auíem brotoat
+    - auíetz brotoat
+    - auien brotoat
+    preterit:
+    - brotoè
+    - brotoès o brotoères
+    - brotoèc
+    - brotoèrem
+    - brotoèretz
+    - brotoèren
+    preterit anterior:
+    - auí brotoat
+    - auís brotoat
+    - auec brotoat
+    - auérem brotoat
+    - auéretz brotoat
+    - auren brotoat
+    futur:
+    - brotoarè
+    - brotoaràs
+    - brotoarà
+    - brotoaram
+    - brotoaratz
+    - brotoaràn
+    futur anterior:
+    - aurè brotoat
+    - auràs brotoat
+    - aurà brotoat
+    - aurem brotoat
+    - auretz brotoat
+    - auràn brotoat
+  subjunctiu:
+    present:
+    - brotoaria
+    - brotoaries
+    - brotoarie
+    - brotoaríem
+    - brotoaríetz
+    - brotoarien
+    passat compausat:
+    - auria brotoat
+    - auries brotoat
+    - aurie brotoat
+    - auríem brotoat
+    - auríetz brotoat
+    - aurien brotoat
+  imperatiu:
+    present:
+    - brotoa
+    - brotoes
+    - brotoe
+    - brotoem
+    - brotoetz
+    - brotoen
+    passat compausat:
+    - aja brotoat
+    - ages brotoat
+    - age brotoat
+    - ajam brotoat
+    - ajatz brotoat
+    - agen brotoat
+    imperfècte:
+    - brotoèssa
+    - brotoèsses
+    - brotoèsse
+    - brotoèssem
+    - brotoèssetz
+    - brotoèssen
+    plus-que-perfècte:
+    - auessa brotoat
+    - auesses brotoat
+    - auesse brotoat
+    - auéssem brotoat
+    - auéssetz brotoat
+    - auessen brotoat
+notes: ''

@@ -1,0 +1,105 @@
+verb: relúder
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - reludi
+    - reludes
+    - relutz
+    - reludem
+    - reludetz
+    - reluden
+    passat compausat:
+    - è reludut
+    - as reludut
+    - a reludut
+    - auem reludut
+    - auetz reludut
+    - an reludut
+    imperfècte:
+    - reludia o reludeva
+    - reludies o reludeves
+    - reludie o reludeve
+    - reludíem o reludévem
+    - reludíetz o reludévetz
+    - reludien o reludeven
+    plus-que-perfècte:
+    - auia reludut
+    - auies reludut
+    - auie reludut
+    - auíem reludut
+    - auíetz reludut
+    - auien reludut
+    preterit:
+    - reludí
+    - reludís o reluderes
+    - reludec
+    - reludérem
+    - reludéretz
+    - reluderen
+    preterit anterior:
+    - auí reludut
+    - auís reludut
+    - auec reludut
+    - auérem reludut
+    - auéretz reludut
+    - auren reludut
+    futur:
+    - reluderè
+    - reluderàs
+    - reluderà
+    - reluderam
+    - reluderatz
+    - reluderàn
+    futur anterior:
+    - aurè reludut
+    - auràs reludut
+    - aurà reludut
+    - aurem reludut
+    - auretz reludut
+    - auràn reludut
+  subjunctiu:
+    present:
+    - reluderia
+    - reluderies
+    - reluderie
+    - reluderíem
+    - reluderíetz
+    - reluderien
+    passat compausat:
+    - auria reludut
+    - auries reludut
+    - aurie reludut
+    - auríem reludut
+    - auríetz reludut
+    - aurien reludut
+  imperatiu:
+    present:
+    - reluda
+    - reludes
+    - relude
+    - reludam
+    - reludatz
+    - reluden
+    passat compausat:
+    - aja reludut
+    - ages reludut
+    - age reludut
+    - ajam reludut
+    - ajatz reludut
+    - agen reludut
+    imperfècte:
+    - reludessa
+    - reludesses
+    - reludesse
+    - reludéssem
+    - reludéssetz
+    - reludessen
+    plus-que-perfècte:
+    - auessa reludut
+    - auesses reludut
+    - auesse reludut
+    - auéssem reludut
+    - auéssetz reludut
+    - auessen reludut
+notes: ''

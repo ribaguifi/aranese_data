@@ -1,0 +1,105 @@
+verb: plorassejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - plorassegi
+    - plorasseges
+    - plorassege
+    - plorassejam
+    - plorassejatz
+    - plorassegen
+    passat compausat:
+    - è plorassejat
+    - as plorassejat
+    - a plorassejat
+    - auem plorassejat
+    - auetz plorassejat
+    - an plorassejat
+    imperfècte:
+    - plorassejaua o plorassejava
+    - plorassejaues o plorassejaves
+    - plorassejaue o plorassejave
+    - plorassejàuem o plorassejàvem
+    - plorassejàuetz o plorassejàvetz
+    - plorassejauen o plorassejaven
+    plus-que-perfècte:
+    - auia plorassejat
+    - auies plorassejat
+    - auie plorassejat
+    - auíem plorassejat
+    - auíetz plorassejat
+    - auien plorassejat
+    preterit:
+    - plorassegè
+    - plorassegès o plorassegères
+    - plorassegèc
+    - plorassegèrem
+    - plorassegèretz
+    - plorassegèren
+    preterit anterior:
+    - auí plorassejat
+    - auís plorassejat
+    - auec plorassejat
+    - auérem plorassejat
+    - auéretz plorassejat
+    - auren plorassejat
+    futur:
+    - plorassejarè
+    - plorassejaràs
+    - plorassejarà
+    - plorassejaram
+    - plorassejaratz
+    - plorassejaràn
+    futur anterior:
+    - aurè plorassejat
+    - auràs plorassejat
+    - aurà plorassejat
+    - aurem plorassejat
+    - auretz plorassejat
+    - auràn plorassejat
+  subjunctiu:
+    present:
+    - plorassejaria
+    - plorassejaries
+    - plorassejarie
+    - plorassejaríem
+    - plorassejaríetz
+    - plorassejarien
+    passat compausat:
+    - auria plorassejat
+    - auries plorassejat
+    - aurie plorassejat
+    - auríem plorassejat
+    - auríetz plorassejat
+    - aurien plorassejat
+  imperatiu:
+    present:
+    - plorasseja
+    - plorasseges
+    - plorassege
+    - plorassegem
+    - plorassegetz
+    - plorassegen
+    passat compausat:
+    - aja plorassejat
+    - ages plorassejat
+    - age plorassejat
+    - ajam plorassejat
+    - ajatz plorassejat
+    - agen plorassejat
+    imperfècte:
+    - plorassegèssa
+    - plorassegèsses
+    - plorassegèsse
+    - plorassegèssem
+    - plorassegèssetz
+    - plorassegèssen
+    plus-que-perfècte:
+    - auessa plorassejat
+    - auesses plorassejat
+    - auesse plorassejat
+    - auéssem plorassejat
+    - auéssetz plorassejat
+    - auessen plorassejat
+notes: ''

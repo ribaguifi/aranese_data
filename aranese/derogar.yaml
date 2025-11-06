@@ -1,0 +1,105 @@
+verb: derogar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - derògui
+    - derògues
+    - derògue
+    - derogam
+    - derogatz
+    - deròguen
+    passat compausat:
+    - è derogat
+    - as derogat
+    - a derogat
+    - auem derogat
+    - auetz derogat
+    - an derogat
+    imperfècte:
+    - derogaua o derogava
+    - derogaues o derogaves
+    - derogaue o derogave
+    - derogàuem o derogàvem
+    - derogàuetz o derogàvetz
+    - derogauen o derogaven
+    plus-que-perfècte:
+    - auia derogat
+    - auies derogat
+    - auie derogat
+    - auíem derogat
+    - auíetz derogat
+    - auien derogat
+    preterit:
+    - deroguè
+    - deroguès o deroguères
+    - deroguèc
+    - deroguèm
+    - deroguètz
+    - deroguèren
+    preterit anterior:
+    - auí derogat
+    - auís derogat
+    - auec derogat
+    - auérem derogat
+    - auéretz derogat
+    - auren derogat
+    futur:
+    - derogarè
+    - derogaràs
+    - derogarà
+    - derogaram
+    - derogaratz
+    - derogaràn
+    futur anterior:
+    - aurè derogat
+    - auràs derogat
+    - aurà derogat
+    - aurem derogat
+    - auretz derogat
+    - auràn derogat
+  subjunctiu:
+    present:
+    - derogaria
+    - derogaries
+    - derogarie
+    - derogaríem
+    - derogaríetz
+    - derogarien
+    passat compausat:
+    - auria derogat
+    - auries derogat
+    - aurie derogat
+    - auríem derogat
+    - auríetz derogat
+    - aurien derogat
+  imperatiu:
+    present:
+    - deròga
+    - derògues
+    - derògue
+    - deroguem
+    - deroguetz
+    - deròguen
+    passat compausat:
+    - aja derogat
+    - ages derogat
+    - age derogat
+    - ajam derogat
+    - ajatz derogat
+    - agen derogat
+    imperfècte:
+    - deroguèssa
+    - deroguèsses
+    - deroguèsse
+    - deroguèssem
+    - deroguèssetz
+    - deroguèssen
+    plus-que-perfècte:
+    - auessa derogat
+    - auesses derogat
+    - auesse derogat
+    - auéssem derogat
+    - auéssetz derogat
+    - auessen derogat
+notes: ''

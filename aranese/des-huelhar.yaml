@@ -1,0 +1,105 @@
+verb: des-huelhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - des-huelhi
+    - des-huelhes
+    - des-huelhe
+    - des-huelham
+    - des-huelhatz
+    - des-huelhen
+    passat compausat:
+    - è des-huelhat
+    - as des-huelhat
+    - a des-huelhat
+    - auem des-huelhat
+    - auetz des-huelhat
+    - an des-huelhat
+    imperfècte:
+    - des-huelhaua o des-huelhava
+    - des-huelhaues o des-huelhaves
+    - des-huelhaue o des-huelhave
+    - des-huelhàuem o des-huelhàvem
+    - des-huelhàuetz o des-huelhàvetz
+    - des-huelhauen o des-huelhaven
+    plus-que-perfècte:
+    - auia des-huelhat
+    - auies des-huelhat
+    - auie des-huelhat
+    - auíem des-huelhat
+    - auíetz des-huelhat
+    - auien des-huelhat
+    preterit:
+    - des-huelhè
+    - des-huelhès o des-huelhères
+    - des-huelhèc
+    - des-huelhèrem
+    - des-huelhèretz
+    - des-huelhèren
+    preterit anterior:
+    - auí des-huelhat
+    - auís des-huelhat
+    - auec des-huelhat
+    - auérem des-huelhat
+    - auéretz des-huelhat
+    - auren des-huelhat
+    futur:
+    - des-huelharè
+    - des-huelharàs
+    - des-huelharà
+    - des-huelharam
+    - des-huelharatz
+    - des-huelharàn
+    futur anterior:
+    - aurè des-huelhat
+    - auràs des-huelhat
+    - aurà des-huelhat
+    - aurem des-huelhat
+    - auretz des-huelhat
+    - auràn des-huelhat
+  subjunctiu:
+    present:
+    - des-huelharia
+    - des-huelharies
+    - des-huelharie
+    - des-huelharíem
+    - des-huelharíetz
+    - des-huelharien
+    passat compausat:
+    - auria des-huelhat
+    - auries des-huelhat
+    - aurie des-huelhat
+    - auríem des-huelhat
+    - auríetz des-huelhat
+    - aurien des-huelhat
+  imperatiu:
+    present:
+    - des-huelha
+    - des-huelhes
+    - des-huelhe
+    - des-huelhem
+    - des-huelhetz
+    - des-huelhen
+    passat compausat:
+    - aja des-huelhat
+    - ages des-huelhat
+    - age des-huelhat
+    - ajam des-huelhat
+    - ajatz des-huelhat
+    - agen des-huelhat
+    imperfècte:
+    - des-huelhèssa
+    - des-huelhèsses
+    - des-huelhèsse
+    - des-huelhèssem
+    - des-huelhèssetz
+    - des-huelhèssen
+    plus-que-perfècte:
+    - auessa des-huelhat
+    - auesses des-huelhat
+    - auesse des-huelhat
+    - auéssem des-huelhat
+    - auéssetz des-huelhat
+    - auessen des-huelhat
+notes: ''

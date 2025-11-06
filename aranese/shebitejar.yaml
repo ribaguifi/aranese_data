@@ -1,0 +1,105 @@
+verb: shebitejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - shebitegi
+    - shebiteges
+    - shebitege
+    - shebitejam
+    - shebitejatz
+    - shebitegen
+    passat compausat:
+    - è shebitejat
+    - as shebitejat
+    - a shebitejat
+    - auem shebitejat
+    - auetz shebitejat
+    - an shebitejat
+    imperfècte:
+    - shebitejaua o shebitejava
+    - shebitejaues o shebitejaves
+    - shebitejaue o shebitejave
+    - shebitejàuem o shebitejàvem
+    - shebitejàuetz o shebitejàvetz
+    - shebitejauen o shebitejaven
+    plus-que-perfècte:
+    - auia shebitejat
+    - auies shebitejat
+    - auie shebitejat
+    - auíem shebitejat
+    - auíetz shebitejat
+    - auien shebitejat
+    preterit:
+    - shebitegè
+    - shebitegès o shebitegères
+    - shebitegèc
+    - shebitegèrem
+    - shebitegèretz
+    - shebitegèren
+    preterit anterior:
+    - auí shebitejat
+    - auís shebitejat
+    - auec shebitejat
+    - auérem shebitejat
+    - auéretz shebitejat
+    - auren shebitejat
+    futur:
+    - shebitejarè
+    - shebitejaràs
+    - shebitejarà
+    - shebitejaram
+    - shebitejaratz
+    - shebitejaràn
+    futur anterior:
+    - aurè shebitejat
+    - auràs shebitejat
+    - aurà shebitejat
+    - aurem shebitejat
+    - auretz shebitejat
+    - auràn shebitejat
+  subjunctiu:
+    present:
+    - shebitejaria
+    - shebitejaries
+    - shebitejarie
+    - shebitejaríem
+    - shebitejaríetz
+    - shebitejarien
+    passat compausat:
+    - auria shebitejat
+    - auries shebitejat
+    - aurie shebitejat
+    - auríem shebitejat
+    - auríetz shebitejat
+    - aurien shebitejat
+  imperatiu:
+    present:
+    - shebiteja
+    - shebiteges
+    - shebitege
+    - shebitegem
+    - shebitegetz
+    - shebitegen
+    passat compausat:
+    - aja shebitejat
+    - ages shebitejat
+    - age shebitejat
+    - ajam shebitejat
+    - ajatz shebitejat
+    - agen shebitejat
+    imperfècte:
+    - shebitegèssa
+    - shebitegèsses
+    - shebitegèsse
+    - shebitegèssem
+    - shebitegèssetz
+    - shebitegèssen
+    plus-que-perfècte:
+    - auessa shebitejat
+    - auesses shebitejat
+    - auesse shebitejat
+    - auéssem shebitejat
+    - auéssetz shebitejat
+    - auessen shebitejat
+notes: ''

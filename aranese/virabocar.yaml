@@ -1,0 +1,105 @@
+verb: virabocar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - viraboqui
+    - viraboques
+    - viraboque
+    - virabocam
+    - virabocatz
+    - viraboquen
+    passat compausat:
+    - è virabocat
+    - as virabocat
+    - a virabocat
+    - auem virabocat
+    - auetz virabocat
+    - an virabocat
+    imperfècte:
+    - virabocaua o virabocava
+    - virabocaues o virabocaves
+    - virabocaue o virabocave
+    - virabocàuem o virabocàvem
+    - virabocàuetz o virabocàvetz
+    - virabocauen o virabocaven
+    plus-que-perfècte:
+    - auia virabocat
+    - auies virabocat
+    - auie virabocat
+    - auíem virabocat
+    - auíetz virabocat
+    - auien virabocat
+    preterit:
+    - viraboquè
+    - viraboquès o viraboquères
+    - viraboquèc
+    - viraboquèrem
+    - viraboquèretz
+    - viraboquèren
+    preterit anterior:
+    - auí virabocat
+    - auís virabocat
+    - auec virabocat
+    - auérem virabocat
+    - auéretz virabocat
+    - auren virabocat
+    futur:
+    - virabocarè
+    - virabocaràs
+    - virabocarà
+    - virabocaram
+    - virabocaratz
+    - virabocaràn
+    futur anterior:
+    - aurè virabocat
+    - auràs virabocat
+    - aurà virabocat
+    - aurem virabocat
+    - auretz virabocat
+    - auràn virabocat
+  subjunctiu:
+    present:
+    - virabocaria
+    - virabocaries
+    - virabocarie
+    - virabocaríem
+    - virabocaríetz
+    - virabocarien
+    passat compausat:
+    - auria virabocat
+    - auries virabocat
+    - aurie virabocat
+    - auríem virabocat
+    - auríetz virabocat
+    - aurien virabocat
+  imperatiu:
+    present:
+    - viraboca
+    - viraboques
+    - viraboque
+    - viraboquem
+    - viraboquetz
+    - viraboquen
+    passat compausat:
+    - aja virabocat
+    - ages virabocat
+    - age virabocat
+    - ajam virabocat
+    - ajatz virabocat
+    - agen virabocat
+    imperfècte:
+    - viraboquèssa
+    - viraboquèsses
+    - viraboquèsse
+    - viraboquèssem
+    - viraboquèssetz
+    - viraboquèssen
+    plus-que-perfècte:
+    - auessa virabocat
+    - auesses virabocat
+    - auesse virabocat
+    - auéssem virabocat
+    - auéssetz virabocat
+    - auessen virabocat
+notes: ''

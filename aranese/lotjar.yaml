@@ -1,0 +1,105 @@
+verb: lotjar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - lòtgi
+    - lòtges
+    - lòtge
+    - lotjam
+    - lotjatz
+    - lòtgen
+    passat compausat:
+    - è lotjat
+    - as lotjat
+    - a lotjat
+    - auem lotjat
+    - auetz lotjat
+    - an lotjat
+    imperfècte:
+    - lotjaua o lotjava
+    - lotjaues o lotjaves
+    - lotjaue o lotjave
+    - lotjàuem o lotjàvem
+    - lotjàuetz o lotjàvetz
+    - lotjauen o lotjaven
+    plus-que-perfècte:
+    - auia lotjat
+    - auies lotjat
+    - auie lotjat
+    - auíem lotjat
+    - auíetz lotjat
+    - auien lotjat
+    preterit:
+    - lotgè
+    - lotgès o lotgères
+    - lotgèc
+    - lotgèrem
+    - lotgèretz
+    - lotgèren
+    preterit anterior:
+    - auí lotjat
+    - auís lotjat
+    - auec lotjat
+    - auérem lotjat
+    - auéretz lotjat
+    - auren lotjat
+    futur:
+    - lotjarè
+    - lotjaràs
+    - lotjarà
+    - lotjaram
+    - lotjaratz
+    - lotjaràn
+    futur anterior:
+    - aurè lotjat
+    - auràs lotjat
+    - aurà lotjat
+    - aurem lotjat
+    - auretz lotjat
+    - auràn lotjat
+  subjunctiu:
+    present:
+    - lotjaria
+    - lotjaries
+    - lotjarie
+    - lotjaríem
+    - lotjaríetz
+    - lotjarien
+    passat compausat:
+    - auria lotjat
+    - auries lotjat
+    - aurie lotjat
+    - auríem lotjat
+    - auríetz lotjat
+    - aurien lotjat
+  imperatiu:
+    present:
+    - lòtja
+    - lòtges
+    - lòtge
+    - lotgem
+    - lotgetz
+    - lòtgen
+    passat compausat:
+    - aja lotjat
+    - ages lotjat
+    - age lotjat
+    - ajam lotjat
+    - ajatz lotjat
+    - agen lotjat
+    imperfècte:
+    - lotgèssa
+    - lotgèsses
+    - lotgèsse
+    - lotgèssem
+    - lotgèssetz
+    - lotgèssen
+    plus-que-perfècte:
+    - auessa lotjat
+    - auesses lotjat
+    - auesse lotjat
+    - auéssem lotjat
+    - auéssetz lotjat
+    - auessen lotjat
+notes: ''

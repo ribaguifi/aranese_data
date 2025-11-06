@@ -1,0 +1,105 @@
+verb: carbonizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - carbonizi
+    - carbonizes
+    - carbonize
+    - carbonizam
+    - carbonizatz
+    - carbonizen
+    passat compausat:
+    - è carbonizat
+    - as carbonizat
+    - a carbonizat
+    - auem carbonizat
+    - auetz carbonizat
+    - an carbonizat
+    imperfècte:
+    - carbonizaua o carbonizava
+    - carbonizaues o carbonizaves
+    - carbonizaue o carbonizave
+    - carbonizàuem o carbonizàvem
+    - carbonizàuetz o carbonizàvetz
+    - carbonizauen o carbonizaven
+    plus-que-perfècte:
+    - auia carbonizat
+    - auies carbonizat
+    - auie carbonizat
+    - auíem carbonizat
+    - auíetz carbonizat
+    - auien carbonizat
+    preterit:
+    - carbonizè
+    - carbonizès o carbonizères
+    - carbonizèc
+    - carbonizèrem
+    - carbonizèretz
+    - carbonizèren
+    preterit anterior:
+    - auí carbonizat
+    - auís carbonizat
+    - auec carbonizat
+    - auérem carbonizat
+    - auéretz carbonizat
+    - auren carbonizat
+    futur:
+    - carbonizarè
+    - carbonizaràs
+    - carbonizarà
+    - carbonizaram
+    - carbonizaratz
+    - carbonizaràn
+    futur anterior:
+    - aurè carbonizat
+    - auràs carbonizat
+    - aurà carbonizat
+    - aurem carbonizat
+    - auretz carbonizat
+    - auràn carbonizat
+  subjunctiu:
+    present:
+    - carbonizaria
+    - carbonizaries
+    - carbonizarie
+    - carbonizaríem
+    - carbonizaríetz
+    - carbonizarien
+    passat compausat:
+    - auria carbonizat
+    - auries carbonizat
+    - aurie carbonizat
+    - auríem carbonizat
+    - auríetz carbonizat
+    - aurien carbonizat
+  imperatiu:
+    present:
+    - carboniza
+    - carbonizes
+    - carbonize
+    - carbonizem
+    - carbonizetz
+    - carbonizen
+    passat compausat:
+    - aja carbonizat
+    - ages carbonizat
+    - age carbonizat
+    - ajam carbonizat
+    - ajatz carbonizat
+    - agen carbonizat
+    imperfècte:
+    - carbonizèssa
+    - carbonizèsses
+    - carbonizèsse
+    - carbonizèssem
+    - carbonizèssetz
+    - carbonizèssen
+    plus-que-perfècte:
+    - auessa carbonizat
+    - auesses carbonizat
+    - auesse carbonizat
+    - auéssem carbonizat
+    - auéssetz carbonizat
+    - auessen carbonizat
+notes: ''

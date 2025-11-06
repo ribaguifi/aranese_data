@@ -1,0 +1,105 @@
+verb: empaquetar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - empaqueti
+    - empaquetes
+    - empaquete
+    - empaquetam
+    - empaquetatz
+    - empaqueten
+    passat compausat:
+    - è empaquetat
+    - as empaquetat
+    - a empaquetat
+    - auem empaquetat
+    - auetz empaquetat
+    - an empaquetat
+    imperfècte:
+    - empaquetaua o empaquetava
+    - empaquetaues o empaquetaves
+    - empaquetaue o empaquetave
+    - empaquetàuem o empaquetàvem
+    - empaquetàuetz o empaquetàvetz
+    - empaquetauen o empaquetaven
+    plus-que-perfècte:
+    - auia empaquetat
+    - auies empaquetat
+    - auie empaquetat
+    - auíem empaquetat
+    - auíetz empaquetat
+    - auien empaquetat
+    preterit:
+    - empaquetè
+    - empaquetès o empaquetères
+    - empaquetèc
+    - empaquetèrem
+    - empaquetèretz
+    - empaquetèren
+    preterit anterior:
+    - auí empaquetat
+    - auís empaquetat
+    - auec empaquetat
+    - auérem empaquetat
+    - auéretz empaquetat
+    - auren empaquetat
+    futur:
+    - empaquetarè
+    - empaquetaràs
+    - empaquetarà
+    - empaquetaram
+    - empaquetaratz
+    - empaquetaràn
+    futur anterior:
+    - aurè empaquetat
+    - auràs empaquetat
+    - aurà empaquetat
+    - aurem empaquetat
+    - auretz empaquetat
+    - auràn empaquetat
+  subjunctiu:
+    present:
+    - empaquetaria
+    - empaquetaries
+    - empaquetarie
+    - empaquetaríem
+    - empaquetaríetz
+    - empaquetarien
+    passat compausat:
+    - auria empaquetat
+    - auries empaquetat
+    - aurie empaquetat
+    - auríem empaquetat
+    - auríetz empaquetat
+    - aurien empaquetat
+  imperatiu:
+    present:
+    - empaqueta
+    - empaquetes
+    - empaquete
+    - empaquetem
+    - empaquetetz
+    - empaqueten
+    passat compausat:
+    - aja empaquetat
+    - ages empaquetat
+    - age empaquetat
+    - ajam empaquetat
+    - ajatz empaquetat
+    - agen empaquetat
+    imperfècte:
+    - empaquetèssa
+    - empaquetèsses
+    - empaquetèsse
+    - empaquetèssem
+    - empaquetèssetz
+    - empaquetèssen
+    plus-que-perfècte:
+    - auessa empaquetat
+    - auesses empaquetat
+    - auesse empaquetat
+    - auéssem empaquetat
+    - auéssetz empaquetat
+    - auessen empaquetat
+notes: ''

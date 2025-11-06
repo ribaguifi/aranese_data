@@ -1,0 +1,105 @@
+verb: enterrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - entèrri
+    - entèrres
+    - entèrre
+    - enterram
+    - enterratz
+    - entèrren
+    passat compausat:
+    - è enterrat
+    - as enterrat
+    - a enterrat
+    - auem enterrat
+    - auetz enterrat
+    - an enterrat
+    imperfècte:
+    - enterraua o enterrava
+    - enterraues o enterraves
+    - enterraue o enterrave
+    - enterràuem o enterràvem
+    - enterràuetz o enterràvetz
+    - enterrauen o enterraven
+    plus-que-perfècte:
+    - auia enterrat
+    - auies enterrat
+    - auie enterrat
+    - auíem enterrat
+    - auíetz enterrat
+    - auien enterrat
+    preterit:
+    - enterrè
+    - enterrès o enterrères
+    - enterrèc
+    - enterrèrem
+    - enterrèretz
+    - enterrèren
+    preterit anterior:
+    - auí enterrat
+    - auís enterrat
+    - auec enterrat
+    - auérem enterrat
+    - auéretz enterrat
+    - auren enterrat
+    futur:
+    - enterrarè
+    - enterraràs
+    - enterrarà
+    - enterraram
+    - enterraratz
+    - enterraràn
+    futur anterior:
+    - aurè enterrat
+    - auràs enterrat
+    - aurà enterrat
+    - aurem enterrat
+    - auretz enterrat
+    - auràn enterrat
+  subjunctiu:
+    present:
+    - enterraria
+    - enterraries
+    - enterrarie
+    - enterraríem
+    - enterraríetz
+    - enterrarien
+    passat compausat:
+    - auria enterrat
+    - auries enterrat
+    - aurie enterrat
+    - auríem enterrat
+    - auríetz enterrat
+    - aurien enterrat
+  imperatiu:
+    present:
+    - entèrra
+    - entèrres
+    - entèrre
+    - enterrem
+    - enterretz
+    - entèrren
+    passat compausat:
+    - aja enterrat
+    - ages enterrat
+    - age enterrat
+    - ajam enterrat
+    - ajatz enterrat
+    - agen enterrat
+    imperfècte:
+    - enterrèssa
+    - enterrèsses
+    - enterrèsse
+    - enterrèssem
+    - enterrèssetz
+    - enterrèssen
+    plus-que-perfècte:
+    - auessa enterrat
+    - auesses enterrat
+    - auesse enterrat
+    - auéssem enterrat
+    - auéssetz enterrat
+    - auessen enterrat
+notes: ''

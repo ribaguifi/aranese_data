@@ -1,0 +1,105 @@
+verb: consolidar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - consolidi
+    - consolides
+    - consolide
+    - consolidam
+    - consolidatz
+    - consoliden
+    passat compausat:
+    - è consolidat
+    - as consolidat
+    - a consolidat
+    - auem consolidat
+    - auetz consolidat
+    - an consolidat
+    imperfècte:
+    - consolidaua o consolidava
+    - consolidaues o consolidaves
+    - consolidaue o consolidave
+    - consolidàuem o consolidàvem
+    - consolidàuetz o consolidàvetz
+    - consolidauen o consolidaven
+    plus-que-perfècte:
+    - auia consolidat
+    - auies consolidat
+    - auie consolidat
+    - auíem consolidat
+    - auíetz consolidat
+    - auien consolidat
+    preterit:
+    - consolidè
+    - consolidès o consolidères
+    - consolidèc
+    - consolidèrem
+    - consolidèretz
+    - consolidèren
+    preterit anterior:
+    - auí consolidat
+    - auís consolidat
+    - auec consolidat
+    - auérem consolidat
+    - auéretz consolidat
+    - auren consolidat
+    futur:
+    - consolidarè
+    - consolidaràs
+    - consolidarà
+    - consolidaram
+    - consolidaratz
+    - consolidaràn
+    futur anterior:
+    - aurè consolidat
+    - auràs consolidat
+    - aurà consolidat
+    - aurem consolidat
+    - auretz consolidat
+    - auràn consolidat
+  subjunctiu:
+    present:
+    - consolidaria
+    - consolidaries
+    - consolidarie
+    - consolidaríem
+    - consolidaríetz
+    - consolidarien
+    passat compausat:
+    - auria consolidat
+    - auries consolidat
+    - aurie consolidat
+    - auríem consolidat
+    - auríetz consolidat
+    - aurien consolidat
+  imperatiu:
+    present:
+    - consolida
+    - consolides
+    - consolide
+    - consolidem
+    - consolidetz
+    - consoliden
+    passat compausat:
+    - aja consolidat
+    - ages consolidat
+    - age consolidat
+    - ajam consolidat
+    - ajatz consolidat
+    - agen consolidat
+    imperfècte:
+    - consolidèssa
+    - consolidèsses
+    - consolidèsse
+    - consolidèssem
+    - consolidèssetz
+    - consolidèssen
+    plus-que-perfècte:
+    - auessa consolidat
+    - auesses consolidat
+    - auesse consolidat
+    - auéssem consolidat
+    - auéssetz consolidat
+    - auessen consolidat
+notes: ''

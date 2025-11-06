@@ -1,0 +1,105 @@
+verb: colorar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - colori
+    - colores
+    - colore
+    - coloram
+    - coloratz
+    - coloren
+    passat compausat:
+    - è colorat
+    - as colorat
+    - a colorat
+    - auem colorat
+    - auetz colorat
+    - an colorat
+    imperfècte:
+    - coloraua o colorava
+    - coloraues o coloraves
+    - coloraue o colorave
+    - coloràuem o coloràvem
+    - coloràuetz o coloràvetz
+    - colorauen o coloraven
+    plus-que-perfècte:
+    - auia colorat
+    - auies colorat
+    - auie colorat
+    - auíem colorat
+    - auíetz colorat
+    - auien colorat
+    preterit:
+    - colorè
+    - colorès o colorères
+    - colorèc
+    - colorèrem
+    - colorèretz
+    - colorèren
+    preterit anterior:
+    - auí colorat
+    - auís colorat
+    - auec colorat
+    - auérem colorat
+    - auéretz colorat
+    - auren colorat
+    futur:
+    - colorarè
+    - coloraràs
+    - colorarà
+    - coloraram
+    - coloraratz
+    - coloraràn
+    futur anterior:
+    - aurè colorat
+    - auràs colorat
+    - aurà colorat
+    - aurem colorat
+    - auretz colorat
+    - auràn colorat
+  subjunctiu:
+    present:
+    - coloraria
+    - coloraries
+    - colorarie
+    - coloraríem
+    - coloraríetz
+    - colorarien
+    passat compausat:
+    - auria colorat
+    - auries colorat
+    - aurie colorat
+    - auríem colorat
+    - auríetz colorat
+    - aurien colorat
+  imperatiu:
+    present:
+    - colora
+    - colores
+    - colore
+    - colorem
+    - coloretz
+    - coloren
+    passat compausat:
+    - aja colorat
+    - ages colorat
+    - age colorat
+    - ajam colorat
+    - ajatz colorat
+    - agen colorat
+    imperfècte:
+    - colorèssa
+    - colorèsses
+    - colorèsse
+    - colorèssem
+    - colorèssetz
+    - colorèssen
+    plus-que-perfècte:
+    - auessa colorat
+    - auesses colorat
+    - auesse colorat
+    - auéssem colorat
+    - auéssetz colorat
+    - auessen colorat
+notes: ''

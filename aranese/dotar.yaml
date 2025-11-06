@@ -1,0 +1,105 @@
+verb: dotar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - dòti
+    - dòtes
+    - dòte
+    - dotam
+    - dotatz
+    - dòten
+    passat compausat:
+    - è dotat
+    - as dotat
+    - a dotat
+    - auem dotat
+    - auetz dotat
+    - an dotat
+    imperfècte:
+    - dotaua o dotava
+    - dotaues o dotaves
+    - dotaue o dotave
+    - dotàuem o dotàvem
+    - dotàuetz o dotàvetz
+    - dotauen o dotaven
+    plus-que-perfècte:
+    - auia dotat
+    - auies dotat
+    - auie dotat
+    - auíem dotat
+    - auíetz dotat
+    - auien dotat
+    preterit:
+    - dotè
+    - dotès o dotères
+    - dotèc
+    - dotèrem
+    - dotèretz
+    - dotèren
+    preterit anterior:
+    - auí dotat
+    - auís dotat
+    - auec dotat
+    - auérem dotat
+    - auéretz dotat
+    - auren dotat
+    futur:
+    - dotarè
+    - dotaràs
+    - dotarà
+    - dotaram
+    - dotaratz
+    - dotaràn
+    futur anterior:
+    - aurè dotat
+    - auràs dotat
+    - aurà dotat
+    - aurem dotat
+    - auretz dotat
+    - auràn dotat
+  subjunctiu:
+    present:
+    - dotaria
+    - dotaries
+    - dotarie
+    - dotaríem
+    - dotaríetz
+    - dotarien
+    passat compausat:
+    - auria dotat
+    - auries dotat
+    - aurie dotat
+    - auríem dotat
+    - auríetz dotat
+    - aurien dotat
+  imperatiu:
+    present:
+    - dòta
+    - dòtes
+    - dòte
+    - dotem
+    - dotetz
+    - dòten
+    passat compausat:
+    - aja dotat
+    - ages dotat
+    - age dotat
+    - ajam dotat
+    - ajatz dotat
+    - agen dotat
+    imperfècte:
+    - dotèssa
+    - dotèsses
+    - dotèsse
+    - dotèssem
+    - dotèssetz
+    - dotèssen
+    plus-que-perfècte:
+    - auessa dotat
+    - auesses dotat
+    - auesse dotat
+    - auéssem dotat
+    - auéssetz dotat
+    - auessen dotat
+notes: ''

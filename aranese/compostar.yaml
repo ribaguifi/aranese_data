@@ -1,0 +1,105 @@
+verb: compostar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - compòsti
+    - compòstes
+    - compòste
+    - compostam
+    - compostatz
+    - compòsten
+    passat compausat:
+    - è compostat
+    - as compostat
+    - a compostat
+    - auem compostat
+    - auetz compostat
+    - an compostat
+    imperfècte:
+    - compostaua o compostava
+    - compostaues o compostaves
+    - compostaue o compostave
+    - compostàuem o compostàvem
+    - compostàuetz o compostàvetz
+    - compostauen o compostaven
+    plus-que-perfècte:
+    - auia compostat
+    - auies compostat
+    - auie compostat
+    - auíem compostat
+    - auíetz compostat
+    - auien compostat
+    preterit:
+    - compostè
+    - compostès o compostères
+    - compostèc
+    - compostèrem
+    - compostèretz
+    - compostèren
+    preterit anterior:
+    - auí compostat
+    - auís compostat
+    - auec compostat
+    - auérem compostat
+    - auéretz compostat
+    - auren compostat
+    futur:
+    - compostarè
+    - compostaràs
+    - compostarà
+    - compostaram
+    - compostaratz
+    - compostaràn
+    futur anterior:
+    - aurè compostat
+    - auràs compostat
+    - aurà compostat
+    - aurem compostat
+    - auretz compostat
+    - auràn compostat
+  subjunctiu:
+    present:
+    - compostaria
+    - compostaries
+    - compostarie
+    - compostaríem
+    - compostaríetz
+    - compostarien
+    passat compausat:
+    - auria compostat
+    - auries compostat
+    - aurie compostat
+    - auríem compostat
+    - auríetz compostat
+    - aurien compostat
+  imperatiu:
+    present:
+    - compòsta
+    - compòstes
+    - compòste
+    - compostem
+    - compostetz
+    - compòsten
+    passat compausat:
+    - aja compostat
+    - ages compostat
+    - age compostat
+    - ajam compostat
+    - ajatz compostat
+    - agen compostat
+    imperfècte:
+    - compostèssa
+    - compostèsses
+    - compostèsse
+    - compostèssem
+    - compostèssetz
+    - compostèssen
+    plus-que-perfècte:
+    - auessa compostat
+    - auesses compostat
+    - auesse compostat
+    - auéssem compostat
+    - auéssetz compostat
+    - auessen compostat
+notes: ''

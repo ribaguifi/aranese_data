@@ -1,0 +1,105 @@
+verb: pagar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pagui
+    - pagues
+    - pague
+    - pagam
+    - pagatz
+    - paguen
+    passat compausat:
+    - è pagat
+    - as pagat
+    - a pagat
+    - auem pagat
+    - auetz pagat
+    - an pagat
+    imperfècte:
+    - pagaua o pagava
+    - pagaues o pagaves
+    - pagaue o pagave
+    - pagàuem o pagàvem
+    - pagàuetz o pagàvetz
+    - pagauen o pagaven
+    plus-que-perfècte:
+    - auia pagat
+    - auies pagat
+    - auie pagat
+    - auíem pagat
+    - auíetz pagat
+    - auien pagat
+    preterit:
+    - paguè
+    - paguès o paguères
+    - paguèc
+    - paguèm
+    - paguètz
+    - paguèren
+    preterit anterior:
+    - auí pagat
+    - auís pagat
+    - auec pagat
+    - auérem pagat
+    - auéretz pagat
+    - auren pagat
+    futur:
+    - pagarè
+    - pagaràs
+    - pagarà
+    - pagaram
+    - pagaratz
+    - pagaràn
+    futur anterior:
+    - aurè pagat
+    - auràs pagat
+    - aurà pagat
+    - aurem pagat
+    - auretz pagat
+    - auràn pagat
+  subjunctiu:
+    present:
+    - pagaria
+    - pagaries
+    - pagarie
+    - pagaríem
+    - pagaríetz
+    - pagarien
+    passat compausat:
+    - auria pagat
+    - auries pagat
+    - aurie pagat
+    - auríem pagat
+    - auríetz pagat
+    - aurien pagat
+  imperatiu:
+    present:
+    - paga
+    - pagues
+    - pague
+    - paguem
+    - paguetz
+    - paguen
+    passat compausat:
+    - aja pagat
+    - ages pagat
+    - age pagat
+    - ajam pagat
+    - ajatz pagat
+    - agen pagat
+    imperfècte:
+    - paguèssa
+    - paguèsses
+    - paguèsse
+    - paguèssem
+    - paguèssetz
+    - paguèssen
+    plus-que-perfècte:
+    - auessa pagat
+    - auesses pagat
+    - auesse pagat
+    - auéssem pagat
+    - auéssetz pagat
+    - auessen pagat
+notes: ''

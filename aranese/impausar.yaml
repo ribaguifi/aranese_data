@@ -1,0 +1,105 @@
+verb: impausar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - impausi
+    - impauses
+    - impause
+    - impausam
+    - impausatz
+    - impausen
+    passat compausat:
+    - è impausat
+    - as impausat
+    - a impausat
+    - auem impausat
+    - auetz impausat
+    - an impausat
+    imperfècte:
+    - impausaua o impausava
+    - impausaues o impausaves
+    - impausaue o impausave
+    - impausàuem o impausàvem
+    - impausàuetz o impausàvetz
+    - impausauen o impausaven
+    plus-que-perfècte:
+    - auia impausat
+    - auies impausat
+    - auie impausat
+    - auíem impausat
+    - auíetz impausat
+    - auien impausat
+    preterit:
+    - impausè
+    - impausès o impausères
+    - impausèc
+    - impausèrem
+    - impausèretz
+    - impausèren
+    preterit anterior:
+    - auí impausat
+    - auís impausat
+    - auec impausat
+    - auérem impausat
+    - auéretz impausat
+    - auren impausat
+    futur:
+    - impausarè
+    - impausaràs
+    - impausarà
+    - impausaram
+    - impausaratz
+    - impausaràn
+    futur anterior:
+    - aurè impausat
+    - auràs impausat
+    - aurà impausat
+    - aurem impausat
+    - auretz impausat
+    - auràn impausat
+  subjunctiu:
+    present:
+    - impausaria
+    - impausaries
+    - impausarie
+    - impausaríem
+    - impausaríetz
+    - impausarien
+    passat compausat:
+    - auria impausat
+    - auries impausat
+    - aurie impausat
+    - auríem impausat
+    - auríetz impausat
+    - aurien impausat
+  imperatiu:
+    present:
+    - impausa
+    - impauses
+    - impause
+    - impausem
+    - impausetz
+    - impausen
+    passat compausat:
+    - aja impausat
+    - ages impausat
+    - age impausat
+    - ajam impausat
+    - ajatz impausat
+    - agen impausat
+    imperfècte:
+    - impausèssa
+    - impausèsses
+    - impausèsse
+    - impausèssem
+    - impausèssetz
+    - impausèssen
+    plus-que-perfècte:
+    - auessa impausat
+    - auesses impausat
+    - auesse impausat
+    - auéssem impausat
+    - auéssetz impausat
+    - auessen impausat
+notes: ''

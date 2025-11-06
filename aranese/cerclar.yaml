@@ -1,0 +1,105 @@
+verb: cerclar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - cercli
+    - cercles
+    - cercle
+    - cerclam
+    - cerclatz
+    - cerclen
+    passat compausat:
+    - è cerclat
+    - as cerclat
+    - a cerclat
+    - auem cerclat
+    - auetz cerclat
+    - an cerclat
+    imperfècte:
+    - cerclaua o cerclava
+    - cerclaues o cerclaves
+    - cerclaue o cerclave
+    - cerclàuem o cerclàvem
+    - cerclàuetz o cerclàvetz
+    - cerclauen o cerclaven
+    plus-que-perfècte:
+    - auia cerclat
+    - auies cerclat
+    - auie cerclat
+    - auíem cerclat
+    - auíetz cerclat
+    - auien cerclat
+    preterit:
+    - cerclè
+    - cerclès o cerclères
+    - cerclèc
+    - cerclèrem
+    - cerclèretz
+    - cerclèren
+    preterit anterior:
+    - auí cerclat
+    - auís cerclat
+    - auec cerclat
+    - auérem cerclat
+    - auéretz cerclat
+    - auren cerclat
+    futur:
+    - cerclarè
+    - cerclaràs
+    - cerclarà
+    - cerclaram
+    - cerclaratz
+    - cerclaràn
+    futur anterior:
+    - aurè cerclat
+    - auràs cerclat
+    - aurà cerclat
+    - aurem cerclat
+    - auretz cerclat
+    - auràn cerclat
+  subjunctiu:
+    present:
+    - cerclaria
+    - cerclaries
+    - cerclarie
+    - cerclaríem
+    - cerclaríetz
+    - cerclarien
+    passat compausat:
+    - auria cerclat
+    - auries cerclat
+    - aurie cerclat
+    - auríem cerclat
+    - auríetz cerclat
+    - aurien cerclat
+  imperatiu:
+    present:
+    - cercla
+    - cercles
+    - cercle
+    - cerclem
+    - cercletz
+    - cerclen
+    passat compausat:
+    - aja cerclat
+    - ages cerclat
+    - age cerclat
+    - ajam cerclat
+    - ajatz cerclat
+    - agen cerclat
+    imperfècte:
+    - cerclèssa
+    - cerclèsses
+    - cerclèsse
+    - cerclèssem
+    - cerclèssetz
+    - cerclèssen
+    plus-que-perfècte:
+    - auessa cerclat
+    - auesses cerclat
+    - auesse cerclat
+    - auéssem cerclat
+    - auéssetz cerclat
+    - auessen cerclat
+notes: ''

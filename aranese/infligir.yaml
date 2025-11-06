@@ -1,0 +1,105 @@
+verb: infligir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - infligisqui
+    - infligisses
+    - infligís
+    - infligim
+    - infligitz
+    - infligissen
+    passat compausat:
+    - è infligit
+    - as infligit
+    - a infligit
+    - auem infligit
+    - auetz infligit
+    - an infligit
+    imperfècte:
+    - infligia o infligiva
+    - infligies o infligives
+    - infligie o infligive
+    - infligíem o infligívem
+    - infligíetz o infligívetz
+    - infligien o infligiven
+    plus-que-perfècte:
+    - auia infligit
+    - auies infligit
+    - auie infligit
+    - auíem infligit
+    - auíetz infligit
+    - auien infligit
+    preterit:
+    - infligí
+    - infligís o infligires
+    - infligic
+    - infligírem
+    - infligíretz
+    - infligiren
+    preterit anterior:
+    - auí infligit
+    - auís infligit
+    - auec infligit
+    - auérem infligit
+    - auéretz infligit
+    - auren infligit
+    futur:
+    - infligirè
+    - infligiràs
+    - infligirà
+    - infligiram
+    - infligiratz
+    - infligiràn
+    futur anterior:
+    - aurè infligit
+    - auràs infligit
+    - aurà infligit
+    - aurem infligit
+    - auretz infligit
+    - auràn infligit
+  subjunctiu:
+    present:
+    - infligiria
+    - infligiries
+    - infligirie
+    - infligiríem
+    - infligiríetz
+    - infligirien
+    passat compausat:
+    - auria infligit
+    - auries infligit
+    - aurie infligit
+    - auríem infligit
+    - auríetz infligit
+    - aurien infligit
+  imperatiu:
+    present:
+    - infligisca
+    - infligisques
+    - infligisque
+    - infligigam
+    - infligigatz
+    - infligisquen
+    passat compausat:
+    - aja infligit
+    - ages infligit
+    - age infligit
+    - ajam infligit
+    - ajatz infligit
+    - agen infligit
+    imperfècte:
+    - infligissa
+    - infligisses
+    - infligisse
+    - infligíssem
+    - infligíssetz
+    - infligissen
+    plus-que-perfècte:
+    - auessa infligit
+    - auesses infligit
+    - auesse infligit
+    - auéssem infligit
+    - auéssetz infligit
+    - auessen infligit
+notes: ''

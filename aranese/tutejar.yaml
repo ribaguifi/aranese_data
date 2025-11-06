@@ -1,0 +1,105 @@
+verb: tutejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - tutegi
+    - tuteges
+    - tutege
+    - tutejam
+    - tutejatz
+    - tutegen
+    passat compausat:
+    - è tutejat
+    - as tutejat
+    - a tutejat
+    - auem tutejat
+    - auetz tutejat
+    - an tutejat
+    imperfècte:
+    - tutejaua o tutejava
+    - tutejaues o tutejaves
+    - tutejaue o tutejave
+    - tutejàuem o tutejàvem
+    - tutejàuetz o tutejàvetz
+    - tutejauen o tutejaven
+    plus-que-perfècte:
+    - auia tutejat
+    - auies tutejat
+    - auie tutejat
+    - auíem tutejat
+    - auíetz tutejat
+    - auien tutejat
+    preterit:
+    - tutegè
+    - tutegès o tutegères
+    - tutegèc
+    - tutegèrem
+    - tutegèretz
+    - tutegèren
+    preterit anterior:
+    - auí tutejat
+    - auís tutejat
+    - auec tutejat
+    - auérem tutejat
+    - auéretz tutejat
+    - auren tutejat
+    futur:
+    - tutejarè
+    - tutejaràs
+    - tutejarà
+    - tutejaram
+    - tutejaratz
+    - tutejaràn
+    futur anterior:
+    - aurè tutejat
+    - auràs tutejat
+    - aurà tutejat
+    - aurem tutejat
+    - auretz tutejat
+    - auràn tutejat
+  subjunctiu:
+    present:
+    - tutejaria
+    - tutejaries
+    - tutejarie
+    - tutejaríem
+    - tutejaríetz
+    - tutejarien
+    passat compausat:
+    - auria tutejat
+    - auries tutejat
+    - aurie tutejat
+    - auríem tutejat
+    - auríetz tutejat
+    - aurien tutejat
+  imperatiu:
+    present:
+    - tuteja
+    - tuteges
+    - tutege
+    - tutegem
+    - tutegetz
+    - tutegen
+    passat compausat:
+    - aja tutejat
+    - ages tutejat
+    - age tutejat
+    - ajam tutejat
+    - ajatz tutejat
+    - agen tutejat
+    imperfècte:
+    - tutegèssa
+    - tutegèsses
+    - tutegèsse
+    - tutegèssem
+    - tutegèssetz
+    - tutegèssen
+    plus-que-perfècte:
+    - auessa tutejat
+    - auesses tutejat
+    - auesse tutejat
+    - auéssem tutejat
+    - auéssetz tutejat
+    - auessen tutejat
+notes: ''

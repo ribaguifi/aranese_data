@@ -1,0 +1,105 @@
+verb: obstruïr
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - obstruïsqui
+    - obstruïsses
+    - obstruís
+    - obstruïm
+    - obstruïtz
+    - obstruïssen
+    passat compausat:
+    - è obstruït
+    - as obstruït
+    - a obstruït
+    - auem obstruït
+    - auetz obstruït
+    - an obstruït
+    imperfècte:
+    - obstruïa o obstruïva
+    - obstruïes o obstruïves
+    - obstruïe o obstruïve
+    - obstruíem o obstruívem
+    - obstruíetz o obstruívetz
+    - obstruïen o obstruïven
+    plus-que-perfècte:
+    - auia obstruït
+    - auies obstruït
+    - auie obstruït
+    - auíem obstruït
+    - auíetz obstruït
+    - auien obstruït
+    preterit:
+    - obstruí
+    - obstruís o obstruïres
+    - obstruïc
+    - obstruírem
+    - obstruíretz
+    - obstruïren
+    preterit anterior:
+    - auí obstruït
+    - auís obstruït
+    - auec obstruït
+    - auérem obstruït
+    - auéretz obstruït
+    - auren obstruït
+    futur:
+    - obstruïré
+    - obstruïràs
+    - obstruïrà
+    - obstruïram
+    - obstruïratz
+    - obstruïràn
+    futur anterior:
+    - aurè obstruït
+    - auràs obstruït
+    - aurà obstruït
+    - aurem obstruït
+    - auretz obstruït
+    - auràn obstruït
+  subjunctiu:
+    present:
+    - obstruïria
+    - obstruïries
+    - obstruïrie
+    - obstruïríem
+    - obstruïríetz
+    - obstruïrien
+    passat compausat:
+    - auria obstruït
+    - auries obstruït
+    - aurie obstruït
+    - auríem obstruït
+    - auríetz obstruït
+    - aurien obstruït
+  imperatiu:
+    present:
+    - obstruïsca
+    - obstruïsques
+    - obstruïsque
+    - obstruïsgam
+    - obstruïsgatz
+    - obstruïsquen
+    passat compausat:
+    - aja obstruït
+    - ages obstruït
+    - age obstruït
+    - ajam obstruït
+    - ajatz obstruït
+    - agen obstruït
+    imperfècte:
+    - obstruïssa
+    - obstruïsses
+    - obstruïsse
+    - obstruíssem
+    - obstruíssetz
+    - obstruïssen
+    plus-que-perfècte:
+    - auessa obstruït
+    - auesses obstruït
+    - auesse obstruït
+    - auéssem obstruït
+    - auéssetz obstruït
+    - auessen obstruït
+notes: ''

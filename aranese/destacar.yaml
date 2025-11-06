@@ -1,0 +1,105 @@
+verb: destacar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - destaqui
+    - destaques
+    - destaque
+    - destacam
+    - destacatz
+    - destaquen
+    passat compausat:
+    - è destacat
+    - as destacat
+    - a destacat
+    - auem destacat
+    - auetz destacat
+    - an destacat
+    imperfècte:
+    - destacaua o destacava
+    - destacaues o destacaves
+    - destacaue o destacave
+    - destacàuem o destacàvem
+    - destacàuetz o destacàvetz
+    - destacauen o destacaven
+    plus-que-perfècte:
+    - auia destacat
+    - auies destacat
+    - auie destacat
+    - auíem destacat
+    - auíetz destacat
+    - auien destacat
+    preterit:
+    - destaquè
+    - destaquès o destaquères
+    - destaquèc
+    - destaquèrem
+    - destaquèretz
+    - destaquèren
+    preterit anterior:
+    - auí destacat
+    - auís destacat
+    - auec destacat
+    - auérem destacat
+    - auéretz destacat
+    - auren destacat
+    futur:
+    - destacarè
+    - destacaràs
+    - destacarà
+    - destacaram
+    - destacaratz
+    - destacaràn
+    futur anterior:
+    - aurè destacat
+    - auràs destacat
+    - aurà destacat
+    - aurem destacat
+    - auretz destacat
+    - auràn destacat
+  subjunctiu:
+    present:
+    - destacaria
+    - destacaries
+    - destacarie
+    - destacaríem
+    - destacaríetz
+    - destacarien
+    passat compausat:
+    - auria destacat
+    - auries destacat
+    - aurie destacat
+    - auríem destacat
+    - auríetz destacat
+    - aurien destacat
+  imperatiu:
+    present:
+    - destaca
+    - destaques
+    - destaque
+    - destaquem
+    - destaquetz
+    - destaquen
+    passat compausat:
+    - aja destacat
+    - ages destacat
+    - age destacat
+    - ajam destacat
+    - ajatz destacat
+    - agen destacat
+    imperfècte:
+    - destaquèssa
+    - destaquèsses
+    - destaquèsse
+    - destaquèssem
+    - destaquèssetz
+    - destaquèssen
+    plus-que-perfècte:
+    - auessa destacat
+    - auesses destacat
+    - auesse destacat
+    - auéssem destacat
+    - auéssetz destacat
+    - auessen destacat
+notes: ''

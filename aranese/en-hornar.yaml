@@ -1,0 +1,105 @@
+verb: en-hornar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - en-horni
+    - en-hornes
+    - en-horne
+    - en-hornam
+    - en-hornatz
+    - en-hornen
+    passat compausat:
+    - è en-hornat
+    - as en-hornat
+    - a en-hornat
+    - auem en-hornat
+    - auetz en-hornat
+    - an en-hornat
+    imperfècte:
+    - en-hornaua o en-hornava
+    - en-hornaues o en-hornaves
+    - en-hornaue o en-hornave
+    - en-hornàuem o en-hornàvem
+    - en-hornàuetz o en-hornàvetz
+    - en-hornauen o en-hornaven
+    plus-que-perfècte:
+    - auia en-hornat
+    - auies en-hornat
+    - auie en-hornat
+    - auíem en-hornat
+    - auíetz en-hornat
+    - auien en-hornat
+    preterit:
+    - en-hornè
+    - en-hornès o en-hornères
+    - en-hornèc
+    - en-hornèrem
+    - en-hornèretz
+    - en-hornèren
+    preterit anterior:
+    - auí en-hornat
+    - auís en-hornat
+    - auec en-hornat
+    - auérem en-hornat
+    - auéretz en-hornat
+    - auren en-hornat
+    futur:
+    - en-hornarè
+    - en-hornaràs
+    - en-hornarà
+    - en-hornaram
+    - en-hornaratz
+    - en-hornaràn
+    futur anterior:
+    - aurè en-hornat
+    - auràs en-hornat
+    - aurà en-hornat
+    - aurem en-hornat
+    - auretz en-hornat
+    - auràn en-hornat
+  subjunctiu:
+    present:
+    - en-hornaria
+    - en-hornaries
+    - en-hornarie
+    - en-hornaríem
+    - en-hornaríetz
+    - en-hornarien
+    passat compausat:
+    - auria en-hornat
+    - auries en-hornat
+    - aurie en-hornat
+    - auríem en-hornat
+    - auríetz en-hornat
+    - aurien en-hornat
+  imperatiu:
+    present:
+    - en-horna
+    - en-hornes
+    - en-horne
+    - en-hornem
+    - en-hornetz
+    - en-hornen
+    passat compausat:
+    - aja en-hornat
+    - ages en-hornat
+    - age en-hornat
+    - ajam en-hornat
+    - ajatz en-hornat
+    - agen en-hornat
+    imperfècte:
+    - en-hornèssa
+    - en-hornèsses
+    - en-hornèsse
+    - en-hornèssem
+    - en-hornèssetz
+    - en-hornèssen
+    plus-que-perfècte:
+    - auessa en-hornat
+    - auesses en-hornat
+    - auesse en-hornat
+    - auéssem en-hornat
+    - auéssetz en-hornat
+    - auessen en-hornat
+notes: ''

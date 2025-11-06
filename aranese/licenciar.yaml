@@ -1,0 +1,105 @@
+verb: licenciar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - licéncii
+    - licéncies
+    - licéncie
+    - licenciam
+    - licenciatz
+    - licéncien
+    passat compausat:
+    - è licenciat
+    - as licenciat
+    - a licenciat
+    - auem licenciat
+    - auetz licenciat
+    - an licenciat
+    imperfècte:
+    - licenciaua o licenciava
+    - licenciaues o licenciaves
+    - licenciaue o licenciave
+    - licenciàuem o licenciàvem
+    - licenciàuetz o licenciàvetz
+    - licenciauen o licenciaven
+    plus-que-perfècte:
+    - auia licenciat
+    - auies licenciat
+    - auie licenciat
+    - auíem licenciat
+    - auíetz licenciat
+    - auien licenciat
+    preterit:
+    - licenciè
+    - licenciès o licencières
+    - licencièc
+    - licencièrem
+    - licencièretz
+    - licencièren
+    preterit anterior:
+    - auí licenciat
+    - auís licenciat
+    - auec licenciat
+    - auérem licenciat
+    - auéretz licenciat
+    - auren licenciat
+    futur:
+    - licenciarè
+    - licenciaràs
+    - licenciarà
+    - licenciaram
+    - licenciaratz
+    - licenciaràn
+    futur anterior:
+    - aurè licenciat
+    - auràs licenciat
+    - aurà licenciat
+    - aurem licenciat
+    - auretz licenciat
+    - auràn licenciat
+  subjunctiu:
+    present:
+    - licenciaria
+    - licenciaries
+    - licenciarie
+    - licenciaríem
+    - licenciaríetz
+    - licenciarien
+    passat compausat:
+    - auria licenciat
+    - auries licenciat
+    - aurie licenciat
+    - auríem licenciat
+    - auríetz licenciat
+    - aurien licenciat
+  imperatiu:
+    present:
+    - licéncia
+    - licéncies
+    - licéncie
+    - licenciem
+    - licencietz
+    - licéncien
+    passat compausat:
+    - aja licenciat
+    - ages licenciat
+    - age licenciat
+    - ajam licenciat
+    - ajatz licenciat
+    - agen licenciat
+    imperfècte:
+    - licencièssa
+    - licencièsses
+    - licencièsse
+    - licencièssem
+    - licencièssetz
+    - licencièssen
+    plus-que-perfècte:
+    - auessa licenciat
+    - auesses licenciat
+    - auesse licenciat
+    - auéssem licenciat
+    - auéssetz licenciat
+    - auessen licenciat
+notes: ''

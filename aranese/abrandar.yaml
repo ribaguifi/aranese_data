@@ -1,0 +1,105 @@
+verb: abrandar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - abrandi
+    - abrandes
+    - abrande
+    - abrandam
+    - abrandatz
+    - abranden
+    passat compausat:
+    - è abrandat
+    - as abrandat
+    - a abrandat
+    - auem abrandat
+    - auetz abrandat
+    - an abrandat
+    imperfècte:
+    - abrandaua o abrandava
+    - abrandaues o abrandaves
+    - abrandaue o abrandave
+    - abrandàuem o abrandàvem
+    - abrandàuetz o abrandàvetz
+    - abrandauen o abrandaven
+    plus-que-perfècte:
+    - auia abrandat
+    - auies abrandat
+    - auie abrandat
+    - auíem abrandat
+    - auíetz abrandat
+    - auien abrandat
+    preterit:
+    - abrandè
+    - abrandès o abrandères
+    - abrandèc
+    - abrandèrem
+    - abrandèretz
+    - abrandèren
+    preterit anterior:
+    - auí abrandat
+    - auís abrandat
+    - auec abrandat
+    - auérem abrandat
+    - auéretz abrandat
+    - auren abrandat
+    futur:
+    - abrandarè
+    - abrandaràs
+    - abrandarà
+    - abrandaram
+    - abrandaratz
+    - abrandaràn
+    futur anterior:
+    - aurè abrandat
+    - auràs abrandat
+    - aurà abrandat
+    - aurem abrandat
+    - auretz abrandat
+    - auràn abrandat
+  subjunctiu:
+    present:
+    - abrandaria
+    - abrandaries
+    - abrandarie
+    - abrandaríem
+    - abrandaríetz
+    - abrandarien
+    passat compausat:
+    - auria abrandat
+    - auries abrandat
+    - aurie abrandat
+    - auríem abrandat
+    - auríetz abrandat
+    - aurien abrandat
+  imperatiu:
+    present:
+    - abranda
+    - abrandes
+    - abrande
+    - abrandem
+    - abrandetz
+    - abranden
+    passat compausat:
+    - aja abrandat
+    - ages abrandat
+    - age abrandat
+    - ajam abrandat
+    - ajatz abrandat
+    - agen abrandat
+    imperfècte:
+    - abrandèssa
+    - abrandèsses
+    - abrandèsse
+    - abrandèssem
+    - abrandèssetz
+    - abrandèssen
+    plus-que-perfècte:
+    - auessa abrandat
+    - auesses abrandat
+    - auesse abrandat
+    - auéssem abrandat
+    - auéssetz abrandat
+    - auessen abrandat
+notes: ''

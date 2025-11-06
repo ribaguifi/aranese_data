@@ -1,0 +1,105 @@
+verb: véncer
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - venci
+    - vences
+    - venç
+    - vencem
+    - vencetz
+    - vencen
+    passat compausat:
+    - è vençut
+    - as vençut
+    - a vençut
+    - auem vençut
+    - auetz vençut
+    - an vençut
+    imperfècte:
+    - vencia o venceva
+    - vencies o venceves
+    - vencie o venceve
+    - vencíem o vencévem
+    - vencíetz o vencévetz
+    - vencien o venceven
+    plus-que-perfècte:
+    - auia vençut
+    - auies vençut
+    - auie vençut
+    - auíem vençut
+    - auíetz vençut
+    - auien vençut
+    preterit:
+    - vencí
+    - vencís o venceres
+    - vencec
+    - vencérem
+    - vencéretz
+    - vencéren
+    preterit anterior:
+    - auí vençut
+    - auís vençut
+    - auec vençut
+    - auérem vençut
+    - auéretz vençut
+    - auren vençut
+    futur:
+    - vencerè
+    - venceràs
+    - vencerà
+    - venceram
+    - venceratz
+    - venceràn
+    futur anterior:
+    - aurè vençut
+    - auràs vençut
+    - aurà vençut
+    - aurem vençut
+    - auretz vençut
+    - auràn vençut
+  subjunctiu:
+    present:
+    - venceria
+    - venceries
+    - vencerie
+    - venceríem
+    - venceríetz
+    - vencerien
+    passat compausat:
+    - auria vençut
+    - auries vençut
+    - aurie vençut
+    - auríem vençut
+    - auríetz vençut
+    - aurien vençut
+  imperatiu:
+    present:
+    - vença
+    - vences
+    - vence
+    - vençam
+    - vençatz
+    - vencen
+    passat compausat:
+    - aja vençut
+    - ages vençut
+    - age vençut
+    - ajam vençut
+    - ajatz vençut
+    - agen vençut
+    imperfècte:
+    - vencessa
+    - vencesses
+    - vencesse
+    - vencéssem
+    - vencéssetz
+    - vencessen
+    plus-que-perfècte:
+    - auessa vençut
+    - auesses vençut
+    - auesse vençut
+    - auéssem vençut
+    - auéssetz vençut
+    - auessen vençut
+notes: ''

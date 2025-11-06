@@ -1,0 +1,105 @@
+verb: trabalhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - trabalhi
+    - trabalhes
+    - trabalhe
+    - trabalham
+    - trabalhatz
+    - trabalhen
+    passat compausat:
+    - è trabalhat
+    - as trabalhat
+    - a trabalhat
+    - auem trabalhat
+    - auetz trabalhat
+    - an trabalhat
+    imperfècte:
+    - trabalhaua o trabalhava
+    - trabalhaues o trabalhaves
+    - trabalhaue o trabalhave
+    - trabalhàuem o trabalhàvem
+    - trabalhàuetz o trabalhàvetz
+    - trabalhauen o trabalhaven
+    plus-que-perfècte:
+    - auia trabalhat
+    - auies trabalhat
+    - auie trabalhat
+    - auíem trabalhat
+    - auíetz trabalhat
+    - auien trabalhat
+    preterit:
+    - trabalhè
+    - trabalhès o trabalhères
+    - trabalhèc
+    - trabalhèrem
+    - trabalhèretz
+    - trabalhèren
+    preterit anterior:
+    - auí trabalhat
+    - auís trabalhat
+    - auec trabalhat
+    - auérem trabalhat
+    - auéretz trabalhat
+    - auren trabalhat
+    futur:
+    - trabalharè
+    - trabalharàs
+    - trabalharà
+    - trabalharam
+    - trabalharatz
+    - trabalharàn
+    futur anterior:
+    - aurè trabalhat
+    - auràs trabalhat
+    - aurà trabalhat
+    - aurem trabalhat
+    - auretz trabalhat
+    - auràn trabalhat
+  subjunctiu:
+    present:
+    - trabalharia
+    - trabalharies
+    - trabalharie
+    - trabalharíem
+    - trabalharíetz
+    - trabalharien
+    passat compausat:
+    - auria trabalhat
+    - auries trabalhat
+    - aurie trabalhat
+    - auríem trabalhat
+    - auríetz trabalhat
+    - aurien trabalhat
+  imperatiu:
+    present:
+    - trabalha
+    - trabalhes
+    - trabalhe
+    - trabalhem
+    - trabalhetz
+    - trabalhen
+    passat compausat:
+    - aja trabalhat
+    - ages trabalhat
+    - age trabalhat
+    - ajam trabalhat
+    - ajatz trabalhat
+    - agen trabalhat
+    imperfècte:
+    - trabalhèssa
+    - trabalhèsses
+    - trabalhèsse
+    - trabalhèssem
+    - trabalhèssetz
+    - trabalhèssen
+    plus-que-perfècte:
+    - auessa trabalhat
+    - auesses trabalhat
+    - auesse trabalhat
+    - auéssem trabalhat
+    - auéssetz trabalhat
+    - auessen trabalhat
+notes: ''

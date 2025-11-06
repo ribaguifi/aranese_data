@@ -1,0 +1,105 @@
+verb: anoblir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - anoblisqui
+    - anoblisses
+    - anoblís
+    - anoblim
+    - anoblitz
+    - anoblissen
+    passat compausat:
+    - è anoblit
+    - as anoblit
+    - a anoblit
+    - auem anoblit
+    - auetz anoblit
+    - an anoblit
+    imperfècte:
+    - anoblia o anobliva
+    - anoblies o anoblives
+    - anoblie o anoblive
+    - anoblíem o anoblívem
+    - anoblíetz o anoblívetz
+    - anoblien o anobliven
+    plus-que-perfècte:
+    - auia anoblit
+    - auies anoblit
+    - auie anoblit
+    - auíem anoblit
+    - auíetz anoblit
+    - auien anoblit
+    preterit:
+    - anoblí
+    - anoblís o anoblires
+    - anoblic
+    - anoblírem
+    - anoblíretz
+    - anobliren
+    preterit anterior:
+    - auí anoblit
+    - auís anoblit
+    - auec anoblit
+    - auérem anoblit
+    - auéretz anoblit
+    - auren anoblit
+    futur:
+    - anoblirè
+    - anobliràs
+    - anoblirà
+    - anobliram
+    - anobliratz
+    - anobliràn
+    futur anterior:
+    - aurè anoblit
+    - auràs anoblit
+    - aurà anoblit
+    - aurem anoblit
+    - auretz anoblit
+    - auràn anoblit
+  subjunctiu:
+    present:
+    - anobliria
+    - anobliries
+    - anoblirie
+    - anobliríem
+    - anobliríetz
+    - anoblirien
+    passat compausat:
+    - auria anoblit
+    - auries anoblit
+    - aurie anoblit
+    - auríem anoblit
+    - auríetz anoblit
+    - aurien anoblit
+  imperatiu:
+    present:
+    - anoblisca
+    - anoblisques
+    - anoblisque
+    - anobligam
+    - anobligatz
+    - anoblisquen
+    passat compausat:
+    - aja anoblit
+    - ages anoblit
+    - age anoblit
+    - ajam anoblit
+    - ajatz anoblit
+    - agen anoblit
+    imperfècte:
+    - anoblissa
+    - anoblisses
+    - anoblisse
+    - anoblíssem
+    - anoblíssetz
+    - anoblissen
+    plus-que-perfècte:
+    - auessa anoblit
+    - auesses anoblit
+    - auesse anoblit
+    - auéssem anoblit
+    - auéssetz anoblit
+    - auessen anoblit
+notes: ''

@@ -1,0 +1,105 @@
+verb: orquestrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - orquèstri
+    - orquèstres
+    - orquèstre
+    - orquestram
+    - orquestratz
+    - orquèstren
+    passat compausat:
+    - è orquestrat
+    - as orquestrat
+    - a orquestrat
+    - auem orquestrat
+    - auetz orquestrat
+    - an orquestrat
+    imperfècte:
+    - orquestraua o orquestrava
+    - orquestraues o orquestraves
+    - orquestraue o orquestrave
+    - orquestràuem o orquestràvem
+    - orquestràuetz o orquestràvetz
+    - orquestrauen o orquestraven
+    plus-que-perfècte:
+    - auia orquestrat
+    - auies orquestrat
+    - auie orquestrat
+    - auíem orquestrat
+    - auíetz orquestrat
+    - auien orquestrat
+    preterit:
+    - orquestrè
+    - orquestrès o orquestrères
+    - orquestrèc
+    - orquestrèrem
+    - orquestrèretz
+    - orquestrèren
+    preterit anterior:
+    - auí orquestrat
+    - auís orquestrat
+    - auec orquestrat
+    - auérem orquestrat
+    - auéretz orquestrat
+    - auren orquestrat
+    futur:
+    - orquestrarè
+    - orquestraràs
+    - orquestrarà
+    - orquestraram
+    - orquestraratz
+    - orquestraràn
+    futur anterior:
+    - aurè orquestrat
+    - auràs orquestrat
+    - aurà orquestrat
+    - aurem orquestrat
+    - auretz orquestrat
+    - auràn orquestrat
+  subjunctiu:
+    present:
+    - orquestraria
+    - orquestraries
+    - orquestrarie
+    - orquestraríem
+    - orquestraríetz
+    - orquestrarien
+    passat compausat:
+    - auria orquestrat
+    - auries orquestrat
+    - aurie orquestrat
+    - auríem orquestrat
+    - auríetz orquestrat
+    - aurien orquestrat
+  imperatiu:
+    present:
+    - orquèstra
+    - orquèstres
+    - orquèstre
+    - orquestrem
+    - orquestretz
+    - orquèstren
+    passat compausat:
+    - aja orquestrat
+    - ages orquestrat
+    - age orquestrat
+    - ajam orquestrat
+    - ajatz orquestrat
+    - agen orquestrat
+    imperfècte:
+    - orquestrèssa
+    - orquestrèsses
+    - orquestrèsse
+    - orquestrèssem
+    - orquestrèssetz
+    - orquestrèssen
+    plus-que-perfècte:
+    - auessa orquestrat
+    - auesses orquestrat
+    - auesse orquestrat
+    - auéssem orquestrat
+    - auéssetz orquestrat
+    - auessen orquestrat
+notes: ''

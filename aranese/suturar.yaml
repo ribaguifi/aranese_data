@@ -1,0 +1,105 @@
+verb: suturar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - suturi
+    - sutures
+    - suture
+    - suturam
+    - suturatz
+    - suturen
+    passat compausat:
+    - è suturat
+    - as suturat
+    - a suturat
+    - auem suturat
+    - auetz suturat
+    - an suturat
+    imperfècte:
+    - suturaua o suturava
+    - suturaues o suturaves
+    - suturaue o suturave
+    - suturàuem o suturàvem
+    - suturàuetz o suturàvetz
+    - suturauen o suturaven
+    plus-que-perfècte:
+    - auia suturat
+    - auies suturat
+    - auie suturat
+    - auíem suturat
+    - auíetz suturat
+    - auien suturat
+    preterit:
+    - suturè
+    - suturès o suturères
+    - suturèc
+    - suturèrem
+    - suturèretz
+    - suturèren
+    preterit anterior:
+    - auí suturat
+    - auís suturat
+    - auec suturat
+    - auérem suturat
+    - auéretz suturat
+    - auren suturat
+    futur:
+    - suturarè
+    - suturaràs
+    - suturarà
+    - suturaram
+    - suturaratz
+    - suturaràn
+    futur anterior:
+    - aurè suturat
+    - auràs suturat
+    - aurà suturat
+    - aurem suturat
+    - auretz suturat
+    - auràn suturat
+  subjunctiu:
+    present:
+    - suturaria
+    - suturaries
+    - suturarie
+    - suturaríem
+    - suturaríetz
+    - suturarien
+    passat compausat:
+    - auria suturat
+    - auries suturat
+    - aurie suturat
+    - auríem suturat
+    - auríetz suturat
+    - aurien suturat
+  imperatiu:
+    present:
+    - sutura
+    - sutures
+    - suture
+    - suturem
+    - suturetz
+    - suturen
+    passat compausat:
+    - aja suturat
+    - ages suturat
+    - age suturat
+    - ajam suturat
+    - ajatz suturat
+    - agen suturat
+    imperfècte:
+    - suturèssa
+    - suturèsses
+    - suturèsse
+    - suturèssem
+    - suturèssetz
+    - suturèssen
+    plus-que-perfècte:
+    - auessa suturat
+    - auesses suturat
+    - auesse suturat
+    - auéssem suturat
+    - auéssetz suturat
+    - auessen suturat
+notes: ''

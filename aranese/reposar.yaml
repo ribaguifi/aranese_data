@@ -1,0 +1,105 @@
+verb: reposar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - repòsi
+    - repòses
+    - repòse
+    - reposam
+    - reposatz
+    - repòsen
+    passat compausat:
+    - è reposat
+    - as reposat
+    - a reposat
+    - auem reposat
+    - auetz reposat
+    - an reposat
+    imperfècte:
+    - reposaua o reposava
+    - reposaues o reposaves
+    - reposaue o reposave
+    - reposàuem o reposàvem
+    - reposàuetz o reposàvetz
+    - reposauen o reposaven
+    plus-que-perfècte:
+    - auia reposat
+    - auies reposat
+    - auie reposat
+    - auíem reposat
+    - auíetz reposat
+    - auien reposat
+    preterit:
+    - reposè
+    - reposès o reposères
+    - reposèc
+    - reposèrem
+    - reposèretz
+    - reposèren
+    preterit anterior:
+    - auí reposat
+    - auís reposat
+    - auec reposat
+    - auérem reposat
+    - auéretz reposat
+    - auren reposat
+    futur:
+    - reposarè
+    - reposaràs
+    - reposarà
+    - reposaram
+    - reposaratz
+    - reposaràn
+    futur anterior:
+    - aurè reposat
+    - auràs reposat
+    - aurà reposat
+    - aurem reposat
+    - auretz reposat
+    - auràn reposat
+  subjunctiu:
+    present:
+    - reposaria
+    - reposaries
+    - reposarie
+    - reposaríem
+    - reposaríetz
+    - reposarien
+    passat compausat:
+    - auria reposat
+    - auries reposat
+    - aurie reposat
+    - auríem reposat
+    - auríetz reposat
+    - aurien reposat
+  imperatiu:
+    present:
+    - repòsa
+    - repòses
+    - repòse
+    - reposem
+    - reposetz
+    - repòsen
+    passat compausat:
+    - aja reposat
+    - ages reposat
+    - age reposat
+    - ajam reposat
+    - ajatz reposat
+    - agen reposat
+    imperfècte:
+    - reposèssa
+    - reposèsses
+    - reposèsse
+    - reposèssem
+    - reposèssetz
+    - reposèssen
+    plus-que-perfècte:
+    - auessa reposat
+    - auesses reposat
+    - auesse reposat
+    - auéssem reposat
+    - auéssetz reposat
+    - auessen reposat
+notes: ''

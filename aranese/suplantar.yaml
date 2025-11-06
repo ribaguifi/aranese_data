@@ -1,0 +1,105 @@
+verb: suplantar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - suplanti
+    - suplantes
+    - suplante
+    - suplantam
+    - suplantatz
+    - suplanten
+    passat compausat:
+    - è suplantat
+    - as suplantat
+    - a suplantat
+    - auem suplantat
+    - auetz suplantat
+    - an suplantat
+    imperfècte:
+    - suplantaua o suplantava
+    - suplantaues o suplantaves
+    - suplantaue o suplantave
+    - suplantàuem o suplantàvem
+    - suplantàuetz o suplantàvetz
+    - suplantauen o suplantaven
+    plus-que-perfècte:
+    - auia suplantat
+    - auies suplantat
+    - auie suplantat
+    - auíem suplantat
+    - auíetz suplantat
+    - auien suplantat
+    preterit:
+    - suplantè
+    - suplantès o suplantères
+    - suplantèc
+    - suplantèrem
+    - suplantèretz
+    - suplantèren
+    preterit anterior:
+    - auí suplantat
+    - auís suplantat
+    - auec suplantat
+    - auérem suplantat
+    - auéretz suplantat
+    - auren suplantat
+    futur:
+    - suplantarè
+    - suplantaràs
+    - suplantarà
+    - suplantaram
+    - suplantaratz
+    - suplantaràn
+    futur anterior:
+    - aurè suplantat
+    - auràs suplantat
+    - aurà suplantat
+    - aurem suplantat
+    - auretz suplantat
+    - auràn suplantat
+  subjunctiu:
+    present:
+    - suplantaria
+    - suplantaries
+    - suplantarie
+    - suplantaríem
+    - suplantaríetz
+    - suplantarien
+    passat compausat:
+    - auria suplantat
+    - auries suplantat
+    - aurie suplantat
+    - auríem suplantat
+    - auríetz suplantat
+    - aurien suplantat
+  imperatiu:
+    present:
+    - suplanta
+    - suplantes
+    - suplante
+    - suplantem
+    - suplantetz
+    - suplanten
+    passat compausat:
+    - aja suplantat
+    - ages suplantat
+    - age suplantat
+    - ajam suplantat
+    - ajatz suplantat
+    - agen suplantat
+    imperfècte:
+    - suplantèssa
+    - suplantèsses
+    - suplantèsse
+    - suplantèssem
+    - suplantèssetz
+    - suplantèssen
+    plus-que-perfècte:
+    - auessa suplantat
+    - auesses suplantat
+    - auesse suplantat
+    - auéssem suplantat
+    - auéssetz suplantat
+    - auessen suplantat
+notes: ''

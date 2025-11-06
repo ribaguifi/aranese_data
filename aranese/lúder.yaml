@@ -1,0 +1,105 @@
+verb: lúder
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ludi
+    - ludes
+    - lutz
+    - ludem
+    - ludetz
+    - luden
+    passat compausat:
+    - è ludut
+    - as ludut
+    - a ludut
+    - auem ludut
+    - auetz ludut
+    - an ludut
+    imperfècte:
+    - ludia o ludeva
+    - ludies o ludeves
+    - ludie o ludeve
+    - ludíem o ludévem
+    - ludíetz o ludévetz
+    - ludien o ludeven
+    plus-que-perfècte:
+    - auia ludut
+    - auies ludut
+    - auie ludut
+    - auíem ludut
+    - auíetz ludut
+    - auien ludut
+    preterit:
+    - ludí
+    - ludís o luderes
+    - ludec
+    - ludérem
+    - ludéretz
+    - luderen
+    preterit anterior:
+    - auí ludut
+    - auís ludut
+    - auec ludut
+    - auérem ludut
+    - auéretz ludut
+    - auren ludut
+    futur:
+    - luderè
+    - luderàs
+    - luderà
+    - luderam
+    - luderatz
+    - luderàn
+    futur anterior:
+    - aurè ludut
+    - auràs ludut
+    - aurà ludut
+    - aurem ludut
+    - auretz ludut
+    - auràn ludut
+  subjunctiu:
+    present:
+    - luderia
+    - luderies
+    - luderie
+    - luderíem
+    - luderíetz
+    - luderien
+    passat compausat:
+    - auria ludut
+    - auries ludut
+    - aurie ludut
+    - auríem ludut
+    - auríetz ludut
+    - aurien ludut
+  imperatiu:
+    present:
+    - luda
+    - ludes
+    - lude
+    - ludam
+    - ludatz
+    - luden
+    passat compausat:
+    - aja ludut
+    - ages ludut
+    - age ludut
+    - ajam ludut
+    - ajatz ludut
+    - agen ludut
+    imperfècte:
+    - ludessa
+    - ludesses
+    - ludesse
+    - ludéssem
+    - ludéssetz
+    - ludessen
+    plus-que-perfècte:
+    - auessa ludut
+    - auesses ludut
+    - auesse ludut
+    - auéssem ludut
+    - auéssetz ludut
+    - auessen ludut
+notes: ''

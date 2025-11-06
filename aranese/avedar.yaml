@@ -1,0 +1,105 @@
+verb: avedar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - avedi
+    - avedes
+    - avede
+    - avedam
+    - avedatz
+    - aveden
+    passat compausat:
+    - è avedat
+    - as avedat
+    - a avedat
+    - auem avedat
+    - auetz avedat
+    - an avedat
+    imperfècte:
+    - avedaua o avedava
+    - avedaues o avedaves
+    - avedaue o avedave
+    - avedàuem o avedàvem
+    - avedàuetz o avedàvetz
+    - avedauen o avedaven
+    plus-que-perfècte:
+    - auia avedat
+    - auies avedat
+    - auie avedat
+    - auíem avedat
+    - auíetz avedat
+    - auien avedat
+    preterit:
+    - avedè
+    - avedès o avedères
+    - avedèc
+    - avedèrem
+    - avedèretz
+    - avedèren
+    preterit anterior:
+    - auí avedat
+    - auís avedat
+    - auec avedat
+    - auérem avedat
+    - auéretz avedat
+    - auren avedat
+    futur:
+    - avedarè
+    - avedaràs
+    - avedarà
+    - avedaram
+    - avedaratz
+    - avedaràn
+    futur anterior:
+    - aurè avedat
+    - auràs avedat
+    - aurà avedat
+    - aurem avedat
+    - auretz avedat
+    - auràn avedat
+  subjunctiu:
+    present:
+    - avedaria
+    - avedaries
+    - avedarie
+    - avedaríem
+    - avedaríetz
+    - avedarien
+    passat compausat:
+    - auria avedat
+    - auries avedat
+    - aurie avedat
+    - auríem avedat
+    - auríetz avedat
+    - aurien avedat
+  imperatiu:
+    present:
+    - aveda
+    - avedes
+    - avede
+    - avedem
+    - avedetz
+    - aveden
+    passat compausat:
+    - aja avedat
+    - ages avedat
+    - age avedat
+    - ajam avedat
+    - ajatz avedat
+    - agen avedat
+    imperfècte:
+    - avedèssa
+    - avedèsses
+    - avedèsse
+    - avedèssem
+    - avedèssetz
+    - avedèssen
+    plus-que-perfècte:
+    - auessa avedat
+    - auesses avedat
+    - auesse avedat
+    - auéssem avedat
+    - auéssetz avedat
+    - auessen avedat
+notes: ''

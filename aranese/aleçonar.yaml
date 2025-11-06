@@ -1,0 +1,105 @@
+verb: aleçonar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aleçoni
+    - aleçones
+    - aleçone
+    - aleçonam
+    - aleçonatz
+    - aleçonen
+    passat compausat:
+    - è aleçonat
+    - as aleçonat
+    - a aleçonat
+    - auem aleçonat
+    - auetz aleçonat
+    - an aleçonat
+    imperfècte:
+    - aleçonaua o aleçonava
+    - aleçonaues o aleçonaves
+    - aleçonaue o aleçonave
+    - aleçonàuem o aleçonàvem
+    - aleçonàuetz o aleçonàvetz
+    - aleçonauen o aleçonaven
+    plus-que-perfècte:
+    - auia aleçonat
+    - auies aleçonat
+    - auie aleçonat
+    - auíem aleçonat
+    - auíetz aleçonat
+    - auien aleçonat
+    preterit:
+    - aleçonè
+    - aleçonès o aleçonères
+    - aleçonèc
+    - aleçonèrem
+    - aleçonèretz
+    - aleçonèren
+    preterit anterior:
+    - auí aleçonat
+    - auís aleçonat
+    - auec aleçonat
+    - auérem aleçonat
+    - auéretz aleçonat
+    - auren aleçonat
+    futur:
+    - aleçonarè
+    - aleçonaràs
+    - aleçonarà
+    - aleçonaram
+    - aleçonaratz
+    - aleçonaràn
+    futur anterior:
+    - aurè aleçonat
+    - auràs aleçonat
+    - aurà aleçonat
+    - aurem aleçonat
+    - auretz aleçonat
+    - auràn aleçonat
+  subjunctiu:
+    present:
+    - aleçonaria
+    - aleçonaries
+    - aleçonarie
+    - aleçonaríem
+    - aleçonaríetz
+    - aleçonarien
+    passat compausat:
+    - auria aleçonat
+    - auries aleçonat
+    - aurie aleçonat
+    - auríem aleçonat
+    - auríetz aleçonat
+    - aurien aleçonat
+  imperatiu:
+    present:
+    - aleçona
+    - aleçones
+    - aleçone
+    - aleçonem
+    - aleçonetz
+    - aleçonen
+    passat compausat:
+    - aja aleçonat
+    - ages aleçonat
+    - age aleçonat
+    - ajam aleçonat
+    - ajatz aleçonat
+    - agen aleçonat
+    imperfècte:
+    - aleçonèssa
+    - aleçonèsses
+    - aleçonèsse
+    - aleçonèssem
+    - aleçonèssetz
+    - aleçonèssen
+    plus-que-perfècte:
+    - auessa aleçonat
+    - auesses aleçonat
+    - auesse aleçonat
+    - auéssem aleçonat
+    - auéssetz aleçonat
+    - auessen aleçonat
+notes: ''

@@ -1,0 +1,105 @@
+verb: encastrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - encastri
+    - encastres
+    - encastre
+    - encastram
+    - encastratz
+    - encastren
+    passat compausat:
+    - è encastrat
+    - as encastrat
+    - a encastrat
+    - auem encastrat
+    - auetz encastrat
+    - an encastrat
+    imperfècte:
+    - encastraua o encastrava
+    - encastraues o encastraves
+    - encastraue o encastrave
+    - encastràuem o encastràvem
+    - encastràuetz o encastràvetz
+    - encastrauen o encastraven
+    plus-que-perfècte:
+    - auia encastrat
+    - auies encastrat
+    - auie encastrat
+    - auíem encastrat
+    - auíetz encastrat
+    - auien encastrat
+    preterit:
+    - encastrè
+    - encastrès o encastrères
+    - encastrèc
+    - encastrèrem
+    - encastrèretz
+    - encastrèren
+    preterit anterior:
+    - auí encastrat
+    - auís encastrat
+    - auec encastrat
+    - auérem encastrat
+    - auéretz encastrat
+    - auren encastrat
+    futur:
+    - encastrarè
+    - encastraràs
+    - encastrarà
+    - encastraram
+    - encastraratz
+    - encastraràn
+    futur anterior:
+    - aurè encastrat
+    - auràs encastrat
+    - aurà encastrat
+    - aurem encastrat
+    - auretz encastrat
+    - auràn encastrat
+  subjunctiu:
+    present:
+    - encastraria
+    - encastraries
+    - encastrarie
+    - encastraríem
+    - encastraríetz
+    - encastrarien
+    passat compausat:
+    - auria encastrat
+    - auries encastrat
+    - aurie encastrat
+    - auríem encastrat
+    - auríetz encastrat
+    - aurien encastrat
+  imperatiu:
+    present:
+    - encastra
+    - encastres
+    - encastre
+    - encastrem
+    - encastretz
+    - encastren
+    passat compausat:
+    - aja encastrat
+    - ages encastrat
+    - age encastrat
+    - ajam encastrat
+    - ajatz encastrat
+    - agen encastrat
+    imperfècte:
+    - encastrèssa
+    - encastrèsses
+    - encastrèsse
+    - encastrèssem
+    - encastrèssetz
+    - encastrèssen
+    plus-que-perfècte:
+    - auessa encastrat
+    - auesses encastrat
+    - auesse encastrat
+    - auéssem encastrat
+    - auéssetz encastrat
+    - auessen encastrat
+notes: ''

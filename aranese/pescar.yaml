@@ -1,0 +1,105 @@
+verb: pescar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pesqui
+    - pesques
+    - pesque
+    - pescam
+    - pescatz
+    - pesquen
+    passat compausat:
+    - è pescat
+    - as pescat
+    - a pescat
+    - auem pescat
+    - auetz pescat
+    - an pescat
+    imperfècte:
+    - pescaua o pescava
+    - pescaues o pescaves
+    - pescaue o pescave
+    - pescàuem o pescàvem
+    - pescàuetz o pescàvetz
+    - pescauen o pescaven
+    plus-que-perfècte:
+    - auia pescat
+    - auies pescat
+    - auie pescat
+    - auíem pescat
+    - auíetz pescat
+    - auien pescat
+    preterit:
+    - pesquè
+    - pesquès o pesquères
+    - pesquèc
+    - pesquèrem
+    - pesquèretz
+    - pesquèren
+    preterit anterior:
+    - auí pescat
+    - auís pescat
+    - auec pescat
+    - auérem pescat
+    - auéretz pescat
+    - auren pescat
+    futur:
+    - pescarè
+    - pescaràs
+    - pescarà
+    - pescaram
+    - pescaratz
+    - pescaràn
+    futur anterior:
+    - aurè pescat
+    - auràs pescat
+    - aurà pescat
+    - aurem pescat
+    - auretz pescat
+    - auràn pescat
+  subjunctiu:
+    present:
+    - pescaria
+    - pescaries
+    - pescarie
+    - pescaríem
+    - pescaríetz
+    - pescarien
+    passat compausat:
+    - auria pescat
+    - auries pescat
+    - aurie pescat
+    - auríem pescat
+    - auríetz pescat
+    - aurien pescat
+  imperatiu:
+    present:
+    - pesca
+    - pesques
+    - pesque
+    - pesquem
+    - pesquetz
+    - pesquen
+    passat compausat:
+    - aja pescat
+    - ages pescat
+    - age pescat
+    - ajam pescat
+    - ajatz pescat
+    - agen pescat
+    imperfècte:
+    - pesquèssa
+    - pesquèsses
+    - pesquèsse
+    - pesquèssem
+    - pesquèssetz
+    - pesquèssen
+    plus-que-perfècte:
+    - auessa pescat
+    - auesses pescat
+    - auesse pescat
+    - auéssem pescat
+    - auéssetz pescat
+    - auessen pescat
+notes: ''

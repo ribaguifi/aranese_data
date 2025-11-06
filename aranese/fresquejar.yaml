@@ -1,0 +1,105 @@
+verb: fresquejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - fresquegi
+    - fresqueges
+    - fresquege
+    - fresquejam
+    - fresquejatz
+    - fresquegen
+    passat compausat:
+    - è fresquejat
+    - as fresquejat
+    - a fresquejat
+    - auem fresquejat
+    - auetz fresquejat
+    - an fresquejat
+    imperfècte:
+    - fresquejaua o fresquejava
+    - fresquejaues o fresquejaves
+    - fresquejaue o fresquejave
+    - fresquejàuem o fresquejàvem
+    - fresquejàuetz o fresquejàvetz
+    - fresquejauen o fresquejaven
+    plus-que-perfècte:
+    - auia fresquejat
+    - auies fresquejat
+    - auie fresquejat
+    - auíem fresquejat
+    - auíetz fresquejat
+    - auien fresquejat
+    preterit:
+    - fresquegè
+    - fresquegès o fresquegères
+    - fresquegèc
+    - fresquegèrem
+    - fresquegèretz
+    - fresquegèren
+    preterit anterior:
+    - auí fresquejat
+    - auís fresquejat
+    - auec fresquejat
+    - auérem fresquejat
+    - auéretz fresquejat
+    - auren fresquejat
+    futur:
+    - fresquejarè
+    - fresquejaràs
+    - fresquejarà
+    - fresquejaram
+    - fresquejaratz
+    - fresquejaràn
+    futur anterior:
+    - aurè fresquejat
+    - auràs fresquejat
+    - aurà fresquejat
+    - aurem fresquejat
+    - auretz fresquejat
+    - auràn fresquejat
+  subjunctiu:
+    present:
+    - fresquejaria
+    - fresquejaries
+    - fresquejarie
+    - fresquejaríem
+    - fresquejaríetz
+    - fresquejarien
+    passat compausat:
+    - auria fresquejat
+    - auries fresquejat
+    - aurie fresquejat
+    - auríem fresquejat
+    - auríetz fresquejat
+    - aurien fresquejat
+  imperatiu:
+    present:
+    - fresqueja
+    - fresqueges
+    - fresquege
+    - fresquegem
+    - fresquegetz
+    - fresquegen
+    passat compausat:
+    - aja fresquejat
+    - ages fresquejat
+    - age fresquejat
+    - ajam fresquejat
+    - ajatz fresquejat
+    - agen fresquejat
+    imperfècte:
+    - fresquegèssa
+    - fresquegèsses
+    - fresquegèsse
+    - fresquegèssem
+    - fresquegèssetz
+    - fresquegèssen
+    plus-que-perfècte:
+    - auessa fresquejat
+    - auesses fresquejat
+    - auesse fresquejat
+    - auéssem fresquejat
+    - auéssetz fresquejat
+    - auessen fresquejat
+notes: ''

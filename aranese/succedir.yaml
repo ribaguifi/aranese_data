@@ -1,0 +1,105 @@
+verb: succedir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - succedisqui
+    - succedisses
+    - succedís
+    - succedim
+    - succeditz
+    - succedissen
+    passat compausat:
+    - è succedit
+    - as succedit
+    - a succedit
+    - auem succedit
+    - auetz succedit
+    - an succedit
+    imperfècte:
+    - succedia o succediva
+    - succedies o succedives
+    - succedie o succedive
+    - succedíem o succedívem
+    - succedíetz o succedívetz
+    - succedien o succediven
+    plus-que-perfècte:
+    - auia succedit
+    - auies succedit
+    - auie succedit
+    - auíem succedit
+    - auíetz succedit
+    - auien succedit
+    preterit:
+    - succedí
+    - succedís o succedires
+    - succedic
+    - succedírem
+    - succedíretz
+    - succediren
+    preterit anterior:
+    - auí succedit
+    - auís succedit
+    - auec succedit
+    - auérem succedit
+    - auéretz succedit
+    - auren succedit
+    futur:
+    - succedirè
+    - succediràs
+    - succedirà
+    - succediram
+    - succediratz
+    - succediràn
+    futur anterior:
+    - aurè succedit
+    - auràs succedit
+    - aurà succedit
+    - aurem succedit
+    - auretz succedit
+    - auràn succedit
+  subjunctiu:
+    present:
+    - succediria
+    - succediries
+    - succedirie
+    - succediríem
+    - succediríetz
+    - succedirien
+    passat compausat:
+    - auria succedit
+    - auries succedit
+    - aurie succedit
+    - auríem succedit
+    - auríetz succedit
+    - aurien succedit
+  imperatiu:
+    present:
+    - succedisca
+    - succedisques
+    - succedisque
+    - succedigam
+    - succedigatz
+    - succedisquen
+    passat compausat:
+    - aja succedit
+    - ages succedit
+    - age succedit
+    - ajam succedit
+    - ajatz succedit
+    - agen succedit
+    imperfècte:
+    - succedissa
+    - succedisses
+    - succedisse
+    - succedíssem
+    - succedíssetz
+    - succedissen
+    plus-que-perfècte:
+    - auessa succedit
+    - auesses succedit
+    - auesse succedit
+    - auéssem succedit
+    - auéssetz succedit
+    - auessen succedit
+notes: ''

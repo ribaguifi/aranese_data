@@ -1,0 +1,105 @@
+verb: desirar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desiri
+    - desires
+    - desire
+    - desiram
+    - desiratz
+    - desiren
+    passat compausat:
+    - è desirat
+    - as desirat
+    - a desirat
+    - auem desirat
+    - auetz desirat
+    - an desirat
+    imperfècte:
+    - desiraua o desirava
+    - desiraues o desiraves
+    - desiraue o desirave
+    - desiràuem o desiràvem
+    - desiràuetz o desiràvetz
+    - desirauen o desiraven
+    plus-que-perfècte:
+    - auia desirat
+    - auies desirat
+    - auie desirat
+    - auíem desirat
+    - auíetz desirat
+    - auien desirat
+    preterit:
+    - desirè
+    - desirès o desirères
+    - desirèc
+    - desirèrem
+    - desirèretz
+    - desirèren
+    preterit anterior:
+    - auí desirat
+    - auís desirat
+    - auec desirat
+    - auérem desirat
+    - auéretz desirat
+    - auren desirat
+    futur:
+    - desirarè
+    - desiraràs
+    - desirarà
+    - desiraram
+    - desiraratz
+    - desiraràn
+    futur anterior:
+    - aurè desirat
+    - auràs desirat
+    - aurà desirat
+    - aurem desirat
+    - auretz desirat
+    - auràn desirat
+  subjunctiu:
+    present:
+    - desiraria
+    - desiraries
+    - desirarie
+    - desiraríem
+    - desiraríetz
+    - desirarien
+    passat compausat:
+    - auria desirat
+    - auries desirat
+    - aurie desirat
+    - auríem desirat
+    - auríetz desirat
+    - aurien desirat
+  imperatiu:
+    present:
+    - desira
+    - desires
+    - desire
+    - desirem
+    - desiretz
+    - desiren
+    passat compausat:
+    - aja desirat
+    - ages desirat
+    - age desirat
+    - ajam desirat
+    - ajatz desirat
+    - agen desirat
+    imperfècte:
+    - desirèssa
+    - desirèsses
+    - desirèsse
+    - desirèssem
+    - desirèssetz
+    - desirèssen
+    plus-que-perfècte:
+    - auessa desirat
+    - auesses desirat
+    - auesse desirat
+    - auéssem desirat
+    - auéssetz desirat
+    - auessen desirat
+notes: ''

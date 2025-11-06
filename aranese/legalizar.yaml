@@ -1,0 +1,105 @@
+verb: legalizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - legalizi
+    - legalizes
+    - legalize
+    - legalizam
+    - legalizatz
+    - legalizen
+    passat compausat:
+    - è legalizat
+    - as legalizat
+    - a legalizat
+    - auem legalizat
+    - auetz legalizat
+    - an legalizat
+    imperfècte:
+    - legalizaua o legalizava
+    - legalizaues o legalizaves
+    - legalizaue o legalizave
+    - legalizàuem o legalizàvem
+    - legalizàuetz o legalizàvetz
+    - legalizauen o legalizaven
+    plus-que-perfècte:
+    - auia legalizat
+    - auies legalizat
+    - auie legalizat
+    - auíem legalizat
+    - auíetz legalizat
+    - auien legalizat
+    preterit:
+    - legalizè
+    - legalizès o legalizères
+    - legalizèc
+    - legalizèrem
+    - legalizèretz
+    - legalizèren
+    preterit anterior:
+    - auí legalizat
+    - auís legalizat
+    - auec legalizat
+    - auérem legalizat
+    - auéretz legalizat
+    - auren legalizat
+    futur:
+    - legalizarè
+    - legalizaràs
+    - legalizarà
+    - legalizaram
+    - legalizaratz
+    - legalizaràn
+    futur anterior:
+    - aurè legalizat
+    - auràs legalizat
+    - aurà legalizat
+    - aurem legalizat
+    - auretz legalizat
+    - auràn legalizat
+  subjunctiu:
+    present:
+    - legalizaria
+    - legalizaries
+    - legalizarie
+    - legalizaríem
+    - legalizaríetz
+    - legalizarien
+    passat compausat:
+    - auria legalizat
+    - auries legalizat
+    - aurie legalizat
+    - auríem legalizat
+    - auríetz legalizat
+    - aurien legalizat
+  imperatiu:
+    present:
+    - legaliza
+    - legalizes
+    - legalize
+    - legalizem
+    - legalizetz
+    - legalizen
+    passat compausat:
+    - aja legalizat
+    - ages legalizat
+    - age legalizat
+    - ajam legalizat
+    - ajatz legalizat
+    - agen legalizat
+    imperfècte:
+    - legalizèssa
+    - legalizèsses
+    - legalizèsse
+    - legalizèssem
+    - legalizèssetz
+    - legalizèssen
+    plus-que-perfècte:
+    - auessa legalizat
+    - auesses legalizat
+    - auesse legalizat
+    - auéssem legalizat
+    - auéssetz legalizat
+    - auessen legalizat
+notes: ''

@@ -1,0 +1,105 @@
+verb: calibrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - calibri
+    - calibres
+    - calibre
+    - calibram
+    - calibratz
+    - calibren
+    passat compausat:
+    - è calibrat
+    - as calibrat
+    - a calibrat
+    - auem calibrat
+    - auetz calibrat
+    - an calibrat
+    imperfècte:
+    - calibraua o calibrava
+    - calibraues o calibraves
+    - calibraue o calibrave
+    - calibràuem o calibràvem
+    - calibràuetz o calibràvetz
+    - calibrauen o calibraven
+    plus-que-perfècte:
+    - auia calibrat
+    - auies calibrat
+    - auie calibrat
+    - auíem calibrat
+    - auíetz calibrat
+    - auien calibrat
+    preterit:
+    - calibrè
+    - calibrès o calibrères
+    - calibrèc
+    - calibrèrem
+    - calibrèretz
+    - calibrèren
+    preterit anterior:
+    - auí calibrat
+    - auís calibrat
+    - auec calibrat
+    - auérem calibrat
+    - auéretz calibrat
+    - auren calibrat
+    futur:
+    - calibrarè
+    - calibraràs
+    - calibrarà
+    - calibraram
+    - calibraratz
+    - calibraràn
+    futur anterior:
+    - aurè calibrat
+    - auràs calibrat
+    - aurà calibrat
+    - aurem calibrat
+    - auretz calibrat
+    - auràn calibrat
+  subjunctiu:
+    present:
+    - calibraria
+    - calibraries
+    - calibrarie
+    - calibraríem
+    - calibraríetz
+    - calibrarien
+    passat compausat:
+    - auria calibrat
+    - auries calibrat
+    - aurie calibrat
+    - auríem calibrat
+    - auríetz calibrat
+    - aurien calibrat
+  imperatiu:
+    present:
+    - calibra
+    - calibres
+    - calibre
+    - calibrem
+    - calibretz
+    - calibren
+    passat compausat:
+    - aja calibrat
+    - ages calibrat
+    - age calibrat
+    - ajam calibrat
+    - ajatz calibrat
+    - agen calibrat
+    imperfècte:
+    - calibrèssa
+    - calibrèsses
+    - calibrèsse
+    - calibrèssem
+    - calibrèssetz
+    - calibrèssen
+    plus-que-perfècte:
+    - auessa calibrat
+    - auesses calibrat
+    - auesse calibrat
+    - auéssem calibrat
+    - auéssetz calibrat
+    - auessen calibrat
+notes: ''

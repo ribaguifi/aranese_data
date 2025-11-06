@@ -1,0 +1,105 @@
+verb: frenar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - freni
+    - frenes
+    - frene
+    - frenam
+    - frenatz
+    - frenen
+    passat compausat:
+    - è frenat
+    - as frenat
+    - a frenat
+    - auem frenat
+    - auetz frenat
+    - an frenat
+    imperfècte:
+    - frenaua o frenava
+    - frenaues o frenaves
+    - frenaue o frenave
+    - frenàuem o frenàvem
+    - frenàuetz o frenàvetz
+    - frenauen o frenaven
+    plus-que-perfècte:
+    - auia frenat
+    - auies frenat
+    - auie frenat
+    - auíem frenat
+    - auíetz frenat
+    - auien frenat
+    preterit:
+    - frenè
+    - frenès o frenères
+    - frenèc
+    - frenèrem
+    - frenèretz
+    - frenèren
+    preterit anterior:
+    - auí frenat
+    - auís frenat
+    - auec frenat
+    - auérem frenat
+    - auéretz frenat
+    - auren frenat
+    futur:
+    - frenarè
+    - frenaràs
+    - frenarà
+    - frenaram
+    - frenaratz
+    - frenaràn
+    futur anterior:
+    - aurè frenat
+    - auràs frenat
+    - aurà frenat
+    - aurem frenat
+    - auretz frenat
+    - auràn frenat
+  subjunctiu:
+    present:
+    - frenaria
+    - frenaries
+    - frenarie
+    - frenaríem
+    - frenaríetz
+    - frenarien
+    passat compausat:
+    - auria frenat
+    - auries frenat
+    - aurie frenat
+    - auríem frenat
+    - auríetz frenat
+    - aurien frenat
+  imperatiu:
+    present:
+    - frena
+    - frenes
+    - frene
+    - frenem
+    - frenetz
+    - frenen
+    passat compausat:
+    - aja frenat
+    - ages frenat
+    - age frenat
+    - ajam frenat
+    - ajatz frenat
+    - agen frenat
+    imperfècte:
+    - frenèssa
+    - frenèsses
+    - frenèsse
+    - frenèssem
+    - frenèssetz
+    - frenèssen
+    plus-que-perfècte:
+    - auessa frenat
+    - auesses frenat
+    - auesse frenat
+    - auéssem frenat
+    - auéssetz frenat
+    - auessen frenat
+notes: ''

@@ -1,0 +1,105 @@
+verb: afeblir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - afeblisqui
+    - afeblisses
+    - afeblís
+    - afeblim
+    - afeblitz
+    - afeblissen
+    passat compausat:
+    - è afeblit
+    - as afeblit
+    - a afeblit
+    - auem afeblit
+    - auetz afeblit
+    - an afeblit
+    imperfècte:
+    - afeblia o afebliva
+    - afeblies o afeblives
+    - afeblie o afeblive
+    - afeblíem o afeblívem
+    - afeblíetz o afeblívetz
+    - afeblien o afebliven
+    plus-que-perfècte:
+    - auia afeblit
+    - auies afeblit
+    - auie afeblit
+    - auíem afeblit
+    - auíetz afeblit
+    - auien afeblit
+    preterit:
+    - afeblí
+    - afeblís o afeblires
+    - afeblic
+    - afeblírem
+    - afeblíretz
+    - afebliren
+    preterit anterior:
+    - auí afeblit
+    - auís afeblit
+    - auec afeblit
+    - auérem afeblit
+    - auéretz afeblit
+    - auren afeblit
+    futur:
+    - afeblirè
+    - afebliràs
+    - afeblirà
+    - afebliram
+    - afebliratz
+    - afebliràn
+    futur anterior:
+    - aurè afeblit
+    - auràs afeblit
+    - aurà afeblit
+    - aurem afeblit
+    - auretz afeblit
+    - auràn afeblit
+  subjunctiu:
+    present:
+    - afebliria
+    - afebliries
+    - afeblirie
+    - afebliríem
+    - afebliríetz
+    - afeblirien
+    passat compausat:
+    - auria afeblit
+    - auries afeblit
+    - aurie afeblit
+    - auríem afeblit
+    - auríetz afeblit
+    - aurien afeblit
+  imperatiu:
+    present:
+    - afeblisca
+    - afeblisques
+    - afeblisque
+    - afebligam
+    - afebligatz
+    - afeblisquen
+    passat compausat:
+    - aja afeblit
+    - ages afeblit
+    - age afeblit
+    - ajam afeblit
+    - ajatz afeblit
+    - agen afeblit
+    imperfècte:
+    - afeblissa
+    - afeblisses
+    - afeblisse
+    - afeblíssem
+    - afeblíssetz
+    - afeblissen
+    plus-que-perfècte:
+    - auessa afeblit
+    - auesses afeblit
+    - auesse afeblit
+    - auéssem afeblit
+    - auéssetz afeblit
+    - auessen afeblit
+notes: ''

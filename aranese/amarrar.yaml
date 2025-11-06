@@ -1,0 +1,105 @@
+verb: amarrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - amarri
+    - amarres
+    - amarre
+    - amarram
+    - amarratz
+    - amarren
+    passat compausat:
+    - è amarrat
+    - as amarrat
+    - a amarrat
+    - auem amarrat
+    - auetz amarrat
+    - an amarrat
+    imperfècte:
+    - amarraua o amarrava
+    - amarraues o amarraves
+    - amarraue o amarrave
+    - amarràuem o amarràvem
+    - amarràuetz o amarràvetz
+    - amarrauen o amarraven
+    plus-que-perfècte:
+    - auia amarrat
+    - auies amarrat
+    - auie amarrat
+    - auíem amarrat
+    - auíetz amarrat
+    - auien amarrat
+    preterit:
+    - amarrè
+    - amarrès o amarrères
+    - amarrèc
+    - amarrèrem
+    - amarrèretz
+    - amarrèren
+    preterit anterior:
+    - auí amarrat
+    - auís amarrat
+    - auec amarrat
+    - auérem amarrat
+    - auéretz amarrat
+    - auren amarrat
+    futur:
+    - amarrarè
+    - amarraràs
+    - amarrarà
+    - amarraram
+    - amarraratz
+    - amarraràn
+    futur anterior:
+    - aurè amarrat
+    - auràs amarrat
+    - aurà amarrat
+    - aurem amarrat
+    - auretz amarrat
+    - auràn amarrat
+  subjunctiu:
+    present:
+    - amarraria
+    - amarraries
+    - amarrarie
+    - amarraríem
+    - amarraríetz
+    - amarrarien
+    passat compausat:
+    - auria amarrat
+    - auries amarrat
+    - aurie amarrat
+    - auríem amarrat
+    - auríetz amarrat
+    - aurien amarrat
+  imperatiu:
+    present:
+    - amarra
+    - amarres
+    - amarre
+    - amarrem
+    - amarretz
+    - amarren
+    passat compausat:
+    - aja amarrat
+    - ages amarrat
+    - age amarrat
+    - ajam amarrat
+    - ajatz amarrat
+    - agen amarrat
+    imperfècte:
+    - amarrèssa
+    - amarrèsses
+    - amarrèsse
+    - amarrèssem
+    - amarrèssetz
+    - amarrèssen
+    plus-que-perfècte:
+    - auessa amarrat
+    - auesses amarrat
+    - auesse amarrat
+    - auéssem amarrat
+    - auéssetz amarrat
+    - auessen amarrat
+notes: ''

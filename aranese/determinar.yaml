@@ -1,0 +1,105 @@
+verb: determinar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - determini
+    - determines
+    - determine
+    - determinam
+    - determinatz
+    - determinen
+    passat compausat:
+    - è determinat
+    - as determinat
+    - a determinat
+    - auem determinat
+    - auetz determinat
+    - an determinat
+    imperfècte:
+    - determinaua o determinava
+    - determinaues o determinaves
+    - determinaue o determinave
+    - determinàuem o determinàvem
+    - determinàuetz o determinàvetz
+    - determinauen o determinaven
+    plus-que-perfècte:
+    - auia determinat
+    - auies determinat
+    - auie determinat
+    - auíem determinat
+    - auíetz determinat
+    - auien determinat
+    preterit:
+    - determinè
+    - determinès o determinères
+    - determinèc
+    - determinèrem
+    - determinèretz
+    - determinèren
+    preterit anterior:
+    - auí determinat
+    - auís determinat
+    - auec determinat
+    - auérem determinat
+    - auéretz determinat
+    - auren determinat
+    futur:
+    - determinarè
+    - determinaràs
+    - determinarà
+    - determinaram
+    - determinaratz
+    - determinaràn
+    futur anterior:
+    - aurè determinat
+    - auràs determinat
+    - aurà determinat
+    - aurem determinat
+    - auretz determinat
+    - auràn determinat
+  subjunctiu:
+    present:
+    - determinaria
+    - determinaries
+    - determinarie
+    - determinaríem
+    - determinaríetz
+    - determinarien
+    passat compausat:
+    - auria determinat
+    - auries determinat
+    - aurie determinat
+    - auríem determinat
+    - auríetz determinat
+    - aurien determinat
+  imperatiu:
+    present:
+    - determina
+    - determines
+    - determine
+    - determinem
+    - determinetz
+    - determinen
+    passat compausat:
+    - aja determinat
+    - ages determinat
+    - age determinat
+    - ajam determinat
+    - ajatz determinat
+    - agen determinat
+    imperfècte:
+    - determinèssa
+    - determinèsses
+    - determinèsse
+    - determinèssem
+    - determinèssetz
+    - determinèssen
+    plus-que-perfècte:
+    - auessa determinat
+    - auesses determinat
+    - auesse determinat
+    - auéssem determinat
+    - auéssetz determinat
+    - auessen determinat
+notes: ''

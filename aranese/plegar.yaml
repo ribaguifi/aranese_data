@@ -1,0 +1,105 @@
+verb: plegar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - plegui
+    - plegues
+    - plegue
+    - plegam
+    - plegatz
+    - pleguen
+    passat compausat:
+    - è plegat
+    - as plegat
+    - a plegat
+    - auem plegat
+    - auetz plegat
+    - an plegat
+    imperfècte:
+    - plegaua o plegava
+    - plegaues o plegaves
+    - plegaue o plegave
+    - plegàuem o plegàvem
+    - plegàuetz o plegàvetz
+    - plegauen o plegaven
+    plus-que-perfècte:
+    - auia plegat
+    - auies plegat
+    - auie plegat
+    - auíem plegat
+    - auíetz plegat
+    - auien plegat
+    preterit:
+    - pleguè
+    - pleguès o pleguères
+    - pleguèc
+    - pleguèrem
+    - pleguèretz
+    - pleguèren
+    preterit anterior:
+    - auí plegat
+    - auís plegat
+    - auec plegat
+    - auérem plegat
+    - auéretz plegat
+    - auren plegat
+    futur:
+    - plegarè
+    - plegaràs
+    - plegarà
+    - plegaram
+    - plegaratz
+    - plegaràn
+    futur anterior:
+    - aurè plegat
+    - auràs plegat
+    - aurà plegat
+    - aurem plegat
+    - auretz plegat
+    - auràn plegat
+  subjunctiu:
+    present:
+    - plegaria
+    - plegaries
+    - plegarie
+    - plegaríem
+    - plegaríetz
+    - plegarien
+    passat compausat:
+    - auria plegat
+    - auries plegat
+    - aurie plegat
+    - auríem plegat
+    - auríetz plegat
+    - aurien plegat
+  imperatiu:
+    present:
+    - plega
+    - plegues
+    - plegue
+    - pleguem
+    - pleguetz
+    - pleguen
+    passat compausat:
+    - aja plegat
+    - ages plegat
+    - age plegat
+    - ajam plegat
+    - ajatz plegat
+    - agen plegat
+    imperfècte:
+    - pleguèssa
+    - pleguèsses
+    - pleguèsse
+    - pleguèssem
+    - pleguèssetz
+    - pleguèssen
+    plus-que-perfècte:
+    - auessa plegat
+    - auesses plegat
+    - auesse plegat
+    - auéssem plegat
+    - auéssetz plegat
+    - auessen plegat
+notes: ''

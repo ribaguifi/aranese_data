@@ -1,0 +1,105 @@
+verb: infusar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - infusi
+    - infuses
+    - infuse
+    - infusam
+    - infusatz
+    - infusen
+    passat compausat:
+    - è infusat
+    - as infusat
+    - a infusat
+    - auem infusat
+    - auetz infusat
+    - an infusat
+    imperfècte:
+    - infusaua o infusava
+    - infusaues o infusaves
+    - infusaue o infusave
+    - infusàuem o infusàvem
+    - infusàuetz o infusàvetz
+    - infusauen o infusaven
+    plus-que-perfècte:
+    - auia infusat
+    - auies infusat
+    - auie infusat
+    - auíem infusat
+    - auíetz infusat
+    - auien infusat
+    preterit:
+    - infusè
+    - infusès o infusères
+    - infusèc
+    - infusèrem
+    - infusèretz
+    - infusèren
+    preterit anterior:
+    - auí infusat
+    - auís infusat
+    - auec infusat
+    - auérem infusat
+    - auéretz infusat
+    - auren infusat
+    futur:
+    - infusarè
+    - infusaràs
+    - infusarà
+    - infusaram
+    - infusaratz
+    - infusaràn
+    futur anterior:
+    - aurè infusat
+    - auràs infusat
+    - aurà infusat
+    - aurem infusat
+    - auretz infusat
+    - auràn infusat
+  subjunctiu:
+    present:
+    - infusaria
+    - infusaries
+    - infusarie
+    - infusaríem
+    - infusaríetz
+    - infusarien
+    passat compausat:
+    - auria infusat
+    - auries infusat
+    - aurie infusat
+    - auríem infusat
+    - auríetz infusat
+    - aurien infusat
+  imperatiu:
+    present:
+    - infusa
+    - infuses
+    - infuse
+    - infusem
+    - infusetz
+    - infusen
+    passat compausat:
+    - aja infusat
+    - ages infusat
+    - age infusat
+    - ajam infusat
+    - ajatz infusat
+    - agen infusat
+    imperfècte:
+    - infusèssa
+    - infusèsses
+    - infusèsse
+    - infusèssem
+    - infusèssetz
+    - infusèssen
+    plus-que-perfècte:
+    - auessa infusat
+    - auesses infusat
+    - auesse infusat
+    - auéssem infusat
+    - auéssetz infusat
+    - auessen infusat
+notes: ''

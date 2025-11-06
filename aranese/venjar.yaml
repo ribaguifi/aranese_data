@@ -1,0 +1,105 @@
+verb: venjar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - vengi
+    - venges
+    - venge
+    - venjam
+    - venjatz
+    - vengen
+    passat compausat:
+    - è venjat
+    - as venjat
+    - a venjat
+    - auem venjat
+    - auetz venjat
+    - an venjat
+    imperfècte:
+    - venjaua o venjava
+    - venjaues o venjaves
+    - venjaue o venjave
+    - venjàuem o venjàvem
+    - venjàuetz o venjàvetz
+    - venjauen o venjaven
+    plus-que-perfècte:
+    - auia venjat
+    - auies venjat
+    - auie venjat
+    - auíem venjat
+    - auíetz venjat
+    - auien venjat
+    preterit:
+    - vengè
+    - vengès o vengères
+    - vengèc
+    - vengèrem
+    - vengèretz
+    - vengèren
+    preterit anterior:
+    - auí venjat
+    - auís venjat
+    - auec venjat
+    - auérem venjat
+    - auéretz venjat
+    - auren venjat
+    futur:
+    - venjarè
+    - venjaràs
+    - venjarà
+    - venjaram
+    - venjaratz
+    - venjaràn
+    futur anterior:
+    - aurè venjat
+    - auràs venjat
+    - aurà venjat
+    - aurem venjat
+    - auretz venjat
+    - auràn venjat
+  subjunctiu:
+    present:
+    - venjaria
+    - venjaries
+    - venjarie
+    - venjaríem
+    - venjaríetz
+    - venjarien
+    passat compausat:
+    - auria venjat
+    - auries venjat
+    - aurie venjat
+    - auríem venjat
+    - auríetz venjat
+    - aurien venjat
+  imperatiu:
+    present:
+    - venja
+    - venges
+    - venge
+    - vengem
+    - vengetz
+    - vengen
+    passat compausat:
+    - aja venjat
+    - ages venjat
+    - age venjat
+    - ajam venjat
+    - ajatz venjat
+    - agen venjat
+    imperfècte:
+    - vengèssa
+    - vengèsses
+    - vengèsse
+    - vengèssem
+    - vengèssetz
+    - vengèssen
+    plus-que-perfècte:
+    - auessa venjat
+    - auesses venjat
+    - auesse venjat
+    - auéssem venjat
+    - auéssetz venjat
+    - auessen venjat
+notes: ''

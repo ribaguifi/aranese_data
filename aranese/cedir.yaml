@@ -1,0 +1,105 @@
+verb: cedir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - cedisqui
+    - cedisses
+    - cedís
+    - cedim
+    - ceditz
+    - cedissen
+    passat compausat:
+    - è cedit
+    - as cedit
+    - a cedit
+    - auem cedit
+    - auetz cedit
+    - an cedit
+    imperfècte:
+    - cedia o cediva
+    - cedies o cedives
+    - cedie o cedive
+    - cedíem o cedívem
+    - cedíetz o cedívetz
+    - cedien o cediven
+    plus-que-perfècte:
+    - auia cedit
+    - auies cedit
+    - auie cedit
+    - auíem cedit
+    - auíetz cedit
+    - auien cedit
+    preterit:
+    - cedí
+    - cedís o cedires
+    - cedic
+    - cedírem
+    - cedíretz
+    - cediren
+    preterit anterior:
+    - auí cedit
+    - auís cedit
+    - auec cedit
+    - auérem cedit
+    - auéretz cedit
+    - auren cedit
+    futur:
+    - cedirè
+    - cediràs
+    - cedirà
+    - cediram
+    - cediratz
+    - cediràn
+    futur anterior:
+    - aurè cedit
+    - auràs cedit
+    - aurà cedit
+    - aurem cedit
+    - auretz cedit
+    - auràn cedit
+  subjunctiu:
+    present:
+    - cediria
+    - cediries
+    - cedirie
+    - cediríem
+    - cediríetz
+    - cedirien
+    passat compausat:
+    - auria cedit
+    - auries cedit
+    - aurie cedit
+    - auríem cedit
+    - auríetz cedit
+    - aurien cedit
+  imperatiu:
+    present:
+    - cedisca
+    - cedisques
+    - cedisque
+    - cedigam
+    - cedigatz
+    - cedisquen
+    passat compausat:
+    - aja cedit
+    - ages cedit
+    - age cedit
+    - ajam cedit
+    - ajatz cedit
+    - agen cedit
+    imperfècte:
+    - cedissa
+    - cedisses
+    - cedisse
+    - cedíssem
+    - cedíssetz
+    - cedissen
+    plus-que-perfècte:
+    - auessa cedit
+    - auesses cedit
+    - auesse cedit
+    - auéssem cedit
+    - auéssetz cedit
+    - auessen cedit
+notes: ''

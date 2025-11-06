@@ -1,0 +1,105 @@
+verb: lampejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - lampegi
+    - lampeges
+    - lampege
+    - lampejam
+    - lampejatz
+    - lampegen
+    passat compausat:
+    - è lampejat
+    - as lampejat
+    - a lampejat
+    - auem lampejat
+    - auetz lampejat
+    - an lampejat
+    imperfècte:
+    - lampejaua o lampejava
+    - lampejaues o lampejaves
+    - lampejaue o lampejave
+    - lampejàuem o lampejàvem
+    - lampejàuetz o lampejàvetz
+    - lampejauen o lampejaven
+    plus-que-perfècte:
+    - auia lampejat
+    - auies lampejat
+    - auie lampejat
+    - auíem lampejat
+    - auíetz lampejat
+    - auien lampejat
+    preterit:
+    - lampegè
+    - lampegès o lampegères
+    - lampegèc
+    - lampegèrem
+    - lampegèretz
+    - lampegèren
+    preterit anterior:
+    - auí lampejat
+    - auís lampejat
+    - auec lampejat
+    - auérem lampejat
+    - auéretz lampejat
+    - auren lampejat
+    futur:
+    - lampejarè
+    - lampejaràs
+    - lampejarà
+    - lampejaram
+    - lampejaratz
+    - lampejaràn
+    futur anterior:
+    - aurè lampejat
+    - auràs lampejat
+    - aurà lampejat
+    - aurem lampejat
+    - auretz lampejat
+    - auràn lampejat
+  subjunctiu:
+    present:
+    - lampejaria
+    - lampejaries
+    - lampejarie
+    - lampejaríem
+    - lampejaríetz
+    - lampejarien
+    passat compausat:
+    - auria lampejat
+    - auries lampejat
+    - aurie lampejat
+    - auríem lampejat
+    - auríetz lampejat
+    - aurien lampejat
+  imperatiu:
+    present:
+    - lampeja
+    - lampeges
+    - lampege
+    - lampegem
+    - lampegetz
+    - lampegen
+    passat compausat:
+    - aja lampejat
+    - ages lampejat
+    - age lampejat
+    - ajam lampejat
+    - ajatz lampejat
+    - agen lampejat
+    imperfècte:
+    - lampegèssa
+    - lampegèsses
+    - lampegèsse
+    - lampegèssem
+    - lampegèssetz
+    - lampegèssen
+    plus-que-perfècte:
+    - auessa lampejat
+    - auesses lampejat
+    - auesse lampejat
+    - auéssem lampejat
+    - auéssetz lampejat
+    - auessen lampejat
+notes: ''

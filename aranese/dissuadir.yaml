@@ -1,0 +1,105 @@
+verb: dissuadir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - dissuadisqui
+    - dissuadisses
+    - dissuadís
+    - dissuadim
+    - dissuaditz
+    - dissuadissen
+    passat compausat:
+    - è dissuadit
+    - as dissuadit
+    - a dissuadit
+    - auem dissuadit
+    - auetz dissuadit
+    - an dissuadit
+    imperfècte:
+    - dissuadia o dissuadiva
+    - dissuadies o dissuadives
+    - dissuadie o dissuadive
+    - dissuadíem o dissuadívem
+    - dissuadíetz o dissuadívetz
+    - dissuadien o dissuadiven
+    plus-que-perfècte:
+    - auia dissuadit
+    - auies dissuadit
+    - auie dissuadit
+    - auíem dissuadit
+    - auíetz dissuadit
+    - auien dissuadit
+    preterit:
+    - dissuadí
+    - dissuadís o dissuadires
+    - dissuadic
+    - dissuadírem
+    - dissuadíretz
+    - dissuadiren
+    preterit anterior:
+    - auí dissuadit
+    - auís dissuadit
+    - auec dissuadit
+    - auérem dissuadit
+    - auéretz dissuadit
+    - auren dissuadit
+    futur:
+    - dissuadirè
+    - dissuadiràs
+    - dissuadirà
+    - dissuadiram
+    - dissuadiratz
+    - dissuadiràn
+    futur anterior:
+    - aurè dissuadit
+    - auràs dissuadit
+    - aurà dissuadit
+    - aurem dissuadit
+    - auretz dissuadit
+    - auràn dissuadit
+  subjunctiu:
+    present:
+    - dissuadiria
+    - dissuadiries
+    - dissuadirie
+    - dissuadiríem
+    - dissuadiríetz
+    - dissuadirien
+    passat compausat:
+    - auria dissuadit
+    - auries dissuadit
+    - aurie dissuadit
+    - auríem dissuadit
+    - auríetz dissuadit
+    - aurien dissuadit
+  imperatiu:
+    present:
+    - dissuadisca
+    - dissuadisques
+    - dissuadisque
+    - dissuadigam
+    - dissuadigatz
+    - dissuadisquen
+    passat compausat:
+    - aja dissuadit
+    - ages dissuadit
+    - age dissuadit
+    - ajam dissuadit
+    - ajatz dissuadit
+    - agen dissuadit
+    imperfècte:
+    - dissuadissa
+    - dissuadisses
+    - dissuadisse
+    - dissuadíssem
+    - dissuadíssetz
+    - dissuadissen
+    plus-que-perfècte:
+    - auessa dissuadit
+    - auesses dissuadit
+    - auesse dissuadit
+    - auéssem dissuadit
+    - auéssetz dissuadit
+    - auessen dissuadit
+notes: ''

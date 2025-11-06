@@ -1,0 +1,105 @@
+verb: articular
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - articuli
+    - articules
+    - articule
+    - articulam
+    - articulatz
+    - articulen
+    passat compausat:
+    - è articulat
+    - as articulat
+    - a articulat
+    - auem articulat
+    - auetz articulat
+    - an articulat
+    imperfècte:
+    - articulaua o articulava
+    - articulaues o articulaves
+    - articulaue o articulave
+    - articulàuem o articulàvem
+    - articulàuetz o articulàvetz
+    - articulauen o articulaven
+    plus-que-perfècte:
+    - auia articulat
+    - auies articulat
+    - auie articulat
+    - auíem articulat
+    - auíetz articulat
+    - auien articulat
+    preterit:
+    - articulè
+    - articulès o articulères
+    - articulèc
+    - articulèrem
+    - articulèretz
+    - articulèren
+    preterit anterior:
+    - auí articulat
+    - auís articulat
+    - auec articulat
+    - auérem articulat
+    - auéretz articulat
+    - auren articulat
+    futur:
+    - articularè
+    - articularàs
+    - articularà
+    - articularam
+    - articularatz
+    - articularàn
+    futur anterior:
+    - aurè articulat
+    - auràs articulat
+    - aurà articulat
+    - aurem articulat
+    - auretz articulat
+    - auràn articulat
+  subjunctiu:
+    present:
+    - articularia
+    - articularies
+    - articularie
+    - articularíem
+    - articularíetz
+    - articularien
+    passat compausat:
+    - auria articulat
+    - auries articulat
+    - aurie articulat
+    - auríem articulat
+    - auríetz articulat
+    - aurien articulat
+  imperatiu:
+    present:
+    - articula
+    - articules
+    - articule
+    - articulem
+    - articuletz
+    - articulen
+    passat compausat:
+    - aja articulat
+    - ages articulat
+    - age articulat
+    - ajam articulat
+    - ajatz articulat
+    - agen articulat
+    imperfècte:
+    - articulèssa
+    - articulèsses
+    - articulèsse
+    - articulèssem
+    - articulèssetz
+    - articulèssen
+    plus-que-perfècte:
+    - auessa articulat
+    - auesses articulat
+    - auesse articulat
+    - auéssem articulat
+    - auéssetz articulat
+    - auessen articulat
+notes: ''

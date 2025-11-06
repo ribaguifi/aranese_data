@@ -1,0 +1,105 @@
+verb: interceptar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - intercèpti
+    - intercèptes
+    - intercèpte
+    - interceptam
+    - interceptatz
+    - intercèpten
+    passat compausat:
+    - è interceptat
+    - as interceptat
+    - a interceptat
+    - auem interceptat
+    - auetz interceptat
+    - an interceptat
+    imperfècte:
+    - interceptaua o interceptava
+    - interceptaues o interceptaves
+    - interceptaue o interceptave
+    - interceptàuem o interceptàvem
+    - interceptàuetz o interceptàvetz
+    - interceptauen o interceptaven
+    plus-que-perfècte:
+    - auia interceptat
+    - auies interceptat
+    - auie interceptat
+    - auíem interceptat
+    - auíetz interceptat
+    - auien interceptat
+    preterit:
+    - interceptè
+    - interceptès o interceptères
+    - interceptèc
+    - interceptèrem
+    - interceptèretz
+    - interceptèren
+    preterit anterior:
+    - auí interceptat
+    - auís interceptat
+    - auec interceptat
+    - auérem interceptat
+    - auéretz interceptat
+    - auren interceptat
+    futur:
+    - interceptarè
+    - interceptaràs
+    - interceptarà
+    - interceptaram
+    - interceptaratz
+    - interceptaràn
+    futur anterior:
+    - aurè interceptat
+    - auràs interceptat
+    - aurà interceptat
+    - aurem interceptat
+    - auretz interceptat
+    - auràn interceptat
+  subjunctiu:
+    present:
+    - interceptaria
+    - interceptaries
+    - interceptarie
+    - interceptaríem
+    - interceptaríetz
+    - interceptarien
+    passat compausat:
+    - auria interceptat
+    - auries interceptat
+    - aurie interceptat
+    - auríem interceptat
+    - auríetz interceptat
+    - aurien interceptat
+  imperatiu:
+    present:
+    - intercèpta
+    - intercèptes
+    - intercèpte
+    - interceptem
+    - interceptetz
+    - intercèpten
+    passat compausat:
+    - aja interceptat
+    - ages interceptat
+    - age interceptat
+    - ajam interceptat
+    - ajatz interceptat
+    - agen interceptat
+    imperfècte:
+    - interceptèssa
+    - interceptèsses
+    - interceptèsse
+    - interceptèssem
+    - interceptèssetz
+    - interceptèssen
+    plus-que-perfècte:
+    - auessa interceptat
+    - auesses interceptat
+    - auesse interceptat
+    - auéssem interceptat
+    - auéssetz interceptat
+    - auessen interceptat
+notes: ''

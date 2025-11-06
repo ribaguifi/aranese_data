@@ -1,0 +1,105 @@
+verb: sorrisclar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - sorriscli
+    - sorriscles
+    - sorriscle
+    - sorrisclam
+    - sorrisclatz
+    - sorrisclen
+    passat compausat:
+    - è sorrisclat
+    - as sorrisclat
+    - a sorrisclat
+    - auem sorrisclat
+    - auetz sorrisclat
+    - an sorrisclat
+    imperfècte:
+    - sorrisclaua o sorrisclava
+    - sorrisclaues o sorrisclaves
+    - sorrisclaue o sorrisclave
+    - sorrisclàuem o sorrisclàvem
+    - sorrisclàuetz o sorrisclàvetz
+    - sorrisclauen o sorrisclaven
+    plus-que-perfècte:
+    - auia sorrisclat
+    - auies sorrisclat
+    - auie sorrisclat
+    - auíem sorrisclat
+    - auíetz sorrisclat
+    - auien sorrisclat
+    preterit:
+    - sorrisclè
+    - sorrisclès o sorrisclères
+    - sorrisclèc
+    - sorrisclèrem
+    - sorrisclèretz
+    - sorrisclèren
+    preterit anterior:
+    - auí sorrisclat
+    - auís sorrisclat
+    - auec sorrisclat
+    - auérem sorrisclat
+    - auéretz sorrisclat
+    - auren sorrisclat
+    futur:
+    - sorrisclarè
+    - sorrisclaràs
+    - sorrisclarà
+    - sorrisclaram
+    - sorrisclaratz
+    - sorrisclaràn
+    futur anterior:
+    - aurè sorrisclat
+    - auràs sorrisclat
+    - aurà sorrisclat
+    - aurem sorrisclat
+    - auretz sorrisclat
+    - auràn sorrisclat
+  subjunctiu:
+    present:
+    - sorrisclaria
+    - sorrisclaries
+    - sorrisclarie
+    - sorrisclaríem
+    - sorrisclaríetz
+    - sorrisclarien
+    passat compausat:
+    - auria sorrisclat
+    - auries sorrisclat
+    - aurie sorrisclat
+    - auríem sorrisclat
+    - auríetz sorrisclat
+    - aurien sorrisclat
+  imperatiu:
+    present:
+    - sorriscla
+    - sorriscles
+    - sorriscle
+    - sorrisclem
+    - sorriscletz
+    - sorrisclen
+    passat compausat:
+    - aja sorrisclat
+    - ages sorrisclat
+    - age sorrisclat
+    - ajam sorrisclat
+    - ajatz sorrisclat
+    - agen sorrisclat
+    imperfècte:
+    - sorrisclèssa
+    - sorrisclèsses
+    - sorrisclèsse
+    - sorrisclèssem
+    - sorrisclèssetz
+    - sorrisclèssen
+    plus-que-perfècte:
+    - auessa sorrisclat
+    - auesses sorrisclat
+    - auesse sorrisclat
+    - auéssem sorrisclat
+    - auéssetz sorrisclat
+    - auessen sorrisclat
+notes: ''

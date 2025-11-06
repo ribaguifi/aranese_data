@@ -1,0 +1,105 @@
+verb: obtier
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - obtengui
+    - obties
+    - obten o obtie
+    - obtiem o obtenguem
+    - obtietz o obtenguetz
+    - obtien
+    passat compausat:
+    - è obtengut
+    - as obtengut
+    - a obtengut
+    - auem obtengut
+    - auetz obtengut
+    - an obtengut
+    imperfècte:
+    - obtieja o obtenguia o obtieva
+    - obtieges o obtenguies o obtieves
+    - obtiege o obtenguie o obtieve
+    - obtiégem o obtenguíem o obtiévem
+    - obtiégetz o obtenguíetz o obtiévetz
+    - obtiegen o obtenguien o obtieven
+    plus-que-perfècte:
+    - auia obtengut
+    - auies obtengut
+    - auie obtengut
+    - auíem obtengut
+    - auíetz obtengut
+    - auien obtengut
+    preterit:
+    - obtenguí
+    - obtenguís o obtengueres
+    - obtenguec
+    - obtenguérem
+    - obtenguéretz
+    - obtengueren
+    preterit anterior:
+    - auí obtengut
+    - auís obtengut
+    - auec obtengut
+    - auérem obtengut
+    - auéretz obtengut
+    - auren obtengut
+    futur:
+    - obtierè
+    - obtieràs
+    - obtierà
+    - obtieram
+    - obtieratz
+    - obtieràn
+    futur anterior:
+    - aurè obtengut
+    - auràs obtengut
+    - aurà obtengut
+    - aurem obtengut
+    - auretz obtengut
+    - auràn obtengut
+  subjunctiu:
+    present:
+    - obtieria
+    - obtieries
+    - obtierie
+    - obtieríem
+    - obtieríetz
+    - obtierien
+    passat compausat:
+    - auria obtengut
+    - auries obtengut
+    - aurie obtengut
+    - auríem obtengut
+    - auríetz obtengut
+    - aurien obtengut
+  imperatiu:
+    present:
+    - obtenga
+    - obtengues
+    - obtengue
+    - obtengam o obtenguésquem
+    - obtengatz o obtenguésquetz
+    - obtenguen
+    passat compausat:
+    - aja obtengut
+    - ages obtengut
+    - age obtengut
+    - ajam obtengut
+    - ajatz obtengut
+    - agen obtengut
+    imperfècte:
+    - obtenguessa
+    - obtenguesses
+    - obtenguesse
+    - obtenguéssem
+    - obtenguéssetz
+    - obtenguessen
+    plus-que-perfècte:
+    - auessa obtengut
+    - auesses obtengut
+    - auesse obtengut
+    - auéssem obtengut
+    - auéssetz obtengut
+    - auessen obtengut
+notes: ''

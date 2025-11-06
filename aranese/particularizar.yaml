@@ -1,0 +1,105 @@
+verb: particularizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - particularizi
+    - particularizes
+    - particularize
+    - particularizam
+    - particularizatz
+    - particularizen
+    passat compausat:
+    - è particularizat
+    - as particularizat
+    - a particularizat
+    - auem particularizat
+    - auetz particularizat
+    - an particularizat
+    imperfècte:
+    - particularizaua o particularizava
+    - particularizaues o particularizaves
+    - particularizaue o particularizave
+    - particularizàuem o particularizàvem
+    - particularizàuetz o particularizàvetz
+    - particularizauen o particularizaven
+    plus-que-perfècte:
+    - auia particularizat
+    - auies particularizat
+    - auie particularizat
+    - auíem particularizat
+    - auíetz particularizat
+    - auien particularizat
+    preterit:
+    - particularizè
+    - particularizès o particularizères
+    - particularizèc
+    - particularizèrem
+    - particularizèretz
+    - particularizèren
+    preterit anterior:
+    - auí particularizat
+    - auís particularizat
+    - auec particularizat
+    - auérem particularizat
+    - auéretz particularizat
+    - auren particularizat
+    futur:
+    - particularizarè
+    - particularizaràs
+    - particularizarà
+    - particularizaram
+    - particularizaratz
+    - particularizaràn
+    futur anterior:
+    - aurè particularizat
+    - auràs particularizat
+    - aurà particularizat
+    - aurem particularizat
+    - auretz particularizat
+    - auràn particularizat
+  subjunctiu:
+    present:
+    - particularizaria
+    - particularizaries
+    - particularizarie
+    - particularizaríem
+    - particularizaríetz
+    - particularizarien
+    passat compausat:
+    - auria particularizat
+    - auries particularizat
+    - aurie particularizat
+    - auríem particularizat
+    - auríetz particularizat
+    - aurien particularizat
+  imperatiu:
+    present:
+    - particulariza
+    - particularizes
+    - particularize
+    - particularizem
+    - particularizetz
+    - particularizen
+    passat compausat:
+    - aja particularizat
+    - ages particularizat
+    - age particularizat
+    - ajam particularizat
+    - ajatz particularizat
+    - agen particularizat
+    imperfècte:
+    - particularizèssa
+    - particularizèsses
+    - particularizèsse
+    - particularizèssem
+    - particularizèssetz
+    - particularizèssen
+    plus-que-perfècte:
+    - auessa particularizat
+    - auesses particularizat
+    - auesse particularizat
+    - auéssem particularizat
+    - auéssetz particularizat
+    - auessen particularizat
+notes: ''

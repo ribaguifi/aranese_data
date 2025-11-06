@@ -1,0 +1,105 @@
+verb: electrificar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - electrifiqui
+    - electrifiques
+    - electrifique
+    - electrificam
+    - electrificatz
+    - electrifiquen
+    passat compausat:
+    - è electrificat
+    - as electrificat
+    - a electrificat
+    - auem electrificat
+    - auetz electrificat
+    - an electrificat
+    imperfècte:
+    - electrificaua o electrificava
+    - electrificaues o electrificaves
+    - electrificaue o electrificave
+    - electrificàuem o electrificàvem
+    - electrificàuetz o electrificàvetz
+    - electrificauen o electrificaven
+    plus-que-perfècte:
+    - auia electrificat
+    - auies electrificat
+    - auie electrificat
+    - auíem electrificat
+    - auíetz electrificat
+    - auien electrificat
+    preterit:
+    - electrifiquè
+    - electrifiquès o electrifiquères
+    - electrifiquèc
+    - electrifiquèrem
+    - electrifiquèretz
+    - electrifiquèren
+    preterit anterior:
+    - auí electrificat
+    - auís electrificat
+    - auec electrificat
+    - auérem electrificat
+    - auéretz electrificat
+    - auren electrificat
+    futur:
+    - electrificarè
+    - electrificaràs
+    - electrificarà
+    - electrificaram
+    - electrificaratz
+    - electrificaràn
+    futur anterior:
+    - aurè electrificat
+    - auràs electrificat
+    - aurà electrificat
+    - aurem electrificat
+    - auretz electrificat
+    - auràn electrificat
+  subjunctiu:
+    present:
+    - electrificaria
+    - electrificaries
+    - electrificarie
+    - electrificaríem
+    - electrificaríetz
+    - electrificarien
+    passat compausat:
+    - auria electrificat
+    - auries electrificat
+    - aurie electrificat
+    - auríem electrificat
+    - auríetz electrificat
+    - aurien electrificat
+  imperatiu:
+    present:
+    - electrifica
+    - electrifiques
+    - electrifique
+    - electrifiquem
+    - electrifiquetz
+    - electrifiquen
+    passat compausat:
+    - aja electrificat
+    - ages electrificat
+    - age electrificat
+    - ajam electrificat
+    - ajatz electrificat
+    - agen electrificat
+    imperfècte:
+    - electrifiquèssa
+    - electrifiquèsses
+    - electrifiquèsse
+    - electrifiquèssem
+    - electrifiquèssetz
+    - electrifiquèssen
+    plus-que-perfècte:
+    - auessa electrificat
+    - auesses electrificat
+    - auesse electrificat
+    - auéssem electrificat
+    - auéssetz electrificat
+    - auessen electrificat
+notes: ''

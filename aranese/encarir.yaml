@@ -1,0 +1,105 @@
+verb: encarir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - encarisqui
+    - encarisses
+    - encarís
+    - encarim
+    - encaritz
+    - encarissen
+    passat compausat:
+    - è encarit
+    - as encarit
+    - a encarit
+    - auem encarit
+    - auetz encarit
+    - an encarit
+    imperfècte:
+    - encaria o encariva
+    - encaries o encarives
+    - encarie o encarive
+    - encaríem o encarívem
+    - encaríetz o encarívetz
+    - encarien o encariven
+    plus-que-perfècte:
+    - auia encarit
+    - auies encarit
+    - auie encarit
+    - auíem encarit
+    - auíetz encarit
+    - auien encarit
+    preterit:
+    - encarí
+    - encarís o encarires
+    - encaric
+    - encarírem
+    - encaríretz
+    - encariren
+    preterit anterior:
+    - auí encarit
+    - auís encarit
+    - auec encarit
+    - auérem encarit
+    - auéretz encarit
+    - auren encarit
+    futur:
+    - encarirè
+    - encariràs
+    - encarirà
+    - encariram
+    - encariratz
+    - encariràn
+    futur anterior:
+    - aurè encarit
+    - auràs encarit
+    - aurà encarit
+    - aurem encarit
+    - auretz encarit
+    - auràn encarit
+  subjunctiu:
+    present:
+    - encariria
+    - encariries
+    - encaririe
+    - encariríem
+    - encariríetz
+    - encaririen
+    passat compausat:
+    - auria encarit
+    - auries encarit
+    - aurie encarit
+    - auríem encarit
+    - auríetz encarit
+    - aurien encarit
+  imperatiu:
+    present:
+    - encarisca
+    - encarisques
+    - encarisque
+    - encarigam
+    - encarigatz
+    - encarisquen
+    passat compausat:
+    - aja encarit
+    - ages encarit
+    - age encarit
+    - ajam encarit
+    - ajatz encarit
+    - agen encarit
+    imperfècte:
+    - encarissa
+    - encarisses
+    - encarisse
+    - encaríssem
+    - encaríssetz
+    - encarissen
+    plus-que-perfècte:
+    - auessa encarit
+    - auesses encarit
+    - auesse encarit
+    - auéssem encarit
+    - auéssetz encarit
+    - auessen encarit
+notes: ''

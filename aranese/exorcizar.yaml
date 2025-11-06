@@ -1,0 +1,105 @@
+verb: exorcizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - exorcizi
+    - exorcizes
+    - exorcize
+    - exorcizam
+    - exorcizatz
+    - exorcizen
+    passat compausat:
+    - è exorcizat
+    - as exorcizat
+    - a exorcizat
+    - auem exorcizat
+    - auetz exorcizat
+    - an exorcizat
+    imperfècte:
+    - exorcizaua o exorcizava
+    - exorcizaues o exorcizaves
+    - exorcizaue o exorcizave
+    - exorcizàuem o exorcizàvem
+    - exorcizàuetz o exorcizàvetz
+    - exorcizauen o exorcizaven
+    plus-que-perfècte:
+    - auia exorcizat
+    - auies exorcizat
+    - auie exorcizat
+    - auíem exorcizat
+    - auíetz exorcizat
+    - auien exorcizat
+    preterit:
+    - exorcizè
+    - exorcizès o exorcizères
+    - exorcizèc
+    - exorcizèrem
+    - exorcizèretz
+    - exorcizèren
+    preterit anterior:
+    - auí exorcizat
+    - auís exorcizat
+    - auec exorcizat
+    - auérem exorcizat
+    - auéretz exorcizat
+    - auren exorcizat
+    futur:
+    - exorcizarè
+    - exorcizaràs
+    - exorcizarà
+    - exorcizaram
+    - exorcizaratz
+    - exorcizaràn
+    futur anterior:
+    - aurè exorcizat
+    - auràs exorcizat
+    - aurà exorcizat
+    - aurem exorcizat
+    - auretz exorcizat
+    - auràn exorcizat
+  subjunctiu:
+    present:
+    - exorcizaria
+    - exorcizaries
+    - exorcizarie
+    - exorcizaríem
+    - exorcizaríetz
+    - exorcizarien
+    passat compausat:
+    - auria exorcizat
+    - auries exorcizat
+    - aurie exorcizat
+    - auríem exorcizat
+    - auríetz exorcizat
+    - aurien exorcizat
+  imperatiu:
+    present:
+    - exorciza
+    - exorcizes
+    - exorcize
+    - exorcizem
+    - exorcizetz
+    - exorcizen
+    passat compausat:
+    - aja exorcizat
+    - ages exorcizat
+    - age exorcizat
+    - ajam exorcizat
+    - ajatz exorcizat
+    - agen exorcizat
+    imperfècte:
+    - exorcizèssa
+    - exorcizèsses
+    - exorcizèsse
+    - exorcizèssem
+    - exorcizèssetz
+    - exorcizèssen
+    plus-que-perfècte:
+    - auessa exorcizat
+    - auesses exorcizat
+    - auesse exorcizat
+    - auéssem exorcizat
+    - auéssetz exorcizat
+    - auessen exorcizat
+notes: ''

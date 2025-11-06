@@ -1,0 +1,105 @@
+verb: tanar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - tani
+    - tanes
+    - tane
+    - tanam
+    - tanatz
+    - tanen
+    passat compausat:
+    - è tanat
+    - as tanat
+    - a tanat
+    - auem tanat
+    - auetz tanat
+    - an tanat
+    imperfècte:
+    - tanaua o tanava
+    - tanaues o tanaves
+    - tanaue o tanave
+    - tanàuem o tanàvem
+    - tanàuetz o tanàvetz
+    - tanauen o tanaven
+    plus-que-perfècte:
+    - auia tanat
+    - auies tanat
+    - auie tanat
+    - auíem tanat
+    - auíetz tanat
+    - auien tanat
+    preterit:
+    - tanè
+    - tanès o tanères
+    - tanèc
+    - tanèrem
+    - tanèretz
+    - tanèren
+    preterit anterior:
+    - auí tanat
+    - auís tanat
+    - auec tanat
+    - auérem tanat
+    - auéretz tanat
+    - auren tanat
+    futur:
+    - tanarè
+    - tanaràs
+    - tanarà
+    - tanaram
+    - tanaratz
+    - tanaràn
+    futur anterior:
+    - aurè tanat
+    - auràs tanat
+    - aurà tanat
+    - aurem tanat
+    - auretz tanat
+    - auràn tanat
+  subjunctiu:
+    present:
+    - tanaria
+    - tanaries
+    - tanarie
+    - tanaríem
+    - tanaríetz
+    - tanarien
+    passat compausat:
+    - auria tanat
+    - auries tanat
+    - aurie tanat
+    - auríem tanat
+    - auríetz tanat
+    - aurien tanat
+  imperatiu:
+    present:
+    - tana
+    - tanes
+    - tane
+    - tanem
+    - tanetz
+    - tanen
+    passat compausat:
+    - aja tanat
+    - ages tanat
+    - age tanat
+    - ajam tanat
+    - ajatz tanat
+    - agen tanat
+    imperfècte:
+    - tanèssa
+    - tanèsses
+    - tanèsse
+    - tanèssem
+    - tanèssetz
+    - tanèssen
+    plus-que-perfècte:
+    - auessa tanat
+    - auesses tanat
+    - auesse tanat
+    - auéssem tanat
+    - auéssetz tanat
+    - auessen tanat
+notes: ''

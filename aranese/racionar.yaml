@@ -1,0 +1,105 @@
+verb: racionar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - racioni
+    - raciones
+    - racione
+    - racionam
+    - racionatz
+    - racionen
+    passat compausat:
+    - è racionat
+    - as racionat
+    - a racionat
+    - auem racionat
+    - auetz racionat
+    - an racionat
+    imperfècte:
+    - racionaua o racionava
+    - racionaues o racionaves
+    - racionaue o racionave
+    - racionàuem o racionàvem
+    - racionàuetz o racionàvetz
+    - racionauen o racionaven
+    plus-que-perfècte:
+    - auia racionat
+    - auies racionat
+    - auie racionat
+    - auíem racionat
+    - auíetz racionat
+    - auien racionat
+    preterit:
+    - racionè
+    - racionès o racionères
+    - racionèc
+    - racionèrem
+    - racionèretz
+    - racionèren
+    preterit anterior:
+    - auí racionat
+    - auís racionat
+    - auec racionat
+    - auérem racionat
+    - auéretz racionat
+    - auren racionat
+    futur:
+    - racionarè
+    - racionaràs
+    - racionarà
+    - racionaram
+    - racionaratz
+    - racionaràn
+    futur anterior:
+    - aurè racionat
+    - auràs racionat
+    - aurà racionat
+    - aurem racionat
+    - auretz racionat
+    - auràn racionat
+  subjunctiu:
+    present:
+    - racionaria
+    - racionaries
+    - racionarie
+    - racionaríem
+    - racionaríetz
+    - racionarien
+    passat compausat:
+    - auria racionat
+    - auries racionat
+    - aurie racionat
+    - auríem racionat
+    - auríetz racionat
+    - aurien racionat
+  imperatiu:
+    present:
+    - raciona
+    - raciones
+    - racione
+    - racionem
+    - racionetz
+    - racionen
+    passat compausat:
+    - aja racionat
+    - ages racionat
+    - age racionat
+    - ajam racionat
+    - ajatz racionat
+    - agen racionat
+    imperfècte:
+    - racionèssa
+    - racionèsses
+    - racionèsse
+    - racionèssem
+    - racionèssetz
+    - racionèssen
+    plus-que-perfècte:
+    - auessa racionat
+    - auesses racionat
+    - auesse racionat
+    - auéssem racionat
+    - auéssetz racionat
+    - auessen racionat
+notes: ''

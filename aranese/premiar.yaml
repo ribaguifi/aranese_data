@@ -1,0 +1,105 @@
+verb: premiar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - prèmii
+    - prèmies
+    - prèmie
+    - premiam
+    - premiatz
+    - prèmien
+    passat compausat:
+    - è premiat
+    - as premiat
+    - a premiat
+    - auem premiat
+    - auetz premiat
+    - an premiat
+    imperfècte:
+    - premiaua o premiava
+    - premiaues o premiaves
+    - premiaue o premiave
+    - premiàuem o premiàvem
+    - premiàuetz o premiàvetz
+    - premiauen o premiaven
+    plus-que-perfècte:
+    - auia premiat
+    - auies premiat
+    - auie premiat
+    - auíem premiat
+    - auíetz premiat
+    - auien premiat
+    preterit:
+    - premiè
+    - premiès o premières
+    - premièc
+    - premièrem
+    - premièretz
+    - premièren
+    preterit anterior:
+    - auí premiat
+    - auís premiat
+    - auec premiat
+    - auérem premiat
+    - auéretz premiat
+    - auren premiat
+    futur:
+    - premiarè
+    - premiaràs
+    - premiarà
+    - premiaram
+    - premiaratz
+    - premiaràn
+    futur anterior:
+    - aurè premiat
+    - auràs premiat
+    - aurà premiat
+    - aurem premiat
+    - auretz premiat
+    - auràn premiat
+  subjunctiu:
+    present:
+    - premiaria
+    - premiaries
+    - premiarie
+    - premiaríem
+    - premiaríetz
+    - premiarien
+    passat compausat:
+    - auria premiat
+    - auries premiat
+    - aurie premiat
+    - auríem premiat
+    - auríetz premiat
+    - aurien premiat
+  imperatiu:
+    present:
+    - prèmia
+    - prèmies
+    - prèmie
+    - premiem
+    - premietz
+    - prèmien
+    passat compausat:
+    - aja premiat
+    - ages premiat
+    - age premiat
+    - ajam premiat
+    - ajatz premiat
+    - agen premiat
+    imperfècte:
+    - premièssa
+    - premièsses
+    - premièsse
+    - premièssem
+    - premièssetz
+    - premièssen
+    plus-que-perfècte:
+    - auessa premiat
+    - auesses premiat
+    - auesse premiat
+    - auéssem premiat
+    - auéssetz premiat
+    - auessen premiat
+notes: ''

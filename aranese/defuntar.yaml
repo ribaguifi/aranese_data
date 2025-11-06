@@ -1,0 +1,105 @@
+verb: defuntar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - defunti
+    - defuntes
+    - defunte
+    - defuntam
+    - defuntatz
+    - defunten
+    passat compausat:
+    - è defuntat
+    - as defuntat
+    - a defuntat
+    - auem defuntat
+    - auetz defuntat
+    - an defuntat
+    imperfècte:
+    - defuntaua o defuntava
+    - defuntaues o defuntaves
+    - defuntaue o defuntave
+    - defuntàuem o defuntàvem
+    - defuntàuetz o defuntàvetz
+    - defuntauen o defuntaven
+    plus-que-perfècte:
+    - auia defuntat
+    - auies defuntat
+    - auie defuntat
+    - auíem defuntat
+    - auíetz defuntat
+    - auien defuntat
+    preterit:
+    - defuntè
+    - defuntès o defuntères
+    - defuntèc
+    - defuntèrem
+    - defuntèretz
+    - defuntèren
+    preterit anterior:
+    - auí defuntat
+    - auís defuntat
+    - auec defuntat
+    - auérem defuntat
+    - auéretz defuntat
+    - auren defuntat
+    futur:
+    - defuntarè
+    - defuntaràs
+    - defuntarà
+    - defuntaram
+    - defuntaratz
+    - defuntaràn
+    futur anterior:
+    - aurè defuntat
+    - auràs defuntat
+    - aurà defuntat
+    - aurem defuntat
+    - auretz defuntat
+    - auràn defuntat
+  subjunctiu:
+    present:
+    - defuntaria
+    - defuntaries
+    - defuntarie
+    - defuntaríem
+    - defuntaríetz
+    - defuntarien
+    passat compausat:
+    - auria defuntat
+    - auries defuntat
+    - aurie defuntat
+    - auríem defuntat
+    - auríetz defuntat
+    - aurien defuntat
+  imperatiu:
+    present:
+    - defunta
+    - defuntes
+    - defunte
+    - defuntem
+    - defuntetz
+    - defunten
+    passat compausat:
+    - aja defuntat
+    - ages defuntat
+    - age defuntat
+    - ajam defuntat
+    - ajatz defuntat
+    - agen defuntat
+    imperfècte:
+    - defuntèssa
+    - defuntèsses
+    - defuntèsse
+    - defuntèssem
+    - defuntèssetz
+    - defuntèssen
+    plus-que-perfècte:
+    - auessa defuntat
+    - auesses defuntat
+    - auesse defuntat
+    - auéssem defuntat
+    - auéssetz defuntat
+    - auessen defuntat
+notes: ''

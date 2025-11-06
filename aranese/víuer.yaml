@@ -1,0 +1,105 @@
+verb: víuer
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - viui o visqui
+    - viues
+    - viu
+    - viuem
+    - viuetz
+    - viuen
+    passat compausat:
+    - è viscut o viuut
+    - as viscut o viuut
+    - a viscut o viuut
+    - auem viscut o viuut
+    - auetz viscut o viuut
+    - an viscut o viuut
+    imperfècte:
+    - viuia o viveva
+    - viuies o viveves
+    - viuie o viveve
+    - viuíem o vivévem
+    - viuíetz o vivévetz
+    - viuien o viveven
+    plus-que-perfècte:
+    - auia viscut o viuut
+    - auies viscut o viuut
+    - auie viscut o viuut
+    - auíem viscut o viuut
+    - auíetz viscut o viuut
+    - auien viscut o viuut
+    preterit:
+    - viuí o visquí
+    - viuís o visquís o visqueres
+    - viuec
+    - viuérem o visquérem
+    - viuéretz o visquéretz
+    - viuéren o visqueren
+    preterit anterior:
+    - auí viscut o viuut
+    - auís viscut o viuut
+    - auec viscut o viuut
+    - auérem viscut o viuut
+    - auéretz viscut o viuut
+    - auren viscut o viuut
+    futur:
+    - viuerè
+    - viueràs
+    - viuerà
+    - viueram
+    - viueratz
+    - viueràn
+    futur anterior:
+    - aurè viscut o viuut
+    - auràs viscut o viuut
+    - aurà viscut o viuut
+    - aurem viscut o viuut
+    - auretz viscut o viuut
+    - auràn viscut o viuut
+  subjunctiu:
+    present:
+    - viueria
+    - viueries
+    - viuerie
+    - viueríem
+    - viueríeuz
+    - viuerien
+    passat compausat:
+    - auria viscut o viuut
+    - auries viscut o viuut
+    - aurie viscut o viuut
+    - auríem viscut o viuut
+    - auríetz viscut o viuut
+    - aurien viscut o viuut
+  imperatiu:
+    present:
+    - visca o viua
+    - visques o viues
+    - visque o viue
+    - viscam o viuam
+    - viscatz o viuatz
+    - visquen o viuen
+    passat compausat:
+    - aja viscut o viuut
+    - ages viscut o viuut
+    - age viscut o viuut
+    - ajam viscut o viuut
+    - ajatz viscut o viuut
+    - agen viscut o viuut
+    imperfècte:
+    - viuessa o visquessa
+    - viuesses o visquesses
+    - viuesse o visquesse
+    - viuéssem o visquéssem
+    - viuéssetz o visquéssetz
+    - viuessen o visquessen
+    plus-que-perfècte:
+    - auessa viscut o viuut
+    - auesses viscut o viuut
+    - auesse viscut o viuut
+    - auéssem viscut o viuut
+    - auéssetz viscut o viuut
+    - auessen viscut o viuut
+notes: ''

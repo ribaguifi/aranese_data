@@ -1,0 +1,105 @@
+verb: rejúnher
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - rejunhi
+    - rejunhes
+    - rejunh
+    - rejunhem
+    - rejunhetz
+    - rejunhen
+    passat compausat:
+    - è rejunhut
+    - as rejunhut
+    - a rejunhut
+    - auem rejunhut
+    - auetz rejunhut
+    - an rejunhut
+    imperfècte:
+    - rejunhia o rejunheva
+    - rejunhies o rejunheves
+    - rejunhie o rejunheve
+    - rejunhíem o rejunhévem
+    - rejunhíetz o rejunhévetz
+    - rejunhien o rejunheven
+    plus-que-perfècte:
+    - auia rejunhut
+    - auies rejunhut
+    - auie rejunhut
+    - auíem rejunhut
+    - auíetz rejunhut
+    - auien rejunhut
+    preterit:
+    - rejunhí
+    - rejunhís o rejunheres
+    - rejunhec
+    - rejunhérem
+    - rejunhéretz
+    - rejunhéren
+    preterit anterior:
+    - auí rejunhut
+    - auís rejunhut
+    - auec rejunhut
+    - auérem rejunhut
+    - auéretz rejunhut
+    - auren rejunhut
+    futur:
+    - rejunherè
+    - rejunheràs
+    - rejunherà
+    - rejunheram
+    - rejunheratz
+    - rejunheràn
+    futur anterior:
+    - aurè rejunhut
+    - auràs rejunhut
+    - aurà rejunhut
+    - aurem rejunhut
+    - auretz rejunhut
+    - auràn rejunhut
+  subjunctiu:
+    present:
+    - rejunheria
+    - rejunheries
+    - rejunherie
+    - rejunheríem
+    - rejunheríetz
+    - rejunherien
+    passat compausat:
+    - auria rejunhut
+    - auries rejunhut
+    - aurie rejunhut
+    - auríem rejunhut
+    - auríetz rejunhut
+    - aurien rejunhut
+  imperatiu:
+    present:
+    - rejunha
+    - rejunhes
+    - rejunhe
+    - rejunham
+    - rejunhatz
+    - rejunhen
+    passat compausat:
+    - aja rejunhut
+    - ages rejunhut
+    - age rejunhut
+    - ajam rejunhut
+    - ajatz rejunhut
+    - agen rejunhut
+    imperfècte:
+    - rejunhessa
+    - rejunhesses
+    - rejunhesse
+    - rejunhéssem
+    - rejunhéssetz
+    - rejunhessen
+    plus-que-perfècte:
+    - auessa rejunhut
+    - auesses rejunhut
+    - auesse rejunhut
+    - auéssem rejunhut
+    - auéssetz rejunhut
+    - auessen rejunhut
+notes: ''

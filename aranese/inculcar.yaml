@@ -1,0 +1,105 @@
+verb: inculcar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - inculqui
+    - inculques
+    - inculque
+    - inculcam
+    - inculcatz
+    - inculquen
+    passat compausat:
+    - è inculcat
+    - as inculcat
+    - a inculcat
+    - auem inculcat
+    - auetz inculcat
+    - an inculcat
+    imperfècte:
+    - inculcaua o inculcava
+    - inculcaues o inculcaves
+    - inculcaue o inculcave
+    - inculcàuem o inculcàvem
+    - inculcàuetz o inculcàvetz
+    - inculcauen o inculcaven
+    plus-que-perfècte:
+    - auia inculcat
+    - auies inculcat
+    - auie inculcat
+    - auíem inculcat
+    - auíetz inculcat
+    - auien inculcat
+    preterit:
+    - inculquè
+    - inculquès o inculquères
+    - inculquèc
+    - inculquèrem
+    - inculquèretz
+    - inculquèren
+    preterit anterior:
+    - auí inculcat
+    - auís inculcat
+    - auec inculcat
+    - auérem inculcat
+    - auéretz inculcat
+    - auren inculcat
+    futur:
+    - inculcarè
+    - inculcaràs
+    - inculcarà
+    - inculcaram
+    - inculcaratz
+    - inculcaràn
+    futur anterior:
+    - aurè inculcat
+    - auràs inculcat
+    - aurà inculcat
+    - aurem inculcat
+    - auretz inculcat
+    - auràn inculcat
+  subjunctiu:
+    present:
+    - inculcaria
+    - inculcaries
+    - inculcarie
+    - inculcaríem
+    - inculcaríetz
+    - inculcarien
+    passat compausat:
+    - auria inculcat
+    - auries inculcat
+    - aurie inculcat
+    - auríem inculcat
+    - auríetz inculcat
+    - aurien inculcat
+  imperatiu:
+    present:
+    - inculca
+    - inculques
+    - inculque
+    - inculquem
+    - inculquetz
+    - inculquen
+    passat compausat:
+    - aja inculcat
+    - ages inculcat
+    - age inculcat
+    - ajam inculcat
+    - ajatz inculcat
+    - agen inculcat
+    imperfècte:
+    - inculquèssa
+    - inculquèsses
+    - inculquèsse
+    - inculquèssem
+    - inculquèssetz
+    - inculquèssen
+    plus-que-perfècte:
+    - auessa inculcat
+    - auesses inculcat
+    - auesse inculcat
+    - auéssem inculcat
+    - auéssetz inculcat
+    - auessen inculcat
+notes: ''

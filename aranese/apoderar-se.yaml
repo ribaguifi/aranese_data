@@ -1,0 +1,105 @@
+verb: apoderar-se
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - m' apoderi
+    - t' apoderes
+    - s' apodere
+    - mos apoderam
+    - vos apoderatz
+    - s' apoderen
+    passat compausat:
+    - m' è apoderat
+    - t' as apoderat
+    - s' a apoderat
+    - mos auem apoderat
+    - vos auetz apoderat
+    - s' an apoderat
+    imperfècte:
+    - m' apoderaua o apoderava
+    - t' apoderaues o apoderaves
+    - s' apoderaue o apoderave
+    - mos apoderàuem o apoderàvem
+    - vos apoderàuetz o apoderàvetz
+    - s' apoderauen o apoderaven
+    plus-que-perfècte:
+    - m' auia apoderat
+    - t' auies apoderat
+    - s' auie apoderat
+    - mos auíem apoderat
+    - vos auíetz apoderat
+    - s' auien apoderat
+    preterit:
+    - m' apoderè
+    - t' apoderès o apoderères
+    - s' apoderèc
+    - mos apoderèrem
+    - vos apoderèretz
+    - s' apoderèren
+    preterit anterior:
+    - m' auí apoderat
+    - t' auís apoderat
+    - s' auec apoderat
+    - mos auérem apoderat
+    - vos auéretz apoderat
+    - s' auren apoderat
+    futur:
+    - m' apoderarè
+    - t' apoderaràs
+    - s' apoderarà
+    - mos apoderaram
+    - vos apoderaratz
+    - s' apoderaràn
+    futur anterior:
+    - m' aurè apoderat
+    - t' auràs apoderat
+    - s' aurà apoderat
+    - mos aurem apoderat
+    - vos auretz apoderat
+    - s' auràn apoderat
+  subjunctiu:
+    present:
+    - m' apoderaria
+    - t' apoderaries
+    - s' apoderarie
+    - mos apoderaríem
+    - vos apoderaríetz
+    - s' apoderarien
+    passat compausat:
+    - m' auria apoderat
+    - t' auries apoderat
+    - s' aurie apoderat
+    - mos auríem apoderat
+    - vos auríetz apoderat
+    - s' aurien apoderat
+  imperatiu:
+    present:
+    - m' apodera
+    - t' apoderes
+    - s' apodere
+    - mos apoderem
+    - vos apoderetz
+    - s' apoderen
+    passat compausat:
+    - m' aja apoderat
+    - t' ages apoderat
+    - s' age apoderat
+    - mos ajam apoderat
+    - vos ajatz apoderat
+    - s' agen apoderat
+    imperfècte:
+    - m' apoderèssa
+    - t' apoderèsses
+    - s' apoderèsse
+    - mos apoderèssem
+    - vos apoderèssetz
+    - s' apoderèssen
+    plus-que-perfècte:
+    - m' auessa apoderat
+    - t' auesses apoderat
+    - s' auesse apoderat
+    - mos auéssem apoderat
+    - vos auéssetz apoderat
+    - s' auessen apoderat
+notes: ''

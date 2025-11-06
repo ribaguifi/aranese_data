@@ -1,0 +1,105 @@
+verb: descóser
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - descosi
+    - descoses
+    - descos
+    - descosem
+    - descosetz
+    - descosen
+    passat compausat:
+    - è descosut
+    - as descosut
+    - a descosut
+    - auem descosut
+    - auetz descosut
+    - an descosut
+    imperfècte:
+    - descosia o descoseva
+    - descosies o descoseves
+    - descosie o descoseve
+    - descosíem o descosévem
+    - descosíetz o descosévetz
+    - descosien o descoseven
+    plus-que-perfècte:
+    - auia descosut
+    - auies descosut
+    - auie descosut
+    - auíem descosut
+    - auíetz descosut
+    - auien descosut
+    preterit:
+    - descosí
+    - descosís o descoseres
+    - descosec
+    - descosérem
+    - descoséretz
+    - descoséren
+    preterit anterior:
+    - auí descosut
+    - auís descosut
+    - auec descosut
+    - auérem descosut
+    - auéretz descosut
+    - auren descosut
+    futur:
+    - descoserè
+    - descoseràs
+    - descoserà
+    - descoseram
+    - descoseratz
+    - descoseràn
+    futur anterior:
+    - aurè descosut
+    - auràs descosut
+    - aurà descosut
+    - aurem descosut
+    - auretz descosut
+    - auràn descosut
+  subjunctiu:
+    present:
+    - descoseria
+    - descoseries
+    - descoserie
+    - descoseríem
+    - descoseríetz
+    - descoserien
+    passat compausat:
+    - auria descosut
+    - auries descosut
+    - aurie descosut
+    - auríem descosut
+    - auríetz descosut
+    - aurien descosut
+  imperatiu:
+    present:
+    - descosa
+    - descoses
+    - descose
+    - descosam
+    - descosatz
+    - descosen
+    passat compausat:
+    - aja descosut
+    - ages descosut
+    - age descosut
+    - ajam descosut
+    - ajatz descosut
+    - agen descosut
+    imperfècte:
+    - descosessa
+    - descosesses
+    - descosesse
+    - descoséssem
+    - descoséssetz
+    - descosessen
+    plus-que-perfècte:
+    - auessa descosut
+    - auesses descosut
+    - auesse descosut
+    - auéssem descosut
+    - auéssetz descosut
+    - auessen descosut
+notes: ''

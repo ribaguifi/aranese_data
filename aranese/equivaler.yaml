@@ -1,0 +1,105 @@
+verb: equivaler
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - equivalgui
+    - equivales
+    - equivau
+    - equivalem
+    - equivaletz
+    - equivalen
+    passat compausat:
+    - è equivalgut o equivalut
+    - as equivalgut o equivalut
+    - a equivalgut o equivalut
+    - auem equivalgut o equivalut
+    - auetz equivalgut o equivalut
+    - an equivalgut o equivalut
+    imperfècte:
+    - equivalia
+    - equivalies
+    - equivalie
+    - equivalíem
+    - equivalíetz
+    - equivalien
+    plus-que-perfècte:
+    - auia equivalgut o equivalut
+    - auies equivalgut o equivalut
+    - auie equivalgut o equivalut
+    - auíem equivalgut o equivalut
+    - auíetz equivalgut o equivalut
+    - auien equivalgut o equivalut
+    preterit:
+    - equivalí
+    - equivalís o equivaleres
+    - equivalec
+    - equivalérem
+    - equivaléretz
+    - equivaléren
+    preterit anterior:
+    - auí equivalgut o equivalut
+    - auís equivalgut o equivalut
+    - auec equivalgut o equivalut
+    - auérem equivalgut o equivalut
+    - auéretz equivalgut o equivalut
+    - auren equivalgut o equivalut
+    futur:
+    - equivalirè
+    - equivaliràs
+    - equivalirà
+    - equivaliram
+    - equivaliratz
+    - equivaliràn
+    futur anterior:
+    - aurè equivalgut o equivalut
+    - auràs equivalgut o equivalut
+    - aurà equivalgut o equivalut
+    - aurem equivalgut o equivalut
+    - auretz equivalgut o equivalut
+    - auràn equivalgut o equivalut
+  subjunctiu:
+    present:
+    - equivaliria
+    - equivaliries
+    - equivalirie
+    - equivaliríem
+    - equivaliríetz
+    - equivalirien
+    passat compausat:
+    - auria equivalgut o equivalut
+    - auries equivalgut o equivalut
+    - aurie equivalgut o equivalut
+    - auríem equivalgut o equivalut
+    - auríetz equivalgut o equivalut
+    - aurien equivalgut o equivalut
+  imperatiu:
+    present:
+    - equivalga
+    - equivalgues
+    - equivalgue
+    - equivalgam
+    - equivalgatz
+    - equivalguen
+    passat compausat:
+    - aja equivalgut o equivalut
+    - ages equivalgut o equivalut
+    - age equivalgut o equivalut
+    - ajam equivalgut o equivalut
+    - ajatz equivalgut o equivalut
+    - agen equivalgut o equivalut
+    imperfècte:
+    - equivalessa
+    - equivalesses
+    - equivalesse
+    - equivaléssem
+    - equivaléssetz
+    - equivalessen
+    plus-que-perfècte:
+    - auessa equivalgut o equivalut
+    - auesses equivalgut o equivalut
+    - auesse equivalgut o equivalut
+    - auéssem equivalgut o equivalut
+    - auéssetz equivalgut o equivalut
+    - auessen equivalgut o equivalut
+notes: ''

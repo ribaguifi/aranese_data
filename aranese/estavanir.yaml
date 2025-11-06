@@ -1,0 +1,105 @@
+verb: estavanir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - estavanisqui
+    - estavanisses
+    - estavanís
+    - estavanim
+    - estavanitz
+    - estavanissen
+    passat compausat:
+    - è estavanit
+    - as estavanit
+    - a estavanit
+    - auem estavanit
+    - auetz estavanit
+    - an estavanit
+    imperfècte:
+    - estavania o estavaniva
+    - estavanies o estavanives
+    - estavanie o estavanive
+    - estavaníem o estavanívem
+    - estavaníetz o estavanívetz
+    - estavanien o estavaniven
+    plus-que-perfècte:
+    - auia estavanit
+    - auies estavanit
+    - auie estavanit
+    - auíem estavanit
+    - auíetz estavanit
+    - auien estavanit
+    preterit:
+    - estavaní
+    - estavanís o estavanires
+    - estavanic
+    - estavanírem
+    - estavaníretz
+    - estavaniren
+    preterit anterior:
+    - auí estavanit
+    - auís estavanit
+    - auec estavanit
+    - auérem estavanit
+    - auéretz estavanit
+    - auren estavanit
+    futur:
+    - estavanirè
+    - estavaniràs
+    - estavanirà
+    - estavaniram
+    - estavaniratz
+    - estavaniràn
+    futur anterior:
+    - aurè estavanit
+    - auràs estavanit
+    - aurà estavanit
+    - aurem estavanit
+    - auretz estavanit
+    - auràn estavanit
+  subjunctiu:
+    present:
+    - estavaniria
+    - estavaniries
+    - estavanirie
+    - estavaniríem
+    - estavaniríetz
+    - estavanirien
+    passat compausat:
+    - auria estavanit
+    - auries estavanit
+    - aurie estavanit
+    - auríem estavanit
+    - auríetz estavanit
+    - aurien estavanit
+  imperatiu:
+    present:
+    - estavanisca
+    - estavanisques
+    - estavanisque
+    - estavanigam
+    - estavanigatz
+    - estavanisquen
+    passat compausat:
+    - aja estavanit
+    - ages estavanit
+    - age estavanit
+    - ajam estavanit
+    - ajatz estavanit
+    - agen estavanit
+    imperfècte:
+    - estavanissa
+    - estavanisses
+    - estavanisse
+    - estavaníssem
+    - estavaníssetz
+    - estavanissen
+    plus-que-perfècte:
+    - auessa estavanit
+    - auesses estavanit
+    - auesse estavanit
+    - auéssem estavanit
+    - auéssetz estavanit
+    - auessen estavanit
+notes: ''

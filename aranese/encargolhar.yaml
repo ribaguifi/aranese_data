@@ -1,0 +1,105 @@
+verb: encargolhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - encargòlhi
+    - encargòlhes
+    - encargòlhe
+    - encargolham
+    - encargolhatz
+    - encargòlhen
+    passat compausat:
+    - è encargolhat
+    - as encargolhat
+    - a encargolhat
+    - auem encargolhat
+    - auetz encargolhat
+    - an encargolhat
+    imperfècte:
+    - encargolhaua o encargolhava
+    - encargolhaues o encargolhaves
+    - encargolhaue o encargolhave
+    - encargolhàuem o encargolhàvem
+    - encargolhàuetz o encargolhàvetz
+    - encargolhauen o encargolhaven
+    plus-que-perfècte:
+    - auia encargolhat
+    - auies encargolhat
+    - auie encargolhat
+    - auíem encargolhat
+    - auíetz encargolhat
+    - auien encargolhat
+    preterit:
+    - encargolhè
+    - encargolhès o encargolhères
+    - encargolhèc
+    - encargolhèrem
+    - encargolhèretz
+    - encargolhèren
+    preterit anterior:
+    - auí encargolhat
+    - auís encargolhat
+    - auec encargolhat
+    - auérem encargolhat
+    - auéretz encargolhat
+    - auren encargolhat
+    futur:
+    - encargolharè
+    - encargolharàs
+    - encargolharà
+    - encargolharam
+    - encargolharatz
+    - encargolharàn
+    futur anterior:
+    - aurè encargolhat
+    - auràs encargolhat
+    - aurà encargolhat
+    - aurem encargolhat
+    - auretz encargolhat
+    - auràn encargolhat
+  subjunctiu:
+    present:
+    - encargolharia
+    - encargolharies
+    - encargolharie
+    - encargolharíem
+    - encargolharíetz
+    - encargolharien
+    passat compausat:
+    - auria encargolhat
+    - auries encargolhat
+    - aurie encargolhat
+    - auríem encargolhat
+    - auríetz encargolhat
+    - aurien encargolhat
+  imperatiu:
+    present:
+    - encargòlha
+    - encargòlhes
+    - encargòlhe
+    - encargolhem
+    - encargolhetz
+    - encargòlhen
+    passat compausat:
+    - aja encargolhat
+    - ages encargolhat
+    - age encargolhat
+    - ajam encargolhat
+    - ajatz encargolhat
+    - agen encargolhat
+    imperfècte:
+    - encargolhèssa
+    - encargolhèsses
+    - encargolhèsse
+    - encargolhèssem
+    - encargolhèssetz
+    - encargolhèssen
+    plus-que-perfècte:
+    - auessa encargolhat
+    - auesses encargolhat
+    - auesse encargolhat
+    - auéssem encargolhat
+    - auéssetz encargolhat
+    - auessen encargolhat
+notes: ''

@@ -1,0 +1,105 @@
+verb: consistir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - consistisqui
+    - consistisses
+    - consistís
+    - consistim
+    - consistitz
+    - consistissen
+    passat compausat:
+    - è consistit
+    - as consistit
+    - a consistit
+    - auem consistit
+    - auetz consistit
+    - an consistit
+    imperfècte:
+    - consistia o consistiva
+    - consisties o consistives
+    - consistie o consistive
+    - consistíem o consistívem
+    - consistíetz o consistívetz
+    - consistien o consistiven
+    plus-que-perfècte:
+    - auia consistit
+    - auies consistit
+    - auie consistit
+    - auíem consistit
+    - auíetz consistit
+    - auien consistit
+    preterit:
+    - consistí
+    - consistís o consistires
+    - consistic
+    - consistírem
+    - consistíretz
+    - consistiren
+    preterit anterior:
+    - auí consistit
+    - auís consistit
+    - auec consistit
+    - auérem consistit
+    - auéretz consistit
+    - auren consistit
+    futur:
+    - consistirè
+    - consistiràs
+    - consistirà
+    - consistiram
+    - consistiratz
+    - consistiràn
+    futur anterior:
+    - aurè consistit
+    - auràs consistit
+    - aurà consistit
+    - aurem consistit
+    - auretz consistit
+    - auràn consistit
+  subjunctiu:
+    present:
+    - consistiria
+    - consistiries
+    - consistirie
+    - consistiríem
+    - consistiríetz
+    - consistirien
+    passat compausat:
+    - auria consistit
+    - auries consistit
+    - aurie consistit
+    - auríem consistit
+    - auríetz consistit
+    - aurien consistit
+  imperatiu:
+    present:
+    - consistisca
+    - consistisques
+    - consistisque
+    - consistigam
+    - consistigatz
+    - consistisquen
+    passat compausat:
+    - aja consistit
+    - ages consistit
+    - age consistit
+    - ajam consistit
+    - ajatz consistit
+    - agen consistit
+    imperfècte:
+    - consistissa
+    - consistisses
+    - consistisse
+    - consistíssem
+    - consistíssetz
+    - consistissen
+    plus-que-perfècte:
+    - auessa consistit
+    - auesses consistit
+    - auesse consistit
+    - auéssem consistit
+    - auéssetz consistit
+    - auessen consistit
+notes: ''

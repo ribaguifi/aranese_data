@@ -1,0 +1,105 @@
+verb: disposar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - dispòsi
+    - dispòses
+    - dispòse
+    - disposam
+    - disposatz
+    - dispòsen
+    passat compausat:
+    - è disposat
+    - as disposat
+    - a disposat
+    - auem disposat
+    - auetz disposat
+    - an disposat
+    imperfècte:
+    - disposaua o disposava
+    - disposaues o disposaves
+    - disposaue o disposave
+    - disposàuem o disposàvem
+    - disposàuetz o disposàvetz
+    - disposauen o disposaven
+    plus-que-perfècte:
+    - auia disposat
+    - auies disposat
+    - auie disposat
+    - auíem disposat
+    - auíetz disposat
+    - auien disposat
+    preterit:
+    - disposè
+    - disposès o disposères
+    - disposèc
+    - disposèrem
+    - disposèretz
+    - disposèren
+    preterit anterior:
+    - auí disposat
+    - auís disposat
+    - auec disposat
+    - auérem disposat
+    - auéretz disposat
+    - auren disposat
+    futur:
+    - disposarè
+    - disposaràs
+    - disposarà
+    - disposaram
+    - disposaratz
+    - disposaràn
+    futur anterior:
+    - aurè disposat
+    - auràs disposat
+    - aurà disposat
+    - aurem disposat
+    - auretz disposat
+    - auràn disposat
+  subjunctiu:
+    present:
+    - disposaria
+    - disposaries
+    - disposarie
+    - disposaríem
+    - disposaríetz
+    - disposarien
+    passat compausat:
+    - auria disposat
+    - auries disposat
+    - aurie disposat
+    - auríem disposat
+    - auríetz disposat
+    - aurien disposat
+  imperatiu:
+    present:
+    - dispòsa
+    - dispòses
+    - dispòse
+    - disposem
+    - disposetz
+    - dispòsen
+    passat compausat:
+    - aja disposat
+    - ages disposat
+    - age disposat
+    - ajam disposat
+    - ajatz disposat
+    - agen disposat
+    imperfècte:
+    - disposèssa
+    - disposèsses
+    - disposèsse
+    - disposèssem
+    - disposèssetz
+    - disposèssen
+    plus-que-perfècte:
+    - auessa disposat
+    - auesses disposat
+    - auesse disposat
+    - auéssem disposat
+    - auéssetz disposat
+    - auessen disposat
+notes: ''

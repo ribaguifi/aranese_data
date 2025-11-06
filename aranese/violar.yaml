@@ -1,0 +1,105 @@
+verb: violar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - viòli
+    - viòles
+    - viòle
+    - violam
+    - violatz
+    - viòlen
+    passat compausat:
+    - è violat
+    - as violat
+    - a violat
+    - auem violat
+    - auetz violat
+    - an violat
+    imperfècte:
+    - violaua o violava
+    - violaues o violaves
+    - violaue o violave
+    - violàuem o violàvem
+    - violàuetz o violàvetz
+    - violauen o violaven
+    plus-que-perfècte:
+    - auia violat
+    - auies violat
+    - auie violat
+    - auíem violat
+    - auíetz violat
+    - auien violat
+    preterit:
+    - violè
+    - violès o violères
+    - violèc
+    - violèrem
+    - violèretz
+    - violèren
+    preterit anterior:
+    - auí violat
+    - auís violat
+    - auec violat
+    - auérem violat
+    - auéretz violat
+    - auren violat
+    futur:
+    - violarè
+    - violaràs
+    - violarà
+    - violaram
+    - violaratz
+    - violaràn
+    futur anterior:
+    - aurè violat
+    - auràs violat
+    - aurà violat
+    - aurem violat
+    - auretz violat
+    - auràn violat
+  subjunctiu:
+    present:
+    - violaria
+    - violaries
+    - violarie
+    - violaríem
+    - violaríetz
+    - violarien
+    passat compausat:
+    - auria violat
+    - auries violat
+    - aurie violat
+    - auríem violat
+    - auríetz violat
+    - aurien violat
+  imperatiu:
+    present:
+    - viòla
+    - viòles
+    - viòle
+    - violem
+    - violetz
+    - viòlen
+    passat compausat:
+    - aja violat
+    - ages violat
+    - age violat
+    - ajam violat
+    - ajatz violat
+    - agen violat
+    imperfècte:
+    - violèssa
+    - violèsses
+    - violèsse
+    - violèssem
+    - violèssetz
+    - violèssen
+    plus-que-perfècte:
+    - auessa violat
+    - auesses violat
+    - auesse violat
+    - auéssem violat
+    - auéssetz violat
+    - auessen violat
+notes: ''

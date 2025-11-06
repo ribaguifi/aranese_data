@@ -1,0 +1,105 @@
+verb: acumular
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - acumuli
+    - acumules
+    - acumule
+    - acumulam
+    - acumulatz
+    - acumulen
+    passat compausat:
+    - è acumulat
+    - as acumulat
+    - a acumulat
+    - auem acumulat
+    - auetz acumulat
+    - an acumulat
+    imperfècte:
+    - acumulaua o acumulava
+    - acumulaues o acumulaves
+    - acumulaue o acumulave
+    - acumulàuem o acumulàvem
+    - acumulàuetz o acumulàvetz
+    - acumulauen o acumulaven
+    plus-que-perfècte:
+    - auia acumulat
+    - auies acumulat
+    - auie acumulat
+    - auíem acumulat
+    - auíetz acumulat
+    - auien acumulat
+    preterit:
+    - acumulè
+    - acumulès o acumulères
+    - acumulèc
+    - acumulèrem
+    - acumulèretz
+    - acumulèren
+    preterit anterior:
+    - auí acumulat
+    - auís acumulat
+    - auec acumulat
+    - auérem acumulat
+    - auéretz acumulat
+    - auren acumulat
+    futur:
+    - acumularè
+    - acumularàs
+    - acumularà
+    - acumularam
+    - acumularatz
+    - acumularàn
+    futur anterior:
+    - aurè acumulat
+    - auràs acumulat
+    - aurà acumulat
+    - aurem acumulat
+    - auretz acumulat
+    - auràn acumulat
+  subjunctiu:
+    present:
+    - acumularia
+    - acumularies
+    - acumularie
+    - acumularíem
+    - acumularíetz
+    - acumularien
+    passat compausat:
+    - auria acumulat
+    - auries acumulat
+    - aurie acumulat
+    - auríem acumulat
+    - auríetz acumulat
+    - aurien acumulat
+  imperatiu:
+    present:
+    - acumula
+    - acumules
+    - acumule
+    - acumulem
+    - acumuletz
+    - acumulen
+    passat compausat:
+    - aja acumulat
+    - ages acumulat
+    - age acumulat
+    - ajam acumulat
+    - ajatz acumulat
+    - agen acumulat
+    imperfècte:
+    - acumulèssa
+    - acumulèsses
+    - acumulèsse
+    - acumulèssem
+    - acumulèssetz
+    - acumulèssen
+    plus-que-perfècte:
+    - auessa acumulat
+    - auesses acumulat
+    - auesse acumulat
+    - auéssem acumulat
+    - auéssetz acumulat
+    - auessen acumulat
+notes: ''

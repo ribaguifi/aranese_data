@@ -1,0 +1,105 @@
+verb: desqualificar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desqualifiqui
+    - desqualifiques
+    - desqualifique
+    - desqualificam
+    - desqualificatz
+    - desqualifiquen
+    passat compausat:
+    - è desqualificat
+    - as desqualificat
+    - a desqualificat
+    - auem desqualificat
+    - auetz desqualificat
+    - an desqualificat
+    imperfècte:
+    - desqualificaua o desqualificava
+    - desqualificaues o desqualificaves
+    - desqualificaue o desqualificave
+    - desqualificàuem o desqualificàvem
+    - desqualificàuetz o desqualificàvetz
+    - desqualificauen o desqualificaven
+    plus-que-perfècte:
+    - auia desqualificat
+    - auies desqualificat
+    - auie desqualificat
+    - auíem desqualificat
+    - auíetz desqualificat
+    - auien desqualificat
+    preterit:
+    - desqualifiquè
+    - desqualifiquès o desqualifiquères
+    - desqualifiquèc
+    - desqualifiquèrem
+    - desqualifiquèretz
+    - desqualifiquèren
+    preterit anterior:
+    - auí desqualificat
+    - auís desqualificat
+    - auec desqualificat
+    - auérem desqualificat
+    - auéretz desqualificat
+    - auren desqualificat
+    futur:
+    - desqualificarè
+    - desqualificaràs
+    - desqualificarà
+    - desqualificaram
+    - desqualificaratz
+    - desqualificaràn
+    futur anterior:
+    - aurè desqualificat
+    - auràs desqualificat
+    - aurà desqualificat
+    - aurem desqualificat
+    - auretz desqualificat
+    - auràn desqualificat
+  subjunctiu:
+    present:
+    - desqualificaria
+    - desqualificaries
+    - desqualificarie
+    - desqualificaríem
+    - desqualificaríetz
+    - desqualificarien
+    passat compausat:
+    - auria desqualificat
+    - auries desqualificat
+    - aurie desqualificat
+    - auríem desqualificat
+    - auríetz desqualificat
+    - aurien desqualificat
+  imperatiu:
+    present:
+    - desqualifica
+    - desqualifiques
+    - desqualifique
+    - desqualifiquem
+    - desqualifiquetz
+    - desqualifiquen
+    passat compausat:
+    - aja desqualificat
+    - ages desqualificat
+    - age desqualificat
+    - ajam desqualificat
+    - ajatz desqualificat
+    - agen desqualificat
+    imperfècte:
+    - desqualifiquèssa
+    - desqualifiquèsses
+    - desqualifiquèsse
+    - desqualifiquèssem
+    - desqualifiquèssetz
+    - desqualifiquèssen
+    plus-que-perfècte:
+    - auessa desqualificat
+    - auesses desqualificat
+    - auesse desqualificat
+    - auéssem desqualificat
+    - auéssetz desqualificat
+    - auessen desqualificat
+notes: ''

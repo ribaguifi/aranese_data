@@ -1,0 +1,105 @@
+verb: rectificar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - rectifiqui
+    - rectifiques
+    - rectifique
+    - rectificam
+    - rectificatz
+    - rectifiquen
+    passat compausat:
+    - è rectificat
+    - as rectificat
+    - a rectificat
+    - auem rectificat
+    - auetz rectificat
+    - an rectificat
+    imperfècte:
+    - rectificaua o rectificava
+    - rectificaues o rectificaves
+    - rectificaue o rectificave
+    - rectificàuem o rectificàvem
+    - rectificàuetz o rectificàvetz
+    - rectificauen o rectificaven
+    plus-que-perfècte:
+    - auia rectificat
+    - auies rectificat
+    - auie rectificat
+    - auíem rectificat
+    - auíetz rectificat
+    - auien rectificat
+    preterit:
+    - rectifiquè
+    - rectifiquès o rectifiquères
+    - rectifiquèc
+    - rectifiquèrem
+    - rectifiquèretz
+    - rectifiquèren
+    preterit anterior:
+    - auí rectificat
+    - auís rectificat
+    - auec rectificat
+    - auérem rectificat
+    - auéretz rectificat
+    - auren rectificat
+    futur:
+    - rectificarè
+    - rectificaràs
+    - rectificarà
+    - rectificaram
+    - rectificaratz
+    - rectificaràn
+    futur anterior:
+    - aurè rectificat
+    - auràs rectificat
+    - aurà rectificat
+    - aurem rectificat
+    - auretz rectificat
+    - auràn rectificat
+  subjunctiu:
+    present:
+    - rectificaria
+    - rectificaries
+    - rectificarie
+    - rectificaríem
+    - rectificaríetz
+    - rectificarien
+    passat compausat:
+    - auria rectificat
+    - auries rectificat
+    - aurie rectificat
+    - auríem rectificat
+    - auríetz rectificat
+    - aurien rectificat
+  imperatiu:
+    present:
+    - rectifica
+    - rectifiques
+    - rectifique
+    - rectifiquem
+    - rectifiquetz
+    - rectifiquen
+    passat compausat:
+    - aja rectificat
+    - ages rectificat
+    - age rectificat
+    - ajam rectificat
+    - ajatz rectificat
+    - agen rectificat
+    imperfècte:
+    - rectifiquèssa
+    - rectifiquèsses
+    - rectifiquèsse
+    - rectifiquèssem
+    - rectifiquèssetz
+    - rectifiquèssen
+    plus-que-perfècte:
+    - auessa rectificat
+    - auesses rectificat
+    - auesse rectificat
+    - auéssem rectificat
+    - auéssetz rectificat
+    - auessen rectificat
+notes: ''

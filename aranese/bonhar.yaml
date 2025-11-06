@@ -1,0 +1,105 @@
+verb: bonhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - bonhi
+    - bonhes
+    - bonhe
+    - bonham
+    - bonhatz
+    - bonhen
+    passat compausat:
+    - è bonhat
+    - as bonhat
+    - a bonhat
+    - auem bonhat
+    - auetz bonhat
+    - an bonhat
+    imperfècte:
+    - bonhaua o bonhava
+    - bonhaues o bonhaves
+    - bonhaue o bonhave
+    - bonhàuem o bonhàvem
+    - bonhàuetz o bonhàvetz
+    - bonhauen o bonhaven
+    plus-que-perfècte:
+    - auia bonhat
+    - auies bonhat
+    - auie bonhat
+    - auíem bonhat
+    - auíetz bonhat
+    - auien bonhat
+    preterit:
+    - bonhè
+    - bonhès o bonhères
+    - bonhèc
+    - bonhèrem
+    - bonhèretz
+    - bonhèren
+    preterit anterior:
+    - auí bonhat
+    - auís bonhat
+    - auec bonhat
+    - auérem bonhat
+    - auéretz bonhat
+    - auren bonhat
+    futur:
+    - bonharè
+    - bonharàs
+    - bonharà
+    - bonharam
+    - bonharatz
+    - bonharàn
+    futur anterior:
+    - aurè bonhat
+    - auràs bonhat
+    - aurà bonhat
+    - aurem bonhat
+    - auretz bonhat
+    - auràn bonhat
+  subjunctiu:
+    present:
+    - bonharia
+    - bonharies
+    - bonharie
+    - bonharíem
+    - bonharíetz
+    - bonharien
+    passat compausat:
+    - auria bonhat
+    - auries bonhat
+    - aurie bonhat
+    - auríem bonhat
+    - auríetz bonhat
+    - aurien bonhat
+  imperatiu:
+    present:
+    - bonha
+    - bonhes
+    - bonhe
+    - bonhem
+    - bonhetz
+    - bonhen
+    passat compausat:
+    - aja bonhat
+    - ages bonhat
+    - age bonhat
+    - ajam bonhat
+    - ajatz bonhat
+    - agen bonhat
+    imperfècte:
+    - bonhèssa
+    - bonhèsses
+    - bonhèsse
+    - bonhèssem
+    - bonhèssetz
+    - bonhèssen
+    plus-que-perfècte:
+    - auessa bonhat
+    - auesses bonhat
+    - auesse bonhat
+    - auéssem bonhat
+    - auéssetz bonhat
+    - auessen bonhat
+notes: ''

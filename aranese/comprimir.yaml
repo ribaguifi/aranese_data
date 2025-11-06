@@ -1,0 +1,105 @@
+verb: comprimir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - comprimisqui
+    - comprimisses
+    - comprimís
+    - comprimim
+    - comprimitz
+    - comprimissen
+    passat compausat:
+    - è comprimit
+    - as comprimit
+    - a comprimit
+    - auem comprimit
+    - auetz comprimit
+    - an comprimit
+    imperfècte:
+    - comprimia o comprimiva
+    - comprimies o comprimives
+    - comprimie o comprimive
+    - comprimíem o comprimívem
+    - comprimíetz o comprimívetz
+    - comprimien o comprimiven
+    plus-que-perfècte:
+    - auia comprimit
+    - auies comprimit
+    - auie comprimit
+    - auíem comprimit
+    - auíetz comprimit
+    - auien comprimit
+    preterit:
+    - comprimí
+    - comprimís o comprimires
+    - comprimic
+    - comprimírem
+    - comprimíretz
+    - comprimiren
+    preterit anterior:
+    - auí comprimit
+    - auís comprimit
+    - auec comprimit
+    - auérem comprimit
+    - auéretz comprimit
+    - auren comprimit
+    futur:
+    - comprimirè
+    - comprimiràs
+    - comprimirà
+    - comprimiram
+    - comprimiratz
+    - comprimiràn
+    futur anterior:
+    - aurè comprimit
+    - auràs comprimit
+    - aurà comprimit
+    - aurem comprimit
+    - auretz comprimit
+    - auràn comprimit
+  subjunctiu:
+    present:
+    - comprimiria
+    - comprimiries
+    - comprimirie
+    - comprimiríem
+    - comprimiríetz
+    - comprimirien
+    passat compausat:
+    - auria comprimit
+    - auries comprimit
+    - aurie comprimit
+    - auríem comprimit
+    - auríetz comprimit
+    - aurien comprimit
+  imperatiu:
+    present:
+    - comprimisca
+    - comprimisques
+    - comprimisque
+    - comprimigam
+    - comprimigatz
+    - comprimisquen
+    passat compausat:
+    - aja comprimit
+    - ages comprimit
+    - age comprimit
+    - ajam comprimit
+    - ajatz comprimit
+    - agen comprimit
+    imperfècte:
+    - comprimissa
+    - comprimisses
+    - comprimisse
+    - comprimíssem
+    - comprimíssetz
+    - comprimissen
+    plus-que-perfècte:
+    - auessa comprimit
+    - auesses comprimit
+    - auesse comprimit
+    - auéssem comprimit
+    - auéssetz comprimit
+    - auessen comprimit
+notes: ''

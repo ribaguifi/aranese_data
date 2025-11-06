@@ -1,0 +1,105 @@
+verb: arribar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - arribi
+    - arribes
+    - arribe
+    - arribam
+    - arribatz
+    - arriben
+    passat compausat:
+    - è arribat
+    - as arribat
+    - a arribat
+    - auem arribat
+    - auetz arribat
+    - an arribat
+    imperfècte:
+    - arribaua o arribava
+    - arribaues o arribaves
+    - arribaue o arribave
+    - arribàuem o arribàvem
+    - arribàuetz o arribàvetz
+    - arribauen o arribaven
+    plus-que-perfècte:
+    - auia arribat
+    - auies arribat
+    - auie arribat
+    - auíem arribat
+    - auíetz arribat
+    - auien arribat
+    preterit:
+    - arribè
+    - arribès o arribères
+    - arribèc
+    - arribèrem
+    - arribèretz
+    - arribèren
+    preterit anterior:
+    - auí arribat
+    - auís arribat
+    - auec arribat
+    - auérem arribat
+    - auéretz arribat
+    - auren arribat
+    futur:
+    - arribarè
+    - arribaràs
+    - arribarà
+    - arribaram
+    - arribaratz
+    - arribaràn
+    futur anterior:
+    - aurè arribat
+    - auràs arribat
+    - aurà arribat
+    - aurem arribat
+    - auretz arribat
+    - auràn arribat
+  subjunctiu:
+    present:
+    - arribaria
+    - arribaries
+    - arribarie
+    - arribaríem
+    - arribaríetz
+    - arribarien
+    passat compausat:
+    - auria arribat
+    - auries arribat
+    - aurie arribat
+    - auríem arribat
+    - auríetz arribat
+    - aurien arribat
+  imperatiu:
+    present:
+    - arriba
+    - arribes
+    - arribe
+    - arribem
+    - arribetz
+    - arriben
+    passat compausat:
+    - aja arribat
+    - ages arribat
+    - age arribat
+    - ajam arribat
+    - ajatz arribat
+    - agen arribat
+    imperfècte:
+    - arribèssa
+    - arribèsses
+    - arribèsse
+    - arribèssem
+    - arribèssetz
+    - arribèssen
+    plus-que-perfècte:
+    - auessa arribat
+    - auesses arribat
+    - auesse arribat
+    - auéssem arribat
+    - auéssetz arribat
+    - auessen arribat
+notes: ''

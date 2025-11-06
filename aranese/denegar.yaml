@@ -1,0 +1,105 @@
+verb: denegar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - denègui
+    - denègues
+    - denègue
+    - denegam
+    - denegatz
+    - denèguen
+    passat compausat:
+    - è denegat
+    - as denegat
+    - a denegat
+    - auem denegat
+    - auetz denegat
+    - an denegat
+    imperfècte:
+    - denegaua o denegava
+    - denegaues o denegaves
+    - denegaue o denegave
+    - denegàuem o denegàvem
+    - denegàuetz o denegàvetz
+    - denegauen o denegaven
+    plus-que-perfècte:
+    - auia denegat
+    - auies denegat
+    - auie denegat
+    - auíem denegat
+    - auíetz denegat
+    - auien denegat
+    preterit:
+    - deneguè
+    - deneguès o deneguères
+    - deneguèc
+    - deneguèm
+    - deneguètz
+    - deneguèren
+    preterit anterior:
+    - auí denegat
+    - auís denegat
+    - auec denegat
+    - auérem denegat
+    - auéretz denegat
+    - auren denegat
+    futur:
+    - denegarè
+    - denegaràs
+    - denegarà
+    - denegaram
+    - denegaratz
+    - denegaràn
+    futur anterior:
+    - aurè denegat
+    - auràs denegat
+    - aurà denegat
+    - aurem denegat
+    - auretz denegat
+    - auràn denegat
+  subjunctiu:
+    present:
+    - denegaria
+    - denegaries
+    - denegarie
+    - denegaríem
+    - denegaríetz
+    - denegarien
+    passat compausat:
+    - auria denegat
+    - auries denegat
+    - aurie denegat
+    - auríem denegat
+    - auríetz denegat
+    - aurien denegat
+  imperatiu:
+    present:
+    - denèga
+    - denègues
+    - denègue
+    - deneguem
+    - deneguetz
+    - denèguen
+    passat compausat:
+    - aja denegat
+    - ages denegat
+    - age denegat
+    - ajam denegat
+    - ajatz denegat
+    - agen denegat
+    imperfècte:
+    - deneguèssa
+    - deneguèsses
+    - deneguèsse
+    - deneguèssem
+    - deneguèssetz
+    - deneguèssen
+    plus-que-perfècte:
+    - auessa denegat
+    - auesses denegat
+    - auesse denegat
+    - auéssem denegat
+    - auéssetz denegat
+    - auessen denegat
+notes: ''

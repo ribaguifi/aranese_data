@@ -1,0 +1,105 @@
+verb: ahloishar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ahloishi
+    - ahloishes
+    - ahloishe
+    - ahloisham
+    - ahloishatz
+    - ahloishen
+    passat compausat:
+    - è ahloishat
+    - as ahloishat
+    - a ahloishat
+    - auem ahloishat
+    - auetz ahloishat
+    - an ahloishat
+    imperfècte:
+    - ahloishaua o ahloishava
+    - ahloishaues o ahloishaves
+    - ahloishaue o ahloishave
+    - ahloishàuem o ahloishàvem
+    - ahloishàuetz o ahloishàvetz
+    - ahloishauen o ahloishaven
+    plus-que-perfècte:
+    - auia ahloishat
+    - auies ahloishat
+    - auie ahloishat
+    - auíem ahloishat
+    - auíetz ahloishat
+    - auien ahloishat
+    preterit:
+    - ahloishè
+    - ahloishès o ahloishères
+    - ahloishèc
+    - ahloishèrem
+    - ahloishèretz
+    - ahloishèren
+    preterit anterior:
+    - auí ahloishat
+    - auís ahloishat
+    - auec ahloishat
+    - auérem ahloishat
+    - auéretz ahloishat
+    - auren ahloishat
+    futur:
+    - ahloisharè
+    - ahloisharàs
+    - ahloisharà
+    - ahloisharam
+    - ahloisharatz
+    - ahloisharàn
+    futur anterior:
+    - aurè ahloishat
+    - auràs ahloishat
+    - aurà ahloishat
+    - aurem ahloishat
+    - auretz ahloishat
+    - auràn ahloishat
+  subjunctiu:
+    present:
+    - ahloisharia
+    - ahloisharies
+    - ahloisharie
+    - ahloisharíem
+    - ahloisharíetz
+    - ahloisharien
+    passat compausat:
+    - auria ahloishat
+    - auries ahloishat
+    - aurie ahloishat
+    - auríem ahloishat
+    - auríetz ahloishat
+    - aurien ahloishat
+  imperatiu:
+    present:
+    - ahloisha
+    - ahloishes
+    - ahloishe
+    - ahloishem
+    - ahloishetz
+    - ahloishen
+    passat compausat:
+    - aja ahloishat
+    - ages ahloishat
+    - age ahloishat
+    - ajam ahloishat
+    - ajatz ahloishat
+    - agen ahloishat
+    imperfècte:
+    - ahloishèssa
+    - ahloishèsses
+    - ahloishèsse
+    - ahloishèssem
+    - ahloishèssetz
+    - ahloishèssen
+    plus-que-perfècte:
+    - auessa ahloishat
+    - auesses ahloishat
+    - auesse ahloishat
+    - auéssem ahloishat
+    - auéssetz ahloishat
+    - auessen ahloishat
+notes: ''

@@ -1,0 +1,105 @@
+verb: defalhir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - defalhisqui
+    - defalhisses
+    - defalhís
+    - defalhim
+    - defalhitz
+    - defalhissen
+    passat compausat:
+    - è defalhit
+    - as defalhit
+    - a defalhit
+    - auem defalhit
+    - auetz defalhit
+    - an defalhit
+    imperfècte:
+    - defalhia o defalhiva
+    - defalhies o defalhives
+    - defalhie o defalhive
+    - defalhíem o defalhívem
+    - defalhíetz o defalhívetz
+    - defalhien o defalhiven
+    plus-que-perfècte:
+    - auia defalhit
+    - auies defalhit
+    - auie defalhit
+    - auíem defalhit
+    - auíetz defalhit
+    - auien defalhit
+    preterit:
+    - defalhí
+    - defalhís o defalhires
+    - defalhic
+    - defalhírem
+    - defalhíretz
+    - defalhiren
+    preterit anterior:
+    - auí defalhit
+    - auís defalhit
+    - auec defalhit
+    - auérem defalhit
+    - auéretz defalhit
+    - auren defalhit
+    futur:
+    - defalhirè
+    - defalhiràs
+    - defalhirà
+    - defalhiram
+    - defalhiratz
+    - defalhiràn
+    futur anterior:
+    - aurè defalhit
+    - auràs defalhit
+    - aurà defalhit
+    - aurem defalhit
+    - auretz defalhit
+    - auràn defalhit
+  subjunctiu:
+    present:
+    - defalhiria
+    - defalhiries
+    - defalhirie
+    - defalhiríem
+    - defalhiríetz
+    - defalhirien
+    passat compausat:
+    - auria defalhit
+    - auries defalhit
+    - aurie defalhit
+    - auríem defalhit
+    - auríetz defalhit
+    - aurien defalhit
+  imperatiu:
+    present:
+    - defalhisca
+    - defalhisques
+    - defalhisque
+    - defalhigam
+    - defalhigatz
+    - defalhisquen
+    passat compausat:
+    - aja defalhit
+    - ages defalhit
+    - age defalhit
+    - ajam defalhit
+    - ajatz defalhit
+    - agen defalhit
+    imperfècte:
+    - defalhissa
+    - defalhisses
+    - defalhisse
+    - defalhíssem
+    - defalhíssetz
+    - defalhissen
+    plus-que-perfècte:
+    - auessa defalhit
+    - auesses defalhit
+    - auesse defalhit
+    - auéssem defalhit
+    - auéssetz defalhit
+    - auessen defalhit
+notes: ''

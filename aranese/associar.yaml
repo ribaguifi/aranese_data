@@ -1,0 +1,105 @@
+verb: associar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - assòcii
+    - assòcies
+    - assòcie
+    - associam
+    - associatz
+    - assòcien
+    passat compausat:
+    - è associat
+    - as associat
+    - a associat
+    - auem associat
+    - auetz associat
+    - an associat
+    imperfècte:
+    - associaua o associava
+    - associaues o associaves
+    - associaue o associave
+    - associàuem o associàvem
+    - associàuetz o associàvetz
+    - associauen o associaven
+    plus-que-perfècte:
+    - auia associat
+    - auies associat
+    - auie associat
+    - auíem associat
+    - auíetz associat
+    - auien associat
+    preterit:
+    - associè
+    - associès o associères
+    - associèc
+    - associèrem
+    - associèretz
+    - associèren
+    preterit anterior:
+    - auí associat
+    - auís associat
+    - auec associat
+    - auérem associat
+    - auéretz associat
+    - auren associat
+    futur:
+    - associarè
+    - associaràs
+    - associarà
+    - associaram
+    - associaratz
+    - associaràn
+    futur anterior:
+    - aurè associat
+    - auràs associat
+    - aurà associat
+    - aurem associat
+    - auretz associat
+    - auràn associat
+  subjunctiu:
+    present:
+    - associaria
+    - associaries
+    - associarie
+    - associaríem
+    - associaríetz
+    - associarien
+    passat compausat:
+    - auria associat
+    - auries associat
+    - aurie associat
+    - auríem associat
+    - auríetz associat
+    - aurien associat
+  imperatiu:
+    present:
+    - assòcia
+    - assòcies
+    - assòcie
+    - associem
+    - associetz
+    - assòcien
+    passat compausat:
+    - aja associat
+    - ages associat
+    - age associat
+    - ajam associat
+    - ajatz associat
+    - agen associat
+    imperfècte:
+    - associèssa
+    - associèsses
+    - associèsse
+    - associèssem
+    - associèssetz
+    - associèssen
+    plus-que-perfècte:
+    - auessa associat
+    - auesses associat
+    - auesse associat
+    - auéssem associat
+    - auéssetz associat
+    - auessen associat
+notes: ''

@@ -1,0 +1,105 @@
+verb: variar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - vàrii
+    - vàries
+    - vàrie
+    - variam
+    - variatz
+    - vàrien
+    passat compausat:
+    - è variat
+    - as variat
+    - a variat
+    - auem variat
+    - auetz variat
+    - an variat
+    imperfècte:
+    - variaua o variava
+    - variaes o variaves
+    - variae o variave
+    - variàuem o variàvem
+    - variàuetz o variàvetz
+    - variauen o variaven
+    plus-que-perfècte:
+    - auia variat
+    - auies variat
+    - auie variat
+    - auíem variat
+    - auíetz variat
+    - auien variat
+    preterit:
+    - variè
+    - variès o varières
+    - varièc
+    - varièrem
+    - varièretz
+    - varièren
+    preterit anterior:
+    - auí variat
+    - auís variat
+    - auec variat
+    - auérem variat
+    - auéretz variat
+    - auren variat
+    futur:
+    - variarè
+    - variaràs
+    - variarà
+    - variaram
+    - variaratz
+    - variaràn
+    futur anterior:
+    - aurè variat
+    - auràs variat
+    - aurà variat
+    - aurem variat
+    - auretz variat
+    - auràn variat
+  subjunctiu:
+    present:
+    - variaria
+    - variaries
+    - variarie
+    - variaríem
+    - variaríetz
+    - variarien
+    passat compausat:
+    - auria variat
+    - auries variat
+    - aurie variat
+    - auríem variat
+    - auríetz variat
+    - aurien variat
+  imperatiu:
+    present:
+    - vària
+    - vàries
+    - vàrie
+    - variem
+    - varietz
+    - vàrien
+    passat compausat:
+    - aja variat
+    - ages variat
+    - age variat
+    - ajam variat
+    - ajatz variat
+    - agen variat
+    imperfècte:
+    - varièssa
+    - varièsses
+    - varièsse
+    - varièssem
+    - varièssetz
+    - varièssen
+    plus-que-perfècte:
+    - auessa variat
+    - auesses variat
+    - auesse variat
+    - auéssem variat
+    - auéssetz variat
+    - auessen variat
+notes: ''

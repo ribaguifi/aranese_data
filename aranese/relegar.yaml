@@ -1,0 +1,105 @@
+verb: relegar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - relègui
+    - relègues
+    - relègue
+    - relegam
+    - relegatz
+    - relèguen
+    passat compausat:
+    - è relegat
+    - as relegat
+    - a relegat
+    - auem relegat
+    - auetz relegat
+    - an relegat
+    imperfècte:
+    - relegaua o relegava
+    - relegaues o relegaves
+    - relegaue o relegave
+    - relegàuem o relegàvem
+    - relegàuetz o relegàvetz
+    - relegauen o relegaven
+    plus-que-perfècte:
+    - auia relegat
+    - auies relegat
+    - auie relegat
+    - auíem relegat
+    - auíetz relegat
+    - auien relegat
+    preterit:
+    - releguè
+    - releguès o releguères
+    - releguèc
+    - releguèm
+    - releguètz
+    - releguèren
+    preterit anterior:
+    - auí relegat
+    - auís relegat
+    - auec relegat
+    - auérem relegat
+    - auéretz relegat
+    - auren relegat
+    futur:
+    - relegarè
+    - relegaràs
+    - relegarà
+    - relegaram
+    - relegaratz
+    - relegaràn
+    futur anterior:
+    - aurè relegat
+    - auràs relegat
+    - aurà relegat
+    - aurem relegat
+    - auretz relegat
+    - auràn relegat
+  subjunctiu:
+    present:
+    - relegaria
+    - relegaries
+    - relegarie
+    - relegaríem
+    - relegaríetz
+    - relegarien
+    passat compausat:
+    - auria relegat
+    - auries relegat
+    - aurie relegat
+    - auríem relegat
+    - auríetz relegat
+    - aurien relegat
+  imperatiu:
+    present:
+    - relèga
+    - relègues
+    - relègue
+    - releguem
+    - releguetz
+    - relèguen
+    passat compausat:
+    - aja relegat
+    - ages relegat
+    - age relegat
+    - ajam relegat
+    - ajatz relegat
+    - agen relegat
+    imperfècte:
+    - releguèssa
+    - releguèsses
+    - releguèsse
+    - releguèssem
+    - releguèssetz
+    - releguèssen
+    plus-que-perfècte:
+    - auessa relegat
+    - auesses relegat
+    - auesse relegat
+    - auéssem relegat
+    - auéssetz relegat
+    - auessen relegat
+notes: ''

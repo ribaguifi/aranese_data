@@ -1,0 +1,105 @@
+verb: eclipsar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - eclipsi
+    - eclipses
+    - eclipse
+    - eclipsam
+    - eclipsatz
+    - eclipsen
+    passat compausat:
+    - è eclipsat
+    - as eclipsat
+    - a eclipsat
+    - auem eclipsat
+    - auetz eclipsat
+    - an eclipsat
+    imperfècte:
+    - eclipsaua o eclipsava
+    - eclipsaues o eclipsaves
+    - eclipsaue o eclipsave
+    - eclipsàuem o eclipsàvem
+    - eclipsàuetz o eclipsàvetz
+    - eclipsauen o eclipsaven
+    plus-que-perfècte:
+    - auia eclipsat
+    - auies eclipsat
+    - auie eclipsat
+    - auíem eclipsat
+    - auíetz eclipsat
+    - auien eclipsat
+    preterit:
+    - eclipsè
+    - eclipsès o eclipsères
+    - eclipsèc
+    - eclipsèrem
+    - eclipsèretz
+    - eclipsèren
+    preterit anterior:
+    - auí eclipsat
+    - auís eclipsat
+    - auec eclipsat
+    - auérem eclipsat
+    - auéretz eclipsat
+    - auren eclipsat
+    futur:
+    - eclipsarè
+    - eclipsaràs
+    - eclipsarà
+    - eclipsaram
+    - eclipsaratz
+    - eclipsaràn
+    futur anterior:
+    - aurè eclipsat
+    - auràs eclipsat
+    - aurà eclipsat
+    - aurem eclipsat
+    - auretz eclipsat
+    - auràn eclipsat
+  subjunctiu:
+    present:
+    - eclipsaria
+    - eclipsaries
+    - eclipsarie
+    - eclipsaríem
+    - eclipsaríetz
+    - eclipsarien
+    passat compausat:
+    - auria eclipsat
+    - auries eclipsat
+    - aurie eclipsat
+    - auríem eclipsat
+    - auríetz eclipsat
+    - aurien eclipsat
+  imperatiu:
+    present:
+    - eclipsa
+    - eclipses
+    - eclipse
+    - eclipsem
+    - eclipsetz
+    - eclipsen
+    passat compausat:
+    - aja eclipsat
+    - ages eclipsat
+    - age eclipsat
+    - ajam eclipsat
+    - ajatz eclipsat
+    - agen eclipsat
+    imperfècte:
+    - eclipsèssa
+    - eclipsèsses
+    - eclipsèsse
+    - eclipsèssem
+    - eclipsèssetz
+    - eclipsèssen
+    plus-que-perfècte:
+    - auessa eclipsat
+    - auesses eclipsat
+    - auesse eclipsat
+    - auéssem eclipsat
+    - auéssetz eclipsat
+    - auessen eclipsat
+notes: ''

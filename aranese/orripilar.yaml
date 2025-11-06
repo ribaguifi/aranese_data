@@ -1,0 +1,105 @@
+verb: orripilar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - orripili
+    - orripiles
+    - orripile
+    - orripilam
+    - orripilatz
+    - orripilen
+    passat compausat:
+    - è orripilat
+    - as orripilat
+    - a orripilat
+    - auem orripilat
+    - auetz orripilat
+    - an orripilat
+    imperfècte:
+    - orripilaua o orripilava
+    - orripilaues o orripilaves
+    - orripilaue o orripilave
+    - orripilàuem o orripilàvem
+    - orripilàuetz o orripilàvetz
+    - orripilauen o orripilaven
+    plus-que-perfècte:
+    - auia orripilat
+    - auies orripilat
+    - auie orripilat
+    - auíem orripilat
+    - auíetz orripilat
+    - auien orripilat
+    preterit:
+    - orripilè
+    - orripilès o orripilères
+    - orripilèc
+    - orripilèrem
+    - orripilèretz
+    - orripilèren
+    preterit anterior:
+    - auí orripilat
+    - auís orripilat
+    - auec orripilat
+    - auérem orripilat
+    - auéretz orripilat
+    - auren orripilat
+    futur:
+    - orripilarè
+    - orripilaràs
+    - orripilarà
+    - orripilaram
+    - orripilaratz
+    - orripilaràn
+    futur anterior:
+    - aurè orripilat
+    - auràs orripilat
+    - aurà orripilat
+    - aurem orripilat
+    - auretz orripilat
+    - auràn orripilat
+  subjunctiu:
+    present:
+    - orripilaria
+    - orripilaries
+    - orripilarie
+    - orripilaríem
+    - orripilaríetz
+    - orripilarien
+    passat compausat:
+    - auria orripilat
+    - auries orripilat
+    - aurie orripilat
+    - auríem orripilat
+    - auríetz orripilat
+    - aurien orripilat
+  imperatiu:
+    present:
+    - orripila
+    - orripiles
+    - orripile
+    - orripilem
+    - orripiletz
+    - orripilen
+    passat compausat:
+    - aja orripilat
+    - ages orripilat
+    - age orripilat
+    - ajam orripilat
+    - ajatz orripilat
+    - agen orripilat
+    imperfècte:
+    - orripilèssa
+    - orripilèsses
+    - orripilèsse
+    - orripilèssem
+    - orripilèssetz
+    - orripilèssen
+    plus-que-perfècte:
+    - auessa orripilat
+    - auesses orripilat
+    - auesse orripilat
+    - auéssem orripilat
+    - auéssetz orripilat
+    - auessen orripilat
+notes: ''

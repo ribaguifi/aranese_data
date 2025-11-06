@@ -1,0 +1,105 @@
+verb: vlincar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - vlinqui
+    - vlinques
+    - vlinque
+    - vlincam
+    - vlincatz
+    - vlinquen
+    passat compausat:
+    - è vlincat
+    - as vlincat
+    - a vlincat
+    - auem vlincat
+    - auetz vlincat
+    - an vlincat
+    imperfècte:
+    - vlincaua o vlincava
+    - vlincaues o vlincaves
+    - vlincaue o vlincave
+    - vlincàuem o vlincàvem
+    - vlincàuetz o vlincàvetz
+    - vlincauen o vlincaven
+    plus-que-perfècte:
+    - auia vlincat
+    - auies vlincat
+    - auie vlincat
+    - auíem vlincat
+    - auíetz vlincat
+    - auien vlincat
+    preterit:
+    - vlinquè
+    - vlinquès o vlinquères
+    - vlinquèc
+    - vlinquèrem
+    - vlinquèretz
+    - vlinquèren
+    preterit anterior:
+    - auí vlincat
+    - auís vlincat
+    - auec vlincat
+    - auérem vlincat
+    - auéretz vlincat
+    - auren vlincat
+    futur:
+    - vlincarè
+    - vlincaràs
+    - vlincarà
+    - vlincaram
+    - vlincaratz
+    - vlincaràn
+    futur anterior:
+    - aurè vlincat
+    - auràs vlincat
+    - aurà vlincat
+    - aurem vlincat
+    - auretz vlincat
+    - auràn vlincat
+  subjunctiu:
+    present:
+    - vlincaria
+    - vlincaries
+    - vlincarie
+    - vlincaríem
+    - vlincaríetz
+    - vlincarien
+    passat compausat:
+    - auria vlincat
+    - auries vlincat
+    - aurie vlincat
+    - auríem vlincat
+    - auríetz vlincat
+    - aurien vlincat
+  imperatiu:
+    present:
+    - vlinca
+    - vlinques
+    - vlinque
+    - vlinquem
+    - vlinquetz
+    - vlinquen
+    passat compausat:
+    - aja vlincat
+    - ages vlincat
+    - age vlincat
+    - ajam vlincat
+    - ajatz vlincat
+    - agen vlincat
+    imperfècte:
+    - vlinquèssa
+    - vlinquèsses
+    - vlinquèsse
+    - vlinquèssem
+    - vlinquèssetz
+    - vlinquèssen
+    plus-que-perfècte:
+    - auessa vlincat
+    - auesses vlincat
+    - auesse vlincat
+    - auéssem vlincat
+    - auéssetz vlincat
+    - auessen vlincat
+notes: ''

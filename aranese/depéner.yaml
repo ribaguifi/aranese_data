@@ -1,0 +1,105 @@
+verb: depéner
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - depeni
+    - depenes
+    - depen
+    - depenem
+    - depenetz
+    - depenen
+    passat compausat:
+    - è depenut
+    - as depenut
+    - a depenut
+    - auem depenut
+    - auetz depenut
+    - an depenut
+    imperfècte:
+    - depenia o depeneva
+    - depenies o depeneves
+    - depenie o depeneve
+    - depeníem o depenévem
+    - depeníetz o depenévetz
+    - depenien o depeneven
+    plus-que-perfècte:
+    - auia depenut
+    - auies depenut
+    - auie depenut
+    - auíem depenut
+    - auíetz depenut
+    - auien depenut
+    preterit:
+    - depení
+    - depenís o depeneres
+    - depenec
+    - depenérem
+    - depenéretz
+    - depenéren
+    preterit anterior:
+    - auí depenut
+    - auís depenut
+    - auec depenut
+    - auérem depenut
+    - auéretz depenut
+    - auren depenut
+    futur:
+    - depenerè
+    - depeneràs
+    - depenerà
+    - depeneram
+    - depeneratz
+    - depeneràn
+    futur anterior:
+    - aurè depenut
+    - auràs depenut
+    - aurà depenut
+    - aurem depenut
+    - auretz depenut
+    - auràn depenut
+  subjunctiu:
+    present:
+    - depeneria
+    - depeneries
+    - depenerie
+    - depeneríem
+    - depeneríetz
+    - depenerien
+    passat compausat:
+    - auria depenut
+    - auries depenut
+    - aurie depenut
+    - auríem depenut
+    - auríetz depenut
+    - aurien depenut
+  imperatiu:
+    present:
+    - depena
+    - depenes
+    - depene
+    - depenam
+    - depenatz
+    - depenen
+    passat compausat:
+    - aja depenut
+    - ages depenut
+    - age depenut
+    - ajam depenut
+    - ajatz depenut
+    - agen depenut
+    imperfècte:
+    - depenessa
+    - depenesses
+    - depenesse
+    - depenéssem
+    - depenéssetz
+    - depenessen
+    plus-que-perfècte:
+    - auessa depenut
+    - auesses depenut
+    - auesse depenut
+    - auéssem depenut
+    - auéssetz depenut
+    - auessen depenut
+notes: ''

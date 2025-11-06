@@ -1,0 +1,105 @@
+verb: presentar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - presenti
+    - presentes
+    - presente
+    - presentam
+    - presentatz
+    - presenten
+    passat compausat:
+    - è presentat
+    - as presentat
+    - a presentat
+    - auem presentat
+    - auetz presentat
+    - an presentat
+    imperfècte:
+    - presentaua o presentava
+    - presentaues o presentaves
+    - presentaue o presentave
+    - presentàuem o presentàvem
+    - presentàuetz o presentàvetz
+    - presentauen o presentaven
+    plus-que-perfècte:
+    - auia presentat
+    - auies presentat
+    - auie presentat
+    - auíem presentat
+    - auíetz presentat
+    - auien presentat
+    preterit:
+    - presentè
+    - presentès o presentères
+    - presentèc
+    - presentèrem
+    - presentèretz
+    - presentèren
+    preterit anterior:
+    - auí presentat
+    - auís presentat
+    - auec presentat
+    - auérem presentat
+    - auéretz presentat
+    - auren presentat
+    futur:
+    - presentarè
+    - presentaràs
+    - presentarà
+    - presentaram
+    - presentaratz
+    - presentaràn
+    futur anterior:
+    - aurè presentat
+    - auràs presentat
+    - aurà presentat
+    - aurem presentat
+    - auretz presentat
+    - auràn presentat
+  subjunctiu:
+    present:
+    - presentaria
+    - presentaries
+    - presentarie
+    - presentaríem
+    - presentaríetz
+    - presentarien
+    passat compausat:
+    - auria presentat
+    - auries presentat
+    - aurie presentat
+    - auríem presentat
+    - auríetz presentat
+    - aurien presentat
+  imperatiu:
+    present:
+    - presenta
+    - presentes
+    - presente
+    - presentem
+    - presentetz
+    - presenten
+    passat compausat:
+    - aja presentat
+    - ages presentat
+    - age presentat
+    - ajam presentat
+    - ajatz presentat
+    - agen presentat
+    imperfècte:
+    - presentèssa
+    - presentèsses
+    - presentèsse
+    - presentèssem
+    - presentèssetz
+    - presentèssen
+    plus-que-perfècte:
+    - auessa presentat
+    - auesses presentat
+    - auesse presentat
+    - auéssem presentat
+    - auéssetz presentat
+    - auessen presentat
+notes: ''

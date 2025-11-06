@@ -1,0 +1,105 @@
+verb: procurar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - procuri
+    - procures
+    - procure
+    - procuram
+    - procuratz
+    - procuren
+    passat compausat:
+    - è procurat
+    - as procurat
+    - a procurat
+    - auem procurat
+    - auetz procurat
+    - an procurat
+    imperfècte:
+    - procuraua o procurava
+    - procuraues o procuraves
+    - procuraue o procurave
+    - procuràuem o procuràvem
+    - procuràuetz o procuràvetz
+    - procurauen o procuraven
+    plus-que-perfècte:
+    - auia procurat
+    - auies procurat
+    - auie procurat
+    - auíem procurat
+    - auíetz procurat
+    - auien procurat
+    preterit:
+    - procurè
+    - procurès o procurères
+    - procurèc
+    - procurèrem
+    - procurèretz
+    - procurèren
+    preterit anterior:
+    - auí procurat
+    - auís procurat
+    - auec procurat
+    - auérem procurat
+    - auéretz procurat
+    - auren procurat
+    futur:
+    - procurarè
+    - procuraràs
+    - procurarà
+    - procuraram
+    - procuraratz
+    - procuraràn
+    futur anterior:
+    - aurè procurat
+    - auràs procurat
+    - aurà procurat
+    - aurem procurat
+    - auretz procurat
+    - auràn procurat
+  subjunctiu:
+    present:
+    - procuraria
+    - procuraries
+    - procurarie
+    - procuraríem
+    - procuraríetz
+    - procurarien
+    passat compausat:
+    - auria procurat
+    - auries procurat
+    - aurie procurat
+    - auríem procurat
+    - auríetz procurat
+    - aurien procurat
+  imperatiu:
+    present:
+    - procura
+    - procures
+    - procure
+    - procurem
+    - procuretz
+    - procuren
+    passat compausat:
+    - aja procurat
+    - ages procurat
+    - age procurat
+    - ajam procurat
+    - ajatz procurat
+    - agen procurat
+    imperfècte:
+    - procurèssa
+    - procurèsses
+    - procurèsse
+    - procurèssem
+    - procurèssetz
+    - procurèssen
+    plus-que-perfècte:
+    - auessa procurat
+    - auesses procurat
+    - auesse procurat
+    - auéssem procurat
+    - auéssetz procurat
+    - auessen procurat
+notes: ''

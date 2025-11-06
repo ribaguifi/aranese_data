@@ -1,0 +1,105 @@
+verb: ovacionar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ovacioni
+    - ovaciones
+    - ovacione
+    - ovacionam
+    - ovacionatz
+    - ovacionen
+    passat compausat:
+    - è ovacionat
+    - as ovacionat
+    - a ovacionat
+    - auem ovacionat
+    - auetz ovacionat
+    - an ovacionat
+    imperfècte:
+    - ovacionaua o ovacionava
+    - ovacionaues o ovacionaves
+    - ovacionaue o ovacionave
+    - ovacionàuem o ovacionàvem
+    - ovacionàuetz o ovacionàvetz
+    - ovacionauen o ovacionaven
+    plus-que-perfècte:
+    - auia ovacionat
+    - auies ovacionat
+    - auie ovacionat
+    - auíem ovacionat
+    - auíetz ovacionat
+    - auien ovacionat
+    preterit:
+    - ovacionè
+    - ovacionès o ovacionères
+    - ovacionèc
+    - ovacionèrem
+    - ovacionèretz
+    - ovacionèren
+    preterit anterior:
+    - auí ovacionat
+    - auís ovacionat
+    - auec ovacionat
+    - auérem ovacionat
+    - auéretz ovacionat
+    - auren ovacionat
+    futur:
+    - ovacionarè
+    - ovacionaràs
+    - ovacionarà
+    - ovacionaram
+    - ovacionaratz
+    - ovacionaràn
+    futur anterior:
+    - aurè ovacionat
+    - auràs ovacionat
+    - aurà ovacionat
+    - aurem ovacionat
+    - auretz ovacionat
+    - auràn ovacionat
+  subjunctiu:
+    present:
+    - ovacionaria
+    - ovacionaries
+    - ovacionarie
+    - ovacionaríem
+    - ovacionaríetz
+    - ovacionarien
+    passat compausat:
+    - auria ovacionat
+    - auries ovacionat
+    - aurie ovacionat
+    - auríem ovacionat
+    - auríetz ovacionat
+    - aurien ovacionat
+  imperatiu:
+    present:
+    - ovaciona
+    - ovaciones
+    - ovacione
+    - ovacionem
+    - ovacionetz
+    - ovacionen
+    passat compausat:
+    - aja ovacionat
+    - ages ovacionat
+    - age ovacionat
+    - ajam ovacionat
+    - ajatz ovacionat
+    - agen ovacionat
+    imperfècte:
+    - ovacionèssa
+    - ovacionèsses
+    - ovacionèsse
+    - ovacionèssem
+    - ovacionèssetz
+    - ovacionèssen
+    plus-que-perfècte:
+    - auessa ovacionat
+    - auesses ovacionat
+    - auesse ovacionat
+    - auéssem ovacionat
+    - auéssetz ovacionat
+    - auessen ovacionat
+notes: ''

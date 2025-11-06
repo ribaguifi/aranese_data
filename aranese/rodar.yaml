@@ -1,0 +1,105 @@
+verb: rodar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ròdi
+    - ròdes
+    - ròde
+    - rodam
+    - rodatz
+    - ròden
+    passat compausat:
+    - è rodat
+    - as rodat
+    - a rodat
+    - auem rodat
+    - auetz rodat
+    - an rodat
+    imperfècte:
+    - rodaua o rodava
+    - rodaues o rodaves
+    - rodaue o rodave
+    - rodàuem o rodàvem
+    - rodàuetz o rodàvetz
+    - rodauen o rodaven
+    plus-que-perfècte:
+    - auia rodat
+    - auies rodat
+    - auie rodat
+    - auíem rodat
+    - auíetz rodat
+    - auien rodat
+    preterit:
+    - rodè
+    - rodès o rodères
+    - rodèc
+    - rodèrem
+    - rodèretz
+    - rodèren
+    preterit anterior:
+    - auí rodat
+    - auís rodat
+    - auec rodat
+    - auérem rodat
+    - auéretz rodat
+    - auren rodat
+    futur:
+    - rodarè
+    - rodaràs
+    - rodarà
+    - rodaram
+    - rodaratz
+    - rodaràn
+    futur anterior:
+    - aurè rodat
+    - auràs rodat
+    - aurà rodat
+    - aurem rodat
+    - auretz rodat
+    - auràn rodat
+  subjunctiu:
+    present:
+    - rodaria
+    - rodaries
+    - rodarie
+    - rodaríem
+    - rodaríetz
+    - rodarien
+    passat compausat:
+    - auria rodat
+    - auries rodat
+    - aurie rodat
+    - auríem rodat
+    - auríetz rodat
+    - aurien rodat
+  imperatiu:
+    present:
+    - ròda
+    - ròdes
+    - ròde
+    - rodem
+    - rodetz
+    - ròden
+    passat compausat:
+    - aja rodat
+    - ages rodat
+    - age rodat
+    - ajam rodat
+    - ajatz rodat
+    - agen rodat
+    imperfècte:
+    - rodèssa
+    - rodèsses
+    - rodèsse
+    - rodèssem
+    - rodèssetz
+    - rodèssen
+    plus-que-perfècte:
+    - auessa rodat
+    - auesses rodat
+    - auesse rodat
+    - auéssem rodat
+    - auéssetz rodat
+    - auessen rodat
+notes: ''

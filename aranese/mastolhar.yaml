@@ -1,0 +1,105 @@
+verb: mastolhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - mastolhi
+    - mastolhes
+    - mastolhe
+    - mastolham
+    - mastolhatz
+    - mastolhen
+    passat compausat:
+    - è mastolhat
+    - as mastolhat
+    - a mastolhat
+    - auem mastolhat
+    - auetz mastolhat
+    - an mastolhat
+    imperfècte:
+    - mastolhaua o mastolhava
+    - mastolhaues o mastolhaves
+    - mastolhaue o mastolhave
+    - mastolhàuem o mastolhàvem
+    - mastolhàuetz o mastolhàvetz
+    - mastolhauen o mastolhaven
+    plus-que-perfècte:
+    - auia mastolhat
+    - auies mastolhat
+    - auie mastolhat
+    - auíem mastolhat
+    - auíetz mastolhat
+    - auien mastolhat
+    preterit:
+    - mastolhè
+    - mastolhès o mastolhères
+    - mastolhèc
+    - mastolhèrem
+    - mastolhèretz
+    - mastolhèren
+    preterit anterior:
+    - auí mastolhat
+    - auís mastolhat
+    - auec mastolhat
+    - auérem mastolhat
+    - auéretz mastolhat
+    - auren mastolhat
+    futur:
+    - mastolharè
+    - mastolharàs
+    - mastolharà
+    - mastolharam
+    - mastolharatz
+    - mastolharàn
+    futur anterior:
+    - aurè mastolhat
+    - auràs mastolhat
+    - aurà mastolhat
+    - aurem mastolhat
+    - auretz mastolhat
+    - auràn mastolhat
+  subjunctiu:
+    present:
+    - mastolharia
+    - mastolharies
+    - mastolharie
+    - mastolharíem
+    - mastolharíetz
+    - mastolharien
+    passat compausat:
+    - auria mastolhat
+    - auries mastolhat
+    - aurie mastolhat
+    - auríem mastolhat
+    - auríetz mastolhat
+    - aurien mastolhat
+  imperatiu:
+    present:
+    - mastolha
+    - mastolhes
+    - mastolhe
+    - mastolhem
+    - mastolhetz
+    - mastolhen
+    passat compausat:
+    - aja mastolhat
+    - ages mastolhat
+    - age mastolhat
+    - ajam mastolhat
+    - ajatz mastolhat
+    - agen mastolhat
+    imperfècte:
+    - mastolhèssa
+    - mastolhèsses
+    - mastolhèsse
+    - mastolhèssem
+    - mastolhèssetz
+    - mastolhèssen
+    plus-que-perfècte:
+    - auessa mastolhat
+    - auesses mastolhat
+    - auesse mastolhat
+    - auéssem mastolhat
+    - auéssetz mastolhat
+    - auessen mastolhat
+notes: ''

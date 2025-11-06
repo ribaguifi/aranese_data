@@ -1,0 +1,105 @@
+verb: bardar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - bardi
+    - bardes
+    - barde
+    - bardam
+    - bardatz
+    - barden
+    passat compausat:
+    - è bardat
+    - as bardat
+    - a bardat
+    - auem bardat
+    - auetz bardat
+    - an bardat
+    imperfècte:
+    - bardaua o bardava
+    - bardaues o bardaves
+    - bardaue o bardave
+    - bardàuem o bardàvem
+    - bardàuetz o bardàvetz
+    - bardauen o bardaven
+    plus-que-perfècte:
+    - auia bardat
+    - auies bardat
+    - auie bardat
+    - auíem bardat
+    - auíetz bardat
+    - auien bardat
+    preterit:
+    - bardè
+    - bardès o bardères
+    - bardèc
+    - bardèrem
+    - bardèretz
+    - bardèren
+    preterit anterior:
+    - auí bardat
+    - auís bardat
+    - auec bardat
+    - auérem bardat
+    - auéretz bardat
+    - auren bardat
+    futur:
+    - bardarè
+    - bardaràs
+    - bardarà
+    - bardaram
+    - bardaratz
+    - bardaràn
+    futur anterior:
+    - aurè bardat
+    - auràs bardat
+    - aurà bardat
+    - aurem bardat
+    - auretz bardat
+    - auràn bardat
+  subjunctiu:
+    present:
+    - bardaria
+    - bardaries
+    - bardarie
+    - bardaríem
+    - bardaríetz
+    - bardarien
+    passat compausat:
+    - auria bardat
+    - auries bardat
+    - aurie bardat
+    - auríem bardat
+    - auríetz bardat
+    - aurien bardat
+  imperatiu:
+    present:
+    - barda
+    - bardes
+    - barde
+    - bardem
+    - bardetz
+    - barden
+    passat compausat:
+    - aja bardat
+    - ages bardat
+    - age bardat
+    - ajam bardat
+    - ajatz bardat
+    - agen bardat
+    imperfècte:
+    - bardèssa
+    - bardèsses
+    - bardèsse
+    - bardèssem
+    - bardèssetz
+    - bardèssen
+    plus-que-perfècte:
+    - auessa bardat
+    - auesses bardat
+    - auesse bardat
+    - auéssem bardat
+    - auéssetz bardat
+    - auessen bardat
+notes: ''

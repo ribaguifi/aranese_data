@@ -1,0 +1,105 @@
+verb: recrutar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - recruti
+    - recrutes
+    - recrute
+    - recrutam
+    - recrutatz
+    - recruten
+    passat compausat:
+    - è recrutat
+    - as recrutat
+    - a recrutat
+    - auem recrutat
+    - auetz recrutat
+    - an recrutat
+    imperfècte:
+    - recrutaua o recrutava
+    - recrutaues o recrutaves
+    - recrutaue o recrutave
+    - recrutàuem o recrutàvem
+    - recrutàuetz o recrutàvetz
+    - recrutauen o recrutaven
+    plus-que-perfècte:
+    - auia recrutat
+    - auies recrutat
+    - auie recrutat
+    - auíem recrutat
+    - auíetz recrutat
+    - auien recrutat
+    preterit:
+    - recrutè
+    - recrutès o recrutères
+    - recrutèc
+    - recrutèrem
+    - recrutèretz
+    - recrutèren
+    preterit anterior:
+    - auí recrutat
+    - auís recrutat
+    - auec recrutat
+    - auérem recrutat
+    - auéretz recrutat
+    - auren recrutat
+    futur:
+    - recrutarè
+    - recrutaràs
+    - recrutarà
+    - recrutaram
+    - recrutaratz
+    - recrutaràn
+    futur anterior:
+    - aurè recrutat
+    - auràs recrutat
+    - aurà recrutat
+    - aurem recrutat
+    - auretz recrutat
+    - auràn recrutat
+  subjunctiu:
+    present:
+    - recrutaria
+    - recrutaries
+    - recrutarie
+    - recrutaríem
+    - recrutaríetz
+    - recrutarien
+    passat compausat:
+    - auria recrutat
+    - auries recrutat
+    - aurie recrutat
+    - auríem recrutat
+    - auríetz recrutat
+    - aurien recrutat
+  imperatiu:
+    present:
+    - recruta
+    - recrutes
+    - recrute
+    - recrutem
+    - recrutetz
+    - recruten
+    passat compausat:
+    - aja recrutat
+    - ages recrutat
+    - age recrutat
+    - ajam recrutat
+    - ajatz recrutat
+    - agen recrutat
+    imperfècte:
+    - recrutèssa
+    - recrutèsses
+    - recrutèsse
+    - recrutèssem
+    - recrutèssetz
+    - recrutèssen
+    plus-que-perfècte:
+    - auessa recrutat
+    - auesses recrutat
+    - auesse recrutat
+    - auéssem recrutat
+    - auéssetz recrutat
+    - auessen recrutat
+notes: ''

@@ -1,0 +1,105 @@
+verb: multiplicar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - multipliqui
+    - multipliques
+    - multiplique
+    - multiplicam
+    - multiplicatz
+    - multipliquen
+    passat compausat:
+    - è multiplicat
+    - as multiplicat
+    - a multiplicat
+    - auem multiplicat
+    - auetz multiplicat
+    - an multiplicat
+    imperfècte:
+    - multiplicaua o multiplicava
+    - multiplicaues o multiplicaves
+    - multiplicaue o multiplicave
+    - multiplicàuem o multiplicàvem
+    - multiplicàuetz o multiplicàvetz
+    - multiplicauen o multiplicaven
+    plus-que-perfècte:
+    - auia multiplicat
+    - auies multiplicat
+    - auie multiplicat
+    - auíem multiplicat
+    - auíetz multiplicat
+    - auien multiplicat
+    preterit:
+    - multipliquè
+    - multipliquès o multipliquères
+    - multipliquèc
+    - multipliquèrem
+    - multipliquèretz
+    - multipliquèren
+    preterit anterior:
+    - auí multiplicat
+    - auís multiplicat
+    - auec multiplicat
+    - auérem multiplicat
+    - auéretz multiplicat
+    - auren multiplicat
+    futur:
+    - multiplicarè
+    - multiplicaràs
+    - multiplicarà
+    - multiplicaram
+    - multiplicaratz
+    - multiplicaràn
+    futur anterior:
+    - aurè multiplicat
+    - auràs multiplicat
+    - aurà multiplicat
+    - aurem multiplicat
+    - auretz multiplicat
+    - auràn multiplicat
+  subjunctiu:
+    present:
+    - multiplicaria
+    - multiplicaries
+    - multiplicarie
+    - multiplicaríem
+    - multiplicaríetz
+    - multiplicarien
+    passat compausat:
+    - auria multiplicat
+    - auries multiplicat
+    - aurie multiplicat
+    - auríem multiplicat
+    - auríetz multiplicat
+    - aurien multiplicat
+  imperatiu:
+    present:
+    - multiplica
+    - multipliques
+    - multiplique
+    - multipliquem
+    - multipliquetz
+    - multipliquen
+    passat compausat:
+    - aja multiplicat
+    - ages multiplicat
+    - age multiplicat
+    - ajam multiplicat
+    - ajatz multiplicat
+    - agen multiplicat
+    imperfècte:
+    - multipliquèssa
+    - multipliquèsses
+    - multipliquèsse
+    - multipliquèssem
+    - multipliquèssetz
+    - multipliquèssen
+    plus-que-perfècte:
+    - auessa multiplicat
+    - auesses multiplicat
+    - auesse multiplicat
+    - auéssem multiplicat
+    - auéssetz multiplicat
+    - auessen multiplicat
+notes: ''

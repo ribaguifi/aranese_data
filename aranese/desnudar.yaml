@@ -1,0 +1,105 @@
+verb: desnudar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desnudi
+    - desnudes
+    - desnude
+    - desnudam
+    - desnudatz
+    - desnuden
+    passat compausat:
+    - è desnudat
+    - as desnudat
+    - a desnudat
+    - auem desnudat
+    - auetz desnudat
+    - an desnudat
+    imperfècte:
+    - desnudaua o desnudava
+    - desnudaues o desnudaves
+    - desnudaue o desnudave
+    - desnudàuem o desnudàvem
+    - desnudàuetz o desnudàvetz
+    - desnudauen o desnudaven
+    plus-que-perfècte:
+    - auia desnudat
+    - auies desnudat
+    - auie desnudat
+    - auíem desnudat
+    - auíetz desnudat
+    - auien desnudat
+    preterit:
+    - desnudè
+    - desnudès o desnudères
+    - desnudèc
+    - desnudèrem
+    - desnudèretz
+    - desnudèren
+    preterit anterior:
+    - auí desnudat
+    - auís desnudat
+    - auec desnudat
+    - auérem desnudat
+    - auéretz desnudat
+    - auren desnudat
+    futur:
+    - desnudarè
+    - desnudaràs
+    - desnudarà
+    - desnudaram
+    - desnudaratz
+    - desnudaràn
+    futur anterior:
+    - aurè desnudat
+    - auràs desnudat
+    - aurà desnudat
+    - aurem desnudat
+    - auretz desnudat
+    - auràn desnudat
+  subjunctiu:
+    present:
+    - desnudaria
+    - desnudaries
+    - desnudarie
+    - desnudaríem
+    - desnudaríetz
+    - desnudarien
+    passat compausat:
+    - auria desnudat
+    - auries desnudat
+    - aurie desnudat
+    - auríem desnudat
+    - auríetz desnudat
+    - aurien desnudat
+  imperatiu:
+    present:
+    - desnuda
+    - desnudes
+    - desnude
+    - desnudem
+    - desnudetz
+    - desnuden
+    passat compausat:
+    - aja desnudat
+    - ages desnudat
+    - age desnudat
+    - ajam desnudat
+    - ajatz desnudat
+    - agen desnudat
+    imperfècte:
+    - desnudèssa
+    - desnudèsses
+    - desnudèsse
+    - desnudèssem
+    - desnudèssetz
+    - desnudèssen
+    plus-que-perfècte:
+    - auessa desnudat
+    - auesses desnudat
+    - auesse desnudat
+    - auéssem desnudat
+    - auéssetz desnudat
+    - auessen desnudat
+notes: ''

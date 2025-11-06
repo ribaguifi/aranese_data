@@ -1,0 +1,105 @@
+verb: observar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - obsèrvi
+    - obsèrves
+    - obsèrve
+    - observam
+    - observatz
+    - obsèrven
+    passat compausat:
+    - è observat
+    - as observat
+    - a observat
+    - auem observat
+    - auetz observat
+    - an observat
+    imperfècte:
+    - observaua o observava
+    - observaues o observaves
+    - observaue o observave
+    - observàuem o observàvem
+    - observàuetz o observàvetz
+    - observauen o observaven
+    plus-que-perfècte:
+    - auia observat
+    - auies observat
+    - auie observat
+    - auíem observat
+    - auíetz observat
+    - auien observat
+    preterit:
+    - observè
+    - observès o observères
+    - observèc
+    - observèrem
+    - observèretz
+    - observèren
+    preterit anterior:
+    - auí observat
+    - auís observat
+    - auec observat
+    - auérem observat
+    - auéretz observat
+    - auren observat
+    futur:
+    - observarè
+    - observaràs
+    - observarà
+    - observaram
+    - observaratz
+    - observaràn
+    futur anterior:
+    - aurè observat
+    - auràs observat
+    - aurà observat
+    - aurem observat
+    - auretz observat
+    - auràn observat
+  subjunctiu:
+    present:
+    - observaria
+    - observaries
+    - observarie
+    - observaríem
+    - observaríetz
+    - observarien
+    passat compausat:
+    - auria observat
+    - auries observat
+    - aurie observat
+    - auríem observat
+    - auríetz observat
+    - aurien observat
+  imperatiu:
+    present:
+    - obsèrva
+    - obsèrves
+    - obsèrve
+    - observem
+    - observetz
+    - obsèrven
+    passat compausat:
+    - aja observat
+    - ages observat
+    - age observat
+    - ajam observat
+    - ajatz observat
+    - agen observat
+    imperfècte:
+    - observèssa
+    - observèsses
+    - observèsse
+    - observèssem
+    - observèssetz
+    - observèssen
+    plus-que-perfècte:
+    - auessa observat
+    - auesses observat
+    - auesse observat
+    - auéssem observat
+    - auéssetz observat
+    - auessen observat
+notes: ''

@@ -1,0 +1,105 @@
+verb: cangrenar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - cangreni
+    - cangrenes
+    - cangrene
+    - cangrenam
+    - cangrenatz
+    - cangrenen
+    passat compausat:
+    - è cangrenat
+    - as cangrenat
+    - a cangrenat
+    - auem cangrenat
+    - auetz cangrenat
+    - an cangrenat
+    imperfècte:
+    - cangrenaua o cangrenava
+    - cangrenaues o cangrenaves
+    - cangrenaue o cangrenave
+    - cangrenàuem o cangrenàvem
+    - cangrenàuetz o cangrenàvetz
+    - cangrenauen o cangrenaven
+    plus-que-perfècte:
+    - auia cangrenat
+    - auies cangrenat
+    - auie cangrenat
+    - auíem cangrenat
+    - auíetz cangrenat
+    - auien cangrenat
+    preterit:
+    - cangrenè
+    - cangrenès o cangrenères
+    - cangrenèc
+    - cangrenèrem
+    - cangrenèretz
+    - cangrenèren
+    preterit anterior:
+    - auí cangrenat
+    - auís cangrenat
+    - auec cangrenat
+    - auérem cangrenat
+    - auéretz cangrenat
+    - auren cangrenat
+    futur:
+    - cangrenarè
+    - cangrenaràs
+    - cangrenarà
+    - cangrenaram
+    - cangrenaratz
+    - cangrenaràn
+    futur anterior:
+    - aurè cangrenat
+    - auràs cangrenat
+    - aurà cangrenat
+    - aurem cangrenat
+    - auretz cangrenat
+    - auràn cangrenat
+  subjunctiu:
+    present:
+    - cangrenaria
+    - cangrenaries
+    - cangrenarie
+    - cangrenaríem
+    - cangrenaríetz
+    - cangrenarien
+    passat compausat:
+    - auria cangrenat
+    - auries cangrenat
+    - aurie cangrenat
+    - auríem cangrenat
+    - auríetz cangrenat
+    - aurien cangrenat
+  imperatiu:
+    present:
+    - cangrena
+    - cangrenes
+    - cangrene
+    - cangrenem
+    - cangrenetz
+    - cangrenen
+    passat compausat:
+    - aja cangrenat
+    - ages cangrenat
+    - age cangrenat
+    - ajam cangrenat
+    - ajatz cangrenat
+    - agen cangrenat
+    imperfècte:
+    - cangrenèssa
+    - cangrenèsses
+    - cangrenèsse
+    - cangrenèssem
+    - cangrenèssetz
+    - cangrenèssen
+    plus-que-perfècte:
+    - auessa cangrenat
+    - auesses cangrenat
+    - auesse cangrenat
+    - auéssem cangrenat
+    - auéssetz cangrenat
+    - auessen cangrenat
+notes: ''

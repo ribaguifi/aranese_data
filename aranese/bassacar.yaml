@@ -1,0 +1,105 @@
+verb: bassacar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - bassaqui
+    - bassaques
+    - bassaque
+    - bassacam
+    - bassacatz
+    - bassaquen
+    passat compausat:
+    - è bassacat
+    - as bassacat
+    - a bassacat
+    - auem bassacat
+    - auetz bassacat
+    - an bassacat
+    imperfècte:
+    - bassacaua o bassacava
+    - bassacaues o bassacaves
+    - bassacaue o bassacave
+    - bassacàuem o bassacàvem
+    - bassacàuetz o bassacàvetz
+    - bassacauen o bassacaven
+    plus-que-perfècte:
+    - auia bassacat
+    - auies bassacat
+    - auie bassacat
+    - auíem bassacat
+    - auíetz bassacat
+    - auien bassacat
+    preterit:
+    - bassaquè
+    - bassaquès o bassaquères
+    - bassaquèc
+    - bassaquèrem
+    - bassaquèretz
+    - bassaquèren
+    preterit anterior:
+    - auí bassacat
+    - auís bassacat
+    - auec bassacat
+    - auérem bassacat
+    - auéretz bassacat
+    - auren bassacat
+    futur:
+    - bassacarè
+    - bassacaràs
+    - bassacarà
+    - bassacaram
+    - bassacaratz
+    - bassacaràn
+    futur anterior:
+    - aurè bassacat
+    - auràs bassacat
+    - aurà bassacat
+    - aurem bassacat
+    - auretz bassacat
+    - auràn bassacat
+  subjunctiu:
+    present:
+    - bassacaria
+    - bassacaries
+    - bassacarie
+    - bassacaríem
+    - bassacaríetz
+    - bassacarien
+    passat compausat:
+    - auria bassacat
+    - auries bassacat
+    - aurie bassacat
+    - auríem bassacat
+    - auríetz bassacat
+    - aurien bassacat
+  imperatiu:
+    present:
+    - bassaca
+    - bassaques
+    - bassaque
+    - bassaquem
+    - bassaquetz
+    - bassaquen
+    passat compausat:
+    - aja bassacat
+    - ages bassacat
+    - age bassacat
+    - ajam bassacat
+    - ajatz bassacat
+    - agen bassacat
+    imperfècte:
+    - bassaquèssa
+    - bassaquèsses
+    - bassaquèsse
+    - bassaquèssem
+    - bassaquèssetz
+    - bassaquèssen
+    plus-que-perfècte:
+    - auessa bassacat
+    - auesses bassacat
+    - auesse bassacat
+    - auéssem bassacat
+    - auéssetz bassacat
+    - auessen bassacat
+notes: ''

@@ -1,0 +1,105 @@
+verb: endarrerir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - endarrerisqui
+    - endarrerisses
+    - endarrerís
+    - endarrerim
+    - endarreritz
+    - endarrerissen
+    passat compausat:
+    - è endarrerit
+    - as endarrerit
+    - a endarrerit
+    - auem endarrerit
+    - auetz endarrerit
+    - an endarrerit
+    imperfècte:
+    - endarreria o endarreriva
+    - endarreries o endarrerives
+    - endarrerie o endarrerive
+    - endarreríem o endarrerívem
+    - endarreríetz o endarrerívetz
+    - endarrerien o endarreriven
+    plus-que-perfècte:
+    - auia endarrerit
+    - auies endarrerit
+    - auie endarrerit
+    - auíem endarrerit
+    - auíetz endarrerit
+    - auien endarrerit
+    preterit:
+    - endarrerí
+    - endarrerís o endarrerires
+    - endarreric
+    - endarrerírem
+    - endarreríretz
+    - endarreriren
+    preterit anterior:
+    - auí endarrerit
+    - auís endarrerit
+    - auec endarrerit
+    - auérem endarrerit
+    - auéretz endarrerit
+    - auren endarrerit
+    futur:
+    - endarrerirè
+    - endarreriràs
+    - endarrerirà
+    - endarreriram
+    - endarreriratz
+    - endarreriràn
+    futur anterior:
+    - aurè endarrerit
+    - auràs endarrerit
+    - aurà endarrerit
+    - aurem endarrerit
+    - auretz endarrerit
+    - auràn endarrerit
+  subjunctiu:
+    present:
+    - endarreriria
+    - endarreriries
+    - endarreririe
+    - endarreriríem
+    - endarreriríetz
+    - endarreririen
+    passat compausat:
+    - auria endarrerit
+    - auries endarrerit
+    - aurie endarrerit
+    - auríem endarrerit
+    - auríetz endarrerit
+    - aurien endarrerit
+  imperatiu:
+    present:
+    - endarrerisca
+    - endarrerisques
+    - endarrerisque
+    - endarrerigam
+    - endarrerigatz
+    - endarrerisquen
+    passat compausat:
+    - aja endarrerit
+    - ages endarrerit
+    - age endarrerit
+    - ajam endarrerit
+    - ajatz endarrerit
+    - agen endarrerit
+    imperfècte:
+    - endarrerissa
+    - endarrerisses
+    - endarrerisse
+    - endarreríssem
+    - endarreríssetz
+    - endarrerissen
+    plus-que-perfècte:
+    - auessa endarrerit
+    - auesses endarrerit
+    - auesse endarrerit
+    - auéssem endarrerit
+    - auéssetz endarrerit
+    - auessen endarrerit
+notes: ''

@@ -1,0 +1,105 @@
+verb: agregar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - agrègui
+    - agrègues
+    - agrègue
+    - agregam
+    - agregatz
+    - agrèguen
+    passat compausat:
+    - è agregat
+    - as agregat
+    - a agregat
+    - auem agregat
+    - auetz agregat
+    - an agregat
+    imperfècte:
+    - agregaua o agregava
+    - agregaues o agregaves
+    - agregaue o agregave
+    - agregàuem o agregàvem
+    - agregàuetz o agregàvetz
+    - agregauen o agregaven
+    plus-que-perfècte:
+    - auia agregat
+    - auies agregat
+    - auie agregat
+    - auíem agregat
+    - auíetz agregat
+    - auien agregat
+    preterit:
+    - agreguè
+    - agreguès o agreguères
+    - agreguèc
+    - agreguèm
+    - agreguètz
+    - agreguèren
+    preterit anterior:
+    - auí agregat
+    - auís agregat
+    - auec agregat
+    - auérem agregat
+    - auéretz agregat
+    - auren agregat
+    futur:
+    - agregarè
+    - agregaràs
+    - agregarà
+    - agregaram
+    - agregaratz
+    - agregaràn
+    futur anterior:
+    - aurè agregat
+    - auràs agregat
+    - aurà agregat
+    - aurem agregat
+    - auretz agregat
+    - auràn agregat
+  subjunctiu:
+    present:
+    - agregaria
+    - agregaries
+    - agregarie
+    - agregaríem
+    - agregaríetz
+    - agregarien
+    passat compausat:
+    - auria agregat
+    - auries agregat
+    - aurie agregat
+    - auríem agregat
+    - auríetz agregat
+    - aurien agregat
+  imperatiu:
+    present:
+    - agrèga
+    - agrègues
+    - agrègue
+    - agreguem
+    - agreguetz
+    - agrèguen
+    passat compausat:
+    - aja agregat
+    - ages agregat
+    - age agregat
+    - ajam agregat
+    - ajatz agregat
+    - agen agregat
+    imperfècte:
+    - agreguèssa
+    - agreguèsses
+    - agreguèsse
+    - agreguèssem
+    - agreguèssetz
+    - agreguèssen
+    plus-que-perfècte:
+    - auessa agregat
+    - auesses agregat
+    - auesse agregat
+    - auéssem agregat
+    - auéssetz agregat
+    - auessen agregat
+notes: ''

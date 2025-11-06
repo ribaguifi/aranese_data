@@ -1,0 +1,105 @@
+verb: escopir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - escopisqui
+    - escopisses
+    - escopís
+    - escopim
+    - escopitz
+    - escopissen
+    passat compausat:
+    - è escopit
+    - as escopit
+    - a escopit
+    - auem escopit
+    - auetz escopit
+    - an escopit
+    imperfècte:
+    - escopia o escopiva
+    - escopies o escopives
+    - escopie o escopive
+    - escopíem o escopívem
+    - escopíetz o escopívetz
+    - escopien o escopiven
+    plus-que-perfècte:
+    - auia escopit
+    - auies escopit
+    - auie escopit
+    - auíem escopit
+    - auíetz escopit
+    - auien escopit
+    preterit:
+    - escopí
+    - escopís o escopires
+    - escopic
+    - escopírem
+    - escopíretz
+    - escopiren
+    preterit anterior:
+    - auí escopit
+    - auís escopit
+    - auec escopit
+    - auérem escopit
+    - auéretz escopit
+    - auren escopit
+    futur:
+    - escopirè
+    - escopiràs
+    - escopirà
+    - escopiram
+    - escopiratz
+    - escopiràn
+    futur anterior:
+    - aurè escopit
+    - auràs escopit
+    - aurà escopit
+    - aurem escopit
+    - auretz escopit
+    - auràn escopit
+  subjunctiu:
+    present:
+    - escopiria
+    - escopiries
+    - escopirie
+    - escopiríem
+    - escopiríetz
+    - escopirien
+    passat compausat:
+    - auria escopit
+    - auries escopit
+    - aurie escopit
+    - auríem escopit
+    - auríetz escopit
+    - aurien escopit
+  imperatiu:
+    present:
+    - escopisca
+    - escopisques
+    - escopisque
+    - escopigam
+    - escopigatz
+    - escopisquen
+    passat compausat:
+    - aja escopit
+    - ages escopit
+    - age escopit
+    - ajam escopit
+    - ajatz escopit
+    - agen escopit
+    imperfècte:
+    - escopissa
+    - escopisses
+    - escopisse
+    - escopíssem
+    - escopíssetz
+    - escopissen
+    plus-que-perfècte:
+    - auessa escopit
+    - auesses escopit
+    - auesse escopit
+    - auéssem escopit
+    - auéssetz escopit
+    - auessen escopit
+notes: ''

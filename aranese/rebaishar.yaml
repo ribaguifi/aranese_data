@@ -1,0 +1,105 @@
+verb: rebaishar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - rebaishi
+    - rebaishes
+    - rebaishe
+    - rebaisham
+    - rebaishatz
+    - rebaishen
+    passat compausat:
+    - è rebaishat
+    - as rebaishat
+    - a rebaishat
+    - auem rebaishat
+    - auetz rebaishat
+    - an rebaishat
+    imperfècte:
+    - rebaishaua o rebaishava
+    - rebaishaues o rebaishaves
+    - rebaishaue o rebaishave
+    - rebaishàuem o rebaishàvem
+    - rebaishàuetz o rebaishàvetz
+    - rebaishauen o rebaishaven
+    plus-que-perfècte:
+    - auia rebaishat
+    - auies rebaishat
+    - auie rebaishat
+    - auíem rebaishat
+    - auíetz rebaishat
+    - auien rebaishat
+    preterit:
+    - rebaishè
+    - rebaishès o rebaishères
+    - rebaishèc
+    - rebaishèrem
+    - rebaishèretz
+    - rebaishèren
+    preterit anterior:
+    - auí rebaishat
+    - auís rebaishat
+    - auec rebaishat
+    - auérem rebaishat
+    - auéretz rebaishat
+    - auren rebaishat
+    futur:
+    - rebaisharè
+    - rebaisharàs
+    - rebaisharà
+    - rebaisharam
+    - rebaisharatz
+    - rebaisharàn
+    futur anterior:
+    - aurè rebaishat
+    - auràs rebaishat
+    - aurà rebaishat
+    - aurem rebaishat
+    - auretz rebaishat
+    - auràn rebaishat
+  subjunctiu:
+    present:
+    - rebaisharia
+    - rebaisharies
+    - rebaisharie
+    - rebaisharíem
+    - rebaisharíetz
+    - rebaisharien
+    passat compausat:
+    - auria rebaishat
+    - auries rebaishat
+    - aurie rebaishat
+    - auríem rebaishat
+    - auríetz rebaishat
+    - aurien rebaishat
+  imperatiu:
+    present:
+    - rebaisha
+    - rebaishes
+    - rebaishe
+    - rebaishem
+    - rebaishetz
+    - rebaishen
+    passat compausat:
+    - aja rebaishat
+    - ages rebaishat
+    - age rebaishat
+    - ajam rebaishat
+    - ajatz rebaishat
+    - agen rebaishat
+    imperfècte:
+    - rebaishèssa
+    - rebaishèsses
+    - rebaishèsse
+    - rebaishèssem
+    - rebaishèssetz
+    - rebaishèssen
+    plus-que-perfècte:
+    - auessa rebaishat
+    - auesses rebaishat
+    - auesse rebaishat
+    - auéssem rebaishat
+    - auéssetz rebaishat
+    - auessen rebaishat
+notes: ''

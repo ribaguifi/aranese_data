@@ -1,0 +1,105 @@
+verb: despistar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - despisti
+    - despistes
+    - despiste
+    - despistam
+    - despistatz
+    - despisten
+    passat compausat:
+    - è despistat
+    - as despistat
+    - a despistat
+    - auem despistat
+    - auetz despistat
+    - an despistat
+    imperfècte:
+    - despistaua o despistava
+    - despistaues o despistaves
+    - despistaue o despistave
+    - despistàuem o despistàvem
+    - despistàuetz o despistàvetz
+    - despistauen o despistaven
+    plus-que-perfècte:
+    - auia despistat
+    - auies despistat
+    - auie despistat
+    - auíem despistat
+    - auíetz despistat
+    - auien despistat
+    preterit:
+    - despistè
+    - despistès o despistères
+    - despistèc
+    - despistèrem
+    - despistèretz
+    - despistèren
+    preterit anterior:
+    - auí despistat
+    - auís despistat
+    - auec despistat
+    - auérem despistat
+    - auéretz despistat
+    - auren despistat
+    futur:
+    - despistarè
+    - despistaràs
+    - despistarà
+    - despistaram
+    - despistaratz
+    - despistaràn
+    futur anterior:
+    - aurè despistat
+    - auràs despistat
+    - aurà despistat
+    - aurem despistat
+    - auretz despistat
+    - auràn despistat
+  subjunctiu:
+    present:
+    - despistaria
+    - despistaries
+    - despistarie
+    - despistaríem
+    - despistaríetz
+    - despistarien
+    passat compausat:
+    - auria despistat
+    - auries despistat
+    - aurie despistat
+    - auríem despistat
+    - auríetz despistat
+    - aurien despistat
+  imperatiu:
+    present:
+    - despista
+    - despistes
+    - despiste
+    - despistem
+    - despistetz
+    - despisten
+    passat compausat:
+    - aja despistat
+    - ages despistat
+    - age despistat
+    - ajam despistat
+    - ajatz despistat
+    - agen despistat
+    imperfècte:
+    - despistèssa
+    - despistèsses
+    - despistèsse
+    - despistèssem
+    - despistèssetz
+    - despistèssen
+    plus-que-perfècte:
+    - auessa despistat
+    - auesses despistat
+    - auesse despistat
+    - auéssem despistat
+    - auéssetz despistat
+    - auessen despistat
+notes: ''

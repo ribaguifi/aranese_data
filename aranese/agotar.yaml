@@ -1,0 +1,105 @@
+verb: agotar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - agoti
+    - agotes
+    - agote
+    - agotam
+    - agotatz
+    - agoten
+    passat compausat:
+    - è agotat
+    - as agotat
+    - a agotat
+    - auem agotat
+    - auetz agotat
+    - an agotat
+    imperfècte:
+    - agotaua o agotava
+    - agotaues o agotaves
+    - agotaue o agotave
+    - agotàuem o agotàvem
+    - agotàuetz o agotàvetz
+    - agotauen o agotaven
+    plus-que-perfècte:
+    - auia agotat
+    - auies agotat
+    - auie agotat
+    - auíem agotat
+    - auíetz agotat
+    - auien agotat
+    preterit:
+    - agotè
+    - agotès o agotères
+    - agotèc
+    - agotèrem
+    - agotèretz
+    - agotèren
+    preterit anterior:
+    - auí agotat
+    - auís agotat
+    - auec agotat
+    - auérem agotat
+    - auéretz agotat
+    - auren agotat
+    futur:
+    - agotarè
+    - agotaràs
+    - agotarà
+    - agotaram
+    - agotaratz
+    - agotaràn
+    futur anterior:
+    - aurè agotat
+    - auràs agotat
+    - aurà agotat
+    - aurem agotat
+    - auretz agotat
+    - auràn agotat
+  subjunctiu:
+    present:
+    - agotaria
+    - agotaries
+    - agotarie
+    - agotaríem
+    - agotaríetz
+    - agotarien
+    passat compausat:
+    - auria agotat
+    - auries agotat
+    - aurie agotat
+    - auríem agotat
+    - auríetz agotat
+    - aurien agotat
+  imperatiu:
+    present:
+    - agota
+    - agotes
+    - agote
+    - agotem
+    - agotetz
+    - agoten
+    passat compausat:
+    - aja agotat
+    - ages agotat
+    - age agotat
+    - ajam agotat
+    - ajatz agotat
+    - agen agotat
+    imperfècte:
+    - agotèssa
+    - agotèsses
+    - agotèsse
+    - agotèssem
+    - agotèssetz
+    - agotèssen
+    plus-que-perfècte:
+    - auessa agotat
+    - auesses agotat
+    - auesse agotat
+    - auéssem agotat
+    - auéssetz agotat
+    - auessen agotat
+notes: ''

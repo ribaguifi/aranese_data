@@ -1,0 +1,105 @@
+verb: pernejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pernegi
+    - perneges
+    - pernege
+    - pernejam
+    - pernejatz
+    - pernegen
+    passat compausat:
+    - è pernejat
+    - as pernejat
+    - a pernejat
+    - auem pernejat
+    - auetz pernejat
+    - an pernejat
+    imperfècte:
+    - pernejaua o pernejava
+    - pernejaues o pernejaves
+    - pernejaue o pernejave
+    - pernejàuem o pernejàvem
+    - pernejàuetz o pernejàvetz
+    - pernejauen o pernejaven
+    plus-que-perfècte:
+    - auia pernejat
+    - auies pernejat
+    - auie pernejat
+    - auíem pernejat
+    - auíetz pernejat
+    - auien pernejat
+    preterit:
+    - pernegè
+    - pernegès o pernegères
+    - pernegèc
+    - pernegèrem
+    - pernegèretz
+    - pernegèren
+    preterit anterior:
+    - auí pernejat
+    - auís pernejat
+    - auec pernejat
+    - auérem pernejat
+    - auéretz pernejat
+    - auren pernejat
+    futur:
+    - pernejarè
+    - pernejaràs
+    - pernejarà
+    - pernejaram
+    - pernejaratz
+    - pernejaràn
+    futur anterior:
+    - aurè pernejat
+    - auràs pernejat
+    - aurà pernejat
+    - aurem pernejat
+    - auretz pernejat
+    - auràn pernejat
+  subjunctiu:
+    present:
+    - pernejaria
+    - pernejaries
+    - pernejarie
+    - pernejaríem
+    - pernejaríetz
+    - pernejarien
+    passat compausat:
+    - auria pernejat
+    - auries pernejat
+    - aurie pernejat
+    - auríem pernejat
+    - auríetz pernejat
+    - aurien pernejat
+  imperatiu:
+    present:
+    - perneja
+    - perneges
+    - pernege
+    - pernegem
+    - pernegetz
+    - pernegen
+    passat compausat:
+    - aja pernejat
+    - ages pernejat
+    - age pernejat
+    - ajam pernejat
+    - ajatz pernejat
+    - agen pernejat
+    imperfècte:
+    - pernegèssa
+    - pernegèsses
+    - pernegèsse
+    - pernegèssem
+    - pernegèssetz
+    - pernegèssen
+    plus-que-perfècte:
+    - auessa pernejat
+    - auesses pernejat
+    - auesse pernejat
+    - auéssem pernejat
+    - auéssetz pernejat
+    - auessen pernejat
+notes: ''

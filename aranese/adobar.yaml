@@ -1,0 +1,105 @@
+verb: adobar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - adòbi
+    - adòbes
+    - adòbe
+    - adobam
+    - adobatz
+    - adòben
+    passat compausat:
+    - è adobat
+    - as adobat
+    - a adobat
+    - auem adobat
+    - auetz adobat
+    - an adobat
+    imperfècte:
+    - adobaua o adobava
+    - adobaues o adobaves
+    - adobaue o adobave
+    - adobàuem o adobàvem
+    - adobàuetz o adobàvetz
+    - adobauen o adobaven
+    plus-que-perfècte:
+    - auia adobat
+    - auies adobat
+    - auie adobat
+    - auíem adobat
+    - auíetz adobat
+    - auien adobat
+    preterit:
+    - adobè
+    - adobès o adobères
+    - adobèc
+    - adobèrem
+    - adobèretz
+    - adobèren
+    preterit anterior:
+    - auí adobat
+    - auís adobat
+    - auec adobat
+    - auérem adobat
+    - auéretz adobat
+    - auren adobat
+    futur:
+    - adobarè
+    - adobaràs
+    - adobarà
+    - adobaram
+    - adobaratz
+    - adobaràn
+    futur anterior:
+    - aurè adobat
+    - auràs adobat
+    - aurà adobat
+    - aurem adobat
+    - auretz adobat
+    - auràn adobat
+  subjunctiu:
+    present:
+    - adobaria
+    - adobaries
+    - adobarie
+    - adobaríem
+    - adobaríetz
+    - adobarien
+    passat compausat:
+    - auria adobat
+    - auries adobat
+    - aurie adobat
+    - auríem adobat
+    - auríetz adobat
+    - aurien adobat
+  imperatiu:
+    present:
+    - adòba
+    - adòbes
+    - adòbe
+    - adobem
+    - adobetz
+    - adòben
+    passat compausat:
+    - aja adobat
+    - ages adobat
+    - age adobat
+    - ajam adobat
+    - ajatz adobat
+    - agen adobat
+    imperfècte:
+    - adobèssa
+    - adobèsses
+    - adobèsse
+    - adobèssem
+    - adobèssetz
+    - adobèssen
+    plus-que-perfècte:
+    - auessa adobat
+    - auesses adobat
+    - auesse adobat
+    - auéssem adobat
+    - auéssetz adobat
+    - auessen adobat
+notes: ''

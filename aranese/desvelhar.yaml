@@ -1,0 +1,105 @@
+verb: desvelhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desvelhi
+    - desvelhes
+    - desvelhe
+    - desvelham
+    - desvelhatz
+    - desvelhen
+    passat compausat:
+    - è desvelhat
+    - as desvelhat
+    - a desvelhat
+    - auem desvelhat
+    - auetz desvelhat
+    - an desvelhat
+    imperfècte:
+    - desvelhaua o desvelhava
+    - desvelhaues o desvelhaves
+    - desvelhaue o desvelhave
+    - desvelhàuem o desvelhàvem
+    - desvelhàuetz o desvelhàvetz
+    - desvelhauen o desvelhaven
+    plus-que-perfècte:
+    - auia desvelhat
+    - auies desvelhat
+    - auie desvelhat
+    - auíem desvelhat
+    - auíetz desvelhat
+    - auien desvelhat
+    preterit:
+    - desvelhè
+    - desvelhès o desvelhères
+    - desvelhèc
+    - desvelhèrem
+    - desvelhèretz
+    - desvelhèren
+    preterit anterior:
+    - auí desvelhat
+    - auís desvelhat
+    - auec desvelhat
+    - auérem desvelhat
+    - auéretz desvelhat
+    - auren desvelhat
+    futur:
+    - desvelharè
+    - desvelharàs
+    - desvelharà
+    - desvelharam
+    - desvelharatz
+    - desvelharàn
+    futur anterior:
+    - aurè desvelhat
+    - auràs desvelhat
+    - aurà desvelhat
+    - aurem desvelhat
+    - auretz desvelhat
+    - auràn desvelhat
+  subjunctiu:
+    present:
+    - desvelharia
+    - desvelharies
+    - desvelharie
+    - desvelharíem
+    - desvelharíetz
+    - desvelharien
+    passat compausat:
+    - auria desvelhat
+    - auries desvelhat
+    - aurie desvelhat
+    - auríem desvelhat
+    - auríetz desvelhat
+    - aurien desvelhat
+  imperatiu:
+    present:
+    - desvelha
+    - desvelhes
+    - desvelhe
+    - desvelhem
+    - desvelhetz
+    - desvelhen
+    passat compausat:
+    - aja desvelhat
+    - ages desvelhat
+    - age desvelhat
+    - ajam desvelhat
+    - ajatz desvelhat
+    - agen desvelhat
+    imperfècte:
+    - desvelhèssa
+    - desvelhèsses
+    - desvelhèsse
+    - desvelhèssem
+    - desvelhèssetz
+    - desvelhèssen
+    plus-que-perfècte:
+    - auessa desvelhat
+    - auesses desvelhat
+    - auesse desvelhat
+    - auéssem desvelhat
+    - auéssetz desvelhat
+    - auessen desvelhat
+notes: ''

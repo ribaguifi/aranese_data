@@ -1,0 +1,105 @@
+verb: iuernar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - iuèrni
+    - iuèrnes
+    - iuèrne
+    - iuernam
+    - iuernatz
+    - iuèrnen
+    passat compausat:
+    - è iuernat
+    - as iuernat
+    - a iuernat
+    - auem iuernat
+    - auetz iuernat
+    - an iuernat
+    imperfècte:
+    - iuernaua o iuernava
+    - iuernaues o iuernaves
+    - iuernaue o iuernave
+    - iuernàuem o iuernàvem
+    - iuernàuetz o iuernàvetz
+    - iuernauen o iuernaven
+    plus-que-perfècte:
+    - auia iuernat
+    - auies iuernat
+    - auie iuernat
+    - auíem iuernat
+    - auíetz iuernat
+    - auien iuernat
+    preterit:
+    - iuernè
+    - iuernès o iuernères
+    - iuernèc
+    - iuernèrem
+    - iuernèretz
+    - iuernèren
+    preterit anterior:
+    - auí iuernat
+    - auís iuernat
+    - auec iuernat
+    - auérem iuernat
+    - auéretz iuernat
+    - auren iuernat
+    futur:
+    - iuernarè
+    - iuernaràs
+    - iuernarà
+    - iuernaram
+    - iuernaratz
+    - iuernaràn
+    futur anterior:
+    - aurè iuernat
+    - auràs iuernat
+    - aurà iuernat
+    - aurem iuernat
+    - auretz iuernat
+    - auràn iuernat
+  subjunctiu:
+    present:
+    - iuernaria
+    - iuernaries
+    - iuernarie
+    - iuernaríem
+    - iuernaríetz
+    - iuernarien
+    passat compausat:
+    - auria iuernat
+    - auries iuernat
+    - aurie iuernat
+    - auríem iuernat
+    - auríetz iuernat
+    - aurien iuernat
+  imperatiu:
+    present:
+    - iuèrna
+    - iuèrnes
+    - iuèrne
+    - iuernem
+    - iuernetz
+    - iuèrnen
+    passat compausat:
+    - aja iuernat
+    - ages iuernat
+    - age iuernat
+    - ajam iuernat
+    - ajatz iuernat
+    - agen iuernat
+    imperfècte:
+    - iuernèssa
+    - iuernèsses
+    - iuernèsse
+    - iuernèssem
+    - iuernèssetz
+    - iuernèssen
+    plus-que-perfècte:
+    - auessa iuernat
+    - auesses iuernat
+    - auesse iuernat
+    - auéssem iuernat
+    - auéssetz iuernat
+    - auessen iuernat
+notes: ''

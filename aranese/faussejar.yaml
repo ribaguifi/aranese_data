@@ -1,0 +1,105 @@
+verb: faussejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - faussegi
+    - fausseges
+    - faussege
+    - faussejam
+    - faussejatz
+    - faussegen
+    passat compausat:
+    - è faussejat
+    - as faussejat
+    - a faussejat
+    - auem faussejat
+    - auetz faussejat
+    - an faussejat
+    imperfècte:
+    - faussejaua o faussejava
+    - faussejaues o faussejaves
+    - faussejaue o faussejave
+    - faussejàuem o faussejàvem
+    - faussejàuetz o faussejàvetz
+    - faussejauen o faussejaven
+    plus-que-perfècte:
+    - auia faussejat
+    - auies faussejat
+    - auie faussejat
+    - auíem faussejat
+    - auíetz faussejat
+    - auien faussejat
+    preterit:
+    - faussegè
+    - faussegès o faussegères
+    - faussegèc
+    - faussegèrem
+    - faussegèretz
+    - faussegèren
+    preterit anterior:
+    - auí faussejat
+    - auís faussejat
+    - auec faussejat
+    - auérem faussejat
+    - auéretz faussejat
+    - auren faussejat
+    futur:
+    - faussejarè
+    - faussejaràs
+    - faussejarà
+    - faussejaram
+    - faussejaratz
+    - faussejaràn
+    futur anterior:
+    - aurè faussejat
+    - auràs faussejat
+    - aurà faussejat
+    - aurem faussejat
+    - auretz faussejat
+    - auràn faussejat
+  subjunctiu:
+    present:
+    - faussejaria
+    - faussejaries
+    - faussejarie
+    - faussejaríem
+    - faussejaríetz
+    - faussejarien
+    passat compausat:
+    - auria faussejat
+    - auries faussejat
+    - aurie faussejat
+    - auríem faussejat
+    - auríetz faussejat
+    - aurien faussejat
+  imperatiu:
+    present:
+    - fausseja
+    - fausseges
+    - faussege
+    - faussegem
+    - faussegetz
+    - faussegen
+    passat compausat:
+    - aja faussejat
+    - ages faussejat
+    - age faussejat
+    - ajam faussejat
+    - ajatz faussejat
+    - agen faussejat
+    imperfècte:
+    - faussegèssa
+    - faussegèsses
+    - faussegèsse
+    - faussegèssem
+    - faussegèssetz
+    - faussegèssen
+    plus-que-perfècte:
+    - auessa faussejat
+    - auesses faussejat
+    - auesse faussejat
+    - auéssem faussejat
+    - auéssetz faussejat
+    - auessen faussejat
+notes: ''

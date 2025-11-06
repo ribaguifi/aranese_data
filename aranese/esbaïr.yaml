@@ -1,0 +1,105 @@
+verb: esbaïr
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - esbaïsqui
+    - esbaïsses
+    - esbaís
+    - esbaïm
+    - esbaïtz
+    - esbaïssen
+    passat compausat:
+    - è esbaït
+    - as esbaït
+    - a esbaït
+    - auem esbaït
+    - auetz esbaït
+    - an esbaït
+    imperfècte:
+    - esbaïa o esbaïva
+    - esbaïes o esbaïve
+    - esbaïe o esbaïve
+    - esbaíem o esbaívem
+    - esbaíetz o esbaívetz
+    - esbaïen o esbaïven
+    plus-que-perfècte:
+    - auia esbaït
+    - auies esbaït
+    - auie esbaït
+    - auíem esbaït
+    - auíetz esbaït
+    - auien esbaït
+    preterit:
+    - esbaí
+    - esbaís o esbaïres
+    - esbaïc
+    - esbaírem
+    - esbaíretz
+    - esbaïren
+    preterit anterior:
+    - auí esbaït
+    - auís esbaït
+    - auec esbaït
+    - auérem esbaït
+    - auéretz esbaït
+    - auren esbaït
+    futur:
+    - esbaïrè
+    - esbaïràs
+    - esbaïrà
+    - esbaïram
+    - esbaïratz
+    - esbaïràn
+    futur anterior:
+    - aurè esbaït
+    - auràs esbaït
+    - aurà esbaït
+    - aurem esbaït
+    - auretz esbaït
+    - auràn esbaït
+  subjunctiu:
+    present:
+    - esbaïria
+    - esbaïries
+    - esbaïrie
+    - esbaïríem
+    - esbaïríetz
+    - esbaïrien
+    passat compausat:
+    - auria esbaït
+    - auries esbaït
+    - aurie esbaït
+    - auríem esbaït
+    - auríetz esbaït
+    - aurien esbaït
+  imperatiu:
+    present:
+    - esbaïsca
+    - esbaïsques
+    - esbaïsque
+    - esbaïgam
+    - esbaïgatz
+    - esbaïsquen
+    passat compausat:
+    - aja esbaït
+    - ages esbaït
+    - age esbaït
+    - ajam esbaït
+    - ajatz esbaït
+    - agen esbaït
+    imperfècte:
+    - esbaïssa
+    - esbaïsses
+    - esbaïsse
+    - esbaíssem
+    - esbaíssetz
+    - esbaïssen
+    plus-que-perfècte:
+    - auessa esbaït
+    - auesses esbaït
+    - auesse esbaït
+    - auéssem esbaït
+    - auéssetz esbaït
+    - auessen esbaït
+notes: ''

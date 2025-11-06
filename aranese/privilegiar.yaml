@@ -1,0 +1,105 @@
+verb: privilegiar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - privilègii
+    - privilègies
+    - privilègie
+    - privilegiam
+    - privilegiatz
+    - privilègien
+    passat compausat:
+    - è privilegiat
+    - as privilegiat
+    - a privilegiat
+    - auem privilegiat
+    - auetz privilegiat
+    - an privilegiat
+    imperfècte:
+    - privilegiaua o privilegiava
+    - privilegiaues o privilegiaves
+    - privilegiaue o privilegiave
+    - privilegiàuem o privilegiàvem
+    - privilegiàuetz o privilegiàvetz
+    - privilegiauen o privilegiaven
+    plus-que-perfècte:
+    - auia privilegiat
+    - auies privilegiat
+    - auie privilegiat
+    - auíem privilegiat
+    - auíetz privilegiat
+    - auien privilegiat
+    preterit:
+    - privilegiè
+    - privilegiès o privilegières
+    - privilegièc
+    - privilegièrem
+    - privilegièretz
+    - privilegièren
+    preterit anterior:
+    - auí privilegiat
+    - auís privilegiat
+    - auec privilegiat
+    - auérem privilegiat
+    - auéretz privilegiat
+    - auren privilegiat
+    futur:
+    - privilegiarè
+    - privilegiaràs
+    - privilegiarà
+    - privilegiaram
+    - privilegiaratz
+    - privilegiaràn
+    futur anterior:
+    - aurè privilegiat
+    - auràs privilegiat
+    - aurà privilegiat
+    - aurem privilegiat
+    - auretz privilegiat
+    - auràn privilegiat
+  subjunctiu:
+    present:
+    - privilegiaria
+    - privilegiaries
+    - privilegiarie
+    - privilegiaríem
+    - privilegiaríetz
+    - privilegiarien
+    passat compausat:
+    - auria privilegiat
+    - auries privilegiat
+    - aurie privilegiat
+    - auríem privilegiat
+    - auríetz privilegiat
+    - aurien privilegiat
+  imperatiu:
+    present:
+    - privilègia
+    - privilègies
+    - privilègie
+    - privilegiem
+    - privilegietz
+    - privilègien
+    passat compausat:
+    - aja privilegiat
+    - ages privilegiat
+    - age privilegiat
+    - ajam privilegiat
+    - ajatz privilegiat
+    - agen privilegiat
+    imperfècte:
+    - privilegièssa
+    - privilegièsses
+    - privilegièsse
+    - privilegièssem
+    - privilegièssetz
+    - privilegièssen
+    plus-que-perfècte:
+    - auessa privilegiat
+    - auesses privilegiat
+    - auesse privilegiat
+    - auéssem privilegiat
+    - auéssetz privilegiat
+    - auessen privilegiat
+notes: ''

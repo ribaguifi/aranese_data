@@ -1,0 +1,105 @@
+verb: establir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - establisqui
+    - establisses
+    - establís
+    - establim
+    - establitz
+    - establissen
+    passat compausat:
+    - è establit
+    - as establit
+    - a establit
+    - auem establit
+    - auetz establit
+    - an establit
+    imperfècte:
+    - establia o establiva
+    - establies o establives
+    - establie o establive
+    - establíem o establívem
+    - establíetz o establívetz
+    - establien o establiven
+    plus-que-perfècte:
+    - auia establit
+    - auies establit
+    - auie establit
+    - auíem establit
+    - auíetz establit
+    - auien establit
+    preterit:
+    - establí
+    - establís o establires
+    - establic
+    - establírem
+    - establíretz
+    - establiren
+    preterit anterior:
+    - auí establit
+    - auís establit
+    - auec establit
+    - auérem establit
+    - auéretz establit
+    - auren establit
+    futur:
+    - establirè
+    - establiràs
+    - establirà
+    - establiram
+    - establiratz
+    - establiràn
+    futur anterior:
+    - aurè establit
+    - auràs establit
+    - aurà establit
+    - aurem establit
+    - auretz establit
+    - auràn establit
+  subjunctiu:
+    present:
+    - establiria
+    - establiries
+    - establirie
+    - establiríem
+    - establiríetz
+    - establirien
+    passat compausat:
+    - auria establit
+    - auries establit
+    - aurie establit
+    - auríem establit
+    - auríetz establit
+    - aurien establit
+  imperatiu:
+    present:
+    - establisca
+    - establisques
+    - establisque
+    - establigam
+    - establigatz
+    - establisquen
+    passat compausat:
+    - aja establit
+    - ages establit
+    - age establit
+    - ajam establit
+    - ajatz establit
+    - agen establit
+    imperfècte:
+    - establissa
+    - establisses
+    - establisse
+    - establíssem
+    - establíssetz
+    - establissen
+    plus-que-perfècte:
+    - auessa establit
+    - auesses establit
+    - auesse establit
+    - auéssem establit
+    - auéssetz establit
+    - auessen establit
+notes: ''

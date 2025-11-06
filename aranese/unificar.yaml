@@ -1,0 +1,105 @@
+verb: unificar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - unifiqui
+    - unifiques
+    - unifique
+    - unificam
+    - unificatz
+    - unifiquen
+    passat compausat:
+    - è unificat
+    - as unificat
+    - a unificat
+    - auem unificat
+    - auetz unificat
+    - an unificat
+    imperfècte:
+    - unificaua o unificava
+    - unificaues o unificaves
+    - unificaue o unificave
+    - unificàuem o unificàvem
+    - unificàuetz o unificàvetz
+    - unificauen o unificaven
+    plus-que-perfècte:
+    - auia unificat
+    - auies unificat
+    - auie unificat
+    - auíem unificat
+    - auíetz unificat
+    - auien unificat
+    preterit:
+    - unifiquè
+    - unifiquès o unifiquères
+    - unifiquèc
+    - unifiquèrem
+    - unifiquèretz
+    - unifiquèren
+    preterit anterior:
+    - auí unificat
+    - auís unificat
+    - auec unificat
+    - auérem unificat
+    - auéretz unificat
+    - auren unificat
+    futur:
+    - unificarè
+    - unificaràs
+    - unificarà
+    - unificaram
+    - unificaratz
+    - unificaràn
+    futur anterior:
+    - aurè unificat
+    - auràs unificat
+    - aurà unificat
+    - aurem unificat
+    - auretz unificat
+    - auràn unificat
+  subjunctiu:
+    present:
+    - unificaria
+    - unificaries
+    - unificarie
+    - unificaríem
+    - unificaríetz
+    - unificarien
+    passat compausat:
+    - auria unificat
+    - auries unificat
+    - aurie unificat
+    - auríem unificat
+    - auríetz unificat
+    - aurien unificat
+  imperatiu:
+    present:
+    - unifica
+    - unifiques
+    - unifique
+    - unifiquem
+    - unifiquetz
+    - unifiquen
+    passat compausat:
+    - aja unificat
+    - ages unificat
+    - age unificat
+    - ajam unificat
+    - ajatz unificat
+    - agen unificat
+    imperfècte:
+    - unifiquèssa
+    - unifiquèsses
+    - unifiquèsse
+    - unifiquèssem
+    - unifiquèssetz
+    - unifiquèssen
+    plus-que-perfècte:
+    - auessa unificat
+    - auesses unificat
+    - auesse unificat
+    - auéssem unificat
+    - auéssetz unificat
+    - auessen unificat
+notes: ''

@@ -1,0 +1,105 @@
+verb: elidir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - elidisqui
+    - elidisses
+    - elidís
+    - elidim
+    - eliditz
+    - elidissen
+    passat compausat:
+    - è elidit
+    - as elidit
+    - a elidit
+    - auem elidit
+    - auetz elidit
+    - an elidit
+    imperfècte:
+    - elidia o elidiva
+    - elidies o elidives
+    - elidie o elidive
+    - elidíem o elidívem
+    - elidíetz o elidívetz
+    - elidien o elidiven
+    plus-que-perfècte:
+    - auia elidit
+    - auies elidit
+    - auie elidit
+    - auíem elidit
+    - auíetz elidit
+    - auien elidit
+    preterit:
+    - elidí
+    - elidís o elidires
+    - elidic
+    - elidírem
+    - elidíretz
+    - elidiren
+    preterit anterior:
+    - auí elidit
+    - auís elidit
+    - auec elidit
+    - auérem elidit
+    - auéretz elidit
+    - auren elidit
+    futur:
+    - elidirè
+    - elidiràs
+    - elidirà
+    - elidiram
+    - elidiratz
+    - elidiràn
+    futur anterior:
+    - aurè elidit
+    - auràs elidit
+    - aurà elidit
+    - aurem elidit
+    - auretz elidit
+    - auràn elidit
+  subjunctiu:
+    present:
+    - elidiria
+    - elidiries
+    - elidirie
+    - elidiríem
+    - elidiríetz
+    - elidirien
+    passat compausat:
+    - auria elidit
+    - auries elidit
+    - aurie elidit
+    - auríem elidit
+    - auríetz elidit
+    - aurien elidit
+  imperatiu:
+    present:
+    - elidisca
+    - elidisques
+    - elidisque
+    - elidigam
+    - elidigatz
+    - elidisquen
+    passat compausat:
+    - aja elidit
+    - ages elidit
+    - age elidit
+    - ajam elidit
+    - ajatz elidit
+    - agen elidit
+    imperfècte:
+    - elidissa
+    - elidisses
+    - elidisse
+    - elidíssem
+    - elidíssetz
+    - elidissen
+    plus-que-perfècte:
+    - auessa elidit
+    - auesses elidit
+    - auesse elidit
+    - auéssem elidit
+    - auéssetz elidit
+    - auessen elidit
+notes: ''

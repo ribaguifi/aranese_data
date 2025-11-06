@@ -1,0 +1,105 @@
+verb: recuélher
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - recuelhi
+    - recuelhes
+    - recuelh
+    - recuelhem
+    - recuelhetz
+    - recuelhen
+    passat compausat:
+    - è recuelhut
+    - as recuelhut
+    - a recuelhut
+    - auem recuelhut
+    - auetz recuelhut
+    - an recuelhut
+    imperfècte:
+    - recuelhia o recuelheva
+    - recuelhies o recuelheves
+    - recuelhie o recuelheve
+    - recuelhíem o recuelhévem
+    - recuelhíetz o recuelhévetz
+    - recuelhien o recuelheven
+    plus-que-perfècte:
+    - auia recuelhut
+    - auies recuelhut
+    - auie recuelhut
+    - auíem recuelhut
+    - auíetz recuelhut
+    - auien recuelhut
+    preterit:
+    - recuelhí
+    - recuelhís o recuelheres
+    - recuelhec
+    - recuelhérem
+    - recuelhéretz
+    - recuelhéren
+    preterit anterior:
+    - auí recuelhut
+    - auís recuelhut
+    - auec recuelhut
+    - auérem recuelhut
+    - auéretz recuelhut
+    - auren recuelhut
+    futur:
+    - recuelherè
+    - recuelheràs
+    - recuelherà
+    - recuelheram
+    - recuelheratz
+    - recuelheràn
+    futur anterior:
+    - aurè recuelhut
+    - auràs recuelhut
+    - aurà recuelhut
+    - aurem recuelhut
+    - auretz recuelhut
+    - auràn recuelhut
+  subjunctiu:
+    present:
+    - recuelheria
+    - recuelheries
+    - recuelherie
+    - recuelheríem
+    - recuelheríetz
+    - recuelherien
+    passat compausat:
+    - auria recuelhut
+    - auries recuelhut
+    - aurie recuelhut
+    - auríem recuelhut
+    - auríetz recuelhut
+    - aurien recuelhut
+  imperatiu:
+    present:
+    - recuelha
+    - recuelhes
+    - recuelhe
+    - recuelham
+    - recuelhatz
+    - recuelhen
+    passat compausat:
+    - aja recuelhut
+    - ages recuelhut
+    - age recuelhut
+    - ajam recuelhut
+    - ajatz recuelhut
+    - agen recuelhut
+    imperfècte:
+    - recuelhessa
+    - recuelhesses
+    - recuelhesse
+    - recuelhéssem
+    - recuelhéssetz
+    - recuelhessen
+    plus-que-perfècte:
+    - auessa recuelhut
+    - auesses recuelhut
+    - auesse recuelhut
+    - auéssem recuelhut
+    - auéssetz recuelhut
+    - auessen recuelhut
+notes: ''

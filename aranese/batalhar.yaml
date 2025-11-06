@@ -1,0 +1,105 @@
+verb: batalhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - batalhi
+    - batalhes
+    - batalhe
+    - batalham
+    - batalhatz
+    - batalhen
+    passat compausat:
+    - è batalhat
+    - as batalhat
+    - a batalhat
+    - auem batalhat
+    - auetz batalhat
+    - an batalhat
+    imperfècte:
+    - batalhaua o batalhava
+    - batalhaues o batalhaves
+    - batalhaue o batalhave
+    - batalhàuem o batalhàvem
+    - batalhàuetz o batalhàvetz
+    - batalhauen o batalhaven
+    plus-que-perfècte:
+    - auia batalhat
+    - auies batalhat
+    - auie batalhat
+    - auíem batalhat
+    - auíetz batalhat
+    - auien batalhat
+    preterit:
+    - batalhè
+    - batalhès o batalhères
+    - batalhèc
+    - batalhèrem
+    - batalhèretz
+    - batalhèren
+    preterit anterior:
+    - auí batalhat
+    - auís batalhat
+    - auec batalhat
+    - auérem batalhat
+    - auéretz batalhat
+    - auren batalhat
+    futur:
+    - batalharè
+    - batalharàs
+    - batalharà
+    - batalharam
+    - batalharatz
+    - batalharàn
+    futur anterior:
+    - aurè batalhat
+    - auràs batalhat
+    - aurà batalhat
+    - aurem batalhat
+    - auretz batalhat
+    - auràn batalhat
+  subjunctiu:
+    present:
+    - batalharia
+    - batalharies
+    - batalharie
+    - batalharíem
+    - batalharíetz
+    - batalharien
+    passat compausat:
+    - auria batalhat
+    - auries batalhat
+    - aurie batalhat
+    - auríem batalhat
+    - auríetz batalhat
+    - aurien batalhat
+  imperatiu:
+    present:
+    - batalha
+    - batalhes
+    - batalhe
+    - batalhem
+    - batalhetz
+    - batalhen
+    passat compausat:
+    - aja batalhat
+    - ages batalhat
+    - age batalhat
+    - ajam batalhat
+    - ajatz batalhat
+    - agen batalhat
+    imperfècte:
+    - batalhèssa
+    - batalhèsses
+    - batalhèsse
+    - batalhèssem
+    - batalhèssetz
+    - batalhèssen
+    plus-que-perfècte:
+    - auessa batalhat
+    - auesses batalhat
+    - auesse batalhat
+    - auéssem batalhat
+    - auéssetz batalhat
+    - auessen batalhat
+notes: ''

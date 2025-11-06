@@ -1,0 +1,105 @@
+verb: shamarir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - shamarisqui
+    - shamarisses
+    - shamarís
+    - shamarim
+    - shamaritz
+    - shamarissen
+    passat compausat:
+    - è shamarit
+    - as shamarit
+    - a shamarit
+    - auem shamarit
+    - auetz shamarit
+    - an shamarit
+    imperfècte:
+    - shamaria o shamariva
+    - shamaries o shamarives
+    - shamarie o shamarive
+    - shamaríem o shamarívem
+    - shamaríetz o shamarívetz
+    - shamarien o shamariven
+    plus-que-perfècte:
+    - auia shamarit
+    - auies shamarit
+    - auie shamarit
+    - auíem shamarit
+    - auíetz shamarit
+    - auien shamarit
+    preterit:
+    - shamarí
+    - shamarís o shamarires
+    - shamaric
+    - shamarírem
+    - shamaríretz
+    - shamariren
+    preterit anterior:
+    - auí shamarit
+    - auís shamarit
+    - auec shamarit
+    - auérem shamarit
+    - auéretz shamarit
+    - auren shamarit
+    futur:
+    - shamarirè
+    - shamariràs
+    - shamarirà
+    - shamariram
+    - shamariratz
+    - shamariràn
+    futur anterior:
+    - aurè shamarit
+    - auràs shamarit
+    - aurà shamarit
+    - aurem shamarit
+    - auretz shamarit
+    - auràn shamarit
+  subjunctiu:
+    present:
+    - shamariria
+    - shamariries
+    - shamaririe
+    - shamariríem
+    - shamariríetz
+    - shamaririen
+    passat compausat:
+    - auria shamarit
+    - auries shamarit
+    - aurie shamarit
+    - auríem shamarit
+    - auríetz shamarit
+    - aurien shamarit
+  imperatiu:
+    present:
+    - shamarisca
+    - shamarisques
+    - shamarisque
+    - shamarigam
+    - shamarigatz
+    - shamarisquen
+    passat compausat:
+    - aja shamarit
+    - ages shamarit
+    - age shamarit
+    - ajam shamarit
+    - ajatz shamarit
+    - agen shamarit
+    imperfècte:
+    - shamarissa
+    - shamarisses
+    - shamarisse
+    - shamaríssem
+    - shamaríssetz
+    - shamarissen
+    plus-que-perfècte:
+    - auessa shamarit
+    - auesses shamarit
+    - auesse shamarit
+    - auéssem shamarit
+    - auéssetz shamarit
+    - auessen shamarit
+notes: ''

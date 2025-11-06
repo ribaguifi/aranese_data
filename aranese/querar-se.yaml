@@ -1,0 +1,105 @@
+verb: querar-se
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - me quèri
+    - te quères
+    - se quère
+    - mos queram
+    - vos queratz
+    - se quèren
+    passat compausat:
+    - m' è querat
+    - t' as querat
+    - s' a querat
+    - mos auem querat
+    - vos auetz querat
+    - s' an querat
+    imperfècte:
+    - me queraua o querava
+    - te queraues o queraves
+    - se queraue o querave
+    - mos queràuem o queràvem
+    - vos queràuetz o queràvetz
+    - se querauen o queraven
+    plus-que-perfècte:
+    - m' auia querat
+    - t' auies querat
+    - s' auie querat
+    - mos auíem querat
+    - vos auíetz querat
+    - s' auien querat
+    preterit:
+    - me querè
+    - te querès o querères
+    - se querèc
+    - mos querèrem
+    - vos querèretz
+    - se querèren
+    preterit anterior:
+    - m' auí querat
+    - t' auís querat
+    - s' auec querat
+    - mos auérem querat
+    - vos auéretz querat
+    - s' auren querat
+    futur:
+    - me querarè
+    - te queraràs
+    - se querarà
+    - mos queraram
+    - vos queraratz
+    - se queraràn
+    futur anterior:
+    - m' aurè querat
+    - t' auràs querat
+    - s' aurà querat
+    - mos aurem querat
+    - vos auretz querat
+    - s' auràn querat
+  imperatiu:
+    present:
+    - me quèra
+    - te quères
+    - se quère
+    - mos querem
+    - vos queretz
+    - se quèren
+    passat compausat:
+    - m' aja querat
+    - t' ages querat
+    - s' age querat
+    - mos ajam querat
+    - vos ajatz querat
+    - s' agen querat
+    imperfècte:
+    - me querèssa
+    - te querèsses
+    - se querèsse
+    - mos querèssem
+    - vos querèssetz
+    - se querèssen
+    plus-que-perfècte:
+    - m' auessa querat
+    - t' auesses querat
+    - s' auesse querat
+    - mos auéssem querat
+    - vos auéssetz querat
+    - s' auessen querat
+  subjunctiu:
+    present:
+    - me queraria
+    - te queraries
+    - se querarie
+    - mos queraríem
+    - vos queraríetz
+    - se querarien
+    passat compausat:
+    - m' auria querat
+    - t' auries querat
+    - s' aurie querat
+    - mos auríem querat
+    - vos auríetz querat
+    - s' aurien querat
+notes: ''

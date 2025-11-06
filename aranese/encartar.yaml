@@ -1,0 +1,105 @@
+verb: encartar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - encarti
+    - encartes
+    - encarte
+    - encartam
+    - encartatz
+    - encarten
+    passat compausat:
+    - è encartat
+    - as encartat
+    - a encartat
+    - auem encartat
+    - auetz encartat
+    - an encartat
+    imperfècte:
+    - encartaua o encartava
+    - encartaues o encartaves
+    - encartaue o encartave
+    - encartàuem o encartàvem
+    - encartàuetz o encartàvetz
+    - encartauen o encartaven
+    plus-que-perfècte:
+    - auia encartat
+    - auies encartat
+    - auie encartat
+    - auíem encartat
+    - auíetz encartat
+    - auien encartat
+    preterit:
+    - encartè
+    - encartès o encartères
+    - encartèc
+    - encartèrem
+    - encartèretz
+    - encartèren
+    preterit anterior:
+    - auí encartat
+    - auís encartat
+    - auec encartat
+    - auérem encartat
+    - auéretz encartat
+    - auren encartat
+    futur:
+    - encartarè
+    - encartaràs
+    - encartarà
+    - encartaram
+    - encartaratz
+    - encartaràn
+    futur anterior:
+    - aurè encartat
+    - auràs encartat
+    - aurà encartat
+    - aurem encartat
+    - auretz encartat
+    - auràn encartat
+  subjunctiu:
+    present:
+    - encartaria
+    - encartaries
+    - encartarie
+    - encartaríem
+    - encartaríetz
+    - encartarien
+    passat compausat:
+    - auria encartat
+    - auries encartat
+    - aurie encartat
+    - auríem encartat
+    - auríetz encartat
+    - aurien encartat
+  imperatiu:
+    present:
+    - encarta
+    - encartes
+    - encarte
+    - encartem
+    - encartetz
+    - encarten
+    passat compausat:
+    - aja encartat
+    - ages encartat
+    - age encartat
+    - ajam encartat
+    - ajatz encartat
+    - agen encartat
+    imperfècte:
+    - encartèssa
+    - encartèsses
+    - encartèsse
+    - encartèssem
+    - encartèssetz
+    - encartèssen
+    plus-que-perfècte:
+    - auessa encartat
+    - auesses encartat
+    - auesse encartat
+    - auéssem encartat
+    - auéssetz encartat
+    - auessen encartat
+notes: ''

@@ -1,0 +1,105 @@
+verb: fusionar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - fusioni
+    - fusiones
+    - fusione
+    - fusionam
+    - fusionatz
+    - fusionen
+    passat compausat:
+    - è fusionat
+    - as fusionat
+    - a fusionat
+    - auem fusionat
+    - auetz fusionat
+    - an fusionat
+    imperfècte:
+    - fusionaua o fusionava
+    - fusionaues o fusionaves
+    - fusionaue o fusionave
+    - fusionàuem o fusionàvem
+    - fusionàuetz o fusionàvetz
+    - fusionauen o fusionaven
+    plus-que-perfècte:
+    - auia fusionat
+    - auies fusionat
+    - auie fusionat
+    - auíem fusionat
+    - auíetz fusionat
+    - auien fusionat
+    preterit:
+    - fusionè
+    - fusionès o fusionères
+    - fusionèc
+    - fusionèrem
+    - fusionèretz
+    - fusionèren
+    preterit anterior:
+    - auí fusionat
+    - auís fusionat
+    - auec fusionat
+    - auérem fusionat
+    - auéretz fusionat
+    - auren fusionat
+    futur:
+    - fusionarè
+    - fusionaràs
+    - fusionarà
+    - fusionaram
+    - fusionaratz
+    - fusionaràn
+    futur anterior:
+    - aurè fusionat
+    - auràs fusionat
+    - aurà fusionat
+    - aurem fusionat
+    - auretz fusionat
+    - auràn fusionat
+  subjunctiu:
+    present:
+    - fusionaria
+    - fusionaries
+    - fusionarie
+    - fusionaríem
+    - fusionaríetz
+    - fusionarien
+    passat compausat:
+    - auria fusionat
+    - auries fusionat
+    - aurie fusionat
+    - auríem fusionat
+    - auríetz fusionat
+    - aurien fusionat
+  imperatiu:
+    present:
+    - fusiona
+    - fusiones
+    - fusione
+    - fusionem
+    - fusionetz
+    - fusionen
+    passat compausat:
+    - aja fusionat
+    - ages fusionat
+    - age fusionat
+    - ajam fusionat
+    - ajatz fusionat
+    - agen fusionat
+    imperfècte:
+    - fusionèssa
+    - fusionèsses
+    - fusionèsse
+    - fusionèssem
+    - fusionèssetz
+    - fusionèssen
+    plus-que-perfècte:
+    - auessa fusionat
+    - auesses fusionat
+    - auesse fusionat
+    - auéssem fusionat
+    - auéssetz fusionat
+    - auessen fusionat
+notes: ''

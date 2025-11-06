@@ -1,0 +1,105 @@
+verb: oficiar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ofícii
+    - ofícies
+    - ofície
+    - oficiam
+    - oficiatz
+    - ofícien
+    passat compausat:
+    - è oficiat
+    - as oficiat
+    - a oficiat
+    - auem oficiat
+    - auetz oficiat
+    - an oficiat
+    imperfècte:
+    - oficiaua o oficiava
+    - oficiaes o oficiaves
+    - oficiae o oficiave
+    - oficiàuem o oficiàvem
+    - oficiàuetz o oficiàvetz
+    - oficiauen o oficiaven
+    plus-que-perfècte:
+    - auia oficiat
+    - auies oficiat
+    - auie oficiat
+    - auíem oficiat
+    - auíetz oficiat
+    - auien oficiat
+    preterit:
+    - oficiè
+    - oficiès o oficières
+    - oficièc
+    - oficièrem
+    - oficièretz
+    - oficièren
+    preterit anterior:
+    - auí oficiat
+    - auís oficiat
+    - auec oficiat
+    - auérem oficiat
+    - auéretz oficiat
+    - auren oficiat
+    futur:
+    - oficiarè
+    - oficiaràs
+    - oficiarà
+    - oficiaram
+    - oficiaratz
+    - oficiaràn
+    futur anterior:
+    - aurè oficiat
+    - auràs oficiat
+    - aurà oficiat
+    - aurem oficiat
+    - auretz oficiat
+    - auràn oficiat
+  subjunctiu:
+    present:
+    - oficiaria
+    - oficiaries
+    - oficiarie
+    - oficiaríem
+    - oficiaríetz
+    - oficiarien
+    passat compausat:
+    - auria oficiat
+    - auries oficiat
+    - aurie oficiat
+    - auríem oficiat
+    - auríetz oficiat
+    - aurien oficiat
+  imperatiu:
+    present:
+    - ofícia
+    - ofícies
+    - ofície
+    - oficiem
+    - oficietz
+    - ofícien
+    passat compausat:
+    - aja oficiat
+    - ages oficiat
+    - age oficiat
+    - ajam oficiat
+    - ajatz oficiat
+    - agen oficiat
+    imperfècte:
+    - oficièssa
+    - oficièsses
+    - oficièsse
+    - oficièssem
+    - oficièssetz
+    - oficièssen
+    plus-que-perfècte:
+    - auessa oficiat
+    - auesses oficiat
+    - auesse oficiat
+    - auéssem oficiat
+    - auéssetz oficiat
+    - auessen oficiat
+notes: ''

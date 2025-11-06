@@ -1,0 +1,105 @@
+verb: blequejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - blequegi
+    - blequeges
+    - blequege
+    - blequejam
+    - blequejatz
+    - blequegen
+    passat compausat:
+    - è blequejat
+    - as blequejat
+    - a blequejat
+    - auem blequejat
+    - auetz blequejat
+    - an blequejat
+    imperfècte:
+    - blequejaua o blequejava
+    - blequejaues o blequejaves
+    - blequejaue o blequejave
+    - blequejàuem o blequejàvem
+    - blequejàuetz o blequejàvetz
+    - blequejauen o blequejaven
+    plus-que-perfècte:
+    - auia blequejat
+    - auies blequejat
+    - auie blequejat
+    - auíem blequejat
+    - auíetz blequejat
+    - auien blequejat
+    preterit:
+    - blequegè
+    - blequegès o blequegères
+    - blequegèc
+    - blequegèrem
+    - blequegèretz
+    - blequegèren
+    preterit anterior:
+    - auí blequejat
+    - auís blequejat
+    - auec blequejat
+    - auérem blequejat
+    - auéretz blequejat
+    - auren blequejat
+    futur:
+    - blequejarè
+    - blequejaràs
+    - blequejarà
+    - blequejaram
+    - blequejaratz
+    - blequejaràn
+    futur anterior:
+    - aurè blequejat
+    - auràs blequejat
+    - aurà blequejat
+    - aurem blequejat
+    - auretz blequejat
+    - auràn blequejat
+  subjunctiu:
+    present:
+    - blequejaria
+    - blequejaries
+    - blequejarie
+    - blequejaríem
+    - blequejaríetz
+    - blequejarien
+    passat compausat:
+    - auria blequejat
+    - auries blequejat
+    - aurie blequejat
+    - auríem blequejat
+    - auríetz blequejat
+    - aurien blequejat
+  imperatiu:
+    present:
+    - blequeja
+    - blequeges
+    - blequege
+    - blequegem
+    - blequegetz
+    - blequegen
+    passat compausat:
+    - aja blequejat
+    - ages blequejat
+    - age blequejat
+    - ajam blequejat
+    - ajatz blequejat
+    - agen blequejat
+    imperfècte:
+    - blequegèssa
+    - blequegèsses
+    - blequegèsse
+    - blequegèssem
+    - blequegèssetz
+    - blequegèssen
+    plus-que-perfècte:
+    - auessa blequejat
+    - auesses blequejat
+    - auesse blequejat
+    - auéssem blequejat
+    - auéssetz blequejat
+    - auessen blequejat
+notes: ''

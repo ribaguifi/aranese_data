@@ -1,0 +1,105 @@
+verb: pèisher
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pèishi
+    - pèishes
+    - pèish
+    - peishem
+    - peishetz
+    - pèishen
+    passat compausat:
+    - è peishut o pescut
+    - as peishut o pescut
+    - a peishut o pescut
+    - auem peishut o pescut
+    - auetz peishut o pescut
+    - an peishut o pescut
+    imperfècte:
+    - peishia o peisheva
+    - peishies o peisheves
+    - peishie o peisheve
+    - peishíem o peishévem
+    - peishíetz o peishévetz
+    - peishien o peisheven
+    plus-que-perfècte:
+    - auia peishut o pescut
+    - auies peishut o pescut
+    - auie peishut o pescut
+    - auíem peishut o pescut
+    - auíetz peishut o pescut
+    - auien peishut o pescut
+    preterit:
+    - peishí
+    - peishís o peisheres
+    - peishec
+    - peishérem
+    - peishéretz
+    - peisheren
+    preterit anterior:
+    - auí peishut o pescut
+    - auís peishut o pescut
+    - auec peishut o pescut
+    - auérem peishut o pescut
+    - auéretz peishut o pescut
+    - auren peishut o pescut
+    futur:
+    - peisherè
+    - peisheràs
+    - peisherà
+    - peisheram
+    - peisheratz
+    - peisheràn
+    futur anterior:
+    - aurè peishut o pescut
+    - auràs peishut o pescut
+    - aurà peishut o pescut
+    - aurem peishut o pescut
+    - auretz peishut o pescut
+    - auràn peishut o pescut
+  subjunctiu:
+    present:
+    - peisheria
+    - peisheries
+    - peisherie
+    - peisheríem
+    - peisheríetz
+    - peisherien
+    passat compausat:
+    - auria peishut o pescut
+    - auries peishut o pescut
+    - aurie peishut o pescut
+    - auríem peishut o pescut
+    - auríetz peishut o pescut
+    - aurien peishut o pescut
+  imperatiu:
+    present:
+    - pèisha
+    - pèishes
+    - pèishe
+    - peisham
+    - peishatz
+    - pèishen
+    passat compausat:
+    - aja peishut o pescut
+    - ages peishut o pescut
+    - age peishut o pescut
+    - ajam peishut o pescut
+    - ajatz peishut o pescut
+    - agen peishut o pescut
+    imperfècte:
+    - peishessa
+    - peishesses
+    - peishesse
+    - peishéssem
+    - peishéssetz
+    - peishessen
+    plus-que-perfècte:
+    - auessa peishut o pescut
+    - auesses peishut o pescut
+    - auesse peishut o pescut
+    - auéssem peishut o pescut
+    - auéssetz peishut o pescut
+    - auessen peishut o pescut
+notes: ''

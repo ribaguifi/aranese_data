@@ -1,0 +1,105 @@
+verb: mortificar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - mortifiqui
+    - mortifiques
+    - mortifique
+    - mortificam
+    - mortificatz
+    - mortifiquen
+    passat compausat:
+    - è mortificat
+    - as mortificat
+    - a mortificat
+    - auem mortificat
+    - auetz mortificat
+    - an mortificat
+    imperfècte:
+    - mortificaua o mortificava
+    - mortificaues o mortificaves
+    - mortificaue o mortificave
+    - mortificàuem o mortificàvem
+    - mortificàuetz o mortificàvetz
+    - mortificauen o mortificaven
+    plus-que-perfècte:
+    - auia mortificat
+    - auies mortificat
+    - auie mortificat
+    - auíem mortificat
+    - auíetz mortificat
+    - auien mortificat
+    preterit:
+    - mortifiquè
+    - mortifiquès o mortifiquères
+    - mortifiquèc
+    - mortifiquèrem
+    - mortifiquèretz
+    - mortifiquèren
+    preterit anterior:
+    - auí mortificat
+    - auís mortificat
+    - auec mortificat
+    - auérem mortificat
+    - auéretz mortificat
+    - auren mortificat
+    futur:
+    - mortificarè
+    - mortificaràs
+    - mortificarà
+    - mortificaram
+    - mortificaratz
+    - mortificaràn
+    futur anterior:
+    - aurè mortificat
+    - auràs mortificat
+    - aurà mortificat
+    - aurem mortificat
+    - auretz mortificat
+    - auràn mortificat
+  subjunctiu:
+    present:
+    - mortificaria
+    - mortificaries
+    - mortificarie
+    - mortificaríem
+    - mortificaríetz
+    - mortificarien
+    passat compausat:
+    - auria mortificat
+    - auries mortificat
+    - aurie mortificat
+    - auríem mortificat
+    - auríetz mortificat
+    - aurien mortificat
+  imperatiu:
+    present:
+    - mortifica
+    - mortifiques
+    - mortifique
+    - mortifiquem
+    - mortifiquetz
+    - mortifiquen
+    passat compausat:
+    - aja mortificat
+    - ages mortificat
+    - age mortificat
+    - ajam mortificat
+    - ajatz mortificat
+    - agen mortificat
+    imperfècte:
+    - mortifiquèssa
+    - mortifiquèsses
+    - mortifiquèsse
+    - mortifiquèssem
+    - mortifiquèssetz
+    - mortifiquèssen
+    plus-que-perfècte:
+    - auessa mortificat
+    - auesses mortificat
+    - auesse mortificat
+    - auéssem mortificat
+    - auéssetz mortificat
+    - auessen mortificat
+notes: ''

@@ -1,0 +1,105 @@
+verb: desalotjar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desalòtgi
+    - desalòtges
+    - desalòtge
+    - desalotjam
+    - desalotjatz
+    - desalòtgen
+    passat compausat:
+    - è desalotjat
+    - as desalotjat
+    - a desalotjat
+    - auem desalotjat
+    - auetz desalotjat
+    - an desalotjat
+    imperfècte:
+    - desalotjaua o desalotjava
+    - desalotjaues o desalotjaves
+    - desalotjaue o desalotjave
+    - desalotjàuem o desalotjàvem
+    - desalotjàuetz o desalotjàvetz
+    - desalotjauen o desalotjaven
+    plus-que-perfècte:
+    - auia desalotjat
+    - auies desalotjat
+    - auie desalotjat
+    - auíem desalotjat
+    - auíetz desalotjat
+    - auien desalotjat
+    preterit:
+    - desalotgè
+    - desalotgès o desalotgères
+    - desalotgèc
+    - desalotgèrem
+    - desalotgèretz
+    - desalotgèren
+    preterit anterior:
+    - auí desalotjat
+    - auís desalotjat
+    - auec desalotjat
+    - auérem desalotjat
+    - auéretz desalotjat
+    - auren desalotjat
+    futur:
+    - desalotjarè
+    - desalotjaràs
+    - desalotjarà
+    - desalotjaram
+    - desalotjaratz
+    - desalotjaràn
+    futur anterior:
+    - aurè desalotjat
+    - auràs desalotjat
+    - aurà desalotjat
+    - aurem desalotjat
+    - auretz desalotjat
+    - auràn desalotjat
+  subjunctiu:
+    present:
+    - desalotjaria
+    - desalotjaries
+    - desalotjarie
+    - desalotjaríem
+    - desalotjaríetz
+    - desalotjarien
+    passat compausat:
+    - auria desalotjat
+    - auries desalotjat
+    - aurie desalotjat
+    - auríem desalotjat
+    - auríetz desalotjat
+    - aurien desalotjat
+  imperatiu:
+    present:
+    - desalòtja
+    - desalòtges
+    - desalòtge
+    - desalotgem
+    - desalotgetz
+    - desalòtgen
+    passat compausat:
+    - aja desalotjat
+    - ages desalotjat
+    - age desalotjat
+    - ajam desalotjat
+    - ajatz desalotjat
+    - agen desalotjat
+    imperfècte:
+    - desalotgèssa
+    - desalotgèsses
+    - desalotgèsse
+    - desalotgèssem
+    - desalotgèssetz
+    - desalotgèssen
+    plus-que-perfècte:
+    - auessa desalotjat
+    - auesses desalotjat
+    - auesse desalotjat
+    - auéssem desalotjat
+    - auéssetz desalotjat
+    - auessen desalotjat
+notes: ''

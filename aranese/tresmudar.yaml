@@ -1,0 +1,105 @@
+verb: tresmudar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - tresmudi
+    - tresmudes
+    - tresmude
+    - tresmudam
+    - tresmudatz
+    - tresmuden
+    passat compausat:
+    - è tresmudat
+    - as tresmudat
+    - a tresmudat
+    - auem tresmudat
+    - auetz tresmudat
+    - an tresmudat
+    imperfècte:
+    - tresmudaua o tresmudava
+    - tresmudaues o tresmudaves
+    - tresmudaue o tresmudave
+    - tresmudàuem o tresmudàvem
+    - tresmudàuetz o tresmudàvetz
+    - tresmudauen o tresmudaven
+    plus-que-perfècte:
+    - auia tresmudat
+    - auies tresmudat
+    - auie tresmudat
+    - auíem tresmudat
+    - auíetz tresmudat
+    - auien tresmudat
+    preterit:
+    - tresmudè
+    - tresmudès o tresmudères
+    - tresmudèc
+    - tresmudèrem
+    - tresmudèretz
+    - tresmudèren
+    preterit anterior:
+    - auí tresmudat
+    - auís tresmudat
+    - auec tresmudat
+    - auérem tresmudat
+    - auéretz tresmudat
+    - auren tresmudat
+    futur:
+    - tresmudarè
+    - tresmudaràs
+    - tresmudarà
+    - tresmudaram
+    - tresmudaratz
+    - tresmudaràn
+    futur anterior:
+    - aurè tresmudat
+    - auràs tresmudat
+    - aurà tresmudat
+    - aurem tresmudat
+    - auretz tresmudat
+    - auràn tresmudat
+  subjunctiu:
+    present:
+    - tresmudaria
+    - tresmudaries
+    - tresmudarie
+    - tresmudaríem
+    - tresmudaríetz
+    - tresmudarien
+    passat compausat:
+    - auria tresmudat
+    - auries tresmudat
+    - aurie tresmudat
+    - auríem tresmudat
+    - auríetz tresmudat
+    - aurien tresmudat
+  imperatiu:
+    present:
+    - tresmuda
+    - tresmudes
+    - tresmude
+    - tresmudem
+    - tresmudetz
+    - tresmuden
+    passat compausat:
+    - aja tresmudat
+    - ages tresmudat
+    - age tresmudat
+    - ajam tresmudat
+    - ajatz tresmudat
+    - agen tresmudat
+    imperfècte:
+    - tresmudèssa
+    - tresmudèsses
+    - tresmudèsse
+    - tresmudèssem
+    - tresmudèssetz
+    - tresmudèssen
+    plus-que-perfècte:
+    - auessa tresmudat
+    - auesses tresmudat
+    - auesse tresmudat
+    - auéssem tresmudat
+    - auéssetz tresmudat
+    - auessen tresmudat
+notes: ''

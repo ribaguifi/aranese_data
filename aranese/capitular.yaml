@@ -1,0 +1,105 @@
+verb: capitular
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - capituli
+    - capitules
+    - capitule
+    - capitulam
+    - capitulatz
+    - capitulen
+    passat compausat:
+    - è capitulat
+    - as capitulat
+    - a capitulat
+    - auem capitulat
+    - auetz capitulat
+    - an capitulat
+    imperfècte:
+    - capitulaua o capitulava
+    - capitulaues o capitulaves
+    - capitulaue o capitulave
+    - capitulàuem o capitulàvem
+    - capitulàuetz o capitulàvetz
+    - capitulauen o capitulaven
+    plus-que-perfècte:
+    - auia capitulat
+    - auies capitulat
+    - auie capitulat
+    - auíem capitulat
+    - auíetz capitulat
+    - auien capitulat
+    preterit:
+    - capitulè
+    - capitulès o capitulères
+    - capitulèc
+    - capitulèrem
+    - capitulèretz
+    - capitulèren
+    preterit anterior:
+    - auí capitulat
+    - auís capitulat
+    - auec capitulat
+    - auérem capitulat
+    - auéretz capitulat
+    - auren capitulat
+    futur:
+    - capitularè
+    - capitularàs
+    - capitularà
+    - capitularam
+    - capitularatz
+    - capitularàn
+    futur anterior:
+    - aurè capitulat
+    - auràs capitulat
+    - aurà capitulat
+    - aurem capitulat
+    - auretz capitulat
+    - auràn capitulat
+  subjunctiu:
+    present:
+    - capitularia
+    - capitularies
+    - capitularie
+    - capitularíem
+    - capitularíetz
+    - capitularien
+    passat compausat:
+    - auria capitulat
+    - auries capitulat
+    - aurie capitulat
+    - auríem capitulat
+    - auríetz capitulat
+    - aurien capitulat
+  imperatiu:
+    present:
+    - capitula
+    - capitules
+    - capitule
+    - capitulem
+    - capituletz
+    - capitulen
+    passat compausat:
+    - aja capitulat
+    - ages capitulat
+    - age capitulat
+    - ajam capitulat
+    - ajatz capitulat
+    - agen capitulat
+    imperfècte:
+    - capitulèssa
+    - capitulèsses
+    - capitulèsse
+    - capitulèssem
+    - capitulèssetz
+    - capitulèssen
+    plus-que-perfècte:
+    - auessa capitulat
+    - auesses capitulat
+    - auesse capitulat
+    - auéssem capitulat
+    - auéssetz capitulat
+    - auessen capitulat
+notes: ''

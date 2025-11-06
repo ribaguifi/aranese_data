@@ -1,0 +1,105 @@
+verb: arrasterar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - arrastèri
+    - arrastères
+    - arrastère
+    - arrasteram
+    - arrasteratz
+    - arrastèren
+    passat compausat:
+    - è arrasterat
+    - as arrasterat
+    - a arrasterat
+    - auem arrasterat
+    - auetz arrasterat
+    - an arrasterat
+    imperfècte:
+    - arrasteraua o arrasterava
+    - arrasteraues o arrasteraves
+    - arrasteraue o arrasterave
+    - arrasteràuem o arrasteràvem
+    - arrasteràuetz o arrasteràvetz
+    - arrasterauen o arrasteraven
+    plus-que-perfècte:
+    - auia arrasterat
+    - auies arrasterat
+    - auie arrasterat
+    - auíem arrasterat
+    - auíetz arrasterat
+    - auien arrasterat
+    preterit:
+    - arrasterè
+    - arrasterès o arrasterères
+    - arrasterèc
+    - arrasterèrem
+    - arrasterèretz
+    - arrasterèren
+    preterit anterior:
+    - auí arrasterat
+    - auís arrasterat
+    - auec arrasterat
+    - auérem arrasterat
+    - auéretz arrasterat
+    - auren arrasterat
+    futur:
+    - arrasterarè
+    - arrasteraràs
+    - arrasterarà
+    - arrasteraram
+    - arrasteraratz
+    - arrasteraràn
+    futur anterior:
+    - aurè arrasterat
+    - auràs arrasterat
+    - aurà arrasterat
+    - aurem arrasterat
+    - auretz arrasterat
+    - auràn arrasterat
+  subjunctiu:
+    present:
+    - arrasteraria
+    - arrasteraries
+    - arrasterarie
+    - arrasteraríem
+    - arrasteraríetz
+    - arrasterarien
+    passat compausat:
+    - auria arrasterat
+    - auries arrasterat
+    - aurie arrasterat
+    - auríem arrasterat
+    - auríetz arrasterat
+    - aurien arrasterat
+  imperatiu:
+    present:
+    - arrastèra
+    - arrastères
+    - arrastère
+    - arrasterem
+    - arrasteretz
+    - arrastèren
+    passat compausat:
+    - aja arrasterat
+    - ages arrasterat
+    - age arrasterat
+    - ajam arrasterat
+    - ajatz arrasterat
+    - agen arrasterat
+    imperfècte:
+    - arrasterèssa
+    - arrasterèsses
+    - arrasterèsse
+    - arrasterèssem
+    - arrasterèssetz
+    - arrasterèssen
+    plus-que-perfècte:
+    - auessa arrasterat
+    - auesses arrasterat
+    - auesse arrasterat
+    - auéssem arrasterat
+    - auéssetz arrasterat
+    - auessen arrasterat
+notes: ''

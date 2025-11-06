@@ -1,0 +1,105 @@
+verb: anerar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - anèri
+    - anères
+    - anère
+    - aneram
+    - aneratz
+    - anèren
+    passat compausat:
+    - è anerat
+    - as anerat
+    - a anerat
+    - auem anerat
+    - auetz anerat
+    - an anerat
+    imperfècte:
+    - aneraua o anerava
+    - aneraues o aneraves
+    - aneraue o anerave
+    - aneràuem o aneràvem
+    - aneràuetz o aneràvetz
+    - anerauen o aneraven
+    plus-que-perfècte:
+    - auia anerat
+    - auies anerat
+    - auie anerat
+    - auíem anerat
+    - auíetz anerat
+    - auien anerat
+    preterit:
+    - anerè
+    - anerès o anerères
+    - anerèc
+    - anerèrem
+    - anerèretz
+    - anerèren
+    preterit anterior:
+    - auí anerat
+    - auís anerat
+    - auec anerat
+    - auérem anerat
+    - auéretz anerat
+    - auren anerat
+    futur:
+    - anerarè
+    - aneraràs
+    - anerarà
+    - aneraram
+    - aneraratz
+    - aneraràn
+    futur anterior:
+    - aurè anerat
+    - auràs anerat
+    - aurà anerat
+    - aurem anerat
+    - auretz anerat
+    - auràn anerat
+  subjunctiu:
+    present:
+    - aneraria
+    - aneraries
+    - anerarie
+    - aneraríem
+    - aneraríetz
+    - anerarien
+    passat compausat:
+    - auria anerat
+    - auries anerat
+    - aurie anerat
+    - auríem anerat
+    - auríetz anerat
+    - aurien anerat
+  imperatiu:
+    present:
+    - anèra
+    - anères
+    - anère
+    - anerem
+    - aneretz
+    - anèren
+    passat compausat:
+    - aja anerat
+    - ages anerat
+    - age anerat
+    - ajam anerat
+    - ajatz anerat
+    - agen anerat
+    imperfècte:
+    - anerèssa
+    - anerèsses
+    - anerèsse
+    - anerèssem
+    - anerèssetz
+    - anerèssen
+    plus-que-perfècte:
+    - auessa anerat
+    - auesses anerat
+    - auesse anerat
+    - auéssem anerat
+    - auéssetz anerat
+    - auessen anerat
+notes: ''

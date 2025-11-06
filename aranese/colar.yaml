@@ -1,0 +1,105 @@
+verb: colar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - còli
+    - còles
+    - còle
+    - colam
+    - colatz
+    - còlen
+    passat compausat:
+    - è colat
+    - as colat
+    - a colat
+    - auem colat
+    - auetz colat
+    - an colat
+    imperfècte:
+    - colaua o colava
+    - colaues o colaves
+    - colaue o colave
+    - colàuem o colàvem
+    - colàuetz o colàvetz
+    - colauen o colaven
+    plus-que-perfècte:
+    - auia colat
+    - auies colat
+    - auie colat
+    - auíem colat
+    - auíetz colat
+    - auien colat
+    preterit:
+    - colè
+    - colès o colères
+    - colèc
+    - colèrem
+    - colèretz
+    - colèren
+    preterit anterior:
+    - auí colat
+    - auís colat
+    - auec colat
+    - auérem colat
+    - auéretz colat
+    - auren colat
+    futur:
+    - colarè
+    - colaràs
+    - colarà
+    - colaram
+    - colaratz
+    - colaràn
+    futur anterior:
+    - aurè colat
+    - auràs colat
+    - aurà colat
+    - aurem colat
+    - auretz colat
+    - auràn colat
+  subjunctiu:
+    present:
+    - colaria
+    - colaries
+    - colarie
+    - colaríem
+    - colaríetz
+    - colarien
+    passat compausat:
+    - auria colat
+    - auries colat
+    - aurie colat
+    - auríem colat
+    - auríetz colat
+    - aurien colat
+  imperatiu:
+    present:
+    - còla
+    - còles
+    - còle
+    - colem
+    - coletz
+    - còlen
+    passat compausat:
+    - aja colat
+    - ages colat
+    - age colat
+    - ajam colat
+    - ajatz colat
+    - agen colat
+    imperfècte:
+    - colèssa
+    - colèsses
+    - colèsse
+    - colèssem
+    - colèssetz
+    - colèssen
+    plus-que-perfècte:
+    - auessa colat
+    - auesses colat
+    - auesse colat
+    - auéssem colat
+    - auéssetz colat
+    - auessen colat
+notes: ''

@@ -1,0 +1,105 @@
+verb: convertir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - convertisqui
+    - convertisses
+    - convertís
+    - convertim
+    - convertitz
+    - convertissen
+    passat compausat:
+    - è convertit
+    - as convertit
+    - a convertit
+    - auem convertit
+    - auetz convertit
+    - an convertit
+    imperfècte:
+    - convertia o convertiva
+    - converties o convertives
+    - convertie o convertive
+    - convertíem o convertívem
+    - convertíetz o convertívetz
+    - convertien o convertiven
+    plus-que-perfècte:
+    - auia convertit
+    - auies convertit
+    - auie convertit
+    - auíem convertit
+    - auíetz convertit
+    - auien convertit
+    preterit:
+    - convertí
+    - convertís o convertires
+    - convertic
+    - convertírem
+    - convertíretz
+    - convertiren
+    preterit anterior:
+    - auí convertit
+    - auís convertit
+    - auec convertit
+    - auérem convertit
+    - auéretz convertit
+    - auren convertit
+    futur:
+    - convertirè
+    - convertiràs
+    - convertirà
+    - convertiram
+    - convertiratz
+    - convertiràn
+    futur anterior:
+    - aurè convertit
+    - auràs convertit
+    - aurà convertit
+    - aurem convertit
+    - auretz convertit
+    - auràn convertit
+  subjunctiu:
+    present:
+    - convertiria
+    - convertiries
+    - convertirie
+    - convertiríem
+    - convertiríetz
+    - convertirien
+    passat compausat:
+    - auria convertit
+    - auries convertit
+    - aurie convertit
+    - auríem convertit
+    - auríetz convertit
+    - aurien convertit
+  imperatiu:
+    present:
+    - convertisca
+    - convertisques
+    - convertisque
+    - convertigam
+    - convertigatz
+    - convertisquen
+    passat compausat:
+    - aja convertit
+    - ages convertit
+    - age convertit
+    - ajam convertit
+    - ajatz convertit
+    - agen convertit
+    imperfècte:
+    - convertissa
+    - convertisses
+    - convertisse
+    - convertíssem
+    - convertíssetz
+    - convertissen
+    plus-que-perfècte:
+    - auessa convertit
+    - auesses convertit
+    - auesse convertit
+    - auéssem convertit
+    - auéssetz convertit
+    - auessen convertit
+notes: ''

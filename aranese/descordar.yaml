@@ -1,0 +1,105 @@
+verb: descordar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - descòrdi
+    - descòrdes
+    - descòrde
+    - descordam
+    - descordatz
+    - descòrden
+    passat compausat:
+    - è descordat
+    - as descordat
+    - a descordat
+    - auem descordat
+    - auetz descordat
+    - an descordat
+    imperfècte:
+    - descordaua o descordava
+    - descordaues o descordaves
+    - descordaue o descordave
+    - descordàuem o descordàvem
+    - descordàuetz o descordàvetz
+    - descordauen o descordaven
+    plus-que-perfècte:
+    - auia descordat
+    - auies descordat
+    - auie descordat
+    - auíem descordat
+    - auíetz descordat
+    - auien descordat
+    preterit:
+    - descordè
+    - descordès o descordères
+    - descordèc
+    - descordèrem
+    - descordèretz
+    - descordèren
+    preterit anterior:
+    - auí descordat
+    - auís descordat
+    - auec descordat
+    - auérem descordat
+    - auéretz descordat
+    - auren descordat
+    futur:
+    - descordarè
+    - descordaràs
+    - descordarà
+    - descordaram
+    - descordaratz
+    - descordaràn
+    futur anterior:
+    - aurè descordat
+    - auràs descordat
+    - aurà descordat
+    - aurem descordat
+    - auretz descordat
+    - auràn descordat
+  subjunctiu:
+    present:
+    - descordaria
+    - descordaries
+    - descordarie
+    - descordaríem
+    - descordaríetz
+    - descordarien
+    passat compausat:
+    - auria descordat
+    - auries descordat
+    - aurie descordat
+    - auríem descordat
+    - auríetz descordat
+    - aurien descordat
+  imperatiu:
+    present:
+    - descòrda
+    - descòrdes
+    - descòrde
+    - descordem
+    - descordetz
+    - descòrden
+    passat compausat:
+    - aja descordat
+    - ages descordat
+    - age descordat
+    - ajam descordat
+    - ajatz descordat
+    - agen descordat
+    imperfècte:
+    - descordèssa
+    - descordèsses
+    - descordèsse
+    - descordèssem
+    - descordèssetz
+    - descordèssen
+    plus-que-perfècte:
+    - auessa descordat
+    - auesses descordat
+    - auesse descordat
+    - auéssem descordat
+    - auéssetz descordat
+    - auessen descordat
+notes: ''

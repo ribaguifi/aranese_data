@@ -1,0 +1,105 @@
+verb: enganhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - enganhi
+    - enganhes
+    - enganhe
+    - enganham
+    - enganhatz
+    - enganhen
+    passat compausat:
+    - è enganhat
+    - as enganhat
+    - a enganhat
+    - auem enganhat
+    - auetz enganhat
+    - an enganhat
+    imperfècte:
+    - enganhaua o enganhava
+    - enganhaues o enganhaves
+    - enganhaue o enganhave
+    - enganhàuem o enganhàvem
+    - enganhàuetz o enganhàvetz
+    - enganhauen o enganhaven
+    plus-que-perfècte:
+    - auia enganhat
+    - auies enganhat
+    - auie enganhat
+    - auíem enganhat
+    - auíetz enganhat
+    - auien enganhat
+    preterit:
+    - enganhè
+    - enganhès o enganhères
+    - enganhèc
+    - enganhèrem
+    - enganhèretz
+    - enganhèren
+    preterit anterior:
+    - auí enganhat
+    - auís enganhat
+    - auec enganhat
+    - auérem enganhat
+    - auéretz enganhat
+    - auren enganhat
+    futur:
+    - enganharè
+    - enganharàs
+    - enganharà
+    - enganharam
+    - enganharatz
+    - enganharàn
+    futur anterior:
+    - aurè enganhat
+    - auràs enganhat
+    - aurà enganhat
+    - aurem enganhat
+    - auretz enganhat
+    - auràn enganhat
+  subjunctiu:
+    present:
+    - enganharia
+    - enganharies
+    - enganharie
+    - enganharíem
+    - enganharíetz
+    - enganharien
+    passat compausat:
+    - auria enganhat
+    - auries enganhat
+    - aurie enganhat
+    - auríem enganhat
+    - auríetz enganhat
+    - aurien enganhat
+  imperatiu:
+    present:
+    - enganha
+    - enganhes
+    - enganhe
+    - enganhem
+    - enganhetz
+    - enganhen
+    passat compausat:
+    - aja enganhat
+    - ages enganhat
+    - age enganhat
+    - ajam enganhat
+    - ajatz enganhat
+    - agen enganhat
+    imperfècte:
+    - enganhèssa
+    - enganhèsses
+    - enganhèsse
+    - enganhèssem
+    - enganhèssetz
+    - enganhèssen
+    plus-que-perfècte:
+    - auessa enganhat
+    - auesses enganhat
+    - auesse enganhat
+    - auéssem enganhat
+    - auéssetz enganhat
+    - auessen enganhat
+notes: ''

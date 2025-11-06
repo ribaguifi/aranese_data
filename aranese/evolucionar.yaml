@@ -1,0 +1,105 @@
+verb: evolucionar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - evolucioni
+    - evoluciones
+    - evolucione
+    - evolucionam
+    - evolucionatz
+    - evolucionen
+    passat compausat:
+    - è evolucionat
+    - as evolucionat
+    - a evolucionat
+    - auem evolucionat
+    - auetz evolucionat
+    - an evolucionat
+    imperfècte:
+    - evolucionaua o evolucionava
+    - evolucionaues o evolucionaves
+    - evolucionaue o evolucionave
+    - evolucionàuem o evolucionàvem
+    - evolucionàuetz o evolucionàvetz
+    - evolucionauen o evolucionaven
+    plus-que-perfècte:
+    - auia evolucionat
+    - auies evolucionat
+    - auie evolucionat
+    - auíem evolucionat
+    - auíetz evolucionat
+    - auien evolucionat
+    preterit:
+    - evolucionè
+    - evolucionès o evolucionères
+    - evolucionèc
+    - evolucionèrem
+    - evolucionèretz
+    - evolucionèren
+    preterit anterior:
+    - auí evolucionat
+    - auís evolucionat
+    - auec evolucionat
+    - auérem evolucionat
+    - auéretz evolucionat
+    - auren evolucionat
+    futur:
+    - evolucionarè
+    - evolucionaràs
+    - evolucionarà
+    - evolucionaram
+    - evolucionaratz
+    - evolucionaràn
+    futur anterior:
+    - aurè evolucionat
+    - auràs evolucionat
+    - aurà evolucionat
+    - aurem evolucionat
+    - auretz evolucionat
+    - auràn evolucionat
+  subjunctiu:
+    present:
+    - evolucionaria
+    - evolucionaries
+    - evolucionarie
+    - evolucionaríem
+    - evolucionaríetz
+    - evolucionarien
+    passat compausat:
+    - auria evolucionat
+    - auries evolucionat
+    - aurie evolucionat
+    - auríem evolucionat
+    - auríetz evolucionat
+    - aurien evolucionat
+  imperatiu:
+    present:
+    - evoluciona
+    - evoluciones
+    - evolucione
+    - evolucionem
+    - evolucionetz
+    - evolucionen
+    passat compausat:
+    - aja evolucionat
+    - ages evolucionat
+    - age evolucionat
+    - ajam evolucionat
+    - ajatz evolucionat
+    - agen evolucionat
+    imperfècte:
+    - evolucionèssa
+    - evolucionèsses
+    - evolucionèsse
+    - evolucionèssem
+    - evolucionèssetz
+    - evolucionèssen
+    plus-que-perfècte:
+    - auessa evolucionat
+    - auesses evolucionat
+    - auesse evolucionat
+    - auéssem evolucionat
+    - auéssetz evolucionat
+    - auessen evolucionat
+notes: ''

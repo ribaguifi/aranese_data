@@ -1,0 +1,105 @@
+verb: restablir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - restablisqui
+    - restablisses
+    - restablís
+    - restablim
+    - restablitz
+    - restablissen
+    passat compausat:
+    - è restablit
+    - as restablit
+    - a restablit
+    - auem restablit
+    - auetz restablit
+    - an restablit
+    imperfècte:
+    - restablia o restabliva
+    - restablies o restablives
+    - restablie o restablive
+    - restablíem o restablívem
+    - restablíetz o restablívetz
+    - restablien o restabliven
+    plus-que-perfècte:
+    - auia restablit
+    - auies restablit
+    - auie restablit
+    - auíem restablit
+    - auíetz restablit
+    - auien restablit
+    preterit:
+    - restablí
+    - restablís o restablires
+    - restablic
+    - restablírem
+    - restablíretz
+    - restabliren
+    preterit anterior:
+    - auí restablit
+    - auís restablit
+    - auec restablit
+    - auérem restablit
+    - auéretz restablit
+    - auren restablit
+    futur:
+    - restablirè
+    - restabliràs
+    - restablirà
+    - restabliram
+    - restabliratz
+    - restabliràn
+    futur anterior:
+    - aurè restablit
+    - auràs restablit
+    - aurà restablit
+    - aurem restablit
+    - auretz restablit
+    - auràn restablit
+  subjunctiu:
+    present:
+    - restabliria
+    - restabliries
+    - restablirie
+    - restabliríem
+    - restabliríetz
+    - restablirien
+    passat compausat:
+    - auria restablit
+    - auries restablit
+    - aurie restablit
+    - auríem restablit
+    - auríetz restablit
+    - aurien restablit
+  imperatiu:
+    present:
+    - restablisca
+    - restablisques
+    - restablisque
+    - restabligam
+    - restabligatz
+    - restablisquen
+    passat compausat:
+    - aja restablit
+    - ages restablit
+    - age restablit
+    - ajam restablit
+    - ajatz restablit
+    - agen restablit
+    imperfècte:
+    - restablissa
+    - restablisses
+    - restablisse
+    - restablíssem
+    - restablíssetz
+    - restablissen
+    plus-que-perfècte:
+    - auessa restablit
+    - auesses restablit
+    - auesse restablit
+    - auéssem restablit
+    - auéssetz restablit
+    - auessen restablit
+notes: ''

@@ -1,0 +1,105 @@
+verb: ombrejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ombregi
+    - ombreges
+    - ombrege
+    - ombrejam
+    - ombrejatz
+    - ombregen
+    passat compausat:
+    - è ombrejat
+    - as ombrejat
+    - a ombrejat
+    - auem ombrejat
+    - auetz ombrejat
+    - an ombrejat
+    imperfècte:
+    - ombrejaua o ombrejava
+    - ombrejaues o ombrejaves
+    - ombrejaue o ombrejave
+    - ombrejàuem o ombrejàvem
+    - ombrejàuetz o ombrejàvetz
+    - ombrejauen o ombrejaven
+    plus-que-perfècte:
+    - auia ombrejat
+    - auies ombrejat
+    - auie ombrejat
+    - auíem ombrejat
+    - auíetz ombrejat
+    - auien ombrejat
+    preterit:
+    - ombregè
+    - ombregès o ombregères
+    - ombregèc
+    - ombregèrem
+    - ombregèretz
+    - ombregèren
+    preterit anterior:
+    - auí ombrejat
+    - auís ombrejat
+    - auec ombrejat
+    - auérem ombrejat
+    - auéretz ombrejat
+    - auren ombrejat
+    futur:
+    - ombrejarè
+    - ombrejaràs
+    - ombrejarà
+    - ombrejaram
+    - ombrejaratz
+    - ombrejaràn
+    futur anterior:
+    - aurè ombrejat
+    - auràs ombrejat
+    - aurà ombrejat
+    - aurem ombrejat
+    - auretz ombrejat
+    - auràn ombrejat
+  subjunctiu:
+    present:
+    - ombrejaria
+    - ombrejaries
+    - ombrejarie
+    - ombrejaríem
+    - ombrejaríetz
+    - ombrejarien
+    passat compausat:
+    - auria ombrejat
+    - auries ombrejat
+    - aurie ombrejat
+    - auríem ombrejat
+    - auríetz ombrejat
+    - aurien ombrejat
+  imperatiu:
+    present:
+    - ombreja
+    - ombreges
+    - ombrege
+    - ombregem
+    - ombregetz
+    - ombregen
+    passat compausat:
+    - aja ombrejat
+    - ages ombrejat
+    - age ombrejat
+    - ajam ombrejat
+    - ajatz ombrejat
+    - agen ombrejat
+    imperfècte:
+    - ombregèssa
+    - ombregèsses
+    - ombregèsse
+    - ombregèssem
+    - ombregèssetz
+    - ombregèssen
+    plus-que-perfècte:
+    - auessa ombrejat
+    - auesses ombrejat
+    - auesse ombrejat
+    - auéssem ombrejat
+    - auéssetz ombrejat
+    - auessen ombrejat
+notes: ''

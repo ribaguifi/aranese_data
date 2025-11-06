@@ -1,0 +1,105 @@
+verb: preténer
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - preteni
+    - pretenes
+    - preten
+    - pretenem
+    - pretenetz
+    - pretenen
+    passat compausat:
+    - è pretenut
+    - as pretenut
+    - a pretenut
+    - auem pretenut
+    - auetz pretenut
+    - an pretenut
+    imperfècte:
+    - pretenia o preteneva
+    - pretenies o preteneves
+    - pretenie o preteneve
+    - preteníem o pretenévem
+    - preteníetz o pretenévetz
+    - pretenien o preteneven
+    plus-que-perfècte:
+    - auia pretenut
+    - auies pretenut
+    - auie pretenut
+    - auíem pretenut
+    - auíetz pretenut
+    - auien pretenut
+    preterit:
+    - pretení
+    - pretenís o preteneres
+    - pretenec
+    - pretenérem
+    - pretenéretz
+    - pretenéren
+    preterit anterior:
+    - auí pretenut
+    - auís pretenut
+    - auec pretenut
+    - auérem pretenut
+    - auéretz pretenut
+    - auren pretenut
+    futur:
+    - pretenerè
+    - preteneràs
+    - pretenerà
+    - preteneram
+    - preteneratz
+    - preteneràn
+    futur anterior:
+    - aurè pretenut
+    - auràs pretenut
+    - aurà pretenut
+    - aurem pretenut
+    - auretz pretenut
+    - auràn pretenut
+  subjunctiu:
+    present:
+    - preteneria
+    - preteneries
+    - pretenerie
+    - preteneríem
+    - preteneríetz
+    - pretenerien
+    passat compausat:
+    - auria pretenut
+    - auries pretenut
+    - aurie pretenut
+    - auríem pretenut
+    - auríetz pretenut
+    - aurien pretenut
+  imperatiu:
+    present:
+    - pretena
+    - pretenes
+    - pretene
+    - pretenam
+    - pretenatz
+    - pretenen
+    passat compausat:
+    - aja pretenut
+    - ages pretenut
+    - age pretenut
+    - ajam pretenut
+    - ajatz pretenut
+    - agen pretenut
+    imperfècte:
+    - pretenessa
+    - pretenesses
+    - pretenesse
+    - pretenéssem
+    - pretenéssetz
+    - pretenessen
+    plus-que-perfècte:
+    - auessa pretenut
+    - auesses pretenut
+    - auesse pretenut
+    - auéssem pretenut
+    - auéssetz pretenut
+    - auessen pretenut
+notes: ''

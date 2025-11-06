@@ -1,0 +1,105 @@
+verb: receptar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - recèpti
+    - recèptes
+    - recèpte
+    - receptam
+    - receptatz
+    - recèpten
+    passat compausat:
+    - è receptat
+    - as receptat
+    - a receptat
+    - auem receptat
+    - auetz receptat
+    - an receptat
+    imperfècte:
+    - receptaua o receptava
+    - receptaues o receptaves
+    - receptaue o receptave
+    - receptàuem o receptàvem
+    - receptàuetz o receptàvetz
+    - receptauen o receptaven
+    plus-que-perfècte:
+    - auia receptat
+    - auies receptat
+    - auie receptat
+    - auíem receptat
+    - auíetz receptat
+    - auien receptat
+    preterit:
+    - receptè
+    - receptès o receptères
+    - receptèc
+    - receptèrem
+    - receptèretz
+    - receptèren
+    preterit anterior:
+    - auí receptat
+    - auís receptat
+    - auec receptat
+    - auérem receptat
+    - auéretz receptat
+    - auren receptat
+    futur:
+    - receptarè
+    - receptaràs
+    - receptarà
+    - receptaram
+    - receptaratz
+    - receptaràn
+    futur anterior:
+    - aurè receptat
+    - auràs receptat
+    - aurà receptat
+    - aurem receptat
+    - auretz receptat
+    - auràn receptat
+  subjunctiu:
+    present:
+    - receptaria
+    - receptaries
+    - receptarie
+    - receptaríem
+    - receptaríetz
+    - receptarien
+    passat compausat:
+    - auria receptat
+    - auries receptat
+    - aurie receptat
+    - auríem receptat
+    - auríetz receptat
+    - aurien receptat
+  imperatiu:
+    present:
+    - recèpta
+    - recèptes
+    - recèpte
+    - receptem
+    - receptetz
+    - recèpten
+    passat compausat:
+    - aja receptat
+    - ages receptat
+    - age receptat
+    - ajam receptat
+    - ajatz receptat
+    - agen receptat
+    imperfècte:
+    - receptèssa
+    - receptèsses
+    - receptèsse
+    - receptèssem
+    - receptèssetz
+    - receptèssen
+    plus-que-perfècte:
+    - auessa receptat
+    - auesses receptat
+    - auesse receptat
+    - auéssem receptat
+    - auéssetz receptat
+    - auessen receptat
+notes: ''

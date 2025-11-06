@@ -1,0 +1,105 @@
+verb: capturar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - capturi
+    - captures
+    - capture
+    - capturam
+    - capturatz
+    - capturen
+    passat compausat:
+    - è capturat
+    - as capturat
+    - a capturat
+    - auem capturat
+    - auetz capturat
+    - an capturat
+    imperfècte:
+    - capturaua o capturava
+    - capturaues o capturaves
+    - capturaue o capturave
+    - capturàuem o capturàvem
+    - capturàuetz o capturàvetz
+    - capturauen o capturaven
+    plus-que-perfècte:
+    - auia capturat
+    - auies capturat
+    - auie capturat
+    - auíem capturat
+    - auíetz capturat
+    - auien capturat
+    preterit:
+    - capturè
+    - capturès o capturères
+    - capturèc
+    - capturèrem
+    - capturèretz
+    - capturèren
+    preterit anterior:
+    - auí capturat
+    - auís capturat
+    - auec capturat
+    - auérem capturat
+    - auéretz capturat
+    - auren capturat
+    futur:
+    - capturarè
+    - capturaràs
+    - capturarà
+    - capturaram
+    - capturaratz
+    - capturaràn
+    futur anterior:
+    - aurè capturat
+    - auràs capturat
+    - aurà capturat
+    - aurem capturat
+    - auretz capturat
+    - auràn capturat
+  subjunctiu:
+    present:
+    - capturaria
+    - capturaries
+    - capturarie
+    - capturaríem
+    - capturaríetz
+    - capturarien
+    passat compausat:
+    - auria capturat
+    - auries capturat
+    - aurie capturat
+    - auríem capturat
+    - auríetz capturat
+    - aurien capturat
+  imperatiu:
+    present:
+    - captura
+    - captures
+    - capture
+    - capturem
+    - capturetz
+    - capturen
+    passat compausat:
+    - aja capturat
+    - ages capturat
+    - age capturat
+    - ajam capturat
+    - ajatz capturat
+    - agen capturat
+    imperfècte:
+    - capturèssa
+    - capturèsses
+    - capturèsse
+    - capturèssem
+    - capturèssetz
+    - capturèssen
+    plus-que-perfècte:
+    - auessa capturat
+    - auesses capturat
+    - auesse capturat
+    - auéssem capturat
+    - auéssetz capturat
+    - auessen capturat
+notes: ''

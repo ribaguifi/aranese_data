@@ -1,0 +1,105 @@
+verb: sajar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - sagi
+    - sages
+    - sage
+    - sajam
+    - sajatz
+    - sagen
+    passat compausat:
+    - è sajat
+    - as sajat
+    - a sajat
+    - auem sajat
+    - auetz sajat
+    - an sajat
+    imperfècte:
+    - sajaua o sajava
+    - sajaues o sajaves
+    - sajaue o sajave
+    - sajàuem o sajàvem
+    - sajàuetz o sajàvetz
+    - sajauen o sajaven
+    plus-que-perfècte:
+    - auia sajat
+    - auies sajat
+    - auie sajat
+    - auíem sajat
+    - auíetz sajat
+    - auien sajat
+    preterit:
+    - sagè
+    - sagès o sagères
+    - sagèc
+    - sagèrem
+    - sagèretz
+    - sagèren
+    preterit anterior:
+    - auí sajat
+    - auís sajat
+    - auec sajat
+    - auérem sajat
+    - auéretz sajat
+    - auren sajat
+    futur:
+    - sajarè
+    - sajaràs
+    - sajarà
+    - sajaram
+    - sajaratz
+    - sajaràn
+    futur anterior:
+    - aurè sajat
+    - auràs sajat
+    - aurà sajat
+    - aurem sajat
+    - auretz sajat
+    - auràn sajat
+  subjunctiu:
+    present:
+    - sajaria
+    - sajaries
+    - sajarie
+    - sajaríem
+    - sajaríetz
+    - sajarien
+    passat compausat:
+    - auria sajat
+    - auries sajat
+    - aurie sajat
+    - auríem sajat
+    - auríetz sajat
+    - aurien sajat
+  imperatiu:
+    present:
+    - saja
+    - sages
+    - sage
+    - sagem
+    - sagetz
+    - sagen
+    passat compausat:
+    - aja sajat
+    - ages sajat
+    - age sajat
+    - ajam sajat
+    - ajatz sajat
+    - agen sajat
+    imperfècte:
+    - sagèssa
+    - sagèsses
+    - sagèsse
+    - sagèssem
+    - sagèssetz
+    - sagèssen
+    plus-que-perfècte:
+    - auessa sajat
+    - auesses sajat
+    - auesse sajat
+    - auéssem sajat
+    - auéssetz sajat
+    - auessen sajat
+notes: ''

@@ -1,0 +1,105 @@
+verb: ionizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ionizi
+    - ionizes
+    - ionize
+    - ionizam
+    - ionizatz
+    - ionizen
+    passat compausat:
+    - è ionizat
+    - as ionizat
+    - a ionizat
+    - auem ionizat
+    - auetz ionizat
+    - an ionizat
+    imperfècte:
+    - ionizaua o ionizava
+    - ionizaues o ionizaves
+    - ionizaue o ionizave
+    - ionizàuem o ionizàvem
+    - ionizàuetz o ionizàvetz
+    - ionizauen o ionizaven
+    plus-que-perfècte:
+    - auia ionizat
+    - auies ionizat
+    - auie ionizat
+    - auíem ionizat
+    - auíetz ionizat
+    - auien ionizat
+    preterit:
+    - ionizè
+    - ionizès o ionizères
+    - ionizèc
+    - ionizèrem
+    - ionizèretz
+    - ionizèren
+    preterit anterior:
+    - auí ionizat
+    - auís ionizat
+    - auec ionizat
+    - auérem ionizat
+    - auéretz ionizat
+    - auren ionizat
+    futur:
+    - ionizarè
+    - ionizaràs
+    - ionizarà
+    - ionizaram
+    - ionizaratz
+    - ionizaràn
+    futur anterior:
+    - aurè ionizat
+    - auràs ionizat
+    - aurà ionizat
+    - aurem ionizat
+    - auretz ionizat
+    - auràn ionizat
+  subjunctiu:
+    present:
+    - ionizaria
+    - ionizaries
+    - ionizarie
+    - ionizaríem
+    - ionizaríetz
+    - ionizarien
+    passat compausat:
+    - auria ionizat
+    - auries ionizat
+    - aurie ionizat
+    - auríem ionizat
+    - auríetz ionizat
+    - aurien ionizat
+  imperatiu:
+    present:
+    - ioniza
+    - ionizes
+    - ionize
+    - ionizem
+    - ionizetz
+    - ionizen
+    passat compausat:
+    - aja ionizat
+    - ages ionizat
+    - age ionizat
+    - ajam ionizat
+    - ajatz ionizat
+    - agen ionizat
+    imperfècte:
+    - ionizèssa
+    - ionizèsses
+    - ionizèsse
+    - ionizèssem
+    - ionizèssetz
+    - ionizèssen
+    plus-que-perfècte:
+    - auessa ionizat
+    - auesses ionizat
+    - auesse ionizat
+    - auéssem ionizat
+    - auéssetz ionizat
+    - auessen ionizat
+notes: ''

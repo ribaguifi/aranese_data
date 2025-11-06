@@ -1,0 +1,105 @@
+verb: vermelhejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - vermelhegi
+    - vermelheges
+    - vermelhege
+    - vermelhejam
+    - vermelhejatz
+    - vermelhegen
+    passat compausat:
+    - è vermelhejat
+    - as vermelhejat
+    - a vermelhejat
+    - auem vermelhejat
+    - auetz vermelhejat
+    - an vermelhejat
+    imperfècte:
+    - vermelhejaua o vermelhejava
+    - vermelhejaues o vermelhejaves
+    - vermelhejaue o vermelhejave
+    - vermelhejàuem o vermelhejàvem
+    - vermelhejàuetz o vermelhejàvetz
+    - vermelhejauen o vermelhejaven
+    plus-que-perfècte:
+    - auia vermelhejat
+    - auies vermelhejat
+    - auie vermelhejat
+    - auíem vermelhejat
+    - auíetz vermelhejat
+    - auien vermelhejat
+    preterit:
+    - vermelhegè
+    - vermelhegès o vermelhegères
+    - vermelhegèc
+    - vermelhegèrem
+    - vermelhegèretz
+    - vermelhegèren
+    preterit anterior:
+    - auí vermelhejat
+    - auís vermelhejat
+    - auec vermelhejat
+    - auérem vermelhejat
+    - auéretz vermelhejat
+    - auren vermelhejat
+    futur:
+    - vermelhejarè
+    - vermelhejaràs
+    - vermelhejarà
+    - vermelhejaram
+    - vermelhejaratz
+    - vermelhejaràn
+    futur anterior:
+    - aurè vermelhejat
+    - auràs vermelhejat
+    - aurà vermelhejat
+    - aurem vermelhejat
+    - auretz vermelhejat
+    - auràn vermelhejat
+  subjunctiu:
+    present:
+    - vermelhejaria
+    - vermelhejaries
+    - vermelhejarie
+    - vermelhejaríem
+    - vermelhejaríetz
+    - vermelhejarien
+    passat compausat:
+    - auria vermelhejat
+    - auries vermelhejat
+    - aurie vermelhejat
+    - auríem vermelhejat
+    - auríetz vermelhejat
+    - aurien vermelhejat
+  imperatiu:
+    present:
+    - vermelheja
+    - vermelheges
+    - vermelhege
+    - vermelhegem
+    - vermelhegetz
+    - vermelhegen
+    passat compausat:
+    - aja vermelhejat
+    - ages vermelhejat
+    - age vermelhejat
+    - ajam vermelhejat
+    - ajatz vermelhejat
+    - agen vermelhejat
+    imperfècte:
+    - vermelhegèssa
+    - vermelhegèsses
+    - vermelhegèsse
+    - vermelhegèssem
+    - vermelhegèssetz
+    - vermelhegèssen
+    plus-que-perfècte:
+    - auessa vermelhejat
+    - auesses vermelhejat
+    - auesse vermelhejat
+    - auéssem vermelhejat
+    - auéssetz vermelhejat
+    - auessen vermelhejat
+notes: ''

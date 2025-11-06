@@ -1,0 +1,105 @@
+verb: sospesar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - sospesi
+    - sospeses
+    - sospese
+    - sospesam
+    - sospesatz
+    - sospesen
+    passat compausat:
+    - è sospesat
+    - as sospesat
+    - a sospesat
+    - auem sospesat
+    - auetz sospesat
+    - an sospesat
+    imperfècte:
+    - sospesaua o sospesava
+    - sospesaues o sospesaves
+    - sospesaue o sospesave
+    - sospesàuem o sospesàvem
+    - sospesàuetz o sospesàvetz
+    - sospesauen o sospesaven
+    plus-que-perfècte:
+    - auia sospesat
+    - auies sospesat
+    - auie sospesat
+    - auíem sospesat
+    - auíetz sospesat
+    - auien sospesat
+    preterit:
+    - sospesè
+    - sospesès o sospesères
+    - sospesèc
+    - sospesèrem
+    - sospesèretz
+    - sospesèren
+    preterit anterior:
+    - auí sospesat
+    - auís sospesat
+    - auec sospesat
+    - auérem sospesat
+    - auéretz sospesat
+    - auren sospesat
+    futur:
+    - sospesarè
+    - sospesaràs
+    - sospesarà
+    - sospesaram
+    - sospesaratz
+    - sospesaràn
+    futur anterior:
+    - aurè sospesat
+    - auràs sospesat
+    - aurà sospesat
+    - aurem sospesat
+    - auretz sospesat
+    - auràn sospesat
+  subjunctiu:
+    present:
+    - sospesaria
+    - sospesaries
+    - sospesarie
+    - sospesaríem
+    - sospesaríetz
+    - sospesarien
+    passat compausat:
+    - auria sospesat
+    - auries sospesat
+    - aurie sospesat
+    - auríem sospesat
+    - auríetz sospesat
+    - aurien sospesat
+  imperatiu:
+    present:
+    - sospesa
+    - sospeses
+    - sospese
+    - sospesem
+    - sospesetz
+    - sospesen
+    passat compausat:
+    - aja sospesat
+    - ages sospesat
+    - age sospesat
+    - ajam sospesat
+    - ajatz sospesat
+    - agen sospesat
+    imperfècte:
+    - sospesèssa
+    - sospesèsses
+    - sospesèsse
+    - sospesèssem
+    - sospesèssetz
+    - sospesèssen
+    plus-que-perfècte:
+    - auessa sospesat
+    - auesses sospesat
+    - auesse sospesat
+    - auéssem sospesat
+    - auéssetz sospesat
+    - auessen sospesat
+notes: ''

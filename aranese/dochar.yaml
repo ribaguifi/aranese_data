@@ -1,0 +1,105 @@
+verb: dochar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - dochi
+    - doches
+    - doche
+    - docham
+    - dochatz
+    - dochen
+    passat compausat:
+    - è dochat
+    - as dochat
+    - a dochat
+    - auem dochat
+    - auetz dochat
+    - an dochat
+    imperfècte:
+    - dochaua o dochava
+    - dochaues o dochaves
+    - dochaue o dochave
+    - dochàuem o dochàvem
+    - dochàuetz o dochàvetz
+    - dochauen o dochaven
+    plus-que-perfècte:
+    - auia dochat
+    - auies dochat
+    - auie dochat
+    - auíem dochat
+    - auíetz dochat
+    - auien dochat
+    preterit:
+    - dochè
+    - dochès o dochères
+    - dochèc
+    - dochèrem
+    - dochèretz
+    - dochèren
+    preterit anterior:
+    - auí dochat
+    - auís dochat
+    - auec dochat
+    - auérem dochat
+    - auéretz dochat
+    - auren dochat
+    futur:
+    - docharè
+    - docharàs
+    - docharà
+    - docharam
+    - docharatz
+    - docharàn
+    futur anterior:
+    - aurè dochat
+    - auràs dochat
+    - aurà dochat
+    - aurem dochat
+    - auretz dochat
+    - auràn dochat
+  subjunctiu:
+    present:
+    - docharia
+    - docharies
+    - docharie
+    - docharíem
+    - docharíetz
+    - docharien
+    passat compausat:
+    - auria dochat
+    - auries dochat
+    - aurie dochat
+    - auríem dochat
+    - auríetz dochat
+    - aurien dochat
+  imperatiu:
+    present:
+    - docha
+    - doches
+    - doche
+    - dochem
+    - dochetz
+    - dochen
+    passat compausat:
+    - aja dochat
+    - ages dochat
+    - age dochat
+    - ajam dochat
+    - ajatz dochat
+    - agen dochat
+    imperfècte:
+    - dochèssa
+    - dochèsses
+    - dochèsse
+    - dochèssem
+    - dochèssetz
+    - dochèssen
+    plus-que-perfècte:
+    - auessa dochat
+    - auesses dochat
+    - auesse dochat
+    - auéssem dochat
+    - auéssetz dochat
+    - auessen dochat
+notes: ''

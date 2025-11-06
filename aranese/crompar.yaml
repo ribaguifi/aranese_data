@@ -1,0 +1,105 @@
+verb: crompar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - crompi
+    - crompes
+    - crompe
+    - crompam
+    - crompatz
+    - crompen
+    passat compausat:
+    - è crompat
+    - as crompat
+    - a crompat
+    - auem crompat
+    - auetz crompat
+    - an crompat
+    imperfècte:
+    - crompaua o crompava
+    - crompaues o crompaves
+    - crompaue o crompave
+    - crompàuem o crompàvem
+    - crompàuetz o crompàvetz
+    - crompauen o crompaven
+    plus-que-perfècte:
+    - auia crompat
+    - auies crompat
+    - auie crompat
+    - auíem crompat
+    - auíetz crompat
+    - auien crompat
+    preterit:
+    - crompè
+    - crompès o crompères
+    - crompèc
+    - crompèrem
+    - crompèretz
+    - crompèren
+    preterit anterior:
+    - auí crompat
+    - auís crompat
+    - auec crompat
+    - auérem crompat
+    - auéretz crompat
+    - auren crompat
+    futur:
+    - cromparè
+    - cromparàs
+    - cromparà
+    - cromparam
+    - cromparatz
+    - cromparàn
+    futur anterior:
+    - aurè crompat
+    - auràs crompat
+    - aurà crompat
+    - aurem crompat
+    - auretz crompat
+    - auràn crompat
+  subjunctiu:
+    present:
+    - cromparia
+    - cromparies
+    - cromparie
+    - cromparíem
+    - cromparíetz
+    - cromparien
+    passat compausat:
+    - auria crompat
+    - auries crompat
+    - aurie crompat
+    - auríem crompat
+    - auríetz crompat
+    - aurien crompat
+  imperatiu:
+    present:
+    - crompa
+    - crompes
+    - crompe
+    - crompem
+    - crompetz
+    - crompen
+    passat compausat:
+    - aja crompat
+    - ages crompat
+    - age crompat
+    - ajam crompat
+    - ajatz crompat
+    - agen crompat
+    imperfècte:
+    - crompèssa
+    - crompèsses
+    - crompèsse
+    - crompèssem
+    - crompèssetz
+    - crompèssen
+    plus-que-perfècte:
+    - auessa crompat
+    - auesses crompat
+    - auesse crompat
+    - auéssem crompat
+    - auéssetz crompat
+    - auessen crompat
+notes: ''

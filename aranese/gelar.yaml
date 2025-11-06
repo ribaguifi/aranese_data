@@ -1,0 +1,105 @@
+verb: gelar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - gèli
+    - gèles
+    - gèle
+    - gelam
+    - gelatz
+    - gèlen
+    passat compausat:
+    - è gelat
+    - as gelat
+    - a gelat
+    - auem gelat
+    - auetz gelat
+    - an gelat
+    imperfècte:
+    - gelaua o gelava
+    - gelaues o gelaves
+    - gelaue o gelave
+    - gelàuem o gelàvem
+    - gelàuetz o gelàvetz
+    - gelauen o gelaven
+    plus-que-perfècte:
+    - auia gelat
+    - auies gelat
+    - auie gelat
+    - auíem gelat
+    - auíetz gelat
+    - auien gelat
+    preterit:
+    - gelè
+    - gelès o gelères
+    - gelèc
+    - gelèrem
+    - gelèretz
+    - gelèren
+    preterit anterior:
+    - auí gelat
+    - auís gelat
+    - auec gelat
+    - auérem gelat
+    - auéretz gelat
+    - auren gelat
+    futur:
+    - gelarè
+    - gelaràs
+    - gelarà
+    - gelaram
+    - gelaratz
+    - gelaràn
+    futur anterior:
+    - aurè gelat
+    - auràs gelat
+    - aurà gelat
+    - aurem gelat
+    - auretz gelat
+    - auràn gelat
+  subjunctiu:
+    present:
+    - gelaria
+    - gelaries
+    - gelarie
+    - gelaríem
+    - gelaríetz
+    - gelarien
+    passat compausat:
+    - auria gelat
+    - auries gelat
+    - aurie gelat
+    - auríem gelat
+    - auríetz gelat
+    - aurien gelat
+  imperatiu:
+    present:
+    - gèla
+    - gèles
+    - gèle
+    - gelem
+    - geletz
+    - gèlen
+    passat compausat:
+    - aja gelat
+    - ages gelat
+    - age gelat
+    - ajam gelat
+    - ajatz gelat
+    - agen gelat
+    imperfècte:
+    - gelèssa
+    - gelèsses
+    - gelèsse
+    - gelèssem
+    - gelèssetz
+    - gelèssen
+    plus-que-perfècte:
+    - auessa gelat
+    - auesses gelat
+    - auesse gelat
+    - auéssem gelat
+    - auéssetz gelat
+    - auessen gelat
+notes: ''

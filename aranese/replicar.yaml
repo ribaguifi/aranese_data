@@ -1,0 +1,105 @@
+verb: replicar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - repliqui
+    - repliques
+    - replique
+    - replicam
+    - replicatz
+    - repliquen
+    passat compausat:
+    - è replicat
+    - as replicat
+    - a replicat
+    - auem replicat
+    - auetz replicat
+    - an replicat
+    imperfècte:
+    - replicaua o replicava
+    - replicaues o replicaves
+    - replicaue o replicave
+    - replicàuem o replicàvem
+    - replicàuetz o replicàvetz
+    - replicauen o replicaven
+    plus-que-perfècte:
+    - auia replicat
+    - auies replicat
+    - auie replicat
+    - auíem replicat
+    - auíetz replicat
+    - auien replicat
+    preterit:
+    - repliquè
+    - repliquès o repliquères
+    - repliquèc
+    - repliquèrem
+    - repliquèretz
+    - repliquèren
+    preterit anterior:
+    - auí replicat
+    - auís replicat
+    - auec replicat
+    - auérem replicat
+    - auéretz replicat
+    - auren replicat
+    futur:
+    - replicarè
+    - replicaràs
+    - replicarà
+    - replicaram
+    - replicaratz
+    - replicaràn
+    futur anterior:
+    - aurè replicat
+    - auràs replicat
+    - aurà replicat
+    - aurem replicat
+    - auretz replicat
+    - auràn replicat
+  subjunctiu:
+    present:
+    - replicaria
+    - replicaries
+    - replicarie
+    - replicaríem
+    - replicaríetz
+    - replicarien
+    passat compausat:
+    - auria replicat
+    - auries replicat
+    - aurie replicat
+    - auríem replicat
+    - auríetz replicat
+    - aurien replicat
+  imperatiu:
+    present:
+    - replica
+    - repliques
+    - replique
+    - repliquem
+    - repliquetz
+    - repliquen
+    passat compausat:
+    - aja replicat
+    - ages replicat
+    - age replicat
+    - ajam replicat
+    - ajatz replicat
+    - agen replicat
+    imperfècte:
+    - repliquèssa
+    - repliquèsses
+    - repliquèsse
+    - repliquèssem
+    - repliquèssetz
+    - repliquèssen
+    plus-que-perfècte:
+    - auessa replicat
+    - auesses replicat
+    - auesse replicat
+    - auéssem replicat
+    - auéssetz replicat
+    - auessen replicat
+notes: ''

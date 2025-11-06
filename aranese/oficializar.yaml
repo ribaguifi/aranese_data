@@ -1,0 +1,105 @@
+verb: oficializar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - oficializi
+    - oficializes
+    - oficialize
+    - oficializam
+    - oficializatz
+    - oficializen
+    passat compausat:
+    - è oficializat
+    - as oficializat
+    - a oficializat
+    - auem oficializat
+    - auetz oficializat
+    - an oficializat
+    imperfècte:
+    - oficializaua o oficializava
+    - oficializaues o oficializaves
+    - oficializaue o oficializave
+    - oficializàuem o oficializàvem
+    - oficializàuetz o oficializàvetz
+    - oficializauen o oficializaven
+    plus-que-perfècte:
+    - auia oficializat
+    - auies oficializat
+    - auie oficializat
+    - auíem oficializat
+    - auíetz oficializat
+    - auien oficializat
+    preterit:
+    - oficializè
+    - oficializès o oficializères
+    - oficializèc
+    - oficializèrem
+    - oficializèretz
+    - oficializèren
+    preterit anterior:
+    - auí oficializat
+    - auís oficializat
+    - auec oficializat
+    - auérem oficializat
+    - auéretz oficializat
+    - auren oficializat
+    futur:
+    - oficializarè
+    - oficializaràs
+    - oficializarà
+    - oficializaram
+    - oficializaratz
+    - oficializaràn
+    futur anterior:
+    - aurè oficializat
+    - auràs oficializat
+    - aurà oficializat
+    - aurem oficializat
+    - auretz oficializat
+    - auràn oficializat
+  subjunctiu:
+    present:
+    - oficializaria
+    - oficializaries
+    - oficializarie
+    - oficializaríem
+    - oficializaríetz
+    - oficializarien
+    passat compausat:
+    - auria oficializat
+    - auries oficializat
+    - aurie oficializat
+    - auríem oficializat
+    - auríetz oficializat
+    - aurien oficializat
+  imperatiu:
+    present:
+    - oficializa
+    - oficializes
+    - oficialize
+    - oficializem
+    - oficializetz
+    - oficializen
+    passat compausat:
+    - aja oficializat
+    - ages oficializat
+    - age oficializat
+    - ajam oficializat
+    - ajatz oficializat
+    - agen oficializat
+    imperfècte:
+    - oficializèssa
+    - oficializèsses
+    - oficializèsse
+    - oficializèssem
+    - oficializèssetz
+    - oficializèssen
+    plus-que-perfècte:
+    - auessa oficializat
+    - auesses oficializat
+    - auesse oficializat
+    - auéssem oficializat
+    - auéssetz oficializat
+    - auessen oficializat
+notes: ''

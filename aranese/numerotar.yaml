@@ -1,0 +1,105 @@
+verb: numerotar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - numeròti
+    - numeròtes
+    - numeròte
+    - numerotam
+    - numerotatz
+    - numeròten
+    passat compausat:
+    - è numerotat
+    - as numerotat
+    - a numerotat
+    - auem numerotat
+    - auetz numerotat
+    - an numerotat
+    imperfècte:
+    - numerotaua o numerotava
+    - numerotaues o numerotaves
+    - numerotaue o numerotave
+    - numerotàuem o numerotàvem
+    - numerotàuetz o numerotàvetz
+    - numerotauen o numerotaven
+    plus-que-perfècte:
+    - auia numerotat
+    - auies numerotat
+    - auie numerotat
+    - auíem numerotat
+    - auíetz numerotat
+    - auien numerotat
+    preterit:
+    - numerotè
+    - numerotès o numerotères
+    - numerotèc
+    - numerotèrem
+    - numerotèretz
+    - numerotèren
+    preterit anterior:
+    - auí numerotat
+    - auís numerotat
+    - auec numerotat
+    - auérem numerotat
+    - auéretz numerotat
+    - auren numerotat
+    futur:
+    - numerotarè
+    - numerotaràs
+    - numerotarà
+    - numerotaram
+    - numerotaratz
+    - numerotaràn
+    futur anterior:
+    - aurè numerotat
+    - auràs numerotat
+    - aurà numerotat
+    - aurem numerotat
+    - auretz numerotat
+    - auràn numerotat
+  subjunctiu:
+    present:
+    - numerotaria
+    - numerotaries
+    - numerotarie
+    - numerotaríem
+    - numerotaríetz
+    - numerotarien
+    passat compausat:
+    - auria numerotat
+    - auries numerotat
+    - aurie numerotat
+    - auríem numerotat
+    - auríetz numerotat
+    - aurien numerotat
+  imperatiu:
+    present:
+    - numeròta
+    - numeròtes
+    - numeròte
+    - numerotem
+    - numerotetz
+    - numeròten
+    passat compausat:
+    - aja numerotat
+    - ages numerotat
+    - age numerotat
+    - ajam numerotat
+    - ajatz numerotat
+    - agen numerotat
+    imperfècte:
+    - numerotèssa
+    - numerotèsses
+    - numerotèsse
+    - numerotèssem
+    - numerotèssetz
+    - numerotèssen
+    plus-que-perfècte:
+    - auessa numerotat
+    - auesses numerotat
+    - auesse numerotat
+    - auéssem numerotat
+    - auéssetz numerotat
+    - auessen numerotat
+notes: ''

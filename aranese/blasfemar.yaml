@@ -1,0 +1,105 @@
+verb: blasfemar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - blasfèmi
+    - blasfèmes
+    - blasfème
+    - blasfemam
+    - blasfematz
+    - blasfèmen
+    passat compausat:
+    - è blasfemat
+    - as blasfemat
+    - a blasfemat
+    - auem blasfemat
+    - auetz blasfemat
+    - an blasfemat
+    imperfècte:
+    - blasfemaua o blasfemava
+    - blasfemaues o blasfemaves
+    - blasfemaue o blasfemave
+    - blasfemàuem o blasfemàvem
+    - blasfemàuetz o blasfemàvetz
+    - blasfemauen o blasfemaven
+    plus-que-perfècte:
+    - auia blasfemat
+    - auies blasfemat
+    - auie blasfemat
+    - auíem blasfemat
+    - auíetz blasfemat
+    - auien blasfemat
+    preterit:
+    - blasfemè
+    - blasfemès o blasfemères
+    - blasfemèc
+    - blasfemèrem
+    - blasfemèretz
+    - blasfemèren
+    preterit anterior:
+    - auí blasfemat
+    - auís blasfemat
+    - auec blasfemat
+    - auérem blasfemat
+    - auéretz blasfemat
+    - auren blasfemat
+    futur:
+    - blasfemarè
+    - blasfemaràs
+    - blasfemarà
+    - blasfemaram
+    - blasfemaratz
+    - blasfemaràn
+    futur anterior:
+    - aurè blasfemat
+    - auràs blasfemat
+    - aurà blasfemat
+    - aurem blasfemat
+    - auretz blasfemat
+    - auràn blasfemat
+  subjunctiu:
+    present:
+    - blasfemaria
+    - blasfemaries
+    - blasfemarie
+    - blasfemaríem
+    - blasfemaríetz
+    - blasfemarien
+    passat compausat:
+    - auria blasfemat
+    - auries blasfemat
+    - aurie blasfemat
+    - auríem blasfemat
+    - auríetz blasfemat
+    - aurien blasfemat
+  imperatiu:
+    present:
+    - blasfèma
+    - blasfèmes
+    - blasfème
+    - blasfemem
+    - blasfemetz
+    - blasfèmen
+    passat compausat:
+    - aja blasfemat
+    - ages blasfemat
+    - age blasfemat
+    - ajam blasfemat
+    - ajatz blasfemat
+    - agen blasfemat
+    imperfècte:
+    - blasfemèssa
+    - blasfemèsses
+    - blasfemèsse
+    - blasfemèssem
+    - blasfemèssetz
+    - blasfemèssen
+    plus-que-perfècte:
+    - auessa blasfemat
+    - auesses blasfemat
+    - auesse blasfemat
+    - auéssem blasfemat
+    - auéssetz blasfemat
+    - auessen blasfemat
+notes: ''

@@ -1,0 +1,105 @@
+verb: portar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pòrti
+    - pòrtes
+    - pòrte
+    - portam
+    - portatz
+    - pòrten
+    passat compausat:
+    - è portat
+    - as portat
+    - a portat
+    - auem portat
+    - auetz portat
+    - an portat
+    imperfècte:
+    - portaua o portava
+    - portaues o portaves
+    - portaue o portave
+    - portàuem o portàvem
+    - portàuetz o portàvetz
+    - portauen o portaven
+    plus-que-perfècte:
+    - auia portat
+    - auies portat
+    - auie portat
+    - auíem portat
+    - auíetz portat
+    - auien portat
+    preterit:
+    - portè
+    - portès o portères
+    - portèc
+    - portèrem
+    - portèretz
+    - portèren
+    preterit anterior:
+    - auí portat
+    - auís portat
+    - auec portat
+    - auérem portat
+    - auéretz portat
+    - auren portat
+    futur:
+    - portarè
+    - portaràs
+    - portarà
+    - portaram
+    - portaratz
+    - portaràn
+    futur anterior:
+    - aurè portat
+    - auràs portat
+    - aurà portat
+    - aurem portat
+    - auretz portat
+    - auràn portat
+  subjunctiu:
+    present:
+    - portaria
+    - portaries
+    - portarie
+    - portaríem
+    - portaríetz
+    - portarien
+    passat compausat:
+    - auria portat
+    - auries portat
+    - aurie portat
+    - auríem portat
+    - auríetz portat
+    - aurien portat
+  imperatiu:
+    present:
+    - pòrta
+    - pòrtes
+    - pòrte
+    - portem
+    - portetz
+    - pòrten
+    passat compausat:
+    - aja portat
+    - ages portat
+    - age portat
+    - ajam portat
+    - ajatz portat
+    - agen portat
+    imperfècte:
+    - portèssa
+    - portèsses
+    - portèsse
+    - portèssem
+    - portèssetz
+    - portèssen
+    plus-que-perfècte:
+    - auessa portat
+    - auesses portat
+    - auesse portat
+    - auéssem portat
+    - auéssetz portat
+    - auessen portat
+notes: ''

@@ -1,0 +1,105 @@
+verb: estrénher
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - estrenhi
+    - estrenhes
+    - estrenh
+    - estrenhem
+    - estrenhetz
+    - estrenhen
+    passat compausat:
+    - è estrenhut
+    - as estrenhut
+    - a estrenhut
+    - auem estrenhut
+    - auetz estrenhut
+    - an estrenhut
+    imperfècte:
+    - estrenhia o estrenheva
+    - estrenhies o estrenheves
+    - estrenhie o estrenheve
+    - estrenhíem o estrenhévem
+    - estrenhíetz o estrenhévetz
+    - estrenhien o estrenheven
+    plus-que-perfècte:
+    - auia estrenhut
+    - auies estrenhut
+    - auie estrenhut
+    - auíem estrenhut
+    - auíetz estrenhut
+    - auien estrenhut
+    preterit:
+    - estrenhí
+    - estrenhís o estrenheres
+    - estrenhec
+    - estrenhérem
+    - estrenhéretz
+    - estrenhéren
+    preterit anterior:
+    - auí estrenhut
+    - auís estrenhut
+    - auec estrenhut
+    - auérem estrenhut
+    - auéretz estrenhut
+    - auren estrenhut
+    futur:
+    - estrenherè
+    - estrenheràs
+    - estrenherà
+    - estrenheram
+    - estrenheratz
+    - estrenheràn
+    futur anterior:
+    - aurè estrenhut
+    - auràs estrenhut
+    - aurà estrenhut
+    - aurem estrenhut
+    - auretz estrenhut
+    - auràn estrenhut
+  subjunctiu:
+    present:
+    - estrenheria
+    - estrenheries
+    - estrenherie
+    - estrenheríem
+    - estrenheríetz
+    - estrenherien
+    passat compausat:
+    - auria estrenhut
+    - auries estrenhut
+    - aurie estrenhut
+    - auríem estrenhut
+    - auríetz estrenhut
+    - aurien estrenhut
+  imperatiu:
+    present:
+    - estrenha
+    - estrenhes
+    - estrenhe
+    - estrenham
+    - estrenhatz
+    - estrenhen
+    passat compausat:
+    - aja estrenhut
+    - ages estrenhut
+    - age estrenhut
+    - ajam estrenhut
+    - ajatz estrenhut
+    - agen estrenhut
+    imperfècte:
+    - estrenhessa
+    - estrenhesses
+    - estrenhesse
+    - estrenhéssem
+    - estrenhéssetz
+    - estrenhessen
+    plus-que-perfècte:
+    - auessa estrenhut
+    - auesses estrenhut
+    - auesse estrenhut
+    - auéssem estrenhut
+    - auéssetz estrenhut
+    - auessen estrenhut
+notes: ''

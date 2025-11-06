@@ -1,0 +1,105 @@
+verb: incombir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - incombisqui
+    - incombisses
+    - incombís
+    - incombim
+    - incombitz
+    - incombissen
+    passat compausat:
+    - è incombit
+    - as incombit
+    - a incombit
+    - auem incombit
+    - auetz incombit
+    - an incombit
+    imperfècte:
+    - incombia o incombiva
+    - incombies o incombives
+    - incombie o incombive
+    - incombíem o incombívem
+    - incombíetz o incombívetz
+    - incombien o incombiven
+    plus-que-perfècte:
+    - auia incombit
+    - auies incombit
+    - auie incombit
+    - auíem incombit
+    - auíetz incombit
+    - auien incombit
+    preterit:
+    - incombí
+    - incombís o incombires
+    - incombic
+    - incombírem
+    - incombíretz
+    - incombiren
+    preterit anterior:
+    - auí incombit
+    - auís incombit
+    - auec incombit
+    - auérem incombit
+    - auéretz incombit
+    - auren incombit
+    futur:
+    - incombirè
+    - incombiràs
+    - incombirà
+    - incombiram
+    - incombiratz
+    - incombiràn
+    futur anterior:
+    - aurè incombit
+    - auràs incombit
+    - aurà incombit
+    - aurem incombit
+    - auretz incombit
+    - auràn incombit
+  subjunctiu:
+    present:
+    - incombiria
+    - incombiries
+    - incombirie
+    - incombiríem
+    - incombiríetz
+    - incombirien
+    passat compausat:
+    - auria incombit
+    - auries incombit
+    - aurie incombit
+    - auríem incombit
+    - auríetz incombit
+    - aurien incombit
+  imperatiu:
+    present:
+    - incombisca
+    - incombisques
+    - incombisque
+    - incombigam
+    - incombigatz
+    - incombisquen
+    passat compausat:
+    - aja incombit
+    - ages incombit
+    - age incombit
+    - ajam incombit
+    - ajatz incombit
+    - agen incombit
+    imperfècte:
+    - incombissa
+    - incombisses
+    - incombisse
+    - incombíssem
+    - incombíssetz
+    - incombissen
+    plus-que-perfècte:
+    - auessa incombit
+    - auesses incombit
+    - auesse incombit
+    - auéssem incombit
+    - auéssetz incombit
+    - auessen incombit
+notes: ''

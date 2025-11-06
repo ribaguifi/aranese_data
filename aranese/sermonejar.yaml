@@ -1,0 +1,105 @@
+verb: sermonejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - sermonegi
+    - sermoneges
+    - sermonege
+    - sermonejam
+    - sermonejatz
+    - sermonegen
+    passat compausat:
+    - è sermonejat
+    - as sermonejat
+    - a sermonejat
+    - auem sermonejat
+    - auetz sermonejat
+    - an sermonejat
+    imperfècte:
+    - sermonejaua o sermonejava
+    - sermonejaues o sermonejaves
+    - sermonejaue o sermonejave
+    - sermonejàuem o sermonejàvem
+    - sermonejàuetz o sermonejàvetz
+    - sermonejauen o sermonejaven
+    plus-que-perfècte:
+    - auia sermonejat
+    - auies sermonejat
+    - auie sermonejat
+    - auíem sermonejat
+    - auíetz sermonejat
+    - auien sermonejat
+    preterit:
+    - sermonegè
+    - sermonegès o sermonegères
+    - sermonegèc
+    - sermonegèrem
+    - sermonegèretz
+    - sermonegèren
+    preterit anterior:
+    - auí sermonejat
+    - auís sermonejat
+    - auec sermonejat
+    - auérem sermonejat
+    - auéretz sermonejat
+    - auren sermonejat
+    futur:
+    - sermonejarè
+    - sermonejaràs
+    - sermonejarà
+    - sermonejaram
+    - sermonejaratz
+    - sermonejaràn
+    futur anterior:
+    - aurè sermonejat
+    - auràs sermonejat
+    - aurà sermonejat
+    - aurem sermonejat
+    - auretz sermonejat
+    - auràn sermonejat
+  subjunctiu:
+    present:
+    - sermonejaria
+    - sermonejaries
+    - sermonejarie
+    - sermonejaríem
+    - sermonejaríetz
+    - sermonejarien
+    passat compausat:
+    - auria sermonejat
+    - auries sermonejat
+    - aurie sermonejat
+    - auríem sermonejat
+    - auríetz sermonejat
+    - aurien sermonejat
+  imperatiu:
+    present:
+    - sermoneja
+    - sermoneges
+    - sermonege
+    - sermonegem
+    - sermonegetz
+    - sermonegen
+    passat compausat:
+    - aja sermonejat
+    - ages sermonejat
+    - age sermonejat
+    - ajam sermonejat
+    - ajatz sermonejat
+    - agen sermonejat
+    imperfècte:
+    - sermonegèssa
+    - sermonegèsses
+    - sermonegèsse
+    - sermonegèssem
+    - sermonegèssetz
+    - sermonegèssen
+    plus-que-perfècte:
+    - auessa sermonejat
+    - auesses sermonejat
+    - auesse sermonejat
+    - auéssem sermonejat
+    - auéssetz sermonejat
+    - auessen sermonejat
+notes: ''

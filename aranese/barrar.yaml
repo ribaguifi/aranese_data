@@ -1,0 +1,105 @@
+verb: barrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - barri
+    - barres
+    - barre
+    - barram
+    - barratz
+    - barren
+    passat compausat:
+    - è barrat
+    - as barrat
+    - a barrat
+    - auem barrat
+    - auetz barrat
+    - an barrat
+    imperfècte:
+    - barraua o barrava
+    - barraues o barraves
+    - barraue o barrave
+    - barràuem o barràvem
+    - barràuetz o barràvetz
+    - barrauen o barraven
+    plus-que-perfècte:
+    - auia barrat
+    - auies barrat
+    - auie barrat
+    - auíem barrat
+    - auíetz barrat
+    - auien barrat
+    preterit:
+    - barrè
+    - barrès o barrères
+    - barrèc
+    - barrèrem
+    - barrèretz
+    - barrèren
+    preterit anterior:
+    - auí barrat
+    - auís barrat
+    - auec barrat
+    - auérem barrat
+    - auéretz barrat
+    - auren barrat
+    futur:
+    - barrarè
+    - barraràs
+    - barrarà
+    - barraram
+    - barraratz
+    - barraràn
+    futur anterior:
+    - aurè barrat
+    - auràs barrat
+    - aurà barrat
+    - aurem barrat
+    - auretz barrat
+    - auràn barrat
+  subjunctiu:
+    present:
+    - barraria
+    - barraries
+    - barrarie
+    - barraríem
+    - barraríetz
+    - barrarien
+    passat compausat:
+    - auria barrat
+    - auries barrat
+    - aurie barrat
+    - auríem barrat
+    - auríetz barrat
+    - aurien barrat
+  imperatiu:
+    present:
+    - barra
+    - barres
+    - barre
+    - barrem
+    - barretz
+    - barren
+    passat compausat:
+    - aja barrat
+    - ages barrat
+    - age barrat
+    - ajam barrat
+    - ajatz barrat
+    - agen barrat
+    imperfècte:
+    - barrèssa
+    - barrèsses
+    - barrèsse
+    - barrèssem
+    - barrèssetz
+    - barrèssen
+    plus-que-perfècte:
+    - auessa barrat
+    - auesses barrat
+    - auesse barrat
+    - auéssem barrat
+    - auéssetz barrat
+    - auessen barrat
+notes: ''

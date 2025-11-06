@@ -1,0 +1,105 @@
+verb: esclopejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - esclopegi
+    - esclopeges
+    - esclopege
+    - esclopejam
+    - esclopejatz
+    - esclopegen
+    passat compausat:
+    - è esclopejat
+    - as esclopejat
+    - a esclopejat
+    - auem esclopejat
+    - auetz esclopejat
+    - an esclopejat
+    imperfècte:
+    - esclopejaua o esclopejava
+    - esclopejaues o esclopejaves
+    - esclopejaue o esclopejave
+    - esclopejàuem o esclopejàvem
+    - esclopejàuetz o esclopejàvetz
+    - esclopejauen o esclopejaven
+    plus-que-perfècte:
+    - auia esclopejat
+    - auies esclopejat
+    - auie esclopejat
+    - auíem esclopejat
+    - auíetz esclopejat
+    - auien esclopejat
+    preterit:
+    - esclopegè
+    - esclopegès o esclopegères
+    - esclopegèc
+    - esclopegèrem
+    - esclopegèretz
+    - esclopegèren
+    preterit anterior:
+    - auí esclopejat
+    - auís esclopejat
+    - auec esclopejat
+    - auérem esclopejat
+    - auéretz esclopejat
+    - auren esclopejat
+    futur:
+    - esclopejarè
+    - esclopejaràs
+    - esclopejarà
+    - esclopejaram
+    - esclopejaratz
+    - esclopejaràn
+    futur anterior:
+    - aurè esclopejat
+    - auràs esclopejat
+    - aurà esclopejat
+    - aurem esclopejat
+    - auretz esclopejat
+    - auràn esclopejat
+  subjunctiu:
+    present:
+    - esclopejaria
+    - esclopejaries
+    - esclopejarie
+    - esclopejaríem
+    - esclopejaríetz
+    - esclopejarien
+    passat compausat:
+    - auria esclopejat
+    - auries esclopejat
+    - aurie esclopejat
+    - auríem esclopejat
+    - auríetz esclopejat
+    - aurien esclopejat
+  imperatiu:
+    present:
+    - esclopeja
+    - esclopeges
+    - esclopege
+    - esclopegem
+    - esclopegetz
+    - esclopegen
+    passat compausat:
+    - aja esclopejat
+    - ages esclopejat
+    - age esclopejat
+    - ajam esclopejat
+    - ajatz esclopejat
+    - agen esclopejat
+    imperfècte:
+    - esclopegèssa
+    - esclopegèsses
+    - esclopegèsse
+    - esclopegèssem
+    - esclopegèssetz
+    - esclopegèssen
+    plus-que-perfècte:
+    - auessa esclopejat
+    - auesses esclopejat
+    - auesse esclopejat
+    - auéssem esclopejat
+    - auéssetz esclopejat
+    - auessen esclopejat
+notes: ''

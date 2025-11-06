@@ -1,0 +1,105 @@
+verb: pompar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pompi
+    - pompes
+    - pompe
+    - pompam
+    - pompatz
+    - pompen
+    passat compausat:
+    - è pompat
+    - as pompat
+    - a pompat
+    - auem pompat
+    - auetz pompat
+    - an pompat
+    imperfècte:
+    - pompaua o pompava
+    - pompaues o pompaves
+    - pompaue o pompave
+    - pompàuem o pompàvem
+    - pompàuetz o pompàvetz
+    - pompauen o pompaven
+    plus-que-perfècte:
+    - auia pompat
+    - auies pompat
+    - auie pompat
+    - auíem pompat
+    - auíetz pompat
+    - auien pompat
+    preterit:
+    - pompè
+    - pompès o pompères
+    - pompèc
+    - pompèrem
+    - pompèretz
+    - pompèren
+    preterit anterior:
+    - auí pompat
+    - auís pompat
+    - auec pompat
+    - auérem pompat
+    - auéretz pompat
+    - auren pompat
+    futur:
+    - pomparè
+    - pomparàs
+    - pomparà
+    - pomparam
+    - pomparatz
+    - pomparàn
+    futur anterior:
+    - aurè pompat
+    - auràs pompat
+    - aurà pompat
+    - aurem pompat
+    - auretz pompat
+    - auràn pompat
+  subjunctiu:
+    present:
+    - pomparia
+    - pomparies
+    - pomparie
+    - pomparíem
+    - pomparíetz
+    - pomparien
+    passat compausat:
+    - auria pompat
+    - auries pompat
+    - aurie pompat
+    - auríem pompat
+    - auríetz pompat
+    - aurien pompat
+  imperatiu:
+    present:
+    - pompa
+    - pompes
+    - pompe
+    - pompem
+    - pompetz
+    - pompen
+    passat compausat:
+    - aja pompat
+    - ages pompat
+    - age pompat
+    - ajam pompat
+    - ajatz pompat
+    - agen pompat
+    imperfècte:
+    - pompèssa
+    - pompèsses
+    - pompèsse
+    - pompèssem
+    - pompèssetz
+    - pompèssen
+    plus-que-perfècte:
+    - auessa pompat
+    - auesses pompat
+    - auesse pompat
+    - auéssem pompat
+    - auéssetz pompat
+    - auessen pompat
+notes: ''

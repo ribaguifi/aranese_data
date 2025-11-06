@@ -1,0 +1,105 @@
+verb: aconselhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aconselhi
+    - aconselhes
+    - aconselhe
+    - aconselham
+    - aconselhatz
+    - aconselhen
+    passat compausat:
+    - è aconselhat
+    - as aconselhat
+    - a aconselhat
+    - auem aconselhat
+    - auetz aconselhat
+    - an aconselhat
+    imperfècte:
+    - aconselhaua o aconselhava
+    - aconselhaues o aconselhaves
+    - aconselhaue o aconselhave
+    - aconselhàuem o aconselhàvem
+    - aconselhàuetz o aconselhàvetz
+    - aconselhauen o aconselhaven
+    plus-que-perfècte:
+    - auia aconselhat
+    - auies aconselhat
+    - auie aconselhat
+    - auíem aconselhat
+    - auíetz aconselhat
+    - auien aconselhat
+    preterit:
+    - aconselhè
+    - aconselhès o aconselhères
+    - aconselhèc
+    - aconselhèrem
+    - aconselhèretz
+    - aconselhèren
+    preterit anterior:
+    - auí aconselhat
+    - auís aconselhat
+    - auec aconselhat
+    - auérem aconselhat
+    - auéretz aconselhat
+    - auren aconselhat
+    futur:
+    - aconselharè
+    - aconselharàs
+    - aconselharà
+    - aconselharam
+    - aconselharatz
+    - aconselharàn
+    futur anterior:
+    - aurè aconselhat
+    - auràs aconselhat
+    - aurà aconselhat
+    - aurem aconselhat
+    - auretz aconselhat
+    - auràn aconselhat
+  subjunctiu:
+    present:
+    - aconselharia
+    - aconselharies
+    - aconselharie
+    - aconselharíem
+    - aconselharíetz
+    - aconselharien
+    passat compausat:
+    - auria aconselhat
+    - auries aconselhat
+    - aurie aconselhat
+    - auríem aconselhat
+    - auríetz aconselhat
+    - aurien aconselhat
+  imperatiu:
+    present:
+    - aconselha
+    - aconselhes
+    - aconselhe
+    - aconselhem
+    - aconselhetz
+    - aconselhen
+    passat compausat:
+    - aja aconselhat
+    - ages aconselhat
+    - age aconselhat
+    - ajam aconselhat
+    - ajatz aconselhat
+    - agen aconselhat
+    imperfècte:
+    - aconselhèssa
+    - aconselhèsses
+    - aconselhèsse
+    - aconselhèssem
+    - aconselhèssetz
+    - aconselhèssen
+    plus-que-perfècte:
+    - auessa aconselhat
+    - auesses aconselhat
+    - auesse aconselhat
+    - auéssem aconselhat
+    - auéssetz aconselhat
+    - auessen aconselhat
+notes: ''

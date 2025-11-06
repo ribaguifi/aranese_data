@@ -1,0 +1,105 @@
+verb: ahiscar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ahisqui
+    - ahisques
+    - ahisque
+    - ahiscam
+    - ahiscatz
+    - ahisquen
+    passat compausat:
+    - è ahiscat
+    - as ahiscat
+    - a ahiscat
+    - auem ahiscat
+    - auetz ahiscat
+    - an ahiscat
+    imperfècte:
+    - ahiscaua o ahiscava
+    - ahiscaues o ahiscaves
+    - ahiscaue o ahiscave
+    - ahiscàuem o ahiscàvem
+    - ahiscàuetz o ahiscàvetz
+    - ahiscauen o ahiscaven
+    plus-que-perfècte:
+    - auia ahiscat
+    - auies ahiscat
+    - auie ahiscat
+    - auíem ahiscat
+    - auíetz ahiscat
+    - auien ahiscat
+    preterit:
+    - ahisquè
+    - ahisquès o ahisquères
+    - ahisquèc
+    - ahisquèrem
+    - ahisquèretz
+    - ahisquèren
+    preterit anterior:
+    - auí ahiscat
+    - auís ahiscat
+    - auec ahiscat
+    - auérem ahiscat
+    - auéretz ahiscat
+    - auren ahiscat
+    futur:
+    - ahiscarè
+    - ahiscaràs
+    - ahiscarà
+    - ahiscaram
+    - ahiscaratz
+    - ahiscaràn
+    futur anterior:
+    - aurè ahiscat
+    - auràs ahiscat
+    - aurà ahiscat
+    - aurem ahiscat
+    - auretz ahiscat
+    - auràn ahiscat
+  subjunctiu:
+    present:
+    - ahiscaria
+    - ahiscaries
+    - ahiscarie
+    - ahiscaríem
+    - ahiscaríetz
+    - ahiscarien
+    passat compausat:
+    - auria ahiscat
+    - auries ahiscat
+    - aurie ahiscat
+    - auríem ahiscat
+    - auríetz ahiscat
+    - aurien ahiscat
+  imperatiu:
+    present:
+    - ahisca
+    - ahisques
+    - ahisque
+    - ahisquem
+    - ahisquetz
+    - ahisquen
+    passat compausat:
+    - aja ahiscat
+    - ages ahiscat
+    - age ahiscat
+    - ajam ahiscat
+    - ajatz ahiscat
+    - agen ahiscat
+    imperfècte:
+    - ahisquèssa
+    - ahisquèsses
+    - ahisquèsse
+    - ahisquèssem
+    - ahisquèssetz
+    - ahisquèssen
+    plus-que-perfècte:
+    - auessa ahiscat
+    - auesses ahiscat
+    - auesse ahiscat
+    - auéssem ahiscat
+    - auéssetz ahiscat
+    - auessen ahiscat
+notes: ''

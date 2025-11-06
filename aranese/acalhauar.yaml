@@ -1,0 +1,105 @@
+verb: acalhauar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - acalhaui
+    - acalhaues
+    - acalhaue
+    - acalhauam
+    - acalhauatz
+    - acalhauen
+    passat compausat:
+    - è acalhauat
+    - as acalhauat
+    - a acalhauat
+    - auem acalhauat
+    - auetz acalhauat
+    - an acalhauat
+    imperfècte:
+    - acalhauaua o acalhauava
+    - acalhauaues o acalhauaves
+    - acalhauaue o acalhauave
+    - acalhauàuem o acalhauàvem
+    - acalhauàuetz o acalhauàvetz
+    - acalhauauen o acalhauaven
+    plus-que-perfècte:
+    - auia acalhauat
+    - auies acalhauat
+    - auie acalhauat
+    - auíem acalhauat
+    - auíetz acalhauat
+    - auien acalhauat
+    preterit:
+    - acalhauè
+    - acalhauès o acalhauères
+    - acalhauèc
+    - acalhauèrem
+    - acalhauèretz
+    - acalhauèren
+    preterit anterior:
+    - auí acalhauat
+    - auís acalhauat
+    - auec acalhauat
+    - auérem acalhauat
+    - auéretz acalhauat
+    - auren acalhauat
+    futur:
+    - acalhauarè
+    - acalhauaràs
+    - acalhauarà
+    - acalhauaram
+    - acalhauaratz
+    - acalhauaràn
+    futur anterior:
+    - aurè acalhauat
+    - auràs acalhauat
+    - aurà acalhauat
+    - aurem acalhauat
+    - auretz acalhauat
+    - auràn acalhauat
+  subjunctiu:
+    present:
+    - acalhauaria
+    - acalhauaries
+    - acalhauarie
+    - acalhauaríem
+    - acalhauaríetz
+    - acalhauarien
+    passat compausat:
+    - auria acalhauat
+    - auries acalhauat
+    - aurie acalhauat
+    - auríem acalhauat
+    - auríetz acalhauat
+    - aurien acalhauat
+  imperatiu:
+    present:
+    - acalhaua
+    - acalhaues
+    - acalhaue
+    - acalhauem
+    - acalhauetz
+    - acalhauen
+    passat compausat:
+    - aja acalhauat
+    - ages acalhauat
+    - age acalhauat
+    - ajam acalhauat
+    - ajatz acalhauat
+    - agen acalhauat
+    imperfècte:
+    - acalhauèssa
+    - acalhauèsses
+    - acalhauèsse
+    - acalhauèssem
+    - acalhauèssetz
+    - acalhauèssen
+    plus-que-perfècte:
+    - auessa acalhauat
+    - auesses acalhauat
+    - auesse acalhauat
+    - auéssem acalhauat
+    - auéssetz acalhauat
+    - auessen acalhauat
+notes: ''

@@ -1,0 +1,105 @@
+verb: formar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - formi
+    - formes
+    - forme
+    - formam
+    - formatz
+    - formen
+    passat compausat:
+    - è format
+    - as format
+    - a format
+    - auem format
+    - auetz format
+    - an format
+    imperfècte:
+    - formaua o formava
+    - formaues o formaves
+    - formaue o formave
+    - formàuem o formàvem
+    - formàuetz o formàvetz
+    - formauen o formaven
+    plus-que-perfècte:
+    - auia format
+    - auies format
+    - auie format
+    - auíem format
+    - auíetz format
+    - auien format
+    preterit:
+    - formè
+    - formès o formères
+    - formèc
+    - formèrem
+    - formèretz
+    - formèren
+    preterit anterior:
+    - auí format
+    - auís format
+    - auec format
+    - auérem format
+    - auéretz format
+    - auren format
+    futur:
+    - formarè
+    - formaràs
+    - formarà
+    - formaram
+    - formaratz
+    - formaràn
+    futur anterior:
+    - aurè format
+    - auràs format
+    - aurà format
+    - aurem format
+    - auretz format
+    - auràn format
+  subjunctiu:
+    present:
+    - formaria
+    - formaries
+    - formarie
+    - formaríem
+    - formaríetz
+    - formarien
+    passat compausat:
+    - auria format
+    - auries format
+    - aurie format
+    - auríem format
+    - auríetz format
+    - aurien format
+  imperatiu:
+    present:
+    - forma
+    - formes
+    - forme
+    - formem
+    - formetz
+    - formen
+    passat compausat:
+    - aja format
+    - ages format
+    - age format
+    - ajam format
+    - ajatz format
+    - agen format
+    imperfècte:
+    - formèssa
+    - formèsses
+    - formèsse
+    - formèssem
+    - formèssetz
+    - formèssen
+    plus-que-perfècte:
+    - auessa format
+    - auesses format
+    - auesse format
+    - auéssem format
+    - auéssetz format
+    - auessen format
+notes: ''

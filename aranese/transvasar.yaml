@@ -1,0 +1,105 @@
+verb: transvasar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - transvasi
+    - transvases
+    - transvase
+    - transvasam
+    - transvasatz
+    - transvasen
+    passat compausat:
+    - è transvasat
+    - as transvasat
+    - a transvasat
+    - auem transvasat
+    - auetz transvasat
+    - an transvasat
+    imperfècte:
+    - transvasaua o transvasava
+    - transvasaues o transvasaves
+    - transvasaue o transvasave
+    - transvasàuem o transvasàvem
+    - transvasàuetz o transvasàvetz
+    - transvasauen o transvasaven
+    plus-que-perfècte:
+    - auia transvasat
+    - auies transvasat
+    - auie transvasat
+    - auíem transvasat
+    - auíetz transvasat
+    - auien transvasat
+    preterit:
+    - transvasè
+    - transvasès o transvasères
+    - transvasèc
+    - transvasèrem
+    - transvasèretz
+    - transvasèren
+    preterit anterior:
+    - auí transvasat
+    - auís transvasat
+    - auec transvasat
+    - auérem transvasat
+    - auéretz transvasat
+    - auren transvasat
+    futur:
+    - transvasarè
+    - transvasaràs
+    - transvasarà
+    - transvasaram
+    - transvasaratz
+    - transvasaràn
+    futur anterior:
+    - aurè transvasat
+    - auràs transvasat
+    - aurà transvasat
+    - aurem transvasat
+    - auretz transvasat
+    - auràn transvasat
+  subjunctiu:
+    present:
+    - transvasaria
+    - transvasaries
+    - transvasarie
+    - transvasaríem
+    - transvasaríetz
+    - transvasarien
+    passat compausat:
+    - auria transvasat
+    - auries transvasat
+    - aurie transvasat
+    - auríem transvasat
+    - auríetz transvasat
+    - aurien transvasat
+  imperatiu:
+    present:
+    - transvasa
+    - transvases
+    - transvase
+    - transvasem
+    - transvasetz
+    - transvasen
+    passat compausat:
+    - aja transvasat
+    - ages transvasat
+    - age transvasat
+    - ajam transvasat
+    - ajatz transvasat
+    - agen transvasat
+    imperfècte:
+    - transvasèssa
+    - transvasèsses
+    - transvasèsse
+    - transvasèssem
+    - transvasèssetz
+    - transvasèssen
+    plus-que-perfècte:
+    - auessa transvasat
+    - auesses transvasat
+    - auesse transvasat
+    - auéssem transvasat
+    - auéssetz transvasat
+    - auessen transvasat
+notes: ''

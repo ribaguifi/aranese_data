@@ -1,0 +1,105 @@
+verb: adoptar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - adòpti
+    - adòptes
+    - adòpte
+    - adoptam
+    - adoptatz
+    - adòpten
+    passat compausat:
+    - è adoptat
+    - as adoptat
+    - a adoptat
+    - auem adoptat
+    - auetz adoptat
+    - an adoptat
+    imperfècte:
+    - adoptaua o adoptava
+    - adoptaues o adoptaves
+    - adoptaue o adoptave
+    - adoptàuem o adoptàvem
+    - adoptàuetz o adoptàvetz
+    - adoptauen o adoptaven
+    plus-que-perfècte:
+    - auia adoptat
+    - auies adoptat
+    - auie adoptat
+    - auíem adoptat
+    - auíetz adoptat
+    - auien adoptat
+    preterit:
+    - adoptè
+    - adoptès o adoptères
+    - adoptèc
+    - adoptèrem
+    - adoptèretz
+    - adoptèren
+    preterit anterior:
+    - auí adoptat
+    - auís adoptat
+    - auec adoptat
+    - auérem adoptat
+    - auéretz adoptat
+    - auren adoptat
+    futur:
+    - adoptarè
+    - adoptaràs
+    - adoptarà
+    - adoptaram
+    - adoptaratz
+    - adoptaràn
+    futur anterior:
+    - aurè adoptat
+    - auràs adoptat
+    - aurà adoptat
+    - aurem adoptat
+    - auretz adoptat
+    - auràn adoptat
+  subjunctiu:
+    present:
+    - adoptaria
+    - adoptaries
+    - adoptarie
+    - adoptaríem
+    - adoptaríetz
+    - adoptarien
+    passat compausat:
+    - auria adoptat
+    - auries adoptat
+    - aurie adoptat
+    - auríem adoptat
+    - auríetz adoptat
+    - aurien adoptat
+  imperatiu:
+    present:
+    - adòpta
+    - adòptes
+    - adòpte
+    - adoptem
+    - adoptetz
+    - adòpten
+    passat compausat:
+    - aja adoptat
+    - ages adoptat
+    - age adoptat
+    - ajam adoptat
+    - ajatz adoptat
+    - agen adoptat
+    imperfècte:
+    - adoptèssa
+    - adoptèsses
+    - adoptèsse
+    - adoptèssem
+    - adoptèssetz
+    - adoptèssen
+    plus-que-perfècte:
+    - auessa adoptat
+    - auesses adoptat
+    - auesse adoptat
+    - auéssem adoptat
+    - auéssetz adoptat
+    - auessen adoptat
+notes: ''

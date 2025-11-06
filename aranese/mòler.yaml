@@ -1,0 +1,105 @@
+verb: mòler
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - mòli o mòlgui
+    - mòles
+    - mòl
+    - molem
+    - moletz
+    - mòlen
+    passat compausat:
+    - è molut o molgut
+    - as molut o molgut
+    - a molut o molgut
+    - auem molut o molgut
+    - auetz molut o molgut
+    - an molut o molgut
+    imperfècte:
+    - molia o moleva
+    - molies o moleves
+    - molie o moleve
+    - molíem o molévem
+    - molíetz o molévetz
+    - molien o moleven
+    plus-que-perfècte:
+    - auia molut o molgut
+    - auies molut o molgut
+    - auie molut o molgut
+    - auíem molut o molgut
+    - auíetz molut o molgut
+    - auien molut o molgut
+    preterit:
+    - molí
+    - molís o moleres
+    - molec
+    - molérem
+    - moléretz
+    - moleren
+    preterit anterior:
+    - auí molut o molgut
+    - auís molut o molgut
+    - auec molut o molgut
+    - auérem molut o molgut
+    - auéretz molut o molgut
+    - auren molut o molgut
+    futur:
+    - molerè
+    - moleràs
+    - molerà
+    - moleram
+    - moleratz
+    - moleràn
+    futur anterior:
+    - aurè molut o molgut
+    - auràs molut o molgut
+    - aurà molut o molgut
+    - aurem molut o molgut
+    - auretz molut o molgut
+    - auràn molut o molgut
+  subjunctiu:
+    present:
+    - moleria
+    - moleries
+    - molerie
+    - moleríem
+    - moleríetz
+    - molerien
+    passat compausat:
+    - auria molut o molgut
+    - auries molut o molgut
+    - aurie molut o molgut
+    - auríem molut o molgut
+    - auríetz molut o molgut
+    - aurien molut o molgut
+  imperatiu:
+    present:
+    - mòla o mòlga
+    - mòles o mòlgues
+    - mòle o mòlgue
+    - molam o molgam
+    - molatz o molgatz
+    - mòlen o mòlguen
+    passat compausat:
+    - aja molut o molgut
+    - ages molut o molgut
+    - age molut o molgut
+    - ajam molut o molgut
+    - ajatz molut o molgut
+    - agen molut o molgut
+    imperfècte:
+    - molessa
+    - molesses
+    - molesse
+    - moléssem
+    - moléssetz
+    - molessen
+    plus-que-perfècte:
+    - auessa molut o molgut
+    - auesses molut o molgut
+    - auesse molut o molgut
+    - auéssem molut o molgut
+    - auéssetz molut o molgut
+    - auessen molut o molgut
+notes: ''

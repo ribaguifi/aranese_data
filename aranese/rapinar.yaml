@@ -1,0 +1,105 @@
+verb: rapinar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - rapini
+    - rapines
+    - rapine
+    - rapinam
+    - rapinatz
+    - rapinen
+    passat compausat:
+    - è rapinat
+    - as rapinat
+    - a rapinat
+    - auem rapinat
+    - auetz rapinat
+    - an rapinat
+    imperfècte:
+    - rapinaua o rapinava
+    - rapinaues o rapinaves
+    - rapinaue o rapinave
+    - rapinàuem o rapinàvem
+    - rapinàuetz o rapinàvetz
+    - rapinauen o rapinaven
+    plus-que-perfècte:
+    - auia rapinat
+    - auies rapinat
+    - auie rapinat
+    - auíem rapinat
+    - auíetz rapinat
+    - auien rapinat
+    preterit:
+    - rapinè
+    - rapinès o rapinères
+    - rapinèc
+    - rapinèrem
+    - rapinèretz
+    - rapinèren
+    preterit anterior:
+    - auí rapinat
+    - auís rapinat
+    - auec rapinat
+    - auérem rapinat
+    - auéretz rapinat
+    - auren rapinat
+    futur:
+    - rapinarè
+    - rapinaràs
+    - rapinarà
+    - rapinaram
+    - rapinaratz
+    - rapinaràn
+    futur anterior:
+    - aurè rapinat
+    - auràs rapinat
+    - aurà rapinat
+    - aurem rapinat
+    - auretz rapinat
+    - auràn rapinat
+  subjunctiu:
+    present:
+    - rapinaria
+    - rapinaries
+    - rapinarie
+    - rapinaríem
+    - rapinaríetz
+    - rapinarien
+    passat compausat:
+    - auria rapinat
+    - auries rapinat
+    - aurie rapinat
+    - auríem rapinat
+    - auríetz rapinat
+    - aurien rapinat
+  imperatiu:
+    present:
+    - rapina
+    - rapines
+    - rapine
+    - rapinem
+    - rapinetz
+    - rapinen
+    passat compausat:
+    - aja rapinat
+    - ages rapinat
+    - age rapinat
+    - ajam rapinat
+    - ajatz rapinat
+    - agen rapinat
+    imperfècte:
+    - rapinèssa
+    - rapinèsses
+    - rapinèsse
+    - rapinèssem
+    - rapinèssetz
+    - rapinèssen
+    plus-que-perfècte:
+    - auessa rapinat
+    - auesses rapinat
+    - auesse rapinat
+    - auéssem rapinat
+    - auéssetz rapinat
+    - auessen rapinat
+notes: ''

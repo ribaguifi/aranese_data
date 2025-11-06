@@ -1,0 +1,105 @@
+verb: en-honsar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - en-honsi
+    - en-honses
+    - en-honse
+    - en-honsam
+    - en-honsatz
+    - en-honsen
+    passat compausat:
+    - è en-honsat
+    - as en-honsat
+    - a en-honsat
+    - auem en-honsat
+    - auetz en-honsat
+    - an en-honsat
+    imperfècte:
+    - en-honsaua o en-honsava
+    - en-honsaues o en-honsaves
+    - en-honsaue o en-honsave
+    - en-honsàuem o en-honsàvem
+    - en-honsàuetz o en-honsàvetz
+    - en-honsauen o en-honsaven
+    plus-que-perfècte:
+    - auia en-honsat
+    - auies en-honsat
+    - auie en-honsat
+    - auíem en-honsat
+    - auíetz en-honsat
+    - auien en-honsat
+    preterit:
+    - en-honsè
+    - en-honsès o en-honsères
+    - en-honsèc
+    - en-honsèrem
+    - en-honsèretz
+    - en-honsèren
+    preterit anterior:
+    - auí en-honsat
+    - auís en-honsat
+    - auec en-honsat
+    - auérem en-honsat
+    - auéretz en-honsat
+    - auren en-honsat
+    futur:
+    - en-honsarè
+    - en-honsaràs
+    - en-honsarà
+    - en-honsaram
+    - en-honsaratz
+    - en-honsaràn
+    futur anterior:
+    - aurè en-honsat
+    - auràs en-honsat
+    - aurà en-honsat
+    - aurem en-honsat
+    - auretz en-honsat
+    - auràn en-honsat
+  subjunctiu:
+    present:
+    - en-honsaria
+    - en-honsaries
+    - en-honsarie
+    - en-honsaríem
+    - en-honsaríetz
+    - en-honsarien
+    passat compausat:
+    - auria en-honsat
+    - auries en-honsat
+    - aurie en-honsat
+    - auríem en-honsat
+    - auríetz en-honsat
+    - aurien en-honsat
+  imperatiu:
+    present:
+    - en-honsa
+    - en-honses
+    - en-honse
+    - en-honsem
+    - en-honsetz
+    - en-honsen
+    passat compausat:
+    - aja en-honsat
+    - ages en-honsat
+    - age en-honsat
+    - ajam en-honsat
+    - ajatz en-honsat
+    - agen en-honsat
+    imperfècte:
+    - en-honsèssa
+    - en-honsèsses
+    - en-honsèsse
+    - en-honsèssem
+    - en-honsèssetz
+    - en-honsèssen
+    plus-que-perfècte:
+    - auessa en-honsat
+    - auesses en-honsat
+    - auesse en-honsat
+    - auéssem en-honsat
+    - auéssetz en-honsat
+    - auessen en-honsat
+notes: ''

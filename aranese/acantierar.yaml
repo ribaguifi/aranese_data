@@ -1,0 +1,105 @@
+verb: acantierar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - acantièri
+    - acantières
+    - acantière
+    - acantieram
+    - acantieratz
+    - acantièren
+    passat compausat:
+    - è acantierat
+    - as acantierat
+    - a acantierat
+    - auem acantierat
+    - auetz acantierat
+    - an acantierat
+    imperfècte:
+    - acantieraua o acantierava
+    - acantieraues o acantieraves
+    - acantieraue o acantierave
+    - acantieràuem o acantieràvem
+    - acantieràuetz o acantieràvetz
+    - acantierauen o acantieraven
+    plus-que-perfècte:
+    - auia acantierat
+    - auies acantierat
+    - auie acantierat
+    - auíem acantierat
+    - auíetz acantierat
+    - auien acantierat
+    preterit:
+    - acantierè
+    - acantierès o acantierères
+    - acantierèc
+    - acantierèrem
+    - acantierèretz
+    - acantierèren
+    preterit anterior:
+    - auí acantierat
+    - auís acantierat
+    - auec acantierat
+    - auérem acantierat
+    - auéretz acantierat
+    - auren acantierat
+    futur:
+    - acantierarè
+    - acantieraràs
+    - acantierarà
+    - acantieraram
+    - acantieraratz
+    - acantieraràn
+    futur anterior:
+    - aurè acantierat
+    - auràs acantierat
+    - aurà acantierat
+    - aurem acantierat
+    - auretz acantierat
+    - auràn acantierat
+  subjunctiu:
+    present:
+    - acantieraria
+    - acantieraries
+    - acantierarie
+    - acantieraríem
+    - acantieraríetz
+    - acantierarien
+    passat compausat:
+    - auria acantierat
+    - auries acantierat
+    - aurie acantierat
+    - auríem acantierat
+    - auríetz acantierat
+    - aurien acantierat
+  imperatiu:
+    present:
+    - acantièra
+    - acantières
+    - acantière
+    - acantierem
+    - acantieretz
+    - acantièren
+    passat compausat:
+    - aja acantierat
+    - ages acantierat
+    - age acantierat
+    - ajam acantierat
+    - ajatz acantierat
+    - agen acantierat
+    imperfècte:
+    - acantierèssa
+    - acantierèsses
+    - acantierèsse
+    - acantierèssem
+    - acantierèssetz
+    - acantierèssen
+    plus-que-perfècte:
+    - auessa acantierat
+    - auesses acantierat
+    - auesse acantierat
+    - auéssem acantierat
+    - auéssetz acantierat
+    - auessen acantierat
+notes: ''

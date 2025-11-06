@@ -1,0 +1,105 @@
+verb: intercalar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - intercali
+    - intercales
+    - intercale
+    - intercalam
+    - intercalatz
+    - intercalen
+    passat compausat:
+    - è intercalat
+    - as intercalat
+    - a intercalat
+    - auem intercalat
+    - auetz intercalat
+    - an intercalat
+    imperfècte:
+    - intercalaua o intercalava
+    - intercalaues o intercalaves
+    - intercalaue o intercalave
+    - intercalàuem o intercalàvem
+    - intercalàuetz o intercalàvetz
+    - intercalauen o intercalaven
+    plus-que-perfècte:
+    - auia intercalat
+    - auies intercalat
+    - auie intercalat
+    - auíem intercalat
+    - auíetz intercalat
+    - auien intercalat
+    preterit:
+    - intercalè
+    - intercalès o intercalères
+    - intercalèc
+    - intercalèrem
+    - intercalèretz
+    - intercalèren
+    preterit anterior:
+    - auí intercalat
+    - auís intercalat
+    - auec intercalat
+    - auérem intercalat
+    - auéretz intercalat
+    - auren intercalat
+    futur:
+    - intercalarè
+    - intercalaràs
+    - intercalarà
+    - intercalaram
+    - intercalaratz
+    - intercalaràn
+    futur anterior:
+    - aurè intercalat
+    - auràs intercalat
+    - aurà intercalat
+    - aurem intercalat
+    - auretz intercalat
+    - auràn intercalat
+  subjunctiu:
+    present:
+    - intercalaria
+    - intercalaries
+    - intercalarie
+    - intercalaríem
+    - intercalaríetz
+    - intercalarien
+    passat compausat:
+    - auria intercalat
+    - auries intercalat
+    - aurie intercalat
+    - auríem intercalat
+    - auríetz intercalat
+    - aurien intercalat
+  imperatiu:
+    present:
+    - intercala
+    - intercales
+    - intercale
+    - intercalem
+    - intercaletz
+    - intercalen
+    passat compausat:
+    - aja intercalat
+    - ages intercalat
+    - age intercalat
+    - ajam intercalat
+    - ajatz intercalat
+    - agen intercalat
+    imperfècte:
+    - intercalèssa
+    - intercalèsses
+    - intercalèsse
+    - intercalèssem
+    - intercalèssetz
+    - intercalèssen
+    plus-que-perfècte:
+    - auessa intercalat
+    - auesses intercalat
+    - auesse intercalat
+    - auéssem intercalat
+    - auéssetz intercalat
+    - auessen intercalat
+notes: ''

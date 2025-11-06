@@ -1,0 +1,105 @@
+verb: abreujar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - abrèugi
+    - abrèuges
+    - abrèuge
+    - abreujam
+    - abreujatz
+    - abrèugen
+    passat compausat:
+    - è abreujat
+    - as abreujat
+    - a abreujat
+    - auem abreujat
+    - auetz abreujat
+    - an abreujat
+    imperfècte:
+    - abreujaua o abreujava
+    - abreujaues o abreujaves
+    - abreujaue o abreujave
+    - abreujàuem o abreujàvem
+    - abreujàuetz o abreujàvetz
+    - abreujauen o abreujaven
+    plus-que-perfècte:
+    - auia abreujat
+    - auies abreujat
+    - auie abreujat
+    - auíem abreujat
+    - auíetz abreujat
+    - auien abreujat
+    preterit:
+    - abreugè
+    - abreugès o abreugères
+    - abreugèc
+    - abreugèrem
+    - abreugèretz
+    - abreugèren
+    preterit anterior:
+    - auí abreujat
+    - auís abreujat
+    - auec abreujat
+    - auérem abreujat
+    - auéretz abreujat
+    - auren abreujat
+    futur:
+    - abreujarè
+    - abreujaràs
+    - abreujarà
+    - abreujaram
+    - abreujaratz
+    - abreujaràn
+    futur anterior:
+    - aurè abreujat
+    - auràs abreujat
+    - aurà abreujat
+    - aurem abreujat
+    - auretz abreujat
+    - auràn abreujat
+  subjunctiu:
+    present:
+    - abreujaria
+    - abreujaries
+    - abreujarie
+    - abreujaríem
+    - abreujaríetz
+    - abreujarien
+    passat compausat:
+    - auria abreujat
+    - auries abreujat
+    - aurie abreujat
+    - auríem abreujat
+    - auríetz abreujat
+    - aurien abreujat
+  imperatiu:
+    present:
+    - abrèuja
+    - abrèuges
+    - abrèuge
+    - abreugem
+    - abreugetz
+    - abrèugen
+    passat compausat:
+    - aja abreujat
+    - ages abreujat
+    - age abreujat
+    - ajam abreujat
+    - ajatz abreujat
+    - agen abreujat
+    imperfècte:
+    - abreugèssa
+    - abreugèsses
+    - abreugèsse
+    - abreugèssem
+    - abreugèssetz
+    - abreugèssen
+    plus-que-perfècte:
+    - auessa abreujat
+    - auesses abreujat
+    - auesse abreujat
+    - auéssem abreujat
+    - auéssetz abreujat
+    - auessen abreujat
+notes: ''

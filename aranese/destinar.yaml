@@ -1,0 +1,105 @@
+verb: destinar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - destini
+    - destines
+    - destine
+    - destinam
+    - destinatz
+    - destinen
+    passat compausat:
+    - è destinat
+    - as destinat
+    - a destinat
+    - auem destinat
+    - auetz destinat
+    - an destinat
+    imperfècte:
+    - destinaua o destinava
+    - destinaues o destinaves
+    - destinaue o destinave
+    - destinàuem o destinàvem
+    - destinàuetz o destinàvetz
+    - destinauen o destinaven
+    plus-que-perfècte:
+    - auia destinat
+    - auies destinat
+    - auie destinat
+    - auíem destinat
+    - auíetz destinat
+    - auien destinat
+    preterit:
+    - destinè
+    - destinès o destinères
+    - destinèc
+    - destinèrem
+    - destinèretz
+    - destinèren
+    preterit anterior:
+    - auí destinat
+    - auís destinat
+    - auec destinat
+    - auérem destinat
+    - auéretz destinat
+    - auren destinat
+    futur:
+    - destinarè
+    - destinaràs
+    - destinarà
+    - destinaram
+    - destinaratz
+    - destinaràn
+    futur anterior:
+    - aurè destinat
+    - auràs destinat
+    - aurà destinat
+    - aurem destinat
+    - auretz destinat
+    - auràn destinat
+  subjunctiu:
+    present:
+    - destinaria
+    - destinaries
+    - destinarie
+    - destinaríem
+    - destinaríetz
+    - destinarien
+    passat compausat:
+    - auria destinat
+    - auries destinat
+    - aurie destinat
+    - auríem destinat
+    - auríetz destinat
+    - aurien destinat
+  imperatiu:
+    present:
+    - destina
+    - destines
+    - destine
+    - destinem
+    - destinetz
+    - destinen
+    passat compausat:
+    - aja destinat
+    - ages destinat
+    - age destinat
+    - ajam destinat
+    - ajatz destinat
+    - agen destinat
+    imperfècte:
+    - destinèssa
+    - destinèsses
+    - destinèsse
+    - destinèssem
+    - destinèssetz
+    - destinèssen
+    plus-que-perfècte:
+    - auessa destinat
+    - auesses destinat
+    - auesse destinat
+    - auéssem destinat
+    - auéssetz destinat
+    - auessen destinat
+notes: ''

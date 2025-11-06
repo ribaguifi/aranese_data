@@ -1,0 +1,105 @@
+verb: secórrer
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - secorri
+    - secorres
+    - secor
+    - secorrem
+    - secorretz
+    - secorren
+    passat compausat:
+    - è secorrut o secorgut
+    - as secorrut o secorgut
+    - a secorrut o secorgut
+    - auem secorrut o secorgut
+    - auetz secorrut o secorgut
+    - an secorrut o secorgut
+    imperfècte:
+    - secorria o secorreva
+    - secorries o secorreves
+    - secorrie o secorreve
+    - secorríem o secorrévem
+    - secorríetz o secorrévetz
+    - secorrien o secorreven
+    plus-que-perfècte:
+    - auia secorrut o secorgut
+    - auies secorrut o secorgut
+    - auie secorrut o secorgut
+    - auíem secorrut o secorgut
+    - auíetz secorrut o secorgut
+    - auien secorrut o secorgut
+    preterit:
+    - secorrí
+    - secorrís o secorreres
+    - secorrec
+    - secorrérem
+    - secorréretz
+    - secorreren
+    preterit anterior:
+    - auí secorrut o secorgut
+    - auís secorrut o secorgut
+    - auec secorrut o secorgut
+    - auérem secorrut o secorgut
+    - auéretz secorrut o secorgut
+    - auren secorrut o secorgut
+    futur:
+    - secorrerè
+    - secorreràs
+    - secorrerà
+    - secorreram
+    - secorreratz
+    - secorreràn
+    futur anterior:
+    - aurè secorrut o secorgut
+    - auràs secorrut o secorgut
+    - aurà secorrut o secorgut
+    - aurem secorrut o secorgut
+    - auretz secorrut o secorgut
+    - auràn secorrut o secorgut
+  subjunctiu:
+    present:
+    - secorreria
+    - secorreries
+    - secorrerie
+    - secorreríem
+    - secorreríetz
+    - secorrerien
+    passat compausat:
+    - auria secorrut o secorgut
+    - auries secorrut o secorgut
+    - aurie secorrut o secorgut
+    - auríem secorrut o secorgut
+    - auríetz secorrut o secorgut
+    - aurien secorrut o secorgut
+  imperatiu:
+    present:
+    - secorra o secorga
+    - secorres o secorgues
+    - secorre o secorgue
+    - secorram o secorgam
+    - secorratz o secorgatz
+    - secorren o secorguen
+    passat compausat:
+    - aja secorrut o secorgut
+    - ages secorrut o secorgut
+    - age secorrut o secorgut
+    - ajam secorrut o secorgut
+    - ajatz secorrut o secorgut
+    - agen secorrut o secorgut
+    imperfècte:
+    - secorressa
+    - secorresses
+    - secorresse
+    - secorréssem
+    - secorréssetz
+    - secorressen
+    plus-que-perfècte:
+    - auessa secorrut o secorgut
+    - auesses secorrut o secorgut
+    - auesse secorrut o secorgut
+    - auéssem secorrut o secorgut
+    - auéssetz secorrut o secorgut
+    - auessen secorrut o secorgut
+notes: ''

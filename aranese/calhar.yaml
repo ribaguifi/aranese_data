@@ -1,0 +1,105 @@
+verb: calhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - calhi
+    - calhes
+    - calhe
+    - calham
+    - calhatz
+    - calhen
+    passat compausat:
+    - è calhat
+    - as calhat
+    - a calhat
+    - auem calhat
+    - auetz calhat
+    - an calhat
+    imperfècte:
+    - calhaua o calhava
+    - calhaues o calhaves
+    - calhaue o calhave
+    - calhàuem o calhàvem
+    - calhàuetz o calhàvetz
+    - calhauen o calhaven
+    plus-que-perfècte:
+    - auia calhat
+    - auies calhat
+    - auie calhat
+    - auíem calhat
+    - auíetz calhat
+    - auien calhat
+    preterit:
+    - calhè
+    - calhès o calhères
+    - calhèc
+    - calhèrem
+    - calhèretz
+    - calhèren
+    preterit anterior:
+    - auí calhat
+    - auís calhat
+    - auec calhat
+    - auérem calhat
+    - auéretz calhat
+    - auren calhat
+    futur:
+    - calharè
+    - calharàs
+    - calharà
+    - calharam
+    - calharatz
+    - calharàn
+    futur anterior:
+    - aurè calhat
+    - auràs calhat
+    - aurà calhat
+    - aurem calhat
+    - auretz calhat
+    - auràn calhat
+  subjunctiu:
+    present:
+    - calharia
+    - calharies
+    - calharie
+    - calharíem
+    - calharíetz
+    - calharien
+    passat compausat:
+    - auria calhat
+    - auries calhat
+    - aurie calhat
+    - auríem calhat
+    - auríetz calhat
+    - aurien calhat
+  imperatiu:
+    present:
+    - calha
+    - calhes
+    - calhe
+    - calhem
+    - calhetz
+    - calhen
+    passat compausat:
+    - aja calhat
+    - ages calhat
+    - age calhat
+    - ajam calhat
+    - ajatz calhat
+    - agen calhat
+    imperfècte:
+    - calhèssa
+    - calhèsses
+    - calhèsse
+    - calhèssem
+    - calhèssetz
+    - calhèssen
+    plus-que-perfècte:
+    - auessa calhat
+    - auesses calhat
+    - auesse calhat
+    - auéssem calhat
+    - auéssetz calhat
+    - auessen calhat
+notes: ''

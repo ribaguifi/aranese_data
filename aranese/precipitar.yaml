@@ -1,0 +1,105 @@
+verb: precipitar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - precipiti
+    - precipites
+    - precipite
+    - precipitam
+    - precipitatz
+    - precipiten
+    passat compausat:
+    - è precipitat
+    - as precipitat
+    - a precipitat
+    - auem precipitat
+    - auetz precipitat
+    - an precipitat
+    imperfècte:
+    - precipitaua o precipitava
+    - precipitaues o precipitaves
+    - precipitaue o precipitave
+    - precipitàuem o precipitàvem
+    - precipitàuetz o precipitàvetz
+    - precipitauen o precipitaven
+    plus-que-perfècte:
+    - auia precipitat
+    - auies precipitat
+    - auie precipitat
+    - auíem precipitat
+    - auíetz precipitat
+    - auien precipitat
+    preterit:
+    - precipitè
+    - precipitès o precipitères
+    - precipitèc
+    - precipitèrem
+    - precipitèretz
+    - precipitèren
+    preterit anterior:
+    - auí precipitat
+    - auís precipitat
+    - auec precipitat
+    - auérem precipitat
+    - auéretz precipitat
+    - auren precipitat
+    futur:
+    - precipitarè
+    - precipitaràs
+    - precipitarà
+    - precipitaram
+    - precipitaratz
+    - precipitaràn
+    futur anterior:
+    - aurè precipitat
+    - auràs precipitat
+    - aurà precipitat
+    - aurem precipitat
+    - auretz precipitat
+    - auràn precipitat
+  subjunctiu:
+    present:
+    - precipitaria
+    - precipitaries
+    - precipitarie
+    - precipitaríem
+    - precipitaríetz
+    - precipitarien
+    passat compausat:
+    - auria precipitat
+    - auries precipitat
+    - aurie precipitat
+    - auríem precipitat
+    - auríetz precipitat
+    - aurien precipitat
+  imperatiu:
+    present:
+    - precipita
+    - precipites
+    - precipite
+    - precipitem
+    - precipitetz
+    - precipiten
+    passat compausat:
+    - aja precipitat
+    - ages precipitat
+    - age precipitat
+    - ajam precipitat
+    - ajatz precipitat
+    - agen precipitat
+    imperfècte:
+    - precipitèssa
+    - precipitèsses
+    - precipitèsse
+    - precipitèssem
+    - precipitèssetz
+    - precipitèssen
+    plus-que-perfècte:
+    - auessa precipitat
+    - auesses precipitat
+    - auesse precipitat
+    - auéssem precipitat
+    - auéssetz precipitat
+    - auessen precipitat
+notes: ''

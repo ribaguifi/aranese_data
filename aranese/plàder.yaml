@@ -1,0 +1,105 @@
+verb: plàder
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pladi
+    - plades
+    - platz
+    - pladem
+    - pladetz
+    - pladen
+    passat compausat:
+    - è pladut o plascut
+    - as pladut o plascut
+    - a pladut o plascut
+    - auem pladut o plascut
+    - auetz pladut o plascut
+    - an pladut o plascut
+    imperfècte:
+    - pladia o pladeva
+    - pladies o pladeves
+    - pladie o pladeve
+    - pladíem o pladévem
+    - pladíetz o pladévetz
+    - pladien o pladeven
+    plus-que-perfècte:
+    - auia pladut o plascut
+    - auies pladut o plascut
+    - auie pladut o plascut
+    - auíem pladut o plascut
+    - auíetz pladut o plascut
+    - auien pladut o plascut
+    preterit:
+    - pladí
+    - pladís o pladeres
+    - pladec
+    - pladérem
+    - pladéretz
+    - pladéren
+    preterit anterior:
+    - auí pladut o plascut
+    - auís pladut o plascut
+    - auec pladut o plascut
+    - auérem pladut o plascut
+    - auéretz pladut o plascut
+    - auren pladut o plascut
+    futur:
+    - pladerè
+    - pladeràs
+    - pladerà
+    - pladeram
+    - pladeratz
+    - pladeràn
+    futur anterior:
+    - aurè pladut o plascut
+    - auràs pladut o plascut
+    - aurà pladut o plascut
+    - aurem pladut o plascut
+    - auretz pladut o plascut
+    - auràn pladut o plascut
+  subjunctiu:
+    present:
+    - pladeria
+    - pladeries
+    - pladerie
+    - pladeríem
+    - pladeríetz
+    - pladerien
+    passat compausat:
+    - auria pladut o plascut
+    - auries pladut o plascut
+    - aurie pladut o plascut
+    - auríem pladut o plascut
+    - auríetz pladut o plascut
+    - aurien pladut o plascut
+  imperatiu:
+    present:
+    - plada
+    - plades
+    - plade
+    - pladam
+    - pladatz
+    - pladen
+    passat compausat:
+    - aja pladut o plascut
+    - ages pladut o plascut
+    - age pladut o plascut
+    - ajam pladut o plascut
+    - ajatz pladut o plascut
+    - agen pladut o plascut
+    imperfècte:
+    - pladessa
+    - pladesses
+    - pladesse
+    - pladéssem
+    - pladéssetz
+    - pladessen
+    plus-que-perfècte:
+    - auessa pladut o plascut
+    - auesses pladut o plascut
+    - auesse pladut o plascut
+    - auéssem pladut o plascut
+    - auéssetz pladut o plascut
+    - auessen pladut o plascut
+notes: ''

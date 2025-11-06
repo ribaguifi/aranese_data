@@ -1,0 +1,105 @@
+verb: narrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - narri
+    - narres
+    - narre
+    - narram
+    - narratz
+    - narren
+    passat compausat:
+    - è narrat
+    - as narrat
+    - a narrat
+    - auem narrat
+    - auetz narrat
+    - an narrat
+    imperfècte:
+    - narraua o narrava
+    - narraues o narraves
+    - narraue o narrave
+    - narràuem o narràvem
+    - narràuetz o narràvetz
+    - narrauen o narraven
+    plus-que-perfècte:
+    - auia narrat
+    - auies narrat
+    - auie narrat
+    - auíem narrat
+    - auíetz narrat
+    - auien narrat
+    preterit:
+    - narrè
+    - narrès o narrères
+    - narrèc
+    - narrèrem
+    - narrèretz
+    - narrèren
+    preterit anterior:
+    - auí narrat
+    - auís narrat
+    - auec narrat
+    - auérem narrat
+    - auéretz narrat
+    - auren narrat
+    futur:
+    - narrarè
+    - narraràs
+    - narrarà
+    - narraram
+    - narraratz
+    - narraràn
+    futur anterior:
+    - aurè narrat
+    - auràs narrat
+    - aurà narrat
+    - aurem narrat
+    - auretz narrat
+    - auràn narrat
+  subjunctiu:
+    present:
+    - narraria
+    - narraries
+    - narrarie
+    - narraríem
+    - narraríetz
+    - narrarien
+    passat compausat:
+    - auria narrat
+    - auries narrat
+    - aurie narrat
+    - auríem narrat
+    - auríetz narrat
+    - aurien narrat
+  imperatiu:
+    present:
+    - narra
+    - narres
+    - narre
+    - narrem
+    - narretz
+    - narren
+    passat compausat:
+    - aja narrat
+    - ages narrat
+    - age narrat
+    - ajam narrat
+    - ajatz narrat
+    - agen narrat
+    imperfècte:
+    - narrèssa
+    - narrèsses
+    - narrèsse
+    - narrèssem
+    - narrèssetz
+    - narrèssen
+    plus-que-perfècte:
+    - auessa narrat
+    - auesses narrat
+    - auesse narrat
+    - auéssem narrat
+    - auéssetz narrat
+    - auessen narrat
+notes: ''

@@ -1,0 +1,105 @@
+verb: sequestrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - sequèstri
+    - sequèstres
+    - sequèstre
+    - sequestram
+    - sequestratz
+    - sequèstren
+    passat compausat:
+    - è sequestrat
+    - as sequestrat
+    - a sequestrat
+    - auem sequestrat
+    - auetz sequestrat
+    - an sequestrat
+    imperfècte:
+    - sequestraua o sequestrava
+    - sequestraues o sequestraves
+    - sequestraue o sequestrave
+    - sequestràuem o sequestràvem
+    - sequestràuetz o sequestràvetz
+    - sequestrauen o sequestraven
+    plus-que-perfècte:
+    - auia sequestrat
+    - auies sequestrat
+    - auie sequestrat
+    - auíem sequestrat
+    - auíetz sequestrat
+    - auien sequestrat
+    preterit:
+    - sequestrè
+    - sequestrès o sequestrères
+    - sequestrèc
+    - sequestrèrem
+    - sequestrèretz
+    - sequestrèren
+    preterit anterior:
+    - auí sequestrat
+    - auís sequestrat
+    - auec sequestrat
+    - auérem sequestrat
+    - auéretz sequestrat
+    - auren sequestrat
+    futur:
+    - sequestrarè
+    - sequestraràs
+    - sequestrarà
+    - sequestraram
+    - sequestraratz
+    - sequestraràn
+    futur anterior:
+    - aurè sequestrat
+    - auràs sequestrat
+    - aurà sequestrat
+    - aurem sequestrat
+    - auretz sequestrat
+    - auràn sequestrat
+  subjunctiu:
+    present:
+    - sequestraria
+    - sequestraries
+    - sequestrarie
+    - sequestraríem
+    - sequestraríetz
+    - sequestrarien
+    passat compausat:
+    - auria sequestrat
+    - auries sequestrat
+    - aurie sequestrat
+    - auríem sequestrat
+    - auríetz sequestrat
+    - aurien sequestrat
+  imperatiu:
+    present:
+    - sequèstra
+    - sequèstres
+    - sequèstre
+    - sequestrem
+    - sequestretz
+    - sequèstren
+    passat compausat:
+    - aja sequestrat
+    - ages sequestrat
+    - age sequestrat
+    - ajam sequestrat
+    - ajatz sequestrat
+    - agen sequestrat
+    imperfècte:
+    - sequestrèssa
+    - sequestrèsses
+    - sequestrèsse
+    - sequestrèssem
+    - sequestrèssetz
+    - sequestrèssen
+    plus-que-perfècte:
+    - auessa sequestrat
+    - auesses sequestrat
+    - auesse sequestrat
+    - auéssem sequestrat
+    - auéssetz sequestrat
+    - auessen sequestrat
+notes: ''

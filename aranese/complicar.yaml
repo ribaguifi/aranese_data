@@ -1,0 +1,105 @@
+verb: complicar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - compliqui
+    - compliques
+    - complique
+    - complicam
+    - complicatz
+    - compliquen
+    passat compausat:
+    - è complicat
+    - as complicat
+    - a complicat
+    - auem complicat
+    - auetz complicat
+    - an complicat
+    imperfècte:
+    - complicaua o complicava
+    - complicaues o complicaves
+    - complicaue o complicave
+    - complicàuem o complicàvem
+    - complicàuetz o complicàvetz
+    - complicauen o complicaven
+    plus-que-perfècte:
+    - auia complicat
+    - auies complicat
+    - auie complicat
+    - auíem complicat
+    - auíetz complicat
+    - auien complicat
+    preterit:
+    - compliquè
+    - compliquès o compliquères
+    - compliquèc
+    - compliquèrem
+    - compliquèretz
+    - compliquèren
+    preterit anterior:
+    - auí complicat
+    - auís complicat
+    - auec complicat
+    - auérem complicat
+    - auéretz complicat
+    - auren complicat
+    futur:
+    - complicarè
+    - complicaràs
+    - complicarà
+    - complicaram
+    - complicaratz
+    - complicaràn
+    futur anterior:
+    - aurè complicat
+    - auràs complicat
+    - aurà complicat
+    - aurem complicat
+    - auretz complicat
+    - auràn complicat
+  subjunctiu:
+    present:
+    - complicaria
+    - complicaries
+    - complicarie
+    - complicaríem
+    - complicaríetz
+    - complicarien
+    passat compausat:
+    - auria complicat
+    - auries complicat
+    - aurie complicat
+    - auríem complicat
+    - auríetz complicat
+    - aurien complicat
+  imperatiu:
+    present:
+    - complica
+    - compliques
+    - complique
+    - compliquem
+    - compliquetz
+    - compliquen
+    passat compausat:
+    - aja complicat
+    - ages complicat
+    - age complicat
+    - ajam complicat
+    - ajatz complicat
+    - agen complicat
+    imperfècte:
+    - compliquèssa
+    - compliquèsses
+    - compliquèsse
+    - compliquèssem
+    - compliquèssetz
+    - compliquèssen
+    plus-que-perfècte:
+    - auessa complicat
+    - auesses complicat
+    - auesse complicat
+    - auéssem complicat
+    - auéssetz complicat
+    - auessen complicat
+notes: ''

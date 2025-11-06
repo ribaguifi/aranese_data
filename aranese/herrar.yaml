@@ -1,0 +1,105 @@
+verb: herrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - hèrri
+    - hèrres
+    - hèrre
+    - herram
+    - herratz
+    - hèrren
+    passat compausat:
+    - è herrat
+    - as herrat
+    - a herrat
+    - auem herrat
+    - auetz herrat
+    - an herrat
+    imperfècte:
+    - herraua o herrava
+    - herraues o herraves
+    - herraue o herrave
+    - herràuem o herràvem
+    - herràuetz o herràvetz
+    - herrauen o herraven
+    plus-que-perfècte:
+    - auia herrat
+    - auies herrat
+    - auie herrat
+    - auíem herrat
+    - auíetz herrat
+    - auien herrat
+    preterit:
+    - herrè
+    - herrès o herrères
+    - herrèc
+    - herrèrem
+    - herrèretz
+    - herrèren
+    preterit anterior:
+    - auí herrat
+    - auís herrat
+    - auec herrat
+    - auérem herrat
+    - auéretz herrat
+    - auren herrat
+    futur:
+    - herrarè
+    - herraràs
+    - herrarà
+    - herraram
+    - herraratz
+    - herraràn
+    futur anterior:
+    - aurè herrat
+    - auràs herrat
+    - aurà herrat
+    - aurem herrat
+    - auretz herrat
+    - auràn herrat
+  subjunctiu:
+    present:
+    - herraria
+    - herraries
+    - herrarie
+    - herraríem
+    - herraríetz
+    - herrarien
+    passat compausat:
+    - auria herrat
+    - auries herrat
+    - aurie herrat
+    - auríem herrat
+    - auríetz herrat
+    - aurien herrat
+  imperatiu:
+    present:
+    - hèrra
+    - hèrres
+    - hèrre
+    - herrem
+    - herretz
+    - hèrren
+    passat compausat:
+    - aja herrat
+    - ages herrat
+    - age herrat
+    - ajam herrat
+    - ajatz herrat
+    - agen herrat
+    imperfècte:
+    - herrèssa
+    - herrèsses
+    - herrèsse
+    - herrèssem
+    - herrèssetz
+    - herrèssen
+    plus-que-perfècte:
+    - auessa herrat
+    - auesses herrat
+    - auesse herrat
+    - auéssem herrat
+    - auéssetz herrat
+    - auessen herrat
+notes: ''

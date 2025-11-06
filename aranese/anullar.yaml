@@ -1,0 +1,105 @@
+verb: anullar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - anulli
+    - anulles
+    - anulle
+    - anullam
+    - anullatz
+    - anullen
+    passat compausat:
+    - è anullat
+    - as anullat
+    - a anullat
+    - auem anullat
+    - auetz anullat
+    - an anullat
+    imperfècte:
+    - anullaua o anullava
+    - anullaues o anullaves
+    - anullaue o anullave
+    - anullàuem o anullàvem
+    - anullàuetz o anullàvetz
+    - anullauen o anullaven
+    plus-que-perfècte:
+    - auia anullat
+    - auies anullat
+    - auie anullat
+    - auíem anullat
+    - auíetz anullat
+    - auien anullat
+    preterit:
+    - anullè
+    - anullès o anullères
+    - anullèc
+    - anullèrem
+    - anullèretz
+    - anullèren
+    preterit anterior:
+    - auí anullat
+    - auís anullat
+    - auec anullat
+    - auérem anullat
+    - auéretz anullat
+    - auren anullat
+    futur:
+    - anullarè
+    - anullaràs
+    - anullarà
+    - anullaram
+    - anullaratz
+    - anullaràn
+    futur anterior:
+    - aurè anullat
+    - auràs anullat
+    - aurà anullat
+    - aurem anullat
+    - auretz anullat
+    - auràn anullat
+  subjunctiu:
+    present:
+    - anullaria
+    - anullaries
+    - anullarie
+    - anullaríem
+    - anullaríetz
+    - anullarien
+    passat compausat:
+    - auria anullat
+    - auries anullat
+    - aurie anullat
+    - auríem anullat
+    - auríetz anullat
+    - aurien anullat
+  imperatiu:
+    present:
+    - anulla
+    - anulles
+    - anulle
+    - anullem
+    - anulletz
+    - anullen
+    passat compausat:
+    - aja anullat
+    - ages anullat
+    - age anullat
+    - ajam anullat
+    - ajatz anullat
+    - agen anullat
+    imperfècte:
+    - anullèssa
+    - anullèsses
+    - anullèsse
+    - anullèssem
+    - anullèssetz
+    - anullèssen
+    plus-que-perfècte:
+    - auessa anullat
+    - auesses anullat
+    - auesse anullat
+    - auéssem anullat
+    - auéssetz anullat
+    - auessen anullat
+notes: ''

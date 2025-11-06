@@ -1,0 +1,105 @@
+verb: arrecomanar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - arrecomani
+    - arrecomanes
+    - arrecomane
+    - arrecomanam
+    - arrecomanatz
+    - arrecomanen
+    passat compausat:
+    - è arrecomanat
+    - as arrecomanat
+    - a arrecomanat
+    - auem arrecomanat
+    - auetz arrecomanat
+    - an arrecomanat
+    imperfècte:
+    - arrecomanaua o arrecomanava
+    - arrecomanaues o arrecomanaves
+    - arrecomanaue o arrecomanave
+    - arrecomanàuem o arrecomanàvem
+    - arrecomanàuetz o arrecomanàvetz
+    - arrecomanauen o arrecomanaven
+    plus-que-perfècte:
+    - auia arrecomanat
+    - auies arrecomanat
+    - auie arrecomanat
+    - auíem arrecomanat
+    - auíetz arrecomanat
+    - auien arrecomanat
+    preterit:
+    - arrecomanè
+    - arrecomanès o arrecomanères
+    - arrecomanèc
+    - arrecomanèrem
+    - arrecomanèretz
+    - arrecomanèren
+    preterit anterior:
+    - auí arrecomanat
+    - auís arrecomanat
+    - auec arrecomanat
+    - auérem arrecomanat
+    - auéretz arrecomanat
+    - auren arrecomanat
+    futur:
+    - arrecomanarè
+    - arrecomanaràs
+    - arrecomanarà
+    - arrecomanaram
+    - arrecomanaratz
+    - arrecomanaràn
+    futur anterior:
+    - aurè arrecomanat
+    - auràs arrecomanat
+    - aurà arrecomanat
+    - aurem arrecomanat
+    - auretz arrecomanat
+    - auràn arrecomanat
+  subjunctiu:
+    present:
+    - arrecomanaria
+    - arrecomanaries
+    - arrecomanarie
+    - arrecomanaríem
+    - arrecomanaríetz
+    - arrecomanarien
+    passat compausat:
+    - auria arrecomanat
+    - auries arrecomanat
+    - aurie arrecomanat
+    - auríem arrecomanat
+    - auríetz arrecomanat
+    - aurien arrecomanat
+  imperatiu:
+    present:
+    - arrecomana
+    - arrecomanes
+    - arrecomane
+    - arrecomanem
+    - arrecomanetz
+    - arrecomanen
+    passat compausat:
+    - aja arrecomanat
+    - ages arrecomanat
+    - age arrecomanat
+    - ajam arrecomanat
+    - ajatz arrecomanat
+    - agen arrecomanat
+    imperfècte:
+    - arrecomanèssa
+    - arrecomanèsses
+    - arrecomanèsse
+    - arrecomanèssem
+    - arrecomanèssetz
+    - arrecomanèssen
+    plus-que-perfècte:
+    - auessa arrecomanat
+    - auesses arrecomanat
+    - auesse arrecomanat
+    - auéssem arrecomanat
+    - auéssetz arrecomanat
+    - auessen arrecomanat
+notes: ''

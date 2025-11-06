@@ -1,0 +1,105 @@
+verb: amputar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - amputi
+    - amputes
+    - ampute
+    - amputam
+    - amputatz
+    - amputen
+    passat compausat:
+    - è amputat
+    - as amputat
+    - a amputat
+    - auem amputat
+    - auetz amputat
+    - an amputat
+    imperfècte:
+    - amputaua o amputava
+    - amputaues o amputaves
+    - amputaue o amputave
+    - amputàuem o amputàvem
+    - amputàuetz o amputàvetz
+    - amputauen o amputaven
+    plus-que-perfècte:
+    - auia amputat
+    - auies amputat
+    - auie amputat
+    - auíem amputat
+    - auíetz amputat
+    - auien amputat
+    preterit:
+    - amputè
+    - amputès o amputères
+    - amputèc
+    - amputèrem
+    - amputèretz
+    - amputèren
+    preterit anterior:
+    - auí amputat
+    - auís amputat
+    - auec amputat
+    - auérem amputat
+    - auéretz amputat
+    - auren amputat
+    futur:
+    - amputarè
+    - amputaràs
+    - amputarà
+    - amputaram
+    - amputaratz
+    - amputaràn
+    futur anterior:
+    - aurè amputat
+    - auràs amputat
+    - aurà amputat
+    - aurem amputat
+    - auretz amputat
+    - auràn amputat
+  subjunctiu:
+    present:
+    - amputaria
+    - amputaries
+    - amputarie
+    - amputaríem
+    - amputaríetz
+    - amputarien
+    passat compausat:
+    - auria amputat
+    - auries amputat
+    - aurie amputat
+    - auríem amputat
+    - auríetz amputat
+    - aurien amputat
+  imperatiu:
+    present:
+    - amputa
+    - amputes
+    - ampute
+    - amputem
+    - amputetz
+    - amputen
+    passat compausat:
+    - aja amputat
+    - ages amputat
+    - age amputat
+    - ajam amputat
+    - ajatz amputat
+    - agen amputat
+    imperfècte:
+    - amputèssa
+    - amputèsses
+    - amputèsse
+    - amputèssem
+    - amputèssetz
+    - amputèssen
+    plus-que-perfècte:
+    - auessa amputat
+    - auesses amputat
+    - auesse amputat
+    - auéssem amputat
+    - auéssetz amputat
+    - auessen amputat
+notes: ''

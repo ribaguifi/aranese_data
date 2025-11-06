@@ -1,0 +1,105 @@
+verb: contemplar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - contempli
+    - contemples
+    - contemple
+    - contemplam
+    - contemplatz
+    - contemplen
+    passat compausat:
+    - è contemplat
+    - as contemplat
+    - a contemplat
+    - auem contemplat
+    - auetz contemplat
+    - an contemplat
+    imperfècte:
+    - contemplaua o contemplava
+    - contemplaues o contemplaves
+    - contemplaue o contemplave
+    - contemplàuem o contemplàvem
+    - contemplàuetz o contemplàvetz
+    - contemplauen o contemplaven
+    plus-que-perfècte:
+    - auia contemplat
+    - auies contemplat
+    - auie contemplat
+    - auíem contemplat
+    - auíetz contemplat
+    - auien contemplat
+    preterit:
+    - contemplè
+    - contemplès o contemplères
+    - contemplèc
+    - contemplèrem
+    - contemplèretz
+    - contemplèren
+    preterit anterior:
+    - auí contemplat
+    - auís contemplat
+    - auec contemplat
+    - auérem contemplat
+    - auéretz contemplat
+    - auren contemplat
+    futur:
+    - contemplarè
+    - contemplaràs
+    - contemplarà
+    - contemplaram
+    - contemplaratz
+    - contemplaràn
+    futur anterior:
+    - aurè contemplat
+    - auràs contemplat
+    - aurà contemplat
+    - aurem contemplat
+    - auretz contemplat
+    - auràn contemplat
+  subjunctiu:
+    present:
+    - contemplaria
+    - contemplaries
+    - contemplarie
+    - contemplaríem
+    - contemplaríetz
+    - contemplarien
+    passat compausat:
+    - auria contemplat
+    - auries contemplat
+    - aurie contemplat
+    - auríem contemplat
+    - auríetz contemplat
+    - aurien contemplat
+  imperatiu:
+    present:
+    - contempla
+    - contemples
+    - contemple
+    - contemplem
+    - contempletz
+    - contemplen
+    passat compausat:
+    - aja contemplat
+    - ages contemplat
+    - age contemplat
+    - ajam contemplat
+    - ajatz contemplat
+    - agen contemplat
+    imperfècte:
+    - contemplèssa
+    - contemplèsses
+    - contemplèsse
+    - contemplèssem
+    - contemplèssetz
+    - contemplèssen
+    plus-que-perfècte:
+    - auessa contemplat
+    - auesses contemplat
+    - auesse contemplat
+    - auéssem contemplat
+    - auéssetz contemplat
+    - auessen contemplat
+notes: ''

@@ -1,0 +1,105 @@
+verb: afligir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - afligisqui
+    - afligisses
+    - afligís
+    - afligim
+    - afligitz
+    - afligissen
+    passat compausat:
+    - è afligit
+    - as afligit
+    - a afligit
+    - auem afligit
+    - auetz afligit
+    - an afligit
+    imperfècte:
+    - afligia o afligiva
+    - afligies o afligives
+    - afligie o afligive
+    - afligíem o afligívem
+    - afligíetz o afligívetz
+    - afligien o afligiven
+    plus-que-perfècte:
+    - auia afligit
+    - auies afligit
+    - auie afligit
+    - auíem afligit
+    - auíetz afligit
+    - auien afligit
+    preterit:
+    - afligí
+    - afligís o afligires
+    - afligic
+    - afligírem
+    - afligíretz
+    - afligiren
+    preterit anterior:
+    - auí afligit
+    - auís afligit
+    - auec afligit
+    - auérem afligit
+    - auéretz afligit
+    - auren afligit
+    futur:
+    - afligirè
+    - afligiràs
+    - afligirà
+    - afligiram
+    - afligiratz
+    - afligiràn
+    futur anterior:
+    - aurè afligit
+    - auràs afligit
+    - aurà afligit
+    - aurem afligit
+    - auretz afligit
+    - auràn afligit
+  subjunctiu:
+    present:
+    - afligiria
+    - afligiries
+    - afligirie
+    - afligiríem
+    - afligiríetz
+    - afligirien
+    passat compausat:
+    - auria afligit
+    - auries afligit
+    - aurie afligit
+    - auríem afligit
+    - auríetz afligit
+    - aurien afligit
+  imperatiu:
+    present:
+    - afligisca
+    - afligisques
+    - afligisque
+    - afligigam
+    - afligigatz
+    - afligisquen
+    passat compausat:
+    - aja afligit
+    - ages afligit
+    - age afligit
+    - ajam afligit
+    - ajatz afligit
+    - agen afligit
+    imperfècte:
+    - afligissa
+    - afligisses
+    - afligisse
+    - afligíssem
+    - afligíssetz
+    - afligissen
+    plus-que-perfècte:
+    - auessa afligit
+    - auesses afligit
+    - auesse afligit
+    - auéssem afligit
+    - auéssetz afligit
+    - auessen afligit
+notes: ''

@@ -1,0 +1,105 @@
+verb: acoblar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - acobli
+    - acobles
+    - acoble
+    - acoblam
+    - acoblatz
+    - acoblen
+    passat compausat:
+    - è acoblat
+    - as acoblat
+    - a acoblat
+    - auem acoblat
+    - auetz acoblat
+    - an acoblat
+    imperfècte:
+    - acoblaua o acoblava
+    - acoblaues o acoblaves
+    - acoblaue o acoblave
+    - acoblàuem o acoblàvem
+    - acoblàuetz o acoblàvetz
+    - acoblauen o acoblaven
+    plus-que-perfècte:
+    - auia acoblat
+    - auies acoblat
+    - auie acoblat
+    - auíem acoblat
+    - auíetz acoblat
+    - auien acoblat
+    preterit:
+    - acoblè
+    - acoblès o acoblères
+    - acoblèc
+    - acoblèrem
+    - acoblèretz
+    - acoblèren
+    preterit anterior:
+    - auí acoblat
+    - auís acoblat
+    - auec acoblat
+    - auérem acoblat
+    - auéretz acoblat
+    - auren acoblat
+    futur:
+    - acoblarè
+    - acoblaràs
+    - acoblarà
+    - acoblaram
+    - acoblaratz
+    - acoblaràn
+    futur anterior:
+    - aurè acoblat
+    - auràs acoblat
+    - aurà acoblat
+    - aurem acoblat
+    - auretz acoblat
+    - auràn acoblat
+  subjunctiu:
+    present:
+    - acoblaria
+    - acoblaries
+    - acoblarie
+    - acoblaríem
+    - acoblaríetz
+    - acoblarien
+    passat compausat:
+    - auria acoblat
+    - auries acoblat
+    - aurie acoblat
+    - auríem acoblat
+    - auríetz acoblat
+    - aurien acoblat
+  imperatiu:
+    present:
+    - acobla
+    - acobles
+    - acoble
+    - acoblem
+    - acobletz
+    - acoblen
+    passat compausat:
+    - aja acoblat
+    - ages acoblat
+    - age acoblat
+    - ajam acoblat
+    - ajatz acoblat
+    - agen acoblat
+    imperfècte:
+    - acoblèssa
+    - acoblèsses
+    - acoblèsse
+    - acoblèssem
+    - acoblèssetz
+    - acoblèssen
+    plus-que-perfècte:
+    - auessa acoblat
+    - auesses acoblat
+    - auesse acoblat
+    - auéssem acoblat
+    - auéssetz acoblat
+    - auessen acoblat
+notes: ''

@@ -1,0 +1,105 @@
+verb: refrescar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - refresqui
+    - refresques
+    - refresque
+    - refrescam
+    - refrescatz
+    - refresquen
+    passat compausat:
+    - è refrescat
+    - as refrescat
+    - a refrescat
+    - auem refrescat
+    - auetz refrescat
+    - an refrescat
+    imperfècte:
+    - refrescaua o refrescava
+    - refrescaues o refrescaves
+    - refrescaue o refrescave
+    - refrescàuem o refrescàvem
+    - refrescàuetz o refrescàvetz
+    - refrescauen o refrescaven
+    plus-que-perfècte:
+    - auia refrescat
+    - auies refrescat
+    - auie refrescat
+    - auíem refrescat
+    - auíetz refrescat
+    - auien refrescat
+    preterit:
+    - refresquè
+    - refresquès o refresquères
+    - refresquèc
+    - refresquèrem
+    - refresquèretz
+    - refresquèren
+    preterit anterior:
+    - auí refrescat
+    - auís refrescat
+    - auec refrescat
+    - auérem refrescat
+    - auéretz refrescat
+    - auren refrescat
+    futur:
+    - refrescarè
+    - refrescaràs
+    - refrescarà
+    - refrescaram
+    - refrescaratz
+    - refrescaràn
+    futur anterior:
+    - aurè refrescat
+    - auràs refrescat
+    - aurà refrescat
+    - aurem refrescat
+    - auretz refrescat
+    - auràn refrescat
+  subjunctiu:
+    present:
+    - refrescaria
+    - refrescaries
+    - refrescarie
+    - refrescaríem
+    - refrescaríetz
+    - refrescarien
+    passat compausat:
+    - auria refrescat
+    - auries refrescat
+    - aurie refrescat
+    - auríem refrescat
+    - auríetz refrescat
+    - aurien refrescat
+  imperatiu:
+    present:
+    - refresca
+    - refresques
+    - refresque
+    - refresquem
+    - refresquetz
+    - refresquen
+    passat compausat:
+    - aja refrescat
+    - ages refrescat
+    - age refrescat
+    - ajam refrescat
+    - ajatz refrescat
+    - agen refrescat
+    imperfècte:
+    - refresquèssa
+    - refresquèsses
+    - refresquèsse
+    - refresquèssem
+    - refresquèssetz
+    - refresquèssen
+    plus-que-perfècte:
+    - auessa refrescat
+    - auesses refrescat
+    - auesse refrescat
+    - auéssem refrescat
+    - auéssetz refrescat
+    - auessen refrescat
+notes: ''

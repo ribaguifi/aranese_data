@@ -1,0 +1,105 @@
+verb: assetjar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - assètgi
+    - assètges
+    - assètge
+    - assetjam
+    - assetjatz
+    - assètgen
+    passat compausat:
+    - è assetjat
+    - as assetjat
+    - a assetjat
+    - auem assetjat
+    - auetz assetjat
+    - an assetjat
+    imperfècte:
+    - assetjaua o assetjava
+    - assetjaues o assetjaves
+    - assetjaue o assetjave
+    - assetjàuem o assetjàvem
+    - assetjàuetz o assetjàvetz
+    - assetjauen o assetjaven
+    plus-que-perfècte:
+    - auia assetjat
+    - auies assetjat
+    - auie assetjat
+    - auíem assetjat
+    - auíetz assetjat
+    - auien assetjat
+    preterit:
+    - assetgè
+    - assetgès o assetgères
+    - assetgèc
+    - assetgèrem
+    - assetgèretz
+    - assetgèren
+    preterit anterior:
+    - auí assetjat
+    - auís assetjat
+    - auec assetjat
+    - auérem assetjat
+    - auéretz assetjat
+    - auren assetjat
+    futur:
+    - assetjarè
+    - assetjaràs
+    - assetjarà
+    - assetjaram
+    - assetjaratz
+    - assetjaràn
+    futur anterior:
+    - aurè assetjat
+    - auràs assetjat
+    - aurà assetjat
+    - aurem assetjat
+    - auretz assetjat
+    - auràn assetjat
+  subjunctiu:
+    present:
+    - assetjaria
+    - assetjaries
+    - assetjarie
+    - assetjaríem
+    - assetjaríetz
+    - assetjarien
+    passat compausat:
+    - auria assetjat
+    - auries assetjat
+    - aurie assetjat
+    - auríem assetjat
+    - auríetz assetjat
+    - aurien assetjat
+  imperatiu:
+    present:
+    - assètja
+    - assètges
+    - assètge
+    - assetgem
+    - assetgetz
+    - assètgen
+    passat compausat:
+    - aja assetjat
+    - ages assetjat
+    - age assetjat
+    - ajam assetjat
+    - ajatz assetjat
+    - agen assetjat
+    imperfècte:
+    - assetgèssa
+    - assetgèsses
+    - assetgèsse
+    - assetgèssem
+    - assetgèssetz
+    - assetgèssen
+    plus-que-perfècte:
+    - auessa assetjat
+    - auesses assetjat
+    - auesse assetjat
+    - auéssem assetjat
+    - auéssetz assetjat
+    - auessen assetjat
+notes: ''

@@ -1,0 +1,105 @@
+verb: cagar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - cagui
+    - cagues
+    - cague
+    - cagam
+    - cagatz
+    - caguen
+    passat compausat:
+    - è cagat
+    - as cagat
+    - a cagat
+    - auem cagat
+    - auetz cagat
+    - an cagat
+    imperfècte:
+    - cagaua o cagava
+    - cagaues o cagaves
+    - cagaue o cagave
+    - cagàuem o cagàvem
+    - cagàuetz o cagàvetz
+    - cagauen o cagaven
+    plus-que-perfècte:
+    - auia cagat
+    - auies cagat
+    - auie cagat
+    - auíem cagat
+    - auíetz cagat
+    - auien cagat
+    preterit:
+    - caguè
+    - caguès o caguères
+    - caguèc
+    - caguèm
+    - caguètz
+    - caguèren
+    preterit anterior:
+    - auí cagat
+    - auís cagat
+    - auec cagat
+    - auérem cagat
+    - auéretz cagat
+    - auren cagat
+    futur:
+    - cagarè
+    - cagaràs
+    - cagarà
+    - cagaram
+    - cagaratz
+    - cagaràn
+    futur anterior:
+    - aurè cagat
+    - auràs cagat
+    - aurà cagat
+    - aurem cagat
+    - auretz cagat
+    - auràn cagat
+  subjunctiu:
+    present:
+    - cagaria
+    - cagaries
+    - cagarie
+    - cagaríem
+    - cagaríetz
+    - cagarien
+    passat compausat:
+    - auria cagat
+    - auries cagat
+    - aurie cagat
+    - auríem cagat
+    - auríetz cagat
+    - aurien cagat
+  imperatiu:
+    present:
+    - caga
+    - cagues
+    - cague
+    - caguem
+    - caguetz
+    - caguen
+    passat compausat:
+    - aja cagat
+    - ages cagat
+    - age cagat
+    - ajam cagat
+    - ajatz cagat
+    - agen cagat
+    imperfècte:
+    - caguèssa
+    - caguèsses
+    - caguèsse
+    - caguèssem
+    - caguèssetz
+    - caguèssen
+    plus-que-perfècte:
+    - auessa cagat
+    - auesses cagat
+    - auesse cagat
+    - auéssem cagat
+    - auéssetz cagat
+    - auessen cagat
+notes: ''

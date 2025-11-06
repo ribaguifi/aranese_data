@@ -1,0 +1,105 @@
+verb: precedir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - precedisqui
+    - precedisses
+    - precedís
+    - precedim
+    - preceditz
+    - precedissen
+    passat compausat:
+    - è precedit
+    - as precedit
+    - a precedit
+    - auem precedit
+    - auetz precedit
+    - an precedit
+    imperfècte:
+    - precedia o precediva
+    - precedies o precedives
+    - precedie o precedive
+    - precedíem o precedívem
+    - precedíetz o precedívetz
+    - precedien o precediven
+    plus-que-perfècte:
+    - auia precedit
+    - auies precedit
+    - auie precedit
+    - auíem precedit
+    - auíetz precedit
+    - auien precedit
+    preterit:
+    - precedí
+    - precedís o precedires
+    - precedic
+    - precedírem
+    - precedíretz
+    - precediren
+    preterit anterior:
+    - auí precedit
+    - auís precedit
+    - auec precedit
+    - auérem precedit
+    - auéretz precedit
+    - auren precedit
+    futur:
+    - precedirè
+    - precediràs
+    - precedirà
+    - precediram
+    - precediratz
+    - precediràn
+    futur anterior:
+    - aurè precedit
+    - auràs precedit
+    - aurà precedit
+    - aurem precedit
+    - auretz precedit
+    - auràn precedit
+  subjunctiu:
+    present:
+    - precediria
+    - precediries
+    - precedirie
+    - precediríem
+    - precediríetz
+    - precedirien
+    passat compausat:
+    - auria precedit
+    - auries precedit
+    - aurie precedit
+    - auríem precedit
+    - auríetz precedit
+    - aurien precedit
+  imperatiu:
+    present:
+    - precedisca
+    - precedisques
+    - precedisque
+    - precedigam
+    - precedigatz
+    - precedisquen
+    passat compausat:
+    - aja precedit
+    - ages precedit
+    - age precedit
+    - ajam precedit
+    - ajatz precedit
+    - agen precedit
+    imperfècte:
+    - precedissa
+    - precedisses
+    - precedisse
+    - precedíssem
+    - precedíssetz
+    - precedissen
+    plus-que-perfècte:
+    - auessa precedit
+    - auesses precedit
+    - auesse precedit
+    - auéssem precedit
+    - auéssetz precedit
+    - auessen precedit
+notes: ''

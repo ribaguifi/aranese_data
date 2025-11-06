@@ -1,0 +1,105 @@
+verb: sudar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - sudi
+    - sudes
+    - sude
+    - sudam
+    - sudatz
+    - suden
+    passat compausat:
+    - è sudat
+    - as sudat
+    - a sudat
+    - auem sudat
+    - auetz sudat
+    - an sudat
+    imperfècte:
+    - sudaua o sudava
+    - sudaues o sudaves
+    - sudaue o sudave
+    - sudàuem o sudàvem
+    - sudàuetz o sudàvetz
+    - sudauen o sudaven
+    plus-que-perfècte:
+    - auia sudat
+    - auies sudat
+    - auie sudat
+    - auíem sudat
+    - auíetz sudat
+    - auien sudat
+    preterit:
+    - sudè
+    - sudès o sudères
+    - sudèc
+    - sudèrem
+    - sudèretz
+    - sudèren
+    preterit anterior:
+    - auí sudat
+    - auís sudat
+    - auec sudat
+    - auérem sudat
+    - auéretz sudat
+    - auren sudat
+    futur:
+    - sudarè
+    - sudaràs
+    - sudarà
+    - sudaram
+    - sudaratz
+    - sudaràn
+    futur anterior:
+    - aurè sudat
+    - auràs sudat
+    - aurà sudat
+    - aurem sudat
+    - auretz sudat
+    - auràn sudat
+  subjunctiu:
+    present:
+    - sudaria
+    - sudaries
+    - sudarie
+    - sudaríem
+    - sudaríetz
+    - sudarien
+    passat compausat:
+    - auria sudat
+    - auries sudat
+    - aurie sudat
+    - auríem sudat
+    - auríetz sudat
+    - aurien sudat
+  imperatiu:
+    present:
+    - suda
+    - sudes
+    - sude
+    - sudem
+    - sudetz
+    - suden
+    passat compausat:
+    - aja sudat
+    - ages sudat
+    - age sudat
+    - ajam sudat
+    - ajatz sudat
+    - agen sudat
+    imperfècte:
+    - sudèssa
+    - sudèsses
+    - sudèsse
+    - sudèssem
+    - sudèssetz
+    - sudèssen
+    plus-que-perfècte:
+    - auessa sudat
+    - auesses sudat
+    - auesse sudat
+    - auéssem sudat
+    - auéssetz sudat
+    - auessen sudat
+notes: ''

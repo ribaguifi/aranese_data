@@ -1,0 +1,105 @@
+verb: repicar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - repiqui
+    - repiques
+    - repique
+    - repicam
+    - repicatz
+    - repiquen
+    passat compausat:
+    - è repicat
+    - as repicat
+    - a repicat
+    - auem repicat
+    - auetz repicat
+    - an repicat
+    imperfècte:
+    - repicaua o repicava
+    - repicaues o repicaves
+    - repicaue o repicave
+    - repicàuem o repicàvem
+    - repicàuetz o repicàvetz
+    - repicauen o repicaven
+    plus-que-perfècte:
+    - auia repicat
+    - auies repicat
+    - auie repicat
+    - auíem repicat
+    - auíetz repicat
+    - auien repicat
+    preterit:
+    - repiquè
+    - repiquès o repiquères
+    - repiquèc
+    - repiquèrem
+    - repiquèretz
+    - repiquèren
+    preterit anterior:
+    - auí repicat
+    - auís repicat
+    - auec repicat
+    - auérem repicat
+    - auéretz repicat
+    - auren repicat
+    futur:
+    - repicarè
+    - repicaràs
+    - repicarà
+    - repicaram
+    - repicaratz
+    - repicaràn
+    futur anterior:
+    - aurè repicat
+    - auràs repicat
+    - aurà repicat
+    - aurem repicat
+    - auretz repicat
+    - auràn repicat
+  subjunctiu:
+    present:
+    - repicaria
+    - repicaries
+    - repicarie
+    - repicaríem
+    - repicaríetz
+    - repicarien
+    passat compausat:
+    - auria repicat
+    - auries repicat
+    - aurie repicat
+    - auríem repicat
+    - auríetz repicat
+    - aurien repicat
+  imperatiu:
+    present:
+    - repica
+    - repiques
+    - repique
+    - repiquem
+    - repiquetz
+    - repiquen
+    passat compausat:
+    - aja repicat
+    - ages repicat
+    - age repicat
+    - ajam repicat
+    - ajatz repicat
+    - agen repicat
+    imperfècte:
+    - repiquèssa
+    - repiquèsses
+    - repiquèsse
+    - repiquèssem
+    - repiquèssetz
+    - repiquèssen
+    plus-que-perfècte:
+    - auessa repicat
+    - auesses repicat
+    - auesse repicat
+    - auéssem repicat
+    - auéssetz repicat
+    - auessen repicat
+notes: ''

@@ -1,0 +1,105 @@
+verb: simbolizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - simbolizi
+    - simbolizes
+    - simbolize
+    - simbolizam
+    - simbolizatz
+    - simbolizen
+    passat compausat:
+    - è simbolizat
+    - as simbolizat
+    - a simbolizat
+    - auem simbolizat
+    - auetz simbolizat
+    - an simbolizat
+    imperfècte:
+    - simbolizaua o simbolizava
+    - simbolizaues o simbolizaves
+    - simbolizaue o simbolizave
+    - simbolizàuem o simbolizàvem
+    - simbolizàuetz o simbolizàvetz
+    - simbolizauen o simbolizaven
+    plus-que-perfècte:
+    - auia simbolizat
+    - auies simbolizat
+    - auie simbolizat
+    - auíem simbolizat
+    - auíetz simbolizat
+    - auien simbolizat
+    preterit:
+    - simbolizè
+    - simbolizès o simbolizères
+    - simbolizèc
+    - simbolizèrem
+    - simbolizèretz
+    - simbolizèren
+    preterit anterior:
+    - auí simbolizat
+    - auís simbolizat
+    - auec simbolizat
+    - auérem simbolizat
+    - auéretz simbolizat
+    - auren simbolizat
+    futur:
+    - simbolizarè
+    - simbolizaràs
+    - simbolizarà
+    - simbolizaram
+    - simbolizaratz
+    - simbolizaràn
+    futur anterior:
+    - aurè simbolizat
+    - auràs simbolizat
+    - aurà simbolizat
+    - aurem simbolizat
+    - auretz simbolizat
+    - auràn simbolizat
+  subjunctiu:
+    present:
+    - simbolizaria
+    - simbolizaries
+    - simbolizarie
+    - simbolizaríem
+    - simbolizaríetz
+    - simbolizarien
+    passat compausat:
+    - auria simbolizat
+    - auries simbolizat
+    - aurie simbolizat
+    - auríem simbolizat
+    - auríetz simbolizat
+    - aurien simbolizat
+  imperatiu:
+    present:
+    - simboliza
+    - simbolizes
+    - simbolize
+    - simbolizem
+    - simbolizetz
+    - simbolizen
+    passat compausat:
+    - aja simbolizat
+    - ages simbolizat
+    - age simbolizat
+    - ajam simbolizat
+    - ajatz simbolizat
+    - agen simbolizat
+    imperfècte:
+    - simbolizèssa
+    - simbolizèsses
+    - simbolizèsse
+    - simbolizèssem
+    - simbolizèssetz
+    - simbolizèssen
+    plus-que-perfècte:
+    - auessa simbolizat
+    - auesses simbolizat
+    - auesse simbolizat
+    - auéssem simbolizat
+    - auéssetz simbolizat
+    - auessen simbolizat
+notes: ''

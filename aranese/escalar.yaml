@@ -1,0 +1,105 @@
+verb: escalar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - escali
+    - escales
+    - escale
+    - escalam
+    - escalatz
+    - escalen
+    passat compausat:
+    - è escalat
+    - as escalat
+    - a escalat
+    - auem escalat
+    - auetz escalat
+    - an escalat
+    imperfècte:
+    - escalaua o escalava
+    - escalaues o escalaves
+    - escalaue o escalave
+    - escalàuem o escalàvem
+    - escalàuetz o escalàvetz
+    - escalauen o escalaven
+    plus-que-perfècte:
+    - auia escalat
+    - auies escalat
+    - auie escalat
+    - auíem escalat
+    - auíetz escalat
+    - auien escalat
+    preterit:
+    - escalè
+    - escalès o escalères
+    - escalèc
+    - escalèrem
+    - escalèretz
+    - escalèren
+    preterit anterior:
+    - auí escalat
+    - auís escalat
+    - auec escalat
+    - auérem escalat
+    - auéretz escalat
+    - auren escalat
+    futur:
+    - escalarè
+    - escalaràs
+    - escalarà
+    - escalaram
+    - escalaratz
+    - escalaràn
+    futur anterior:
+    - aurè escalat
+    - auràs escalat
+    - aurà escalat
+    - aurem escalat
+    - auretz escalat
+    - auràn escalat
+  subjunctiu:
+    present:
+    - escalaria
+    - escalaries
+    - escalarie
+    - escalaríem
+    - escalaríetz
+    - escalarien
+    passat compausat:
+    - auria escalat
+    - auries escalat
+    - aurie escalat
+    - auríem escalat
+    - auríetz escalat
+    - aurien escalat
+  imperatiu:
+    present:
+    - escala
+    - escales
+    - escale
+    - escalem
+    - escaletz
+    - escalen
+    passat compausat:
+    - aja escalat
+    - ages escalat
+    - age escalat
+    - ajam escalat
+    - ajatz escalat
+    - agen escalat
+    imperfècte:
+    - escalèssa
+    - escalèsses
+    - escalèsse
+    - escalèssem
+    - escalèssetz
+    - escalèssen
+    plus-que-perfècte:
+    - auessa escalat
+    - auesses escalat
+    - auesse escalat
+    - auéssem escalat
+    - auéssetz escalat
+    - auessen escalat
+notes: ''

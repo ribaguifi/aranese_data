@@ -1,0 +1,105 @@
+verb: embaranar-se
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - m' embarani
+    - t' embaranes
+    - s' embarane
+    - mos embaranam
+    - vos embaranatz
+    - s' embaranen
+    passat compausat:
+    - m' è embaranat
+    - t' as embaranat
+    - s' a embaranat
+    - mos auem embaranat
+    - vos auetz embaranat
+    - s' an embaranat
+    imperfècte:
+    - m' embaranaua o embaranava
+    - t' embaranaues o embaranaves
+    - s' embaranaue o embaranave
+    - mos embaranàuem o embaranàvem
+    - vos embaranàuetz o embaranàvetz
+    - s' embaranauen o embaranaven
+    plus-que-perfècte:
+    - m' auia embaranat
+    - t' auies embaranat
+    - s' auie embaranat
+    - mos auíem embaranat
+    - vos auíetz embaranat
+    - s' auien embaranat
+    preterit:
+    - m' embaranè
+    - t' embaranès o embaranères
+    - s' embaranèc
+    - mos embaranèrem
+    - vos embaranèretz
+    - s' embaranèren
+    preterit anterior:
+    - m' auí embaranat
+    - t' auís embaranat
+    - s' auec embaranat
+    - mos auérem embaranat
+    - vos auéretz embaranat
+    - s' auren embaranat
+    futur:
+    - m' embaranarè
+    - t' embaranaràs
+    - s' embaranarà
+    - mos embaranaram
+    - vos embaranaratz
+    - s' embaranaràn
+    futur anterior:
+    - m' aurè embaranat
+    - t' auràs embaranat
+    - s' aurà embaranat
+    - mos aurem embaranat
+    - vos auretz embaranat
+    - s' auràn embaranat
+  subjunctiu:
+    present:
+    - m' embaranaria
+    - t' embaranaries
+    - s' embaranarie
+    - mos embaranaríem
+    - vos embaranaríetz
+    - s' embaranarien
+    passat compausat:
+    - m' auria embaranat
+    - t' auries embaranat
+    - s' aurie embaranat
+    - mos auríem embaranat
+    - vos auríetz embaranat
+    - s' aurien embaranat
+  imperatiu:
+    present:
+    - m' embarana
+    - t' embaranes
+    - s' embarane
+    - mos embaranem
+    - vos embaranetz
+    - s' embaranen
+    passat compausat:
+    - m' aja embaranat
+    - t' ages embaranat
+    - s' age embaranat
+    - mos ajam embaranat
+    - vos ajatz embaranat
+    - s' agen embaranat
+    imperfècte:
+    - m' embaranèssa
+    - t' embaranèsses
+    - s' embaranèsse
+    - mos embaranèssem
+    - vos embaranèssetz
+    - s' embaranèssen
+    plus-que-perfècte:
+    - m' auessa embaranat
+    - t' auesses embaranat
+    - s' auesse embaranat
+    - mos auéssem embaranat
+    - vos auéssetz embaranat
+    - s' auessen embaranat
+notes: ''

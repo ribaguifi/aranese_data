@@ -1,0 +1,105 @@
+verb: injectar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - injècti
+    - injèctes
+    - injècte
+    - injectam
+    - injectatz
+    - injècten
+    passat compausat:
+    - è injectat
+    - as injectat
+    - a injectat
+    - auem injectat
+    - auetz injectat
+    - an injectat
+    imperfècte:
+    - injectaua o injectava
+    - injectaues o injectaves
+    - injectaue o injectave
+    - injectàuem o injectàvem
+    - injectàuetz o injectàvetz
+    - injectauen o injectaven
+    plus-que-perfècte:
+    - auia injectat
+    - auies injectat
+    - auie injectat
+    - auíem injectat
+    - auíetz injectat
+    - auien injectat
+    preterit:
+    - injectè
+    - injectès o injectères
+    - injectèc
+    - injectèrem
+    - injectèretz
+    - injectèren
+    preterit anterior:
+    - auí injectat
+    - auís injectat
+    - auec injectat
+    - auérem injectat
+    - auéretz injectat
+    - auren injectat
+    futur:
+    - injectarè
+    - injectaràs
+    - injectarà
+    - injectaram
+    - injectaratz
+    - injectaràn
+    futur anterior:
+    - aurè injectat
+    - auràs injectat
+    - aurà injectat
+    - aurem injectat
+    - auretz injectat
+    - auràn injectat
+  subjunctiu:
+    present:
+    - injectaria
+    - injectaries
+    - injectarie
+    - injectaríem
+    - injectaríetz
+    - injectarien
+    passat compausat:
+    - auria injectat
+    - auries injectat
+    - aurie injectat
+    - auríem injectat
+    - auríetz injectat
+    - aurien injectat
+  imperatiu:
+    present:
+    - injècta
+    - injèctes
+    - injècte
+    - injectem
+    - injectetz
+    - injècten
+    passat compausat:
+    - aja injectat
+    - ages injectat
+    - age injectat
+    - ajam injectat
+    - ajatz injectat
+    - agen injectat
+    imperfècte:
+    - injectèssa
+    - injectèsses
+    - injectèsse
+    - injectèssem
+    - injectèssetz
+    - injectèssen
+    plus-que-perfècte:
+    - auessa injectat
+    - auesses injectat
+    - auesse injectat
+    - auéssem injectat
+    - auéssetz injectat
+    - auessen injectat
+notes: ''

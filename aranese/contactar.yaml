@@ -1,0 +1,105 @@
+verb: contactar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - contacti
+    - contactes
+    - contacte
+    - contactam
+    - contactatz
+    - contacten
+    passat compausat:
+    - è contactat
+    - as contactat
+    - a contactat
+    - auem contactat
+    - auetz contactat
+    - an contactat
+    imperfècte:
+    - contactaua o contactava
+    - contactaues o contactaves
+    - contactaue o contactave
+    - contactàuem o contactàvem
+    - contactàuetz o contactàvetz
+    - contactauen o contactaven
+    plus-que-perfècte:
+    - auia contactat
+    - auies contactat
+    - auie contactat
+    - auíem contactat
+    - auíetz contactat
+    - auien contactat
+    preterit:
+    - contactè
+    - contactès o contactères
+    - contactèc
+    - contactèrem
+    - contactèretz
+    - contactèren
+    preterit anterior:
+    - auí contactat
+    - auís contactat
+    - auec contactat
+    - auérem contactat
+    - auéretz contactat
+    - auren contactat
+    futur:
+    - contactarè
+    - contactaràs
+    - contactarà
+    - contactaram
+    - contactaratz
+    - contactaràn
+    futur anterior:
+    - aurè contactat
+    - auràs contactat
+    - aurà contactat
+    - aurem contactat
+    - auretz contactat
+    - auràn contactat
+  subjunctiu:
+    present:
+    - contactaria
+    - contactaries
+    - contactarie
+    - contactaríem
+    - contactaríetz
+    - contactarien
+    passat compausat:
+    - auria contactat
+    - auries contactat
+    - aurie contactat
+    - auríem contactat
+    - auríetz contactat
+    - aurien contactat
+  imperatiu:
+    present:
+    - contacta
+    - contactes
+    - contacte
+    - contactem
+    - contactetz
+    - contacten
+    passat compausat:
+    - aja contactat
+    - ages contactat
+    - age contactat
+    - ajam contactat
+    - ajatz contactat
+    - agen contactat
+    imperfècte:
+    - contactèssa
+    - contactèsses
+    - contactèsse
+    - contactèssem
+    - contactèssetz
+    - contactèssen
+    plus-que-perfècte:
+    - auessa contactat
+    - auesses contactat
+    - auesse contactat
+    - auéssem contactat
+    - auéssetz contactat
+    - auessen contactat
+notes: ''

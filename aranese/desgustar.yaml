@@ -1,0 +1,105 @@
+verb: desgustar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desgusti
+    - desgustes
+    - desguste
+    - desgustam
+    - desgustatz
+    - desgusten
+    passat compausat:
+    - è desgustat
+    - as desgustat
+    - a desgustat
+    - auem desgustat
+    - auetz desgustat
+    - an desgustat
+    imperfècte:
+    - desgustaua o desgustava
+    - desgustaues o desgustaves
+    - desgustaue o desgustave
+    - desgustàuem o desgustàvem
+    - desgustàuetz o desgustàvetz
+    - desgustauen o desgustaven
+    plus-que-perfècte:
+    - auia desgustat
+    - auies desgustat
+    - auie desgustat
+    - auíem desgustat
+    - auíetz desgustat
+    - auien desgustat
+    preterit:
+    - desgustè
+    - desgustès o desgustères
+    - desgustèc
+    - desgustèrem
+    - desgustèretz
+    - desgustèren
+    preterit anterior:
+    - auí desgustat
+    - auís desgustat
+    - auec desgustat
+    - auérem desgustat
+    - auéretz desgustat
+    - auren desgustat
+    futur:
+    - desgustarè
+    - desgustaràs
+    - desgustarà
+    - desgustaram
+    - desgustaratz
+    - desgustaràn
+    futur anterior:
+    - aurè desgustat
+    - auràs desgustat
+    - aurà desgustat
+    - aurem desgustat
+    - auretz desgustat
+    - auràn desgustat
+  subjunctiu:
+    present:
+    - desgustaria
+    - desgustaries
+    - desgustarie
+    - desgustaríem
+    - desgustaríetz
+    - desgustarien
+    passat compausat:
+    - auria desgustat
+    - auries desgustat
+    - aurie desgustat
+    - auríem desgustat
+    - auríetz desgustat
+    - aurien desgustat
+  imperatiu:
+    present:
+    - desgusta
+    - desgustes
+    - desguste
+    - desgustem
+    - desgustetz
+    - desgusten
+    passat compausat:
+    - aja desgustat
+    - ages desgustat
+    - age desgustat
+    - ajam desgustat
+    - ajatz desgustat
+    - agen desgustat
+    imperfècte:
+    - desgustèssa
+    - desgustèsses
+    - desgustèsse
+    - desgustèssem
+    - desgustèssetz
+    - desgustèssen
+    plus-que-perfècte:
+    - auessa desgustat
+    - auesses desgustat
+    - auesse desgustat
+    - auéssem desgustat
+    - auéssetz desgustat
+    - auessen desgustat
+notes: ''

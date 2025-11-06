@@ -1,0 +1,105 @@
+verb: recompensar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - recompensi
+    - recompenses
+    - recompense
+    - recompensam
+    - recompensatz
+    - recompensen
+    passat compausat:
+    - è recompensat
+    - as recompensat
+    - a recompensat
+    - auem recompensat
+    - auetz recompensat
+    - an recompensat
+    imperfècte:
+    - recompensaua o recompensava
+    - recompensaues o recompensaves
+    - recompensaue o recompensave
+    - recompensàuem o recompensàvem
+    - recompensàuetz o recompensàvetz
+    - recompensauen o recompensaven
+    plus-que-perfècte:
+    - auia recompensat
+    - auies recompensat
+    - auie recompensat
+    - auíem recompensat
+    - auíetz recompensat
+    - auien recompensat
+    preterit:
+    - recompensè
+    - recompensès o recompensères
+    - recompensèc
+    - recompensèrem
+    - recompensèretz
+    - recompensèren
+    preterit anterior:
+    - auí recompensat
+    - auís recompensat
+    - auec recompensat
+    - auérem recompensat
+    - auéretz recompensat
+    - auren recompensat
+    futur:
+    - recompensarè
+    - recompensaràs
+    - recompensarà
+    - recompensaram
+    - recompensaratz
+    - recompensaràn
+    futur anterior:
+    - aurè recompensat
+    - auràs recompensat
+    - aurà recompensat
+    - aurem recompensat
+    - auretz recompensat
+    - auràn recompensat
+  subjunctiu:
+    present:
+    - recompensaria
+    - recompensaries
+    - recompensarie
+    - recompensaríem
+    - recompensaríetz
+    - recompensarien
+    passat compausat:
+    - auria recompensat
+    - auries recompensat
+    - aurie recompensat
+    - auríem recompensat
+    - auríetz recompensat
+    - aurien recompensat
+  imperatiu:
+    present:
+    - recompensa
+    - recompenses
+    - recompense
+    - recompensem
+    - recompensetz
+    - recompensen
+    passat compausat:
+    - aja recompensat
+    - ages recompensat
+    - age recompensat
+    - ajam recompensat
+    - ajatz recompensat
+    - agen recompensat
+    imperfècte:
+    - recompensèssa
+    - recompensèsses
+    - recompensèsse
+    - recompensèssem
+    - recompensèssetz
+    - recompensèssen
+    plus-que-perfècte:
+    - auessa recompensat
+    - auesses recompensat
+    - auesse recompensat
+    - auéssem recompensat
+    - auéssetz recompensat
+    - auessen recompensat
+notes: ''

@@ -1,0 +1,105 @@
+verb: soniar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - sónii
+    - sónies
+    - sónie
+    - soniam
+    - soniatz
+    - sónien
+    passat compausat:
+    - è soniat
+    - as soniat
+    - a soniat
+    - auem soniat
+    - auetz soniat
+    - an soniat
+    imperfècte:
+    - soniaua o soniava
+    - soniaues o soniaves
+    - soniaue o soniave
+    - soniàuem o soniàvem
+    - soniàuetz o soniàvetz
+    - soniauen o soniaven
+    plus-que-perfècte:
+    - auia soniat
+    - auies soniat
+    - auie soniat
+    - auíem soniat
+    - auíetz soniat
+    - auien soniat
+    preterit:
+    - soniè
+    - soniès o sonières
+    - sonièc
+    - sonièrem
+    - sonièretz
+    - sonièren
+    preterit anterior:
+    - auí soniat
+    - auís soniat
+    - auec soniat
+    - auérem soniat
+    - auéretz soniat
+    - auren soniat
+    futur:
+    - soniarè
+    - soniaràs
+    - soniarà
+    - soniaram
+    - soniaratz
+    - soniaràn
+    futur anterior:
+    - aurè soniat
+    - auràs soniat
+    - aurà soniat
+    - aurem soniat
+    - auretz soniat
+    - auràn soniat
+  subjunctiu:
+    present:
+    - soniaria
+    - soniaries
+    - soniarie
+    - soniaríem
+    - soniaríetz
+    - soniarien
+    passat compausat:
+    - auria soniat
+    - auries soniat
+    - aurie soniat
+    - auríem soniat
+    - auríetz soniat
+    - aurien soniat
+  imperatiu:
+    present:
+    - sónia
+    - sónies
+    - sónie
+    - soniem
+    - sonietz
+    - sónien
+    passat compausat:
+    - aja soniat
+    - ages soniat
+    - age soniat
+    - ajam soniat
+    - ajatz soniat
+    - agen soniat
+    imperfècte:
+    - sonièssa
+    - sonièsses
+    - sonièsse
+    - sonièssem
+    - sonièssetz
+    - sonièssen
+    plus-que-perfècte:
+    - auessa soniat
+    - auesses soniat
+    - auesse soniat
+    - auéssem soniat
+    - auéssetz soniat
+    - auessen soniat
+notes: ''

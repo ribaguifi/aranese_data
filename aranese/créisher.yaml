@@ -1,0 +1,105 @@
+verb: créisher
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - creishi
+    - creishes
+    - creish
+    - creishem
+    - creishetz
+    - creishen
+    passat compausat:
+    - è creishut o crescut
+    - as creishut o crescut
+    - a creishut o crescut
+    - auem creishut o crescut
+    - auetz creishut o crescut
+    - an creishut o crescut
+    imperfècte:
+    - creishia o creisheva
+    - creishies o creisheves
+    - creishie o creisheve
+    - creishíem o creishévem
+    - creishíetz o creishévetz
+    - creishien o creisheven
+    plus-que-perfècte:
+    - auia creishut o crescut
+    - auies creishut o crescut
+    - auie creishut o crescut
+    - auíem creishut o crescut
+    - auíetz creishut o crescut
+    - auien creishut o crescut
+    preterit:
+    - creishí
+    - creishís o creisheres
+    - creishec
+    - creishérem
+    - creishéretz
+    - creisheren
+    preterit anterior:
+    - auí creishut o crescut
+    - auís creishut o crescut
+    - auec creishut o crescut
+    - auérem creishut o crescut
+    - auéretz creishut o crescut
+    - auren creishut o crescut
+    futur:
+    - creisherè
+    - creisheràs
+    - creisherà
+    - creisheram
+    - creisheratz
+    - creisheràn
+    futur anterior:
+    - aurè creishut o crescut
+    - auràs creishut o crescut
+    - aurà creishut o crescut
+    - aurem creishut o crescut
+    - auretz creishut o crescut
+    - auràn creishut o crescut
+  subjunctiu:
+    present:
+    - creisheria
+    - creisheries
+    - creisherie
+    - creisheríem
+    - creisheríetz
+    - creisherien
+    passat compausat:
+    - auria creishut o crescut
+    - auries creishut o crescut
+    - aurie creishut o crescut
+    - auríem creishut o crescut
+    - auríetz creishut o crescut
+    - aurien creishut o crescut
+  imperatiu:
+    present:
+    - creisha o cresca
+    - creishes o cresques
+    - creishe o cresque
+    - creisham o crescam
+    - creishatz o crescatz
+    - creishen o cresquen
+    passat compausat:
+    - aja creishut o crescut
+    - ages creishut o crescut
+    - age creishut o crescut
+    - ajam creishut o crescut
+    - ajatz creishut o crescut
+    - agen creishut o crescut
+    imperfècte:
+    - creishessa
+    - creishesses
+    - creishesse
+    - creishéssem
+    - creishéssetz
+    - creishessen
+    plus-que-perfècte:
+    - auessa creishut o crescut
+    - auesses creishut o crescut
+    - auesse creishut o crescut
+    - auéssem creishut o crescut
+    - auéssetz creishut o crescut
+    - auessen creishut o crescut
+notes: ''

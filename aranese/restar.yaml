@@ -1,0 +1,105 @@
+verb: restar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - rèsti
+    - rèstes
+    - rèste
+    - restam
+    - restatz
+    - rèsten
+    passat compausat:
+    - è restat
+    - as restat
+    - a restat
+    - auem restat
+    - auetz restat
+    - an restat
+    imperfècte:
+    - restaua o restava
+    - restaues o restaves
+    - restaue o restave
+    - restàuem o restàvem
+    - restàuetz o restàvetz
+    - restauen o restaven
+    plus-que-perfècte:
+    - auia restat
+    - auies restat
+    - auie restat
+    - auíem restat
+    - auíetz restat
+    - auien restat
+    preterit:
+    - restè
+    - restès o restères
+    - restèc
+    - restèrem
+    - restèretz
+    - restèren
+    preterit anterior:
+    - auí restat
+    - auís restat
+    - auec restat
+    - auérem restat
+    - auéretz restat
+    - auren restat
+    futur:
+    - restarè
+    - restaràs
+    - restarà
+    - restaram
+    - restaratz
+    - restaràn
+    futur anterior:
+    - aurè restat
+    - auràs restat
+    - aurà restat
+    - aurem restat
+    - auretz restat
+    - auràn restat
+  imperatiu:
+    present:
+    - rèsta
+    - rèstes
+    - rèste
+    - restem
+    - restetz
+    - rèsten
+    passat compausat:
+    - aja restat
+    - ages restat
+    - age restat
+    - ajam restat
+    - ajatz restat
+    - agen restat
+    imperfècte:
+    - restèssa
+    - restèsses
+    - restèsse
+    - restèssem
+    - restèssetz
+    - restèssen
+    plus-que-perfècte:
+    - auessa restat
+    - auesses restat
+    - auesse restat
+    - auéssem restat
+    - auéssetz restat
+    - auessen restat
+  subjunctiu:
+    present:
+    - restaria
+    - restaries
+    - restarie
+    - restaríem
+    - restaríetz
+    - restarien
+    passat compausat:
+    - auria restat
+    - auries restat
+    - aurie restat
+    - auríem restat
+    - auríetz restat
+    - aurien restat
+notes: ''

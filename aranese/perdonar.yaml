@@ -1,0 +1,105 @@
+verb: perdonar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - perdoni
+    - perdones
+    - perdone
+    - perdonam
+    - perdonatz
+    - perdonen
+    passat compausat:
+    - è perdonat
+    - as perdonat
+    - a perdonat
+    - auem perdonat
+    - auetz perdonat
+    - an perdonat
+    imperfècte:
+    - perdonaua o perdonava
+    - perdonaues o perdonaves
+    - perdonaue o perdonave
+    - perdonàuem o perdonàvem
+    - perdonàuetz o perdonàvetz
+    - perdonauen o perdonaven
+    plus-que-perfècte:
+    - auia perdonat
+    - auies perdonat
+    - auie perdonat
+    - auíem perdonat
+    - auíetz perdonat
+    - auien perdonat
+    preterit:
+    - perdonè
+    - perdonès o perdonères
+    - perdonèc
+    - perdonèrem
+    - perdonèretz
+    - perdonèren
+    preterit anterior:
+    - auí perdonat
+    - auís perdonat
+    - auec perdonat
+    - auérem perdonat
+    - auéretz perdonat
+    - auren perdonat
+    futur:
+    - perdonarè
+    - perdonaràs
+    - perdonarà
+    - perdonaram
+    - perdonaratz
+    - perdonaràn
+    futur anterior:
+    - aurè perdonat
+    - auràs perdonat
+    - aurà perdonat
+    - aurem perdonat
+    - auretz perdonat
+    - auràn perdonat
+  subjunctiu:
+    present:
+    - perdonaria
+    - perdonaries
+    - perdonarie
+    - perdonaríem
+    - perdonaríetz
+    - perdonarien
+    passat compausat:
+    - auria perdonat
+    - auries perdonat
+    - aurie perdonat
+    - auríem perdonat
+    - auríetz perdonat
+    - aurien perdonat
+  imperatiu:
+    present:
+    - perdona
+    - perdones
+    - perdone
+    - perdonem
+    - perdonetz
+    - perdonen
+    passat compausat:
+    - aja perdonat
+    - ages perdonat
+    - age perdonat
+    - ajam perdonat
+    - ajatz perdonat
+    - agen perdonat
+    imperfècte:
+    - perdonèssa
+    - perdonèsses
+    - perdonèsse
+    - perdonèssem
+    - perdonèssetz
+    - perdonèssen
+    plus-que-perfècte:
+    - auessa perdonat
+    - auesses perdonat
+    - auesse perdonat
+    - auéssem perdonat
+    - auéssetz perdonat
+    - auessen perdonat
+notes: ''

@@ -1,0 +1,105 @@
+verb: repoblar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - repòbli
+    - repòbles
+    - repòble
+    - repoblam
+    - repoblatz
+    - repòblen
+    passat compausat:
+    - è repoblat
+    - as repoblat
+    - a repoblat
+    - auem repoblat
+    - auetz repoblat
+    - an repoblat
+    imperfècte:
+    - repoblaua o repoblava
+    - repoblaues o repoblaves
+    - repoblaue o repoblave
+    - repoblàuem o repoblàvem
+    - repoblàuetz o repoblàvetz
+    - repoblauen o repoblaven
+    plus-que-perfècte:
+    - auia repoblat
+    - auies repoblat
+    - auie repoblat
+    - auíem repoblat
+    - auíetz repoblat
+    - auien repoblat
+    preterit:
+    - repoblè
+    - repoblès o repoblères
+    - repoblèc
+    - repoblèrem
+    - repoblèretz
+    - repoblèren
+    preterit anterior:
+    - auí repoblat
+    - auís repoblat
+    - auec repoblat
+    - auérem repoblat
+    - auéretz repoblat
+    - auren repoblat
+    futur:
+    - repoblarè
+    - repoblaràs
+    - repoblarà
+    - repoblaram
+    - repoblaratz
+    - repoblaràn
+    futur anterior:
+    - aurè repoblat
+    - auràs repoblat
+    - aurà repoblat
+    - aurem repoblat
+    - auretz repoblat
+    - auràn repoblat
+  imperatiu:
+    present:
+    - repòbla
+    - repòbles
+    - repòble
+    - repoblem
+    - repobletz
+    - repòblen
+    passat compausat:
+    - aja repoblat
+    - ages repoblat
+    - age repoblat
+    - ajam repoblat
+    - ajatz repoblat
+    - agen repoblat
+    imperfècte:
+    - repoblèssa
+    - repoblèsses
+    - repoblèsse
+    - repoblèssem
+    - repoblèssetz
+    - repoblèssen
+    plus-que-perfècte:
+    - auessa repoblat
+    - auesses repoblat
+    - auesse repoblat
+    - auéssem repoblat
+    - auéssetz repoblat
+    - auessen repoblat
+  subjunctiu:
+    present:
+    - repoblaria
+    - repoblaries
+    - repoblarie
+    - repoblaríem
+    - repoblaríetz
+    - repoblarien
+    passat compausat:
+    - auria repoblat
+    - auries repoblat
+    - aurie repoblat
+    - auríem repoblat
+    - auríetz repoblat
+    - aurien repoblat
+notes: ''

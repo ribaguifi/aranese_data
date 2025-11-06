@@ -1,0 +1,105 @@
+verb: posar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pòsi
+    - pòses
+    - pòse
+    - posam
+    - posatz
+    - pòsen
+    passat compausat:
+    - è posat
+    - as posat
+    - a posat
+    - auem posat
+    - auetz posat
+    - an posat
+    imperfècte:
+    - posaua o posava
+    - posaues o posaves
+    - posaue o posave
+    - posàuem o posàvem
+    - posàuetz o posàvetz
+    - posauen o posaven
+    plus-que-perfècte:
+    - auia posat
+    - auies posat
+    - auie posat
+    - auíem posat
+    - auíetz posat
+    - auien posat
+    preterit:
+    - posè
+    - posès o posères
+    - posèc
+    - posèrem
+    - posèretz
+    - posèren
+    preterit anterior:
+    - auí posat
+    - auís posat
+    - auec posat
+    - auérem posat
+    - auéretz posat
+    - auren posat
+    futur:
+    - posarè
+    - posaràs
+    - posarà
+    - posaram
+    - posaratz
+    - posaràn
+    futur anterior:
+    - aurè posat
+    - auràs posat
+    - aurà posat
+    - aurem posat
+    - auretz posat
+    - auràn posat
+  subjunctiu:
+    present:
+    - posaria
+    - posaries
+    - posarie
+    - posaríem
+    - posaríetz
+    - posarien
+    passat compausat:
+    - auria posat
+    - auries posat
+    - aurie posat
+    - auríem posat
+    - auríetz posat
+    - aurien posat
+  imperatiu:
+    present:
+    - pòsa
+    - pòses
+    - pòse
+    - posem
+    - posetz
+    - pòsen
+    passat compausat:
+    - aja posat
+    - ages posat
+    - age posat
+    - ajam posat
+    - ajatz posat
+    - agen posat
+    imperfècte:
+    - posèssa
+    - posèsses
+    - posèsse
+    - posèssem
+    - posèssetz
+    - posèssen
+    plus-que-perfècte:
+    - auessa posat
+    - auesses posat
+    - auesse posat
+    - auéssem posat
+    - auéssetz posat
+    - auessen posat
+notes: ''

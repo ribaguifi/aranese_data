@@ -1,0 +1,105 @@
+verb: marchar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - marchi
+    - marches
+    - marche
+    - marcham
+    - marchatz
+    - marchen
+    passat compausat:
+    - è marchat
+    - as marchat
+    - a marchat
+    - auem marchat
+    - auetz marchat
+    - an marchat
+    imperfècte:
+    - marchaua o marchava
+    - marchaues o marchaves
+    - marchaue o marchave
+    - marchàuem o marchàvem
+    - marchàuetz o marchàvetz
+    - marchauen o marchaven
+    plus-que-perfècte:
+    - auia marchat
+    - auies marchat
+    - auie marchat
+    - auíem marchat
+    - auíetz marchat
+    - auien marchat
+    preterit:
+    - marchè
+    - marchès o marchères
+    - marchèc
+    - marchèrem
+    - marchèretz
+    - marchèren
+    preterit anterior:
+    - auí marchat
+    - auís marchat
+    - auec marchat
+    - auérem marchat
+    - auéretz marchat
+    - auren marchat
+    futur:
+    - marcharè
+    - marcharàs
+    - marcharà
+    - marcharam
+    - marcharatz
+    - marcharàn
+    futur anterior:
+    - aurè marchat
+    - auràs marchat
+    - aurà marchat
+    - aurem marchat
+    - auretz marchat
+    - auràn marchat
+  subjunctiu:
+    present:
+    - marcharia
+    - marcharies
+    - marcharie
+    - marcharíem
+    - marcharíetz
+    - marcharien
+    passat compausat:
+    - auria marchat
+    - auries marchat
+    - aurie marchat
+    - auríem marchat
+    - auríetz marchat
+    - aurien marchat
+  imperatiu:
+    present:
+    - marcha
+    - marches
+    - marche
+    - marchem
+    - marchetz
+    - marchen
+    passat compausat:
+    - aja marchat
+    - ages marchat
+    - age marchat
+    - ajam marchat
+    - ajatz marchat
+    - agen marchat
+    imperfècte:
+    - marchèssa
+    - marchèsses
+    - marchèsse
+    - marchèssem
+    - marchèssetz
+    - marchèssen
+    plus-que-perfècte:
+    - auessa marchat
+    - auesses marchat
+    - auesse marchat
+    - auéssem marchat
+    - auéssetz marchat
+    - auessen marchat
+notes: ''

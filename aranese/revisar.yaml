@@ -1,0 +1,105 @@
+verb: revisar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - revisi
+    - revises
+    - revise
+    - revisam
+    - revisatz
+    - revisen
+    passat compausat:
+    - è revisat
+    - as revisat
+    - a revisat
+    - auem revisat
+    - auetz revisat
+    - an revisat
+    imperfècte:
+    - revisaua o revisava
+    - revisaues o revisaves
+    - revisaue o revisave
+    - revisàuem o revisàvem
+    - revisàuetz o revisàvetz
+    - revisauen o revisaven
+    plus-que-perfècte:
+    - auia revisat
+    - auies revisat
+    - auie revisat
+    - auíem revisat
+    - auíetz revisat
+    - auien revisat
+    preterit:
+    - revisè
+    - revisès o revisères
+    - revisèc
+    - revisèrem
+    - revisèretz
+    - revisèren
+    preterit anterior:
+    - auí revisat
+    - auís revisat
+    - auec revisat
+    - auérem revisat
+    - auéretz revisat
+    - auren revisat
+    futur:
+    - revisarè
+    - revisaràs
+    - revisarà
+    - revisaram
+    - revisaratz
+    - revisaràn
+    futur anterior:
+    - aurè revisat
+    - auràs revisat
+    - aurà revisat
+    - aurem revisat
+    - auretz revisat
+    - auràn revisat
+  subjunctiu:
+    present:
+    - revisaria
+    - revisaries
+    - revisarie
+    - revisaríem
+    - revisaríetz
+    - revisarien
+    passat compausat:
+    - auria revisat
+    - auries revisat
+    - aurie revisat
+    - auríem revisat
+    - auríetz revisat
+    - aurien revisat
+  imperatiu:
+    present:
+    - revisa
+    - revises
+    - revise
+    - revisem
+    - revisetz
+    - revisen
+    passat compausat:
+    - aja revisat
+    - ages revisat
+    - age revisat
+    - ajam revisat
+    - ajatz revisat
+    - agen revisat
+    imperfècte:
+    - revisèssa
+    - revisèsses
+    - revisèsse
+    - revisèssem
+    - revisèssetz
+    - revisèssen
+    plus-que-perfècte:
+    - auessa revisat
+    - auesses revisat
+    - auesse revisat
+    - auéssem revisat
+    - auéssetz revisat
+    - auessen revisat
+notes: ''

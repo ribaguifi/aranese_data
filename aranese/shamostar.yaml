@@ -1,0 +1,105 @@
+verb: shamostar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - shamosti
+    - shamostes
+    - shamoste
+    - shamostam
+    - shamostatz
+    - shamosten
+    passat compausat:
+    - è shamostat
+    - as shamostat
+    - a shamostat
+    - auem shamostat
+    - auetz shamostat
+    - an shamostat
+    imperfècte:
+    - shamostaua o shamostava
+    - shamostaues o shamostaves
+    - shamostaue o shamostave
+    - shamostàuem o shamostàvem
+    - shamostàuetz o shamostàvetz
+    - shamostauen o shamostaven
+    plus-que-perfècte:
+    - auia shamostat
+    - auies shamostat
+    - auie shamostat
+    - auíem shamostat
+    - auíetz shamostat
+    - auien shamostat
+    preterit:
+    - shamostè
+    - shamostès o shamostères
+    - shamostèc
+    - shamostèrem
+    - shamostèretz
+    - shamostèren
+    preterit anterior:
+    - auí shamostat
+    - auís shamostat
+    - auec shamostat
+    - auérem shamostat
+    - auéretz shamostat
+    - auren shamostat
+    futur:
+    - shamostarè
+    - shamostaràs
+    - shamostarà
+    - shamostaram
+    - shamostaratz
+    - shamostaràn
+    futur anterior:
+    - aurè shamostat
+    - auràs shamostat
+    - aurà shamostat
+    - aurem shamostat
+    - auretz shamostat
+    - auràn shamostat
+  subjunctiu:
+    present:
+    - shamostaria
+    - shamostaries
+    - shamostarie
+    - shamostaríem
+    - shamostaríetz
+    - shamostarien
+    passat compausat:
+    - auria shamostat
+    - auries shamostat
+    - aurie shamostat
+    - auríem shamostat
+    - auríetz shamostat
+    - aurien shamostat
+  imperatiu:
+    present:
+    - shamosta
+    - shamostes
+    - shamoste
+    - shamostem
+    - shamostetz
+    - shamosten
+    passat compausat:
+    - aja shamostat
+    - ages shamostat
+    - age shamostat
+    - ajam shamostat
+    - ajatz shamostat
+    - agen shamostat
+    imperfècte:
+    - shamostèssa
+    - shamostèsses
+    - shamostèsse
+    - shamostèssem
+    - shamostèssetz
+    - shamostèssen
+    plus-que-perfècte:
+    - auessa shamostat
+    - auesses shamostat
+    - auesse shamostat
+    - auéssem shamostat
+    - auéssetz shamostat
+    - auessen shamostat
+notes: ''

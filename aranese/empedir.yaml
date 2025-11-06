@@ -1,0 +1,105 @@
+verb: empedir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - empedisqui
+    - empedisses
+    - empedís
+    - empedim
+    - empeditz
+    - empedissen
+    passat compausat:
+    - è empedit
+    - as empedit
+    - a empedit
+    - auem empedit
+    - auetz empedit
+    - an empedit
+    imperfècte:
+    - empedia o empediva
+    - empedies o empedives
+    - empedie o empedive
+    - empedíem o empedívem
+    - empedíetz o empedívetz
+    - empedien o empediven
+    plus-que-perfècte:
+    - auia empedit
+    - auies empedit
+    - auie empedit
+    - auíem empedit
+    - auíetz empedit
+    - auien empedit
+    preterit:
+    - empedí
+    - empedís o empedires
+    - empedic
+    - empedírem
+    - empedíretz
+    - empediren
+    preterit anterior:
+    - auí empedit
+    - auís empedit
+    - auec empedit
+    - auérem empedit
+    - auéretz empedit
+    - auren empedit
+    futur:
+    - empedirè
+    - empediràs
+    - empedirà
+    - empediram
+    - empediratz
+    - empediràn
+    futur anterior:
+    - aurè empedit
+    - auràs empedit
+    - aurà empedit
+    - aurem empedit
+    - auretz empedit
+    - auràn empedit
+  subjunctiu:
+    present:
+    - empediria
+    - empediries
+    - empedirie
+    - empediríem
+    - empediríetz
+    - empedirien
+    passat compausat:
+    - auria empedit
+    - auries empedit
+    - aurie empedit
+    - auríem empedit
+    - auríetz empedit
+    - aurien empedit
+  imperatiu:
+    present:
+    - empedisca
+    - empedisques
+    - empedisque
+    - empedigam
+    - empedigatz
+    - empedisquen
+    passat compausat:
+    - aja empedit
+    - ages empedit
+    - age empedit
+    - ajam empedit
+    - ajatz empedit
+    - agen empedit
+    imperfècte:
+    - empedissa
+    - empedisses
+    - empedisse
+    - empedíssem
+    - empedíssetz
+    - empedissen
+    plus-que-perfècte:
+    - auessa empedit
+    - auesses empedit
+    - auesse empedit
+    - auéssem empedit
+    - auéssetz empedit
+    - auessen empedit
+notes: ''

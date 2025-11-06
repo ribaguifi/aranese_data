@@ -1,0 +1,105 @@
+verb: tolerar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - tolèri
+    - tolères
+    - tolère
+    - toleram
+    - toleratz
+    - tolèren
+    passat compausat:
+    - è tolerat
+    - as tolerat
+    - a tolerat
+    - auem tolerat
+    - auetz tolerat
+    - an tolerat
+    imperfècte:
+    - toleraua o tolerava
+    - toleraues o toleraves
+    - toleraue o tolerave
+    - toleràuem o toleràvem
+    - toleràuetz o toleràvetz
+    - tolerauen o toleraven
+    plus-que-perfècte:
+    - auia tolerat
+    - auies tolerat
+    - auie tolerat
+    - auíem tolerat
+    - auíetz tolerat
+    - auien tolerat
+    preterit:
+    - tolerè
+    - tolerès o tolerères
+    - tolerèc
+    - tolerèrem
+    - tolerèretz
+    - tolerèren
+    preterit anterior:
+    - auí tolerat
+    - auís tolerat
+    - auec tolerat
+    - auérem tolerat
+    - auéretz tolerat
+    - auren tolerat
+    futur:
+    - tolerarè
+    - toleraràs
+    - tolerarà
+    - toleraram
+    - toleraratz
+    - toleraràn
+    futur anterior:
+    - aurè tolerat
+    - auràs tolerat
+    - aurà tolerat
+    - aurem tolerat
+    - auretz tolerat
+    - auràn tolerat
+  subjunctiu:
+    present:
+    - toleraria
+    - toleraries
+    - tolerarie
+    - toleraríem
+    - toleraríetz
+    - tolerarien
+    passat compausat:
+    - auria tolerat
+    - auries tolerat
+    - aurie tolerat
+    - auríem tolerat
+    - auríetz tolerat
+    - aurien tolerat
+  imperatiu:
+    present:
+    - tolèra
+    - tolères
+    - tolère
+    - tolerem
+    - toleretz
+    - tolèren
+    passat compausat:
+    - aja tolerat
+    - ages tolerat
+    - age tolerat
+    - ajam tolerat
+    - ajatz tolerat
+    - agen tolerat
+    imperfècte:
+    - tolerèssa
+    - tolerèsses
+    - tolerèsse
+    - tolerèssem
+    - tolerèssetz
+    - tolerèssen
+    plus-que-perfècte:
+    - auessa tolerat
+    - auesses tolerat
+    - auesse tolerat
+    - auéssem tolerat
+    - auéssetz tolerat
+    - auessen tolerat
+notes: ''

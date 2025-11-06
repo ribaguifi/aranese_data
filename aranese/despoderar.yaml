@@ -1,0 +1,105 @@
+verb: despoderar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - despoderi
+    - despoderes
+    - despodere
+    - despoderam
+    - despoderatz
+    - despoderen
+    passat compausat:
+    - è despoderat
+    - as despoderat
+    - a despoderat
+    - auem despoderat
+    - auetz despoderat
+    - an despoderat
+    imperfècte:
+    - despoderaua o despoderava
+    - despoderaues o despoderaves
+    - despoderaue o despoderave
+    - despoderàuem o despoderàvem
+    - despoderàuetz o despoderàvetz
+    - despoderauen o despoderaven
+    plus-que-perfècte:
+    - auia despoderat
+    - auies despoderat
+    - auie despoderat
+    - auíem despoderat
+    - auíetz despoderat
+    - auien despoderat
+    preterit:
+    - despoderè
+    - despoderès o despoderères
+    - despoderèc
+    - despoderèrem
+    - despoderèretz
+    - despoderèren
+    preterit anterior:
+    - auí despoderat
+    - auís despoderat
+    - auec despoderat
+    - auérem despoderat
+    - auéretz despoderat
+    - auren despoderat
+    futur:
+    - despoderarè
+    - despoderaràs
+    - despoderarà
+    - despoderaram
+    - despoderaratz
+    - despoderaràn
+    futur anterior:
+    - aurè despoderat
+    - auràs despoderat
+    - aurà despoderat
+    - aurem despoderat
+    - auretz despoderat
+    - auràn despoderat
+  subjunctiu:
+    present:
+    - despoderaria
+    - despoderaries
+    - despoderarie
+    - despoderaríem
+    - despoderaríetz
+    - despoderarien
+    passat compausat:
+    - auria despoderat
+    - auries despoderat
+    - aurie despoderat
+    - auríem despoderat
+    - auríetz despoderat
+    - aurien despoderat
+  imperatiu:
+    present:
+    - despodera
+    - despoderes
+    - despodere
+    - despoderem
+    - despoderetz
+    - despoderen
+    passat compausat:
+    - aja despoderat
+    - ages despoderat
+    - age despoderat
+    - ajam despoderat
+    - ajatz despoderat
+    - agen despoderat
+    imperfècte:
+    - despoderèssa
+    - despoderèsses
+    - despoderèsse
+    - despoderèssem
+    - despoderèssetz
+    - despoderèssen
+    plus-que-perfècte:
+    - auessa despoderat
+    - auesses despoderat
+    - auesse despoderat
+    - auéssem despoderat
+    - auéssetz despoderat
+    - auessen despoderat
+notes: ''

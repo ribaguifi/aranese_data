@@ -1,0 +1,105 @@
+verb: engendrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - engendri
+    - engendres
+    - engendre
+    - engendram
+    - engendratz
+    - engendren
+    passat compausat:
+    - è engendrat
+    - as engendrat
+    - a engendrat
+    - auem engendrat
+    - auetz engendrat
+    - an engendrat
+    imperfècte:
+    - engendraua o engendrava
+    - engendraues o engendraves
+    - engendraue o engendrave
+    - engendràuem o engendràvem
+    - engendràuetz o engendràvetz
+    - engendrauen o engendraven
+    plus-que-perfècte:
+    - auia engendrat
+    - auies engendrat
+    - auie engendrat
+    - auíem engendrat
+    - auíetz engendrat
+    - auien engendrat
+    preterit:
+    - engendrè
+    - engendrès o engendrères
+    - engendrèc
+    - engendrèrem
+    - engendrèretz
+    - engendrèren
+    preterit anterior:
+    - auí engendrat
+    - auís engendrat
+    - auec engendrat
+    - auérem engendrat
+    - auéretz engendrat
+    - auren engendrat
+    futur:
+    - engendrarè
+    - engendraràs
+    - engendrarà
+    - engendraram
+    - engendraratz
+    - engendraràn
+    futur anterior:
+    - aurè engendrat
+    - auràs engendrat
+    - aurà engendrat
+    - aurem engendrat
+    - auretz engendrat
+    - auràn engendrat
+  subjunctiu:
+    present:
+    - engendraria
+    - engendraries
+    - engendrarie
+    - engendraríem
+    - engendraríetz
+    - engendrarien
+    passat compausat:
+    - auria engendrat
+    - auries engendrat
+    - aurie engendrat
+    - auríem engendrat
+    - auríetz engendrat
+    - aurien engendrat
+  imperatiu:
+    present:
+    - engendra
+    - engendres
+    - engendre
+    - engendrem
+    - engendretz
+    - engendren
+    passat compausat:
+    - aja engendrat
+    - ages engendrat
+    - age engendrat
+    - ajam engendrat
+    - ajatz engendrat
+    - agen engendrat
+    imperfècte:
+    - engendrèssa
+    - engendrèsses
+    - engendrèsse
+    - engendrèssem
+    - engendrèssetz
+    - engendrèssen
+    plus-que-perfècte:
+    - auessa engendrat
+    - auesses engendrat
+    - auesse engendrat
+    - auéssem engendrat
+    - auéssetz engendrat
+    - auessen engendrat
+notes: ''

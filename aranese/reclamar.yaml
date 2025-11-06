@@ -1,0 +1,105 @@
+verb: reclamar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - reclami
+    - reclames
+    - reclame
+    - reclamam
+    - reclamatz
+    - reclamen
+    passat compausat:
+    - è reclamat
+    - as reclamat
+    - a reclamat
+    - auem reclamat
+    - auetz reclamat
+    - an reclamat
+    imperfècte:
+    - reclamaua o reclamava
+    - reclamaues o reclamaves
+    - reclamaue o reclamave
+    - reclamàuem o reclamàvem
+    - reclamàuetz o reclamàvetz
+    - reclamauen o reclamaven
+    plus-que-perfècte:
+    - auia reclamat
+    - auies reclamat
+    - auie reclamat
+    - auíem reclamat
+    - auíetz reclamat
+    - auien reclamat
+    preterit:
+    - reclamè
+    - reclamès o reclamères
+    - reclamèc
+    - reclamèrem
+    - reclamèretz
+    - reclamèren
+    preterit anterior:
+    - auí reclamat
+    - auís reclamat
+    - auec reclamat
+    - auérem reclamat
+    - auéretz reclamat
+    - auren reclamat
+    futur:
+    - reclamarè
+    - reclamaràs
+    - reclamarà
+    - reclamaram
+    - reclamaratz
+    - reclamaràn
+    futur anterior:
+    - aurè reclamat
+    - auràs reclamat
+    - aurà reclamat
+    - aurem reclamat
+    - auretz reclamat
+    - auràn reclamat
+  subjunctiu:
+    present:
+    - reclamaria
+    - reclamaries
+    - reclamarie
+    - reclamaríem
+    - reclamaríetz
+    - reclamarien
+    passat compausat:
+    - auria reclamat
+    - auries reclamat
+    - aurie reclamat
+    - auríem reclamat
+    - auríetz reclamat
+    - aurien reclamat
+  imperatiu:
+    present:
+    - reclama
+    - reclames
+    - reclame
+    - reclamem
+    - reclametz
+    - reclamen
+    passat compausat:
+    - aja reclamat
+    - ages reclamat
+    - age reclamat
+    - ajam reclamat
+    - ajatz reclamat
+    - agen reclamat
+    imperfècte:
+    - reclamèssa
+    - reclamèsses
+    - reclamèsse
+    - reclamèssem
+    - reclamèssetz
+    - reclamèssen
+    plus-que-perfècte:
+    - auessa reclamat
+    - auesses reclamat
+    - auesse reclamat
+    - auéssem reclamat
+    - auéssetz reclamat
+    - auessen reclamat
+notes: ''

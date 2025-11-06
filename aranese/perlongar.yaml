@@ -1,0 +1,105 @@
+verb: perlongar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - perlongui
+    - perlongues
+    - perlongue
+    - perlongam
+    - perlongatz
+    - perlonguen
+    passat compausat:
+    - è perlongat
+    - as perlongat
+    - a perlongat
+    - auem perlongat
+    - auetz perlongat
+    - an perlongat
+    imperfècte:
+    - perlongaua o perlongava
+    - perlongaues o perlongaves
+    - perlongaue o perlongave
+    - perlongàuem o perlongàvem
+    - perlongàuetz o perlongàvetz
+    - perlongauen o perlongaven
+    plus-que-perfècte:
+    - auia perlongat
+    - auies perlongat
+    - auie perlongat
+    - auíem perlongat
+    - auíetz perlongat
+    - auien perlongat
+    preterit:
+    - perlonguè
+    - perlonguès o perlonguères
+    - perlonguèc
+    - perlonguèrem
+    - perlonguèretz
+    - perlonguèren
+    preterit anterior:
+    - auí perlongat
+    - auís perlongat
+    - auec perlongat
+    - auérem perlongat
+    - auéretz perlongat
+    - auren perlongat
+    futur:
+    - perlongarè
+    - perlongaràs
+    - perlongarà
+    - perlongaram
+    - perlongaratz
+    - perlongaràn
+    futur anterior:
+    - aurè perlongat
+    - auràs perlongat
+    - aurà perlongat
+    - aurem perlongat
+    - auretz perlongat
+    - auràn perlongat
+  subjunctiu:
+    present:
+    - perlongaria
+    - perlongaries
+    - perlongarie
+    - perlongaríem
+    - perlongaríetz
+    - perlongarien
+    passat compausat:
+    - auria perlongat
+    - auries perlongat
+    - aurie perlongat
+    - auríem perlongat
+    - auríetz perlongat
+    - aurien perlongat
+  imperatiu:
+    present:
+    - perlonga
+    - perlongues
+    - perlongue
+    - perlonguem
+    - perlonguetz
+    - perlonguen
+    passat compausat:
+    - aja perlongat
+    - ages perlongat
+    - age perlongat
+    - ajam perlongat
+    - ajatz perlongat
+    - agen perlongat
+    imperfècte:
+    - perlonguèssa
+    - perlonguèsses
+    - perlonguèsse
+    - perlonguèssem
+    - perlonguèssetz
+    - perlonguèssen
+    plus-que-perfècte:
+    - auessa perlongat
+    - auesses perlongat
+    - auesse perlongat
+    - auéssem perlongat
+    - auéssetz perlongat
+    - auessen perlongat
+notes: ''

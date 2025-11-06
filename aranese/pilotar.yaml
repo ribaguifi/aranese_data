@@ -1,0 +1,105 @@
+verb: pilotar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pilòti
+    - pilòtes
+    - pilòte
+    - pilotam
+    - pilotatz
+    - pilòten
+    passat compausat:
+    - è pilotat
+    - as pilotat
+    - a pilotat
+    - auem pilotat
+    - auetz pilotat
+    - an pilotat
+    imperfècte:
+    - pilotaua o pilotava
+    - pilotaues o pilotaves
+    - pilotaue o pilotave
+    - pilotàuem o pilotàvem
+    - pilotàuetz o pilotàvetz
+    - pilotauen o pilotaven
+    plus-que-perfècte:
+    - auia pilotat
+    - auies pilotat
+    - auie pilotat
+    - auíem pilotat
+    - auíetz pilotat
+    - auien pilotat
+    preterit:
+    - pilotè
+    - pilotès o pilotères
+    - pilotèc
+    - pilotèrem
+    - pilotèretz
+    - pilotèren
+    preterit anterior:
+    - auí pilotat
+    - auís pilotat
+    - auec pilotat
+    - auérem pilotat
+    - auéretz pilotat
+    - auren pilotat
+    futur:
+    - pilotarè
+    - pilotaràs
+    - pilotarà
+    - pilotaram
+    - pilotaratz
+    - pilotaràn
+    futur anterior:
+    - aurè pilotat
+    - auràs pilotat
+    - aurà pilotat
+    - aurem pilotat
+    - auretz pilotat
+    - auràn pilotat
+  subjunctiu:
+    present:
+    - pilotaria
+    - pilotaries
+    - pilotarie
+    - pilotaríem
+    - pilotaríetz
+    - pilotarien
+    passat compausat:
+    - auria pilotat
+    - auries pilotat
+    - aurie pilotat
+    - auríem pilotat
+    - auríetz pilotat
+    - aurien pilotat
+  imperatiu:
+    present:
+    - pilòta
+    - pilòtes
+    - pilòte
+    - pilotem
+    - pilotetz
+    - pilòten
+    passat compausat:
+    - aja pilotat
+    - ages pilotat
+    - age pilotat
+    - ajam pilotat
+    - ajatz pilotat
+    - agen pilotat
+    imperfècte:
+    - pilotèssa
+    - pilotèsses
+    - pilotèsse
+    - pilotèssem
+    - pilotèssetz
+    - pilotèssen
+    plus-que-perfècte:
+    - auessa pilotat
+    - auesses pilotat
+    - auesse pilotat
+    - auéssem pilotat
+    - auéssetz pilotat
+    - auessen pilotat
+notes: ''

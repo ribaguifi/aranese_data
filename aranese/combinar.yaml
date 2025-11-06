@@ -1,0 +1,105 @@
+verb: combinar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - combini
+    - combines
+    - combine
+    - combinam
+    - combinatz
+    - combinen
+    passat compausat:
+    - è combinat
+    - as combinat
+    - a combinat
+    - auem combinat
+    - auetz combinat
+    - an combinat
+    imperfècte:
+    - combinaua o combinava
+    - combinaues o combinaves
+    - combinaue o combinave
+    - combinàuem o combinàvem
+    - combinàuetz o combinàvetz
+    - combinauen o combinaven
+    plus-que-perfècte:
+    - auia combinat
+    - auies combinat
+    - auie combinat
+    - auíem combinat
+    - auíetz combinat
+    - auien combinat
+    preterit:
+    - combinè
+    - combinès o combinères
+    - combinèc
+    - combinèrem
+    - combinèretz
+    - combinèren
+    preterit anterior:
+    - auí combinat
+    - auís combinat
+    - auec combinat
+    - auérem combinat
+    - auéretz combinat
+    - auren combinat
+    futur:
+    - combinarè
+    - combinaràs
+    - combinarà
+    - combinaram
+    - combinaratz
+    - combinaràn
+    futur anterior:
+    - aurè combinat
+    - auràs combinat
+    - aurà combinat
+    - aurem combinat
+    - auretz combinat
+    - auràn combinat
+  subjunctiu:
+    present:
+    - combinaria
+    - combinaries
+    - combinarie
+    - combinaríem
+    - combinaríetz
+    - combinarien
+    passat compausat:
+    - auria combinat
+    - auries combinat
+    - aurie combinat
+    - auríem combinat
+    - auríetz combinat
+    - aurien combinat
+  imperatiu:
+    present:
+    - combina
+    - combines
+    - combine
+    - combinem
+    - combinetz
+    - combinen
+    passat compausat:
+    - aja combinat
+    - ages combinat
+    - age combinat
+    - ajam combinat
+    - ajatz combinat
+    - agen combinat
+    imperfècte:
+    - combinèssa
+    - combinèsses
+    - combinèsse
+    - combinèssem
+    - combinèssetz
+    - combinèssen
+    plus-que-perfècte:
+    - auessa combinat
+    - auesses combinat
+    - auesse combinat
+    - auéssem combinat
+    - auéssetz combinat
+    - auessen combinat
+notes: ''

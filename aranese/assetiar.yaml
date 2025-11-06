@@ -1,0 +1,105 @@
+verb: assetiar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - assètii
+    - assèties
+    - assètie
+    - assetiam
+    - assetiatz
+    - assètien
+    passat compausat:
+    - è assetiat
+    - as assetiat
+    - a assetiat
+    - auem assetiat
+    - auetz assetiat
+    - an assetiat
+    imperfècte:
+    - assetiaua o assetiava
+    - assetiaues o assetiaves
+    - assetiaue o assetiave
+    - assetiàuem o assetiàvem
+    - assetiàuetz o assetiàvetz
+    - assetiauen o assetiaven
+    plus-que-perfècte:
+    - auia assetiat
+    - auies assetiat
+    - auie assetiat
+    - auíem assetiat
+    - auíetz assetiat
+    - auien assetiat
+    preterit:
+    - assetiè
+    - assetiès o assetières
+    - assetièc
+    - assetièrem
+    - assetièretz
+    - assetièren
+    preterit anterior:
+    - auí assetiat
+    - auís assetiat
+    - auec assetiat
+    - auérem assetiat
+    - auéretz assetiat
+    - auren assetiat
+    futur:
+    - assetiarè
+    - assetiaràs
+    - assetiarà
+    - assetiaram
+    - assetiaratz
+    - assetiaràn
+    futur anterior:
+    - aurè assetiat
+    - auràs assetiat
+    - aurà assetiat
+    - aurem assetiat
+    - auretz assetiat
+    - auràn assetiat
+  subjunctiu:
+    present:
+    - assetiaria
+    - assetiaries
+    - assetiarie
+    - assetiaríem
+    - assetiaríetz
+    - assetiarien
+    passat compausat:
+    - auria assetiat
+    - auries assetiat
+    - aurie assetiat
+    - auríem assetiat
+    - auríetz assetiat
+    - aurien assetiat
+  imperatiu:
+    present:
+    - assètia
+    - assèties
+    - assètie
+    - assetiem
+    - assetietz
+    - assètien
+    passat compausat:
+    - aja assetiat
+    - ages assetiat
+    - age assetiat
+    - ajam assetiat
+    - ajatz assetiat
+    - agen assetiat
+    imperfècte:
+    - assetièssa
+    - assetièsses
+    - assetièsse
+    - assetièssem
+    - assetièssetz
+    - assetièssen
+    plus-que-perfècte:
+    - auessa assetiat
+    - auesses assetiat
+    - auesse assetiat
+    - auéssem assetiat
+    - auéssetz assetiat
+    - auessen assetiat
+notes: ''

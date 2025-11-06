@@ -1,0 +1,105 @@
+verb: maitiar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - maitii
+    - maities
+    - maitie
+    - maitiam
+    - maitiatz
+    - maitien
+    passat compausat:
+    - è maitiat
+    - as maitiat
+    - a maitiat
+    - auem maitiat
+    - auetz maitiat
+    - an maitiat
+    imperfècte:
+    - maitiaua o maitiava
+    - maitiaues o maitiaves
+    - maitiaue o maitiave
+    - maitiàuem o maitiàvem
+    - maitiàuetz o maitiàvetz
+    - maitiauen o maitiaven
+    plus-que-perfècte:
+    - auia maitiat
+    - auies maitiat
+    - auie maitiat
+    - auíem maitiat
+    - auíetz maitiat
+    - auien maitiat
+    preterit:
+    - maitiè
+    - maitiès o maitières
+    - maitièc
+    - maitièrem
+    - maitièretz
+    - maitièren
+    preterit anterior:
+    - auí maitiat
+    - auís maitiat
+    - auec maitiat
+    - auérem maitiat
+    - auéretz maitiat
+    - auren maitiat
+    futur:
+    - maitiarè
+    - maitiaràs
+    - maitiarà
+    - maitiaram
+    - maitiaratz
+    - maitiaràn
+    futur anterior:
+    - aurè maitiat
+    - auràs maitiat
+    - aurà maitiat
+    - aurem maitiat
+    - auretz maitiat
+    - auràn maitiat
+  subjunctiu:
+    present:
+    - maitiaria
+    - maitiaries
+    - maitiarie
+    - maitiaríem
+    - maitiaríetz
+    - maitiarien
+    passat compausat:
+    - auria maitiat
+    - auries maitiat
+    - aurie maitiat
+    - auríem maitiat
+    - auríetz maitiat
+    - aurien maitiat
+  imperatiu:
+    present:
+    - maitia
+    - maities
+    - maitie
+    - maitiem
+    - maitietz
+    - maitien
+    passat compausat:
+    - aja maitiat
+    - ages maitiat
+    - age maitiat
+    - ajam maitiat
+    - ajatz maitiat
+    - agen maitiat
+    imperfècte:
+    - maitièssa
+    - maitièsses
+    - maitièsse
+    - maitièssem
+    - maitièssetz
+    - maitièssen
+    plus-que-perfècte:
+    - auessa maitiat
+    - auesses maitiat
+    - auesse maitiat
+    - auéssem maitiat
+    - auéssetz maitiat
+    - auessen maitiat
+notes: ''

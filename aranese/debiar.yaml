@@ -1,0 +1,105 @@
+verb: debiar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - debii
+    - debies
+    - debie
+    - debiam
+    - debiatz
+    - debien
+    passat compausat:
+    - è debiat
+    - as debiat
+    - a debiat
+    - auem debiat
+    - auetz debiat
+    - an debiat
+    imperfècte:
+    - debiaua o debiava
+    - debiaues o debiaves
+    - debiaue o debiave
+    - debiàuem o debiàvem
+    - debiàuetz o debiàvetz
+    - debiauen o debiaven
+    plus-que-perfècte:
+    - auia debiat
+    - auies debiat
+    - auie debiat
+    - auíem debiat
+    - auíetz debiat
+    - auien debiat
+    preterit:
+    - debiè
+    - debiès o debières
+    - debièc
+    - debièrem
+    - debièretz
+    - debièren
+    preterit anterior:
+    - auí debiat
+    - auís debiat
+    - auec debiat
+    - auérem debiat
+    - auéretz debiat
+    - auren debiat
+    futur:
+    - debiarè
+    - debiaràs
+    - debiarà
+    - debiaram
+    - debiaratz
+    - debiaràn
+    futur anterior:
+    - aurè debiat
+    - auràs debiat
+    - aurà debiat
+    - aurem debiat
+    - auretz debiat
+    - auràn debiat
+  subjunctiu:
+    present:
+    - debiaria
+    - debiaries
+    - debiarie
+    - debiaríem
+    - debiaríetz
+    - debiarien
+    passat compausat:
+    - auria debiat
+    - auries debiat
+    - aurie debiat
+    - auríem debiat
+    - auríetz debiat
+    - aurien debiat
+  imperatiu:
+    present:
+    - debia
+    - debies
+    - debie
+    - debiem
+    - debietz
+    - debien
+    passat compausat:
+    - aja debiat
+    - ages debiat
+    - age debiat
+    - ajam debiat
+    - ajatz debiat
+    - agen debiat
+    imperfècte:
+    - debièssa
+    - debièsses
+    - debièsse
+    - debièssem
+    - debièssetz
+    - debièssen
+    plus-que-perfècte:
+    - auessa debiat
+    - auesses debiat
+    - auesse debiat
+    - auéssem debiat
+    - auéssetz debiat
+    - auessen debiat
+notes: ''

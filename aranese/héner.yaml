@@ -1,0 +1,105 @@
+verb: héner
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - heni
+    - henes
+    - hen
+    - henem
+    - henetz
+    - henen
+    passat compausat:
+    - è henut
+    - as henut
+    - a henut
+    - auem henut
+    - auetz henut
+    - an henut
+    imperfècte:
+    - henia o heneva
+    - henies o heneves
+    - henie o heneve
+    - heníem o henévem
+    - heníetz o henévetz
+    - henien o heneven
+    plus-que-perfècte:
+    - auia henut
+    - auies henut
+    - auie henut
+    - auíem henut
+    - auíetz henut
+    - auien henut
+    preterit:
+    - hení
+    - henís o heneres
+    - henec
+    - henérem
+    - henéretz
+    - henéren
+    preterit anterior:
+    - auí henut
+    - auís henut
+    - auec henut
+    - auérem henut
+    - auéretz henut
+    - auren henut
+    futur:
+    - henerè
+    - heneràs
+    - henerà
+    - heneram
+    - heneratz
+    - heneràn
+    futur anterior:
+    - aurè henut
+    - auràs henut
+    - aurà henut
+    - aurem henut
+    - auretz henut
+    - auràn henut
+  subjunctiu:
+    present:
+    - heneria
+    - heneries
+    - henerie
+    - heneríem
+    - heneríetz
+    - henerien
+    passat compausat:
+    - auria henut
+    - auries henut
+    - aurie henut
+    - auríem henut
+    - auríetz henut
+    - aurien henut
+  imperatiu:
+    present:
+    - hena
+    - henes
+    - hene
+    - henam
+    - henatz
+    - henen
+    passat compausat:
+    - aja henut
+    - ages henut
+    - age henut
+    - ajam henut
+    - ajatz henut
+    - agen henut
+    imperfècte:
+    - henessa
+    - henesses
+    - henesse
+    - henéssem
+    - henéssetz
+    - henessen
+    plus-que-perfècte:
+    - auessa henut
+    - auesses henut
+    - auesse henut
+    - auéssem henut
+    - auéssetz henut
+    - auessen henut
+notes: ''

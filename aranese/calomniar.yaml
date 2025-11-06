@@ -1,0 +1,105 @@
+verb: calomniar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - calómnii
+    - calómnies
+    - calómnie
+    - calomniam
+    - calomniatz
+    - calómnien
+    passat compausat:
+    - è calomniat
+    - as calomniat
+    - a calomniat
+    - auem calomniat
+    - auetz calomniat
+    - an calomniat
+    imperfècte:
+    - calomniaua o calomniava
+    - calomniaues o calomniaves
+    - calomniaue o calomniave
+    - calomniàuem o calomniàvem
+    - calomniàuetz o calomniàvetz
+    - calomniauen o calomniaven
+    plus-que-perfècte:
+    - auia calomniat
+    - auies calomniat
+    - auie calomniat
+    - auíem calomniat
+    - auíetz calomniat
+    - auien calomniat
+    preterit:
+    - calomniè
+    - calomniès o calomnières
+    - calomnièc
+    - calomnièrem
+    - calomnièretz
+    - calomnièren
+    preterit anterior:
+    - auí calomniat
+    - auís calomniat
+    - auec calomniat
+    - auérem calomniat
+    - auéretz calomniat
+    - auren calomniat
+    futur:
+    - calomniarè
+    - calomniaràs
+    - calomniarà
+    - calomniaram
+    - calomniaratz
+    - calomniaràn
+    futur anterior:
+    - aurè calomniat
+    - auràs calomniat
+    - aurà calomniat
+    - aurem calomniat
+    - auretz calomniat
+    - auràn calomniat
+  subjunctiu:
+    present:
+    - calomniaria
+    - calomniaries
+    - calomniarie
+    - calomniaríem
+    - calomniaríetz
+    - calomniarien
+    passat compausat:
+    - auria calomniat
+    - auries calomniat
+    - aurie calomniat
+    - auríem calomniat
+    - auríetz calomniat
+    - aurien calomniat
+  imperatiu:
+    present:
+    - calómnia
+    - calómnies
+    - calómnie
+    - calomniem
+    - calomnietz
+    - calómnien
+    passat compausat:
+    - aja calomniat
+    - ages calomniat
+    - age calomniat
+    - ajam calomniat
+    - ajatz calomniat
+    - agen calomniat
+    imperfècte:
+    - calomnièssa
+    - calomnièsses
+    - calomnièsse
+    - calomnièssem
+    - calomnièssetz
+    - calomnièssen
+    plus-que-perfècte:
+    - auessa calomniat
+    - auesses calomniat
+    - auesse calomniat
+    - auéssem calomniat
+    - auéssetz calomniat
+    - auessen calomniat
+notes: ''

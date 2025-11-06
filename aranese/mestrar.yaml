@@ -1,0 +1,105 @@
+verb: mestrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - mèstri
+    - mèstres
+    - mèstre
+    - mestram
+    - mestratz
+    - mèstren
+    passat compausat:
+    - è mestrat
+    - as mestrat
+    - a mestrat
+    - auem mestrat
+    - auetz mestrat
+    - an mestrat
+    imperfècte:
+    - mestraua o mestrava
+    - mestraues o mestraves
+    - mestraue o mestrave
+    - mestràuem o mestràvem
+    - mestràuetz o mestràvetz
+    - mestrauen o mestraven
+    plus-que-perfècte:
+    - auia mestrat
+    - auies mestrat
+    - auie mestrat
+    - auíem mestrat
+    - auíetz mestrat
+    - auien mestrat
+    preterit:
+    - mestrè
+    - mestrès o mestrères
+    - mestrèc
+    - mestrèrem
+    - mestrèretz
+    - mestrèren
+    preterit anterior:
+    - auí mestrat
+    - auís mestrat
+    - auec mestrat
+    - auérem mestrat
+    - auéretz mestrat
+    - auren mestrat
+    futur:
+    - mestrarè
+    - mestraràs
+    - mestrarà
+    - mestraram
+    - mestraratz
+    - mestraràn
+    futur anterior:
+    - aurè mestrat
+    - auràs mestrat
+    - aurà mestrat
+    - aurem mestrat
+    - auretz mestrat
+    - auràn mestrat
+  subjunctiu:
+    present:
+    - mestraria
+    - mestraries
+    - mestrarie
+    - mestraríem
+    - mestraríetz
+    - mestrarien
+    passat compausat:
+    - auria mestrat
+    - auries mestrat
+    - aurie mestrat
+    - auríem mestrat
+    - auríetz mestrat
+    - aurien mestrat
+  imperatiu:
+    present:
+    - mèstra
+    - mèstres
+    - mèstre
+    - mestrem
+    - mestretz
+    - mèstren
+    passat compausat:
+    - aja mestrat
+    - ages mestrat
+    - age mestrat
+    - ajam mestrat
+    - ajatz mestrat
+    - agen mestrat
+    imperfècte:
+    - mestrèssa
+    - mestrèsses
+    - mestrèsse
+    - mestrèssem
+    - mestrèssetz
+    - mestrèssen
+    plus-que-perfècte:
+    - auessa mestrat
+    - auesses mestrat
+    - auesse mestrat
+    - auéssem mestrat
+    - auéssetz mestrat
+    - auessen mestrat
+notes: ''

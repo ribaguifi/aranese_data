@@ -1,0 +1,105 @@
+verb: participar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - participi
+    - participes
+    - participe
+    - participam
+    - participatz
+    - participen
+    passat compausat:
+    - è participat
+    - as participat
+    - a participat
+    - auem participat
+    - auetz participat
+    - an participat
+    imperfècte:
+    - participaua o participava
+    - participaues o participaves
+    - participaue o participave
+    - participàuem o participàvem
+    - participàuetz o participàvetz
+    - participauen o participaven
+    plus-que-perfècte:
+    - auia participat
+    - auies participat
+    - auie participat
+    - auíem participat
+    - auíetz participat
+    - auien participat
+    preterit:
+    - participè
+    - participès o participères
+    - participèc
+    - participèrem
+    - participèretz
+    - participèren
+    preterit anterior:
+    - auí participat
+    - auís participat
+    - auec participat
+    - auérem participat
+    - auéretz participat
+    - auren participat
+    futur:
+    - participarè
+    - participaràs
+    - participarà
+    - participaram
+    - participaratz
+    - participaràn
+    futur anterior:
+    - aurè participat
+    - auràs participat
+    - aurà participat
+    - aurem participat
+    - auretz participat
+    - auràn participat
+  subjunctiu:
+    present:
+    - participaria
+    - participaries
+    - participarie
+    - participaríem
+    - participaríetz
+    - participarien
+    passat compausat:
+    - auria participat
+    - auries participat
+    - aurie participat
+    - auríem participat
+    - auríetz participat
+    - aurien participat
+  imperatiu:
+    present:
+    - participa
+    - participes
+    - participe
+    - participem
+    - participetz
+    - participen
+    passat compausat:
+    - aja participat
+    - ages participat
+    - age participat
+    - ajam participat
+    - ajatz participat
+    - agen participat
+    imperfècte:
+    - participèssa
+    - participèsses
+    - participèsse
+    - participèssem
+    - participèssetz
+    - participèssen
+    plus-que-perfècte:
+    - auessa participat
+    - auesses participat
+    - auesse participat
+    - auéssem participat
+    - auéssetz participat
+    - auessen participat
+notes: ''

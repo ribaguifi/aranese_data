@@ -1,0 +1,105 @@
+verb: semblar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - sembli
+    - sembles
+    - semble
+    - semblam
+    - semblatz
+    - semblen
+    passat compausat:
+    - è semblat
+    - as semblat
+    - a semblat
+    - auem semblat
+    - auetz semblat
+    - an semblat
+    imperfècte:
+    - semblaua o semblava
+    - semblaues o semblaves
+    - semblaue o semblave
+    - semblàuem o semblàvem
+    - semblàuetz o semblàvetz
+    - semblauen o semblaven
+    plus-que-perfècte:
+    - auia semblat
+    - auies semblat
+    - auie semblat
+    - auíem semblat
+    - auíetz semblat
+    - auien semblat
+    preterit:
+    - semblè
+    - semblès o semblères
+    - semblèc
+    - semblèrem
+    - semblèretz
+    - semblèren
+    preterit anterior:
+    - auí semblat
+    - auís semblat
+    - auec semblat
+    - auérem semblat
+    - auéretz semblat
+    - auren semblat
+    futur:
+    - semblarè
+    - semblaràs
+    - semblarà
+    - semblaram
+    - semblaratz
+    - semblaràn
+    futur anterior:
+    - aurè semblat
+    - auràs semblat
+    - aurà semblat
+    - aurem semblat
+    - auretz semblat
+    - auràn semblat
+  subjunctiu:
+    present:
+    - semblaria
+    - semblaries
+    - semblarie
+    - semblaríem
+    - semblaríetz
+    - semblarien
+    passat compausat:
+    - auria semblat
+    - auries semblat
+    - aurie semblat
+    - auríem semblat
+    - auríetz semblat
+    - aurien semblat
+  imperatiu:
+    present:
+    - sembla
+    - sembles
+    - semble
+    - semblem
+    - sembletz
+    - semblen
+    passat compausat:
+    - aja semblat
+    - ages semblat
+    - age semblat
+    - ajam semblat
+    - ajatz semblat
+    - agen semblat
+    imperfècte:
+    - semblèssa
+    - semblèsses
+    - semblèsse
+    - semblèssem
+    - semblèssetz
+    - semblèssen
+    plus-que-perfècte:
+    - auessa semblat
+    - auesses semblat
+    - auesse semblat
+    - auéssem semblat
+    - auéssetz semblat
+    - auessen semblat
+notes: ''

@@ -1,0 +1,105 @@
+verb: copiar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - còpii
+    - còpies
+    - còpie
+    - copiam
+    - copiatz
+    - còpien
+    passat compausat:
+    - è copiat
+    - as copiat
+    - a copiat
+    - auem copiat
+    - auetz copiat
+    - an copiat
+    imperfècte:
+    - copiaua o copiava
+    - copiaues o copiaves
+    - copiaue o copiave
+    - copiàuem o copiàvem
+    - copiàuetz o copiàvetz
+    - copiauen o copiaven
+    plus-que-perfècte:
+    - auia copiat
+    - auies copiat
+    - auie copiat
+    - auíem copiat
+    - auíetz copiat
+    - auien copiat
+    preterit:
+    - copiè
+    - copiès o copières
+    - copièc
+    - copièrem
+    - copièretz
+    - copièren
+    preterit anterior:
+    - auí copiat
+    - auís copiat
+    - auec copiat
+    - auérem copiat
+    - auéretz copiat
+    - auren copiat
+    futur:
+    - copiarè
+    - copiaràs
+    - copiarà
+    - copiaram
+    - copiaratz
+    - copiaràn
+    futur anterior:
+    - aurè copiat
+    - auràs copiat
+    - aurà copiat
+    - aurem copiat
+    - auretz copiat
+    - auràn copiat
+  subjunctiu:
+    present:
+    - copiaria
+    - copiaries
+    - copiarie
+    - copiaríem
+    - copiaríetz
+    - copiarien
+    passat compausat:
+    - auria copiat
+    - auries copiat
+    - aurie copiat
+    - auríem copiat
+    - auríetz copiat
+    - aurien copiat
+  imperatiu:
+    present:
+    - còpia
+    - còpies
+    - còpie
+    - copiem
+    - copietz
+    - còpien
+    passat compausat:
+    - aja copiat
+    - ages copiat
+    - age copiat
+    - ajam copiat
+    - ajatz copiat
+    - agen copiat
+    imperfècte:
+    - copièssa
+    - copièsses
+    - copièsse
+    - copièssem
+    - copièssetz
+    - copièssen
+    plus-que-perfècte:
+    - auessa copiat
+    - auesses copiat
+    - auesse copiat
+    - auéssem copiat
+    - auéssetz copiat
+    - auessen copiat
+notes: ''

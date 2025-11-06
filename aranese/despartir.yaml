@@ -1,0 +1,105 @@
+verb: despartir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - despartisqui
+    - despartisses
+    - despartís
+    - despartim
+    - despartitz
+    - despartissen
+    passat compausat:
+    - è despartit
+    - as despartit
+    - a despartit
+    - auem despartit
+    - auetz despartit
+    - an despartit
+    imperfècte:
+    - despartia o despartiva
+    - desparties o despartives
+    - despartie o despartive
+    - despartíem o despartívem
+    - despartíetz o despartívetz
+    - despartien o despartiven
+    plus-que-perfècte:
+    - auia despartit
+    - auies despartit
+    - auie despartit
+    - auíem despartit
+    - auíetz despartit
+    - auien despartit
+    preterit:
+    - despartí
+    - despartís o despartires
+    - despartic
+    - despartírem
+    - despartíretz
+    - despartiren
+    preterit anterior:
+    - auí despartit
+    - auís despartit
+    - auec despartit
+    - auérem despartit
+    - auéretz despartit
+    - auren despartit
+    futur:
+    - despartirè
+    - despartiràs
+    - despartirà
+    - despartiram
+    - despartiratz
+    - despartiràn
+    futur anterior:
+    - aurè despartit
+    - auràs despartit
+    - aurà despartit
+    - aurem despartit
+    - auretz despartit
+    - auràn despartit
+  subjunctiu:
+    present:
+    - despartiria
+    - despartiries
+    - despartirie
+    - despartiríem
+    - despartiríetz
+    - despartirien
+    passat compausat:
+    - auria despartit
+    - auries despartit
+    - aurie despartit
+    - auríem despartit
+    - auríetz despartit
+    - aurien despartit
+  imperatiu:
+    present:
+    - despartisca
+    - despartisques
+    - despartisque
+    - despartigam
+    - despartigatz
+    - despartisquen
+    passat compausat:
+    - aja despartit
+    - ages despartit
+    - age despartit
+    - ajam despartit
+    - ajatz despartit
+    - agen despartit
+    imperfècte:
+    - despartissa
+    - despartisses
+    - despartisse
+    - despartíssem
+    - despartíssetz
+    - despartissen
+    plus-que-perfècte:
+    - auessa despartit
+    - auesses despartit
+    - auesse despartit
+    - auéssem despartit
+    - auéssetz despartit
+    - auessen despartit
+notes: ''

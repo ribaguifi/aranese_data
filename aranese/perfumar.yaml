@@ -1,0 +1,105 @@
+verb: perfumar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - perfumi
+    - perfumes
+    - perfume
+    - perfumam
+    - perfumatz
+    - perfumen
+    passat compausat:
+    - è perfumat
+    - as perfumat
+    - a perfumat
+    - auem perfumat
+    - auetz perfumat
+    - an perfumat
+    imperfècte:
+    - perfumaua o perfumava
+    - perfumaues o perfumaves
+    - perfumaue o perfumave
+    - perfumàuem o perfumàvem
+    - perfumàuetz o perfumàvetz
+    - perfumauen o perfumaven
+    plus-que-perfècte:
+    - auia perfumat
+    - auies perfumat
+    - auie perfumat
+    - auíem perfumat
+    - auíetz perfumat
+    - auien perfumat
+    preterit:
+    - perfumè
+    - perfumès o perfumères
+    - perfumèc
+    - perfumèrem
+    - perfumèretz
+    - perfumèren
+    preterit anterior:
+    - auí perfumat
+    - auís perfumat
+    - auec perfumat
+    - auérem perfumat
+    - auéretz perfumat
+    - auren perfumat
+    futur:
+    - perfumarè
+    - perfumaràs
+    - perfumarà
+    - perfumaram
+    - perfumaratz
+    - perfumaràn
+    futur anterior:
+    - aurè perfumat
+    - auràs perfumat
+    - aurà perfumat
+    - aurem perfumat
+    - auretz perfumat
+    - auràn perfumat
+  subjunctiu:
+    present:
+    - perfumaria
+    - perfumaries
+    - perfumarie
+    - perfumaríem
+    - perfumaríetz
+    - perfumarien
+    passat compausat:
+    - auria perfumat
+    - auries perfumat
+    - aurie perfumat
+    - auríem perfumat
+    - auríetz perfumat
+    - aurien perfumat
+  imperatiu:
+    present:
+    - perfuma
+    - perfumes
+    - perfume
+    - perfumem
+    - perfumetz
+    - perfumen
+    passat compausat:
+    - aja perfumat
+    - ages perfumat
+    - age perfumat
+    - ajam perfumat
+    - ajatz perfumat
+    - agen perfumat
+    imperfècte:
+    - perfumèssa
+    - perfumèsses
+    - perfumèsse
+    - perfumèssem
+    - perfumèssetz
+    - perfumèssen
+    plus-que-perfècte:
+    - auessa perfumat
+    - auesses perfumat
+    - auesse perfumat
+    - auéssem perfumat
+    - auéssetz perfumat
+    - auessen perfumat
+notes: ''

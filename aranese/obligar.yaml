@@ -1,0 +1,105 @@
+verb: obligar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - obligui
+    - obligues
+    - obligue
+    - obligam
+    - obligatz
+    - obliguen
+    passat compausat:
+    - è obligat
+    - as obligat
+    - a obligat
+    - auem obligat
+    - auetz obligat
+    - an obligat
+    imperfècte:
+    - obligaua o obligava
+    - obligaues o obligaves
+    - obligaue o obligave
+    - obligàuem o obligàvem
+    - obligàuetz o obligàvetz
+    - obligauen o obligaven
+    plus-que-perfècte:
+    - auia obligat
+    - auies obligat
+    - auie obligat
+    - auíem obligat
+    - auíetz obligat
+    - auien obligat
+    preterit:
+    - obliguè
+    - obliguès o obliguères
+    - obliguèc
+    - obliguèm
+    - obliguètz
+    - obliguèren
+    preterit anterior:
+    - auí obligat
+    - auís obligat
+    - auec obligat
+    - auérem obligat
+    - auéretz obligat
+    - auren obligat
+    futur:
+    - obligarè
+    - obligaràs
+    - obligarà
+    - obligaram
+    - obligaratz
+    - obligaràn
+    futur anterior:
+    - aurè obligat
+    - auràs obligat
+    - aurà obligat
+    - aurem obligat
+    - auretz obligat
+    - auràn obligat
+  subjunctiu:
+    present:
+    - obligaria
+    - obligaries
+    - obligarie
+    - obligaríem
+    - obligaríetz
+    - obligarien
+    passat compausat:
+    - auria obligat
+    - auries obligat
+    - aurie obligat
+    - auríem obligat
+    - auríetz obligat
+    - aurien obligat
+  imperatiu:
+    present:
+    - obliga
+    - obligues
+    - obligue
+    - obliguem
+    - obliguetz
+    - obliguen
+    passat compausat:
+    - aja obligat
+    - ages obligat
+    - age obligat
+    - ajam obligat
+    - ajatz obligat
+    - agen obligat
+    imperfècte:
+    - obliguèssa
+    - obliguèsses
+    - obliguèsse
+    - obliguèssem
+    - obliguèssetz
+    - obliguèssen
+    plus-que-perfècte:
+    - auessa obligat
+    - auesses obligat
+    - auesse obligat
+    - auéssem obligat
+    - auéssetz obligat
+    - auessen obligat
+notes: ''

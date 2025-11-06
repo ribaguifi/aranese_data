@@ -1,0 +1,105 @@
+verb: flairar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - flairi
+    - flaires
+    - flaire
+    - flairam
+    - flairatz
+    - flairen
+    passat compausat:
+    - è flairat
+    - as flairat
+    - a flairat
+    - auem flairat
+    - auetz flairat
+    - an flairat
+    imperfècte:
+    - flairaua o flairava
+    - flairaues o flairaves
+    - flairaue o flairave
+    - flairàuem o flairàvem
+    - flairàuetz o flairàvetz
+    - flairauen o flairaven
+    plus-que-perfècte:
+    - auia flairat
+    - auies flairat
+    - auie flairat
+    - auíem flairat
+    - auíetz flairat
+    - auien flairat
+    preterit:
+    - flairè
+    - flairès o flairères
+    - flairèc
+    - flairèrem
+    - flairèretz
+    - flairèren
+    preterit anterior:
+    - auí flairat
+    - auís flairat
+    - auec flairat
+    - auérem flairat
+    - auéretz flairat
+    - auren flairat
+    futur:
+    - flairarè
+    - flairaràs
+    - flairarà
+    - flairaram
+    - flairaratz
+    - flairaràn
+    futur anterior:
+    - aurè flairat
+    - auràs flairat
+    - aurà flairat
+    - aurem flairat
+    - auretz flairat
+    - auràn flairat
+  subjunctiu:
+    present:
+    - flairaria
+    - flairaries
+    - flairarie
+    - flairaríem
+    - flairaríetz
+    - flairarien
+    passat compausat:
+    - auria flairat
+    - auries flairat
+    - aurie flairat
+    - auríem flairat
+    - auríetz flairat
+    - aurien flairat
+  imperatiu:
+    present:
+    - flaira
+    - flaires
+    - flaire
+    - flairem
+    - flairetz
+    - flairen
+    passat compausat:
+    - aja flairat
+    - ages flairat
+    - age flairat
+    - ajam flairat
+    - ajatz flairat
+    - agen flairat
+    imperfècte:
+    - flairèssa
+    - flairèsses
+    - flairèsse
+    - flairèssem
+    - flairèssetz
+    - flairèssen
+    plus-que-perfècte:
+    - auessa flairat
+    - auesses flairat
+    - auesse flairat
+    - auéssem flairat
+    - auéssetz flairat
+    - auessen flairat
+notes: ''

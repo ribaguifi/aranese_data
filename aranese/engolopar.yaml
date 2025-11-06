@@ -1,0 +1,105 @@
+verb: engolopar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - engolòpi
+    - engolòpes
+    - engolòpe
+    - engolopam
+    - engolopatz
+    - engolòpen
+    passat compausat:
+    - è engolopat
+    - as engolopat
+    - a engolopat
+    - auem engolopat
+    - auetz engolopat
+    - an engolopat
+    imperfècte:
+    - engolopaua o engolopava
+    - engolopaues o engolopaves
+    - engolopaue o engolopave
+    - engolopàuem o engolopàvem
+    - engolopàuetz o engolopàvetz
+    - engolopauen o engolopaven
+    plus-que-perfècte:
+    - auia engolopat
+    - auies engolopat
+    - auie engolopat
+    - auíem engolopat
+    - auíetz engolopat
+    - auien engolopat
+    preterit:
+    - engolopè
+    - engolopès o engolopères
+    - engolopèc
+    - engolopèrem
+    - engolopèretz
+    - engolopèren
+    preterit anterior:
+    - auí engolopat
+    - auís engolopat
+    - auec engolopat
+    - auérem engolopat
+    - auéretz engolopat
+    - auren engolopat
+    futur:
+    - engoloparè
+    - engoloparàs
+    - engoloparà
+    - engoloparam
+    - engoloparatz
+    - engoloparàn
+    futur anterior:
+    - aurè engolopat
+    - auràs engolopat
+    - aurà engolopat
+    - aurem engolopat
+    - auretz engolopat
+    - auràn engolopat
+  subjunctiu:
+    present:
+    - engoloparia
+    - engoloparies
+    - engoloparie
+    - engoloparíem
+    - engoloparíetz
+    - engoloparien
+    passat compausat:
+    - auria engolopat
+    - auries engolopat
+    - aurie engolopat
+    - auríem engolopat
+    - auríetz engolopat
+    - aurien engolopat
+  imperatiu:
+    present:
+    - engolòpa
+    - engolòpes
+    - engolòpe
+    - engolopem
+    - engolopetz
+    - engolòpen
+    passat compausat:
+    - aja engolopat
+    - ages engolopat
+    - age engolopat
+    - ajam engolopat
+    - ajatz engolopat
+    - agen engolopat
+    imperfècte:
+    - engolopèssa
+    - engolopèsses
+    - engolopèsse
+    - engolopèssem
+    - engolopèssetz
+    - engolopèssen
+    plus-que-perfècte:
+    - auessa engolopat
+    - auesses engolopat
+    - auesse engolopat
+    - auéssem engolopat
+    - auéssetz engolopat
+    - auessen engolopat
+notes: ''

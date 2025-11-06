@@ -1,0 +1,105 @@
+verb: repetir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - repetisqui
+    - repetisses
+    - repetís
+    - repetim
+    - repetitz
+    - repetissen
+    passat compausat:
+    - è repetit
+    - as repetit
+    - a repetit
+    - auem repetit
+    - auetz repetit
+    - an repetit
+    imperfècte:
+    - repetia o repetiva
+    - repeties o repetives
+    - repetie o repetive
+    - repetíem o repetívem
+    - repetíetz o repetívetz
+    - repetien o repetiven
+    plus-que-perfècte:
+    - auia repetit
+    - auies repetit
+    - auie repetit
+    - auíem repetit
+    - auíetz repetit
+    - auien repetit
+    preterit:
+    - repetí
+    - repetís o repetires
+    - repetic
+    - repetírem
+    - repetíretz
+    - repetiren
+    preterit anterior:
+    - auí repetit
+    - auís repetit
+    - auec repetit
+    - auérem repetit
+    - auéretz repetit
+    - auren repetit
+    futur:
+    - repetirè
+    - repetiràs
+    - repetirà
+    - repetiram
+    - repetiratz
+    - repetiràn
+    futur anterior:
+    - aurè repetit
+    - auràs repetit
+    - aurà repetit
+    - aurem repetit
+    - auretz repetit
+    - auràn repetit
+  subjunctiu:
+    present:
+    - repetiria
+    - repetiries
+    - repetirie
+    - repetiríem
+    - repetiríetz
+    - repetirien
+    passat compausat:
+    - auria repetit
+    - auries repetit
+    - aurie repetit
+    - auríem repetit
+    - auríetz repetit
+    - aurien repetit
+  imperatiu:
+    present:
+    - repetisca
+    - repetisques
+    - repetisque
+    - repetigam
+    - repetigatz
+    - repetisquen
+    passat compausat:
+    - aja repetit
+    - ages repetit
+    - age repetit
+    - ajam repetit
+    - ajatz repetit
+    - agen repetit
+    imperfècte:
+    - repetissa
+    - repetisses
+    - repetisse
+    - repetíssem
+    - repetíssetz
+    - repetissen
+    plus-que-perfècte:
+    - auessa repetit
+    - auesses repetit
+    - auesse repetit
+    - auéssem repetit
+    - auéssetz repetit
+    - auessen repetit
+notes: ''

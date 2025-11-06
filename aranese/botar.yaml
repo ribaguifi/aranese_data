@@ -1,0 +1,105 @@
+verb: botar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - boti
+    - botes
+    - bote
+    - botam
+    - botatz
+    - boten
+    passat compausat:
+    - è botat
+    - as botat
+    - a botat
+    - auem botat
+    - auetz botat
+    - an botat
+    imperfècte:
+    - botaua o botava
+    - botaues o botaves
+    - botaue o botave
+    - botàuem o botàvem
+    - botàuetz o botàvetz
+    - botauen o botaven
+    plus-que-perfècte:
+    - auia botat
+    - auies botat
+    - auie botat
+    - auíem botat
+    - auíetz botat
+    - auien botat
+    preterit:
+    - botè
+    - botès o botères
+    - botèc
+    - botèrem
+    - botèretz
+    - botèren
+    preterit anterior:
+    - auí botat
+    - auís botat
+    - auec botat
+    - auérem botat
+    - auéretz botat
+    - auren botat
+    futur:
+    - botarè
+    - botaràs
+    - botarà
+    - botaram
+    - botaratz
+    - botaràn
+    futur anterior:
+    - aurè botat
+    - auràs botat
+    - aurà botat
+    - aurem botat
+    - auretz botat
+    - auràn botat
+  subjunctiu:
+    present:
+    - botaria
+    - botaries
+    - botarie
+    - botaríem
+    - botaríetz
+    - botarien
+    passat compausat:
+    - auria botat
+    - auries botat
+    - aurie botat
+    - auríem botat
+    - auríetz botat
+    - aurien botat
+  imperatiu:
+    present:
+    - bota
+    - botes
+    - bote
+    - botem
+    - botetz
+    - boten
+    passat compausat:
+    - aja botat
+    - ages botat
+    - age botat
+    - ajam botat
+    - ajatz botat
+    - agen botat
+    imperfècte:
+    - botèssa
+    - botèsses
+    - botèsse
+    - botèssem
+    - botèssetz
+    - botèssen
+    plus-que-perfècte:
+    - auessa botat
+    - auesses botat
+    - auesse botat
+    - auéssem botat
+    - auéssetz botat
+    - auessen botat
+notes: ''

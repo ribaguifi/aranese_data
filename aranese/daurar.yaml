@@ -1,0 +1,105 @@
+verb: daurar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - dauri
+    - daures
+    - daure
+    - dauram
+    - dauratz
+    - dauren
+    passat compausat:
+    - è daurat
+    - as daurat
+    - a daurat
+    - auem daurat
+    - auetz daurat
+    - an daurat
+    imperfècte:
+    - dauraua o daurava
+    - dauraues o dauraves
+    - dauraue o daurave
+    - dauràuem o dauràvem
+    - dauràuetz o dauràvetz
+    - daurauen o dauraven
+    plus-que-perfècte:
+    - auia daurat
+    - auies daurat
+    - auie daurat
+    - auíem daurat
+    - auíetz daurat
+    - auien daurat
+    preterit:
+    - daurè
+    - daurès o daurères
+    - daurèc
+    - daurèrem
+    - daurèretz
+    - daurèren
+    preterit anterior:
+    - auí daurat
+    - auís daurat
+    - auec daurat
+    - auérem daurat
+    - auéretz daurat
+    - auren daurat
+    futur:
+    - daurarè
+    - dauraràs
+    - daurarà
+    - dauraram
+    - dauraratz
+    - dauraràn
+    futur anterior:
+    - aurè daurat
+    - auràs daurat
+    - aurà daurat
+    - aurem daurat
+    - auretz daurat
+    - auràn daurat
+  subjunctiu:
+    present:
+    - dauraria
+    - dauraries
+    - daurarie
+    - dauraríem
+    - dauraríetz
+    - daurarien
+    passat compausat:
+    - auria daurat
+    - auries daurat
+    - aurie daurat
+    - auríem daurat
+    - auríetz daurat
+    - aurien daurat
+  imperatiu:
+    present:
+    - daura
+    - daures
+    - daure
+    - daurem
+    - dauretz
+    - dauren
+    passat compausat:
+    - aja daurat
+    - ages daurat
+    - age daurat
+    - ajam daurat
+    - ajatz daurat
+    - agen daurat
+    imperfècte:
+    - daurèssa
+    - daurèsses
+    - daurèsse
+    - daurèssem
+    - daurèssetz
+    - daurèssen
+    plus-que-perfècte:
+    - auessa daurat
+    - auesses daurat
+    - auesse daurat
+    - auéssem daurat
+    - auéssetz daurat
+    - auessen daurat
+notes: ''

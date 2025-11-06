@@ -1,0 +1,105 @@
+verb: limitar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - limiti
+    - limites
+    - limite
+    - limitam
+    - limitatz
+    - limiten
+    passat compausat:
+    - è limitat
+    - as limitat
+    - a limitat
+    - auem limitat
+    - auetz limitat
+    - an limitat
+    imperfècte:
+    - limitaua o limitava
+    - limitaues o limitaves
+    - limitaue o limitave
+    - limitàuem o limitàvem
+    - limitàuetz o limitàvetz
+    - limitauen o limitaven
+    plus-que-perfècte:
+    - auia limitat
+    - auies limitat
+    - auie limitat
+    - auíem limitat
+    - auíetz limitat
+    - auien limitat
+    preterit:
+    - limitè
+    - limitès o limitères
+    - limitèc
+    - limitèrem
+    - limitèretz
+    - limitèren
+    preterit anterior:
+    - auí limitat
+    - auís limitat
+    - auec limitat
+    - auérem limitat
+    - auéretz limitat
+    - auren limitat
+    futur:
+    - limitarè
+    - limitaràs
+    - limitarà
+    - limitaram
+    - limitaratz
+    - limitaràn
+    futur anterior:
+    - aurè limitat
+    - auràs limitat
+    - aurà limitat
+    - aurem limitat
+    - auretz limitat
+    - auràn limitat
+  subjunctiu:
+    present:
+    - limitaria
+    - limitaries
+    - limitarie
+    - limitaríem
+    - limitaríetz
+    - limitarien
+    passat compausat:
+    - auria limitat
+    - auries limitat
+    - aurie limitat
+    - auríem limitat
+    - auríetz limitat
+    - aurien limitat
+  imperatiu:
+    present:
+    - limita
+    - limites
+    - limite
+    - limitem
+    - limitetz
+    - limiten
+    passat compausat:
+    - aja limitat
+    - ages limitat
+    - age limitat
+    - ajam limitat
+    - ajatz limitat
+    - agen limitat
+    imperfècte:
+    - limitèssa
+    - limitèsses
+    - limitèsse
+    - limitèssem
+    - limitèssetz
+    - limitèssen
+    plus-que-perfècte:
+    - auessa limitat
+    - auesses limitat
+    - auesse limitat
+    - auéssem limitat
+    - auéssetz limitat
+    - auessen limitat
+notes: ''

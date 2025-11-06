@@ -1,0 +1,105 @@
+verb: abandoar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - abandoï
+    - abandoes
+    - abandoe
+    - abandoam
+    - abandoatz
+    - abandoen
+    passat compausat:
+    - è abandoat
+    - as abandoat
+    - a abandoat
+    - auem abandoat
+    - auetz abandoat
+    - an abandoat
+    imperfècte:
+    - abandoaua o abandoava
+    - abandoaues o abandoaves
+    - abandoaue o abandoave
+    - abandoàuem o abandoàvem
+    - abandoàuetz o abandoàvetz
+    - abandoauen o abandoaven
+    plus-que-perfècte:
+    - auia abandoat
+    - auies abandoat
+    - auie abandoat
+    - auíem abandoat
+    - auíetz abandoat
+    - auien abandoat
+    preterit:
+    - abandoè
+    - abandoès o abandoères
+    - abandoèc
+    - abandoèrem
+    - abandoèretz
+    - abandoèren
+    preterit anterior:
+    - auí abandoat
+    - auís abandoat
+    - auec abandoat
+    - auérem abandoat
+    - auéretz abandoat
+    - auren abandoat
+    futur:
+    - abandoarè
+    - abandoaràs
+    - abandoarà
+    - abandoaram
+    - abandoaratz
+    - abandoaràn
+    futur anterior:
+    - aurè abandoat
+    - auràs abandoat
+    - aurà abandoat
+    - aurem abandoat
+    - auretz abandoat
+    - auràn abandoat
+  subjunctiu:
+    present:
+    - abandoaria
+    - abandoaries
+    - abandoarie
+    - abandoaríem
+    - abandoaríetz
+    - abandoarien
+    passat compausat:
+    - auria abandoat
+    - auries abandoat
+    - aurie abandoat
+    - auríem abandoat
+    - auríetz abandoat
+    - aurien abandoat
+  imperatiu:
+    present:
+    - abandoa
+    - abandoes
+    - abandoe
+    - abandoem
+    - abandoetz
+    - abandoen
+    passat compausat:
+    - aja abandoat
+    - ages abandoat
+    - age abandoat
+    - ajam abandoat
+    - ajatz abandoat
+    - agen abandoat
+    imperfècte:
+    - abandoèssa
+    - abandoèsses
+    - abandoèsse
+    - abandoèssem
+    - abandoèssetz
+    - abandoèssen
+    plus-que-perfècte:
+    - auessa abandoat
+    - auesses abandoat
+    - auesse abandoat
+    - auéssem abandoat
+    - auéssetz abandoat
+    - auessen abandoat
+notes: ''

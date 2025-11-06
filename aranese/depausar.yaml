@@ -1,0 +1,105 @@
+verb: depausar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - depausi
+    - depauses
+    - depause
+    - depausam
+    - depausatz
+    - depausen
+    passat compausat:
+    - è depausat
+    - as depausat
+    - a depausat
+    - auem depausat
+    - auetz depausat
+    - an depausat
+    imperfècte:
+    - depausaua o depausava
+    - depausaues o depausaves
+    - depausaue o depausave
+    - depausàuem o depausàvem
+    - depausàuetz o depausàvetz
+    - depausauen o depausaven
+    plus-que-perfècte:
+    - auia depausat
+    - auies depausat
+    - auie depausat
+    - auíem depausat
+    - auíetz depausat
+    - auien depausat
+    preterit:
+    - depausè
+    - depausès o depausères
+    - depausèc
+    - depausèrem
+    - depausèretz
+    - depausèren
+    preterit anterior:
+    - auí depausat
+    - auís depausat
+    - auec depausat
+    - auérem depausat
+    - auéretz depausat
+    - auren depausat
+    futur:
+    - depausarè
+    - depausaràs
+    - depausarà
+    - depausaram
+    - depausaratz
+    - depausaràn
+    futur anterior:
+    - aurè depausat
+    - auràs depausat
+    - aurà depausat
+    - aurem depausat
+    - auretz depausat
+    - auràn depausat
+  subjunctiu:
+    present:
+    - depausaria
+    - depausaries
+    - depausarie
+    - depausaríem
+    - depausaríetz
+    - depausarien
+    passat compausat:
+    - auria depausat
+    - auries depausat
+    - aurie depausat
+    - auríem depausat
+    - auríetz depausat
+    - aurien depausat
+  imperatiu:
+    present:
+    - depausa
+    - depauses
+    - depause
+    - depausem
+    - depausetz
+    - depausen
+    passat compausat:
+    - aja depausat
+    - ages depausat
+    - age depausat
+    - ajam depausat
+    - ajatz depausat
+    - agen depausat
+    imperfècte:
+    - depausèssa
+    - depausèsses
+    - depausèsse
+    - depausèssem
+    - depausèssetz
+    - depausèssen
+    plus-que-perfècte:
+    - auessa depausat
+    - auesses depausat
+    - auesse depausat
+    - auéssem depausat
+    - auéssetz depausat
+    - auessen depausat
+notes: ''

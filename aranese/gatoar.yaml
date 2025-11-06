@@ -1,0 +1,105 @@
+verb: gatoar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - gatoï
+    - gatoes
+    - gatoe
+    - gatoam
+    - gatoatz
+    - gatoen
+    passat compausat:
+    - è gatoat
+    - as gatoat
+    - a gatoat
+    - auem gatoat
+    - auetz gatoat
+    - an gatoat
+    imperfècte:
+    - gatoaua o gatoava
+    - gatoaues o gatoaves
+    - gatoaue o gatoave
+    - gatoàuem o gatoàvem
+    - gatoàuetz o gatoàvetz
+    - gatoauen o gatoaven
+    plus-que-perfècte:
+    - auia gatoat
+    - auies gatoat
+    - auie gatoat
+    - auíem gatoat
+    - auíetz gatoat
+    - auien gatoat
+    preterit:
+    - gatoè
+    - gatoès o gatoères
+    - gatoèc
+    - gatoèrem
+    - gatoèretz
+    - gatoèren
+    preterit anterior:
+    - auí gatoat
+    - auís gatoat
+    - auec gatoat
+    - auérem gatoat
+    - auéretz gatoat
+    - auren gatoat
+    futur:
+    - gatoarè
+    - gatoaràs
+    - gatoarà
+    - gatoaram
+    - gatoaratz
+    - gatoaràn
+    futur anterior:
+    - aurè gatoat
+    - auràs gatoat
+    - aurà gatoat
+    - aurem gatoat
+    - auretz gatoat
+    - auràn gatoat
+  subjunctiu:
+    present:
+    - gatoaria
+    - gatoaries
+    - gatoarie
+    - gatoaríem
+    - gatoaríetz
+    - gatoarien
+    passat compausat:
+    - auria gatoat
+    - auries gatoat
+    - aurie gatoat
+    - auríem gatoat
+    - auríetz gatoat
+    - aurien gatoat
+  imperatiu:
+    present:
+    - gatoa
+    - gatoes
+    - gatoe
+    - gatoem
+    - gatoetz
+    - gatoen
+    passat compausat:
+    - aja gatoat
+    - ages gatoat
+    - age gatoat
+    - ajam gatoat
+    - ajatz gatoat
+    - agen gatoat
+    imperfècte:
+    - gatoèssa
+    - gatoèsses
+    - gatoèsse
+    - gatoèssem
+    - gatoèssetz
+    - gatoèssen
+    plus-que-perfècte:
+    - auessa gatoat
+    - auesses gatoat
+    - auesse gatoat
+    - auéssem gatoat
+    - auéssetz gatoat
+    - auessen gatoat
+notes: ''

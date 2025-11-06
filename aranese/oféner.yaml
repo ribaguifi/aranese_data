@@ -1,0 +1,105 @@
+verb: oféner
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ofeni
+    - ofenes
+    - ofen
+    - ofenem
+    - ofenetz
+    - ofenen
+    passat compausat:
+    - è ofenut
+    - as ofenut
+    - a ofenut
+    - auem ofenut
+    - auetz ofenut
+    - an ofenut
+    imperfècte:
+    - ofenia o ofeneva
+    - ofenies o ofeneves
+    - ofenie o ofeneve
+    - ofeníem o ofenévem
+    - ofeníetz o ofenévetz
+    - ofenien o ofeneven
+    plus-que-perfècte:
+    - auia ofenut
+    - auies ofenut
+    - auie ofenut
+    - auíem ofenut
+    - auíetz ofenut
+    - auien ofenut
+    preterit:
+    - ofení
+    - ofenís o ofeneres
+    - ofenec
+    - ofenérem
+    - ofenéretz
+    - ofenéren
+    preterit anterior:
+    - auí ofenut
+    - auís ofenut
+    - auec ofenut
+    - auérem ofenut
+    - auéretz ofenut
+    - auren ofenut
+    futur:
+    - ofenerè
+    - ofeneràs
+    - ofenerà
+    - ofeneram
+    - ofeneratz
+    - ofeneràn
+    futur anterior:
+    - aurè ofenut
+    - auràs ofenut
+    - aurà ofenut
+    - aurem ofenut
+    - auretz ofenut
+    - auràn ofenut
+  subjunctiu:
+    present:
+    - ofeneria
+    - ofeneries
+    - ofenerie
+    - ofeneríem
+    - ofeneríetz
+    - ofenerien
+    passat compausat:
+    - auria ofenut
+    - auries ofenut
+    - aurie ofenut
+    - auríem ofenut
+    - auríetz ofenut
+    - aurien ofenut
+  imperatiu:
+    present:
+    - ofena
+    - ofenes
+    - ofene
+    - ofenam
+    - ofenatz
+    - ofenen
+    passat compausat:
+    - aja ofenut
+    - ages ofenut
+    - age ofenut
+    - ajam ofenut
+    - ajatz ofenut
+    - agen ofenut
+    imperfècte:
+    - ofenessa
+    - ofenesses
+    - ofenesse
+    - ofenéssem
+    - ofenéssetz
+    - ofenessen
+    plus-que-perfècte:
+    - auessa ofenut
+    - auesses ofenut
+    - auesse ofenut
+    - auéssem ofenut
+    - auéssetz ofenut
+    - auessen ofenut
+notes: ''

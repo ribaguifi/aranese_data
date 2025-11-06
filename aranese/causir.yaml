@@ -1,0 +1,105 @@
+verb: causir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - causisqui
+    - causisses
+    - causís
+    - causim
+    - causitz
+    - causissen
+    passat compausat:
+    - è causit
+    - as causit
+    - a causit
+    - auem causit
+    - auetz causit
+    - an causit
+    imperfècte:
+    - causia o causiva
+    - causies o causives
+    - causie o causive
+    - causíem o causívem
+    - causíetz o causívetz
+    - causien o causiven
+    plus-que-perfècte:
+    - auia causit
+    - auies causit
+    - auie causit
+    - auíem causit
+    - auíetz causit
+    - auien causit
+    preterit:
+    - causí
+    - causís o causires
+    - causic
+    - causírem
+    - causíretz
+    - causiren
+    preterit anterior:
+    - auí causit
+    - auís causit
+    - auec causit
+    - auérem causit
+    - auéretz causit
+    - auren causit
+    futur:
+    - causirè
+    - causiràs
+    - causirà
+    - causiram
+    - causiratz
+    - causiràn
+    futur anterior:
+    - aurè causit
+    - auràs causit
+    - aurà causit
+    - aurem causit
+    - auretz causit
+    - auràn causit
+  subjunctiu:
+    present:
+    - causiria
+    - causiries
+    - causirie
+    - causiríem
+    - causiríetz
+    - causirien
+    passat compausat:
+    - auria causit
+    - auries causit
+    - aurie causit
+    - auríem causit
+    - auríetz causit
+    - aurien causit
+  imperatiu:
+    present:
+    - causisca
+    - causisques
+    - causisque
+    - causigam
+    - causigatz
+    - causisquen
+    passat compausat:
+    - aja causit
+    - ages causit
+    - age causit
+    - ajam causit
+    - ajatz causit
+    - agen causit
+    imperfècte:
+    - causissa
+    - causisses
+    - causisse
+    - causíssem
+    - causíssetz
+    - causissen
+    plus-que-perfècte:
+    - auessa causit
+    - auesses causit
+    - auesse causit
+    - auéssem causit
+    - auéssetz causit
+    - auessen causit
+notes: ''

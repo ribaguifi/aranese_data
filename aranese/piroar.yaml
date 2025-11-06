@@ -1,0 +1,105 @@
+verb: piroar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - piroï
+    - piroes
+    - piroe
+    - piroam
+    - piroatz
+    - piroen
+    passat compausat:
+    - è piroat
+    - as piroat
+    - a piroat
+    - auem piroat
+    - auetz piroat
+    - an piroat
+    imperfècte:
+    - piroaua o piroava
+    - piroaues o piroaves
+    - piroaue o piroave
+    - piroàuem o piroàvem
+    - piroàuetz o piroàvetz
+    - piroauen o piroaven
+    plus-que-perfècte:
+    - auia piroat
+    - auies piroat
+    - auie piroat
+    - auíem piroat
+    - auíetz piroat
+    - auien piroat
+    preterit:
+    - piroè
+    - piroès o piroères
+    - piroèc
+    - piroèrem
+    - piroèretz
+    - piroèren
+    preterit anterior:
+    - auí piroat
+    - auís piroat
+    - auec piroat
+    - auérem piroat
+    - auéretz piroat
+    - auren piroat
+    futur:
+    - piroarè
+    - piroaràs
+    - piroarà
+    - piroaram
+    - piroaratz
+    - piroaràn
+    futur anterior:
+    - aurè piroat
+    - auràs piroat
+    - aurà piroat
+    - aurem piroat
+    - auretz piroat
+    - auràn piroat
+  subjunctiu:
+    present:
+    - piroaria
+    - piroaries
+    - piroarie
+    - piroaríem
+    - piroaríetz
+    - piroarien
+    passat compausat:
+    - auria piroat
+    - auries piroat
+    - aurie piroat
+    - auríem piroat
+    - auríetz piroat
+    - aurien piroat
+  imperatiu:
+    present:
+    - piroa
+    - piroes
+    - piroe
+    - piroem
+    - piroetz
+    - piroen
+    passat compausat:
+    - aja piroat
+    - ages piroat
+    - age piroat
+    - ajam piroat
+    - ajatz piroat
+    - agen piroat
+    imperfècte:
+    - piroèssa
+    - piroèsses
+    - piroèsse
+    - piroèssem
+    - piroèssetz
+    - piroèssen
+    plus-que-perfècte:
+    - auessa piroat
+    - auesses piroat
+    - auesse piroat
+    - auéssem piroat
+    - auéssetz piroat
+    - auessen piroat
+notes: ''

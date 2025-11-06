@@ -1,0 +1,105 @@
+verb: implantar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - implanti
+    - implantes
+    - implante
+    - implantam
+    - implantatz
+    - implanten
+    passat compausat:
+    - è implantat
+    - as implantat
+    - a implantat
+    - auem implantat
+    - auetz implantat
+    - an implantat
+    imperfècte:
+    - implantaua o implantava
+    - implantaues o implantaves
+    - implantaue o implantave
+    - implantàuem o implantàvem
+    - implantàuetz o implantàvetz
+    - implantauen o implantaven
+    plus-que-perfècte:
+    - auia implantat
+    - auies implantat
+    - auie implantat
+    - auíem implantat
+    - auíetz implantat
+    - auien implantat
+    preterit:
+    - implantè
+    - implantès o implantères
+    - implantèc
+    - implantèrem
+    - implantèretz
+    - implantèren
+    preterit anterior:
+    - auí implantat
+    - auís implantat
+    - auec implantat
+    - auérem implantat
+    - auéretz implantat
+    - auren implantat
+    futur:
+    - implantarè
+    - implantaràs
+    - implantarà
+    - implantaram
+    - implantaratz
+    - implantaràn
+    futur anterior:
+    - aurè implantat
+    - auràs implantat
+    - aurà implantat
+    - aurem implantat
+    - auretz implantat
+    - auràn implantat
+  subjunctiu:
+    present:
+    - implantaria
+    - implantaries
+    - implantarie
+    - implantaríem
+    - implantaríetz
+    - implantarien
+    passat compausat:
+    - auria implantat
+    - auries implantat
+    - aurie implantat
+    - auríem implantat
+    - auríetz implantat
+    - aurien implantat
+  imperatiu:
+    present:
+    - implanta
+    - implantes
+    - implante
+    - implantem
+    - implantetz
+    - implanten
+    passat compausat:
+    - aja implantat
+    - ages implantat
+    - age implantat
+    - ajam implantat
+    - ajatz implantat
+    - agen implantat
+    imperfècte:
+    - implantèssa
+    - implantèsses
+    - implantèsse
+    - implantèssem
+    - implantèssetz
+    - implantèssen
+    plus-que-perfècte:
+    - auessa implantat
+    - auesses implantat
+    - auesse implantat
+    - auéssem implantat
+    - auéssetz implantat
+    - auessen implantat
+notes: ''

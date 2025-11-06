@@ -1,0 +1,105 @@
+verb: propagar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - propagui
+    - propagues
+    - propague
+    - propagam
+    - propagatz
+    - propaguen
+    passat compausat:
+    - è propagat
+    - as propagat
+    - a propagat
+    - auem propagat
+    - auetz propagat
+    - an propagat
+    imperfècte:
+    - propagaua o propagava
+    - propagaues o propagaves
+    - propagaue o propagave
+    - propagàuem o propagàvem
+    - propagàuetz o propagàvetz
+    - propagauen o propagaven
+    plus-que-perfècte:
+    - auia propagat
+    - auies propagat
+    - auie propagat
+    - auíem propagat
+    - auíetz propagat
+    - auien propagat
+    preterit:
+    - propaguè
+    - propaguès o propaguères
+    - propaguèc
+    - propaguèm
+    - propaguètz
+    - propaguèren
+    preterit anterior:
+    - auí propagat
+    - auís propagat
+    - auec propagat
+    - auérem propagat
+    - auéretz propagat
+    - auren propagat
+    futur:
+    - propagarè
+    - propagaràs
+    - propagarà
+    - propagaram
+    - propagaratz
+    - propagaràn
+    futur anterior:
+    - aurè propagat
+    - auràs propagat
+    - aurà propagat
+    - aurem propagat
+    - auretz propagat
+    - auràn propagat
+  subjunctiu:
+    present:
+    - propagaria
+    - propagaries
+    - propagarie
+    - propagaríem
+    - propagaríetz
+    - propagarien
+    passat compausat:
+    - auria propagat
+    - auries propagat
+    - aurie propagat
+    - auríem propagat
+    - auríetz propagat
+    - aurien propagat
+  imperatiu:
+    present:
+    - propaga
+    - propagues
+    - propague
+    - propaguem
+    - propaguetz
+    - propaguen
+    passat compausat:
+    - aja propagat
+    - ages propagat
+    - age propagat
+    - ajam propagat
+    - ajatz propagat
+    - agen propagat
+    imperfècte:
+    - propaguèssa
+    - propaguèsses
+    - propaguèsse
+    - propaguèssem
+    - propaguèssetz
+    - propaguèssen
+    plus-que-perfècte:
+    - auessa propagat
+    - auesses propagat
+    - auesse propagat
+    - auéssem propagat
+    - auéssetz propagat
+    - auessen propagat
+notes: ''

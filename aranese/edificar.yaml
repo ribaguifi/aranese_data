@@ -1,0 +1,105 @@
+verb: edificar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - edifiqui
+    - edifiques
+    - edifique
+    - edificam
+    - edificatz
+    - edifiquen
+    passat compausat:
+    - è edificat
+    - as edificat
+    - a edificat
+    - auem edificat
+    - auetz edificat
+    - an edificat
+    imperfècte:
+    - edificaua o edificava
+    - edificaues o edificaves
+    - edificaue o edificave
+    - edificàuem o edificàvem
+    - edificàuetz o edificàvetz
+    - edificauen o edificaven
+    plus-que-perfècte:
+    - auia edificat
+    - auies edificat
+    - auie edificat
+    - auíem edificat
+    - auíetz edificat
+    - auien edificat
+    preterit:
+    - edifiquè
+    - edifiquès o edifiquères
+    - edifiquèc
+    - edifiquèrem
+    - edifiquèretz
+    - edifiquèren
+    preterit anterior:
+    - auí edificat
+    - auís edificat
+    - auec edificat
+    - auérem edificat
+    - auéretz edificat
+    - auren edificat
+    futur:
+    - edificarè
+    - edificaràs
+    - edificarà
+    - edificaram
+    - edificaratz
+    - edificaràn
+    futur anterior:
+    - aurè edificat
+    - auràs edificat
+    - aurà edificat
+    - aurem edificat
+    - auretz edificat
+    - auràn edificat
+  subjunctiu:
+    present:
+    - edificaria
+    - edificaries
+    - edificarie
+    - edificaríem
+    - edificaríetz
+    - edificarien
+    passat compausat:
+    - auria edificat
+    - auries edificat
+    - aurie edificat
+    - auríem edificat
+    - auríetz edificat
+    - aurien edificat
+  imperatiu:
+    present:
+    - edifica
+    - edifiques
+    - edifique
+    - edifiquem
+    - edifiquetz
+    - edifiquen
+    passat compausat:
+    - aja edificat
+    - ages edificat
+    - age edificat
+    - ajam edificat
+    - ajatz edificat
+    - agen edificat
+    imperfècte:
+    - edifiquèssa
+    - edifiquèsses
+    - edifiquèsse
+    - edifiquèssem
+    - edifiquèssetz
+    - edifiquèssen
+    plus-que-perfècte:
+    - auessa edificat
+    - auesses edificat
+    - auesse edificat
+    - auéssem edificat
+    - auéssetz edificat
+    - auessen edificat
+notes: ''

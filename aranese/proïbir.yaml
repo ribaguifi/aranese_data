@@ -1,0 +1,105 @@
+verb: proïbir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - proïbisqui
+    - proïbisses
+    - proïbís
+    - proïbim
+    - proïbitz
+    - proïbissen
+    passat compausat:
+    - è proïbit
+    - as proïbit
+    - a proïbit
+    - auem proïbit
+    - auetz proïbit
+    - an proïbit
+    imperfècte:
+    - proïbia o proïbiva
+    - proïbies o proïbives
+    - proïbie o proïbive
+    - proïbíem o proïbívem
+    - proïbíetz o proïbívetz
+    - proïbien o proïbiven
+    plus-que-perfècte:
+    - auia proïbit
+    - auies proïbit
+    - auie proïbit
+    - auíem proïbit
+    - auíetz proïbit
+    - auien proïbit
+    preterit:
+    - proïbí
+    - proïbís o proïbires
+    - proïbic
+    - proïbírem
+    - proïbíretz
+    - proïbiren
+    preterit anterior:
+    - auí proïbit
+    - auís proïbit
+    - auec proïbit
+    - auérem proïbit
+    - auéretz proïbit
+    - auren proïbit
+    futur:
+    - proïbirè
+    - proïbiràs
+    - proïbirà
+    - proïbiram
+    - proïbiratz
+    - proïbiràn
+    futur anterior:
+    - aurè proïbit
+    - auràs proïbit
+    - aurà proïbit
+    - aurem proïbit
+    - auretz proïbit
+    - auràn proïbit
+  subjunctiu:
+    present:
+    - proïbiria
+    - proïbiries
+    - proïbirie
+    - proïbiríem
+    - proïbiríetz
+    - proïbirien
+    passat compausat:
+    - auria proïbit
+    - auries proïbit
+    - aurie proïbit
+    - auríem proïbit
+    - auríetz proïbit
+    - aurien proïbit
+  imperatiu:
+    present:
+    - proïbisca
+    - proïbisques
+    - proïbisque
+    - proïbigam
+    - proïbigatz
+    - proïbisquen
+    passat compausat:
+    - aja proïbit
+    - ages proïbit
+    - age proïbit
+    - ajam proïbit
+    - ajatz proïbit
+    - agen proïbit
+    imperfècte:
+    - proïbissa
+    - proïbisses
+    - proïbisse
+    - proïbíssem
+    - proïbíssetz
+    - proïbissen
+    plus-que-perfècte:
+    - auessa proïbit
+    - auesses proïbit
+    - auesse proïbit
+    - auéssem proïbit
+    - auéssetz proïbit
+    - auessen proïbit
+notes: ''

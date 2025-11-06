@@ -1,0 +1,105 @@
+verb: crucificar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - crucifiqui
+    - crucifiques
+    - crucifique
+    - crucificam
+    - crucificatz
+    - crucifiquen
+    passat compausat:
+    - è crucificat
+    - as crucificat
+    - a crucificat
+    - auem crucificat
+    - auetz crucificat
+    - an crucificat
+    imperfècte:
+    - crucificaua o crucificava
+    - crucificaues o crucificaves
+    - crucificaue o crucificave
+    - crucificàuem o crucificàvem
+    - crucificàuetz o crucificàvetz
+    - crucificauen o crucificaven
+    plus-que-perfècte:
+    - auia crucificat
+    - auies crucificat
+    - auie crucificat
+    - auíem crucificat
+    - auíetz crucificat
+    - auien crucificat
+    preterit:
+    - crucifiquè
+    - crucifiquès o crucifiquères
+    - crucifiquèc
+    - crucifiquèrem
+    - crucifiquèretz
+    - crucifiquèren
+    preterit anterior:
+    - auí crucificat
+    - auís crucificat
+    - auec crucificat
+    - auérem crucificat
+    - auéretz crucificat
+    - auren crucificat
+    futur:
+    - crucificarè
+    - crucificaràs
+    - crucificarà
+    - crucificaram
+    - crucificaratz
+    - crucificaràn
+    futur anterior:
+    - aurè crucificat
+    - auràs crucificat
+    - aurà crucificat
+    - aurem crucificat
+    - auretz crucificat
+    - auràn crucificat
+  subjunctiu:
+    present:
+    - crucificaria
+    - crucificaries
+    - crucificarie
+    - crucificaríem
+    - crucificaríetz
+    - crucificarien
+    passat compausat:
+    - auria crucificat
+    - auries crucificat
+    - aurie crucificat
+    - auríem crucificat
+    - auríetz crucificat
+    - aurien crucificat
+  imperatiu:
+    present:
+    - crucifica
+    - crucifiques
+    - crucifique
+    - crucifiquem
+    - crucifiquetz
+    - crucifiquen
+    passat compausat:
+    - aja crucificat
+    - ages crucificat
+    - age crucificat
+    - ajam crucificat
+    - ajatz crucificat
+    - agen crucificat
+    imperfècte:
+    - crucifiquèssa
+    - crucifiquèsses
+    - crucifiquèsse
+    - crucifiquèssem
+    - crucifiquèssetz
+    - crucifiquèssen
+    plus-que-perfècte:
+    - auessa crucificat
+    - auesses crucificat
+    - auesse crucificat
+    - auéssem crucificat
+    - auéssetz crucificat
+    - auessen crucificat
+notes: ''

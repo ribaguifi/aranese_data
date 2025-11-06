@@ -1,0 +1,105 @@
+verb: massacrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - massacri
+    - massacres
+    - massacre
+    - massacram
+    - massacratz
+    - massacren
+    passat compausat:
+    - è massacrat
+    - as massacrat
+    - a massacrat
+    - auem massacrat
+    - auetz massacrat
+    - an massacrat
+    imperfècte:
+    - massacraua o massacrava
+    - massacraues o massacraves
+    - massacraue o massacrave
+    - massacràuem o massacràvem
+    - massacràuetz o massacràvetz
+    - massacrauen o massacraven
+    plus-que-perfècte:
+    - auia massacrat
+    - auies massacrat
+    - auie massacrat
+    - auíem massacrat
+    - auíetz massacrat
+    - auien massacrat
+    preterit:
+    - massacrè
+    - massacrès o massacrères
+    - massacrèc
+    - massacrèrem
+    - massacrèretz
+    - massacrèren
+    preterit anterior:
+    - auí massacrat
+    - auís massacrat
+    - auec massacrat
+    - auérem massacrat
+    - auéretz massacrat
+    - auren massacrat
+    futur:
+    - massacrarè
+    - massacraràs
+    - massacrarà
+    - massacraram
+    - massacraratz
+    - massacraràn
+    futur anterior:
+    - aurè massacrat
+    - auràs massacrat
+    - aurà massacrat
+    - aurem massacrat
+    - auretz massacrat
+    - auràn massacrat
+  subjunctiu:
+    present:
+    - massacraria
+    - massacraries
+    - massacrarie
+    - massacraríem
+    - massacraríetz
+    - massacrarien
+    passat compausat:
+    - auria massacrat
+    - auries massacrat
+    - aurie massacrat
+    - auríem massacrat
+    - auríetz massacrat
+    - aurien massacrat
+  imperatiu:
+    present:
+    - massacra
+    - massacres
+    - massacre
+    - massacrem
+    - massacretz
+    - massacren
+    passat compausat:
+    - aja massacrat
+    - ages massacrat
+    - age massacrat
+    - ajam massacrat
+    - ajatz massacrat
+    - agen massacrat
+    imperfècte:
+    - massacrèssa
+    - massacrèsses
+    - massacrèsse
+    - massacrèssem
+    - massacrèssetz
+    - massacrèssen
+    plus-que-perfècte:
+    - auessa massacrat
+    - auesses massacrat
+    - auesse massacrat
+    - auéssem massacrat
+    - auéssetz massacrat
+    - auessen massacrat
+notes: ''

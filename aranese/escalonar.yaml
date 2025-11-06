@@ -1,0 +1,105 @@
+verb: escalonar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - escaloni
+    - escalones
+    - escalone
+    - escalonam
+    - escalonatz
+    - escalonen
+    passat compausat:
+    - è escalonat
+    - as escalonat
+    - a escalonat
+    - auem escalonat
+    - auetz escalonat
+    - an escalonat
+    imperfècte:
+    - escalonaua o escalonava
+    - escalonaues o escalonaves
+    - escalonaue o escalonave
+    - escalonàuem o escalonàvem
+    - escalonàuetz o escalonàvetz
+    - escalonauen o escalonaven
+    plus-que-perfècte:
+    - auia escalonat
+    - auies escalonat
+    - auie escalonat
+    - auíem escalonat
+    - auíetz escalonat
+    - auien escalonat
+    preterit:
+    - escalonè
+    - escalonès o escalonères
+    - escalonèc
+    - escalonèrem
+    - escalonèretz
+    - escalonèren
+    preterit anterior:
+    - auí escalonat
+    - auís escalonat
+    - auec escalonat
+    - auérem escalonat
+    - auéretz escalonat
+    - auren escalonat
+    futur:
+    - escalonarè
+    - escalonaràs
+    - escalonarà
+    - escalonaram
+    - escalonaratz
+    - escalonaràn
+    futur anterior:
+    - aurè escalonat
+    - auràs escalonat
+    - aurà escalonat
+    - aurem escalonat
+    - auretz escalonat
+    - auràn escalonat
+  subjunctiu:
+    present:
+    - escalonaria
+    - escalonaries
+    - escalonarie
+    - escalonaríem
+    - escalonaríetz
+    - escalonarien
+    passat compausat:
+    - auria escalonat
+    - auries escalonat
+    - aurie escalonat
+    - auríem escalonat
+    - auríetz escalonat
+    - aurien escalonat
+  imperatiu:
+    present:
+    - escalona
+    - escalones
+    - escalone
+    - escalonem
+    - escalonetz
+    - escalonen
+    passat compausat:
+    - aja escalonat
+    - ages escalonat
+    - age escalonat
+    - ajam escalonat
+    - ajatz escalonat
+    - agen escalonat
+    imperfècte:
+    - escalonèssa
+    - escalonèsses
+    - escalonèsse
+    - escalonèssem
+    - escalonèssetz
+    - escalonèssen
+    plus-que-perfècte:
+    - auessa escalonat
+    - auesses escalonat
+    - auesse escalonat
+    - auéssem escalonat
+    - auéssetz escalonat
+    - auessen escalonat
+notes: ''

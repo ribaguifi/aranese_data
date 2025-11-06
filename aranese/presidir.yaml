@@ -1,0 +1,105 @@
+verb: presidir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - presidisqui
+    - presidisses
+    - presidís
+    - presidim
+    - presiditz
+    - presidissen
+    passat compausat:
+    - è presidit
+    - as presidit
+    - a presidit
+    - auem presidit
+    - auetz presidit
+    - an presidit
+    imperfècte:
+    - presidia o presidiva
+    - presidies o presidives
+    - presidie o presidive
+    - presidíem o presidívem
+    - presidíetz o presidívetz
+    - presidien o presidiven
+    plus-que-perfècte:
+    - auia presidit
+    - auies presidit
+    - auie presidit
+    - auíem presidit
+    - auíetz presidit
+    - auien presidit
+    preterit:
+    - presidí
+    - presidís o presidires
+    - presidic
+    - presidírem
+    - presidíretz
+    - presidiren
+    preterit anterior:
+    - auí presidit
+    - auís presidit
+    - auec presidit
+    - auérem presidit
+    - auéretz presidit
+    - auren presidit
+    futur:
+    - presidirè
+    - presidiràs
+    - presidirà
+    - presidiram
+    - presidiratz
+    - presidiràn
+    futur anterior:
+    - aurè presidit
+    - auràs presidit
+    - aurà presidit
+    - aurem presidit
+    - auretz presidit
+    - auràn presidit
+  subjunctiu:
+    present:
+    - presidiria
+    - presidiries
+    - presidirie
+    - presidiríem
+    - presidiríetz
+    - presidirien
+    passat compausat:
+    - auria presidit
+    - auries presidit
+    - aurie presidit
+    - auríem presidit
+    - auríetz presidit
+    - aurien presidit
+  imperatiu:
+    present:
+    - presidisca
+    - presidisques
+    - presidisque
+    - presidigam
+    - presidigatz
+    - presidisquen
+    passat compausat:
+    - aja presidit
+    - ages presidit
+    - age presidit
+    - ajam presidit
+    - ajatz presidit
+    - agen presidit
+    imperfècte:
+    - presidissa
+    - presidisses
+    - presidisse
+    - presidíssem
+    - presidíssetz
+    - presidissen
+    plus-que-perfècte:
+    - auessa presidit
+    - auesses presidit
+    - auesse presidit
+    - auéssem presidit
+    - auéssetz presidit
+    - auessen presidit
+notes: ''

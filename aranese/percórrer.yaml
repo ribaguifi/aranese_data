@@ -1,0 +1,105 @@
+verb: percórrer
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - percorri
+    - percorres
+    - percor
+    - percorrem
+    - percorretz
+    - percorren
+    passat compausat:
+    - è percorrut o percorgut
+    - as percorrut o percorgut
+    - a percorrut o percorgut
+    - auem percorrut o percorgut
+    - auetz percorrut o percorgut
+    - an percorrut o percorgut
+    imperfècte:
+    - percorria o percorreva
+    - percorries o percorreves
+    - percorrie o percorreve
+    - percorríem o percorrévem
+    - percorríetz o percorrévetz
+    - percorrien o percorreven
+    plus-que-perfècte:
+    - auia percorrut o percorgut
+    - auies percorrut o percorgut
+    - auie percorrut o percorgut
+    - auíem percorrut o percorgut
+    - auíetz percorrut o percorgut
+    - auien percorrut o percorgut
+    preterit:
+    - percorrí
+    - percorrís o percorreres
+    - percorrec
+    - percorrérem
+    - percorréretz
+    - percorreren
+    preterit anterior:
+    - auí percorrut o percorgut
+    - auís percorrut o percorgut
+    - auec percorrut o percorgut
+    - auérem percorrut o percorgut
+    - auéretz percorrut o percorgut
+    - auren percorrut o percorgut
+    futur:
+    - percorrerè
+    - percorreràs
+    - percorrerà
+    - percorreram
+    - percorreratz
+    - percorreràn
+    futur anterior:
+    - aurè percorrut o percorgut
+    - auràs percorrut o percorgut
+    - aurà percorrut o percorgut
+    - aurem percorrut o percorgut
+    - auretz percorrut o percorgut
+    - auràn percorrut o percorgut
+  subjunctiu:
+    present:
+    - percorreria
+    - percorreries
+    - percorrerie
+    - percorreríem
+    - percorreríetz
+    - percorrerien
+    passat compausat:
+    - auria percorrut o percorgut
+    - auries percorrut o percorgut
+    - aurie percorrut o percorgut
+    - auríem percorrut o percorgut
+    - auríetz percorrut o percorgut
+    - aurien percorrut o percorgut
+  imperatiu:
+    present:
+    - percorra o percorga
+    - percorres o percorgues
+    - percorre o percorgue
+    - percorram o percorgam
+    - percorratz o percorgatz
+    - percorren o percorguen
+    passat compausat:
+    - aja percorrut o percorgut
+    - ages percorrut o percorgut
+    - age percorrut o percorgut
+    - ajam percorrut o percorgut
+    - ajatz percorrut o percorgut
+    - agen percorrut o percorgut
+    imperfècte:
+    - percorressa
+    - percorresses
+    - percorresse
+    - percorréssem
+    - percorréssetz
+    - percorressen
+    plus-que-perfècte:
+    - auessa percorrut o percorgut
+    - auesses percorrut o percorgut
+    - auesse percorrut o percorgut
+    - auéssem percorrut o percorgut
+    - auéssetz percorrut o percorgut
+    - auessen percorrut o percorgut
+notes: ''

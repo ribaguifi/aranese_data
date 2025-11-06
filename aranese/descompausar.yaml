@@ -1,0 +1,105 @@
+verb: descompausar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - descompausi
+    - descompauses
+    - descompause
+    - descompausam
+    - descompausatz
+    - descompausen
+    passat compausat:
+    - è descompausat
+    - as descompausat
+    - a descompausat
+    - auem descompausat
+    - auetz descompausat
+    - an descompausat
+    imperfècte:
+    - descompausaua o descompausava
+    - descompausaues o descompausaves
+    - descompausaue o descompausave
+    - descompausàuem o descompausàvem
+    - descompausàuetz o descompausàvetz
+    - descompausauen o descompausaven
+    plus-que-perfècte:
+    - auia descompausat
+    - auies descompausat
+    - auie descompausat
+    - auíem descompausat
+    - auíetz descompausat
+    - auien descompausat
+    preterit:
+    - descompausè
+    - descompausès o descompausères
+    - descompausèc
+    - descompausèrem
+    - descompausèretz
+    - descompausèren
+    preterit anterior:
+    - auí descompausat
+    - auís descompausat
+    - auec descompausat
+    - auérem descompausat
+    - auéretz descompausat
+    - auren descompausat
+    futur:
+    - descompausarè
+    - descompausaràs
+    - descompausarà
+    - descompausaram
+    - descompausaratz
+    - descompausaràn
+    futur anterior:
+    - aurè descompausat
+    - auràs descompausat
+    - aurà descompausat
+    - aurem descompausat
+    - auretz descompausat
+    - auràn descompausat
+  subjunctiu:
+    present:
+    - descompausaria
+    - descompausaries
+    - descompausarie
+    - descompausaríem
+    - descompausaríetz
+    - descompausarien
+    passat compausat:
+    - auria descompausat
+    - auries descompausat
+    - aurie descompausat
+    - auríem descompausat
+    - auríetz descompausat
+    - aurien descompausat
+  imperatiu:
+    present:
+    - descompausa
+    - descompauses
+    - descompause
+    - descompausem
+    - descompausetz
+    - descompausen
+    passat compausat:
+    - aja descompausat
+    - ages descompausat
+    - age descompausat
+    - ajam descompausat
+    - ajatz descompausat
+    - agen descompausat
+    imperfècte:
+    - descompausèssa
+    - descompausèsses
+    - descompausèsse
+    - descompausèssem
+    - descompausèssetz
+    - descompausèssen
+    plus-que-perfècte:
+    - auessa descompausat
+    - auesses descompausat
+    - auesse descompausat
+    - auéssem descompausat
+    - auéssetz descompausat
+    - auessen descompausat
+notes: ''

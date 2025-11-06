@@ -1,0 +1,105 @@
+verb: soscríuer
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - soscriui
+    - soscriues
+    - soscriu
+    - soscriuem
+    - soscriuetz
+    - soscriuen
+    passat compausat:
+    - è soscrit
+    - as soscrit
+    - a soscrit
+    - auem soscrit
+    - auetz soscrit
+    - an soscrit
+    imperfècte:
+    - soscriuia o soscriveva
+    - soscriuies o soscriveves
+    - soscriuie o soscriveve
+    - soscriuíem o soscrivévem
+    - soscriuíetz o soscrivévetz
+    - soscriuien o soscriveven
+    plus-que-perfècte:
+    - auia soscrit
+    - auies soscrit
+    - auie soscrit
+    - auíem soscrit
+    - auíetz soscrit
+    - auien soscrit
+    preterit:
+    - soscriuí
+    - soscriuís o soscriueres
+    - soscriuec
+    - soscriuérem
+    - soscriuéretz
+    - soscriueren
+    preterit anterior:
+    - auí soscrit
+    - auís soscrit
+    - auec soscrit
+    - auérem soscrit
+    - auéretz soscrit
+    - auren soscrit
+    futur:
+    - soscriuerè
+    - soscriueràs
+    - soscriuerà
+    - soscriueram
+    - soscriueratz
+    - soscriueràn
+    futur anterior:
+    - aurè soscrit
+    - auràs soscrit
+    - aurà soscrit
+    - aurem soscrit
+    - auretz soscrit
+    - auràn soscrit
+  subjunctiu:
+    present:
+    - soscriueria
+    - soscriueries
+    - soscriuerie
+    - soscriueríem
+    - soscriueríetz
+    - soscriuerien
+    passat compausat:
+    - auria soscrit
+    - auries soscrit
+    - aurie soscrit
+    - auríem soscrit
+    - auríetz soscrit
+    - aurien soscrit
+  imperatiu:
+    present:
+    - soscriua o soscriga
+    - soscriues o soscrigues
+    - soscriue o soscrigue
+    - soscriuam o soscrigam
+    - soscriuatz o soscrigatz
+    - soscriuen o soscriguen
+    passat compausat:
+    - aja soscrit
+    - ages soscrit
+    - age soscrit
+    - ajam soscrit
+    - ajatz soscrit
+    - agen soscrit
+    imperfècte:
+    - soscriuessa
+    - soscriuesses
+    - soscriuesse
+    - soscriuéssem
+    - soscriuéssetz
+    - soscriuessen
+    plus-que-perfècte:
+    - auessa soscrit
+    - auesses soscrit
+    - auesse soscrit
+    - auéssem soscrit
+    - auéssetz soscrit
+    - auessen soscrit
+notes: ''

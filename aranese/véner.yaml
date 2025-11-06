@@ -1,0 +1,105 @@
+verb: véner
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - veni
+    - venes
+    - ven
+    - venem
+    - venetz
+    - venen
+    passat compausat:
+    - è venut
+    - as venut
+    - a venut
+    - auem venut
+    - auetz venut
+    - an venut
+    imperfècte:
+    - venia o veneva
+    - venies o veneves
+    - venie o veneve
+    - veníem o venévem
+    - veníetz o venévetz
+    - venien o veneven
+    plus-que-perfècte:
+    - auia venut
+    - auies venut
+    - auie venut
+    - auíem venut
+    - auíetz venut
+    - auien venut
+    preterit:
+    - vení
+    - venís o veneres
+    - venec
+    - venérem
+    - venéretz
+    - venéren
+    preterit anterior:
+    - auí venut
+    - auís venut
+    - auec venut
+    - auérem venut
+    - auéretz venut
+    - auren venut
+    futur:
+    - venerè
+    - veneràs
+    - venerà
+    - veneram
+    - veneratz
+    - veneràn
+    futur anterior:
+    - aurè venut
+    - auràs venut
+    - aurà venut
+    - aurem venut
+    - auretz venut
+    - auràn venut
+  subjunctiu:
+    present:
+    - veneria
+    - veneries
+    - venerie
+    - veneríem
+    - veneríetz
+    - venerien
+    passat compausat:
+    - auria venut
+    - auries venut
+    - aurie venut
+    - auríem venut
+    - auríetz venut
+    - aurien venut
+  imperatiu:
+    present:
+    - vena
+    - venes
+    - vene
+    - venam
+    - venatz
+    - venen
+    passat compausat:
+    - aja venut
+    - ages venut
+    - age venut
+    - ajam venut
+    - ajatz venut
+    - agen venut
+    imperfècte:
+    - venessa
+    - venesses
+    - venesse
+    - venéssem
+    - venéssetz
+    - venessen
+    plus-que-perfècte:
+    - auessa venut
+    - auesses venut
+    - auesse venut
+    - auéssem venut
+    - auéssetz venut
+    - auessen venut
+notes: ''

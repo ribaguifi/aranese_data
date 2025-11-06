@@ -1,0 +1,105 @@
+verb: abrigar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - abrigui
+    - abrigues
+    - abrigue
+    - abrigam
+    - abrigatz
+    - abriguen
+    passat compausat:
+    - è abrigat
+    - as abrigat
+    - a abrigat
+    - auem abrigat
+    - auetz abrigat
+    - an abrigat
+    imperfècte:
+    - abrigaua o abrigava
+    - abrigaues o abrigaves
+    - abrigaue o abrigave
+    - abrigàuem o abrigàvem
+    - abrigàuetz o abrigàvetz
+    - abrigauen o abrigaven
+    plus-que-perfècte:
+    - auia abrigat
+    - auies abrigat
+    - auie abrigat
+    - auíem abrigat
+    - auíetz abrigat
+    - auien abrigat
+    preterit:
+    - abriguè
+    - abriguès o abriguères
+    - abriguèc
+    - abriguèm
+    - abriguètz
+    - abriguèren
+    preterit anterior:
+    - auí abrigat
+    - auís abrigat
+    - auec abrigat
+    - auérem abrigat
+    - auéretz abrigat
+    - auren abrigat
+    futur:
+    - abrigarè
+    - abrigaràs
+    - abrigarà
+    - abrigaram
+    - abrigaratz
+    - abrigaràn
+    futur anterior:
+    - aurè abrigat
+    - auràs abrigat
+    - aurà abrigat
+    - aurem abrigat
+    - auretz abrigat
+    - auràn abrigat
+  subjunctiu:
+    present:
+    - abrigaria
+    - abrigaries
+    - abrigarie
+    - abrigaríem
+    - abrigaríetz
+    - abrigarien
+    passat compausat:
+    - auria abrigat
+    - auries abrigat
+    - aurie abrigat
+    - auríem abrigat
+    - auríetz abrigat
+    - aurien abrigat
+  imperatiu:
+    present:
+    - abriga
+    - abrigues
+    - abrigue
+    - abriguem
+    - abriguetz
+    - abriguen
+    passat compausat:
+    - aja abrigat
+    - ages abrigat
+    - age abrigat
+    - ajam abrigat
+    - ajatz abrigat
+    - agen abrigat
+    imperfècte:
+    - abriguèssa
+    - abriguèsses
+    - abriguèsse
+    - abriguèssem
+    - abriguèssetz
+    - abriguèssen
+    plus-que-perfècte:
+    - auessa abrigat
+    - auesses abrigat
+    - auesse abrigat
+    - auéssem abrigat
+    - auéssetz abrigat
+    - auessen abrigat
+notes: ''

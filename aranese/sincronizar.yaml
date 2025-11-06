@@ -1,0 +1,105 @@
+verb: sincronizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - sincronizi
+    - sincronizes
+    - sincronize
+    - sincronizam
+    - sincronizatz
+    - sincronizen
+    passat compausat:
+    - è sincronizat
+    - as sincronizat
+    - a sincronizat
+    - auem sincronizat
+    - auetz sincronizat
+    - an sincronizat
+    imperfècte:
+    - sincronizaua o sincronizava
+    - sincronizaues o sincronizaves
+    - sincronizaue o sincronizave
+    - sincronizàuem o sincronizàvem
+    - sincronizàuetz o sincronizàvetz
+    - sincronizauen o sincronizaven
+    plus-que-perfècte:
+    - auia sincronizat
+    - auies sincronizat
+    - auie sincronizat
+    - auíem sincronizat
+    - auíetz sincronizat
+    - auien sincronizat
+    preterit:
+    - sincronizè
+    - sincronizès o sincronizères
+    - sincronizèc
+    - sincronizèrem
+    - sincronizèretz
+    - sincronizèren
+    preterit anterior:
+    - auí sincronizat
+    - auís sincronizat
+    - auec sincronizat
+    - auérem sincronizat
+    - auéretz sincronizat
+    - auren sincronizat
+    futur:
+    - sincronizarè
+    - sincronizaràs
+    - sincronizarà
+    - sincronizaram
+    - sincronizaratz
+    - sincronizaràn
+    futur anterior:
+    - aurè sincronizat
+    - auràs sincronizat
+    - aurà sincronizat
+    - aurem sincronizat
+    - auretz sincronizat
+    - auràn sincronizat
+  subjunctiu:
+    present:
+    - sincronizaria
+    - sincronizaries
+    - sincronizarie
+    - sincronizaríem
+    - sincronizaríetz
+    - sincronizarien
+    passat compausat:
+    - auria sincronizat
+    - auries sincronizat
+    - aurie sincronizat
+    - auríem sincronizat
+    - auríetz sincronizat
+    - aurien sincronizat
+  imperatiu:
+    present:
+    - sincroniza
+    - sincronizes
+    - sincronize
+    - sincronizem
+    - sincronizetz
+    - sincronizen
+    passat compausat:
+    - aja sincronizat
+    - ages sincronizat
+    - age sincronizat
+    - ajam sincronizat
+    - ajatz sincronizat
+    - agen sincronizat
+    imperfècte:
+    - sincronizèssa
+    - sincronizèsses
+    - sincronizèsse
+    - sincronizèssem
+    - sincronizèssetz
+    - sincronizèssen
+    plus-que-perfècte:
+    - auessa sincronizat
+    - auesses sincronizat
+    - auesse sincronizat
+    - auéssem sincronizat
+    - auéssetz sincronizat
+    - auessen sincronizat
+notes: ''

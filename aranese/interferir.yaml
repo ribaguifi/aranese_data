@@ -1,0 +1,105 @@
+verb: interferir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - interferisqui
+    - interferisses
+    - interferís
+    - interferim
+    - interferitz
+    - interferissen
+    passat compausat:
+    - è interferit
+    - as interferit
+    - a interferit
+    - auem interferit
+    - auetz interferit
+    - an interferit
+    imperfècte:
+    - interferia o interferiva
+    - interferies o interferives
+    - interferie o interferive
+    - interferíem o interferívem
+    - interferíetz o interferívetz
+    - interferien o interferiven
+    plus-que-perfècte:
+    - auia interferit
+    - auies interferit
+    - auie interferit
+    - auíem interferit
+    - auíetz interferit
+    - auien interferit
+    preterit:
+    - interferí
+    - interferís o interferires
+    - interferic
+    - interferírem
+    - interferíretz
+    - interferiren
+    preterit anterior:
+    - auí interferit
+    - auís interferit
+    - auec interferit
+    - auérem interferit
+    - auéretz interferit
+    - auren interferit
+    futur:
+    - interferirè
+    - interferiràs
+    - interferirà
+    - interferiram
+    - interferiratz
+    - interferiràn
+    futur anterior:
+    - aurè interferit
+    - auràs interferit
+    - aurà interferit
+    - aurem interferit
+    - auretz interferit
+    - auràn interferit
+  subjunctiu:
+    present:
+    - interferiria
+    - interferiries
+    - interferirie
+    - interferiríem
+    - interferiríetz
+    - interferirien
+    passat compausat:
+    - auria interferit
+    - auries interferit
+    - aurie interferit
+    - auríem interferit
+    - auríetz interferit
+    - aurien interferit
+  imperatiu:
+    present:
+    - interferisca
+    - interferisques
+    - interferisque
+    - interferigam
+    - interferigatz
+    - interferisquen
+    passat compausat:
+    - aja interferit
+    - ages interferit
+    - age interferit
+    - ajam interferit
+    - ajatz interferit
+    - agen interferit
+    imperfècte:
+    - interferissa
+    - interferisses
+    - interferisse
+    - interferíssem
+    - interferíssetz
+    - interferissen
+    plus-que-perfècte:
+    - auessa interferit
+    - auesses interferit
+    - auesse interferit
+    - auéssem interferit
+    - auéssetz interferit
+    - auessen interferit
+notes: ''

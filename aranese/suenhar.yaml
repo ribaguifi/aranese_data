@@ -1,0 +1,105 @@
+verb: suenhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - suenhi
+    - suenhes
+    - suenhe
+    - suenham
+    - suenhatz
+    - suenhen
+    passat compausat:
+    - è suenhat
+    - as suenhat
+    - a suenhat
+    - auem suenhat
+    - auetz suenhat
+    - an suenhat
+    imperfècte:
+    - suenhaua o suenhava
+    - suenhaues o suenhaves
+    - suenhaue o suenhave
+    - suenhàuem o suenhàvem
+    - suenhàuetz o suenhàvetz
+    - suenhauen o suenhaven
+    plus-que-perfècte:
+    - auia suenhat
+    - auies suenhat
+    - auie suenhat
+    - auíem suenhat
+    - auíetz suenhat
+    - auien suenhat
+    preterit:
+    - suenhè
+    - suenhès o suenhères
+    - suenhèc
+    - suenhèrem
+    - suenhèretz
+    - suenhèren
+    preterit anterior:
+    - auí suenhat
+    - auís suenhat
+    - auec suenhat
+    - auérem suenhat
+    - auéretz suenhat
+    - auren suenhat
+    futur:
+    - suenharè
+    - suenharàs
+    - suenharà
+    - suenharam
+    - suenharatz
+    - suenharàn
+    futur anterior:
+    - aurè suenhat
+    - auràs suenhat
+    - aurà suenhat
+    - aurem suenhat
+    - auretz suenhat
+    - auràn suenhat
+  subjunctiu:
+    present:
+    - suenharia
+    - suenharies
+    - suenharie
+    - suenharíem
+    - suenharíetz
+    - suenharien
+    passat compausat:
+    - auria suenhat
+    - auries suenhat
+    - aurie suenhat
+    - auríem suenhat
+    - auríetz suenhat
+    - aurien suenhat
+  imperatiu:
+    present:
+    - suenha
+    - suenhes
+    - suenhe
+    - suenhem
+    - suenhetz
+    - suenhen
+    passat compausat:
+    - aja suenhat
+    - ages suenhat
+    - age suenhat
+    - ajam suenhat
+    - ajatz suenhat
+    - agen suenhat
+    imperfècte:
+    - suenhèssa
+    - suenhèsses
+    - suenhèsse
+    - suenhèssem
+    - suenhèssetz
+    - suenhèssen
+    plus-que-perfècte:
+    - auessa suenhat
+    - auesses suenhat
+    - auesse suenhat
+    - auéssem suenhat
+    - auéssetz suenhat
+    - auessen suenhat
+notes: ''

@@ -1,0 +1,105 @@
+verb: implorar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - implori
+    - implores
+    - implore
+    - imploram
+    - imploratz
+    - imploren
+    passat compausat:
+    - è implorat
+    - as implorat
+    - a implorat
+    - auem implorat
+    - auetz implorat
+    - an implorat
+    imperfècte:
+    - imploraua o implorava
+    - imploraues o imploraves
+    - imploraue o implorave
+    - imploràuem o imploràvem
+    - imploràuetz o imploràvetz
+    - implorauen o imploraven
+    plus-que-perfècte:
+    - auia implorat
+    - auies implorat
+    - auie implorat
+    - auíem implorat
+    - auíetz implorat
+    - auien implorat
+    preterit:
+    - implorè
+    - implorès o implorères
+    - implorèc
+    - implorèrem
+    - implorèretz
+    - implorèren
+    preterit anterior:
+    - auí implorat
+    - auís implorat
+    - auec implorat
+    - auérem implorat
+    - auéretz implorat
+    - auren implorat
+    futur:
+    - implorarè
+    - imploraràs
+    - implorarà
+    - imploraram
+    - imploraratz
+    - imploraràn
+    futur anterior:
+    - aurè implorat
+    - auràs implorat
+    - aurà implorat
+    - aurem implorat
+    - auretz implorat
+    - auràn implorat
+  subjunctiu:
+    present:
+    - imploraria
+    - imploraries
+    - implorarie
+    - imploraríem
+    - imploraríetz
+    - implorarien
+    passat compausat:
+    - auria implorat
+    - auries implorat
+    - aurie implorat
+    - auríem implorat
+    - auríetz implorat
+    - aurien implorat
+  imperatiu:
+    present:
+    - implora
+    - implores
+    - implore
+    - implorem
+    - imploretz
+    - imploren
+    passat compausat:
+    - aja implorat
+    - ages implorat
+    - age implorat
+    - ajam implorat
+    - ajatz implorat
+    - agen implorat
+    imperfècte:
+    - implorèssa
+    - implorèsses
+    - implorèsse
+    - implorèssem
+    - implorèssetz
+    - implorèssen
+    plus-que-perfècte:
+    - auessa implorat
+    - auesses implorat
+    - auesse implorat
+    - auéssem implorat
+    - auéssetz implorat
+    - auessen implorat
+notes: ''

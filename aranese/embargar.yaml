@@ -1,0 +1,105 @@
+verb: embargar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - embargui
+    - embargues
+    - embargue
+    - embargam
+    - embargatz
+    - embarguen
+    passat compausat:
+    - è embargat
+    - as embargat
+    - a embargat
+    - auem embargat
+    - auetz embargat
+    - an embargat
+    imperfècte:
+    - embargaua o embargava
+    - embargaues o embargaves
+    - embargaue o embargave
+    - embargàuem o embargàvem
+    - embargàuetz o embargàvetz
+    - embargauen o embargaven
+    plus-que-perfècte:
+    - auia embargat
+    - auies embargat
+    - auie embargat
+    - auíem embargat
+    - auíetz embargat
+    - auien embargat
+    preterit:
+    - embarguè
+    - embarguès o embarguères
+    - embarguèc
+    - embarguèm
+    - embarguètz
+    - embarguèren
+    preterit anterior:
+    - auí embargat
+    - auís embargat
+    - auec embargat
+    - auérem embargat
+    - auéretz embargat
+    - auren embargat
+    futur:
+    - embargarè
+    - embargaràs
+    - embargarà
+    - embargaram
+    - embargaratz
+    - embargaràn
+    futur anterior:
+    - aurè embargat
+    - auràs embargat
+    - aurà embargat
+    - aurem embargat
+    - auretz embargat
+    - auràn embargat
+  subjunctiu:
+    present:
+    - embargaria
+    - embargaries
+    - embargarie
+    - embargaríem
+    - embargaríetz
+    - embargarien
+    passat compausat:
+    - auria embargat
+    - auries embargat
+    - aurie embargat
+    - auríem embargat
+    - auríetz embargat
+    - aurien embargat
+  imperatiu:
+    present:
+    - embarga
+    - embargues
+    - embargue
+    - embarguem
+    - embarguetz
+    - embarguen
+    passat compausat:
+    - aja embargat
+    - ages embargat
+    - age embargat
+    - ajam embargat
+    - ajatz embargat
+    - agen embargat
+    imperfècte:
+    - embarguèssa
+    - embarguèsses
+    - embarguèsse
+    - embarguèssem
+    - embarguèssetz
+    - embarguèssen
+    plus-que-perfècte:
+    - auessa embargat
+    - auesses embargat
+    - auesse embargat
+    - auéssem embargat
+    - auéssetz embargat
+    - auessen embargat
+notes: ''

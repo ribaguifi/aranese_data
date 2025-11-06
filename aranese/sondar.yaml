@@ -1,0 +1,105 @@
+verb: sondar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - sondi
+    - sondes
+    - sonde
+    - sondam
+    - sondatz
+    - sonden
+    passat compausat:
+    - è sondat
+    - as sondat
+    - a sondat
+    - auem sondat
+    - auetz sondat
+    - an sondat
+    imperfècte:
+    - sondaua o sondava
+    - sondaues o sondaves
+    - sondaue o sondave
+    - sondàuem o sondàvem
+    - sondàuetz o sondàvetz
+    - sondauen o sondaven
+    plus-que-perfècte:
+    - auia sondat
+    - auies sondat
+    - auie sondat
+    - auíem sondat
+    - auíetz sondat
+    - auien sondat
+    preterit:
+    - sondè
+    - sondès o sondères
+    - sondèc
+    - sondèrem
+    - sondèretz
+    - sondèren
+    preterit anterior:
+    - auí sondat
+    - auís sondat
+    - auec sondat
+    - auérem sondat
+    - auéretz sondat
+    - auren sondat
+    futur:
+    - sondarè
+    - sondaràs
+    - sondarà
+    - sondaram
+    - sondaratz
+    - sondaràn
+    futur anterior:
+    - aurè sondat
+    - auràs sondat
+    - aurà sondat
+    - aurem sondat
+    - auretz sondat
+    - auràn sondat
+  subjunctiu:
+    present:
+    - sondaria
+    - sondaries
+    - sondarie
+    - sondaríem
+    - sondaríetz
+    - sondarien
+    passat compausat:
+    - auria sondat
+    - auries sondat
+    - aurie sondat
+    - auríem sondat
+    - auríetz sondat
+    - aurien sondat
+  imperatiu:
+    present:
+    - sonda
+    - sondes
+    - sonde
+    - sondem
+    - sondetz
+    - sonden
+    passat compausat:
+    - aja sondat
+    - ages sondat
+    - age sondat
+    - ajam sondat
+    - ajatz sondat
+    - agen sondat
+    imperfècte:
+    - sondèssa
+    - sondèsses
+    - sondèsse
+    - sondèssem
+    - sondèssetz
+    - sondèssen
+    plus-que-perfècte:
+    - auessa sondat
+    - auesses sondat
+    - auesse sondat
+    - auéssem sondat
+    - auéssetz sondat
+    - auessen sondat
+notes: ''

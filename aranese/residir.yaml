@@ -1,0 +1,105 @@
+verb: residir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - residisqui
+    - residisses
+    - residís
+    - residim
+    - residitz
+    - residissen
+    passat compausat:
+    - è residit
+    - as residit
+    - a residit
+    - auem residit
+    - auetz residit
+    - an residit
+    imperfècte:
+    - residia o residiva
+    - residies o residives
+    - residie o residive
+    - residíem o residívem
+    - residíetz o residívetz
+    - residien o residiven
+    plus-que-perfècte:
+    - auia residit
+    - auies residit
+    - auie residit
+    - auíem residit
+    - auíetz residit
+    - auien residit
+    preterit:
+    - residí
+    - residís o residires
+    - residic
+    - residírem
+    - residíretz
+    - residiren
+    preterit anterior:
+    - auí residit
+    - auís residit
+    - auec residit
+    - auérem residit
+    - auéretz residit
+    - auren residit
+    futur:
+    - residirè
+    - residiràs
+    - residirà
+    - residiram
+    - residiratz
+    - residiràn
+    futur anterior:
+    - aurè residit
+    - auràs residit
+    - aurà residit
+    - aurem residit
+    - auretz residit
+    - auràn residit
+  subjunctiu:
+    present:
+    - residiria
+    - residiries
+    - residirie
+    - residiríem
+    - residiríetz
+    - residirien
+    passat compausat:
+    - auria residit
+    - auries residit
+    - aurie residit
+    - auríem residit
+    - auríetz residit
+    - aurien residit
+  imperatiu:
+    present:
+    - residisca
+    - residisques
+    - residisque
+    - residigam
+    - residigatz
+    - residisquen
+    passat compausat:
+    - aja residit
+    - ages residit
+    - age residit
+    - ajam residit
+    - ajatz residit
+    - agen residit
+    imperfècte:
+    - residissa
+    - residisses
+    - residisse
+    - residíssem
+    - residíssetz
+    - residissen
+    plus-que-perfècte:
+    - auessa residit
+    - auesses residit
+    - auesse residit
+    - auéssem residit
+    - auéssetz residit
+    - auessen residit
+notes: ''

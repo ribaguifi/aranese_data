@@ -1,0 +1,105 @@
+verb: apropar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - apròpi
+    - apròpes
+    - apròpe
+    - apropam
+    - apropatz
+    - apròpen
+    passat compausat:
+    - è apropat
+    - as apropat
+    - a apropat
+    - auem apropat
+    - auetz apropat
+    - an apropat
+    imperfècte:
+    - apropaua o apropava
+    - apropaues o apropaves
+    - apropaue o apropave
+    - apropàuem o apropàvem
+    - apropàuetz o apropàvetz
+    - apropauen o apropaven
+    plus-que-perfècte:
+    - auia apropat
+    - auies apropat
+    - auie apropat
+    - auíem apropat
+    - auíetz apropat
+    - auien apropat
+    preterit:
+    - apropè
+    - apropès o apropères
+    - apropèc
+    - apropèrem
+    - apropèretz
+    - apropèren
+    preterit anterior:
+    - auí apropat
+    - auís apropat
+    - auec apropat
+    - auérem apropat
+    - auéretz apropat
+    - auren apropat
+    futur:
+    - aproparè
+    - aproparàs
+    - aproparà
+    - aproparam
+    - aproparatz
+    - aproparàn
+    futur anterior:
+    - aurè apropat
+    - auràs apropat
+    - aurà apropat
+    - aurem apropat
+    - auretz apropat
+    - auràn apropat
+  subjunctiu:
+    present:
+    - aproparia
+    - aproparies
+    - aproparie
+    - aproparíem
+    - aproparíetz
+    - aproparien
+    passat compausat:
+    - auria apropat
+    - auries apropat
+    - aurie apropat
+    - auríem apropat
+    - auríetz apropat
+    - aurien apropat
+  imperatiu:
+    present:
+    - apròpa
+    - apròpes
+    - apròpe
+    - apropem
+    - apropetz
+    - apròpen
+    passat compausat:
+    - aja apropat
+    - ages apropat
+    - age apropat
+    - ajam apropat
+    - ajatz apropat
+    - agen apropat
+    imperfècte:
+    - apropèssa
+    - apropèsses
+    - apropèsse
+    - apropèssem
+    - apropèssetz
+    - apropèssen
+    plus-que-perfècte:
+    - auessa apropat
+    - auesses apropat
+    - auesse apropat
+    - auéssem apropat
+    - auéssetz apropat
+    - auessen apropat
+notes: ''

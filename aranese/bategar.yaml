@@ -1,0 +1,105 @@
+verb: bategar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - bategui
+    - bategues
+    - bategue
+    - bategam
+    - bategatz
+    - bateguen
+    passat compausat:
+    - è bategat
+    - as bategat
+    - a bategat
+    - auem bategat
+    - auetz bategat
+    - an bategat
+    imperfècte:
+    - bategaua o bategava
+    - bategaues o bategaves
+    - bategaue o bategave
+    - bategàuem o bategàvem
+    - bategàuetz o bategàvetz
+    - bategauen o bategaven
+    plus-que-perfècte:
+    - auia bategat
+    - auies bategat
+    - auie bategat
+    - auíem bategat
+    - auíetz bategat
+    - auien bategat
+    preterit:
+    - bateguè
+    - bateguès o bateguères
+    - bateguèc
+    - bateguèrem
+    - bateguèretz
+    - bateguèren
+    preterit anterior:
+    - auí bategat
+    - auís bategat
+    - auec bategat
+    - auérem bategat
+    - auéretz bategat
+    - auren bategat
+    futur:
+    - bategarè
+    - bategaràs
+    - bategarà
+    - bategaram
+    - bategaratz
+    - bategaràn
+    futur anterior:
+    - aurè bategat
+    - auràs bategat
+    - aurà bategat
+    - aurem bategat
+    - auretz bategat
+    - auràn bategat
+  subjunctiu:
+    present:
+    - bategaria
+    - bategaries
+    - bategarie
+    - bategaríem
+    - bategaríetz
+    - bategarien
+    passat compausat:
+    - auria bategat
+    - auries bategat
+    - aurie bategat
+    - auríem bategat
+    - auríetz bategat
+    - aurien bategat
+  imperatiu:
+    present:
+    - batega
+    - bategues
+    - bategue
+    - bateguem
+    - bateguetz
+    - bateguen
+    passat compausat:
+    - aja bategat
+    - ages bategat
+    - age bategat
+    - ajam bategat
+    - ajatz bategat
+    - agen bategat
+    imperfècte:
+    - bateguèssa
+    - bateguèsses
+    - bateguèsse
+    - bateguèssem
+    - bateguèssetz
+    - bateguèssen
+    plus-que-perfècte:
+    - auessa bategat
+    - auesses bategat
+    - auesse bategat
+    - auéssem bategat
+    - auéssetz bategat
+    - auessen bategat
+notes: ''

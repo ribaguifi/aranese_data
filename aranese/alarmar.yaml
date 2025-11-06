@@ -1,0 +1,105 @@
+verb: alarmar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - alarmi
+    - alarmes
+    - alarme
+    - alarmam
+    - alarmatz
+    - alarmen
+    passat compausat:
+    - è alarmat
+    - as alarmat
+    - a alarmat
+    - auem alarmat
+    - auetz alarmat
+    - an alarmat
+    imperfècte:
+    - alarmaua o alarmava
+    - alarmaues o alarmaves
+    - alarmaue o alarmave
+    - alarmàuem o alarmàvem
+    - alarmàuetz o alarmàvetz
+    - alarmauen o alarmaven
+    plus-que-perfècte:
+    - auia alarmat
+    - auies alarmat
+    - auie alarmat
+    - auíem alarmat
+    - auíetz alarmat
+    - auien alarmat
+    preterit:
+    - alarmè
+    - alarmès o alarmères
+    - alarmèc
+    - alarmèrem
+    - alarmèretz
+    - alarmèren
+    preterit anterior:
+    - auí alarmat
+    - auís alarmat
+    - auec alarmat
+    - auérem alarmat
+    - auéretz alarmat
+    - auren alarmat
+    futur:
+    - alarmarè
+    - alarmaràs
+    - alarmarà
+    - alarmaram
+    - alarmaratz
+    - alarmaràn
+    futur anterior:
+    - aurè alarmat
+    - auràs alarmat
+    - aurà alarmat
+    - aurem alarmat
+    - auretz alarmat
+    - auràn alarmat
+  subjunctiu:
+    present:
+    - alarmaria
+    - alarmaries
+    - alarmarie
+    - alarmaríem
+    - alarmaríetz
+    - alarmarien
+    passat compausat:
+    - auria alarmat
+    - auries alarmat
+    - aurie alarmat
+    - auríem alarmat
+    - auríetz alarmat
+    - aurien alarmat
+  imperatiu:
+    present:
+    - alarma
+    - alarmes
+    - alarme
+    - alarmem
+    - alarmetz
+    - alarmen
+    passat compausat:
+    - aja alarmat
+    - ages alarmat
+    - age alarmat
+    - ajam alarmat
+    - ajatz alarmat
+    - agen alarmat
+    imperfècte:
+    - alarmèssa
+    - alarmèsses
+    - alarmèsse
+    - alarmèssem
+    - alarmèssetz
+    - alarmèssen
+    plus-que-perfècte:
+    - auessa alarmat
+    - auesses alarmat
+    - auesse alarmat
+    - auéssem alarmat
+    - auéssetz alarmat
+    - auessen alarmat
+notes: ''

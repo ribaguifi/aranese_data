@@ -1,0 +1,105 @@
+verb: volar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - vòli
+    - vòles
+    - vòle
+    - volam
+    - volatz
+    - vòlen
+    passat compausat:
+    - è volat
+    - as volat
+    - a volat
+    - auem volat
+    - auetz volat
+    - an volat
+    imperfècte:
+    - volaua o volava
+    - volaues o volaves
+    - volaue o volave
+    - volàuem o volàvem
+    - volàuetz o volàvetz
+    - volauen o volaven
+    plus-que-perfècte:
+    - auia volat
+    - auies volat
+    - auie volat
+    - auíem volat
+    - auíetz volat
+    - auien volat
+    preterit:
+    - volè
+    - volès o volères
+    - volèc
+    - volèrem
+    - volèretz
+    - volèren
+    preterit anterior:
+    - auí volat
+    - auís volat
+    - auec volat
+    - auérem volat
+    - auéretz volat
+    - auren volat
+    futur:
+    - volarè
+    - volaràs
+    - volarà
+    - volaram
+    - volaratz
+    - volaràn
+    futur anterior:
+    - aurè volat
+    - auràs volat
+    - aurà volat
+    - aurem volat
+    - auretz volat
+    - auràn volat
+  subjunctiu:
+    present:
+    - volaria
+    - volaries
+    - volarie
+    - volaríem
+    - volaríetz
+    - volarien
+    passat compausat:
+    - auria volat
+    - auries volat
+    - aurie volat
+    - auríem volat
+    - auríetz volat
+    - aurien volat
+  imperatiu:
+    present:
+    - vòla
+    - vòles
+    - vòle
+    - volem
+    - voletz
+    - vòlen
+    passat compausat:
+    - aja volat
+    - ages volat
+    - age volat
+    - ajam volat
+    - ajatz volat
+    - agen volat
+    imperfècte:
+    - volèssa
+    - volèsses
+    - volèsse
+    - volèssem
+    - volèssetz
+    - volèssen
+    plus-que-perfècte:
+    - auessa volat
+    - auesses volat
+    - auesse volat
+    - auéssem volat
+    - auéssetz volat
+    - auessen volat
+notes: ''

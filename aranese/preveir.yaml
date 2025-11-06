@@ -1,0 +1,105 @@
+verb: preveir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - preveigui
+    - preves
+    - preve
+    - prevedem o preveiguem
+    - prevedetz o preveiguetz
+    - preven
+    passat compausat:
+    - è previst
+    - as previst
+    - a previst
+    - auem previst
+    - auetz previst
+    - an previst
+    imperfècte:
+    - prevedia o prevedeva
+    - prevedies o prevedeves
+    - prevedie o prevedeve
+    - prevedíem o prevedévem
+    - prevedíetz o prevedévetz
+    - prevedien o prevedeven
+    plus-que-perfècte:
+    - auia previst
+    - auies previst
+    - auie previst
+    - auíem previst
+    - auíetz previst
+    - auien previst
+    preterit:
+    - prevedí
+    - prevedís o prevederes
+    - prevedec
+    - prevedérem
+    - prevedéretz
+    - prevederen
+    preterit anterior:
+    - auí previst
+    - auís previst
+    - auec previst
+    - auérem previst
+    - auéretz previst
+    - auren previst
+    futur:
+    - preveirè
+    - preveiràs
+    - preveirà
+    - preveiram
+    - preveiratz
+    - preveiràn
+    futur anterior:
+    - aurè previst
+    - auràs previst
+    - aurà previst
+    - aurem previst
+    - auretz previst
+    - auràn previst
+  subjunctiu:
+    present:
+    - preveiria
+    - preveiries
+    - preveirie
+    - preveiríem
+    - preveiríetz
+    - preveirien
+    passat compausat:
+    - auria previst
+    - auries previst
+    - aurie previst
+    - auríem previst
+    - auríetz previst
+    - aurien previst
+  imperatiu:
+    present:
+    - preveiga
+    - preveigues
+    - preveigue
+    - preveigam o preveiguésquem
+    - preveigatz o preveiguésquetz
+    - preveiguen
+    passat compausat:
+    - aja previst
+    - ages previst
+    - age previst
+    - ajam previst
+    - ajatz previst
+    - agen previst
+    imperfècte:
+    - prevedessa
+    - prevedesses
+    - prevedesse
+    - prevedéssem
+    - prevedéssetz
+    - prevedessen
+    plus-que-perfècte:
+    - auessa previst
+    - auesses previst
+    - auesse previst
+    - auéssem previst
+    - auéssetz previst
+    - auessen previst
+notes: ''

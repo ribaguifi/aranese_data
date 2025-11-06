@@ -1,0 +1,105 @@
+verb: disputar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - disputi
+    - disputes
+    - dispute
+    - disputam
+    - disputatz
+    - disputen
+    passat compausat:
+    - è disputat
+    - as disputat
+    - a disputat
+    - auem disputat
+    - auetz disputat
+    - an disputat
+    imperfècte:
+    - disputaua o disputava
+    - disputaues o disputaves
+    - disputaue o disputave
+    - disputàuem o disputàvem
+    - disputàuetz o disputàvetz
+    - disputauen o disputaven
+    plus-que-perfècte:
+    - auia disputat
+    - auies disputat
+    - auie disputat
+    - auíem disputat
+    - auíetz disputat
+    - auien disputat
+    preterit:
+    - disputè
+    - disputès o disputères
+    - disputèc
+    - disputèrem
+    - disputèretz
+    - disputèren
+    preterit anterior:
+    - auí disputat
+    - auís disputat
+    - auec disputat
+    - auérem disputat
+    - auéretz disputat
+    - auren disputat
+    futur:
+    - disputarè
+    - disputaràs
+    - disputarà
+    - disputaram
+    - disputaratz
+    - disputaràn
+    futur anterior:
+    - aurè disputat
+    - auràs disputat
+    - aurà disputat
+    - aurem disputat
+    - auretz disputat
+    - auràn disputat
+  subjunctiu:
+    present:
+    - disputaria
+    - disputaries
+    - disputarie
+    - disputaríem
+    - disputaríetz
+    - disputarien
+    passat compausat:
+    - auria disputat
+    - auries disputat
+    - aurie disputat
+    - auríem disputat
+    - auríetz disputat
+    - aurien disputat
+  imperatiu:
+    present:
+    - disputa
+    - disputes
+    - dispute
+    - disputem
+    - disputetz
+    - disputen
+    passat compausat:
+    - aja disputat
+    - ages disputat
+    - age disputat
+    - ajam disputat
+    - ajatz disputat
+    - agen disputat
+    imperfècte:
+    - disputèssa
+    - disputèsses
+    - disputèsse
+    - disputèssem
+    - disputèssetz
+    - disputèssen
+    plus-que-perfècte:
+    - auessa disputat
+    - auesses disputat
+    - auesse disputat
+    - auéssem disputat
+    - auéssetz disputat
+    - auessen disputat
+notes: ''

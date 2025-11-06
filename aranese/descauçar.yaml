@@ -1,0 +1,105 @@
+verb: descauçar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - descauci
+    - descauces
+    - descauce
+    - descauçam
+    - descauçatz
+    - descaucen
+    passat compausat:
+    - è descauçat
+    - as descauçat
+    - a descauçat
+    - auem descauçat
+    - auetz descauçat
+    - an descauçat
+    imperfècte:
+    - descauçaua o descauçava
+    - descauçaues o descauçaves
+    - descauçaue o descauçave
+    - descauçàuem o descauçàvem
+    - descauçàuetz o descauçàvetz
+    - descauçauen o descauçaven
+    plus-que-perfècte:
+    - auia descauçat
+    - auies descauçat
+    - auie descauçat
+    - auíem descauçat
+    - auíetz descauçat
+    - auien descauçat
+    preterit:
+    - descaucè
+    - descaucès o descaucères
+    - descaucèc
+    - descaucèrem
+    - descaucèretz
+    - descaucèren
+    preterit anterior:
+    - auí descauçat
+    - auís descauçat
+    - auec descauçat
+    - auérem descauçat
+    - auéretz descauçat
+    - auren descauçat
+    futur:
+    - descauçarè
+    - descauçaràs
+    - descauçarà
+    - descauçaram
+    - descauçaratz
+    - descauçaràn
+    futur anterior:
+    - aurè descauçat
+    - auràs descauçat
+    - aurà descauçat
+    - aurem descauçat
+    - auretz descauçat
+    - auràn descauçat
+  subjunctiu:
+    present:
+    - descauçaria
+    - descauçaries
+    - descauçarie
+    - descauçaríem
+    - descauçaríetz
+    - descauçarien
+    passat compausat:
+    - auria descauçat
+    - auries descauçat
+    - aurie descauçat
+    - auríem descauçat
+    - auríetz descauçat
+    - aurien descauçat
+  imperatiu:
+    present:
+    - descauça
+    - descauces
+    - descauce
+    - descaucem
+    - descaucetz
+    - descaucen
+    passat compausat:
+    - aja descauçat
+    - ages descauçat
+    - age descauçat
+    - ajam descauçat
+    - ajatz descauçat
+    - agen descauçat
+    imperfècte:
+    - descaucèssa
+    - descaucèsses
+    - descaucèsse
+    - descaucèssem
+    - descaucèssetz
+    - descaucèssen
+    plus-que-perfècte:
+    - auessa descauçat
+    - auesses descauçat
+    - auesse descauçat
+    - auéssem descauçat
+    - auéssetz descauçat
+    - auessen descauçat
+notes: ''

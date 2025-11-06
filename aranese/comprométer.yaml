@@ -1,0 +1,105 @@
+verb: comprométer
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - comprometi
+    - comprometes
+    - compromet
+    - comprometem
+    - comprometetz
+    - comprometen
+    passat compausat:
+    - è comprometut
+    - as comprometut
+    - a comprometut
+    - auem comprometut
+    - auetz comprometut
+    - an comprometut
+    imperfècte:
+    - comprometia o comprometeva
+    - comprometies o comprometeves
+    - comprometie o comprometeve
+    - comprometíem o comprometévem
+    - comprometíetz o comprometévetz
+    - comprometien o comprometeven
+    plus-que-perfècte:
+    - auia comprometut
+    - auies comprometut
+    - auie comprometut
+    - auíem comprometut
+    - auíetz comprometut
+    - auien comprometut
+    preterit:
+    - comprometí
+    - comprometís o comprometeres
+    - comprometec
+    - comprometérem
+    - comprometéretz
+    - comprometeren
+    preterit anterior:
+    - auí comprometut
+    - auís comprometut
+    - auec comprometut
+    - auérem comprometut
+    - auéretz comprometut
+    - auren comprometut
+    futur:
+    - comprometerè
+    - comprometeràs
+    - comprometerà
+    - comprometeram
+    - comprometeratz
+    - comprometeràn
+    futur anterior:
+    - aurè comprometut
+    - auràs comprometut
+    - aurà comprometut
+    - aurem comprometut
+    - auretz comprometut
+    - auràn comprometut
+  subjunctiu:
+    present:
+    - comprometeria
+    - comprometeries
+    - comprometerie
+    - comprometeríem
+    - comprometeríetz
+    - comprometerien
+    passat compausat:
+    - auria comprometut
+    - auries comprometut
+    - aurie comprometut
+    - auríem comprometut
+    - auríetz comprometut
+    - aurien comprometut
+  imperatiu:
+    present:
+    - comprometa
+    - comprometes
+    - compromete
+    - comprometam
+    - comprometatz
+    - comprometen
+    passat compausat:
+    - aja comprometut
+    - ages comprometut
+    - age comprometut
+    - ajam comprometut
+    - ajatz comprometut
+    - agen comprometut
+    imperfècte:
+    - comprometessa
+    - comprometesses
+    - comprometesse
+    - comprometéssem
+    - comprometéssetz
+    - comprometessen
+    plus-que-perfècte:
+    - auessa comprometut
+    - auesses comprometut
+    - auesse comprometut
+    - auéssem comprometut
+    - auéssetz comprometut
+    - auessen comprometut
+notes: ''

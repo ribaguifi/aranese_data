@@ -1,0 +1,105 @@
+verb: declinar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - declini
+    - declines
+    - decline
+    - declinam
+    - declinatz
+    - declinen
+    passat compausat:
+    - è declinat
+    - as declinat
+    - a declinat
+    - auem declinat
+    - auetz declinat
+    - an declinat
+    imperfècte:
+    - declinaua o declinava
+    - declinaues o declinaves
+    - declinaue o declinave
+    - declinàuem o declinàvem
+    - declinàuetz o declinàvetz
+    - declinauen o declinaven
+    plus-que-perfècte:
+    - auia declinat
+    - auies declinat
+    - auie declinat
+    - auíem declinat
+    - auíetz declinat
+    - auien declinat
+    preterit:
+    - declinè
+    - declinès o declinères
+    - declinèc
+    - declinèrem
+    - declinèretz
+    - declinèren
+    preterit anterior:
+    - auí declinat
+    - auís declinat
+    - auec declinat
+    - auérem declinat
+    - auéretz declinat
+    - auren declinat
+    futur:
+    - declinarè
+    - declinaràs
+    - declinarà
+    - declinaram
+    - declinaratz
+    - declinaràn
+    futur anterior:
+    - aurè declinat
+    - auràs declinat
+    - aurà declinat
+    - aurem declinat
+    - auretz declinat
+    - auràn declinat
+  subjunctiu:
+    present:
+    - declinaria
+    - declinaries
+    - declinarie
+    - declinaríem
+    - declinaríetz
+    - declinarien
+    passat compausat:
+    - auria declinat
+    - auries declinat
+    - aurie declinat
+    - auríem declinat
+    - auríetz declinat
+    - aurien declinat
+  imperatiu:
+    present:
+    - declina
+    - declines
+    - decline
+    - declinem
+    - declinetz
+    - declinen
+    passat compausat:
+    - aja declinat
+    - ages declinat
+    - age declinat
+    - ajam declinat
+    - ajatz declinat
+    - agen declinat
+    imperfècte:
+    - declinèssa
+    - declinèsses
+    - declinèsse
+    - declinèssem
+    - declinèssetz
+    - declinèssen
+    plus-que-perfècte:
+    - auessa declinat
+    - auesses declinat
+    - auesse declinat
+    - auéssem declinat
+    - auéssetz declinat
+    - auessen declinat
+notes: ''

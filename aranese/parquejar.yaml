@@ -1,0 +1,105 @@
+verb: parquejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - parquegi
+    - parqueges
+    - parquege
+    - parquejam
+    - parquejatz
+    - parquegen
+    passat compausat:
+    - è parquejat
+    - as parquejat
+    - a parquejat
+    - auem parquejat
+    - auetz parquejat
+    - an parquejat
+    imperfècte:
+    - parquejaua o parquejava
+    - parquejaues o parquejaves
+    - parquejaue o parquejave
+    - parquejàuem o parquejàvem
+    - parquejàuetz o parquejàvetz
+    - parquejauen o parquejaven
+    plus-que-perfècte:
+    - auia parquejat
+    - auies parquejat
+    - auie parquejat
+    - auíem parquejat
+    - auíetz parquejat
+    - auien parquejat
+    preterit:
+    - parquegè
+    - parquegès o parquegères
+    - parquegèc
+    - parquegèrem
+    - parquegèretz
+    - parquegèren
+    preterit anterior:
+    - auí parquejat
+    - auís parquejat
+    - auec parquejat
+    - auérem parquejat
+    - auéretz parquejat
+    - auren parquejat
+    futur:
+    - parquejarè
+    - parquejaràs
+    - parquejarà
+    - parquejaram
+    - parquejaratz
+    - parquejaràn
+    futur anterior:
+    - aurè parquejat
+    - auràs parquejat
+    - aurà parquejat
+    - aurem parquejat
+    - auretz parquejat
+    - auràn parquejat
+  subjunctiu:
+    present:
+    - parquejaria
+    - parquejaries
+    - parquejarie
+    - parquejaríem
+    - parquejaríetz
+    - parquejarien
+    passat compausat:
+    - auria parquejat
+    - auries parquejat
+    - aurie parquejat
+    - auríem parquejat
+    - auríetz parquejat
+    - aurien parquejat
+  imperatiu:
+    present:
+    - parqueja
+    - parqueges
+    - parquege
+    - parquegem
+    - parquegetz
+    - parquegen
+    passat compausat:
+    - aja parquejat
+    - ages parquejat
+    - age parquejat
+    - ajam parquejat
+    - ajatz parquejat
+    - agen parquejat
+    imperfècte:
+    - parquegèssa
+    - parquegèsses
+    - parquegèsse
+    - parquegèssem
+    - parquegèssetz
+    - parquegèssen
+    plus-que-perfècte:
+    - auessa parquejat
+    - auesses parquejat
+    - auesse parquejat
+    - auéssem parquejat
+    - auéssetz parquejat
+    - auessen parquejat
+notes: ''

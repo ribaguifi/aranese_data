@@ -1,0 +1,105 @@
+verb: escampar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - escampi
+    - escampes
+    - escampe
+    - escampam
+    - escampatz
+    - escampen
+    passat compausat:
+    - è escampat
+    - as escampat
+    - a escampat
+    - auem escampat
+    - auetz escampat
+    - an escampat
+    imperfècte:
+    - escampaua o escampava
+    - escampaues o escampaves
+    - escampaue o escampave
+    - escampàuem o escampàvem
+    - escampàuetz o escampàvetz
+    - escampauen o escampaven
+    plus-que-perfècte:
+    - auia escampat
+    - auies escampat
+    - auie escampat
+    - auíem escampat
+    - auíetz escampat
+    - auien escampat
+    preterit:
+    - escampè
+    - escampès o escampères
+    - escampèc
+    - escampèrem
+    - escampèretz
+    - escampèren
+    preterit anterior:
+    - auí escampat
+    - auís escampat
+    - auec escampat
+    - auérem escampat
+    - auéretz escampat
+    - auren escampat
+    futur:
+    - escamparè
+    - escamparàs
+    - escamparà
+    - escamparam
+    - escamparatz
+    - escamparàn
+    futur anterior:
+    - aurè escampat
+    - auràs escampat
+    - aurà escampat
+    - aurem escampat
+    - auretz escampat
+    - auràn escampat
+  subjunctiu:
+    present:
+    - escamparia
+    - escamparies
+    - escamparie
+    - escamparíem
+    - escamparíetz
+    - escamparien
+    passat compausat:
+    - auria escampat
+    - auries escampat
+    - aurie escampat
+    - auríem escampat
+    - auríetz escampat
+    - aurien escampat
+  imperatiu:
+    present:
+    - escampa
+    - escampes
+    - escampe
+    - escampem
+    - escampetz
+    - escampen
+    passat compausat:
+    - aja escampat
+    - ages escampat
+    - age escampat
+    - ajam escampat
+    - ajatz escampat
+    - agen escampat
+    imperfècte:
+    - escampèssa
+    - escampèsses
+    - escampèsse
+    - escampèssem
+    - escampèssetz
+    - escampèssen
+    plus-que-perfècte:
+    - auessa escampat
+    - auesses escampat
+    - auesse escampat
+    - auéssem escampat
+    - auéssetz escampat
+    - auessen escampat
+notes: ''

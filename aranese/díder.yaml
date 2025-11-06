@@ -1,0 +1,105 @@
+verb: díder
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - digui
+    - dides
+    - ditz
+    - didem
+    - didetz
+    - diden
+    passat compausat:
+    - è dit
+    - as dit
+    - a dit
+    - auem dit
+    - auetz dit
+    - an dit
+    imperfècte:
+    - didia o dideva
+    - didies o dideves
+    - didie o dideve
+    - didíem o didévem
+    - didíetz o didévetz
+    - didien o dideven
+    plus-que-perfècte:
+    - auia dit
+    - auies dit
+    - auie dit
+    - auíem dit
+    - auíetz dit
+    - auien dit
+    preterit:
+    - didí
+    - didís o diguís o digueres
+    - didec
+    - didérem o diguérem
+    - didéretz o diguéretz
+    - dideren o digueren
+    preterit anterior:
+    - auí dit
+    - auís dit
+    - auec dit
+    - auérem dit
+    - auéretz dit
+    - auren dit
+    futur:
+    - diderè
+    - dideràs
+    - diderà
+    - dideram
+    - dideratz
+    - dideràn
+    futur anterior:
+    - aurè dit
+    - auràs dit
+    - aurà dit
+    - aurem dit
+    - auretz dit
+    - auràn dit
+  subjunctiu:
+    present:
+    - dideria
+    - dideries
+    - diderie
+    - dideríem
+    - dideríetz
+    - diderien
+    passat compausat:
+    - auria dit
+    - auries dit
+    - aurie dit
+    - auríem dit
+    - auríetz dit
+    - aurien dit
+  imperatiu:
+    present:
+    - diga
+    - digues
+    - digue
+    - digam
+    - digatz
+    - diguen
+    passat compausat:
+    - aja dit
+    - ages dit
+    - age dit
+    - ajam dit
+    - ajatz dit
+    - agen dit
+    imperfècte:
+    - didessa o diguessa
+    - didesses o diguesses
+    - didesse o diguesse
+    - didéssem o diguéssem
+    - didéssetz o diguéssetz
+    - didessen o diguessen
+    plus-que-perfècte:
+    - auessa dit
+    - auesses dit
+    - auesse dit
+    - auéssem dit
+    - auéssetz dit
+    - auessen dit
+notes: ''

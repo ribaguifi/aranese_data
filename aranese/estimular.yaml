@@ -1,0 +1,105 @@
+verb: estimular
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - estimuli
+    - estimules
+    - estimule
+    - estimulam
+    - estimulatz
+    - estimulen
+    passat compausat:
+    - è estimulat
+    - as estimulat
+    - a estimulat
+    - auem estimulat
+    - auetz estimulat
+    - an estimulat
+    imperfècte:
+    - estimulaua o estimulava
+    - estimulaues o estimulaves
+    - estimulaue o estimulave
+    - estimulàuem o estimulàvem
+    - estimulàuetz o estimulàvetz
+    - estimulauen o estimulaven
+    plus-que-perfècte:
+    - auia estimulat
+    - auies estimulat
+    - auie estimulat
+    - auíem estimulat
+    - auíetz estimulat
+    - auien estimulat
+    preterit:
+    - estimulè
+    - estimulès o estimulères
+    - estimulèc
+    - estimulèrem
+    - estimulèretz
+    - estimulèren
+    preterit anterior:
+    - auí estimulat
+    - auís estimulat
+    - auec estimulat
+    - auérem estimulat
+    - auéretz estimulat
+    - auren estimulat
+    futur:
+    - estimularè
+    - estimularàs
+    - estimularà
+    - estimularam
+    - estimularatz
+    - estimularàn
+    futur anterior:
+    - aurè estimulat
+    - auràs estimulat
+    - aurà estimulat
+    - aurem estimulat
+    - auretz estimulat
+    - auràn estimulat
+  subjunctiu:
+    present:
+    - estimularia
+    - estimularies
+    - estimularie
+    - estimularíem
+    - estimularíetz
+    - estimularien
+    passat compausat:
+    - auria estimulat
+    - auries estimulat
+    - aurie estimulat
+    - auríem estimulat
+    - auríetz estimulat
+    - aurien estimulat
+  imperatiu:
+    present:
+    - estimula
+    - estimules
+    - estimule
+    - estimulem
+    - estimuletz
+    - estimulen
+    passat compausat:
+    - aja estimulat
+    - ages estimulat
+    - age estimulat
+    - ajam estimulat
+    - ajatz estimulat
+    - agen estimulat
+    imperfècte:
+    - estimulèssa
+    - estimulèsses
+    - estimulèsse
+    - estimulèssem
+    - estimulèssetz
+    - estimulèssen
+    plus-que-perfècte:
+    - auessa estimulat
+    - auesses estimulat
+    - auesse estimulat
+    - auéssem estimulat
+    - auéssetz estimulat
+    - auessen estimulat
+notes: ''

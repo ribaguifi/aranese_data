@@ -1,0 +1,105 @@
+verb: immobilizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - immobilizi
+    - immobilizes
+    - immobilize
+    - immobilizam
+    - immobilizatz
+    - immobilizen
+    passat compausat:
+    - è immobilizat
+    - as immobilizat
+    - a immobilizat
+    - auem immobilizat
+    - auetz immobilizat
+    - an immobilizat
+    imperfècte:
+    - immobilizaua o immobilizava
+    - immobilizaues o immobilizaves
+    - immobilizaue o immobilizave
+    - immobilizàuem o immobilizàvem
+    - immobilizàuetz o immobilizàvetz
+    - immobilizauen o immobilizaven
+    plus-que-perfècte:
+    - auia immobilizat
+    - auies immobilizat
+    - auie immobilizat
+    - auíem immobilizat
+    - auíetz immobilizat
+    - auien immobilizat
+    preterit:
+    - immobilizè
+    - immobilizès o immobilizères
+    - immobilizèc
+    - immobilizèrem
+    - immobilizèretz
+    - immobilizèren
+    preterit anterior:
+    - auí immobilizat
+    - auís immobilizat
+    - auec immobilizat
+    - auérem immobilizat
+    - auéretz immobilizat
+    - auren immobilizat
+    futur:
+    - immobilizarè
+    - immobilizaràs
+    - immobilizarà
+    - immobilizaram
+    - immobilizaratz
+    - immobilizaràn
+    futur anterior:
+    - aurè immobilizat
+    - auràs immobilizat
+    - aurà immobilizat
+    - aurem immobilizat
+    - auretz immobilizat
+    - auràn immobilizat
+  subjunctiu:
+    present:
+    - immobilizaria
+    - immobilizaries
+    - immobilizarie
+    - immobilizaríem
+    - immobilizaríetz
+    - immobilizarien
+    passat compausat:
+    - auria immobilizat
+    - auries immobilizat
+    - aurie immobilizat
+    - auríem immobilizat
+    - auríetz immobilizat
+    - aurien immobilizat
+  imperatiu:
+    present:
+    - immobiliza
+    - immobilizes
+    - immobilize
+    - immobilizem
+    - immobilizetz
+    - immobilizen
+    passat compausat:
+    - aja immobilizat
+    - ages immobilizat
+    - age immobilizat
+    - ajam immobilizat
+    - ajatz immobilizat
+    - agen immobilizat
+    imperfècte:
+    - immobilizèssa
+    - immobilizèsses
+    - immobilizèsse
+    - immobilizèssem
+    - immobilizèssetz
+    - immobilizèssen
+    plus-que-perfècte:
+    - auessa immobilizat
+    - auesses immobilizat
+    - auesse immobilizat
+    - auéssem immobilizat
+    - auéssetz immobilizat
+    - auessen immobilizat
+notes: ''

@@ -1,0 +1,105 @@
+verb: cuedar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - cuedi
+    - cuedes
+    - cuede
+    - cuedam
+    - cuedatz
+    - cueden
+    passat compausat:
+    - è cuedat
+    - as cuedat
+    - a cuedat
+    - auem cuedat
+    - auetz cuedat
+    - an cuedat
+    imperfècte:
+    - cuedaua o cuedava
+    - cuedaues o cuedaves
+    - cuedaue o cuedave
+    - cuedàuem o cuedàvem
+    - cuedàuetz o cuedàvetz
+    - cuedauen o cuedaven
+    plus-que-perfècte:
+    - auia cuedat
+    - auies cuedat
+    - auie cuedat
+    - auíem cuedat
+    - auíetz cuedat
+    - auien cuedat
+    preterit:
+    - cuedè
+    - cuedès o cuedères
+    - cuedèc
+    - cuedèrem
+    - cuedèretz
+    - cuedèren
+    preterit anterior:
+    - auí cuedat
+    - auís cuedat
+    - auec cuedat
+    - auérem cuedat
+    - auéretz cuedat
+    - auren cuedat
+    futur:
+    - cuedarè
+    - cuedaràs
+    - cuedarà
+    - cuedaram
+    - cuedaratz
+    - cuedaràn
+    futur anterior:
+    - aurè cuedat
+    - auràs cuedat
+    - aurà cuedat
+    - aurem cuedat
+    - auretz cuedat
+    - auràn cuedat
+  subjunctiu:
+    present:
+    - cuedaria
+    - cuedaries
+    - cuedarie
+    - cuedaríem
+    - cuedaríetz
+    - cuedarien
+    passat compausat:
+    - auria cuedat
+    - auries cuedat
+    - aurie cuedat
+    - auríem cuedat
+    - auríetz cuedat
+    - aurien cuedat
+  imperatiu:
+    present:
+    - cueda
+    - cuedes
+    - cuede
+    - cuedem
+    - cuedetz
+    - cueden
+    passat compausat:
+    - aja cuedat
+    - ages cuedat
+    - age cuedat
+    - ajam cuedat
+    - ajatz cuedat
+    - agen cuedat
+    imperfècte:
+    - cuedèssa
+    - cuedèsses
+    - cuedèsse
+    - cuedèssem
+    - cuedèssetz
+    - cuedèssen
+    plus-que-perfècte:
+    - auessa cuedat
+    - auesses cuedat
+    - auesse cuedat
+    - auéssem cuedat
+    - auéssetz cuedat
+    - auessen cuedat
+notes: ''

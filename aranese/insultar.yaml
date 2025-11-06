@@ -1,0 +1,105 @@
+verb: insultar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - insulti
+    - insultes
+    - insulte
+    - insultam
+    - insultatz
+    - insulten
+    passat compausat:
+    - è insultat
+    - as insultat
+    - a insultat
+    - auem insultat
+    - auetz insultat
+    - an insultat
+    imperfècte:
+    - insultaua o insultava
+    - insultaues o insultaves
+    - insultaue o insultave
+    - insultàuem o insultàvem
+    - insultàuetz o insultàvetz
+    - insultauen o insultaven
+    plus-que-perfècte:
+    - auia insultat
+    - auies insultat
+    - auie insultat
+    - auíem insultat
+    - auíetz insultat
+    - auien insultat
+    preterit:
+    - insultè
+    - insultès o insultères
+    - insultèc
+    - insultèrem
+    - insultèretz
+    - insultèren
+    preterit anterior:
+    - auí insultat
+    - auís insultat
+    - auec insultat
+    - auérem insultat
+    - auéretz insultat
+    - auren insultat
+    futur:
+    - insultarè
+    - insultaràs
+    - insultarà
+    - insultaram
+    - insultaratz
+    - insultaràn
+    futur anterior:
+    - aurè insultat
+    - auràs insultat
+    - aurà insultat
+    - aurem insultat
+    - auretz insultat
+    - auràn insultat
+  subjunctiu:
+    present:
+    - insultaria
+    - insultaries
+    - insultarie
+    - insultaríem
+    - insultaríetz
+    - insultarien
+    passat compausat:
+    - auria insultat
+    - auries insultat
+    - aurie insultat
+    - auríem insultat
+    - auríetz insultat
+    - aurien insultat
+  imperatiu:
+    present:
+    - insulta
+    - insultes
+    - insulte
+    - insultem
+    - insultetz
+    - insulten
+    passat compausat:
+    - aja insultat
+    - ages insultat
+    - age insultat
+    - ajam insultat
+    - ajatz insultat
+    - agen insultat
+    imperfècte:
+    - insultèssa
+    - insultèsses
+    - insultèsse
+    - insultèssem
+    - insultèssetz
+    - insultèssen
+    plus-que-perfècte:
+    - auessa insultat
+    - auesses insultat
+    - auesse insultat
+    - auéssem insultat
+    - auéssetz insultat
+    - auessen insultat
+notes: ''

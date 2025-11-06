@@ -1,0 +1,105 @@
+verb: umidificar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - umidifiqui
+    - umidifiques
+    - umidifique
+    - umidificam
+    - umidificatz
+    - umidifiquen
+    passat compausat:
+    - è umidificat
+    - as umidificat
+    - a umidificat
+    - auem umidificat
+    - auetz umidificat
+    - an umidificat
+    imperfècte:
+    - umidificaua o umidificava
+    - umidificaues o umidificaves
+    - umidificaue o umidificave
+    - umidificàuem o umidificàvem
+    - umidificàuetz o umidificàvetz
+    - umidificauen o umidificaven
+    plus-que-perfècte:
+    - auia umidificat
+    - auies umidificat
+    - auie umidificat
+    - auíem umidificat
+    - auíetz umidificat
+    - auien umidificat
+    preterit:
+    - umidifiquè
+    - umidifiquès o umidifiquères
+    - umidifiquèc
+    - umidifiquèrem
+    - umidifiquèretz
+    - umidifiquèren
+    preterit anterior:
+    - auí umidificat
+    - auís umidificat
+    - auec umidificat
+    - auérem umidificat
+    - auéretz umidificat
+    - auren umidificat
+    futur:
+    - umidificarè
+    - umidificaràs
+    - umidificarà
+    - umidificaram
+    - umidificaratz
+    - umidificaràn
+    futur anterior:
+    - aurè umidificat
+    - auràs umidificat
+    - aurà umidificat
+    - aurem umidificat
+    - auretz umidificat
+    - auràn umidificat
+  subjunctiu:
+    present:
+    - umidificaria
+    - umidificaries
+    - umidificarie
+    - umidificaríem
+    - umidificaríetz
+    - umidificarien
+    passat compausat:
+    - auria umidificat
+    - auries umidificat
+    - aurie umidificat
+    - auríem umidificat
+    - auríetz umidificat
+    - aurien umidificat
+  imperatiu:
+    present:
+    - umidifica
+    - umidifiques
+    - umidifique
+    - umidifiquem
+    - umidifiquetz
+    - umidifiquen
+    passat compausat:
+    - aja umidificat
+    - ages umidificat
+    - age umidificat
+    - ajam umidificat
+    - ajatz umidificat
+    - agen umidificat
+    imperfècte:
+    - umidifiquèssa
+    - umidifiquèsses
+    - umidifiquèsse
+    - umidifiquèssem
+    - umidifiquèssetz
+    - umidifiquèssen
+    plus-que-perfècte:
+    - auessa umidificat
+    - auesses umidificat
+    - auesse umidificat
+    - auéssem umidificat
+    - auéssetz umidificat
+    - auessen umidificat
+notes: ''

@@ -1,0 +1,105 @@
+verb: issar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - issi
+    - isses
+    - isse
+    - issam
+    - issatz
+    - issen
+    passat compausat:
+    - è issat
+    - as issat
+    - a issat
+    - auem issat
+    - auetz issat
+    - an issat
+    imperfècte:
+    - issaua o issava
+    - issaues o issaves
+    - issaue o issave
+    - issàuem o issàvem
+    - issàuetz o issàvetz
+    - issauen o issaven
+    plus-que-perfècte:
+    - auia issat
+    - auies issat
+    - auie issat
+    - auíem issat
+    - auíetz issat
+    - auien issat
+    preterit:
+    - issè
+    - issès o issères
+    - issèc
+    - issèrem
+    - issèretz
+    - issèren
+    preterit anterior:
+    - auí issat
+    - auís issat
+    - auec issat
+    - auérem issat
+    - auéretz issat
+    - auren issat
+    futur:
+    - issarè
+    - issaràs
+    - issarà
+    - issaram
+    - issaratz
+    - issaràn
+    futur anterior:
+    - aurè issat
+    - auràs issat
+    - aurà issat
+    - aurem issat
+    - auretz issat
+    - auràn issat
+  subjunctiu:
+    present:
+    - issaria
+    - issaries
+    - issarie
+    - issaríem
+    - issaríetz
+    - issarien
+    passat compausat:
+    - auria issat
+    - auries issat
+    - aurie issat
+    - auríem issat
+    - auríetz issat
+    - aurien issat
+  imperatiu:
+    present:
+    - issa
+    - isses
+    - isse
+    - issem
+    - issetz
+    - issen
+    passat compausat:
+    - aja issat
+    - ages issat
+    - age issat
+    - ajam issat
+    - ajatz issat
+    - agen issat
+    imperfècte:
+    - issèssa
+    - issèsses
+    - issèsse
+    - issèssem
+    - issèssetz
+    - issèssen
+    plus-que-perfècte:
+    - auessa issat
+    - auesses issat
+    - auesse issat
+    - auéssem issat
+    - auéssetz issat
+    - auessen issat
+notes: ''

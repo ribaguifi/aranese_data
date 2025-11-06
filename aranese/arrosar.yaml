@@ -1,0 +1,105 @@
+verb: arrosar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - arròsi
+    - arròses
+    - arròse
+    - arrosam
+    - arrosatz
+    - arròsen
+    passat compausat:
+    - è arrosat
+    - as arrosat
+    - a arrosat
+    - auem arrosat
+    - auetz arrosat
+    - an arrosat
+    imperfècte:
+    - arrosaua o arrosava
+    - arrosaues o arrosaves
+    - arrosaue o arrosave
+    - arrosàuem o arrosàvem
+    - arrosàuetz o arrosàvetz
+    - arrosauen o arrosaven
+    plus-que-perfècte:
+    - auia arrosat
+    - auies arrosat
+    - auie arrosat
+    - auíem arrosat
+    - auíetz arrosat
+    - auien arrosat
+    preterit:
+    - arrosè
+    - arrosès o arrosères
+    - arrosèc
+    - arrosèrem
+    - arrosèretz
+    - arrosèren
+    preterit anterior:
+    - auí arrosat
+    - auís arrosat
+    - auec arrosat
+    - auérem arrosat
+    - auéretz arrosat
+    - auren arrosat
+    futur:
+    - arrosarè
+    - arrosaràs
+    - arrosarà
+    - arrosaram
+    - arrosaratz
+    - arrosaràn
+    futur anterior:
+    - aurè arrosat
+    - auràs arrosat
+    - aurà arrosat
+    - aurem arrosat
+    - auretz arrosat
+    - auràn arrosat
+  subjunctiu:
+    present:
+    - arrosaria
+    - arrosaries
+    - arrosarie
+    - arrosaríem
+    - arrosaríetz
+    - arrosarien
+    passat compausat:
+    - auria arrosat
+    - auries arrosat
+    - aurie arrosat
+    - auríem arrosat
+    - auríetz arrosat
+    - aurien arrosat
+  imperatiu:
+    present:
+    - arròsa
+    - arròses
+    - arròse
+    - arrosem
+    - arrosetz
+    - arròsen
+    passat compausat:
+    - aja arrosat
+    - ages arrosat
+    - age arrosat
+    - ajam arrosat
+    - ajatz arrosat
+    - agen arrosat
+    imperfècte:
+    - arrosèssa
+    - arrosèsses
+    - arrosèsse
+    - arrosèssem
+    - arrosèssetz
+    - arrosèssen
+    plus-que-perfècte:
+    - auessa arrosat
+    - auesses arrosat
+    - auesse arrosat
+    - auéssem arrosat
+    - auéssetz arrosat
+    - auessen arrosat
+notes: ''

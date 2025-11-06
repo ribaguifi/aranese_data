@@ -1,0 +1,105 @@
+verb: provocar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - provòqui
+    - provòques
+    - provòque
+    - provocam
+    - provocatz
+    - provòquen
+    passat compausat:
+    - è provocat
+    - as provocat
+    - a provocat
+    - auem provocat
+    - auetz provocat
+    - an provocat
+    imperfècte:
+    - provocaua o provocava
+    - provocaues o provocaves
+    - provocaue o provocave
+    - provocàuem o provocàvem
+    - provocàuetz o provocàvetz
+    - provocauen o provocaven
+    plus-que-perfècte:
+    - auia provocat
+    - auies provocat
+    - auie provocat
+    - auíem provocat
+    - auíetz provocat
+    - auien provocat
+    preterit:
+    - provoquè
+    - provoquès o provoquères
+    - provoquèc
+    - provoquèrem
+    - provoquèretz
+    - provoquèren
+    preterit anterior:
+    - auí provocat
+    - auís provocat
+    - auec provocat
+    - auérem provocat
+    - auéretz provocat
+    - auren provocat
+    futur:
+    - provocarè
+    - provocaràs
+    - provocarà
+    - provocaram
+    - provocaratz
+    - provocaràn
+    futur anterior:
+    - aurè provocat
+    - auràs provocat
+    - aurà provocat
+    - aurem provocat
+    - auretz provocat
+    - auràn provocat
+  subjunctiu:
+    present:
+    - provocaria
+    - provocaries
+    - provocarie
+    - provocaríem
+    - provocaríetz
+    - provocarien
+    passat compausat:
+    - auria provocat
+    - auries provocat
+    - aurie provocat
+    - auríem provocat
+    - auríetz provocat
+    - aurien provocat
+  imperatiu:
+    present:
+    - provòca
+    - provòques
+    - provòque
+    - provoquem
+    - provoquetz
+    - provòquen
+    passat compausat:
+    - aja provocat
+    - ages provocat
+    - age provocat
+    - ajam provocat
+    - ajatz provocat
+    - agen provocat
+    imperfècte:
+    - provoquèssa
+    - provoquèsses
+    - provoquèsse
+    - provoquèssem
+    - provoquèssetz
+    - provoquèssen
+    plus-que-perfècte:
+    - auessa provocat
+    - auesses provocat
+    - auesse provocat
+    - auéssem provocat
+    - auéssetz provocat
+    - auessen provocat
+notes: ''

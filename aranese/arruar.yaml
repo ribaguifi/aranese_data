@@ -1,0 +1,105 @@
+verb: arruar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - arrui
+    - arrues
+    - arrue
+    - arruam
+    - arruatz
+    - arruen
+    passat compausat:
+    - è arruat
+    - as arruat
+    - a arruat
+    - auem arruat
+    - auetz arruat
+    - an arruat
+    imperfècte:
+    - arruaua o arruava
+    - arruaues o arruaves
+    - arruaue o arruave
+    - arruàuem o arruàvem
+    - arruàuetz o arruàvetz
+    - arruauen o arruaven
+    plus-que-perfècte:
+    - auia arruat
+    - auies arruat
+    - auie arruat
+    - auíem arruat
+    - auíetz arruat
+    - auien arruat
+    preterit:
+    - arruè
+    - arruès o arruères
+    - arruèc
+    - arruèrem
+    - arruèretz
+    - arruèren
+    preterit anterior:
+    - auí arruat
+    - auís arruat
+    - auec arruat
+    - auérem arruat
+    - auéretz arruat
+    - auren arruat
+    futur:
+    - arruarè
+    - arruaràs
+    - arruarà
+    - arruaram
+    - arruaratz
+    - arruaràn
+    futur anterior:
+    - aurè arruat
+    - auràs arruat
+    - aurà arruat
+    - aurem arruat
+    - auretz arruat
+    - auràn arruat
+  subjunctiu:
+    present:
+    - arruaria
+    - arruaries
+    - arruarie
+    - arruaríem
+    - arruaríetz
+    - arruarien
+    passat compausat:
+    - auria arruat
+    - auries arruat
+    - aurie arruat
+    - auríem arruat
+    - auríetz arruat
+    - aurien arruat
+  imperatiu:
+    present:
+    - arrua
+    - arrues
+    - arrue
+    - arruem
+    - arruetz
+    - arruen
+    passat compausat:
+    - aja arruat
+    - ages arruat
+    - age arruat
+    - ajam arruat
+    - ajatz arruat
+    - agen arruat
+    imperfècte:
+    - arruèssa
+    - arruèsses
+    - arruèsse
+    - arruèssem
+    - arruèssetz
+    - arruèssen
+    plus-que-perfècte:
+    - auessa arruat
+    - auesses arruat
+    - auesse arruat
+    - auéssem arruat
+    - auéssetz arruat
+    - auessen arruat
+notes: ''

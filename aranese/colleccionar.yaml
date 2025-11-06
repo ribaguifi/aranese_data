@@ -1,0 +1,105 @@
+verb: colleccionar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - colleccioni
+    - collecciones
+    - colleccione
+    - colleccionam
+    - colleccionatz
+    - colleccionen
+    passat compausat:
+    - è colleccionat
+    - as colleccionat
+    - a colleccionat
+    - auem colleccionat
+    - auetz colleccionat
+    - an colleccionat
+    imperfècte:
+    - colleccionaua o colleccionava
+    - colleccionaues o colleccionaves
+    - colleccionaue o colleccionave
+    - colleccionàuem o colleccionàvem
+    - colleccionàuetz o colleccionàvetz
+    - colleccionauen o colleccionaven
+    plus-que-perfècte:
+    - auia colleccionat
+    - auies colleccionat
+    - auie colleccionat
+    - auíem colleccionat
+    - auíetz colleccionat
+    - auien colleccionat
+    preterit:
+    - colleccionè
+    - colleccionès o colleccionères
+    - colleccionèc
+    - colleccionèrem
+    - colleccionèretz
+    - colleccionèren
+    preterit anterior:
+    - auí colleccionat
+    - auís colleccionat
+    - auec colleccionat
+    - auérem colleccionat
+    - auéretz colleccionat
+    - auren colleccionat
+    futur:
+    - colleccionarè
+    - colleccionaràs
+    - colleccionarà
+    - colleccionaram
+    - colleccionaratz
+    - colleccionaràn
+    futur anterior:
+    - aurè colleccionat
+    - auràs colleccionat
+    - aurà colleccionat
+    - aurem colleccionat
+    - auretz colleccionat
+    - auràn colleccionat
+  subjunctiu:
+    present:
+    - colleccionaria
+    - colleccionaries
+    - colleccionarie
+    - colleccionaríem
+    - colleccionaríetz
+    - colleccionarien
+    passat compausat:
+    - auria colleccionat
+    - auries colleccionat
+    - aurie colleccionat
+    - auríem colleccionat
+    - auríetz colleccionat
+    - aurien colleccionat
+  imperatiu:
+    present:
+    - collecciona
+    - collecciones
+    - colleccione
+    - colleccionem
+    - colleccionetz
+    - colleccionen
+    passat compausat:
+    - aja colleccionat
+    - ages colleccionat
+    - age colleccionat
+    - ajam colleccionat
+    - ajatz colleccionat
+    - agen colleccionat
+    imperfècte:
+    - colleccionèssa
+    - colleccionèsses
+    - colleccionèsse
+    - colleccionèssem
+    - colleccionèssetz
+    - colleccionèssen
+    plus-que-perfècte:
+    - auessa colleccionat
+    - auesses colleccionat
+    - auesse colleccionat
+    - auéssem colleccionat
+    - auéssetz colleccionat
+    - auessen colleccionat
+notes: ''

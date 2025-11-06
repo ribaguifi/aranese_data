@@ -1,0 +1,105 @@
+verb: suscitar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - susciti
+    - suscites
+    - suscite
+    - suscitam
+    - suscitatz
+    - susciten
+    passat compausat:
+    - è suscitat
+    - as suscitat
+    - a suscitat
+    - auem suscitat
+    - auetz suscitat
+    - an suscitat
+    imperfècte:
+    - suscitaua o suscitava
+    - suscitaues o suscitaves
+    - suscitaue o suscitave
+    - suscitàuem o suscitàvem
+    - suscitàuetz o suscitàvetz
+    - suscitauen o suscitaven
+    plus-que-perfècte:
+    - auia suscitat
+    - auies suscitat
+    - auie suscitat
+    - auíem suscitat
+    - auíetz suscitat
+    - auien suscitat
+    preterit:
+    - suscitè
+    - suscitès o suscitères
+    - suscitèc
+    - suscitèrem
+    - suscitèretz
+    - suscitèren
+    preterit anterior:
+    - auí suscitat
+    - auís suscitat
+    - auec suscitat
+    - auérem suscitat
+    - auéretz suscitat
+    - auren suscitat
+    futur:
+    - suscitarè
+    - suscitaràs
+    - suscitarà
+    - suscitaram
+    - suscitaratz
+    - suscitaràn
+    futur anterior:
+    - aurè suscitat
+    - auràs suscitat
+    - aurà suscitat
+    - aurem suscitat
+    - auretz suscitat
+    - auràn suscitat
+  subjunctiu:
+    present:
+    - suscitaria
+    - suscitaries
+    - suscitarie
+    - suscitaríem
+    - suscitaríetz
+    - suscitarien
+    passat compausat:
+    - auria suscitat
+    - auries suscitat
+    - aurie suscitat
+    - auríem suscitat
+    - auríetz suscitat
+    - aurien suscitat
+  imperatiu:
+    present:
+    - suscita
+    - suscites
+    - suscite
+    - suscitem
+    - suscitetz
+    - susciten
+    passat compausat:
+    - aja suscitat
+    - ages suscitat
+    - age suscitat
+    - ajam suscitat
+    - ajatz suscitat
+    - agen suscitat
+    imperfècte:
+    - suscitèssa
+    - suscitèsses
+    - suscitèsse
+    - suscitèssem
+    - suscitèssetz
+    - suscitèssen
+    plus-que-perfècte:
+    - auessa suscitat
+    - auesses suscitat
+    - auesse suscitat
+    - auéssem suscitat
+    - auéssetz suscitat
+    - auessen suscitat
+notes: ''

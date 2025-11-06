@@ -1,0 +1,105 @@
+verb: enlumenar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - enlumeni
+    - enlumenes
+    - enlumene
+    - enlumenam
+    - enlumenatz
+    - enlumenen
+    passat compausat:
+    - è enlumenat
+    - as enlumenat
+    - a enlumenat
+    - auem enlumenat
+    - auetz enlumenat
+    - an enlumenat
+    imperfècte:
+    - enlumenaua o enlumenava
+    - enlumenaues o enlumenaves
+    - enlumenaue o enlumenave
+    - enlumenàuem o enlumenàvem
+    - enlumenàuetz o enlumenàvetz
+    - enlumenauen o enlumenaven
+    plus-que-perfècte:
+    - auia enlumenat
+    - auies enlumenat
+    - auie enlumenat
+    - auíem enlumenat
+    - auíetz enlumenat
+    - auien enlumenat
+    preterit:
+    - enlumenè
+    - enlumenès o enlumenères
+    - enlumenèc
+    - enlumenèrem
+    - enlumenèretz
+    - enlumenèren
+    preterit anterior:
+    - auí enlumenat
+    - auís enlumenat
+    - auec enlumenat
+    - auérem enlumenat
+    - auéretz enlumenat
+    - auren enlumenat
+    futur:
+    - enlumenarè
+    - enlumenaràs
+    - enlumenarà
+    - enlumenaram
+    - enlumenaratz
+    - enlumenaràn
+    futur anterior:
+    - aurè enlumenat
+    - auràs enlumenat
+    - aurà enlumenat
+    - aurem enlumenat
+    - auretz enlumenat
+    - auràn enlumenat
+  subjunctiu:
+    present:
+    - enlumenaria
+    - enlumenaries
+    - enlumenarie
+    - enlumenaríem
+    - enlumenaríetz
+    - enlumenarien
+    passat compausat:
+    - auria enlumenat
+    - auries enlumenat
+    - aurie enlumenat
+    - auríem enlumenat
+    - auríetz enlumenat
+    - aurien enlumenat
+  imperatiu:
+    present:
+    - enlumena
+    - enlumenes
+    - enlumene
+    - enlumenem
+    - enlumenetz
+    - enlumenen
+    passat compausat:
+    - aja enlumenat
+    - ages enlumenat
+    - age enlumenat
+    - ajam enlumenat
+    - ajatz enlumenat
+    - agen enlumenat
+    imperfècte:
+    - enlumenèssa
+    - enlumenèsses
+    - enlumenèsse
+    - enlumenèssem
+    - enlumenèssetz
+    - enlumenèssen
+    plus-que-perfècte:
+    - auessa enlumenat
+    - auesses enlumenat
+    - auesse enlumenat
+    - auéssem enlumenat
+    - auéssetz enlumenat
+    - auessen enlumenat
+notes: ''

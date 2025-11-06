@@ -1,0 +1,105 @@
+verb: urpar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - urpi
+    - urpes
+    - urpe
+    - urpam
+    - urpatz
+    - urpen
+    passat compausat:
+    - è urpat
+    - as urpat
+    - a urpat
+    - auem urpat
+    - auetz urpat
+    - an urpat
+    imperfècte:
+    - urpaua o urpava
+    - urpaues o urpaves
+    - urpaue o urpave
+    - urpàuem o urpàvem
+    - urpàuetz o urpàvetz
+    - urpauen o urpaven
+    plus-que-perfècte:
+    - auia urpat
+    - auies urpat
+    - auie urpat
+    - auíem urpat
+    - auíetz urpat
+    - auien urpat
+    preterit:
+    - urpè
+    - urpès o urpères
+    - urpèc
+    - urpèrem
+    - urpèretz
+    - urpèren
+    preterit anterior:
+    - auí urpat
+    - auís urpat
+    - auec urpat
+    - auérem urpat
+    - auéretz urpat
+    - auren urpat
+    futur:
+    - urparè
+    - urparàs
+    - urparà
+    - urparam
+    - urparatz
+    - urparàn
+    futur anterior:
+    - aurè urpat
+    - auràs urpat
+    - aurà urpat
+    - aurem urpat
+    - auretz urpat
+    - auràn urpat
+  subjunctiu:
+    present:
+    - urparia
+    - urparies
+    - urparie
+    - urparíem
+    - urparíetz
+    - urparien
+    passat compausat:
+    - auria urpat
+    - auries urpat
+    - aurie urpat
+    - auríem urpat
+    - auríetz urpat
+    - aurien urpat
+  imperatiu:
+    present:
+    - urpa
+    - urpes
+    - urpe
+    - urpem
+    - urpetz
+    - urpen
+    passat compausat:
+    - aja urpat
+    - ages urpat
+    - age urpat
+    - ajam urpat
+    - ajatz urpat
+    - agen urpat
+    imperfècte:
+    - urpèssa
+    - urpèsses
+    - urpèsse
+    - urpèssem
+    - urpèssetz
+    - urpèssen
+    plus-que-perfècte:
+    - auessa urpat
+    - auesses urpat
+    - auesse urpat
+    - auéssem urpat
+    - auéssetz urpat
+    - auessen urpat
+notes: ''

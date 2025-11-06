@@ -1,0 +1,105 @@
+verb: verdejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - verdegi
+    - verdeges
+    - verdege
+    - verdejam
+    - verdejatz
+    - verdegen
+    passat compausat:
+    - è verdejat
+    - as verdejat
+    - a verdejat
+    - auem verdejat
+    - auetz verdejat
+    - an verdejat
+    imperfècte:
+    - verdejaua o verdejava
+    - verdejaues o verdejaves
+    - verdejaue o verdejave
+    - verdejàuem o verdejàvem
+    - verdejàuetz o verdejàvetz
+    - verdejauen o verdejaven
+    plus-que-perfècte:
+    - auia verdejat
+    - auies verdejat
+    - auie verdejat
+    - auíem verdejat
+    - auíetz verdejat
+    - auien verdejat
+    preterit:
+    - verdegè
+    - verdegès o verdegères
+    - verdegèc
+    - verdegèrem
+    - verdegèretz
+    - verdegèren
+    preterit anterior:
+    - auí verdejat
+    - auís verdejat
+    - auec verdejat
+    - auérem verdejat
+    - auéretz verdejat
+    - auren verdejat
+    futur:
+    - verdejarè
+    - verdejaràs
+    - verdejarà
+    - verdejaram
+    - verdejaratz
+    - verdejaràn
+    futur anterior:
+    - aurè verdejat
+    - auràs verdejat
+    - aurà verdejat
+    - aurem verdejat
+    - auretz verdejat
+    - auràn verdejat
+  subjunctiu:
+    present:
+    - verdejaria
+    - verdejaries
+    - verdejarie
+    - verdejaríem
+    - verdejaríetz
+    - verdejarien
+    passat compausat:
+    - auria verdejat
+    - auries verdejat
+    - aurie verdejat
+    - auríem verdejat
+    - auríetz verdejat
+    - aurien verdejat
+  imperatiu:
+    present:
+    - verdeja
+    - verdeges
+    - verdege
+    - verdegem
+    - verdegetz
+    - verdegen
+    passat compausat:
+    - aja verdejat
+    - ages verdejat
+    - age verdejat
+    - ajam verdejat
+    - ajatz verdejat
+    - agen verdejat
+    imperfècte:
+    - verdegèssa
+    - verdegèsses
+    - verdegèsse
+    - verdegèssem
+    - verdegèssetz
+    - verdegèssen
+    plus-que-perfècte:
+    - auessa verdejat
+    - auesses verdejat
+    - auesse verdejat
+    - auéssem verdejat
+    - auéssetz verdejat
+    - auessen verdejat
+notes: ''

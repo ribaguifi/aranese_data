@@ -1,0 +1,105 @@
+verb: trotar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - tròti
+    - tròtes
+    - tròte
+    - trotam
+    - trotatz
+    - tròten
+    passat compausat:
+    - è trotat
+    - as trotat
+    - a trotat
+    - auem trotat
+    - auetz trotat
+    - an trotat
+    imperfècte:
+    - trotaua o trotava
+    - trotaues o trotaves
+    - trotaue o trotave
+    - trotàuem o trotàvem
+    - trotàuetz o trotàvetz
+    - trotauen o trotaven
+    plus-que-perfècte:
+    - auia trotat
+    - auies trotat
+    - auie trotat
+    - auíem trotat
+    - auíetz trotat
+    - auien trotat
+    preterit:
+    - trotè
+    - trotès o trotères
+    - trotèc
+    - trotèrem
+    - trotèretz
+    - trotèren
+    preterit anterior:
+    - auí trotat
+    - auís trotat
+    - auec trotat
+    - auérem trotat
+    - auéretz trotat
+    - auren trotat
+    futur:
+    - trotarè
+    - trotaràs
+    - trotarà
+    - trotaram
+    - trotaratz
+    - trotaràn
+    futur anterior:
+    - aurè trotat
+    - auràs trotat
+    - aurà trotat
+    - aurem trotat
+    - auretz trotat
+    - auràn trotat
+  subjunctiu:
+    present:
+    - trotaria
+    - trotaries
+    - trotarie
+    - trotaríem
+    - trotaríetz
+    - trotarien
+    passat compausat:
+    - auria trotat
+    - auries trotat
+    - aurie trotat
+    - auríem trotat
+    - auríetz trotat
+    - aurien trotat
+  imperatiu:
+    present:
+    - tròta
+    - tròtes
+    - tròte
+    - trotem
+    - trotetz
+    - tròten
+    passat compausat:
+    - aja trotat
+    - ages trotat
+    - age trotat
+    - ajam trotat
+    - ajatz trotat
+    - agen trotat
+    imperfècte:
+    - trotèssa
+    - trotèsses
+    - trotèsse
+    - trotèssem
+    - trotèssetz
+    - trotèssen
+    plus-que-perfècte:
+    - auessa trotat
+    - auesses trotat
+    - auesse trotat
+    - auéssem trotat
+    - auéssetz trotat
+    - auessen trotat
+notes: ''

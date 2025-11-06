@@ -1,0 +1,105 @@
+verb: romiar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - rómii
+    - rómies
+    - rómie
+    - romiam
+    - romiatz
+    - rómien
+    passat compausat:
+    - è romiat
+    - as romiat
+    - a romiat
+    - auem romiat
+    - auetz romiat
+    - an romiat
+    imperfècte:
+    - romiaua o romiava
+    - romiaues o romiaves
+    - romiaue o romiave
+    - romiàuem o romiàvem
+    - romiàuetz o romiàvetz
+    - romiauen o romiaven
+    plus-que-perfècte:
+    - auia romiat
+    - auies romiat
+    - auie romiat
+    - auíem romiat
+    - auíetz romiat
+    - auien romiat
+    preterit:
+    - romiè
+    - romiès o romières
+    - romièc
+    - romièrem
+    - romièretz
+    - romièren
+    preterit anterior:
+    - auí romiat
+    - auís romiat
+    - auec romiat
+    - auérem romiat
+    - auéretz romiat
+    - auren romiat
+    futur:
+    - romiarè
+    - romiaràs
+    - romiarà
+    - romiaram
+    - romiaratz
+    - romiaràn
+    futur anterior:
+    - aurè romiat
+    - auràs romiat
+    - aurà romiat
+    - aurem romiat
+    - auretz romiat
+    - auràn romiat
+  subjunctiu:
+    present:
+    - romiaria
+    - romiaries
+    - romiarie
+    - romiaríem
+    - romiaríetz
+    - romiarien
+    passat compausat:
+    - auria romiat
+    - auries romiat
+    - aurie romiat
+    - auríem romiat
+    - auríetz romiat
+    - aurien romiat
+  imperatiu:
+    present:
+    - rómia
+    - rómies
+    - rómie
+    - romiem
+    - romietz
+    - rómien
+    passat compausat:
+    - aja romiat
+    - ages romiat
+    - age romiat
+    - ajam romiat
+    - ajatz romiat
+    - agen romiat
+    imperfècte:
+    - romièssa
+    - romièsses
+    - romièsse
+    - romièssem
+    - romièssetz
+    - romièssen
+    plus-que-perfècte:
+    - auessa romiat
+    - auesses romiat
+    - auesse romiat
+    - auéssem romiat
+    - auéssetz romiat
+    - auessen romiat
+notes: ''

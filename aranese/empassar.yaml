@@ -1,0 +1,105 @@
+verb: empassar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - empassi
+    - empasses
+    - empasse
+    - empassam
+    - empassatz
+    - empassen
+    passat compausat:
+    - è empassat
+    - as empassat
+    - a empassat
+    - auem empassat
+    - auetz empassat
+    - an empassat
+    imperfècte:
+    - empassaua o empassava
+    - empassaues o empassaves
+    - empassaue o empassave
+    - empassàuem o empassàvem
+    - empassàuetz o empassàvetz
+    - empassauen o empassaven
+    plus-que-perfècte:
+    - auia empassat
+    - auies empassat
+    - auie empassat
+    - auíem empassat
+    - auíetz empassat
+    - auien empassat
+    preterit:
+    - empassè
+    - empassès o empassères
+    - empassèc
+    - empassèrem
+    - empassèretz
+    - empassèren
+    preterit anterior:
+    - auí empassat
+    - auís empassat
+    - auec empassat
+    - auérem empassat
+    - auéretz empassat
+    - auren empassat
+    futur:
+    - empassarè
+    - empassaràs
+    - empassarà
+    - empassaram
+    - empassaratz
+    - empassaràn
+    futur anterior:
+    - aurè empassat
+    - auràs empassat
+    - aurà empassat
+    - aurem empassat
+    - auretz empassat
+    - auràn empassat
+  subjunctiu:
+    present:
+    - empassaria
+    - empassaries
+    - empassarie
+    - empassaríem
+    - empassaríetz
+    - empassarien
+    passat compausat:
+    - auria empassat
+    - auries empassat
+    - aurie empassat
+    - auríem empassat
+    - auríetz empassat
+    - aurien empassat
+  imperatiu:
+    present:
+    - empassa
+    - empasses
+    - empasse
+    - empassem
+    - empassetz
+    - empassen
+    passat compausat:
+    - aja empassat
+    - ages empassat
+    - age empassat
+    - ajam empassat
+    - ajatz empassat
+    - agen empassat
+    imperfècte:
+    - empassèssa
+    - empassèsses
+    - empassèsse
+    - empassèssem
+    - empassèssetz
+    - empassèssen
+    plus-que-perfècte:
+    - auessa empassat
+    - auesses empassat
+    - auesse empassat
+    - auéssem empassat
+    - auéssetz empassat
+    - auessen empassat
+notes: ''

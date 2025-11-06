@@ -1,0 +1,105 @@
+verb: ajaçar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ajaci
+    - ajaces
+    - ajace
+    - ajaçam
+    - ajaçatz
+    - ajacen
+    passat compausat:
+    - è ajaçat
+    - as ajaçat
+    - a ajaçat
+    - auem ajaçat
+    - auetz ajaçat
+    - an ajaçat
+    imperfècte:
+    - ajaçaua o ajaçava
+    - ajaçaues o ajaçaves
+    - ajaçaue o ajaçave
+    - ajaçàuem o ajaçàvem
+    - ajaçàuetz o ajaçàvetz
+    - ajaçauen o ajaçaven
+    plus-que-perfècte:
+    - auia ajaçat
+    - auies ajaçat
+    - auie ajaçat
+    - auíem ajaçat
+    - auíetz ajaçat
+    - auien ajaçat
+    preterit:
+    - ajacè
+    - ajacès o ajacères
+    - ajacèc
+    - ajacèrem
+    - ajacèretz
+    - ajacèren
+    preterit anterior:
+    - auí ajaçat
+    - auís ajaçat
+    - auec ajaçat
+    - auérem ajaçat
+    - auéretz ajaçat
+    - auren ajaçat
+    futur:
+    - ajaçarè
+    - ajaçaràs
+    - ajaçarà
+    - ajaçaram
+    - ajaçaratz
+    - ajaçaràn
+    futur anterior:
+    - aurè ajaçat
+    - auràs ajaçat
+    - aurà ajaçat
+    - aurem ajaçat
+    - auretz ajaçat
+    - auràn ajaçat
+  subjunctiu:
+    present:
+    - ajaçaria
+    - ajaçaries
+    - ajaçarie
+    - ajaçaríem
+    - ajaçaríetz
+    - ajaçarien
+    passat compausat:
+    - auria ajaçat
+    - auries ajaçat
+    - aurie ajaçat
+    - auríem ajaçat
+    - auríetz ajaçat
+    - aurien ajaçat
+  imperatiu:
+    present:
+    - ajaça
+    - ajaces
+    - ajace
+    - ajacem
+    - ajacetz
+    - ajacen
+    passat compausat:
+    - aja ajaçat
+    - ages ajaçat
+    - age ajaçat
+    - ajam ajaçat
+    - ajatz ajaçat
+    - agen ajaçat
+    imperfècte:
+    - ajacèssa
+    - ajacèsses
+    - ajacèsse
+    - ajacèssem
+    - ajacèssetz
+    - ajacèssen
+    plus-que-perfècte:
+    - auessa ajaçat
+    - auesses ajaçat
+    - auesse ajaçat
+    - auéssem ajaçat
+    - auéssetz ajaçat
+    - auessen ajaçat
+notes: ''

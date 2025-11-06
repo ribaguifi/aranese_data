@@ -1,0 +1,105 @@
+verb: estampar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - estampi
+    - estampes
+    - estampe
+    - estampam
+    - estampatz
+    - estampen
+    passat compausat:
+    - è estampat
+    - as estampat
+    - a estampat
+    - auem estampat
+    - auetz estampat
+    - an estampat
+    imperfècte:
+    - estampaua o estampava
+    - estampaues o estampaves
+    - estampaue o estampave
+    - estampàuem o estampàvem
+    - estampàuetz o estampàvetz
+    - estampauen o estampaven
+    plus-que-perfècte:
+    - auia estampat
+    - auies estampat
+    - auie estampat
+    - auíem estampat
+    - auíetz estampat
+    - auien estampat
+    preterit:
+    - estampè
+    - estampès o estampères
+    - estampèc
+    - estampèrem
+    - estampèretz
+    - estampèren
+    preterit anterior:
+    - auí estampat
+    - auís estampat
+    - auec estampat
+    - auérem estampat
+    - auéretz estampat
+    - auren estampat
+    futur:
+    - estamparè
+    - estamparàs
+    - estamparà
+    - estamparam
+    - estamparatz
+    - estamparàn
+    futur anterior:
+    - aurè estampat
+    - auràs estampat
+    - aurà estampat
+    - aurem estampat
+    - auretz estampat
+    - auràn estampat
+  subjunctiu:
+    present:
+    - estamparia
+    - estamparies
+    - estamparie
+    - estamparíem
+    - estamparíetz
+    - estamparien
+    passat compausat:
+    - auria estampat
+    - auries estampat
+    - aurie estampat
+    - auríem estampat
+    - auríetz estampat
+    - aurien estampat
+  imperatiu:
+    present:
+    - estampa
+    - estampes
+    - estampe
+    - estampem
+    - estampetz
+    - estampen
+    passat compausat:
+    - aja estampat
+    - ages estampat
+    - age estampat
+    - ajam estampat
+    - ajatz estampat
+    - agen estampat
+    imperfècte:
+    - estampèssa
+    - estampèsses
+    - estampèsse
+    - estampèssem
+    - estampèssetz
+    - estampèssen
+    plus-que-perfècte:
+    - auessa estampat
+    - auesses estampat
+    - auesse estampat
+    - auéssem estampat
+    - auéssetz estampat
+    - auessen estampat
+notes: ''

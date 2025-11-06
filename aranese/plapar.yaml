@@ -1,0 +1,105 @@
+verb: plapar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - plapi
+    - plapes
+    - plape
+    - plapam
+    - plapatz
+    - plapen
+    passat compausat:
+    - è plapat
+    - as plapat
+    - a plapat
+    - auem plapat
+    - auetz plapat
+    - an plapat
+    imperfècte:
+    - plapaua o plapava
+    - plapaues o plapaves
+    - plapaue o plapave
+    - plapàuem o plapàvem
+    - plapàuetz o plapàvetz
+    - plapauen o plapaven
+    plus-que-perfècte:
+    - auia plapat
+    - auies plapat
+    - auie plapat
+    - auíem plapat
+    - auíetz plapat
+    - auien plapat
+    preterit:
+    - plapè
+    - plapès o plapères
+    - plapèc
+    - plapèrem
+    - plapèretz
+    - plapèren
+    preterit anterior:
+    - auí plapat
+    - auís plapat
+    - auec plapat
+    - auérem plapat
+    - auéretz plapat
+    - auren plapat
+    futur:
+    - plaparè
+    - plaparàs
+    - plaparà
+    - plaparam
+    - plaparatz
+    - plaparàn
+    futur anterior:
+    - aurè plapat
+    - auràs plapat
+    - aurà plapat
+    - aurem plapat
+    - auretz plapat
+    - auràn plapat
+  subjunctiu:
+    present:
+    - plaparia
+    - plaparies
+    - plaparie
+    - plaparíem
+    - plaparíetz
+    - plaparien
+    passat compausat:
+    - auria plapat
+    - auries plapat
+    - aurie plapat
+    - auríem plapat
+    - auríetz plapat
+    - aurien plapat
+  imperatiu:
+    present:
+    - plapa
+    - plapes
+    - plape
+    - plapem
+    - plapetz
+    - plapen
+    passat compausat:
+    - aja plapat
+    - ages plapat
+    - age plapat
+    - ajam plapat
+    - ajatz plapat
+    - agen plapat
+    imperfècte:
+    - plapèssa
+    - plapèsses
+    - plapèsse
+    - plapèssem
+    - plapèssetz
+    - plapèssen
+    plus-que-perfècte:
+    - auessa plapat
+    - auesses plapat
+    - auesse plapat
+    - auéssem plapat
+    - auéssetz plapat
+    - auessen plapat
+notes: ''

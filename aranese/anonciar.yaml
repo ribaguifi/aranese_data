@@ -1,0 +1,105 @@
+verb: anonciar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - anóncii
+    - anóncies
+    - anóncie
+    - anonciam
+    - anonciatz
+    - anóncien
+    passat compausat:
+    - è anonciat
+    - as anonciat
+    - a anonciat
+    - auem anonciat
+    - auetz anonciat
+    - an anonciat
+    imperfècte:
+    - anonciaua o anonciava
+    - anonciaues o anonciaves
+    - anonciaue o anonciave
+    - anonciàuem o anonciàvem
+    - anonciàuetz o anonciàvetz
+    - anonciauen o anonciaven
+    plus-que-perfècte:
+    - auia anonciat
+    - auies anonciat
+    - auie anonciat
+    - auíem anonciat
+    - auíetz anonciat
+    - auien anonciat
+    preterit:
+    - anonciè
+    - anonciès o anoncières
+    - anoncièc
+    - anoncièrem
+    - anoncièretz
+    - anoncièren
+    preterit anterior:
+    - auí anonciat
+    - auís anonciat
+    - auec anonciat
+    - auérem anonciat
+    - auéretz anonciat
+    - auren anonciat
+    futur:
+    - anonciarè
+    - anonciaràs
+    - anonciarà
+    - anonciaram
+    - anonciaratz
+    - anonciaràn
+    futur anterior:
+    - aurè anonciat
+    - auràs anonciat
+    - aurà anonciat
+    - aurem anonciat
+    - auretz anonciat
+    - auràn anonciat
+  subjunctiu:
+    present:
+    - anonciaria
+    - anonciaries
+    - anonciarie
+    - anonciaríem
+    - anonciaríetz
+    - anonciarien
+    passat compausat:
+    - auria anonciat
+    - auries anonciat
+    - aurie anonciat
+    - auríem anonciat
+    - auríetz anonciat
+    - aurien anonciat
+  imperatiu:
+    present:
+    - anóncia
+    - anóncies
+    - anóncie
+    - anonciem
+    - anoncietz
+    - anóncien
+    passat compausat:
+    - aja anonciat
+    - ages anonciat
+    - age anonciat
+    - ajam anonciat
+    - ajatz anonciat
+    - agen anonciat
+    imperfècte:
+    - anoncièssa
+    - anoncièsses
+    - anoncièsse
+    - anoncièssem
+    - anoncièssetz
+    - anoncièssen
+    plus-que-perfècte:
+    - auessa anonciat
+    - auesses anonciat
+    - auesse anonciat
+    - auéssem anonciat
+    - auéssetz anonciat
+    - auessen anonciat
+notes: ''

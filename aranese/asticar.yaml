@@ -1,0 +1,105 @@
+verb: asticar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - astiqui
+    - astiques
+    - astique
+    - asticam
+    - asticatz
+    - astiquen
+    passat compausat:
+    - è asticat
+    - as asticat
+    - a asticat
+    - auem asticat
+    - auetz asticat
+    - an asticat
+    imperfècte:
+    - asticaua o asticava
+    - asticaues o asticaves
+    - asticaue o asticave
+    - asticàuem o asticàvem
+    - asticàuetz o asticàvetz
+    - asticauen o asticaven
+    plus-que-perfècte:
+    - auia asticat
+    - auies asticat
+    - auie asticat
+    - auíem asticat
+    - auíetz asticat
+    - auien asticat
+    preterit:
+    - astiquè
+    - astiquès o astiquères
+    - astiquèc
+    - astiquèrem
+    - astiquèretz
+    - astiquèren
+    preterit anterior:
+    - auí asticat
+    - auís asticat
+    - auec asticat
+    - auérem asticat
+    - auéretz asticat
+    - auren asticat
+    futur:
+    - asticarè
+    - asticaràs
+    - asticarà
+    - asticaram
+    - asticaratz
+    - asticaràn
+    futur anterior:
+    - aurè asticat
+    - auràs asticat
+    - aurà asticat
+    - aurem asticat
+    - auretz asticat
+    - auràn asticat
+  subjunctiu:
+    present:
+    - asticaria
+    - asticaries
+    - asticarie
+    - asticaríem
+    - asticaríetz
+    - asticarien
+    passat compausat:
+    - auria asticat
+    - auries asticat
+    - aurie asticat
+    - auríem asticat
+    - auríetz asticat
+    - aurien asticat
+  imperatiu:
+    present:
+    - astica
+    - astiques
+    - astique
+    - astiquem
+    - astiquetz
+    - astiquen
+    passat compausat:
+    - aja asticat
+    - ages asticat
+    - age asticat
+    - ajam asticat
+    - ajatz asticat
+    - agen asticat
+    imperfècte:
+    - astiquèssa
+    - astiquèsses
+    - astiquèsse
+    - astiquèssem
+    - astiquèssetz
+    - astiquèssen
+    plus-que-perfècte:
+    - auessa asticat
+    - auesses asticat
+    - auesse asticat
+    - auéssem asticat
+    - auéssetz asticat
+    - auessen asticat
+notes: ''

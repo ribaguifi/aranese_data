@@ -1,0 +1,105 @@
+verb: desclauar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desclaui
+    - desclaues
+    - desclaue
+    - desclauam
+    - desclauatz
+    - desclauen
+    passat compausat:
+    - è desclauat
+    - as desclauat
+    - a desclauat
+    - auem desclauat
+    - auetz desclauat
+    - an desclauat
+    imperfècte:
+    - desclauaua o desclauava
+    - desclauaues o desclauaves
+    - desclauaue o desclauave
+    - desclauàuem o desclauàvem
+    - desclauàuetz o desclauàvetz
+    - desclauauen o desclauaven
+    plus-que-perfècte:
+    - auia desclauat
+    - auies desclauat
+    - auie desclauat
+    - auíem desclauat
+    - auíetz desclauat
+    - auien desclauat
+    preterit:
+    - desclauè
+    - desclauès o desclauères
+    - desclauèc
+    - desclauèrem
+    - desclauèretz
+    - desclauèren
+    preterit anterior:
+    - auí desclauat
+    - auís desclauat
+    - auec desclauat
+    - auérem desclauat
+    - auéretz desclauat
+    - auren desclauat
+    futur:
+    - desclauarè
+    - desclauaràs
+    - desclauarà
+    - desclauaram
+    - desclauaratz
+    - desclauaràn
+    futur anterior:
+    - aurè desclauat
+    - auràs desclauat
+    - aurà desclauat
+    - aurem desclauat
+    - auretz desclauat
+    - auràn desclauat
+  subjunctiu:
+    present:
+    - desclauaria
+    - desclauaries
+    - desclauarie
+    - desclauaríem
+    - desclauaríetz
+    - desclauarien
+    passat compausat:
+    - auria desclauat
+    - auries desclauat
+    - aurie desclauat
+    - auríem desclauat
+    - auríetz desclauat
+    - aurien desclauat
+  imperatiu:
+    present:
+    - desclaua
+    - desclaues
+    - desclaue
+    - desclauem
+    - desclauetz
+    - desclauen
+    passat compausat:
+    - aja desclauat
+    - ages desclauat
+    - age desclauat
+    - ajam desclauat
+    - ajatz desclauat
+    - agen desclauat
+    imperfècte:
+    - desclauèssa
+    - desclauèsses
+    - desclauèsse
+    - desclauèssem
+    - desclauèssetz
+    - desclauèssen
+    plus-que-perfècte:
+    - auessa desclauat
+    - auesses desclauat
+    - auesse desclauat
+    - auéssem desclauat
+    - auéssetz desclauat
+    - auessen desclauat
+notes: ''

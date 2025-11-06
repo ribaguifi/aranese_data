@@ -1,0 +1,105 @@
+verb: velar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - veli
+    - veles
+    - vele
+    - velam
+    - velatz
+    - velen
+    passat compausat:
+    - è velat
+    - as velat
+    - a velat
+    - auem velat
+    - auetz velat
+    - an velat
+    imperfècte:
+    - velaua o velava
+    - velaues o velaves
+    - velaue o velave
+    - velàuem o velàvem
+    - velàuetz o velàvetz
+    - velauen o velaven
+    plus-que-perfècte:
+    - auia velat
+    - auies velat
+    - auie velat
+    - auíem velat
+    - auíetz velat
+    - auien velat
+    preterit:
+    - velè
+    - velès o velères
+    - velèc
+    - velèrem
+    - velèretz
+    - velèren
+    preterit anterior:
+    - auí velat
+    - auís velat
+    - auec velat
+    - auérem velat
+    - auéretz velat
+    - auren velat
+    futur:
+    - velarè
+    - velaràs
+    - velarà
+    - velaram
+    - velaratz
+    - velaràn
+    futur anterior:
+    - aurè velat
+    - auràs velat
+    - aurà velat
+    - aurem velat
+    - auretz velat
+    - auràn velat
+  subjunctiu:
+    present:
+    - velaria
+    - velaries
+    - velarie
+    - velaríem
+    - velaríetz
+    - velarien
+    passat compausat:
+    - auria velat
+    - auries velat
+    - aurie velat
+    - auríem velat
+    - auríetz velat
+    - aurien velat
+  imperatiu:
+    present:
+    - vela
+    - veles
+    - vele
+    - velem
+    - veletz
+    - velen
+    passat compausat:
+    - aja velat
+    - ages velat
+    - age velat
+    - ajam velat
+    - ajatz velat
+    - agen velat
+    imperfècte:
+    - velèssa
+    - velèsses
+    - velèsse
+    - velèssem
+    - velèssetz
+    - velèssen
+    plus-que-perfècte:
+    - auessa velat
+    - auesses velat
+    - auesse velat
+    - auéssem velat
+    - auéssetz velat
+    - auessen velat
+notes: ''

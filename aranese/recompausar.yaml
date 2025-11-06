@@ -1,0 +1,105 @@
+verb: recompausar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - recompausi
+    - recompauses
+    - recompause
+    - recompausam
+    - recompausatz
+    - recompausen
+    passat compausat:
+    - è recompausat
+    - as recompausat
+    - a recompausat
+    - auem recompausat
+    - auetz recompausat
+    - an recompausat
+    imperfècte:
+    - recompausaua o recompausava
+    - recompausaues o recompausaves
+    - recompausaue o recompausave
+    - recompausàuem o recompausàvem
+    - recompausàuetz o recompausàvetz
+    - recompausauen o recompausaven
+    plus-que-perfècte:
+    - auia recompausat
+    - auies recompausat
+    - auie recompausat
+    - auíem recompausat
+    - auíetz recompausat
+    - auien recompausat
+    preterit:
+    - recompausè
+    - recompausès o recompausères
+    - recompausèc
+    - recompausèrem
+    - recompausèretz
+    - recompausèren
+    preterit anterior:
+    - auí recompausat
+    - auís recompausat
+    - auec recompausat
+    - auérem recompausat
+    - auéretz recompausat
+    - auren recompausat
+    futur:
+    - recompausarè
+    - recompausaràs
+    - recompausarà
+    - recompausaram
+    - recompausaratz
+    - recompausaràn
+    futur anterior:
+    - aurè recompausat
+    - auràs recompausat
+    - aurà recompausat
+    - aurem recompausat
+    - auretz recompausat
+    - auràn recompausat
+  subjunctiu:
+    present:
+    - recompausaria
+    - recompausaries
+    - recompausarie
+    - recompausaríem
+    - recompausaríetz
+    - recompausarien
+    passat compausat:
+    - auria recompausat
+    - auries recompausat
+    - aurie recompausat
+    - auríem recompausat
+    - auríetz recompausat
+    - aurien recompausat
+  imperatiu:
+    present:
+    - recompausa
+    - recompauses
+    - recompause
+    - recompausem
+    - recompausetz
+    - recompausen
+    passat compausat:
+    - aja recompausat
+    - ages recompausat
+    - age recompausat
+    - ajam recompausat
+    - ajatz recompausat
+    - agen recompausat
+    imperfècte:
+    - recompausèssa
+    - recompausèsses
+    - recompausèsse
+    - recompausèssem
+    - recompausèssetz
+    - recompausèssen
+    plus-que-perfècte:
+    - auessa recompausat
+    - auesses recompausat
+    - auesse recompausat
+    - auéssem recompausat
+    - auéssetz recompausat
+    - auessen recompausat
+notes: ''

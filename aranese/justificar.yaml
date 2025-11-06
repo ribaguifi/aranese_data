@@ -1,0 +1,105 @@
+verb: justificar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - justifiqui
+    - justifiques
+    - justifique
+    - justificam
+    - justificatz
+    - justifiquen
+    passat compausat:
+    - è justificat
+    - as justificat
+    - a justificat
+    - auem justificat
+    - auetz justificat
+    - an justificat
+    imperfècte:
+    - justificaua o justificava
+    - justificaues o justificaves
+    - justificaue o justificave
+    - justificàuem o justificàvem
+    - justificàuetz o justificàvetz
+    - justificauen o justificaven
+    plus-que-perfècte:
+    - auia justificat
+    - auies justificat
+    - auie justificat
+    - auíem justificat
+    - auíetz justificat
+    - auien justificat
+    preterit:
+    - justifiquè
+    - justifiquès o justifiquères
+    - justifiquèc
+    - justifiquèrem
+    - justifiquèretz
+    - justifiquèren
+    preterit anterior:
+    - auí justificat
+    - auís justificat
+    - auec justificat
+    - auérem justificat
+    - auéretz justificat
+    - auren justificat
+    futur:
+    - justificarè
+    - justificaràs
+    - justificarà
+    - justificaram
+    - justificaratz
+    - justificaràn
+    futur anterior:
+    - aurè justificat
+    - auràs justificat
+    - aurà justificat
+    - aurem justificat
+    - auretz justificat
+    - auràn justificat
+  subjunctiu:
+    present:
+    - justificaria
+    - justificaries
+    - justificarie
+    - justificaríem
+    - justificaríetz
+    - justificarien
+    passat compausat:
+    - auria justificat
+    - auries justificat
+    - aurie justificat
+    - auríem justificat
+    - auríetz justificat
+    - aurien justificat
+  imperatiu:
+    present:
+    - justifica
+    - justifiques
+    - justifique
+    - justifiquem
+    - justifiquetz
+    - justifiquen
+    passat compausat:
+    - aja justificat
+    - ages justificat
+    - age justificat
+    - ajam justificat
+    - ajatz justificat
+    - agen justificat
+    imperfècte:
+    - justifiquèssa
+    - justifiquèsses
+    - justifiquèsse
+    - justifiquèssem
+    - justifiquèssetz
+    - justifiquèssen
+    plus-que-perfècte:
+    - auessa justificat
+    - auesses justificat
+    - auesse justificat
+    - auéssem justificat
+    - auéssetz justificat
+    - auessen justificat
+notes: ''

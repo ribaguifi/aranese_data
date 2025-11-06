@@ -1,0 +1,105 @@
+verb: acampar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - acampi
+    - acampes
+    - acampe
+    - acampam
+    - acampatz
+    - acampen
+    passat compausat:
+    - è acampat
+    - as acampat
+    - a acampat
+    - auem acampat
+    - auetz acampat
+    - an acampat
+    imperfècte:
+    - acampaua o acampava
+    - acampaues o acampaves
+    - acampaue o acampave
+    - acampàuem o acampàvem
+    - acampàuetz o acampàvetz
+    - acampauen o acampaven
+    plus-que-perfècte:
+    - auia acampat
+    - auies acampat
+    - auie acampat
+    - auíem acampat
+    - auíetz acampat
+    - auien acampat
+    preterit:
+    - acampè
+    - acampès o acampères
+    - acampèc
+    - acampèrem
+    - acampèretz
+    - acampèren
+    preterit anterior:
+    - auí acampat
+    - auís acampat
+    - auec acampat
+    - auérem acampat
+    - auéretz acampat
+    - auren acampat
+    futur:
+    - acamparè
+    - acamparàs
+    - acamparà
+    - acamparam
+    - acamparatz
+    - acamparàn
+    futur anterior:
+    - aurè acampat
+    - auràs acampat
+    - aurà acampat
+    - aurem acampat
+    - auretz acampat
+    - auràn acampat
+  subjunctiu:
+    present:
+    - acamparia
+    - acamparies
+    - acamparie
+    - acamparíem
+    - acamparíetz
+    - acamparien
+    passat compausat:
+    - auria acampat
+    - auries acampat
+    - aurie acampat
+    - auríem acampat
+    - auríetz acampat
+    - aurien acampat
+  imperatiu:
+    present:
+    - acampa
+    - acampes
+    - acampe
+    - acampem
+    - acampetz
+    - acampen
+    passat compausat:
+    - aja acampat
+    - ages acampat
+    - age acampat
+    - ajam acampat
+    - ajatz acampat
+    - agen acampat
+    imperfècte:
+    - acampèssa
+    - acampèsses
+    - acampèsse
+    - acampèssem
+    - acampèssetz
+    - acampèssen
+    plus-que-perfècte:
+    - auessa acampat
+    - auesses acampat
+    - auesse acampat
+    - auéssem acampat
+    - auéssetz acampat
+    - auessen acampat
+notes: ''

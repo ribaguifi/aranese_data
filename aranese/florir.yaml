@@ -1,0 +1,105 @@
+verb: florir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - florisqui
+    - florisses
+    - florís
+    - florim
+    - floritz
+    - florissen
+    passat compausat:
+    - è florit
+    - as florit
+    - a florit
+    - auem florit
+    - auetz florit
+    - an florit
+    imperfècte:
+    - floria o floriva
+    - flories o florives
+    - florie o florive
+    - floríem o florívem
+    - floríetz o florívetz
+    - florien o floriven
+    plus-que-perfècte:
+    - auia florit
+    - auies florit
+    - auie florit
+    - auíem florit
+    - auíetz florit
+    - auien florit
+    preterit:
+    - florí
+    - florís o florires
+    - floric
+    - florírem
+    - floríretz
+    - floriren
+    preterit anterior:
+    - auí florit
+    - auís florit
+    - auec florit
+    - auérem florit
+    - auéretz florit
+    - auren florit
+    futur:
+    - florirè
+    - floriràs
+    - florirà
+    - floriram
+    - floriratz
+    - floriràn
+    futur anterior:
+    - aurè florit
+    - auràs florit
+    - aurà florit
+    - aurem florit
+    - auretz florit
+    - auràn florit
+  subjunctiu:
+    present:
+    - floriria
+    - floriries
+    - floririe
+    - floriríem
+    - floriríetz
+    - floririen
+    passat compausat:
+    - auria florit
+    - auries florit
+    - aurie florit
+    - auríem florit
+    - auríetz florit
+    - aurien florit
+  imperatiu:
+    present:
+    - florisca
+    - florisques
+    - florisque
+    - florigam
+    - florigatz
+    - florisquen
+    passat compausat:
+    - aja florit
+    - ages florit
+    - age florit
+    - ajam florit
+    - ajatz florit
+    - agen florit
+    imperfècte:
+    - florissa
+    - florisses
+    - florisse
+    - floríssem
+    - floríssetz
+    - florissen
+    plus-que-perfècte:
+    - auessa florit
+    - auesses florit
+    - auesse florit
+    - auéssem florit
+    - auéssetz florit
+    - auessen florit
+notes: ''

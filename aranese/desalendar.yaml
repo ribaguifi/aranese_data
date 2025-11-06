@@ -1,0 +1,105 @@
+verb: desalendar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desalendi
+    - desalendes
+    - desalende
+    - desalendam
+    - desalendatz
+    - desalenden
+    passat compausat:
+    - è desalendat
+    - as desalendat
+    - a desalendat
+    - auem desalendat
+    - auetz desalendat
+    - an desalendat
+    imperfècte:
+    - desalendaua o desalendava
+    - desalendaues o desalendaves
+    - desalendaue o desalendave
+    - desalendàuem o desalendàvem
+    - desalendàuetz o desalendàvetz
+    - desalendauen o desalendaven
+    plus-que-perfècte:
+    - auia desalendat
+    - auies desalendat
+    - auie desalendat
+    - auíem desalendat
+    - auíetz desalendat
+    - auien desalendat
+    preterit:
+    - desalendè
+    - desalendès o desalendères
+    - desalendèc
+    - desalendèrem
+    - desalendèretz
+    - desalendèren
+    preterit anterior:
+    - auí desalendat
+    - auís desalendat
+    - auec desalendat
+    - auérem desalendat
+    - auéretz desalendat
+    - auren desalendat
+    futur:
+    - desalendarè
+    - desalendaràs
+    - desalendarà
+    - desalendaram
+    - desalendaratz
+    - desalendaràn
+    futur anterior:
+    - aurè desalendat
+    - auràs desalendat
+    - aurà desalendat
+    - aurem desalendat
+    - auretz desalendat
+    - auràn desalendat
+  subjunctiu:
+    present:
+    - desalendaria
+    - desalendaries
+    - desalendarie
+    - desalendaríem
+    - desalendaríetz
+    - desalendarien
+    passat compausat:
+    - auria desalendat
+    - auries desalendat
+    - aurie desalendat
+    - auríem desalendat
+    - auríetz desalendat
+    - aurien desalendat
+  imperatiu:
+    present:
+    - desalenda
+    - desalendes
+    - desalende
+    - desalendem
+    - desalendetz
+    - desalenden
+    passat compausat:
+    - aja desalendat
+    - ages desalendat
+    - age desalendat
+    - ajam desalendat
+    - ajatz desalendat
+    - agen desalendat
+    imperfècte:
+    - desalendèssa
+    - desalendèsses
+    - desalendèsse
+    - desalendèssem
+    - desalendèssetz
+    - desalendèssen
+    plus-que-perfècte:
+    - auessa desalendat
+    - auesses desalendat
+    - auesse desalendat
+    - auéssem desalendat
+    - auéssetz desalendat
+    - auessen desalendat
+notes: ''

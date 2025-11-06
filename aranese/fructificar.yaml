@@ -1,0 +1,105 @@
+verb: fructificar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - fructifiqui
+    - fructifiques
+    - fructifique
+    - fructificam
+    - fructificatz
+    - fructifiquen
+    passat compausat:
+    - è fructificat
+    - as fructificat
+    - a fructificat
+    - auem fructificat
+    - auetz fructificat
+    - an fructificat
+    imperfècte:
+    - fructificaua o fructificava
+    - fructificaues o fructificaves
+    - fructificaue o fructificave
+    - fructificàuem o fructificàvem
+    - fructificàuetz o fructificàvetz
+    - fructificauen o fructificaven
+    plus-que-perfècte:
+    - auia fructificat
+    - auies fructificat
+    - auie fructificat
+    - auíem fructificat
+    - auíetz fructificat
+    - auien fructificat
+    preterit:
+    - fructifiquè
+    - fructifiquès o fructifiquères
+    - fructifiquèc
+    - fructifiquèrem
+    - fructifiquèretz
+    - fructifiquèren
+    preterit anterior:
+    - auí fructificat
+    - auís fructificat
+    - auec fructificat
+    - auérem fructificat
+    - auéretz fructificat
+    - auren fructificat
+    futur:
+    - fructificarè
+    - fructificaràs
+    - fructificarà
+    - fructificaram
+    - fructificaratz
+    - fructificaràn
+    futur anterior:
+    - aurè fructificat
+    - auràs fructificat
+    - aurà fructificat
+    - aurem fructificat
+    - auretz fructificat
+    - auràn fructificat
+  subjunctiu:
+    present:
+    - fructificaria
+    - fructificaries
+    - fructificarie
+    - fructificaríem
+    - fructificaríetz
+    - fructificarien
+    passat compausat:
+    - auria fructificat
+    - auries fructificat
+    - aurie fructificat
+    - auríem fructificat
+    - auríetz fructificat
+    - aurien fructificat
+  imperatiu:
+    present:
+    - fructifica
+    - fructifiques
+    - fructifique
+    - fructifiquem
+    - fructifiquetz
+    - fructifiquen
+    passat compausat:
+    - aja fructificat
+    - ages fructificat
+    - age fructificat
+    - ajam fructificat
+    - ajatz fructificat
+    - agen fructificat
+    imperfècte:
+    - fructifiquèssa
+    - fructifiquèsses
+    - fructifiquèsse
+    - fructifiquèssem
+    - fructifiquèssetz
+    - fructifiquèssen
+    plus-que-perfècte:
+    - auessa fructificat
+    - auesses fructificat
+    - auesse fructificat
+    - auéssem fructificat
+    - auéssetz fructificat
+    - auessen fructificat
+notes: ''

@@ -1,0 +1,105 @@
+verb: vier
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - vengui
+    - vies
+    - ven o vie
+    - viem o venguem
+    - vietz o venguetz
+    - vien
+    passat compausat:
+    - è vengut
+    - as vengut
+    - a vengut
+    - auem vengut
+    - auetz vengut
+    - an vengut
+    imperfècte:
+    - vieja o venguia o vieva
+    - vieges o venguies o vieves
+    - viege o venguie o vieve
+    - viégem o venguíem o viévem
+    - viégetz o venguíetz o viévetz
+    - viegen o venguien o vieven
+    plus-que-perfècte:
+    - auia vengut
+    - auies vengut
+    - auie vengut
+    - auíem vengut
+    - auíetz vengut
+    - auien vengut
+    preterit:
+    - venguí
+    - venguís o vengueres
+    - venguec
+    - venguérem
+    - venguéretz
+    - vengueren
+    preterit anterior:
+    - auí vengut
+    - auís vengut
+    - auec vengut
+    - auérem vengut
+    - auéretz vengut
+    - auren vengut
+    futur:
+    - vierè
+    - vieràs
+    - vierà
+    - vieram
+    - vieratz
+    - vieràn
+    futur anterior:
+    - aurè vengut
+    - auràs vengut
+    - aurà vengut
+    - aurem vengut
+    - auretz vengut
+    - auràn vengut
+  subjunctiu:
+    present:
+    - vieria
+    - vieries
+    - vierie
+    - vieríem
+    - vieríetz
+    - vierien
+    passat compausat:
+    - auria vengut
+    - auries vengut
+    - aurie vengut
+    - auríem vengut
+    - auríetz vengut
+    - aurien vengut
+  imperatiu:
+    present:
+    - venga
+    - vengues
+    - vengue
+    - vengam o venguésquem
+    - vengatz o venguésquetz
+    - venguen
+    passat compausat:
+    - aja vengut
+    - ages vengut
+    - age vengut
+    - ajam vengut
+    - ajatz vengut
+    - agen vengut
+    imperfècte:
+    - venguessa
+    - venguesses
+    - venguesse
+    - venguéssem
+    - venguéssetz
+    - venguessen
+    plus-que-perfècte:
+    - auessa vengut
+    - auesses vengut
+    - auesse vengut
+    - auéssem vengut
+    - auéssetz vengut
+    - auessen vengut
+notes: ''

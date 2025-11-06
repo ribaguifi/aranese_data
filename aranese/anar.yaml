@@ -1,0 +1,105 @@
+verb: anar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - vau
+    - vas
+    - va
+    - vam o anam
+    - vatz o anatz
+    - van
+    passat compausat:
+    - è anat
+    - as anat
+    - a anat
+    - auem anat
+    - auetz anat
+    - an anat
+    imperfècte:
+    - anaua o anava
+    - anaues o anaves
+    - anaue o anave
+    - anàuem o anàvem
+    - anàuetz o anàvetz
+    - anauen o anaven
+    plus-que-perfècte:
+    - auia anat
+    - auies anat
+    - auie anat
+    - auíem anat
+    - auíetz anat
+    - auien anat
+    preterit:
+    - anè
+    - anès o anères
+    - anèc
+    - anèrem
+    - anèretz
+    - anèren
+    preterit anterior:
+    - auí anat
+    - auís anat
+    - auec anat
+    - auérem anat
+    - auéretz anat
+    - auren anat
+    futur:
+    - anarè
+    - anaràs
+    - anarà
+    - anaram
+    - anaratz
+    - anaràn
+    futur anterior:
+    - aurè anat
+    - auràs anat
+    - aurà anat
+    - aurem anat
+    - auretz anat
+    - auràn anat
+  subjunctiu:
+    present:
+    - anaria
+    - anaries
+    - anarie
+    - anaríem
+    - anaríetz
+    - anarien
+    passat compausat:
+    - auria anat
+    - auries anat
+    - aurie anat
+    - auríem anat
+    - auríetz anat
+    - aurien anat
+  imperatiu:
+    present:
+    - vaja
+    - vages
+    - vage
+    - anem
+    - anetz
+    - vagen
+    passat compausat:
+    - aja anat
+    - ages anat
+    - age anat
+    - ajam anat
+    - ajatz anat
+    - agen anat
+    imperfècte:
+    - anèssa
+    - anèsses
+    - anèsse
+    - anèssem
+    - anèssetz
+    - anèssen
+    plus-que-perfècte:
+    - auessa anat
+    - auesses anat
+    - auesse anat
+    - auéssem anat
+    - auéssetz anat
+    - auessen anat
+notes: ''

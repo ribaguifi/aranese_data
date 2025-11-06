@@ -1,0 +1,105 @@
+verb: coar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - coï
+    - coes
+    - coe
+    - coam
+    - coatz
+    - coen
+    passat compausat:
+    - è coat
+    - as coat
+    - a coat
+    - auem coat
+    - auetz coat
+    - an coat
+    imperfècte:
+    - coaua o coava
+    - coaues o coaves
+    - coaue o coave
+    - coàuem o coàvem
+    - coàuetz o coàvetz
+    - coauen o coaven
+    plus-que-perfècte:
+    - auia coat
+    - auies coat
+    - auie coat
+    - auíem coat
+    - auíetz coat
+    - auien coat
+    preterit:
+    - coè
+    - coès o coères
+    - coèc
+    - coèrem
+    - coèretz
+    - coèren
+    preterit anterior:
+    - auí coat
+    - auís coat
+    - auec coat
+    - auérem coat
+    - auéretz coat
+    - auren coat
+    futur:
+    - coarè
+    - coaràs
+    - coarà
+    - coaram
+    - coaratz
+    - coaràn
+    futur anterior:
+    - aurè coat
+    - auràs coat
+    - aurà coat
+    - aurem coat
+    - auretz coat
+    - auràn coat
+  subjunctiu:
+    present:
+    - coaria
+    - coaries
+    - coarie
+    - coaríem
+    - coaríetz
+    - coarien
+    passat compausat:
+    - auria coat
+    - auries coat
+    - aurie coat
+    - auríem coat
+    - auríetz coat
+    - aurien coat
+  imperatiu:
+    present:
+    - coa
+    - coes
+    - coe
+    - coem
+    - coetz
+    - coen
+    passat compausat:
+    - aja coat
+    - ages coat
+    - age coat
+    - ajam coat
+    - ajatz coat
+    - agen coat
+    imperfècte:
+    - coèssa
+    - coèsses
+    - coèsse
+    - coèssem
+    - coèssetz
+    - coèssen
+    plus-que-perfècte:
+    - auessa coat
+    - auesses coat
+    - auesse coat
+    - auéssem coat
+    - auéssetz coat
+    - auessen coat
+notes: ''

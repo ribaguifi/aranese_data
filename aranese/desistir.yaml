@@ -1,0 +1,105 @@
+verb: desistir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desistisqui
+    - desistisses
+    - desistís
+    - desistim
+    - desistitz
+    - desistissen
+    passat compausat:
+    - è desistit
+    - as desistit
+    - a desistit
+    - auem desistit
+    - auetz desistit
+    - an desistit
+    imperfècte:
+    - desistia o desistiva
+    - desisties o desistives
+    - desistie o desistive
+    - desistíem o desistívem
+    - desistíetz o desistívetz
+    - desistien o desistiven
+    plus-que-perfècte:
+    - auia desistit
+    - auies desistit
+    - auie desistit
+    - auíem desistit
+    - auíetz desistit
+    - auien desistit
+    preterit:
+    - desistí
+    - desistís o desistires
+    - desistic
+    - desistírem
+    - desistíretz
+    - desistiren
+    preterit anterior:
+    - auí desistit
+    - auís desistit
+    - auec desistit
+    - auérem desistit
+    - auéretz desistit
+    - auren desistit
+    futur:
+    - desistirè
+    - desistiràs
+    - desistirà
+    - desistiram
+    - desistiratz
+    - desistiràn
+    futur anterior:
+    - aurè desistit
+    - auràs desistit
+    - aurà desistit
+    - aurem desistit
+    - auretz desistit
+    - auràn desistit
+  subjunctiu:
+    present:
+    - desistiria
+    - desistiries
+    - desistirie
+    - desistiríem
+    - desistiríetz
+    - desistirien
+    passat compausat:
+    - auria desistit
+    - auries desistit
+    - aurie desistit
+    - auríem desistit
+    - auríetz desistit
+    - aurien desistit
+  imperatiu:
+    present:
+    - desistisca
+    - desistisques
+    - desistisque
+    - desistigam
+    - desistigatz
+    - desistisquen
+    passat compausat:
+    - aja desistit
+    - ages desistit
+    - age desistit
+    - ajam desistit
+    - ajatz desistit
+    - agen desistit
+    imperfècte:
+    - desistissa
+    - desistisses
+    - desistisse
+    - desistíssem
+    - desistíssetz
+    - desistissen
+    plus-que-perfècte:
+    - auessa desistit
+    - auesses desistit
+    - auesse desistit
+    - auéssem desistit
+    - auéssetz desistit
+    - auessen desistit
+notes: ''

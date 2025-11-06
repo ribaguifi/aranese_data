@@ -1,0 +1,105 @@
+verb: regentar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - regenti
+    - regentes
+    - regente
+    - regentam
+    - regentatz
+    - regenten
+    passat compausat:
+    - è regentat
+    - as regentat
+    - a regentat
+    - auem regentat
+    - auetz regentat
+    - an regentat
+    imperfècte:
+    - regentaua o regentava
+    - regentaues o regentaves
+    - regentaue o regentave
+    - regentàuem o regentàvem
+    - regentàuetz o regentàvetz
+    - regentauen o regentaven
+    plus-que-perfècte:
+    - auia regentat
+    - auies regentat
+    - auie regentat
+    - auíem regentat
+    - auíetz regentat
+    - auien regentat
+    preterit:
+    - regentè
+    - regentès o regentères
+    - regentèc
+    - regentèrem
+    - regentèretz
+    - regentèren
+    preterit anterior:
+    - auí regentat
+    - auís regentat
+    - auec regentat
+    - auérem regentat
+    - auéretz regentat
+    - auren regentat
+    futur:
+    - regentarè
+    - regentaràs
+    - regentarà
+    - regentaram
+    - regentaratz
+    - regentaràn
+    futur anterior:
+    - aurè regentat
+    - auràs regentat
+    - aurà regentat
+    - aurem regentat
+    - auretz regentat
+    - auràn regentat
+  subjunctiu:
+    present:
+    - regentaria
+    - regentaries
+    - regentarie
+    - regentaríem
+    - regentaríetz
+    - regentarien
+    passat compausat:
+    - auria regentat
+    - auries regentat
+    - aurie regentat
+    - auríem regentat
+    - auríetz regentat
+    - aurien regentat
+  imperatiu:
+    present:
+    - regenta
+    - regentes
+    - regente
+    - regentem
+    - regentetz
+    - regenten
+    passat compausat:
+    - aja regentat
+    - ages regentat
+    - age regentat
+    - ajam regentat
+    - ajatz regentat
+    - agen regentat
+    imperfècte:
+    - regentèssa
+    - regentèsses
+    - regentèsse
+    - regentèssem
+    - regentèssetz
+    - regentèssen
+    plus-que-perfècte:
+    - auessa regentat
+    - auesses regentat
+    - auesse regentat
+    - auéssem regentat
+    - auéssetz regentat
+    - auessen regentat
+notes: ''

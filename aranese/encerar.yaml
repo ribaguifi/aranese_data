@@ -1,0 +1,105 @@
+verb: encerar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - enceri
+    - enceres
+    - encere
+    - enceram
+    - enceratz
+    - enceren
+    passat compausat:
+    - è encerat
+    - as encerat
+    - a encerat
+    - auem encerat
+    - auetz encerat
+    - an encerat
+    imperfècte:
+    - enceraua o encerava
+    - enceraues o enceraves
+    - enceraue o encerave
+    - enceràuem o enceràvem
+    - enceràuetz o enceràvetz
+    - encerauen o enceraven
+    plus-que-perfècte:
+    - auia encerat
+    - auies encerat
+    - auie encerat
+    - auíem encerat
+    - auíetz encerat
+    - auien encerat
+    preterit:
+    - encerè
+    - encerès o encerères
+    - encerèc
+    - encerèrem
+    - encerèretz
+    - encerèren
+    preterit anterior:
+    - auí encerat
+    - auís encerat
+    - auec encerat
+    - auérem encerat
+    - auéretz encerat
+    - auren encerat
+    futur:
+    - encerarè
+    - enceraràs
+    - encerarà
+    - enceraram
+    - enceraratz
+    - enceraràn
+    futur anterior:
+    - aurè encerat
+    - auràs encerat
+    - aurà encerat
+    - aurem encerat
+    - auretz encerat
+    - auràn encerat
+  subjunctiu:
+    present:
+    - enceraria
+    - enceraries
+    - encerarie
+    - enceraríem
+    - enceraríetz
+    - encerarien
+    passat compausat:
+    - auria encerat
+    - auries encerat
+    - aurie encerat
+    - auríem encerat
+    - auríetz encerat
+    - aurien encerat
+  imperatiu:
+    present:
+    - encera
+    - enceres
+    - encere
+    - encerem
+    - enceretz
+    - enceren
+    passat compausat:
+    - aja encerat
+    - ages encerat
+    - age encerat
+    - ajam encerat
+    - ajatz encerat
+    - agen encerat
+    imperfècte:
+    - encerèssa
+    - encerèsses
+    - encerèsse
+    - encerèssem
+    - encerèssetz
+    - encerèssen
+    plus-que-perfècte:
+    - auessa encerat
+    - auesses encerat
+    - auesse encerat
+    - auéssem encerat
+    - auéssetz encerat
+    - auessen encerat
+notes: ''

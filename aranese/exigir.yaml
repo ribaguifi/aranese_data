@@ -1,0 +1,105 @@
+verb: exigir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - exigisqui
+    - exigisses
+    - exigís
+    - exigim
+    - exigitz
+    - exigissen
+    passat compausat:
+    - è exigit
+    - as exigit
+    - a exigit
+    - auem exigit
+    - auetz exigit
+    - an exigit
+    imperfècte:
+    - exigia o exigiva
+    - exigies o exigives
+    - exigie o exigive
+    - exigíem o exigívem
+    - exigíetz o exigívetz
+    - exigien o exigiven
+    plus-que-perfècte:
+    - auia exigit
+    - auies exigit
+    - auie exigit
+    - auíem exigit
+    - auíetz exigit
+    - auien exigit
+    preterit:
+    - exigí
+    - exigís o exigires
+    - exigic
+    - exigírem
+    - exigíretz
+    - exigiren
+    preterit anterior:
+    - auí exigit
+    - auís exigit
+    - auec exigit
+    - auérem exigit
+    - auéretz exigit
+    - auren exigit
+    futur:
+    - exigirè
+    - exigiràs
+    - exigirà
+    - exigiram
+    - exigiratz
+    - exigiràn
+    futur anterior:
+    - aurè exigit
+    - auràs exigit
+    - aurà exigit
+    - aurem exigit
+    - auretz exigit
+    - auràn exigit
+  subjunctiu:
+    present:
+    - exigiria
+    - exigiries
+    - exigirie
+    - exigiríem
+    - exigiríetz
+    - exigirien
+    passat compausat:
+    - auria exigit
+    - auries exigit
+    - aurie exigit
+    - auríem exigit
+    - auríetz exigit
+    - aurien exigit
+  imperatiu:
+    present:
+    - exigisca
+    - exigisques
+    - exigisque
+    - exigigam
+    - exigigatz
+    - exigisquen
+    passat compausat:
+    - aja exigit
+    - ages exigit
+    - age exigit
+    - ajam exigit
+    - ajatz exigit
+    - agen exigit
+    imperfècte:
+    - exigissa
+    - exigisses
+    - exigisse
+    - exigíssem
+    - exigíssetz
+    - exigissen
+    plus-que-perfècte:
+    - auessa exigit
+    - auesses exigit
+    - auesse exigit
+    - auéssem exigit
+    - auéssetz exigit
+    - auessen exigit
+notes: ''

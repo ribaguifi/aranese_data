@@ -1,0 +1,105 @@
+verb: ahlamar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ahlami
+    - ahlames
+    - ahlame
+    - ahlamam
+    - ahlamatz
+    - ahlamen
+    passat compausat:
+    - è ahlamat
+    - as ahlamat
+    - a ahlamat
+    - auem ahlamat
+    - auetz ahlamat
+    - an ahlamat
+    imperfècte:
+    - ahlamaua o ahlamava
+    - ahlamaues o ahlamaves
+    - ahlamaue o ahlamave
+    - ahlamàuem o ahlamàvem
+    - ahlamàuetz o ahlamàvetz
+    - ahlamauen o ahlamaven
+    plus-que-perfècte:
+    - auia ahlamat
+    - auies ahlamat
+    - auie ahlamat
+    - auíem ahlamat
+    - auíetz ahlamat
+    - auien ahlamat
+    preterit:
+    - ahlamè
+    - ahlamès o ahlamères
+    - ahlamèc
+    - ahlamèrem
+    - ahlamèretz
+    - ahlamèren
+    preterit anterior:
+    - auí ahlamat
+    - auís ahlamat
+    - auec ahlamat
+    - auérem ahlamat
+    - auéretz ahlamat
+    - auren ahlamat
+    futur:
+    - ahlamarè
+    - ahlamaràs
+    - ahlamarà
+    - ahlamaram
+    - ahlamaratz
+    - ahlamaràn
+    futur anterior:
+    - aurè ahlamat
+    - auràs ahlamat
+    - aurà ahlamat
+    - aurem ahlamat
+    - auretz ahlamat
+    - auràn ahlamat
+  subjunctiu:
+    present:
+    - ahlamaria
+    - ahlamaries
+    - ahlamarie
+    - ahlamaríem
+    - ahlamaríetz
+    - ahlamarien
+    passat compausat:
+    - auria ahlamat
+    - auries ahlamat
+    - aurie ahlamat
+    - auríem ahlamat
+    - auríetz ahlamat
+    - aurien ahlamat
+  imperatiu:
+    present:
+    - ahlama
+    - ahlames
+    - ahlame
+    - ahlamem
+    - ahlametz
+    - ahlamen
+    passat compausat:
+    - aja ahlamat
+    - ages ahlamat
+    - age ahlamat
+    - ajam ahlamat
+    - ajatz ahlamat
+    - agen ahlamat
+    imperfècte:
+    - ahlamèssa
+    - ahlamèsses
+    - ahlamèsse
+    - ahlamèssem
+    - ahlamèssetz
+    - ahlamèssen
+    plus-que-perfècte:
+    - auessa ahlamat
+    - auesses ahlamat
+    - auesse ahlamat
+    - auéssem ahlamat
+    - auéssetz ahlamat
+    - auessen ahlamat
+notes: ''

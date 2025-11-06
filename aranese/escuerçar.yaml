@@ -1,0 +1,105 @@
+verb: escuerçar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - escuerci
+    - escuerces
+    - escuerce
+    - escuerçam
+    - escuerçatz
+    - escuercen
+    passat compausat:
+    - è escuerçat
+    - as escuerçat
+    - a escuerçat
+    - auem escuerçat
+    - auetz escuerçat
+    - an escuerçat
+    imperfècte:
+    - escuerçaua o escuerçava
+    - escuerçaues o escuerçaves
+    - escuerçaue o escuerçave
+    - escuerçàuem o escuerçàvem
+    - escuerçàuetz o escuerçàvetz
+    - escuerçauen o escuerçaven
+    plus-que-perfècte:
+    - auia escuerçat
+    - auies escuerçat
+    - auie escuerçat
+    - auíem escuerçat
+    - auíetz escuerçat
+    - auien escuerçat
+    preterit:
+    - escuercè
+    - escuercès o escuercères
+    - escuercèc
+    - escuercèrem
+    - escuercèretz
+    - escuercèren
+    preterit anterior:
+    - auí escuerçat
+    - auís escuerçat
+    - auec escuerçat
+    - auérem escuerçat
+    - auéretz escuerçat
+    - auren escuerçat
+    futur:
+    - escuerçarè
+    - escuerçaràs
+    - escuerçarà
+    - escuerçaram
+    - escuerçaratz
+    - escuerçaràn
+    futur anterior:
+    - aurè escuerçat
+    - auràs escuerçat
+    - aurà escuerçat
+    - aurem escuerçat
+    - auretz escuerçat
+    - auràn escuerçat
+  subjunctiu:
+    present:
+    - escuerçaria
+    - escuerçaries
+    - escuerçarie
+    - escuerçaríem
+    - escuerçaríetz
+    - escuerçarien
+    passat compausat:
+    - auria escuerçat
+    - auries escuerçat
+    - aurie escuerçat
+    - auríem escuerçat
+    - auríetz escuerçat
+    - aurien escuerçat
+  imperatiu:
+    present:
+    - escuerça
+    - escuerces
+    - escuerce
+    - escuercem
+    - escuercetz
+    - escuercen
+    passat compausat:
+    - aja escuerçat
+    - ages escuerçat
+    - age escuerçat
+    - ajam escuerçat
+    - ajatz escuerçat
+    - agen escuerçat
+    imperfècte:
+    - escuercèssa
+    - escuercèsses
+    - escuercèsse
+    - escuercèssem
+    - escuercèssetz
+    - escuercèssen
+    plus-que-perfècte:
+    - auessa escuerçat
+    - auesses escuerçat
+    - auesse escuerçat
+    - auéssem escuerçat
+    - auéssetz escuerçat
+    - auessen escuerçat
+notes: ''

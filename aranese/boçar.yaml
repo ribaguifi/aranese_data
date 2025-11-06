@@ -1,0 +1,105 @@
+verb: boçar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - boci
+    - boces
+    - boce
+    - boçam
+    - boçatz
+    - bocen
+    passat compausat:
+    - è boçat
+    - as boçat
+    - a boçat
+    - auem boçat
+    - auetz boçat
+    - an boçat
+    imperfècte:
+    - boçaua o boçava
+    - boçaues o boçaves
+    - boçaue o boçave
+    - boçàuem o boçàvem
+    - boçàuetz o boçàvetz
+    - boçauen o boçaven
+    plus-que-perfècte:
+    - auia boçat
+    - auies boçat
+    - auie boçat
+    - auíem boçat
+    - auíetz boçat
+    - auien boçat
+    preterit:
+    - bocè
+    - bocès o bocères
+    - bocèc
+    - bocèrem
+    - bocèretz
+    - bocèren
+    preterit anterior:
+    - auí boçat
+    - auís boçat
+    - auec boçat
+    - auérem boçat
+    - auéretz boçat
+    - auren boçat
+    futur:
+    - boçarè
+    - boçaràs
+    - boçarà
+    - boçaram
+    - boçaratz
+    - boçaràn
+    futur anterior:
+    - aurè boçat
+    - auràs boçat
+    - aurà boçat
+    - aurem boçat
+    - auretz boçat
+    - auràn boçat
+  subjunctiu:
+    present:
+    - boçaria
+    - boçaries
+    - boçarie
+    - boçaríem
+    - boçaríetz
+    - boçarien
+    passat compausat:
+    - auria boçat
+    - auries boçat
+    - aurie boçat
+    - auríem boçat
+    - auríetz boçat
+    - aurien boçat
+  imperatiu:
+    present:
+    - boça
+    - boces
+    - boce
+    - bocem
+    - bocetz
+    - bocen
+    passat compausat:
+    - aja boçat
+    - ages boçat
+    - age boçat
+    - ajam boçat
+    - ajatz boçat
+    - agen boçat
+    imperfècte:
+    - bocèssa
+    - bocèsses
+    - bocèsse
+    - bocèssem
+    - bocèssetz
+    - bocèssen
+    plus-que-perfècte:
+    - auessa boçat
+    - auesses boçat
+    - auesse boçat
+    - auéssem boçat
+    - auéssetz boçat
+    - auessen boçat
+notes: ''

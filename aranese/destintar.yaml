@@ -1,0 +1,105 @@
+verb: destintar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - destinti
+    - destintes
+    - destinte
+    - destintam
+    - destintatz
+    - destinten
+    passat compausat:
+    - è destintat
+    - as destintat
+    - a destintat
+    - auem destintat
+    - auetz destintat
+    - an destintat
+    imperfècte:
+    - destintaua o destintava
+    - destintaues o destintaves
+    - destintaue o destintave
+    - destintàuem o destintàvem
+    - destintàuetz o destintàvetz
+    - destintauen o destintaven
+    plus-que-perfècte:
+    - auia destintat
+    - auies destintat
+    - auie destintat
+    - auíem destintat
+    - auíetz destintat
+    - auien destintat
+    preterit:
+    - destintè
+    - destintès o destintères
+    - destintèc
+    - destintèrem
+    - destintèretz
+    - destintèren
+    preterit anterior:
+    - auí destintat
+    - auís destintat
+    - auec destintat
+    - auérem destintat
+    - auéretz destintat
+    - auren destintat
+    futur:
+    - destintarè
+    - destintaràs
+    - destintarà
+    - destintaram
+    - destintaratz
+    - destintaràn
+    futur anterior:
+    - aurè destintat
+    - auràs destintat
+    - aurà destintat
+    - aurem destintat
+    - auretz destintat
+    - auràn destintat
+  subjunctiu:
+    present:
+    - destintaria
+    - destintaries
+    - destintarie
+    - destintaríem
+    - destintaríetz
+    - destintarien
+    passat compausat:
+    - auria destintat
+    - auries destintat
+    - aurie destintat
+    - auríem destintat
+    - auríetz destintat
+    - aurien destintat
+  imperatiu:
+    present:
+    - destinta
+    - destintes
+    - destinte
+    - destintem
+    - destintetz
+    - destinten
+    passat compausat:
+    - aja destintat
+    - ages destintat
+    - age destintat
+    - ajam destintat
+    - ajatz destintat
+    - agen destintat
+    imperfècte:
+    - destintèssa
+    - destintèsses
+    - destintèsse
+    - destintèssem
+    - destintèssetz
+    - destintèssen
+    plus-que-perfècte:
+    - auessa destintat
+    - auesses destintat
+    - auesse destintat
+    - auéssem destintat
+    - auéssetz destintat
+    - auessen destintat
+notes: ''

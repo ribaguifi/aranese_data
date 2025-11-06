@@ -1,0 +1,105 @@
+verb: interrómper
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - interrompi
+    - interrompes
+    - interromp
+    - interrompem
+    - interrompetz
+    - interrompen
+    passat compausat:
+    - è interromput
+    - as interromput
+    - a interromput
+    - auem interromput
+    - auetz interromput
+    - an interromput
+    imperfècte:
+    - interrompia o interrompeva
+    - interrompies o interrompeves
+    - interrompie o interrompeve
+    - interrompíem o interrompévem
+    - interrompíetz o interrompévetz
+    - interrompien o interrompeven
+    plus-que-perfècte:
+    - auia interromput
+    - auies interromput
+    - auie interromput
+    - auíem interromput
+    - auíetz interromput
+    - auien interromput
+    preterit:
+    - interrompí
+    - interrompís o interromperes
+    - interrompec
+    - interrompérem
+    - interrompéretz
+    - interrompéren
+    preterit anterior:
+    - auí interromput
+    - auís interromput
+    - auec interromput
+    - auérem interromput
+    - auéretz interromput
+    - auren interromput
+    futur:
+    - interromperè
+    - interromperàs
+    - interromperà
+    - interromperam
+    - interromperatz
+    - interromperàn
+    futur anterior:
+    - aurè interromput
+    - auràs interromput
+    - aurà interromput
+    - aurem interromput
+    - auretz interromput
+    - auràn interromput
+  subjunctiu:
+    present:
+    - interromperia
+    - interromperies
+    - interromperie
+    - interromperíem
+    - interromperíetz
+    - interromperien
+    passat compausat:
+    - auria interromput
+    - auries interromput
+    - aurie interromput
+    - auríem interromput
+    - auríetz interromput
+    - aurien interromput
+  imperatiu:
+    present:
+    - interrompa
+    - interrompes
+    - interrompe
+    - interrompam
+    - interrompatz
+    - interrompen
+    passat compausat:
+    - aja interromput
+    - ages interromput
+    - age interromput
+    - ajam interromput
+    - ajatz interromput
+    - agen interromput
+    imperfècte:
+    - interrompessa
+    - interrompesses
+    - interrompesse
+    - interrompéssem
+    - interrompéssetz
+    - interrompessen
+    plus-que-perfècte:
+    - auessa interromput
+    - auesses interromput
+    - auesse interromput
+    - auéssem interromput
+    - auéssetz interromput
+    - auessen interromput
+notes: ''

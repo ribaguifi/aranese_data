@@ -1,0 +1,105 @@
+verb: desmarcar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desmarqui
+    - desmarques
+    - desmarque
+    - desmarcam
+    - desmarcatz
+    - desmarquen
+    passat compausat:
+    - è desmarcat
+    - as desmarcat
+    - a desmarcat
+    - auem desmarcat
+    - auetz desmarcat
+    - an desmarcat
+    imperfècte:
+    - desmarcaua o desmarcava
+    - desmarcaues o desmarcaves
+    - desmarcaue o desmarcave
+    - desmarcàuem o desmarcàvem
+    - desmarcàuetz o desmarcàvetz
+    - desmarcauen o desmarcaven
+    plus-que-perfècte:
+    - auia desmarcat
+    - auies desmarcat
+    - auie desmarcat
+    - auíem desmarcat
+    - auíetz desmarcat
+    - auien desmarcat
+    preterit:
+    - desmarquè
+    - desmarquès o desmarquères
+    - desmarquèc
+    - desmarquèrem
+    - desmarquèretz
+    - desmarquèren
+    preterit anterior:
+    - auí desmarcat
+    - auís desmarcat
+    - auec desmarcat
+    - auérem desmarcat
+    - auéretz desmarcat
+    - auren desmarcat
+    futur:
+    - desmarcarè
+    - desmarcaràs
+    - desmarcarà
+    - desmarcaram
+    - desmarcaratz
+    - desmarcaràn
+    futur anterior:
+    - aurè desmarcat
+    - auràs desmarcat
+    - aurà desmarcat
+    - aurem desmarcat
+    - auretz desmarcat
+    - auràn desmarcat
+  subjunctiu:
+    present:
+    - desmarcaria
+    - desmarcaries
+    - desmarcarie
+    - desmarcaríem
+    - desmarcaríetz
+    - desmarcarien
+    passat compausat:
+    - auria desmarcat
+    - auries desmarcat
+    - aurie desmarcat
+    - auríem desmarcat
+    - auríetz desmarcat
+    - aurien desmarcat
+  imperatiu:
+    present:
+    - desmarca
+    - desmarques
+    - desmarque
+    - desmarquem
+    - desmarquetz
+    - desmarquen
+    passat compausat:
+    - aja desmarcat
+    - ages desmarcat
+    - age desmarcat
+    - ajam desmarcat
+    - ajatz desmarcat
+    - agen desmarcat
+    imperfècte:
+    - desmarquèssa
+    - desmarquèsses
+    - desmarquèsse
+    - desmarquèssem
+    - desmarquèssetz
+    - desmarquèssen
+    plus-que-perfècte:
+    - auessa desmarcat
+    - auesses desmarcat
+    - auesse desmarcat
+    - auéssem desmarcat
+    - auéssetz desmarcat
+    - auessen desmarcat
+notes: ''

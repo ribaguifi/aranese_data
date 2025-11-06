@@ -1,0 +1,105 @@
+verb: encuedar-se
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - m' encuedi
+    - t' encuedes
+    - s' encuede
+    - mos encuedam
+    - vos encuedatz
+    - s' encueden
+    passat compausat:
+    - m' è encuedat
+    - t' as encuedat
+    - s' a encuedat
+    - mos auem encuedat
+    - vos auetz encuedat
+    - s' an encuedat
+    imperfècte:
+    - m' encuedaua o encuedava
+    - t' encuedaues o encuedaves
+    - s' encuedaue o encuedave
+    - mos encuedàuem o encuedàvem
+    - vos encuedàuetz o encuedàvetz
+    - s' encuedauen o encuedaven
+    plus-que-perfècte:
+    - m' auia encuedat
+    - t' auies encuedat
+    - s' auie encuedat
+    - mos auíem encuedat
+    - vos auíetz encuedat
+    - s' auien encuedat
+    preterit:
+    - m' encuedè
+    - t' encuedès o encuedères
+    - s' encuedèc
+    - mos encuedèrem
+    - vos encuedèretz
+    - s' encuedèren
+    preterit anterior:
+    - m' auí encuedat
+    - t' auís encuedat
+    - s' auec encuedat
+    - mos auérem encuedat
+    - vos auéretz encuedat
+    - s' auren encuedat
+    futur:
+    - m' encuedarè
+    - t' encuedaràs
+    - s' encuedarà
+    - mos encuedaram
+    - vos encuedaratz
+    - s' encuedaràn
+    futur anterior:
+    - m' aurè encuedat
+    - t' auràs encuedat
+    - s' aurà encuedat
+    - mos aurem encuedat
+    - vos auretz encuedat
+    - s' auràn encuedat
+  subjunctiu:
+    present:
+    - m' encuedaria
+    - t' encuedaries
+    - s' encuedarie
+    - mos encuedaríem
+    - vos encuedaríetz
+    - s' encuedarien
+    passat compausat:
+    - m' auria encuedat
+    - t' auries encuedat
+    - s' aurie encuedat
+    - mos auríem encuedat
+    - vos auríetz encuedat
+    - s' aurien encuedat
+  imperatiu:
+    present:
+    - m' encueda
+    - t' encuedes
+    - s' encuede
+    - mos encuedem
+    - vos encuedetz
+    - s' encueden
+    passat compausat:
+    - m' aja encuedat
+    - t' ages encuedat
+    - s' age encuedat
+    - mos ajam encuedat
+    - vos ajatz encuedat
+    - s' agen encuedat
+    imperfècte:
+    - m' encuedèssa
+    - t' encuedèsses
+    - s' encuedèsse
+    - mos encuedèssem
+    - vos encuedèssetz
+    - s' encuedèssen
+    plus-que-perfècte:
+    - m' auessa encuedat
+    - t' auesses encuedat
+    - s' auesse encuedat
+    - mos auéssem encuedat
+    - vos auéssetz encuedat
+    - s' auessen encuedat
+notes: ''

@@ -1,0 +1,105 @@
+verb: predestinar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - predestini
+    - predestines
+    - predestine
+    - predestinam
+    - predestinatz
+    - predestinen
+    passat compausat:
+    - è predestinat
+    - as predestinat
+    - a predestinat
+    - auem predestinat
+    - auetz predestinat
+    - an predestinat
+    imperfècte:
+    - predestinaua o predestinava
+    - predestinaues o predestinaves
+    - predestinaue o predestinave
+    - predestinàuem o predestinàvem
+    - predestinàuetz o predestinàvetz
+    - predestinauen o predestinaven
+    plus-que-perfècte:
+    - auia predestinat
+    - auies predestinat
+    - auie predestinat
+    - auíem predestinat
+    - auíetz predestinat
+    - auien predestinat
+    preterit:
+    - predestinè
+    - predestinès o predestinères
+    - predestinèc
+    - predestinèrem
+    - predestinèretz
+    - predestinèren
+    preterit anterior:
+    - auí predestinat
+    - auís predestinat
+    - auec predestinat
+    - auérem predestinat
+    - auéretz predestinat
+    - auren predestinat
+    futur:
+    - predestinarè
+    - predestinaràs
+    - predestinarà
+    - predestinaram
+    - predestinaratz
+    - predestinaràn
+    futur anterior:
+    - aurè predestinat
+    - auràs predestinat
+    - aurà predestinat
+    - aurem predestinat
+    - auretz predestinat
+    - auràn predestinat
+  subjunctiu:
+    present:
+    - predestinaria
+    - predestinaries
+    - predestinarie
+    - predestinaríem
+    - predestinaríetz
+    - predestinarien
+    passat compausat:
+    - auria predestinat
+    - auries predestinat
+    - aurie predestinat
+    - auríem predestinat
+    - auríetz predestinat
+    - aurien predestinat
+  imperatiu:
+    present:
+    - predestina
+    - predestines
+    - predestine
+    - predestinem
+    - predestinetz
+    - predestinen
+    passat compausat:
+    - aja predestinat
+    - ages predestinat
+    - age predestinat
+    - ajam predestinat
+    - ajatz predestinat
+    - agen predestinat
+    imperfècte:
+    - predestinèssa
+    - predestinèsses
+    - predestinèsse
+    - predestinèssem
+    - predestinèssetz
+    - predestinèssen
+    plus-que-perfècte:
+    - auessa predestinat
+    - auesses predestinat
+    - auesse predestinat
+    - auéssem predestinat
+    - auéssetz predestinat
+    - auessen predestinat
+notes: ''

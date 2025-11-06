@@ -1,0 +1,105 @@
+verb: empodoar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - empodoï
+    - empodoes
+    - empodoe
+    - empodoam
+    - empodoatz
+    - empodoen
+    passat compausat:
+    - è empodoat
+    - as empodoat
+    - a empodoat
+    - auem empodoat
+    - auetz empodoat
+    - an empodoat
+    imperfècte:
+    - empodoaua o empodoava
+    - empodoaues o empodoaves
+    - empodoaue o empodoave
+    - empodoàuem o empodoàvem
+    - empodoàuetz o empodoàvetz
+    - empodoauen o empodoaven
+    plus-que-perfècte:
+    - auia empodoat
+    - auies empodoat
+    - auie empodoat
+    - auíem empodoat
+    - auíetz empodoat
+    - auien empodoat
+    preterit:
+    - empodoè
+    - empodoès o empodoères
+    - empodoèc
+    - empodoèrem
+    - empodoèretz
+    - empodoèren
+    preterit anterior:
+    - auí empodoat
+    - auís empodoat
+    - auec empodoat
+    - auérem empodoat
+    - auéretz empodoat
+    - auren empodoat
+    futur:
+    - empodoarè
+    - empodoaràs
+    - empodoarà
+    - empodoaram
+    - empodoaratz
+    - empodoaràn
+    futur anterior:
+    - aurè empodoat
+    - auràs empodoat
+    - aurà empodoat
+    - aurem empodoat
+    - auretz empodoat
+    - auràn empodoat
+  subjunctiu:
+    present:
+    - empodoaria
+    - empodoaries
+    - empodoarie
+    - empodoaríem
+    - empodoaríetz
+    - empodoarien
+    passat compausat:
+    - auria empodoat
+    - auries empodoat
+    - aurie empodoat
+    - auríem empodoat
+    - auríetz empodoat
+    - aurien empodoat
+  imperatiu:
+    present:
+    - empodoa
+    - empodoes
+    - empodoe
+    - empodoem
+    - empodoetz
+    - empodoen
+    passat compausat:
+    - aja empodoat
+    - ages empodoat
+    - age empodoat
+    - ajam empodoat
+    - ajatz empodoat
+    - agen empodoat
+    imperfècte:
+    - empodoèssa
+    - empodoèsses
+    - empodoèsse
+    - empodoèssem
+    - empodoèssetz
+    - empodoèssen
+    plus-que-perfècte:
+    - auessa empodoat
+    - auesses empodoat
+    - auesse empodoat
+    - auéssem empodoat
+    - auéssetz empodoat
+    - auessen empodoat
+notes: ''

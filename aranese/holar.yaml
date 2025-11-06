@@ -1,0 +1,105 @@
+verb: holar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - holi
+    - holes
+    - hole
+    - holam
+    - holatz
+    - holen
+    passat compausat:
+    - è holat
+    - as holat
+    - a holat
+    - auem holat
+    - auetz holat
+    - an holat
+    imperfècte:
+    - holaua o holava
+    - holaues o holaves
+    - holaue o holave
+    - holàuem o holàvem
+    - holàuetz o holàvetz
+    - holauen o holaven
+    plus-que-perfècte:
+    - auia holat
+    - auies holat
+    - auie holat
+    - auíem holat
+    - auíetz holat
+    - auien holat
+    preterit:
+    - holè
+    - holès o holères
+    - holèc
+    - holèrem
+    - holèretz
+    - holèren
+    preterit anterior:
+    - auí holat
+    - auís holat
+    - auec holat
+    - auérem holat
+    - auéretz holat
+    - auren holat
+    futur:
+    - holarè
+    - holaràs
+    - holarà
+    - holaram
+    - holaratz
+    - holaràn
+    futur anterior:
+    - aurè holat
+    - auràs holat
+    - aurà holat
+    - aurem holat
+    - auretz holat
+    - auràn holat
+  subjunctiu:
+    present:
+    - holaria
+    - holaries
+    - holarie
+    - holaríem
+    - holaríetz
+    - holarien
+    passat compausat:
+    - auria holat
+    - auries holat
+    - aurie holat
+    - auríem holat
+    - auríetz holat
+    - aurien holat
+  imperatiu:
+    present:
+    - hola
+    - holes
+    - hole
+    - holem
+    - holetz
+    - holen
+    passat compausat:
+    - aja holat
+    - ages holat
+    - age holat
+    - ajam holat
+    - ajatz holat
+    - agen holat
+    imperfècte:
+    - holèssa
+    - holèsses
+    - holèsse
+    - holèssem
+    - holèssetz
+    - holèssen
+    plus-que-perfècte:
+    - auessa holat
+    - auesses holat
+    - auesse holat
+    - auéssem holat
+    - auéssetz holat
+    - auessen holat
+notes: ''

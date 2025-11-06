@@ -1,0 +1,105 @@
+verb: arrengar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - arrengui
+    - arrengues
+    - arrengue
+    - arrengam
+    - arrengatz
+    - arrenguen
+    passat compausat:
+    - è arrengat
+    - as arrengat
+    - a arrengat
+    - auem arrengat
+    - auetz arrengat
+    - an arrengat
+    imperfècte:
+    - arrengaua o arrengava
+    - arrengaues o arrengaves
+    - arrengaue o arrengave
+    - arrengàuem o arrengàvem
+    - arrengàuetz o arrengàvetz
+    - arrengauen o arrengaven
+    plus-que-perfècte:
+    - auia arrengat
+    - auies arrengat
+    - auie arrengat
+    - auíem arrengat
+    - auíetz arrengat
+    - auien arrengat
+    preterit:
+    - arrenguè
+    - arrenguès o arrenguères
+    - arrenguèc
+    - arrenguèrem
+    - arrenguèretz
+    - arrenguèren
+    preterit anterior:
+    - auí arrengat
+    - auís arrengat
+    - auec arrengat
+    - auérem arrengat
+    - auéretz arrengat
+    - auren arrengat
+    futur:
+    - arrengarè
+    - arrengaràs
+    - arrengarà
+    - arrengaram
+    - arrengaratz
+    - arrengaràn
+    futur anterior:
+    - aurè arrengat
+    - auràs arrengat
+    - aurà arrengat
+    - aurem arrengat
+    - auretz arrengat
+    - auràn arrengat
+  subjunctiu:
+    present:
+    - arrengaria
+    - arrengaries
+    - arrengarie
+    - arrengaríem
+    - arrengaríetz
+    - arrengarien
+    passat compausat:
+    - auria arrengat
+    - auries arrengat
+    - aurie arrengat
+    - auríem arrengat
+    - auríetz arrengat
+    - aurien arrengat
+  imperatiu:
+    present:
+    - arrenga
+    - arrengues
+    - arrengue
+    - arrenguem
+    - arrenguetz
+    - arrenguen
+    passat compausat:
+    - aja arrengat
+    - ages arrengat
+    - age arrengat
+    - ajam arrengat
+    - ajatz arrengat
+    - agen arrengat
+    imperfècte:
+    - arrenguèssa
+    - arrenguèsses
+    - arrenguèsse
+    - arrenguèssem
+    - arrenguèssetz
+    - arrenguèssen
+    plus-que-perfècte:
+    - auessa arrengat
+    - auesses arrengat
+    - auesse arrengat
+    - auéssem arrengat
+    - auéssetz arrengat
+    - auessen arrengat
+notes: ''

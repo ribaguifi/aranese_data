@@ -1,0 +1,105 @@
+verb: desculpar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desculpi
+    - desculpes
+    - desculpe
+    - desculpam
+    - desculpatz
+    - desculpen
+    passat compausat:
+    - è desculpat
+    - as desculpat
+    - a desculpat
+    - auem desculpat
+    - auetz desculpat
+    - an desculpat
+    imperfècte:
+    - desculpaua o desculpava
+    - desculpaues o desculpaves
+    - desculpaue o desculpave
+    - desculpàuem o desculpàvem
+    - desculpàuetz o desculpàvetz
+    - desculpauen o desculpaven
+    plus-que-perfècte:
+    - auia desculpat
+    - auies desculpat
+    - auie desculpat
+    - auíem desculpat
+    - auíetz desculpat
+    - auien desculpat
+    preterit:
+    - desculpè
+    - desculpès o desculpères
+    - desculpèc
+    - desculpèrem
+    - desculpèretz
+    - desculpèren
+    preterit anterior:
+    - auí desculpat
+    - auís desculpat
+    - auec desculpat
+    - auérem desculpat
+    - auéretz desculpat
+    - auren desculpat
+    futur:
+    - desculparè
+    - desculparàs
+    - desculparà
+    - desculparam
+    - desculparatz
+    - desculparàn
+    futur anterior:
+    - aurè desculpat
+    - auràs desculpat
+    - aurà desculpat
+    - aurem desculpat
+    - auretz desculpat
+    - auràn desculpat
+  subjunctiu:
+    present:
+    - desculparia
+    - desculparies
+    - desculparie
+    - desculparíem
+    - desculparíetz
+    - desculparien
+    passat compausat:
+    - auria desculpat
+    - auries desculpat
+    - aurie desculpat
+    - auríem desculpat
+    - auríetz desculpat
+    - aurien desculpat
+  imperatiu:
+    present:
+    - desculpa
+    - desculpes
+    - desculpe
+    - desculpem
+    - desculpetz
+    - desculpen
+    passat compausat:
+    - aja desculpat
+    - ages desculpat
+    - age desculpat
+    - ajam desculpat
+    - ajatz desculpat
+    - agen desculpat
+    imperfècte:
+    - desculpèssa
+    - desculpèsses
+    - desculpèsse
+    - desculpèssem
+    - desculpèssetz
+    - desculpèssen
+    plus-que-perfècte:
+    - auessa desculpat
+    - auesses desculpat
+    - auesse desculpat
+    - auéssem desculpat
+    - auéssetz desculpat
+    - auessen desculpat
+notes: ''

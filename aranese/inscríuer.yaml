@@ -1,0 +1,105 @@
+verb: inscríuer
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - inscriui
+    - inscriues
+    - inscriu
+    - inscriuem
+    - inscriuetz
+    - inscriuen
+    passat compausat:
+    - è inscrit
+    - as inscrit
+    - a inscrit
+    - auem inscrit
+    - auetz inscrit
+    - an inscrit
+    imperfècte:
+    - inscriuia o inscriveva
+    - inscriuies o inscriveves
+    - inscriuie o inscriveve
+    - inscriuíem o inscrivévem
+    - inscriuíetz o inscrivévetz
+    - inscriuien o inscriveven
+    plus-que-perfècte:
+    - auia inscrit
+    - auies inscrit
+    - auie inscrit
+    - auíem inscrit
+    - auíetz inscrit
+    - auien inscrit
+    preterit:
+    - inscriuí
+    - inscriuís o inscriueres
+    - inscriuec
+    - inscriuérem
+    - inscriuéretz
+    - inscriueren
+    preterit anterior:
+    - auí inscrit
+    - auís inscrit
+    - auec inscrit
+    - auérem inscrit
+    - auéretz inscrit
+    - auren inscrit
+    futur:
+    - inscriuerè
+    - inscriueràs
+    - inscriuerà
+    - inscriueram
+    - inscriueratz
+    - inscriueràn
+    futur anterior:
+    - aurè inscrit
+    - auràs inscrit
+    - aurà inscrit
+    - aurem inscrit
+    - auretz inscrit
+    - auràn inscrit
+  subjunctiu:
+    present:
+    - inscriueria
+    - inscriueries
+    - inscriuerie
+    - inscriueríem
+    - inscriueríetz
+    - inscriuerien
+    passat compausat:
+    - auria inscrit
+    - auries inscrit
+    - aurie inscrit
+    - auríem inscrit
+    - auríetz inscrit
+    - aurien inscrit
+  imperatiu:
+    present:
+    - inscriua o inscriga
+    - inscriues o inscrigues
+    - inscriue o inscrigue
+    - inscriuam o inscrigam
+    - inscriuatz o inscrigatz
+    - inscriuen o inscriguen
+    passat compausat:
+    - aja inscrit
+    - ages inscrit
+    - age inscrit
+    - ajam inscrit
+    - ajatz inscrit
+    - agen inscrit
+    imperfècte:
+    - inscriuessa
+    - inscriuesses
+    - inscriuesse
+    - inscriuéssem
+    - inscriuéssetz
+    - inscriuessen
+    plus-que-perfècte:
+    - auessa inscrit
+    - auesses inscrit
+    - auesse inscrit
+    - auéssem inscrit
+    - auéssetz inscrit
+    - auessen inscrit
+notes: ''

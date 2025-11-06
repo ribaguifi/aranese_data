@@ -1,0 +1,105 @@
+verb: corrómper
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - corrompi
+    - corrompes
+    - corromp
+    - corrompem
+    - corrompetz
+    - corrompen
+    passat compausat:
+    - è corromput
+    - as corromput
+    - a corromput
+    - auem corromput
+    - auetz corromput
+    - an corromput
+    imperfècte:
+    - corrompia o corrompeva
+    - corrompies o corrompeves
+    - corrompie o corrompeve
+    - corrompíem o corrompévem
+    - corrompíetz o corrompévetz
+    - corrompien o corrompeven
+    plus-que-perfècte:
+    - auia corromput
+    - auies corromput
+    - auie corromput
+    - auíem corromput
+    - auíetz corromput
+    - auien corromput
+    preterit:
+    - corrompí
+    - corrompís o corromperes
+    - corrompec
+    - corrompérem
+    - corrompéretz
+    - corrompéren
+    preterit anterior:
+    - auí corromput
+    - auís corromput
+    - auec corromput
+    - auérem corromput
+    - auéretz corromput
+    - auren corromput
+    futur:
+    - corromperè
+    - corromperàs
+    - corromperà
+    - corromperam
+    - corromperatz
+    - corromperàn
+    futur anterior:
+    - aurè corromput
+    - auràs corromput
+    - aurà corromput
+    - aurem corromput
+    - auretz corromput
+    - auràn corromput
+  subjunctiu:
+    present:
+    - corromperia
+    - corromperies
+    - corromperie
+    - corromperíem
+    - corromperíetz
+    - corromperien
+    passat compausat:
+    - auria corromput
+    - auries corromput
+    - aurie corromput
+    - auríem corromput
+    - auríetz corromput
+    - aurien corromput
+  imperatiu:
+    present:
+    - corrompa
+    - corrompes
+    - corrompe
+    - corrompam
+    - corrompatz
+    - corrompen
+    passat compausat:
+    - aja corromput
+    - ages corromput
+    - age corromput
+    - ajam corromput
+    - ajatz corromput
+    - agen corromput
+    imperfècte:
+    - corrompessa
+    - corrompesses
+    - corrompesse
+    - corrompéssem
+    - corrompéssetz
+    - corrompessen
+    plus-que-perfècte:
+    - auessa corromput
+    - auesses corromput
+    - auesse corromput
+    - auéssem corromput
+    - auéssetz corromput
+    - auessen corromput
+notes: ''

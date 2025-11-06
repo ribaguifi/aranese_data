@@ -1,0 +1,105 @@
+verb: udolar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - udòli
+    - udòles
+    - udòle
+    - udolam
+    - udolatz
+    - udòlen
+    passat compausat:
+    - è udolat
+    - as udolat
+    - a udolat
+    - auem udolat
+    - auetz udolat
+    - an udolat
+    imperfècte:
+    - udolaua o udolava
+    - udolaues o udolaves
+    - udolaue o udolave
+    - udolàuem o udolàvem
+    - udolàuetz o udolàvetz
+    - udolauen o udolaven
+    plus-que-perfècte:
+    - auia udolat
+    - auies udolat
+    - auie udolat
+    - auíem udolat
+    - auíetz udolat
+    - auien udolat
+    preterit:
+    - udolè
+    - udolès o udolères
+    - udolèc
+    - udolèrem
+    - udolèretz
+    - udolèren
+    preterit anterior:
+    - auí udolat
+    - auís udolat
+    - auec udolat
+    - auérem udolat
+    - auéretz udolat
+    - auren udolat
+    futur:
+    - udolarè
+    - udolaràs
+    - udolarà
+    - udolaram
+    - udolaratz
+    - udolaràn
+    futur anterior:
+    - aurè udolat
+    - auràs udolat
+    - aurà udolat
+    - aurem udolat
+    - auretz udolat
+    - auràn udolat
+  subjunctiu:
+    present:
+    - udolaria
+    - udolaries
+    - udolarie
+    - udolaríem
+    - udolaríetz
+    - udolarien
+    passat compausat:
+    - auria udolat
+    - auries udolat
+    - aurie udolat
+    - auríem udolat
+    - auríetz udolat
+    - aurien udolat
+  imperatiu:
+    present:
+    - udòla
+    - udòles
+    - udòle
+    - udolem
+    - udoletz
+    - udòlen
+    passat compausat:
+    - aja udolat
+    - ages udolat
+    - age udolat
+    - ajam udolat
+    - ajatz udolat
+    - agen udolat
+    imperfècte:
+    - udolèssa
+    - udolèsses
+    - udolèsse
+    - udolèssem
+    - udolèssetz
+    - udolèssen
+    plus-que-perfècte:
+    - auessa udolat
+    - auesses udolat
+    - auesse udolat
+    - auéssem udolat
+    - auéssetz udolat
+    - auessen udolat
+notes: ''

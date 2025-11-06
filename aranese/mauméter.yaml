@@ -1,0 +1,105 @@
+verb: mauméter
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - maumeti
+    - maumetes
+    - maumet
+    - maumetem
+    - maumetetz
+    - maumeten
+    passat compausat:
+    - è maumetut
+    - as maumetut
+    - a maumetut
+    - auem maumetut
+    - auetz maumetut
+    - an maumetut
+    imperfècte:
+    - maumetia o maumeteva
+    - maumeties o maumeteves
+    - maumetie o maumeteve
+    - maumetíem o maumetévem
+    - maumetíetz o maumetévetz
+    - maumetien o maumeteven
+    plus-que-perfècte:
+    - auia maumetut
+    - auies maumetut
+    - auie maumetut
+    - auíem maumetut
+    - auíetz maumetut
+    - auien maumetut
+    preterit:
+    - maumetí
+    - maumetís o maumeteres
+    - maumetec
+    - maumetérem
+    - maumetéretz
+    - maumeteren
+    preterit anterior:
+    - auí maumetut
+    - auís maumetut
+    - auec maumetut
+    - auérem maumetut
+    - auéretz maumetut
+    - auren maumetut
+    futur:
+    - maumeterè
+    - maumeteràs
+    - maumeterà
+    - maumeteram
+    - maumeteratz
+    - maumeteràn
+    futur anterior:
+    - aurè maumetut
+    - auràs maumetut
+    - aurà maumetut
+    - aurem maumetut
+    - auretz maumetut
+    - auràn maumetut
+  subjunctiu:
+    present:
+    - maumeteria
+    - maumeteries
+    - maumeterie
+    - maumeteríem
+    - maumeteríetz
+    - maumeterien
+    passat compausat:
+    - auria maumetut
+    - auries maumetut
+    - aurie maumetut
+    - auríem maumetut
+    - auríetz maumetut
+    - aurien maumetut
+  imperatiu:
+    present:
+    - maumeta
+    - maumetes
+    - maumete
+    - maumetam
+    - maumetatz
+    - maumeten
+    passat compausat:
+    - aja maumetut
+    - ages maumetut
+    - age maumetut
+    - ajam maumetut
+    - ajatz maumetut
+    - agen maumetut
+    imperfècte:
+    - maumetessa
+    - maumetesses
+    - maumetesse
+    - maumetéssem
+    - maumetéssetz
+    - maumetessen
+    plus-que-perfècte:
+    - auessa maumetut
+    - auesses maumetut
+    - auesse maumetut
+    - auéssem maumetut
+    - auéssetz maumetut
+    - auessen maumetut
+notes: ''

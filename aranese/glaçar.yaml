@@ -1,0 +1,105 @@
+verb: glaçar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - glaci
+    - glaces
+    - glace
+    - glaçam
+    - glaçatz
+    - glacen
+    passat compausat:
+    - è glaçat
+    - as glaçat
+    - a glaçat
+    - auem glaçat
+    - auetz glaçat
+    - an glaçat
+    imperfècte:
+    - glaçaua o glaçava
+    - glaçaues o glaçaves
+    - glaçaue o glaçave
+    - glaçàuem o glaçàvem
+    - glaçàuetz o glaçàvetz
+    - glaçauen o glaçaven
+    plus-que-perfècte:
+    - auia glaçat
+    - auies glaçat
+    - auie glaçat
+    - auíem glaçat
+    - auíetz glaçat
+    - auien glaçat
+    preterit:
+    - glacè
+    - glacès o glacères
+    - glacèc
+    - glacèrem
+    - glacèretz
+    - glacèren
+    preterit anterior:
+    - auí glaçat
+    - auís glaçat
+    - auec glaçat
+    - auérem glaçat
+    - auéretz glaçat
+    - auren glaçat
+    futur:
+    - glaçarè
+    - glaçaràs
+    - glaçarà
+    - glaçaram
+    - glaçaratz
+    - glaçaràn
+    futur anterior:
+    - aurè glaçat
+    - auràs glaçat
+    - aurà glaçat
+    - aurem glaçat
+    - auretz glaçat
+    - auràn glaçat
+  subjunctiu:
+    present:
+    - glaçaria
+    - glaçaries
+    - glaçarie
+    - glaçaríem
+    - glaçaríetz
+    - glaçarien
+    passat compausat:
+    - auria glaçat
+    - auries glaçat
+    - aurie glaçat
+    - auríem glaçat
+    - auríetz glaçat
+    - aurien glaçat
+  imperatiu:
+    present:
+    - glaça
+    - glaces
+    - glace
+    - glacem
+    - glacetz
+    - glacen
+    passat compausat:
+    - aja glaçat
+    - ages glaçat
+    - age glaçat
+    - ajam glaçat
+    - ajatz glaçat
+    - agen glaçat
+    imperfècte:
+    - glacèssa
+    - glacèsses
+    - glacèsse
+    - glacèssem
+    - glacèssetz
+    - glacèssen
+    plus-que-perfècte:
+    - auessa glaçat
+    - auesses glaçat
+    - auesse glaçat
+    - auéssem glaçat
+    - auéssetz glaçat
+    - auessen glaçat
+notes: ''

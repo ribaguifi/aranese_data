@@ -1,0 +1,105 @@
+verb: ipnotizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ipnotizi
+    - ipnotizes
+    - ipnotize
+    - ipnotizam
+    - ipnotizatz
+    - ipnotizen
+    passat compausat:
+    - è ipnotizat
+    - as ipnotizat
+    - a ipnotizat
+    - auem ipnotizat
+    - auetz ipnotizat
+    - an ipnotizat
+    imperfècte:
+    - ipnotizaua o ipnotizava
+    - ipnotizaues o ipnotizaves
+    - ipnotizaue o ipnotizave
+    - ipnotizàuem o ipnotizàvem
+    - ipnotizàuetz o ipnotizàvetz
+    - ipnotizauen o ipnotizaven
+    plus-que-perfècte:
+    - auia ipnotizat
+    - auies ipnotizat
+    - auie ipnotizat
+    - auíem ipnotizat
+    - auíetz ipnotizat
+    - auien ipnotizat
+    preterit:
+    - ipnotizè
+    - ipnotizès o ipnotizères
+    - ipnotizèc
+    - ipnotizèrem
+    - ipnotizèretz
+    - ipnotizèren
+    preterit anterior:
+    - auí ipnotizat
+    - auís ipnotizat
+    - auec ipnotizat
+    - auérem ipnotizat
+    - auéretz ipnotizat
+    - auren ipnotizat
+    futur:
+    - ipnotizarè
+    - ipnotizaràs
+    - ipnotizarà
+    - ipnotizaram
+    - ipnotizaratz
+    - ipnotizaràn
+    futur anterior:
+    - aurè ipnotizat
+    - auràs ipnotizat
+    - aurà ipnotizat
+    - aurem ipnotizat
+    - auretz ipnotizat
+    - auràn ipnotizat
+  subjunctiu:
+    present:
+    - ipnotizaria
+    - ipnotizaries
+    - ipnotizarie
+    - ipnotizaríem
+    - ipnotizaríetz
+    - ipnotizarien
+    passat compausat:
+    - auria ipnotizat
+    - auries ipnotizat
+    - aurie ipnotizat
+    - auríem ipnotizat
+    - auríetz ipnotizat
+    - aurien ipnotizat
+  imperatiu:
+    present:
+    - ipnotiza
+    - ipnotizes
+    - ipnotize
+    - ipnotizem
+    - ipnotizetz
+    - ipnotizen
+    passat compausat:
+    - aja ipnotizat
+    - ages ipnotizat
+    - age ipnotizat
+    - ajam ipnotizat
+    - ajatz ipnotizat
+    - agen ipnotizat
+    imperfècte:
+    - ipnotizèssa
+    - ipnotizèsses
+    - ipnotizèsse
+    - ipnotizèssem
+    - ipnotizèssetz
+    - ipnotizèssen
+    plus-que-perfècte:
+    - auessa ipnotizat
+    - auesses ipnotizat
+    - auesse ipnotizat
+    - auéssem ipnotizat
+    - auéssetz ipnotizat
+    - auessen ipnotizat
+notes: ''

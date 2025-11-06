@@ -1,0 +1,105 @@
+verb: estretir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - estretisqui
+    - estretisses
+    - estretís
+    - estretim
+    - estretitz
+    - estretissen
+    passat compausat:
+    - è estretit
+    - as estretit
+    - a estretit
+    - auem estretit
+    - auetz estretit
+    - an estretit
+    imperfècte:
+    - estretia o estretiva
+    - estreties o estretives
+    - estretie o estretive
+    - estretíem o estretívem
+    - estretíetz o estretívetz
+    - estretien o estretiven
+    plus-que-perfècte:
+    - auia estretit
+    - auies estretit
+    - auie estretit
+    - auíem estretit
+    - auíetz estretit
+    - auien estretit
+    preterit:
+    - estretí
+    - estretís o estretires
+    - estretic
+    - estretírem
+    - estretíretz
+    - estretiren
+    preterit anterior:
+    - auí estretit
+    - auís estretit
+    - auec estretit
+    - auérem estretit
+    - auéretz estretit
+    - auren estretit
+    futur:
+    - estretirè
+    - estretiràs
+    - estretirà
+    - estretiram
+    - estretiratz
+    - estretiràn
+    futur anterior:
+    - aurè estretit
+    - auràs estretit
+    - aurà estretit
+    - aurem estretit
+    - auretz estretit
+    - auràn estretit
+  subjunctiu:
+    present:
+    - estretiria
+    - estretiries
+    - estretirie
+    - estretiríem
+    - estretiríetz
+    - estretirien
+    passat compausat:
+    - auria estretit
+    - auries estretit
+    - aurie estretit
+    - auríem estretit
+    - auríetz estretit
+    - aurien estretit
+  imperatiu:
+    present:
+    - estretisca
+    - estretisques
+    - estretisque
+    - estretigam
+    - estretigatz
+    - estretisquen
+    passat compausat:
+    - aja estretit
+    - ages estretit
+    - age estretit
+    - ajam estretit
+    - ajatz estretit
+    - agen estretit
+    imperfècte:
+    - estretissa
+    - estretisses
+    - estretisse
+    - estretíssem
+    - estretíssetz
+    - estretissen
+    plus-que-perfècte:
+    - auessa estretit
+    - auesses estretit
+    - auesse estretit
+    - auéssem estretit
+    - auéssetz estretit
+    - auessen estretit
+notes: ''

@@ -1,0 +1,105 @@
+verb: amigadar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - amigadi
+    - amigades
+    - amigade
+    - amigadam
+    - amigadatz
+    - amigaden
+    passat compausat:
+    - è amigadat
+    - as amigadat
+    - a amigadat
+    - auem amigadat
+    - auetz amigadat
+    - an amigadat
+    imperfècte:
+    - amigadaua o amigadava
+    - amigadaues o amigadaves
+    - amigadaue o amigadave
+    - amigadàuem o amigadàvem
+    - amigadàuetz o amigadàvetz
+    - amigadauen o amigadaven
+    plus-que-perfècte:
+    - auia amigadat
+    - auies amigadat
+    - auie amigadat
+    - auíem amigadat
+    - auíetz amigadat
+    - auien amigadat
+    preterit:
+    - amigadè
+    - amigadès o amigadères
+    - amigadèc
+    - amigadèrem
+    - amigadèretz
+    - amigadèren
+    preterit anterior:
+    - auí amigadat
+    - auís amigadat
+    - auec amigadat
+    - auérem amigadat
+    - auéretz amigadat
+    - auren amigadat
+    futur:
+    - amigadarè
+    - amigadaràs
+    - amigadarà
+    - amigadaram
+    - amigadaratz
+    - amigadaràn
+    futur anterior:
+    - aurè amigadat
+    - auràs amigadat
+    - aurà amigadat
+    - aurem amigadat
+    - auretz amigadat
+    - auràn amigadat
+  subjunctiu:
+    present:
+    - amigadaria
+    - amigadaries
+    - amigadarie
+    - amigadaríem
+    - amigadaríetz
+    - amigadarien
+    passat compausat:
+    - auria amigadat
+    - auries amigadat
+    - aurie amigadat
+    - auríem amigadat
+    - auríetz amigadat
+    - aurien amigadat
+  imperatiu:
+    present:
+    - amigada
+    - amigades
+    - amigade
+    - amigadem
+    - amigadetz
+    - amigaden
+    passat compausat:
+    - aja amigadat
+    - ages amigadat
+    - age amigadat
+    - ajam amigadat
+    - ajatz amigadat
+    - agen amigadat
+    imperfècte:
+    - amigadèssa
+    - amigadèsses
+    - amigadèsse
+    - amigadèssem
+    - amigadèssetz
+    - amigadèssen
+    plus-que-perfècte:
+    - auessa amigadat
+    - auesses amigadat
+    - auesse amigadat
+    - auéssem amigadat
+    - auéssetz amigadat
+    - auessen amigadat
+notes: ''

@@ -1,0 +1,105 @@
+verb: abecar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - abèqui
+    - abèques
+    - abèque
+    - abequem
+    - abequetz
+    - abèquen
+    passat compausat:
+    - è abecat
+    - as abecat
+    - a abecat
+    - auem abecat
+    - auetz abecat
+    - an abecat
+    imperfècte:
+    - abecaua o abecava
+    - abecaues o abecaves
+    - abecaue o abecave
+    - abecàuem o abecàvem
+    - abecàuetz o abecàvetz
+    - abecauen o abecaven
+    plus-que-perfècte:
+    - auia abecat
+    - auies abecat
+    - auie abecat
+    - auíem abecat
+    - auíetz abecat
+    - auien abecat
+    preterit:
+    - abequè
+    - abequès o abequères
+    - abequèc
+    - abequèrem
+    - abequèretz
+    - abequèren
+    preterit anterior:
+    - auí abecat
+    - auís abecat
+    - auec abecat
+    - auérem abecat
+    - auéretz abecat
+    - auren abecat
+    futur:
+    - abecarè
+    - abecaràs
+    - abecarà
+    - abecaram
+    - abecaratz
+    - abecaràn
+    futur anterior:
+    - aurè abecat
+    - auràs abecat
+    - aurà abecat
+    - aurem abecat
+    - auretz abecat
+    - auràn abecat
+  subjunctiu:
+    present:
+    - abecaria
+    - abecaries
+    - abecarie
+    - abecaríem
+    - abecaríetz
+    - abecarien
+    passat compausat:
+    - auria abecat
+    - auries abecat
+    - aurie abecat
+    - auríem abecat
+    - auríetz abecat
+    - aurien abecat
+  imperatiu:
+    present:
+    - abèca
+    - abèques
+    - abèque
+    - abequem
+    - abequetz
+    - abèquen
+    passat compausat:
+    - aja abecat
+    - ages abecat
+    - age abecat
+    - ajam abecat
+    - ajatz abecat
+    - agen abecat
+    imperfècte:
+    - abequèssa
+    - abequèsses
+    - abequèsse
+    - abequèssem
+    - abequèssetz
+    - abequèssen
+    plus-que-perfècte:
+    - auessa abecat
+    - auesses abecat
+    - auesse abecat
+    - auéssem abecat
+    - auéssetz abecat
+    - auessen abecat
+notes: ''

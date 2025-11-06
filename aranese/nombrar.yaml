@@ -1,0 +1,105 @@
+verb: nombrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - nombri
+    - nombres
+    - nombre
+    - nombram
+    - nombratz
+    - nombren
+    passat compausat:
+    - è nombrat
+    - as nombrat
+    - a nombrat
+    - auem nombrat
+    - auetz nombrat
+    - an nombrat
+    imperfècte:
+    - nombraua o nombrava
+    - nombraues o nombraves
+    - nombraue o nombrave
+    - nombràuem o nombràvem
+    - nombràuetz o nombràvetz
+    - nombrauen o nombraven
+    plus-que-perfècte:
+    - auia nombrat
+    - auies nombrat
+    - auie nombrat
+    - auíem nombrat
+    - auíetz nombrat
+    - auien nombrat
+    preterit:
+    - nombrè
+    - nombrès o nombrères
+    - nombrèc
+    - nombrèrem
+    - nombrèretz
+    - nombrèren
+    preterit anterior:
+    - auí nombrat
+    - auís nombrat
+    - auec nombrat
+    - auérem nombrat
+    - auéretz nombrat
+    - auren nombrat
+    futur:
+    - nombrarè
+    - nombraràs
+    - nombrarà
+    - nombraram
+    - nombraratz
+    - nombraràn
+    futur anterior:
+    - aurè nombrat
+    - auràs nombrat
+    - aurà nombrat
+    - aurem nombrat
+    - auretz nombrat
+    - auràn nombrat
+  subjunctiu:
+    present:
+    - nombraria
+    - nombraries
+    - nombrarie
+    - nombraríem
+    - nombraríetz
+    - nombrarien
+    passat compausat:
+    - auria nombrat
+    - auries nombrat
+    - aurie nombrat
+    - auríem nombrat
+    - auríetz nombrat
+    - aurien nombrat
+  imperatiu:
+    present:
+    - nombra
+    - nombres
+    - nombre
+    - nombrem
+    - nombretz
+    - nombren
+    passat compausat:
+    - aja nombrat
+    - ages nombrat
+    - age nombrat
+    - ajam nombrat
+    - ajatz nombrat
+    - agen nombrat
+    imperfècte:
+    - nombrèssa
+    - nombrèsses
+    - nombrèsse
+    - nombrèssem
+    - nombrèssetz
+    - nombrèssen
+    plus-que-perfècte:
+    - auessa nombrat
+    - auesses nombrat
+    - auesse nombrat
+    - auéssem nombrat
+    - auéssetz nombrat
+    - auessen nombrat
+notes: ''

@@ -1,0 +1,105 @@
+verb: remercar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - remèrqui
+    - remèrques
+    - remèrque
+    - remerquem
+    - remerquetz
+    - remèrquen
+    passat compausat:
+    - è remercat
+    - as remercat
+    - a remercat
+    - auem remercat
+    - auetz remercat
+    - an remercat
+    imperfècte:
+    - remercaua o remercava
+    - remercaues o remercaves
+    - remercaue o remercave
+    - remercàuem o remercàvem
+    - remercàuetz o remercàvetz
+    - remercauen o remercaven
+    plus-que-perfècte:
+    - auia remercat
+    - auies remercat
+    - auie remercat
+    - auíem remercat
+    - auíetz remercat
+    - auien remercat
+    preterit:
+    - remerquè
+    - remerquès o remerquères
+    - remerquèc
+    - remerquèrem
+    - remerquèretz
+    - remerquèren
+    preterit anterior:
+    - auí remercat
+    - auís remercat
+    - auec remercat
+    - auérem remercat
+    - auéretz remercat
+    - auren remercat
+    futur:
+    - remercarè
+    - remercaràs
+    - remercarà
+    - remercaram
+    - remercaratz
+    - remercaràn
+    futur anterior:
+    - aurè remercat
+    - auràs remercat
+    - aurà remercat
+    - aurem remercat
+    - auretz remercat
+    - auràn remercat
+  subjunctiu:
+    present:
+    - remercaria
+    - remercaries
+    - remercarie
+    - remercaríem
+    - remercaríetz
+    - remercarien
+    passat compausat:
+    - auria remercat
+    - auries remercat
+    - aurie remercat
+    - auríem remercat
+    - auríetz remercat
+    - aurien remercat
+  imperatiu:
+    present:
+    - remèrca
+    - remèrques
+    - remèrque
+    - remerquem
+    - remerquetz
+    - remèrquen
+    passat compausat:
+    - aja remercat
+    - ages remercat
+    - age remercat
+    - ajam remercat
+    - ajatz remercat
+    - agen remercat
+    imperfècte:
+    - remerquèssa
+    - remerquèsses
+    - remerquèsse
+    - remerquèssem
+    - remerquèssetz
+    - remerquèssen
+    plus-que-perfècte:
+    - auessa remercat
+    - auesses remercat
+    - auesse remercat
+    - auéssem remercat
+    - auéssetz remercat
+    - auessen remercat
+notes: ''

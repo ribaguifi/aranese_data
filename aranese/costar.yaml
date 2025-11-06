@@ -1,0 +1,105 @@
+verb: costar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - còsti
+    - còstes
+    - còste
+    - costam
+    - costatz
+    - còsten
+    passat compausat:
+    - è costat
+    - as costat
+    - a costat
+    - auem costat
+    - auetz costat
+    - an costat
+    imperfècte:
+    - costaua o costava
+    - costaues o costaves
+    - costaue o costave
+    - costàuem o costàvem
+    - costàuetz o costàvetz
+    - costauen o costaven
+    plus-que-perfècte:
+    - auia costat
+    - auies costat
+    - auie costat
+    - auíem costat
+    - auíetz costat
+    - auien costat
+    preterit:
+    - costè
+    - costès o costères
+    - costèc
+    - costèrem
+    - costèretz
+    - costèren
+    preterit anterior:
+    - auí costat
+    - auís costat
+    - auec costat
+    - auérem costat
+    - auéretz costat
+    - auren costat
+    futur:
+    - costarè
+    - costaràs
+    - costarà
+    - costaram
+    - costaratz
+    - costaràn
+    futur anterior:
+    - aurè costat
+    - auràs costat
+    - aurà costat
+    - aurem costat
+    - auretz costat
+    - auràn costat
+  subjunctiu:
+    present:
+    - costaria
+    - costaries
+    - costarie
+    - costaríem
+    - costaríetz
+    - costarien
+    passat compausat:
+    - auria costat
+    - auries costat
+    - aurie costat
+    - auríem costat
+    - auríetz costat
+    - aurien costat
+  imperatiu:
+    present:
+    - còsta
+    - còstes
+    - còste
+    - costem
+    - costetz
+    - còsten
+    passat compausat:
+    - aja costat
+    - ages costat
+    - age costat
+    - ajam costat
+    - ajatz costat
+    - agen costat
+    imperfècte:
+    - costèssa
+    - costèsses
+    - costèsse
+    - costèssem
+    - costèssetz
+    - costèssen
+    plus-que-perfècte:
+    - auessa costat
+    - auesses costat
+    - auesse costat
+    - auéssem costat
+    - auéssetz costat
+    - auessen costat
+notes: ''

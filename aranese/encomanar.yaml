@@ -1,0 +1,105 @@
+verb: encomanar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - encomani
+    - encomanes
+    - encomane
+    - encomanam
+    - encomanatz
+    - encomanen
+    passat compausat:
+    - è encomanat
+    - as encomanat
+    - a encomanat
+    - auem encomanat
+    - auetz encomanat
+    - an encomanat
+    imperfècte:
+    - encomanaua o encomanava
+    - encomanaues o encomanaves
+    - encomanaue o encomanave
+    - encomanàuem o encomanàvem
+    - encomanàuetz o encomanàvetz
+    - encomanauen o encomanaven
+    plus-que-perfècte:
+    - auia encomanat
+    - auies encomanat
+    - auie encomanat
+    - auíem encomanat
+    - auíetz encomanat
+    - auien encomanat
+    preterit:
+    - encomanè
+    - encomanès o encomanères
+    - encomanèc
+    - encomanèrem
+    - encomanèretz
+    - encomanèren
+    preterit anterior:
+    - auí encomanat
+    - auís encomanat
+    - auec encomanat
+    - auérem encomanat
+    - auéretz encomanat
+    - auren encomanat
+    futur:
+    - encomanarè
+    - encomanaràs
+    - encomanarà
+    - encomanaram
+    - encomanaratz
+    - encomanaràn
+    futur anterior:
+    - aurè encomanat
+    - auràs encomanat
+    - aurà encomanat
+    - aurem encomanat
+    - auretz encomanat
+    - auràn encomanat
+  subjunctiu:
+    present:
+    - encomanaria
+    - encomanaries
+    - encomanarie
+    - encomanaríem
+    - encomanaríetz
+    - encomanarien
+    passat compausat:
+    - auria encomanat
+    - auries encomanat
+    - aurie encomanat
+    - auríem encomanat
+    - auríetz encomanat
+    - aurien encomanat
+  imperatiu:
+    present:
+    - encomana
+    - encomanes
+    - encomane
+    - encomanem
+    - encomanetz
+    - encomanen
+    passat compausat:
+    - aja encomanat
+    - ages encomanat
+    - age encomanat
+    - ajam encomanat
+    - ajatz encomanat
+    - agen encomanat
+    imperfècte:
+    - encomanèssa
+    - encomanèsses
+    - encomanèsse
+    - encomanèssem
+    - encomanèssetz
+    - encomanèssen
+    plus-que-perfècte:
+    - auessa encomanat
+    - auesses encomanat
+    - auesse encomanat
+    - auéssem encomanat
+    - auéssetz encomanat
+    - auessen encomanat
+notes: ''

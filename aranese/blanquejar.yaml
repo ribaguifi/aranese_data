@@ -1,0 +1,105 @@
+verb: blanquejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - blanquegi
+    - blanqueges
+    - blanquege
+    - blanquejam
+    - blanquejatz
+    - blanquegen
+    passat compausat:
+    - è blanquejat
+    - as blanquejat
+    - a blanquejat
+    - auem blanquejat
+    - auetz blanquejat
+    - an blanquejat
+    imperfècte:
+    - blanquejaua o blanquejava
+    - blanquejaues o blanquejaves
+    - blanquejaue o blanquejave
+    - blanquejàuem o blanquejàvem
+    - blanquejàuetz o blanquejàvetz
+    - blanquejauen o blanquejaven
+    plus-que-perfècte:
+    - auia blanquejat
+    - auies blanquejat
+    - auie blanquejat
+    - auíem blanquejat
+    - auíetz blanquejat
+    - auien blanquejat
+    preterit:
+    - blanquegè
+    - blanquegès o blanquegères
+    - blanquegèc
+    - blanquegèrem
+    - blanquegèretz
+    - blanquegèren
+    preterit anterior:
+    - auí blanquejat
+    - auís blanquejat
+    - auec blanquejat
+    - auérem blanquejat
+    - auéretz blanquejat
+    - auren blanquejat
+    futur:
+    - blanquejarè
+    - blanquejaràs
+    - blanquejarà
+    - blanquejaram
+    - blanquejaratz
+    - blanquejaràn
+    futur anterior:
+    - aurè blanquejat
+    - auràs blanquejat
+    - aurà blanquejat
+    - aurem blanquejat
+    - auretz blanquejat
+    - auràn blanquejat
+  subjunctiu:
+    present:
+    - blanquejaria
+    - blanquejaries
+    - blanquejarie
+    - blanquejaríem
+    - blanquejaríetz
+    - blanquejarien
+    passat compausat:
+    - auria blanquejat
+    - auries blanquejat
+    - aurie blanquejat
+    - auríem blanquejat
+    - auríetz blanquejat
+    - aurien blanquejat
+  imperatiu:
+    present:
+    - blanqueja
+    - blanqueges
+    - blanquege
+    - blanquegem
+    - blanquegetz
+    - blanquegen
+    passat compausat:
+    - aja blanquejat
+    - ages blanquejat
+    - age blanquejat
+    - ajam blanquejat
+    - ajatz blanquejat
+    - agen blanquejat
+    imperfècte:
+    - blanquegèssa
+    - blanquegèsses
+    - blanquegèsse
+    - blanquegèssem
+    - blanquegèssetz
+    - blanquegèssen
+    plus-que-perfècte:
+    - auessa blanquejat
+    - auesses blanquejat
+    - auesse blanquejat
+    - auéssem blanquejat
+    - auéssetz blanquejat
+    - auessen blanquejat
+notes: ''

@@ -1,0 +1,105 @@
+verb: consignar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - consigni
+    - consignes
+    - consigne
+    - consignam
+    - consignatz
+    - consignen
+    passat compausat:
+    - è consignat
+    - as consignat
+    - a consignat
+    - auem consignat
+    - auetz consignat
+    - an consignat
+    imperfècte:
+    - consignaua o consignava
+    - consignaues o consignaves
+    - consignaue o consignave
+    - consignàuem o consignàvem
+    - consignàuetz o consignàvetz
+    - consignauen o consignaven
+    plus-que-perfècte:
+    - auia consignat
+    - auies consignat
+    - auie consignat
+    - auíem consignat
+    - auíetz consignat
+    - auien consignat
+    preterit:
+    - consignè
+    - consignès o consignères
+    - consignèc
+    - consignèrem
+    - consignèretz
+    - consignèren
+    preterit anterior:
+    - auí consignat
+    - auís consignat
+    - auec consignat
+    - auérem consignat
+    - auéretz consignat
+    - auren consignat
+    futur:
+    - consignarè
+    - consignaràs
+    - consignarà
+    - consignaram
+    - consignaratz
+    - consignaràn
+    futur anterior:
+    - aurè consignat
+    - auràs consignat
+    - aurà consignat
+    - aurem consignat
+    - auretz consignat
+    - auràn consignat
+  subjunctiu:
+    present:
+    - consignaria
+    - consignaries
+    - consignarie
+    - consignaríem
+    - consignaríetz
+    - consignarien
+    passat compausat:
+    - auria consignat
+    - auries consignat
+    - aurie consignat
+    - auríem consignat
+    - auríetz consignat
+    - aurien consignat
+  imperatiu:
+    present:
+    - consigna
+    - consignes
+    - consigne
+    - consignem
+    - consignetz
+    - consignen
+    passat compausat:
+    - aja consignat
+    - ages consignat
+    - age consignat
+    - ajam consignat
+    - ajatz consignat
+    - agen consignat
+    imperfècte:
+    - consignèssa
+    - consignèsses
+    - consignèsse
+    - consignèssem
+    - consignèssetz
+    - consignèssen
+    plus-que-perfècte:
+    - auessa consignat
+    - auesses consignat
+    - auesse consignat
+    - auéssem consignat
+    - auéssetz consignat
+    - auessen consignat
+notes: ''

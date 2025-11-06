@@ -1,0 +1,105 @@
+verb: poblar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pòbli
+    - pòbles
+    - pòble
+    - poblam
+    - poblatz
+    - pòblen
+    passat compausat:
+    - è poblat
+    - as poblat
+    - a poblat
+    - auem poblat
+    - auetz poblat
+    - an poblat
+    imperfècte:
+    - poblaua o poblava
+    - poblaues o poblaves
+    - poblaue o poblave
+    - poblàuem o poblàvem
+    - poblàuetz o poblàvetz
+    - poblauen o poblaven
+    plus-que-perfècte:
+    - auia poblat
+    - auies poblat
+    - auie poblat
+    - auíem poblat
+    - auíetz poblat
+    - auien poblat
+    preterit:
+    - poblè
+    - poblès o poblères
+    - poblèc
+    - poblèrem
+    - poblèretz
+    - poblèren
+    preterit anterior:
+    - auí poblat
+    - auís poblat
+    - auec poblat
+    - auérem poblat
+    - auéretz poblat
+    - auren poblat
+    futur:
+    - poblarè
+    - poblaràs
+    - poblarà
+    - poblaram
+    - poblaratz
+    - poblaràn
+    futur anterior:
+    - aurè poblat
+    - auràs poblat
+    - aurà poblat
+    - aurem poblat
+    - auretz poblat
+    - auràn poblat
+  subjunctiu:
+    present:
+    - poblaria
+    - poblaries
+    - poblarie
+    - poblaríem
+    - poblaríetz
+    - poblarien
+    passat compausat:
+    - auria poblat
+    - auries poblat
+    - aurie poblat
+    - auríem poblat
+    - auríetz poblat
+    - aurien poblat
+  imperatiu:
+    present:
+    - pòbla
+    - pòbles
+    - pòble
+    - poblem
+    - pobletz
+    - pòblen
+    passat compausat:
+    - aja poblat
+    - ages poblat
+    - age poblat
+    - ajam poblat
+    - ajatz poblat
+    - agen poblat
+    imperfècte:
+    - poblèssa
+    - poblèsses
+    - poblèsse
+    - poblèssem
+    - poblèssetz
+    - poblèssen
+    plus-que-perfècte:
+    - auessa poblat
+    - auesses poblat
+    - auesse poblat
+    - auéssem poblat
+    - auéssetz poblat
+    - auessen poblat
+notes: ''

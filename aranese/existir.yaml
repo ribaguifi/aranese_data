@@ -1,0 +1,105 @@
+verb: existir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - existisqui
+    - existisses
+    - existís
+    - existim
+    - existitz
+    - existissen
+    passat compausat:
+    - è existit
+    - as existit
+    - a existit
+    - auem existit
+    - auetz existit
+    - an existit
+    imperfècte:
+    - existia o existiva
+    - existies o existives
+    - existie o existive
+    - existíem o existívem
+    - existíetz o existívetz
+    - existien o existiven
+    plus-que-perfècte:
+    - auia existit
+    - auies existit
+    - auie existit
+    - auíem existit
+    - auíetz existit
+    - auien existit
+    preterit:
+    - existí
+    - existís o existires
+    - existic
+    - existírem
+    - existíretz
+    - existiren
+    preterit anterior:
+    - auí existit
+    - auís existit
+    - auec existit
+    - auérem existit
+    - auéretz existit
+    - auren existit
+    futur:
+    - existirè
+    - existiràs
+    - existirà
+    - existiram
+    - existiratz
+    - existiràn
+    futur anterior:
+    - aurè existit
+    - auràs existit
+    - aurà existit
+    - aurem existit
+    - auretz existit
+    - auràn existit
+  subjunctiu:
+    present:
+    - existiria
+    - existiries
+    - existirie
+    - existiríem
+    - existiríetz
+    - existirien
+    passat compausat:
+    - auria existit
+    - auries existit
+    - aurie existit
+    - auríem existit
+    - auríetz existit
+    - aurien existit
+  imperatiu:
+    present:
+    - existisca
+    - existisques
+    - existisque
+    - existigam
+    - existigatz
+    - existisquen
+    passat compausat:
+    - aja existit
+    - ages existit
+    - age existit
+    - ajam existit
+    - ajatz existit
+    - agen existit
+    imperfècte:
+    - existissa
+    - existisses
+    - existisse
+    - existíssem
+    - existíssetz
+    - existissen
+    plus-que-perfècte:
+    - auessa existit
+    - auesses existit
+    - auesse existit
+    - auéssem existit
+    - auéssetz existit
+    - auessen existit
+notes: ''

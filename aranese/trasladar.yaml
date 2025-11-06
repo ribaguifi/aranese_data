@@ -1,0 +1,105 @@
+verb: trasladar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - trasladi
+    - traslades
+    - traslade
+    - trasladam
+    - trasladatz
+    - trasladen
+    passat compausat:
+    - è trasladat
+    - as trasladat
+    - a trasladat
+    - auem trasladat
+    - auetz trasladat
+    - an trasladat
+    imperfècte:
+    - trasladaua o trasladava
+    - trasladaues o trasladaves
+    - trasladaue o trasladave
+    - trasladàuem o trasladàvem
+    - trasladàuetz o trasladàvetz
+    - trasladauen o trasladaven
+    plus-que-perfècte:
+    - auia trasladat
+    - auies trasladat
+    - auie trasladat
+    - auíem trasladat
+    - auíetz trasladat
+    - auien trasladat
+    preterit:
+    - trasladè
+    - trasladès o trasladères
+    - trasladèc
+    - trasladèrem
+    - trasladèretz
+    - trasladèren
+    preterit anterior:
+    - auí trasladat
+    - auís trasladat
+    - auec trasladat
+    - auérem trasladat
+    - auéretz trasladat
+    - auren trasladat
+    futur:
+    - trasladarè
+    - trasladaràs
+    - trasladarà
+    - trasladaram
+    - trasladaratz
+    - trasladaràn
+    futur anterior:
+    - aurè trasladat
+    - auràs trasladat
+    - aurà trasladat
+    - aurem trasladat
+    - auretz trasladat
+    - auràn trasladat
+  subjunctiu:
+    present:
+    - trasladaria
+    - trasladaries
+    - trasladarie
+    - trasladaríem
+    - trasladaríetz
+    - trasladarien
+    passat compausat:
+    - auria trasladat
+    - auries trasladat
+    - aurie trasladat
+    - auríem trasladat
+    - auríetz trasladat
+    - aurien trasladat
+  imperatiu:
+    present:
+    - traslada
+    - traslades
+    - traslade
+    - trasladem
+    - trasladetz
+    - trasladen
+    passat compausat:
+    - aja trasladat
+    - ages trasladat
+    - age trasladat
+    - ajam trasladat
+    - ajatz trasladat
+    - agen trasladat
+    imperfècte:
+    - trasladèssa
+    - trasladèsses
+    - trasladèsse
+    - trasladèssem
+    - trasladèssetz
+    - trasladèssen
+    plus-que-perfècte:
+    - auessa trasladat
+    - auesses trasladat
+    - auesse trasladat
+    - auéssem trasladat
+    - auéssetz trasladat
+    - auessen trasladat
+notes: ''

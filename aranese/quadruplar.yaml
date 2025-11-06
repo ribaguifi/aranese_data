@@ -1,0 +1,105 @@
+verb: quadruplar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - quadrupli
+    - quadruples
+    - quadruple
+    - quadruplam
+    - quadruplatz
+    - quadruplen
+    passat compausat:
+    - è quadruplat
+    - as quadruplat
+    - a quadruplat
+    - auem quadruplat
+    - auetz quadruplat
+    - an quadruplat
+    imperfècte:
+    - quadruplaua o quadruplava
+    - quadruplaues o quadruplaves
+    - quadruplaue o quadruplave
+    - quadruplàuem o quadruplàvem
+    - quadruplàuetz o quadruplàvetz
+    - quadruplauen o quadruplaven
+    plus-que-perfècte:
+    - auia quadruplat
+    - auies quadruplat
+    - auie quadruplat
+    - auíem quadruplat
+    - auíetz quadruplat
+    - auien quadruplat
+    preterit:
+    - quadruplè
+    - quadruplès o quadruplères
+    - quadruplèc
+    - quadruplèrem
+    - quadruplèretz
+    - quadruplèren
+    preterit anterior:
+    - auí quadruplat
+    - auís quadruplat
+    - auec quadruplat
+    - auérem quadruplat
+    - auéretz quadruplat
+    - auren quadruplat
+    futur:
+    - quadruplarè
+    - quadruplaràs
+    - quadruplarà
+    - quadruplaram
+    - quadruplaratz
+    - quadruplaràn
+    futur anterior:
+    - aurè quadruplat
+    - auràs quadruplat
+    - aurà quadruplat
+    - aurem quadruplat
+    - auretz quadruplat
+    - auràn quadruplat
+  subjunctiu:
+    present:
+    - quadruplaria
+    - quadruplaries
+    - quadruplarie
+    - quadruplaríem
+    - quadruplaríetz
+    - quadruplarien
+    passat compausat:
+    - auria quadruplat
+    - auries quadruplat
+    - aurie quadruplat
+    - auríem quadruplat
+    - auríetz quadruplat
+    - aurien quadruplat
+  imperatiu:
+    present:
+    - quadrupla
+    - quadruples
+    - quadruple
+    - quadruplem
+    - quadrupletz
+    - quadruplen
+    passat compausat:
+    - aja quadruplat
+    - ages quadruplat
+    - age quadruplat
+    - ajam quadruplat
+    - ajatz quadruplat
+    - agen quadruplat
+    imperfècte:
+    - quadruplèssa
+    - quadruplèsses
+    - quadruplèsse
+    - quadruplèssem
+    - quadruplèssetz
+    - quadruplèssen
+    plus-que-perfècte:
+    - auessa quadruplat
+    - auesses quadruplat
+    - auesse quadruplat
+    - auéssem quadruplat
+    - auéssetz quadruplat
+    - auessen quadruplat
+notes: ''

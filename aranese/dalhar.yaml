@@ -1,0 +1,105 @@
+verb: dalhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - dalhi
+    - dalhes
+    - dalhe
+    - dalham
+    - dalhatz
+    - dalhen
+    passat compausat:
+    - è dalhat
+    - as dalhat
+    - a dalhat
+    - auem dalhat
+    - auetz dalhat
+    - an dalhat
+    imperfècte:
+    - dalhaua o dalhava
+    - dalhaues o dalhaves
+    - dalhaue o dalhave
+    - dalhàuem o dalhàvem
+    - dalhàuetz o dalhàvetz
+    - dalhauen o dalhaven
+    plus-que-perfècte:
+    - auia dalhat
+    - auies dalhat
+    - auie dalhat
+    - auíem dalhat
+    - auíetz dalhat
+    - auien dalhat
+    preterit:
+    - dalhè
+    - dalhès o dalhères
+    - dalhèc
+    - dalhèrem
+    - dalhèretz
+    - dalhèren
+    preterit anterior:
+    - auí dalhat
+    - auís dalhat
+    - auec dalhat
+    - auérem dalhat
+    - auéretz dalhat
+    - auren dalhat
+    futur:
+    - dalharè
+    - dalharàs
+    - dalharà
+    - dalharam
+    - dalharatz
+    - dalharàn
+    futur anterior:
+    - aurè dalhat
+    - auràs dalhat
+    - aurà dalhat
+    - aurem dalhat
+    - auretz dalhat
+    - auràn dalhat
+  subjunctiu:
+    present:
+    - dalharia
+    - dalharies
+    - dalharie
+    - dalharíem
+    - dalharíetz
+    - dalharien
+    passat compausat:
+    - auria dalhat
+    - auries dalhat
+    - aurie dalhat
+    - auríem dalhat
+    - auríetz dalhat
+    - aurien dalhat
+  imperatiu:
+    present:
+    - dalha
+    - dalhes
+    - dalhe
+    - dalhem
+    - dalhetz
+    - dalhen
+    passat compausat:
+    - aja dalhat
+    - ages dalhat
+    - age dalhat
+    - ajam dalhat
+    - ajatz dalhat
+    - agen dalhat
+    imperfècte:
+    - dalhèssa
+    - dalhèsses
+    - dalhèsse
+    - dalhèssem
+    - dalhèssetz
+    - dalhèssen
+    plus-que-perfècte:
+    - auessa dalhat
+    - auesses dalhat
+    - auesse dalhat
+    - auéssem dalhat
+    - auéssetz dalhat
+    - auessen dalhat
+notes: ''

@@ -1,0 +1,105 @@
+verb: repugnar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - repugni
+    - repugnes
+    - repugne
+    - repugnam
+    - repugnatz
+    - repugnen
+    passat compausat:
+    - è repugnat
+    - as repugnat
+    - a repugnat
+    - auem repugnat
+    - auetz repugnat
+    - an repugnat
+    imperfècte:
+    - repugnaua o repugnava
+    - repugnaues o repugnaves
+    - repugnaue o repugnave
+    - repugnàuem o repugnàvem
+    - repugnàuetz o repugnàvetz
+    - repugnauen o repugnaven
+    plus-que-perfècte:
+    - auia repugnat
+    - auies repugnat
+    - auie repugnat
+    - auíem repugnat
+    - auíetz repugnat
+    - auien repugnat
+    preterit:
+    - repugnè
+    - repugnès o repugnères
+    - repugnèc
+    - repugnèrem
+    - repugnèretz
+    - repugnèren
+    preterit anterior:
+    - auí repugnat
+    - auís repugnat
+    - auec repugnat
+    - auérem repugnat
+    - auéretz repugnat
+    - auren repugnat
+    futur:
+    - repugnarè
+    - repugnaràs
+    - repugnarà
+    - repugnaram
+    - repugnaratz
+    - repugnaràn
+    futur anterior:
+    - aurè repugnat
+    - auràs repugnat
+    - aurà repugnat
+    - aurem repugnat
+    - auretz repugnat
+    - auràn repugnat
+  subjunctiu:
+    present:
+    - repugnaria
+    - repugnaries
+    - repugnarie
+    - repugnaríem
+    - repugnaríetz
+    - repugnarien
+    passat compausat:
+    - auria repugnat
+    - auries repugnat
+    - aurie repugnat
+    - auríem repugnat
+    - auríetz repugnat
+    - aurien repugnat
+  imperatiu:
+    present:
+    - repugna
+    - repugnes
+    - repugne
+    - repugnem
+    - repugnetz
+    - repugnen
+    passat compausat:
+    - aja repugnat
+    - ages repugnat
+    - age repugnat
+    - ajam repugnat
+    - ajatz repugnat
+    - agen repugnat
+    imperfècte:
+    - repugnèssa
+    - repugnèsses
+    - repugnèsse
+    - repugnèssem
+    - repugnèssetz
+    - repugnèssen
+    plus-que-perfècte:
+    - auessa repugnat
+    - auesses repugnat
+    - auesse repugnat
+    - auéssem repugnat
+    - auéssetz repugnat
+    - auessen repugnat
+notes: ''

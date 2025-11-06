@@ -1,0 +1,105 @@
+verb: explorar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - explòri
+    - explòres
+    - explòre
+    - exploram
+    - exploratz
+    - explòren
+    passat compausat:
+    - è explorat
+    - as explorat
+    - a explorat
+    - auem explorat
+    - auetz explorat
+    - an explorat
+    imperfècte:
+    - exploraua o explorava
+    - exploraues o exploraves
+    - exploraue o explorave
+    - exploràuem o exploràvem
+    - exploràuetz o exploràvetz
+    - explorauen o exploraven
+    plus-que-perfècte:
+    - auia explorat
+    - auies explorat
+    - auie explorat
+    - auíem explorat
+    - auíetz explorat
+    - auien explorat
+    preterit:
+    - explorè
+    - explorès o explorères
+    - explorèc
+    - explorèrem
+    - explorèretz
+    - explorèren
+    preterit anterior:
+    - auí explorat
+    - auís explorat
+    - auec explorat
+    - auérem explorat
+    - auéretz explorat
+    - auren explorat
+    futur:
+    - explorarè
+    - exploraràs
+    - explorarà
+    - exploraram
+    - exploraratz
+    - exploraràn
+    futur anterior:
+    - aurè explorat
+    - auràs explorat
+    - aurà explorat
+    - aurem explorat
+    - auretz explorat
+    - auràn explorat
+  subjunctiu:
+    present:
+    - exploraria
+    - exploraries
+    - explorarie
+    - exploraríem
+    - exploraríetz
+    - explorarien
+    passat compausat:
+    - auria explorat
+    - auries explorat
+    - aurie explorat
+    - auríem explorat
+    - auríetz explorat
+    - aurien explorat
+  imperatiu:
+    present:
+    - explòra
+    - explòres
+    - explòre
+    - explorem
+    - exploretz
+    - explòren
+    passat compausat:
+    - aja explorat
+    - ages explorat
+    - age explorat
+    - ajam explorat
+    - ajatz explorat
+    - agen explorat
+    imperfècte:
+    - explorèssa
+    - explorèsses
+    - explorèsse
+    - explorèssem
+    - explorèssetz
+    - explorèssen
+    plus-que-perfècte:
+    - auessa explorat
+    - auesses explorat
+    - auesse explorat
+    - auéssem explorat
+    - auéssetz explorat
+    - auessen explorat
+notes: ''

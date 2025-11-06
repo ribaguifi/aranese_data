@@ -1,0 +1,105 @@
+verb: governar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - govèrni
+    - govèrnes
+    - govèrne
+    - governam
+    - governatz
+    - govèrnen
+    passat compausat:
+    - è governat
+    - as governat
+    - a governat
+    - auem governat
+    - auetz governat
+    - an governat
+    imperfècte:
+    - governaua o governava
+    - governaues o governaves
+    - governaue o governave
+    - governàuem o governàvem
+    - governàuetz o governàvetz
+    - governauen o governaven
+    plus-que-perfècte:
+    - auia governat
+    - auies governat
+    - auie governat
+    - auíem governat
+    - auíetz governat
+    - auien governat
+    preterit:
+    - governè
+    - governès o governères
+    - governèc
+    - governèrem
+    - governèretz
+    - governèren
+    preterit anterior:
+    - auí governat
+    - auís governat
+    - auec governat
+    - auérem governat
+    - auéretz governat
+    - auren governat
+    futur:
+    - governarè
+    - governaràs
+    - governarà
+    - governaram
+    - governaratz
+    - governaràn
+    futur anterior:
+    - aurè governat
+    - auràs governat
+    - aurà governat
+    - aurem governat
+    - auretz governat
+    - auràn governat
+  subjunctiu:
+    present:
+    - governaria
+    - governaries
+    - governarie
+    - governaríem
+    - governaríetz
+    - governarien
+    passat compausat:
+    - auria governat
+    - auries governat
+    - aurie governat
+    - auríem governat
+    - auríetz governat
+    - aurien governat
+  imperatiu:
+    present:
+    - govèrna
+    - govèrnes
+    - govèrne
+    - governem
+    - governetz
+    - govèrnen
+    passat compausat:
+    - aja governat
+    - ages governat
+    - age governat
+    - ajam governat
+    - ajatz governat
+    - agen governat
+    imperfècte:
+    - governèssa
+    - governèsses
+    - governèsse
+    - governèssem
+    - governèssetz
+    - governèssen
+    plus-que-perfècte:
+    - auessa governat
+    - auesses governat
+    - auesse governat
+    - auéssem governat
+    - auéssetz governat
+    - auessen governat
+notes: ''

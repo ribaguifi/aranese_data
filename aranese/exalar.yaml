@@ -1,0 +1,105 @@
+verb: exalar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - exali
+    - exales
+    - exale
+    - exalam
+    - exalatz
+    - exalen
+    passat compausat:
+    - è exalat
+    - as exalat
+    - a exalat
+    - auem exalat
+    - auetz exalat
+    - an exalat
+    imperfècte:
+    - exalaua o exalava
+    - exalaues o exalaves
+    - exalaue o exalave
+    - exalàuem o exalàvem
+    - exalàuetz o exalàvetz
+    - exalauen o exalaven
+    plus-que-perfècte:
+    - auia exalat
+    - auies exalat
+    - auie exalat
+    - auíem exalat
+    - auíetz exalat
+    - auien exalat
+    preterit:
+    - exalè
+    - exalès o exalères
+    - exalèc
+    - exalèrem
+    - exalèretz
+    - exalèren
+    preterit anterior:
+    - auí exalat
+    - auís exalat
+    - auec exalat
+    - auérem exalat
+    - auéretz exalat
+    - auren exalat
+    futur:
+    - exalarè
+    - exalaràs
+    - exalarà
+    - exalaram
+    - exalaratz
+    - exalaràn
+    futur anterior:
+    - aurè exalat
+    - auràs exalat
+    - aurà exalat
+    - aurem exalat
+    - auretz exalat
+    - auràn exalat
+  subjunctiu:
+    present:
+    - exalaria
+    - exalaries
+    - exalarie
+    - exalaríem
+    - exalaríetz
+    - exalarien
+    passat compausat:
+    - auria exalat
+    - auries exalat
+    - aurie exalat
+    - auríem exalat
+    - auríetz exalat
+    - aurien exalat
+  imperatiu:
+    present:
+    - exala
+    - exales
+    - exale
+    - exalem
+    - exaletz
+    - exalen
+    passat compausat:
+    - aja exalat
+    - ages exalat
+    - age exalat
+    - ajam exalat
+    - ajatz exalat
+    - agen exalat
+    imperfècte:
+    - exalèssa
+    - exalèsses
+    - exalèsse
+    - exalèssem
+    - exalèssetz
+    - exalèssen
+    plus-que-perfècte:
+    - auessa exalat
+    - auesses exalat
+    - auesse exalat
+    - auéssem exalat
+    - auéssetz exalat
+    - auessen exalat
+notes: ''

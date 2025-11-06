@@ -1,0 +1,105 @@
+verb: militar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - militi
+    - milites
+    - milite
+    - militam
+    - militatz
+    - militen
+    passat compausat:
+    - è militat
+    - as militat
+    - a militat
+    - auem militat
+    - auetz militat
+    - an militat
+    imperfècte:
+    - militaua o militava
+    - militaues o militaves
+    - militaue o militave
+    - militàuem o militàvem
+    - militàuetz o militàvetz
+    - militauen o militaven
+    plus-que-perfècte:
+    - auia militat
+    - auies militat
+    - auie militat
+    - auíem militat
+    - auíetz militat
+    - auien militat
+    preterit:
+    - militè
+    - militès o militères
+    - militèc
+    - militèrem
+    - militèretz
+    - militèren
+    preterit anterior:
+    - auí militat
+    - auís militat
+    - auec militat
+    - auérem militat
+    - auéretz militat
+    - auren militat
+    futur:
+    - militarè
+    - militaràs
+    - militarà
+    - militaram
+    - militaratz
+    - militaràn
+    futur anterior:
+    - aurè militat
+    - auràs militat
+    - aurà militat
+    - aurem militat
+    - auretz militat
+    - auràn militat
+  subjunctiu:
+    present:
+    - militaria
+    - militaries
+    - militarie
+    - militaríem
+    - militaríetz
+    - militarien
+    passat compausat:
+    - auria militat
+    - auries militat
+    - aurie militat
+    - auríem militat
+    - auríetz militat
+    - aurien militat
+  imperatiu:
+    present:
+    - milita
+    - milites
+    - milite
+    - militem
+    - militetz
+    - militen
+    passat compausat:
+    - aja militat
+    - ages militat
+    - age militat
+    - ajam militat
+    - ajatz militat
+    - agen militat
+    imperfècte:
+    - militèssa
+    - militèsses
+    - militèsse
+    - militèssem
+    - militèssetz
+    - militèssen
+    plus-que-perfècte:
+    - auessa militat
+    - auesses militat
+    - auesse militat
+    - auéssem militat
+    - auéssetz militat
+    - auessen militat
+notes: ''

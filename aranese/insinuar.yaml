@@ -1,0 +1,105 @@
+verb: insinuar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - insinui
+    - insinues
+    - insinue
+    - insinuam
+    - insinuatz
+    - insinuen
+    passat compausat:
+    - è insinuat
+    - as insinuat
+    - a insinuat
+    - auem insinuat
+    - auetz insinuat
+    - an insinuat
+    imperfècte:
+    - insinuaua o insinuava
+    - insinuaues o insinuaves
+    - insinuaue o insinuave
+    - insinuàuem o insinuàvem
+    - insinuàuetz o insinuàvetz
+    - insinuauen o insinuaven
+    plus-que-perfècte:
+    - auia insinuat
+    - auies insinuat
+    - auie insinuat
+    - auíem insinuat
+    - auíetz insinuat
+    - auien insinuat
+    preterit:
+    - insinuè
+    - insinuès o insinuères
+    - insinuèc
+    - insinuèrem
+    - insinuèretz
+    - insinuèren
+    preterit anterior:
+    - auí insinuat
+    - auís insinuat
+    - auec insinuat
+    - auérem insinuat
+    - auéretz insinuat
+    - auren insinuat
+    futur:
+    - insinuarè
+    - insinuaràs
+    - insinuarà
+    - insinuaram
+    - insinuaratz
+    - insinuaràn
+    futur anterior:
+    - aurè insinuat
+    - auràs insinuat
+    - aurà insinuat
+    - aurem insinuat
+    - auretz insinuat
+    - auràn insinuat
+  subjunctiu:
+    present:
+    - insinuaria
+    - insinuaries
+    - insinuarie
+    - insinuaríem
+    - insinuaríetz
+    - insinuarien
+    passat compausat:
+    - auria insinuat
+    - auries insinuat
+    - aurie insinuat
+    - auríem insinuat
+    - auríetz insinuat
+    - aurien insinuat
+  imperatiu:
+    present:
+    - insinua
+    - insinues
+    - insinue
+    - insinuem
+    - insinuetz
+    - insinuen
+    passat compausat:
+    - aja insinuat
+    - ages insinuat
+    - age insinuat
+    - ajam insinuat
+    - ajatz insinuat
+    - agen insinuat
+    imperfècte:
+    - insinuèssa
+    - insinuèsses
+    - insinuèsse
+    - insinuèssem
+    - insinuèssetz
+    - insinuèssen
+    plus-que-perfècte:
+    - auessa insinuat
+    - auesses insinuat
+    - auesse insinuat
+    - auéssem insinuat
+    - auéssetz insinuat
+    - auessen insinuat
+notes: ''

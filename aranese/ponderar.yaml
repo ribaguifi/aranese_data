@@ -1,0 +1,105 @@
+verb: ponderar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pondèri
+    - pondères
+    - pondère
+    - ponderam
+    - ponderatz
+    - pondèren
+    passat compausat:
+    - è ponderat
+    - as ponderat
+    - a ponderat
+    - auem ponderat
+    - auetz ponderat
+    - an ponderat
+    imperfècte:
+    - ponderaua o ponderava
+    - ponderaues o ponderaves
+    - ponderaue o ponderave
+    - ponderàuem o ponderàvem
+    - ponderàuetz o ponderàvetz
+    - ponderauen o ponderaven
+    plus-que-perfècte:
+    - auia ponderat
+    - auies ponderat
+    - auie ponderat
+    - auíem ponderat
+    - auíetz ponderat
+    - auien ponderat
+    preterit:
+    - ponderè
+    - ponderès o ponderères
+    - ponderèc
+    - ponderèrem
+    - ponderèretz
+    - ponderèren
+    preterit anterior:
+    - auí ponderat
+    - auís ponderat
+    - auec ponderat
+    - auérem ponderat
+    - auéretz ponderat
+    - auren ponderat
+    futur:
+    - ponderarè
+    - ponderaràs
+    - ponderarà
+    - ponderaram
+    - ponderaratz
+    - ponderaràn
+    futur anterior:
+    - aurè ponderat
+    - auràs ponderat
+    - aurà ponderat
+    - aurem ponderat
+    - auretz ponderat
+    - auràn ponderat
+  subjunctiu:
+    present:
+    - ponderaria
+    - ponderaries
+    - ponderarie
+    - ponderaríem
+    - ponderaríetz
+    - ponderarien
+    passat compausat:
+    - auria ponderat
+    - auries ponderat
+    - aurie ponderat
+    - auríem ponderat
+    - auríetz ponderat
+    - aurien ponderat
+  imperatiu:
+    present:
+    - pondèra
+    - pondères
+    - pondère
+    - ponderem
+    - ponderetz
+    - pondèren
+    passat compausat:
+    - aja ponderat
+    - ages ponderat
+    - age ponderat
+    - ajam ponderat
+    - ajatz ponderat
+    - agen ponderat
+    imperfècte:
+    - ponderèssa
+    - ponderèsses
+    - ponderèsse
+    - ponderèssem
+    - ponderèssetz
+    - ponderèssen
+    plus-que-perfècte:
+    - auessa ponderat
+    - auesses ponderat
+    - auesse ponderat
+    - auéssem ponderat
+    - auéssetz ponderat
+    - auessen ponderat
+notes: ''

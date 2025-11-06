@@ -1,0 +1,105 @@
+verb: enviar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - envii
+    - envies
+    - envie
+    - enviam
+    - enviatz
+    - envien
+    passat compausat:
+    - è enviat
+    - as enviat
+    - a enviat
+    - auem enviat
+    - auetz enviat
+    - an enviat
+    imperfècte:
+    - enviaua o enviava
+    - enviaues o enviaves
+    - enviaue o enviave
+    - enviàuem o enviàvem
+    - enviàuetz o enviàvetz
+    - enviauen o enviaven
+    plus-que-perfècte:
+    - auia enviat
+    - auies enviat
+    - auie enviat
+    - auíem enviat
+    - auíetz enviat
+    - auien enviat
+    preterit:
+    - enviè
+    - enviès o envières
+    - envièc
+    - envièrem
+    - envièretz
+    - envièren
+    preterit anterior:
+    - auí enviat
+    - auís enviat
+    - auec enviat
+    - auérem enviat
+    - auéretz enviat
+    - auren enviat
+    futur:
+    - enviarè
+    - enviaràs
+    - enviarà
+    - enviaram
+    - enviaratz
+    - enviaràn
+    futur anterior:
+    - aurè enviat
+    - auràs enviat
+    - aurà enviat
+    - aurem enviat
+    - auretz enviat
+    - auràn enviat
+  subjunctiu:
+    present:
+    - enviaria
+    - enviaries
+    - enviarie
+    - enviaríem
+    - enviaríetz
+    - enviarien
+    passat compausat:
+    - auria enviat
+    - auries enviat
+    - aurie enviat
+    - auríem enviat
+    - auríetz enviat
+    - aurien enviat
+  imperatiu:
+    present:
+    - envia
+    - envies
+    - envie
+    - enviem
+    - envietz
+    - envien
+    passat compausat:
+    - aja enviat
+    - ages enviat
+    - age enviat
+    - ajam enviat
+    - ajatz enviat
+    - agen enviat
+    imperfècte:
+    - envièssa
+    - envièsses
+    - envièsse
+    - envièssem
+    - envièssetz
+    - envièssen
+    plus-que-perfècte:
+    - auessa enviat
+    - auesses enviat
+    - auesse enviat
+    - auéssem enviat
+    - auéssetz enviat
+    - auessen enviat
+notes: ''

@@ -1,0 +1,105 @@
+verb: idratar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - idrati
+    - idrates
+    - idrate
+    - idratam
+    - idratatz
+    - idraten
+    passat compausat:
+    - è idratat
+    - as idratat
+    - a idratat
+    - auem idratat
+    - auetz idratat
+    - an idratat
+    imperfècte:
+    - idrataua o idratava
+    - idrataues o idrataves
+    - idrataue o idratave
+    - idratàuem o idratàvem
+    - idratàuetz o idratàvetz
+    - idratauen o idrataven
+    plus-que-perfècte:
+    - auia idratat
+    - auies idratat
+    - auie idratat
+    - auíem idratat
+    - auíetz idratat
+    - auien idratat
+    preterit:
+    - idratè
+    - idratès o idratères
+    - idratèc
+    - idratèrem
+    - idratèretz
+    - idratèren
+    preterit anterior:
+    - auí idratat
+    - auís idratat
+    - auec idratat
+    - auérem idratat
+    - auéretz idratat
+    - auren idratat
+    futur:
+    - idratarè
+    - idrataràs
+    - idratarà
+    - idrataram
+    - idrataratz
+    - idrataràn
+    futur anterior:
+    - aurè idratat
+    - auràs idratat
+    - aurà idratat
+    - aurem idratat
+    - auretz idratat
+    - auràn idratat
+  subjunctiu:
+    present:
+    - idrataria
+    - idrataries
+    - idratarie
+    - idrataríem
+    - idrataríetz
+    - idratarien
+    passat compausat:
+    - auria idratat
+    - auries idratat
+    - aurie idratat
+    - auríem idratat
+    - auríetz idratat
+    - aurien idratat
+  imperatiu:
+    present:
+    - idrata
+    - idrates
+    - idrate
+    - idratem
+    - idratetz
+    - idraten
+    passat compausat:
+    - aja idratat
+    - ages idratat
+    - age idratat
+    - ajam idratat
+    - ajatz idratat
+    - agen idratat
+    imperfècte:
+    - idratèssa
+    - idratèsses
+    - idratèsse
+    - idratèssem
+    - idratèssetz
+    - idratèssen
+    plus-que-perfècte:
+    - auessa idratat
+    - auesses idratat
+    - auesse idratat
+    - auéssem idratat
+    - auéssetz idratat
+    - auessen idratat
+notes: ''

@@ -1,0 +1,105 @@
+verb: erbejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - erbegi
+    - erbeges
+    - erbege
+    - erbejam
+    - erbejatz
+    - erbegen
+    passat compausat:
+    - è erbejat
+    - as erbejat
+    - a erbejat
+    - auem erbejat
+    - auetz erbejat
+    - an erbejat
+    imperfècte:
+    - erbejaua o erbejava
+    - erbejaues o erbejaves
+    - erbejaue o erbejave
+    - erbejàuem o erbejàvem
+    - erbejàuetz o erbejàvetz
+    - erbejauen o erbejaven
+    plus-que-perfècte:
+    - auia erbejat
+    - auies erbejat
+    - auie erbejat
+    - auíem erbejat
+    - auíetz erbejat
+    - auien erbejat
+    preterit:
+    - erbegè
+    - erbegès o erbegères
+    - erbegèc
+    - erbegèrem
+    - erbegèretz
+    - erbegèren
+    preterit anterior:
+    - auí erbejat
+    - auís erbejat
+    - auec erbejat
+    - auérem erbejat
+    - auéretz erbejat
+    - auren erbejat
+    futur:
+    - erbejarè
+    - erbejaràs
+    - erbejarà
+    - erbejaram
+    - erbejaratz
+    - erbejaràn
+    futur anterior:
+    - aurè erbejat
+    - auràs erbejat
+    - aurà erbejat
+    - aurem erbejat
+    - auretz erbejat
+    - auràn erbejat
+  subjunctiu:
+    present:
+    - erbejaria
+    - erbejaries
+    - erbejarie
+    - erbejaríem
+    - erbejaríetz
+    - erbejarien
+    passat compausat:
+    - auria erbejat
+    - auries erbejat
+    - aurie erbejat
+    - auríem erbejat
+    - auríetz erbejat
+    - aurien erbejat
+  imperatiu:
+    present:
+    - erbeja
+    - erbeges
+    - erbege
+    - erbegem
+    - erbegetz
+    - erbegen
+    passat compausat:
+    - aja erbejat
+    - ages erbejat
+    - age erbejat
+    - ajam erbejat
+    - ajatz erbejat
+    - agen erbejat
+    imperfècte:
+    - erbegèssa
+    - erbegèsses
+    - erbegèsse
+    - erbegèssem
+    - erbegèssetz
+    - erbegèssen
+    plus-que-perfècte:
+    - auessa erbejat
+    - auesses erbejat
+    - auesse erbejat
+    - auéssem erbejat
+    - auéssetz erbejat
+    - auessen erbejat
+notes: ''

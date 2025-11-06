@@ -1,0 +1,105 @@
+verb: des-hèir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - des-hèigui
+    - des-hès
+    - des-hè
+    - des-hèm
+    - des-hètz
+    - des-hèn
+    passat compausat:
+    - è des-hèt
+    - as des-hèt
+    - a des-hèt
+    - auem des-hèt
+    - auetz des-hèt
+    - an des-hèt
+    imperfècte:
+    - des-hèja o des-hèva
+    - des-hèges o des-hèves
+    - des-hège o des-hève
+    - des-hègem o des-hèvem
+    - des-hègetz o des-hèvetz
+    - des-hègen o des-hèven
+    plus-que-perfècte:
+    - auia des-hèt
+    - auies des-hèt
+    - auie des-hèt
+    - auíem des-hèt
+    - auíetz des-hèt
+    - auien des-hèt
+    preterit:
+    - des-heiguí
+    - des-heiguís o des-heigueres
+    - des-heiguec
+    - des-heiguérem
+    - des-heiguéretz
+    - des-heigueren
+    preterit anterior:
+    - auí des-hèt
+    - auís des-hèt
+    - auec des-hèt
+    - auérem des-hèt
+    - auéretz des-hèt
+    - auren des-hèt
+    futur:
+    - des-heirè
+    - des-heiràs
+    - des-heirà
+    - des-heiram
+    - des-heiratz
+    - des-heiràn
+    futur anterior:
+    - aurè des-hèt
+    - auràs des-hèt
+    - aurà des-hèt
+    - aurem des-hèt
+    - auretz des-hèt
+    - auràn des-hèt
+  subjunctiu:
+    present:
+    - des-heiria
+    - des-heiries
+    - des-heirie
+    - des-heiríem
+    - des-heiríetz
+    - des-heirien
+    passat compausat:
+    - auria des-hèt
+    - auries des-hèt
+    - aurie des-hèt
+    - auríem des-hèt
+    - auríetz des-hèt
+    - aurien des-hèt
+  imperatiu:
+    present:
+    - des-hèiga
+    - des-hèigues
+    - des-hèigue
+    - des-heigam
+    - des-heigatz
+    - des-hèiguen
+    passat compausat:
+    - aja des-hèt
+    - ages des-hèt
+    - age des-hèt
+    - ajam des-hèt
+    - ajatz des-hèt
+    - agen des-hèt
+    imperfècte:
+    - des-heiguessa
+    - des-heiguesses
+    - des-heiguesse
+    - des-heiguéssem
+    - des-heiguéssetz
+    - des-heiguessen
+    plus-que-perfècte:
+    - auessa des-hèt
+    - auesses des-hèt
+    - auesse des-hèt
+    - auéssem des-hèt
+    - auéssetz des-hèt
+    - auessen des-hèt
+notes: ''

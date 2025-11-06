@@ -1,0 +1,105 @@
+verb: atenuar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - atenui
+    - atenues
+    - atenue
+    - atenuam
+    - atenuatz
+    - atenuen
+    passat compausat:
+    - è atenuat
+    - as atenuat
+    - a atenuat
+    - auem atenuat
+    - auetz atenuat
+    - an atenuat
+    imperfècte:
+    - atenuaua o atenuava
+    - atenuaues o atenuaves
+    - atenuaue o atenuave
+    - atenuàuem o atenuàvem
+    - atenuàuetz o atenuàvetz
+    - atenuauen o atenuaven
+    plus-que-perfècte:
+    - auia atenuat
+    - auies atenuat
+    - auie atenuat
+    - auíem atenuat
+    - auíetz atenuat
+    - auien atenuat
+    preterit:
+    - atenuè
+    - atenuès o atenuères
+    - atenuèc
+    - atenuèrem
+    - atenuèretz
+    - atenuèren
+    preterit anterior:
+    - auí atenuat
+    - auís atenuat
+    - auec atenuat
+    - auérem atenuat
+    - auéretz atenuat
+    - auren atenuat
+    futur:
+    - atenuarè
+    - atenuaràs
+    - atenuarà
+    - atenuaram
+    - atenuaratz
+    - atenuaràn
+    futur anterior:
+    - aurè atenuat
+    - auràs atenuat
+    - aurà atenuat
+    - aurem atenuat
+    - auretz atenuat
+    - auràn atenuat
+  subjunctiu:
+    present:
+    - atenuaria
+    - atenuaries
+    - atenuarie
+    - atenuaríem
+    - atenuaríetz
+    - atenuarien
+    passat compausat:
+    - auria atenuat
+    - auries atenuat
+    - aurie atenuat
+    - auríem atenuat
+    - auríetz atenuat
+    - aurien atenuat
+  imperatiu:
+    present:
+    - atenua
+    - atenues
+    - atenue
+    - atenuem
+    - atenuetz
+    - atenuen
+    passat compausat:
+    - aja atenuat
+    - ages atenuat
+    - age atenuat
+    - ajam atenuat
+    - ajatz atenuat
+    - agen atenuat
+    imperfècte:
+    - atenuèssa
+    - atenuèsses
+    - atenuèsse
+    - atenuèssem
+    - atenuèssetz
+    - atenuèssen
+    plus-que-perfècte:
+    - auessa atenuat
+    - auesses atenuat
+    - auesse atenuat
+    - auéssem atenuat
+    - auéssetz atenuat
+    - auessen atenuat
+notes: ''

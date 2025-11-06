@@ -1,0 +1,105 @@
+verb: plumar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - plumi
+    - plumes
+    - plume
+    - plumam
+    - plumatz
+    - plumen
+    passat compausat:
+    - è plumat
+    - as plumat
+    - a plumat
+    - auem plumat
+    - auetz plumat
+    - an plumat
+    imperfècte:
+    - plumaua o plumava
+    - plumaues o plumaves
+    - plumaue o plumave
+    - plumàuem o plumàvem
+    - plumàuetz o plumàvetz
+    - plumauen o plumaven
+    plus-que-perfècte:
+    - auia plumat
+    - auies plumat
+    - auie plumat
+    - auíem plumat
+    - auíetz plumat
+    - auien plumat
+    preterit:
+    - plumè
+    - plumès o plumères
+    - plumèc
+    - plumèrem
+    - plumèretz
+    - plumèren
+    preterit anterior:
+    - auí plumat
+    - auís plumat
+    - auec plumat
+    - auérem plumat
+    - auéretz plumat
+    - auren plumat
+    futur:
+    - plumarè
+    - plumaràs
+    - plumarà
+    - plumaram
+    - plumaratz
+    - plumaràn
+    futur anterior:
+    - aurè plumat
+    - auràs plumat
+    - aurà plumat
+    - aurem plumat
+    - auretz plumat
+    - auràn plumat
+  subjunctiu:
+    present:
+    - plumaria
+    - plumaries
+    - plumarie
+    - plumaríem
+    - plumaríetz
+    - plumarien
+    passat compausat:
+    - auria plumat
+    - auries plumat
+    - aurie plumat
+    - auríem plumat
+    - auríetz plumat
+    - aurien plumat
+  imperatiu:
+    present:
+    - pluma
+    - plumes
+    - plume
+    - plumem
+    - plumetz
+    - plumen
+    passat compausat:
+    - aja plumat
+    - ages plumat
+    - age plumat
+    - ajam plumat
+    - ajatz plumat
+    - agen plumat
+    imperfècte:
+    - plumèssa
+    - plumèsses
+    - plumèsse
+    - plumèssem
+    - plumèssetz
+    - plumèssen
+    plus-que-perfècte:
+    - auessa plumat
+    - auesses plumat
+    - auesse plumat
+    - auéssem plumat
+    - auéssetz plumat
+    - auessen plumat
+notes: ''

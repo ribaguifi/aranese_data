@@ -1,0 +1,105 @@
+verb: instituïr
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - instituïsqui
+    - instituïsses
+    - instituís
+    - instituïm
+    - instituïtz
+    - instituïssen
+    passat compausat:
+    - è instituït
+    - as instituït
+    - a instituït
+    - auem instituït
+    - auetz instituït
+    - an instituït
+    imperfècte:
+    - instituïa o instituïva
+    - instituïes o instituïves
+    - instituïe o instituïve
+    - instituíem o instituívem
+    - instituíetz o instituívetz
+    - instituïen o instituïven
+    plus-que-perfècte:
+    - auia instituït
+    - auies instituït
+    - auie instituït
+    - auíem instituït
+    - auíetz instituït
+    - auien instituït
+    preterit:
+    - instituí
+    - instituís o instituïres
+    - instituïc
+    - instituírem
+    - instituíretz
+    - instituïren
+    preterit anterior:
+    - auí instituït
+    - auís instituït
+    - auec instituït
+    - auérem instituït
+    - auéretz instituït
+    - auren instituït
+    futur:
+    - instituïré
+    - instituïràs
+    - instituïrà
+    - instituïram
+    - instituïratz
+    - instituïràn
+    futur anterior:
+    - aurè instituït
+    - auràs instituït
+    - aurà instituït
+    - aurem instituït
+    - auretz instituït
+    - auràn instituït
+  subjunctiu:
+    present:
+    - instituïria
+    - instituïries
+    - instituïrie
+    - instituïríem
+    - instituïríetz
+    - instituïrien
+    passat compausat:
+    - auria instituït
+    - auries instituït
+    - aurie instituït
+    - auríem instituït
+    - auríetz instituït
+    - aurien instituït
+  imperatiu:
+    present:
+    - instituïsca
+    - instituïsques
+    - instituïsque
+    - instituïsgam
+    - instituïsgatz
+    - instituïsquen
+    passat compausat:
+    - aja instituït
+    - ages instituït
+    - age instituït
+    - ajam instituït
+    - ajatz instituït
+    - agen instituït
+    imperfècte:
+    - instituïssa
+    - instituïsses
+    - instituïsse
+    - instituíssem
+    - instituíssetz
+    - instituïssen
+    plus-que-perfècte:
+    - auessa instituït
+    - auesses instituït
+    - auesse instituït
+    - auéssem instituït
+    - auéssetz instituït
+    - auessen instituït
+notes: ''

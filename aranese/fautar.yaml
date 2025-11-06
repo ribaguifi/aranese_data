@@ -1,0 +1,105 @@
+verb: fautar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - fauti
+    - fautes
+    - faute
+    - fautam
+    - fautatz
+    - fauten
+    passat compausat:
+    - è fautat
+    - as fautat
+    - a fautat
+    - auem fautat
+    - auetz fautat
+    - an fautat
+    imperfècte:
+    - fautaua o fautava
+    - fautaues o fautaves
+    - fautaue o fautave
+    - fautàuem o fautàvem
+    - fautàuetz o fautàvetz
+    - fautauen o fautaven
+    plus-que-perfècte:
+    - auia fautat
+    - auies fautat
+    - auie fautat
+    - auíem fautat
+    - auíetz fautat
+    - auien fautat
+    preterit:
+    - fautè
+    - fautès o fautères
+    - fautèc
+    - fautèrem
+    - fautèretz
+    - fautèren
+    preterit anterior:
+    - auí fautat
+    - auís fautat
+    - auec fautat
+    - auérem fautat
+    - auéretz fautat
+    - auren fautat
+    futur:
+    - fautarè
+    - fautaràs
+    - fautarà
+    - fautaram
+    - fautaratz
+    - fautaràn
+    futur anterior:
+    - aurè fautat
+    - auràs fautat
+    - aurà fautat
+    - aurem fautat
+    - auretz fautat
+    - auràn fautat
+  subjunctiu:
+    present:
+    - fautaria
+    - fautaries
+    - fautarie
+    - fautaríem
+    - fautaríetz
+    - fautarien
+    passat compausat:
+    - auria fautat
+    - auries fautat
+    - aurie fautat
+    - auríem fautat
+    - auríetz fautat
+    - aurien fautat
+  imperatiu:
+    present:
+    - fauta
+    - fautes
+    - faute
+    - fautem
+    - fautetz
+    - fauten
+    passat compausat:
+    - aja fautat
+    - ages fautat
+    - age fautat
+    - ajam fautat
+    - ajatz fautat
+    - agen fautat
+    imperfècte:
+    - fautèssa
+    - fautèsses
+    - fautèsse
+    - fautèssem
+    - fautèssetz
+    - fautèssen
+    plus-que-perfècte:
+    - auessa fautat
+    - auesses fautat
+    - auesse fautat
+    - auéssem fautat
+    - auéssetz fautat
+    - auessen fautat
+notes: ''

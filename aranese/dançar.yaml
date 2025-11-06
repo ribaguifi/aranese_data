@@ -1,0 +1,105 @@
+verb: dançar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - danci
+    - dances
+    - dance
+    - dançam
+    - dançatz
+    - dancen
+    passat compausat:
+    - è dançat
+    - as dançat
+    - a dançat
+    - auem dançat
+    - auetz dançat
+    - an dançat
+    imperfècte:
+    - dançaua o dançava
+    - dançaues o dançaves
+    - dançaue o dançave
+    - dançàuem o dançàvem
+    - dançàuetz o dançàvetz
+    - dançauen o dançaven
+    plus-que-perfècte:
+    - auia dançat
+    - auies dançat
+    - auie dançat
+    - auíem dançat
+    - auíetz dançat
+    - auien dançat
+    preterit:
+    - dancè
+    - dancès o dancères
+    - dancèc
+    - dancèrem
+    - dancèretz
+    - dancèren
+    preterit anterior:
+    - auí dançat
+    - auís dançat
+    - auec dançat
+    - auérem dançat
+    - auéretz dançat
+    - auren dançat
+    futur:
+    - dançarè
+    - dançaràs
+    - dançarà
+    - dançaram
+    - dançaratz
+    - dançaràn
+    futur anterior:
+    - aurè dançat
+    - auràs dançat
+    - aurà dançat
+    - aurem dançat
+    - auretz dançat
+    - auràn dançat
+  subjunctiu:
+    present:
+    - dançaria
+    - dançaries
+    - dançarie
+    - dançaríem
+    - dançaríetz
+    - dançarien
+    passat compausat:
+    - auria dançat
+    - auries dançat
+    - aurie dançat
+    - auríem dançat
+    - auríetz dançat
+    - aurien dançat
+  imperatiu:
+    present:
+    - dança
+    - dances
+    - dance
+    - dancem
+    - dancetz
+    - dancen
+    passat compausat:
+    - aja dançat
+    - ages dançat
+    - age dançat
+    - ajam dançat
+    - ajatz dançat
+    - agen dançat
+    imperfècte:
+    - dancèssa
+    - dancèsses
+    - dancèsse
+    - dancèssem
+    - dancèssetz
+    - dancèssen
+    plus-que-perfècte:
+    - auessa dançat
+    - auesses dançat
+    - auesse dançat
+    - auéssem dançat
+    - auéssetz dançat
+    - auessen dançat
+notes: ''

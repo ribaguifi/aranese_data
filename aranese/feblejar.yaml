@@ -1,0 +1,105 @@
+verb: feblejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - feblegi
+    - febleges
+    - feblege
+    - feblejam
+    - feblejatz
+    - feblegen
+    passat compausat:
+    - è feblejat
+    - as feblejat
+    - a feblejat
+    - auem feblejat
+    - auetz feblejat
+    - an feblejat
+    imperfècte:
+    - feblejaua o feblejava
+    - feblejaues o feblejaves
+    - feblejaue o feblejave
+    - feblejàuem o feblejàvem
+    - feblejàuetz o feblejàvetz
+    - feblejauen o feblejaven
+    plus-que-perfècte:
+    - auia feblejat
+    - auies feblejat
+    - auie feblejat
+    - auíem feblejat
+    - auíetz feblejat
+    - auien feblejat
+    preterit:
+    - feblegè
+    - feblegès o feblegères
+    - feblegèc
+    - feblegèrem
+    - feblegèretz
+    - feblegèren
+    preterit anterior:
+    - auí feblejat
+    - auís feblejat
+    - auec feblejat
+    - auérem feblejat
+    - auéretz feblejat
+    - auren feblejat
+    futur:
+    - feblejarè
+    - feblejaràs
+    - feblejarà
+    - feblejaram
+    - feblejaratz
+    - feblejaràn
+    futur anterior:
+    - aurè feblejat
+    - auràs feblejat
+    - aurà feblejat
+    - aurem feblejat
+    - auretz feblejat
+    - auràn feblejat
+  subjunctiu:
+    present:
+    - feblejaria
+    - feblejaries
+    - feblejarie
+    - feblejaríem
+    - feblejaríetz
+    - feblejarien
+    passat compausat:
+    - auria feblejat
+    - auries feblejat
+    - aurie feblejat
+    - auríem feblejat
+    - auríetz feblejat
+    - aurien feblejat
+  imperatiu:
+    present:
+    - febleja
+    - febleges
+    - feblege
+    - feblegem
+    - feblegetz
+    - feblegen
+    passat compausat:
+    - aja feblejat
+    - ages feblejat
+    - age feblejat
+    - ajam feblejat
+    - ajatz feblejat
+    - agen feblejat
+    imperfècte:
+    - feblegèssa
+    - feblegèsses
+    - feblegèsse
+    - feblegèssem
+    - feblegèssetz
+    - feblegèssen
+    plus-que-perfècte:
+    - auessa feblejat
+    - auesses feblejat
+    - auesse feblejat
+    - auéssem feblejat
+    - auéssetz feblejat
+    - auessen feblejat
+notes: ''

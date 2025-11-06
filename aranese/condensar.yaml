@@ -1,0 +1,105 @@
+verb: condensar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - condensi
+    - condenses
+    - condense
+    - condensam
+    - condensatz
+    - condensen
+    passat compausat:
+    - è condensat
+    - as condensat
+    - a condensat
+    - auem condensat
+    - auetz condensat
+    - an condensat
+    imperfècte:
+    - condensaua o condensava
+    - condensaues o condensaves
+    - condensaue o condensave
+    - condensàuem o condensàvem
+    - condensàuetz o condensàvetz
+    - condensauen o condensaven
+    plus-que-perfècte:
+    - auia condensat
+    - auies condensat
+    - auie condensat
+    - auíem condensat
+    - auíetz condensat
+    - auien condensat
+    preterit:
+    - condensè
+    - condensès o condensères
+    - condensèc
+    - condensèrem
+    - condensèretz
+    - condensèren
+    preterit anterior:
+    - auí condensat
+    - auís condensat
+    - auec condensat
+    - auérem condensat
+    - auéretz condensat
+    - auren condensat
+    futur:
+    - condensarè
+    - condensaràs
+    - condensarà
+    - condensaram
+    - condensaratz
+    - condensaràn
+    futur anterior:
+    - aurè condensat
+    - auràs condensat
+    - aurà condensat
+    - aurem condensat
+    - auretz condensat
+    - auràn condensat
+  subjunctiu:
+    present:
+    - condensaria
+    - condensaries
+    - condensarie
+    - condensaríem
+    - condensaríetz
+    - condensarien
+    passat compausat:
+    - auria condensat
+    - auries condensat
+    - aurie condensat
+    - auríem condensat
+    - auríetz condensat
+    - aurien condensat
+  imperatiu:
+    present:
+    - condensa
+    - condenses
+    - condense
+    - condensem
+    - condensetz
+    - condensen
+    passat compausat:
+    - aja condensat
+    - ages condensat
+    - age condensat
+    - ajam condensat
+    - ajatz condensat
+    - agen condensat
+    imperfècte:
+    - condensèssa
+    - condensèsses
+    - condensèsse
+    - condensèssem
+    - condensèssetz
+    - condensèssen
+    plus-que-perfècte:
+    - auessa condensat
+    - auesses condensat
+    - auesse condensat
+    - auéssem condensat
+    - auéssetz condensat
+    - auessen condensat
+notes: ''

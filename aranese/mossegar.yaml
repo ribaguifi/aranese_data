@@ -1,0 +1,105 @@
+verb: mossegar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - mossègui
+    - mossègues
+    - mossègue
+    - mossegam
+    - mossegatz
+    - mossèguen
+    passat compausat:
+    - è mossegat
+    - as mossegat
+    - a mossegat
+    - auem mossegat
+    - auetz mossegat
+    - an mossegat
+    imperfècte:
+    - mossegaua o mossegava
+    - mossegaues o mossegaves
+    - mossegaue o mossegave
+    - mossegàuem o mossegàvem
+    - mossegàuetz o mossegàvetz
+    - mossegauen o mossegaven
+    plus-que-perfècte:
+    - auia mossegat
+    - auies mossegat
+    - auie mossegat
+    - auíem mossegat
+    - auíetz mossegat
+    - auien mossegat
+    preterit:
+    - mosseguè
+    - mosseguès o mosseguères
+    - mosseguèc
+    - mosseguèm
+    - mosseguètz
+    - mosseguèren
+    preterit anterior:
+    - auí mossegat
+    - auís mossegat
+    - auec mossegat
+    - auérem mossegat
+    - auéretz mossegat
+    - auren mossegat
+    futur:
+    - mossegarè
+    - mossegaràs
+    - mossegarà
+    - mossegaram
+    - mossegaratz
+    - mossegaràn
+    futur anterior:
+    - aurè mossegat
+    - auràs mossegat
+    - aurà mossegat
+    - aurem mossegat
+    - auretz mossegat
+    - auràn mossegat
+  subjunctiu:
+    present:
+    - mossegaria
+    - mossegaries
+    - mossegarie
+    - mossegaríem
+    - mossegaríetz
+    - mossegarien
+    passat compausat:
+    - auria mossegat
+    - auries mossegat
+    - aurie mossegat
+    - auríem mossegat
+    - auríetz mossegat
+    - aurien mossegat
+  imperatiu:
+    present:
+    - mossèga
+    - mossègues
+    - mossègue
+    - mosseguem
+    - mosseguetz
+    - mossèguen
+    passat compausat:
+    - aja mossegat
+    - ages mossegat
+    - age mossegat
+    - ajam mossegat
+    - ajatz mossegat
+    - agen mossegat
+    imperfècte:
+    - mosseguèssa
+    - mosseguèsses
+    - mosseguèsse
+    - mosseguèssem
+    - mosseguèssetz
+    - mosseguèssen
+    plus-que-perfècte:
+    - auessa mossegat
+    - auesses mossegat
+    - auesse mossegat
+    - auéssem mossegat
+    - auéssetz mossegat
+    - auessen mossegat
+notes: ''

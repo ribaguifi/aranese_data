@@ -1,0 +1,105 @@
+verb: referir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - referisqui
+    - referisses
+    - referís
+    - referim
+    - referitz
+    - referissen
+    passat compausat:
+    - è referit
+    - as referit
+    - a referit
+    - auem referit
+    - auetz referit
+    - an referit
+    imperfècte:
+    - referia o referiva
+    - referies o referives
+    - referie o referive
+    - referíem o referívem
+    - referíetz o referívetz
+    - referien o referiven
+    plus-que-perfècte:
+    - auia referit
+    - auies referit
+    - auie referit
+    - auíem referit
+    - auíetz referit
+    - auien referit
+    preterit:
+    - referí
+    - referís o referires
+    - referic
+    - referírem
+    - referíretz
+    - referiren
+    preterit anterior:
+    - auí referit
+    - auís referit
+    - auec referit
+    - auérem referit
+    - auéretz referit
+    - auren referit
+    futur:
+    - referirè
+    - referiràs
+    - referirà
+    - referiram
+    - referiratz
+    - referiràn
+    futur anterior:
+    - aurè referit
+    - auràs referit
+    - aurà referit
+    - aurem referit
+    - auretz referit
+    - auràn referit
+  subjunctiu:
+    present:
+    - referiria
+    - referiries
+    - referirie
+    - referiríem
+    - referiríetz
+    - referirien
+    passat compausat:
+    - auria referit
+    - auries referit
+    - aurie referit
+    - auríem referit
+    - auríetz referit
+    - aurien referit
+  imperatiu:
+    present:
+    - referisca
+    - referisques
+    - referisque
+    - referigam
+    - referigatz
+    - referisquen
+    passat compausat:
+    - aja referit
+    - ages referit
+    - age referit
+    - ajam referit
+    - ajatz referit
+    - agen referit
+    imperfècte:
+    - referissa
+    - referisses
+    - referisse
+    - referíssem
+    - referíssetz
+    - referissen
+    plus-que-perfècte:
+    - auessa referit
+    - auesses referit
+    - auesse referit
+    - auéssem referit
+    - auéssetz referit
+    - auessen referit
+notes: ''

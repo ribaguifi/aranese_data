@@ -1,0 +1,105 @@
+verb: numerar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - numèri
+    - numères
+    - numère
+    - numeram
+    - numeratz
+    - numèren
+    passat compausat:
+    - è numerat
+    - as numerat
+    - a numerat
+    - auem numerat
+    - auetz numerat
+    - an numerat
+    imperfècte:
+    - numeraua o numerava
+    - numeraues o numeraves
+    - numeraue o numerave
+    - numeràuem o numeràvem
+    - numeràuetz o numeràvetz
+    - numerauen o numeraven
+    plus-que-perfècte:
+    - auia numerat
+    - auies numerat
+    - auie numerat
+    - auíem numerat
+    - auíetz numerat
+    - auien numerat
+    preterit:
+    - numerè
+    - numerès o numerères
+    - numerèc
+    - numerèrem
+    - numerèretz
+    - numerèren
+    preterit anterior:
+    - auí numerat
+    - auís numerat
+    - auec numerat
+    - auérem numerat
+    - auéretz numerat
+    - auren numerat
+    futur:
+    - numerarè
+    - numeraràs
+    - numerarà
+    - numeraram
+    - numeraratz
+    - numeraràn
+    futur anterior:
+    - aurè numerat
+    - auràs numerat
+    - aurà numerat
+    - aurem numerat
+    - auretz numerat
+    - auràn numerat
+  subjunctiu:
+    present:
+    - numeraria
+    - numeraries
+    - numerarie
+    - numeraríem
+    - numeraríetz
+    - numerarien
+    passat compausat:
+    - auria numerat
+    - auries numerat
+    - aurie numerat
+    - auríem numerat
+    - auríetz numerat
+    - aurien numerat
+  imperatiu:
+    present:
+    - numèra
+    - numères
+    - numère
+    - numerem
+    - numeretz
+    - numèren
+    passat compausat:
+    - aja numerat
+    - ages numerat
+    - age numerat
+    - ajam numerat
+    - ajatz numerat
+    - agen numerat
+    imperfècte:
+    - numerèssa
+    - numerèsses
+    - numerèsse
+    - numerèssem
+    - numerèssetz
+    - numerèssen
+    plus-que-perfècte:
+    - auessa numerat
+    - auesses numerat
+    - auesse numerat
+    - auéssem numerat
+    - auéssetz numerat
+    - auessen numerat
+notes: ''

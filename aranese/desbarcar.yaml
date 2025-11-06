@@ -1,0 +1,105 @@
+verb: desbarcar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desbarqui
+    - desbarques
+    - desbarque
+    - desbarcam
+    - desbarcatz
+    - desbarquen
+    passat compausat:
+    - è desbarcat
+    - as desbarcat
+    - a desbarcat
+    - auem desbarcat
+    - auetz desbarcat
+    - an desbarcat
+    imperfècte:
+    - desbarcaua o desbarcava
+    - desbarcaues o desbarcaves
+    - desbarcaue o desbarcave
+    - desbarcàuem o desbarcàvem
+    - desbarcàuetz o desbarcàvetz
+    - desbarcauen o desbarcaven
+    plus-que-perfècte:
+    - auia desbarcat
+    - auies desbarcat
+    - auie desbarcat
+    - auíem desbarcat
+    - auíetz desbarcat
+    - auien desbarcat
+    preterit:
+    - desbarquè
+    - desbarquès o desbarquères
+    - desbarquèc
+    - desbarquèrem
+    - desbarquèretz
+    - desbarquèren
+    preterit anterior:
+    - auí desbarcat
+    - auís desbarcat
+    - auec desbarcat
+    - auérem desbarcat
+    - auéretz desbarcat
+    - auren desbarcat
+    futur:
+    - desbarcarè
+    - desbarcaràs
+    - desbarcarà
+    - desbarcaram
+    - desbarcaratz
+    - desbarcaràn
+    futur anterior:
+    - aurè desbarcat
+    - auràs desbarcat
+    - aurà desbarcat
+    - aurem desbarcat
+    - auretz desbarcat
+    - auràn desbarcat
+  subjunctiu:
+    present:
+    - desbarcaria
+    - desbarcaries
+    - desbarcarie
+    - desbarcaríem
+    - desbarcaríetz
+    - desbarcarien
+    passat compausat:
+    - auria desbarcat
+    - auries desbarcat
+    - aurie desbarcat
+    - auríem desbarcat
+    - auríetz desbarcat
+    - aurien desbarcat
+  imperatiu:
+    present:
+    - desbarca
+    - desbarques
+    - desbarque
+    - desbarquem
+    - desbarquetz
+    - desbarquen
+    passat compausat:
+    - aja desbarcat
+    - ages desbarcat
+    - age desbarcat
+    - ajam desbarcat
+    - ajatz desbarcat
+    - agen desbarcat
+    imperfècte:
+    - desbarquèssa
+    - desbarquèsses
+    - desbarquèsse
+    - desbarquèssem
+    - desbarquèssetz
+    - desbarquèssen
+    plus-que-perfècte:
+    - auessa desbarcat
+    - auesses desbarcat
+    - auesse desbarcat
+    - auéssem desbarcat
+    - auéssetz desbarcat
+    - auessen desbarcat
+notes: ''

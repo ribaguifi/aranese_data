@@ -1,0 +1,105 @@
+verb: puntejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - puntegi
+    - punteges
+    - puntege
+    - puntejam
+    - puntejatz
+    - puntegen
+    passat compausat:
+    - è puntejat
+    - as puntejat
+    - a puntejat
+    - auem puntejat
+    - auetz puntejat
+    - an puntejat
+    imperfècte:
+    - puntejaua o puntejava
+    - puntejaues o puntejaves
+    - puntejaue o puntejave
+    - puntejàuem o puntejàvem
+    - puntejàuetz o puntejàvetz
+    - puntejauen o puntejaven
+    plus-que-perfècte:
+    - auia puntejat
+    - auies puntejat
+    - auie puntejat
+    - auíem puntejat
+    - auíetz puntejat
+    - auien puntejat
+    preterit:
+    - puntegè
+    - puntegès o puntegères
+    - puntegèc
+    - puntegèrem
+    - puntegèretz
+    - puntegèren
+    preterit anterior:
+    - auí puntejat
+    - auís puntejat
+    - auec puntejat
+    - auérem puntejat
+    - auéretz puntejat
+    - auren puntejat
+    futur:
+    - puntejarè
+    - puntejaràs
+    - puntejarà
+    - puntejaram
+    - puntejaratz
+    - puntejaràn
+    futur anterior:
+    - aurè puntejat
+    - auràs puntejat
+    - aurà puntejat
+    - aurem puntejat
+    - auretz puntejat
+    - auràn puntejat
+  subjunctiu:
+    present:
+    - puntejaria
+    - puntejaries
+    - puntejarie
+    - puntejaríem
+    - puntejaríetz
+    - puntejarien
+    passat compausat:
+    - auria puntejat
+    - auries puntejat
+    - aurie puntejat
+    - auríem puntejat
+    - auríetz puntejat
+    - aurien puntejat
+  imperatiu:
+    present:
+    - punteja
+    - punteges
+    - puntege
+    - puntegem
+    - puntegetz
+    - puntegen
+    passat compausat:
+    - aja puntejat
+    - ages puntejat
+    - age puntejat
+    - ajam puntejat
+    - ajatz puntejat
+    - agen puntejat
+    imperfècte:
+    - puntegèssa
+    - puntegèsses
+    - puntegèsse
+    - puntegèssem
+    - puntegèssetz
+    - puntegèssen
+    plus-que-perfècte:
+    - auessa puntejat
+    - auesses puntejat
+    - auesse puntejat
+    - auéssem puntejat
+    - auéssetz puntejat
+    - auessen puntejat
+notes: ''

@@ -1,0 +1,105 @@
+verb: susvelhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - susvelhi
+    - susvelhes
+    - susvelhe
+    - susvelham
+    - susvelhatz
+    - susvelhen
+    passat compausat:
+    - è susvelhat
+    - as susvelhat
+    - a susvelhat
+    - auem susvelhat
+    - auetz susvelhat
+    - an susvelhat
+    imperfècte:
+    - susvelhaua o susvelhava
+    - susvelhaues o susvelhaves
+    - susvelhaue o susvelhave
+    - susvelhàuem o susvelhàvem
+    - susvelhàuetz o susvelhàvetz
+    - susvelhauen o susvelhaven
+    plus-que-perfècte:
+    - auia susvelhat
+    - auies susvelhat
+    - auie susvelhat
+    - auíem susvelhat
+    - auíetz susvelhat
+    - auien susvelhat
+    preterit:
+    - susvelhè
+    - susvelhès o susvelhères
+    - susvelhèc
+    - susvelhèrem
+    - susvelhèretz
+    - susvelhèren
+    preterit anterior:
+    - auí susvelhat
+    - auís susvelhat
+    - auec susvelhat
+    - auérem susvelhat
+    - auéretz susvelhat
+    - auren susvelhat
+    futur:
+    - susvelharè
+    - susvelharàs
+    - susvelharà
+    - susvelharam
+    - susvelharatz
+    - susvelharàn
+    futur anterior:
+    - aurè susvelhat
+    - auràs susvelhat
+    - aurà susvelhat
+    - aurem susvelhat
+    - auretz susvelhat
+    - auràn susvelhat
+  subjunctiu:
+    present:
+    - susvelharia
+    - susvelharies
+    - susvelharie
+    - susvelharíem
+    - susvelharíetz
+    - susvelharien
+    passat compausat:
+    - auria susvelhat
+    - auries susvelhat
+    - aurie susvelhat
+    - auríem susvelhat
+    - auríetz susvelhat
+    - aurien susvelhat
+  imperatiu:
+    present:
+    - susvelha
+    - susvelhes
+    - susvelhe
+    - susvelhem
+    - susvelhetz
+    - susvelhen
+    passat compausat:
+    - aja susvelhat
+    - ages susvelhat
+    - age susvelhat
+    - ajam susvelhat
+    - ajatz susvelhat
+    - agen susvelhat
+    imperfècte:
+    - susvelhèssa
+    - susvelhèsses
+    - susvelhèsse
+    - susvelhèssem
+    - susvelhèssetz
+    - susvelhèssen
+    plus-que-perfècte:
+    - auessa susvelhat
+    - auesses susvelhat
+    - auesse susvelhat
+    - auéssem susvelhat
+    - auéssetz susvelhat
+    - auessen susvelhat
+notes: ''

@@ -1,0 +1,105 @@
+verb: engenhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - engenhi
+    - engenhes
+    - engenhe
+    - engenham
+    - engenhatz
+    - engenhen
+    passat compausat:
+    - è engenhat
+    - as engenhat
+    - a engenhat
+    - auem engenhat
+    - auetz engenhat
+    - an engenhat
+    imperfècte:
+    - engenhaua o engenhava
+    - engenhaues o engenhaves
+    - engenhaue o engenhave
+    - engenhàuem o engenhàvem
+    - engenhàuetz o engenhàvetz
+    - engenhauen o engenhaven
+    plus-que-perfècte:
+    - auia engenhat
+    - auies engenhat
+    - auie engenhat
+    - auíem engenhat
+    - auíetz engenhat
+    - auien engenhat
+    preterit:
+    - engenhè
+    - engenhès o engenhères
+    - engenhèc
+    - engenhèrem
+    - engenhèretz
+    - engenhèren
+    preterit anterior:
+    - auí engenhat
+    - auís engenhat
+    - auec engenhat
+    - auérem engenhat
+    - auéretz engenhat
+    - auren engenhat
+    futur:
+    - engenharè
+    - engenharàs
+    - engenharà
+    - engenharam
+    - engenharatz
+    - engenharàn
+    futur anterior:
+    - aurè engenhat
+    - auràs engenhat
+    - aurà engenhat
+    - aurem engenhat
+    - auretz engenhat
+    - auràn engenhat
+  subjunctiu:
+    present:
+    - engenharia
+    - engenharies
+    - engenharie
+    - engenharíem
+    - engenharíetz
+    - engenharien
+    passat compausat:
+    - auria engenhat
+    - auries engenhat
+    - aurie engenhat
+    - auríem engenhat
+    - auríetz engenhat
+    - aurien engenhat
+  imperatiu:
+    present:
+    - engenha
+    - engenhes
+    - engenhe
+    - engenhem
+    - engenhetz
+    - engenhen
+    passat compausat:
+    - aja engenhat
+    - ages engenhat
+    - age engenhat
+    - ajam engenhat
+    - ajatz engenhat
+    - agen engenhat
+    imperfècte:
+    - engenhèssa
+    - engenhèsses
+    - engenhèsse
+    - engenhèssem
+    - engenhèssetz
+    - engenhèssen
+    plus-que-perfècte:
+    - auessa engenhat
+    - auesses engenhat
+    - auesse engenhat
+    - auéssem engenhat
+    - auéssetz engenhat
+    - auessen engenhat
+notes: ''

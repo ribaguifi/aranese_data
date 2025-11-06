@@ -1,0 +1,105 @@
+verb: manejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - manegi
+    - maneges
+    - manege
+    - manejam
+    - manejatz
+    - manegen
+    passat compausat:
+    - è manejat
+    - as manejat
+    - a manejat
+    - auem manejat
+    - auetz manejat
+    - an manejat
+    imperfècte:
+    - manejaua o manejava
+    - manejaues o manejaves
+    - manejaue o manejave
+    - manejàuem o manejàvem
+    - manejàuetz o manejàvetz
+    - manejauen o manejaven
+    plus-que-perfècte:
+    - auia manejat
+    - auies manejat
+    - auie manejat
+    - auíem manejat
+    - auíetz manejat
+    - auien manejat
+    preterit:
+    - manegè
+    - manegès o manegères
+    - manegèc
+    - manegèrem
+    - manegèretz
+    - manegèren
+    preterit anterior:
+    - auí manejat
+    - auís manejat
+    - auec manejat
+    - auérem manejat
+    - auéretz manejat
+    - auren manejat
+    futur:
+    - manejarè
+    - manejaràs
+    - manejarà
+    - manejaram
+    - manejaratz
+    - manejaràn
+    futur anterior:
+    - aurè manejat
+    - auràs manejat
+    - aurà manejat
+    - aurem manejat
+    - auretz manejat
+    - auràn manejat
+  subjunctiu:
+    present:
+    - manejaria
+    - manejaries
+    - manejarie
+    - manejaríem
+    - manejaríetz
+    - manejarien
+    passat compausat:
+    - auria manejat
+    - auries manejat
+    - aurie manejat
+    - auríem manejat
+    - auríetz manejat
+    - aurien manejat
+  imperatiu:
+    present:
+    - maneja
+    - maneges
+    - manege
+    - manegem
+    - manegetz
+    - manegen
+    passat compausat:
+    - aja manejat
+    - ages manejat
+    - age manejat
+    - ajam manejat
+    - ajatz manejat
+    - agen manejat
+    imperfècte:
+    - manegèssa
+    - manegèsses
+    - manegèsse
+    - manegèssem
+    - manegèssetz
+    - manegèssen
+    plus-que-perfècte:
+    - auessa manejat
+    - auesses manejat
+    - auesse manejat
+    - auéssem manejat
+    - auéssetz manejat
+    - auessen manejat
+notes: ''

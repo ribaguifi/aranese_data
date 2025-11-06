@@ -1,0 +1,105 @@
+verb: aparéisher
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - apareishi
+    - apareishes
+    - apareish
+    - apareishem
+    - apareishetz
+    - apareishen
+    passat compausat:
+    - è apareishut o aparescut
+    - as apareishut o aparescut
+    - a apareishut o aparescut
+    - auem apareishut o aparescut
+    - auetz apareishut o aparescut
+    - an apareishut o aparescut
+    imperfècte:
+    - apareishia o apareisheva
+    - apareishies o apareisheves
+    - apareishie o apareisheve
+    - apareishíem o apareishévem
+    - apareishíetz o apareishévetz
+    - apareishien o apareisheven
+    plus-que-perfècte:
+    - auia apareishut o aparescut
+    - auies apareishut o aparescut
+    - auie apareishut o aparescut
+    - auíem apareishut o aparescut
+    - auíetz apareishut o aparescut
+    - auien apareishut o aparescut
+    preterit:
+    - apareishí
+    - apareishís o apareisheres
+    - apareishec
+    - apareishérem
+    - apareishéretz
+    - apareisheren
+    preterit anterior:
+    - auí apareishut o aparescut
+    - auís apareishut o aparescut
+    - auec apareishut o aparescut
+    - auérem apareishut o aparescut
+    - auéretz apareishut o aparescut
+    - auren apareishut o aparescut
+    futur:
+    - apareisherè
+    - apareisheràs
+    - apareisherà
+    - apareisheram
+    - apareisheratz
+    - apareisheràn
+    futur anterior:
+    - aurè apareishut o aparescut
+    - auràs apareishut o aparescut
+    - aurà apareishut o aparescut
+    - aurem apareishut o aparescut
+    - auretz apareishut o aparescut
+    - auràn apareishut o aparescut
+  subjunctiu:
+    present:
+    - apareisheria
+    - apareisheries
+    - apareisherie
+    - apareisheríem
+    - apareisheríetz
+    - apareisherien
+    passat compausat:
+    - auria apareishut o aparescut
+    - auries apareishut o aparescut
+    - aurie apareishut o aparescut
+    - auríem apareishut o aparescut
+    - auríetz apareishut o aparescut
+    - aurien apareishut o aparescut
+  imperatiu:
+    present:
+    - apareisha o aparesca
+    - apareishes o aparesques
+    - apareishe o aparesque
+    - apareisham o aparescam
+    - apareishatz o aparescatz
+    - apareishen o aparesquen
+    passat compausat:
+    - aja apareishut o aparescut
+    - ages apareishut o aparescut
+    - age apareishut o aparescut
+    - ajam apareishut o aparescut
+    - ajatz apareishut o aparescut
+    - agen apareishut o aparescut
+    imperfècte:
+    - apareishessa
+    - apareishesses
+    - apareishesse
+    - apareishéssem
+    - apareishéssetz
+    - apareishessen
+    plus-que-perfècte:
+    - auessa apareishut o aparescut
+    - auesses apareishut o aparescut
+    - auesse apareishut o aparescut
+    - auéssem apareishut o aparescut
+    - auéssetz apareishut o aparescut
+    - auessen apareishut o aparescut
+notes: ''

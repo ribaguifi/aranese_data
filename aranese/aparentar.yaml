@@ -1,0 +1,105 @@
+verb: aparentar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aparenti
+    - aparentes
+    - aparente
+    - aparentam
+    - aparentatz
+    - aparenten
+    passat compausat:
+    - è aparentat
+    - as aparentat
+    - a aparentat
+    - auem aparentat
+    - auetz aparentat
+    - an aparentat
+    imperfècte:
+    - aparentaua o aparentava
+    - aparentaues o aparentaves
+    - aparentaue o aparentave
+    - aparentàuem o aparentàvem
+    - aparentàuetz o aparentàvetz
+    - aparentauen o aparentaven
+    plus-que-perfècte:
+    - auia aparentat
+    - auies aparentat
+    - auie aparentat
+    - auíem aparentat
+    - auíetz aparentat
+    - auien aparentat
+    preterit:
+    - aparentè
+    - aparentès o aparentères
+    - aparentèc
+    - aparentèrem
+    - aparentèretz
+    - aparentèren
+    preterit anterior:
+    - auí aparentat
+    - auís aparentat
+    - auec aparentat
+    - auérem aparentat
+    - auéretz aparentat
+    - auren aparentat
+    futur:
+    - aparentarè
+    - aparentaràs
+    - aparentarà
+    - aparentaram
+    - aparentaratz
+    - aparentaràn
+    futur anterior:
+    - aurè aparentat
+    - auràs aparentat
+    - aurà aparentat
+    - aurem aparentat
+    - auretz aparentat
+    - auràn aparentat
+  subjunctiu:
+    present:
+    - aparentaria
+    - aparentaries
+    - aparentarie
+    - aparentaríem
+    - aparentaríetz
+    - aparentarien
+    passat compausat:
+    - auria aparentat
+    - auries aparentat
+    - aurie aparentat
+    - auríem aparentat
+    - auríetz aparentat
+    - aurien aparentat
+  imperatiu:
+    present:
+    - aparenta
+    - aparentes
+    - aparente
+    - aparentem
+    - aparentetz
+    - aparenten
+    passat compausat:
+    - aja aparentat
+    - ages aparentat
+    - age aparentat
+    - ajam aparentat
+    - ajatz aparentat
+    - agen aparentat
+    imperfècte:
+    - aparentèssa
+    - aparentèsses
+    - aparentèsse
+    - aparentèssem
+    - aparentèssetz
+    - aparentèssen
+    plus-que-perfècte:
+    - auessa aparentat
+    - auesses aparentat
+    - auesse aparentat
+    - auéssem aparentat
+    - auéssetz aparentat
+    - auessen aparentat
+notes: ''

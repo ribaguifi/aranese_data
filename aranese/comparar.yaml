@@ -1,0 +1,105 @@
+verb: comparar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - compari
+    - compares
+    - compare
+    - comparam
+    - comparatz
+    - comparen
+    passat compausat:
+    - è comparat
+    - as comparat
+    - a comparat
+    - auem comparat
+    - auetz comparat
+    - an comparat
+    imperfècte:
+    - comparaua o comparava
+    - comparaues o comparaves
+    - comparaue o comparave
+    - comparàuem o comparàvem
+    - comparàuetz o comparàvetz
+    - comparauen o comparaven
+    plus-que-perfècte:
+    - auia comparat
+    - auies comparat
+    - auie comparat
+    - auíem comparat
+    - auíetz comparat
+    - auien comparat
+    preterit:
+    - comparè
+    - comparès o comparères
+    - comparèc
+    - comparèrem
+    - comparèretz
+    - comparèren
+    preterit anterior:
+    - auí comparat
+    - auís comparat
+    - auec comparat
+    - auérem comparat
+    - auéretz comparat
+    - auren comparat
+    futur:
+    - compararè
+    - compararàs
+    - compararà
+    - compararam
+    - compararatz
+    - compararàn
+    futur anterior:
+    - aurè comparat
+    - auràs comparat
+    - aurà comparat
+    - aurem comparat
+    - auretz comparat
+    - auràn comparat
+  subjunctiu:
+    present:
+    - compararia
+    - compararies
+    - compararie
+    - compararíem
+    - compararíetz
+    - compararien
+    passat compausat:
+    - auria comparat
+    - auries comparat
+    - aurie comparat
+    - auríem comparat
+    - auríetz comparat
+    - aurien comparat
+  imperatiu:
+    present:
+    - compara
+    - compares
+    - compare
+    - comparem
+    - comparetz
+    - comparen
+    passat compausat:
+    - aja comparat
+    - ages comparat
+    - age comparat
+    - ajam comparat
+    - ajatz comparat
+    - agen comparat
+    imperfècte:
+    - comparèssa
+    - comparèsses
+    - comparèsse
+    - comparèssem
+    - comparèssetz
+    - comparèssen
+    plus-que-perfècte:
+    - auessa comparat
+    - auesses comparat
+    - auesse comparat
+    - auéssem comparat
+    - auéssetz comparat
+    - auessen comparat
+notes: ''

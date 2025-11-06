@@ -1,0 +1,105 @@
+verb: advier
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - advengui
+    - advies
+    - adven o advie
+    - adviem o advenguem
+    - advietz o advenguetz
+    - advien
+    passat compausat:
+    - è advengut
+    - as advengut
+    - a advengut
+    - auem advengut
+    - auetz advengut
+    - an advengut
+    imperfècte:
+    - advieja o advenguia o advieva
+    - advieges o advenguies o advieves
+    - adviege o advenguie o advieve
+    - adviégem o advenguíem o adviévem
+    - adviégetz o advenguíetz o adviévetz
+    - adviegen o advenguien o advieven
+    plus-que-perfècte:
+    - auia advengut
+    - auies advengut
+    - auie advengut
+    - auíem advengut
+    - auíetz advengut
+    - auien advengut
+    preterit:
+    - advenguí
+    - advenguís o advengueres
+    - advenguec
+    - advenguérem
+    - advenguéretz
+    - advengueren
+    preterit anterior:
+    - auí advengut
+    - auís advengut
+    - auec advengut
+    - auérem advengut
+    - auéretz advengut
+    - auren advengut
+    futur:
+    - advierè
+    - advieràs
+    - advierà
+    - advieram
+    - advieratz
+    - advieràn
+    futur anterior:
+    - aurè advengut
+    - auràs advengut
+    - aurà advengut
+    - aurem advengut
+    - auretz advengut
+    - auràn advengut
+  subjunctiu:
+    present:
+    - advieria
+    - advieries
+    - advierie
+    - advieríem
+    - advieríetz
+    - advierien
+    passat compausat:
+    - auria advengut
+    - auries advengut
+    - aurie advengut
+    - auríem advengut
+    - auríetz advengut
+    - aurien advengut
+  imperatiu:
+    present:
+    - advenga
+    - advengues
+    - advengue
+    - advengam o advenguésquem
+    - advengatz o advenguésquetz
+    - advenguen
+    passat compausat:
+    - aja advengut
+    - ages advengut
+    - age advengut
+    - ajam advengut
+    - ajatz advengut
+    - agen advengut
+    imperfècte:
+    - advenguessa
+    - advenguesses
+    - advenguesse
+    - advenguéssem
+    - advenguéssetz
+    - advenguessen
+    plus-que-perfècte:
+    - auessa advengut
+    - auesses advengut
+    - auesse advengut
+    - auéssem advengut
+    - auéssetz advengut
+    - auessen advengut
+notes: ''

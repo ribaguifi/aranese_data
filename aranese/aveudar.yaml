@@ -1,0 +1,105 @@
+verb: aveudar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aveudi
+    - aveudes
+    - aveude
+    - aveudam
+    - aveudatz
+    - aveuden
+    passat compausat:
+    - è aveudat
+    - as aveudat
+    - a aveudat
+    - auem aveudat
+    - auetz aveudat
+    - an aveudat
+    imperfècte:
+    - aveudaua o aveudava
+    - aveudaues o aveudaves
+    - aveudaue o aveudave
+    - aveudàuem o aveudàvem
+    - aveudàuetz o aveudàvetz
+    - aveudauen o aveudaven
+    plus-que-perfècte:
+    - auia aveudat
+    - auies aveudat
+    - auie aveudat
+    - auíem aveudat
+    - auíetz aveudat
+    - auien aveudat
+    preterit:
+    - aveudè
+    - aveudès o aveudères
+    - aveudèc
+    - aveudèrem
+    - aveudèretz
+    - aveudèren
+    preterit anterior:
+    - auí aveudat
+    - auís aveudat
+    - auec aveudat
+    - auérem aveudat
+    - auéretz aveudat
+    - auren aveudat
+    futur:
+    - aveudarè
+    - aveudaràs
+    - aveudarà
+    - aveudaram
+    - aveudaratz
+    - aveudaràn
+    futur anterior:
+    - aurè aveudat
+    - auràs aveudat
+    - aurà aveudat
+    - aurem aveudat
+    - auretz aveudat
+    - auràn aveudat
+  subjunctiu:
+    present:
+    - aveudaria
+    - aveudaries
+    - aveudarie
+    - aveudaríem
+    - aveudaríetz
+    - aveudarien
+    passat compausat:
+    - auria aveudat
+    - auries aveudat
+    - aurie aveudat
+    - auríem aveudat
+    - auríetz aveudat
+    - aurien aveudat
+  imperatiu:
+    present:
+    - aveuda
+    - aveudes
+    - aveude
+    - aveudem
+    - aveudetz
+    - aveuden
+    passat compausat:
+    - aja aveudat
+    - ages aveudat
+    - age aveudat
+    - ajam aveudat
+    - ajatz aveudat
+    - agen aveudat
+    imperfècte:
+    - aveudèssa
+    - aveudèsses
+    - aveudèsse
+    - aveudèssem
+    - aveudèssetz
+    - aveudèssen
+    plus-que-perfècte:
+    - auessa aveudat
+    - auesses aveudat
+    - auesse aveudat
+    - auéssem aveudat
+    - auéssetz aveudat
+    - auessen aveudat
+notes: ''

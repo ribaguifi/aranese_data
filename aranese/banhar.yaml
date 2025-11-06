@@ -1,0 +1,105 @@
+verb: banhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - banhi
+    - banhes
+    - banhe
+    - banham
+    - banhatz
+    - banhen
+    passat compausat:
+    - è banhat
+    - as banhat
+    - a banhat
+    - auem banhat
+    - auetz banhat
+    - an banhat
+    imperfècte:
+    - banhaua o banhava
+    - banhaues o banhaves
+    - banhaue o banhave
+    - banhàuem o banhàvem
+    - banhàuetz o banhàvetz
+    - banhauen o banhaven
+    plus-que-perfècte:
+    - auia banhat
+    - auies banhat
+    - auie banhat
+    - auíem banhat
+    - auíetz banhat
+    - auien banhat
+    preterit:
+    - banhè
+    - banhès o banhères
+    - banhèc
+    - banhèrem
+    - banhèretz
+    - banhèren
+    preterit anterior:
+    - auí banhat
+    - auís banhat
+    - auec banhat
+    - auérem banhat
+    - auéretz banhat
+    - auren banhat
+    futur:
+    - banharè
+    - banharàs
+    - banharà
+    - banharam
+    - banharatz
+    - banharàn
+    futur anterior:
+    - aurè banhat
+    - auràs banhat
+    - aurà banhat
+    - aurem banhat
+    - auretz banhat
+    - auràn banhat
+  subjunctiu:
+    present:
+    - banharia
+    - banharies
+    - banharie
+    - banharíem
+    - banharíetz
+    - banharien
+    passat compausat:
+    - auria banhat
+    - auries banhat
+    - aurie banhat
+    - auríem banhat
+    - auríetz banhat
+    - aurien banhat
+  imperatiu:
+    present:
+    - banha
+    - banhes
+    - banhe
+    - banhem
+    - banhetz
+    - banhen
+    passat compausat:
+    - aja banhat
+    - ages banhat
+    - age banhat
+    - ajam banhat
+    - ajatz banhat
+    - agen banhat
+    imperfècte:
+    - banhèssa
+    - banhèsses
+    - banhèsse
+    - banhèssem
+    - banhèssetz
+    - banhèssen
+    plus-que-perfècte:
+    - auessa banhat
+    - auesses banhat
+    - auesse banhat
+    - auéssem banhat
+    - auéssetz banhat
+    - auessen banhat
+notes: ''

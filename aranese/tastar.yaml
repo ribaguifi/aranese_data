@@ -1,0 +1,105 @@
+verb: tastar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - tasti
+    - tastes
+    - taste
+    - tastam
+    - tastatz
+    - tasten
+    passat compausat:
+    - è tastat
+    - as tastat
+    - a tastat
+    - auem tastat
+    - auetz tastat
+    - an tastat
+    imperfècte:
+    - tastaua o tastava
+    - tastaues o tastaves
+    - tastaue o tastave
+    - tastàuem o tastàvem
+    - tastàuetz o tastàvetz
+    - tastauen o tastaven
+    plus-que-perfècte:
+    - auia tastat
+    - auies tastat
+    - auie tastat
+    - auíem tastat
+    - auíetz tastat
+    - auien tastat
+    preterit:
+    - tastè
+    - tastès o tastères
+    - tastèc
+    - tastèrem
+    - tastèretz
+    - tastèren
+    preterit anterior:
+    - auí tastat
+    - auís tastat
+    - auec tastat
+    - auérem tastat
+    - auéretz tastat
+    - auren tastat
+    futur:
+    - tastarè
+    - tastaràs
+    - tastarà
+    - tastaram
+    - tastaratz
+    - tastaràn
+    futur anterior:
+    - aurè tastat
+    - auràs tastat
+    - aurà tastat
+    - aurem tastat
+    - auretz tastat
+    - auràn tastat
+  subjunctiu:
+    present:
+    - tastaria
+    - tastaries
+    - tastarie
+    - tastaríem
+    - tastaríetz
+    - tastarien
+    passat compausat:
+    - auria tastat
+    - auries tastat
+    - aurie tastat
+    - auríem tastat
+    - auríetz tastat
+    - aurien tastat
+  imperatiu:
+    present:
+    - tasta
+    - tastes
+    - taste
+    - tastem
+    - tastetz
+    - tasten
+    passat compausat:
+    - aja tastat
+    - ages tastat
+    - age tastat
+    - ajam tastat
+    - ajatz tastat
+    - agen tastat
+    imperfècte:
+    - tastèssa
+    - tastèsses
+    - tastèsse
+    - tastèssem
+    - tastèssetz
+    - tastèssen
+    plus-que-perfècte:
+    - auessa tastat
+    - auesses tastat
+    - auesse tastat
+    - auéssem tastat
+    - auéssetz tastat
+    - auessen tastat
+notes: ''

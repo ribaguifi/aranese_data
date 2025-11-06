@@ -1,0 +1,105 @@
+verb: prométer
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - prometi
+    - prometes
+    - promet
+    - prometem
+    - prometetz
+    - prometen
+    passat compausat:
+    - è prometut
+    - as prometut
+    - a prometut
+    - auem prometut
+    - auetz prometut
+    - an prometut
+    imperfècte:
+    - prometia o prometeva
+    - prometies o prometeves
+    - prometie o prometeve
+    - prometíem o prometévem
+    - prometíetz o prometévetz
+    - prometien o prometeven
+    plus-que-perfècte:
+    - auia prometut
+    - auies prometut
+    - auie prometut
+    - auíem prometut
+    - auíetz prometut
+    - auien prometut
+    preterit:
+    - prometí
+    - prometís o prometeres
+    - prometec
+    - prometérem
+    - prometéretz
+    - prometeren
+    preterit anterior:
+    - auí prometut
+    - auís prometut
+    - auec prometut
+    - auérem prometut
+    - auéretz prometut
+    - auren prometut
+    futur:
+    - prometerè
+    - prometeràs
+    - prometerà
+    - prometeram
+    - prometeratz
+    - prometeràn
+    futur anterior:
+    - aurè prometut
+    - auràs prometut
+    - aurà prometut
+    - aurem prometut
+    - auretz prometut
+    - auràn prometut
+  subjunctiu:
+    present:
+    - prometeria
+    - prometeries
+    - prometerie
+    - prometeríem
+    - prometeríetz
+    - prometerien
+    passat compausat:
+    - auria prometut
+    - auries prometut
+    - aurie prometut
+    - auríem prometut
+    - auríetz prometut
+    - aurien prometut
+  imperatiu:
+    present:
+    - prometa
+    - prometes
+    - promete
+    - prometam
+    - prometatz
+    - prometen
+    passat compausat:
+    - aja prometut
+    - ages prometut
+    - age prometut
+    - ajam prometut
+    - ajatz prometut
+    - agen prometut
+    imperfècte:
+    - prometessa
+    - prometesses
+    - prometesse
+    - prometéssem
+    - prometéssetz
+    - prometessen
+    plus-que-perfècte:
+    - auessa prometut
+    - auesses prometut
+    - auesse prometut
+    - auéssem prometut
+    - auéssetz prometut
+    - auessen prometut
+notes: ''

@@ -1,0 +1,105 @@
+verb: pensar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pensi
+    - penses
+    - pense
+    - pensam
+    - pensatz
+    - pensen
+    passat compausat:
+    - è pensat
+    - as pensat
+    - a pensat
+    - auem pensat
+    - auetz pensat
+    - an pensat
+    imperfècte:
+    - pensaua o pensava
+    - pensaues o pensaves
+    - pensaue o pensave
+    - pensàuem o pensàvem
+    - pensàuetz o pensàvetz
+    - pensauen o pensaven
+    plus-que-perfècte:
+    - auia pensat
+    - auies pensat
+    - auie pensat
+    - auíem pensat
+    - auíetz pensat
+    - auien pensat
+    preterit:
+    - pensè
+    - pensès o pensères
+    - pensèc
+    - pensèrem
+    - pensèretz
+    - pensèren
+    preterit anterior:
+    - auí pensat
+    - auís pensat
+    - auec pensat
+    - auérem pensat
+    - auéretz pensat
+    - auren pensat
+    futur:
+    - pensarè
+    - pensaràs
+    - pensarà
+    - pensaram
+    - pensaratz
+    - pensaràn
+    futur anterior:
+    - aurè pensat
+    - auràs pensat
+    - aurà pensat
+    - aurem pensat
+    - auretz pensat
+    - auràn pensat
+  subjunctiu:
+    present:
+    - pensaria
+    - pensaries
+    - pensarie
+    - pensaríem
+    - pensaríetz
+    - pensarien
+    passat compausat:
+    - auria pensat
+    - auries pensat
+    - aurie pensat
+    - auríem pensat
+    - auríetz pensat
+    - aurien pensat
+  imperatiu:
+    present:
+    - pensa
+    - penses
+    - pense
+    - pensem
+    - pensetz
+    - pensen
+    passat compausat:
+    - aja pensat
+    - ages pensat
+    - age pensat
+    - ajam pensat
+    - ajatz pensat
+    - agen pensat
+    imperfècte:
+    - pensèssa
+    - pensèsses
+    - pensèsse
+    - pensèssem
+    - pensèssetz
+    - pensèssen
+    plus-que-perfècte:
+    - auessa pensat
+    - auesses pensat
+    - auesse pensat
+    - auéssem pensat
+    - auéssetz pensat
+    - auessen pensat
+notes: ''

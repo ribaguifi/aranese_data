@@ -1,0 +1,105 @@
+verb: ensacar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ensaqui
+    - ensaques
+    - ensaque
+    - ensacam
+    - ensacatz
+    - ensaquen
+    passat compausat:
+    - è ensacat
+    - as ensacat
+    - a ensacat
+    - auem ensacat
+    - auetz ensacat
+    - an ensacat
+    imperfècte:
+    - ensacaua o ensacava
+    - ensacaues o ensacaves
+    - ensacaue o ensacave
+    - ensacàuem o ensacàvem
+    - ensacàuetz o ensacàvetz
+    - ensacauen o ensacaven
+    plus-que-perfècte:
+    - auia ensacat
+    - auies ensacat
+    - auie ensacat
+    - auíem ensacat
+    - auíetz ensacat
+    - auien ensacat
+    preterit:
+    - ensaquè
+    - ensaquès o ensaquères
+    - ensaquèc
+    - ensaquèrem
+    - ensaquèretz
+    - ensaquèren
+    preterit anterior:
+    - auí ensacat
+    - auís ensacat
+    - auec ensacat
+    - auérem ensacat
+    - auéretz ensacat
+    - auren ensacat
+    futur:
+    - ensacarè
+    - ensacaràs
+    - ensacarà
+    - ensacaram
+    - ensacaratz
+    - ensacaràn
+    futur anterior:
+    - aurè ensacat
+    - auràs ensacat
+    - aurà ensacat
+    - aurem ensacat
+    - auretz ensacat
+    - auràn ensacat
+  subjunctiu:
+    present:
+    - ensacaria
+    - ensacaries
+    - ensacarie
+    - ensacaríem
+    - ensacaríetz
+    - ensacarien
+    passat compausat:
+    - auria ensacat
+    - auries ensacat
+    - aurie ensacat
+    - auríem ensacat
+    - auríetz ensacat
+    - aurien ensacat
+  imperatiu:
+    present:
+    - ensaca
+    - ensaques
+    - ensaque
+    - ensaquem
+    - ensaquetz
+    - ensaquen
+    passat compausat:
+    - aja ensacat
+    - ages ensacat
+    - age ensacat
+    - ajam ensacat
+    - ajatz ensacat
+    - agen ensacat
+    imperfècte:
+    - ensaquèssa
+    - ensaquèsses
+    - ensaquèsse
+    - ensaquèssem
+    - ensaquèssetz
+    - ensaquèssen
+    plus-que-perfècte:
+    - auessa ensacat
+    - auesses ensacat
+    - auesse ensacat
+    - auéssem ensacat
+    - auéssetz ensacat
+    - auessen ensacat
+notes: ''

@@ -1,0 +1,105 @@
+verb: assabentar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - assabenti
+    - assabentes
+    - assabente
+    - assabentam
+    - assabentatz
+    - assabenten
+    passat compausat:
+    - è assabentat
+    - as assabentat
+    - a assabentat
+    - auem assabentat
+    - auetz assabentat
+    - an assabentat
+    imperfècte:
+    - assabentaua o assabentava
+    - assabentaues o assabentaves
+    - assabentaue o assabentave
+    - assabentàuem o assabentàvem
+    - assabentàuetz o assabentàvetz
+    - assabentauen o assabentaven
+    plus-que-perfècte:
+    - auia assabentat
+    - auies assabentat
+    - auie assabentat
+    - auíem assabentat
+    - auíetz assabentat
+    - auien assabentat
+    preterit:
+    - assabentè
+    - assabentès o assabentères
+    - assabentèc
+    - assabentèrem
+    - assabentèretz
+    - assabentèren
+    preterit anterior:
+    - auí assabentat
+    - auís assabentat
+    - auec assabentat
+    - auérem assabentat
+    - auéretz assabentat
+    - auren assabentat
+    futur:
+    - assabentarè
+    - assabentaràs
+    - assabentarà
+    - assabentaram
+    - assabentaratz
+    - assabentaràn
+    futur anterior:
+    - aurè assabentat
+    - auràs assabentat
+    - aurà assabentat
+    - aurem assabentat
+    - auretz assabentat
+    - auràn assabentat
+  subjunctiu:
+    present:
+    - assabentaria
+    - assabentaries
+    - assabentarie
+    - assabentaríem
+    - assabentaríetz
+    - assabentarien
+    passat compausat:
+    - auria assabentat
+    - auries assabentat
+    - aurie assabentat
+    - auríem assabentat
+    - auríetz assabentat
+    - aurien assabentat
+  imperatiu:
+    present:
+    - assabenta
+    - assabentes
+    - assabente
+    - assabentem
+    - assabentetz
+    - assabenten
+    passat compausat:
+    - aja assabentat
+    - ages assabentat
+    - age assabentat
+    - ajam assabentat
+    - ajatz assabentat
+    - agen assabentat
+    imperfècte:
+    - assabentèssa
+    - assabentèsses
+    - assabentèsse
+    - assabentèssem
+    - assabentèssetz
+    - assabentèssen
+    plus-que-perfècte:
+    - auessa assabentat
+    - auesses assabentat
+    - auesse assabentat
+    - auéssem assabentat
+    - auéssetz assabentat
+    - auessen assabentat
+notes: ''

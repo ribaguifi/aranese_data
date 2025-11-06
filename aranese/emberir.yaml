@@ -1,0 +1,105 @@
+verb: emberir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - emberisqui
+    - emberisses
+    - emberís
+    - emberim
+    - emberitz
+    - emberissen
+    passat compausat:
+    - è emberit
+    - as emberit
+    - a emberit
+    - auem emberit
+    - auetz emberit
+    - an emberit
+    imperfècte:
+    - emberia o emberiva
+    - emberies o emberives
+    - emberie o emberive
+    - emberíem o emberívem
+    - emberíetz o emberívetz
+    - emberien o emberiven
+    plus-que-perfècte:
+    - auia emberit
+    - auies emberit
+    - auie emberit
+    - auíem emberit
+    - auíetz emberit
+    - auien emberit
+    preterit:
+    - emberí
+    - emberís o emberires
+    - emberic
+    - emberírem
+    - emberíretz
+    - emberiren
+    preterit anterior:
+    - auí emberit
+    - auís emberit
+    - auec emberit
+    - auérem emberit
+    - auéretz emberit
+    - auren emberit
+    futur:
+    - emberirè
+    - emberiràs
+    - emberirà
+    - emberiram
+    - emberiratz
+    - emberiràn
+    futur anterior:
+    - aurè emberit
+    - auràs emberit
+    - aurà emberit
+    - aurem emberit
+    - auretz emberit
+    - auràn emberit
+  subjunctiu:
+    present:
+    - emberiria
+    - emberiries
+    - emberirie
+    - emberiríem
+    - emberiríetz
+    - emberirien
+    passat compausat:
+    - auria emberit
+    - auries emberit
+    - aurie emberit
+    - auríem emberit
+    - auríetz emberit
+    - aurien emberit
+  imperatiu:
+    present:
+    - emberisca
+    - emberisques
+    - emberisque
+    - emberigam
+    - emberigatz
+    - emberisquen
+    passat compausat:
+    - aja emberit
+    - ages emberit
+    - age emberit
+    - ajam emberit
+    - ajatz emberit
+    - agen emberit
+    imperfècte:
+    - emberissa
+    - emberisses
+    - emberisse
+    - emberíssem
+    - emberíssetz
+    - emberissen
+    plus-que-perfècte:
+    - auessa emberit
+    - auesses emberit
+    - auesse emberit
+    - auéssem emberit
+    - auéssetz emberit
+    - auessen emberit
+notes: ''

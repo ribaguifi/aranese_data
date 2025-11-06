@@ -1,0 +1,105 @@
+verb: abondar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - abondi
+    - abondes
+    - abonde
+    - abondam
+    - abondatz
+    - abonden
+    passat compausat:
+    - è abondat
+    - as abondat
+    - a abondat
+    - auem abondat
+    - auetz abondat
+    - an abondat
+    imperfècte:
+    - abondaua o abondava
+    - abondaues o abondaves
+    - abondaue o abondave
+    - abondàuem o abondàvem
+    - abondàuetz o abondàvetz
+    - abondauen o abondaven
+    plus-que-perfècte:
+    - auia abondat
+    - auies abondat
+    - auie abondat
+    - auíem abondat
+    - auíetz abondat
+    - auien abondat
+    preterit:
+    - abondè
+    - abondès o abondères
+    - abondèc
+    - abondèrem
+    - abondèretz
+    - abondèren
+    preterit anterior:
+    - auí abondat
+    - auís abondat
+    - auec abondat
+    - auérem abondat
+    - auéretz abondat
+    - auren abondat
+    futur:
+    - abondarè
+    - abondaràs
+    - abondarà
+    - abondaram
+    - abondaratz
+    - abondaràn
+    futur anterior:
+    - aurè abondat
+    - auràs abondat
+    - aurà abondat
+    - aurem abondat
+    - auretz abondat
+    - auràn abondat
+  subjunctiu:
+    present:
+    - abondaria
+    - abondaries
+    - abondarie
+    - abondaríem
+    - abondaríetz
+    - abondarien
+    passat compausat:
+    - auria abondat
+    - auries abondat
+    - aurie abondat
+    - auríem abondat
+    - auríetz abondat
+    - aurien abondat
+  imperatiu:
+    present:
+    - abonda
+    - abondes
+    - abonde
+    - abondem
+    - abondetz
+    - abonden
+    passat compausat:
+    - aja abondat
+    - ages abondat
+    - age abondat
+    - ajam abondat
+    - ajatz abondat
+    - agen abondat
+    imperfècte:
+    - abondèssa
+    - abondèsses
+    - abondèsse
+    - abondèssem
+    - abondèssetz
+    - abondèssen
+    plus-que-perfècte:
+    - auessa abondat
+    - auesses abondat
+    - auesse abondat
+    - auéssem abondat
+    - auéssetz abondat
+    - auessen abondat
+notes: ''

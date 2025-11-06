@@ -1,0 +1,105 @@
+verb: languir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - languisqui
+    - languisses
+    - languís
+    - languim
+    - languitz
+    - languissen
+    passat compausat:
+    - è languit
+    - as languit
+    - a languit
+    - auem languit
+    - auetz languit
+    - an languit
+    imperfècte:
+    - languia o languiva
+    - languies o languives
+    - languie o languive
+    - languíem o languívem
+    - languíetz o languívetz
+    - languien o languiven
+    plus-que-perfècte:
+    - auia languit
+    - auies languit
+    - auie languit
+    - auíem languit
+    - auíetz languit
+    - auien languit
+    preterit:
+    - languí
+    - languís o languires
+    - languic
+    - languírem
+    - languíretz
+    - languiren
+    preterit anterior:
+    - auí languit
+    - auís languit
+    - auec languit
+    - auérem languit
+    - auéretz languit
+    - auren languit
+    futur:
+    - languirè
+    - languiràs
+    - languirà
+    - languiram
+    - languiratz
+    - languiràn
+    futur anterior:
+    - aurè languit
+    - auràs languit
+    - aurà languit
+    - aurem languit
+    - auretz languit
+    - auràn languit
+  subjunctiu:
+    present:
+    - languiria
+    - languiries
+    - languirie
+    - languiríem
+    - languiríetz
+    - languirien
+    passat compausat:
+    - auria languit
+    - auries languit
+    - aurie languit
+    - auríem languit
+    - auríetz languit
+    - aurien languit
+  imperatiu:
+    present:
+    - languisca
+    - languisques
+    - languisque
+    - languigam
+    - languigatz
+    - languisquen
+    passat compausat:
+    - aja languit
+    - ages languit
+    - age languit
+    - ajam languit
+    - ajatz languit
+    - agen languit
+    imperfècte:
+    - languissa
+    - languisses
+    - languisse
+    - languíssem
+    - languíssetz
+    - languissen
+    plus-que-perfècte:
+    - auessa languit
+    - auesses languit
+    - auesse languit
+    - auéssem languit
+    - auéssetz languit
+    - auessen languit
+notes: ''

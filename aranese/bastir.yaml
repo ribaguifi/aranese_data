@@ -1,0 +1,105 @@
+verb: bastir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - bastisqui
+    - bastisses
+    - bastís
+    - bastim
+    - bastitz
+    - bastissen
+    passat compausat:
+    - è bastit
+    - as bastit
+    - a bastit
+    - auem bastit
+    - auetz bastit
+    - an bastit
+    imperfècte:
+    - bastia o bastiva
+    - basties o bastives
+    - bastie o bastive
+    - bastíem o bastívem
+    - bastíetz o bastívetz
+    - bastien o bastiven
+    plus-que-perfècte:
+    - auia bastit
+    - auies bastit
+    - auie bastit
+    - auíem bastit
+    - auíetz bastit
+    - auien bastit
+    preterit:
+    - bastí
+    - bastís o bastires
+    - bastic
+    - bastírem
+    - bastíretz
+    - bastiren
+    preterit anterior:
+    - auí bastit
+    - auís bastit
+    - auec bastit
+    - auérem bastit
+    - auéretz bastit
+    - auren bastit
+    futur:
+    - bastirè
+    - bastiràs
+    - bastirà
+    - bastiram
+    - bastiratz
+    - bastiràn
+    futur anterior:
+    - aurè bastit
+    - auràs bastit
+    - aurà bastit
+    - aurem bastit
+    - auretz bastit
+    - auràn bastit
+  subjunctiu:
+    present:
+    - bastiria
+    - bastiries
+    - bastirie
+    - bastiríem
+    - bastiríetz
+    - bastirien
+    passat compausat:
+    - auria bastit
+    - auries bastit
+    - aurie bastit
+    - auríem bastit
+    - auríetz bastit
+    - aurien bastit
+  imperatiu:
+    present:
+    - bastisca
+    - bastisques
+    - bastisque
+    - bastigam
+    - bastigatz
+    - bastisquen
+    passat compausat:
+    - aja bastit
+    - ages bastit
+    - age bastit
+    - ajam bastit
+    - ajatz bastit
+    - agen bastit
+    imperfècte:
+    - bastissa
+    - bastisses
+    - bastisse
+    - bastíssem
+    - bastíssetz
+    - bastissen
+    plus-que-perfècte:
+    - auessa bastit
+    - auesses bastit
+    - auesse bastit
+    - auéssem bastit
+    - auéssetz bastit
+    - auessen bastit
+notes: ''

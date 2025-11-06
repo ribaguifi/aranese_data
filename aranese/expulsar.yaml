@@ -1,0 +1,105 @@
+verb: expulsar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - expulsi
+    - expulses
+    - expulse
+    - expulsam
+    - expulsatz
+    - expulsen
+    passat compausat:
+    - è expulsat
+    - as expulsat
+    - a expulsat
+    - auem expulsat
+    - auetz expulsat
+    - an expulsat
+    imperfècte:
+    - expulsaua o expulsava
+    - expulsaues o expulsaves
+    - expulsaue o expulsave
+    - expulsàuem o expulsàvem
+    - expulsàuetz o expulsàvetz
+    - expulsauen o expulsaven
+    plus-que-perfècte:
+    - auia expulsat
+    - auies expulsat
+    - auie expulsat
+    - auíem expulsat
+    - auíetz expulsat
+    - auien expulsat
+    preterit:
+    - expulsè
+    - expulsès o expulsères
+    - expulsèc
+    - expulsèrem
+    - expulsèretz
+    - expulsèren
+    preterit anterior:
+    - auí expulsat
+    - auís expulsat
+    - auec expulsat
+    - auérem expulsat
+    - auéretz expulsat
+    - auren expulsat
+    futur:
+    - expulsarè
+    - expulsaràs
+    - expulsarà
+    - expulsaram
+    - expulsaratz
+    - expulsaràn
+    futur anterior:
+    - aurè expulsat
+    - auràs expulsat
+    - aurà expulsat
+    - aurem expulsat
+    - auretz expulsat
+    - auràn expulsat
+  subjunctiu:
+    present:
+    - expulsaria
+    - expulsaries
+    - expulsarie
+    - expulsaríem
+    - expulsaríetz
+    - expulsarien
+    passat compausat:
+    - auria expulsat
+    - auries expulsat
+    - aurie expulsat
+    - auríem expulsat
+    - auríetz expulsat
+    - aurien expulsat
+  imperatiu:
+    present:
+    - expulsa
+    - expulses
+    - expulse
+    - expulsem
+    - expulsetz
+    - expulsen
+    passat compausat:
+    - aja expulsat
+    - ages expulsat
+    - age expulsat
+    - ajam expulsat
+    - ajatz expulsat
+    - agen expulsat
+    imperfècte:
+    - expulsèssa
+    - expulsèsses
+    - expulsèsse
+    - expulsèssem
+    - expulsèssetz
+    - expulsèssen
+    plus-que-perfècte:
+    - auessa expulsat
+    - auesses expulsat
+    - auesse expulsat
+    - auéssem expulsat
+    - auéssetz expulsat
+    - auessen expulsat
+notes: ''

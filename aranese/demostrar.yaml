@@ -1,0 +1,105 @@
+verb: demostrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - demòstri
+    - demòstres
+    - demòstre
+    - demostram
+    - demostratz
+    - demòstren
+    passat compausat:
+    - è demostrat
+    - as demostrat
+    - a demostrat
+    - auem demostrat
+    - auetz demostrat
+    - an demostrat
+    imperfècte:
+    - demostraua o demostrava
+    - demostraues o demostraves
+    - demostraue o demostrave
+    - demostràuem o demostràvem
+    - demostràuetz o demostràvetz
+    - demostrauen o demostraven
+    plus-que-perfècte:
+    - auia demostrat
+    - auies demostrat
+    - auie demostrat
+    - auíem demostrat
+    - auíetz demostrat
+    - auien demostrat
+    preterit:
+    - demostrè
+    - demostrès o demostrères
+    - demostrèc
+    - demostrèrem
+    - demostrèretz
+    - demostrèren
+    preterit anterior:
+    - auí demostrat
+    - auís demostrat
+    - auec demostrat
+    - auérem demostrat
+    - auéretz demostrat
+    - auren demostrat
+    futur:
+    - demostrarè
+    - demostraràs
+    - demostrarà
+    - demostraram
+    - demostraratz
+    - demostraràn
+    futur anterior:
+    - aurè demostrat
+    - auràs demostrat
+    - aurà demostrat
+    - aurem demostrat
+    - auretz demostrat
+    - auràn demostrat
+  subjunctiu:
+    present:
+    - demostraria
+    - demostraries
+    - demostrarie
+    - demostraríem
+    - demostraríetz
+    - demostrarien
+    passat compausat:
+    - auria demostrat
+    - auries demostrat
+    - aurie demostrat
+    - auríem demostrat
+    - auríetz demostrat
+    - aurien demostrat
+  imperatiu:
+    present:
+    - demòstra
+    - demòstres
+    - demòstre
+    - demostrem
+    - demostretz
+    - demòstren
+    passat compausat:
+    - aja demostrat
+    - ages demostrat
+    - age demostrat
+    - ajam demostrat
+    - ajatz demostrat
+    - agen demostrat
+    imperfècte:
+    - demostrèssa
+    - demostrèsses
+    - demostrèsse
+    - demostrèssem
+    - demostrèssetz
+    - demostrèssen
+    plus-que-perfècte:
+    - auessa demostrat
+    - auesses demostrat
+    - auesse demostrat
+    - auéssem demostrat
+    - auéssetz demostrat
+    - auessen demostrat
+notes: ''

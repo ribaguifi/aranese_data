@@ -1,0 +1,105 @@
+verb: emplegar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - emplegui
+    - emplegues
+    - emplegue
+    - emplegam
+    - emplegatz
+    - empleguen
+    passat compausat:
+    - è emplegat
+    - as emplegat
+    - a emplegat
+    - auem emplegat
+    - auetz emplegat
+    - an emplegat
+    imperfècte:
+    - emplegaua o emplegava
+    - emplegaues o emplegaves
+    - emplegaue o emplegave
+    - emplegàuem o emplegàvem
+    - emplegàuetz o emplegàvetz
+    - emplegauen o emplegaven
+    plus-que-perfècte:
+    - auia emplegat
+    - auies emplegat
+    - auie emplegat
+    - auíem emplegat
+    - auíetz emplegat
+    - auien emplegat
+    preterit:
+    - empleguè
+    - empleguès o empleguères
+    - empleguèc
+    - empleguèrem
+    - empleguèretz
+    - empleguèren
+    preterit anterior:
+    - auí emplegat
+    - auís emplegat
+    - auec emplegat
+    - auérem emplegat
+    - auéretz emplegat
+    - auren emplegat
+    futur:
+    - emplegarè
+    - emplegaràs
+    - emplegarà
+    - emplegaram
+    - emplegaratz
+    - emplegaràn
+    futur anterior:
+    - aurè emplegat
+    - auràs emplegat
+    - aurà emplegat
+    - aurem emplegat
+    - auretz emplegat
+    - auràn emplegat
+  subjunctiu:
+    present:
+    - emplegaria
+    - emplegaries
+    - emplegarie
+    - emplegaríem
+    - emplegaríetz
+    - emplegarien
+    passat compausat:
+    - auria emplegat
+    - auries emplegat
+    - aurie emplegat
+    - auríem emplegat
+    - auríetz emplegat
+    - aurien emplegat
+  imperatiu:
+    present:
+    - emplega
+    - emplegues
+    - emplegue
+    - empleguem
+    - empleguetz
+    - empleguen
+    passat compausat:
+    - aja emplegat
+    - ages emplegat
+    - age emplegat
+    - ajam emplegat
+    - ajatz emplegat
+    - agen emplegat
+    imperfècte:
+    - empleguèssa
+    - empleguèsses
+    - empleguèsse
+    - empleguèssem
+    - empleguèssetz
+    - empleguèssen
+    plus-que-perfècte:
+    - auessa emplegat
+    - auesses emplegat
+    - auesse emplegat
+    - auéssem emplegat
+    - auéssetz emplegat
+    - auessen emplegat
+notes: ''

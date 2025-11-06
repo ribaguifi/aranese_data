@@ -1,0 +1,105 @@
+verb: infestar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - infèsti
+    - infèstes
+    - infèste
+    - infestam
+    - infestatz
+    - infèsten
+    passat compausat:
+    - è infestat
+    - as infestat
+    - a infestat
+    - auem infestat
+    - auetz infestat
+    - an infestat
+    imperfècte:
+    - infestaua o infestava
+    - infestaues o infestaves
+    - infestaue o infestave
+    - infestàuem o infestàvem
+    - infestàuetz o infestàvetz
+    - infestauen o infestaven
+    plus-que-perfècte:
+    - auia infestat
+    - auies infestat
+    - auie infestat
+    - auíem infestat
+    - auíetz infestat
+    - auien infestat
+    preterit:
+    - infestè
+    - infestès o infestères
+    - infestèc
+    - infestèrem
+    - infestèretz
+    - infestèren
+    preterit anterior:
+    - auí infestat
+    - auís infestat
+    - auec infestat
+    - auérem infestat
+    - auéretz infestat
+    - auren infestat
+    futur:
+    - infestarè
+    - infestaràs
+    - infestarà
+    - infestaram
+    - infestaratz
+    - infestaràn
+    futur anterior:
+    - aurè infestat
+    - auràs infestat
+    - aurà infestat
+    - aurem infestat
+    - auretz infestat
+    - auràn infestat
+  subjunctiu:
+    present:
+    - infestaria
+    - infestaries
+    - infestarie
+    - infestaríem
+    - infestaríetz
+    - infestarien
+    passat compausat:
+    - auria infestat
+    - auries infestat
+    - aurie infestat
+    - auríem infestat
+    - auríetz infestat
+    - aurien infestat
+  imperatiu:
+    present:
+    - infèsta
+    - infèstes
+    - infèste
+    - infestem
+    - infestetz
+    - infèsten
+    passat compausat:
+    - aja infestat
+    - ages infestat
+    - age infestat
+    - ajam infestat
+    - ajatz infestat
+    - agen infestat
+    imperfècte:
+    - infestèssa
+    - infestèsses
+    - infestèsse
+    - infestèssem
+    - infestèssetz
+    - infestèssen
+    plus-que-perfècte:
+    - auessa infestat
+    - auesses infestat
+    - auesse infestat
+    - auéssem infestat
+    - auéssetz infestat
+    - auessen infestat
+notes: ''

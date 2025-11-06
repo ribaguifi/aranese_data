@@ -1,0 +1,105 @@
+verb: atermiar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - atèrmii
+    - atèrmies
+    - atèrmie
+    - atermiam
+    - atermiatz
+    - atèrmien
+    passat compausat:
+    - è atermiat
+    - as atermiat
+    - a atermiat
+    - auem atermiat
+    - auetz atermiat
+    - an atermiat
+    imperfècte:
+    - atermiaua o atermiava
+    - atermiaues o atermiaves
+    - atermiaue o atermiave
+    - atermiàuem o atermiàvem
+    - atermiàuetz o atermiàvetz
+    - atermiauen o atermiaven
+    plus-que-perfècte:
+    - auia atermiat
+    - auies atermiat
+    - auie atermiat
+    - auíem atermiat
+    - auíetz atermiat
+    - auien atermiat
+    preterit:
+    - atermiè
+    - atermiès o atermières
+    - atermièc
+    - atermièrem
+    - atermièretz
+    - atermièren
+    preterit anterior:
+    - auí atermiat
+    - auís atermiat
+    - auec atermiat
+    - auérem atermiat
+    - auéretz atermiat
+    - auren atermiat
+    futur:
+    - atermiarè
+    - atermiaràs
+    - atermiarà
+    - atermiaram
+    - atermiaratz
+    - atermiaràn
+    futur anterior:
+    - aurè atermiat
+    - auràs atermiat
+    - aurà atermiat
+    - aurem atermiat
+    - auretz atermiat
+    - auràn atermiat
+  subjunctiu:
+    present:
+    - atermiaria
+    - atermiaries
+    - atermiarie
+    - atermiaríem
+    - atermiaríetz
+    - atermiarien
+    passat compausat:
+    - auria atermiat
+    - auries atermiat
+    - aurie atermiat
+    - auríem atermiat
+    - auríetz atermiat
+    - aurien atermiat
+  imperatiu:
+    present:
+    - atèrmia
+    - atèrmies
+    - atèrmie
+    - atermiem
+    - atermietz
+    - atèrmien
+    passat compausat:
+    - aja atermiat
+    - ages atermiat
+    - age atermiat
+    - ajam atermiat
+    - ajatz atermiat
+    - agen atermiat
+    imperfècte:
+    - atermièssa
+    - atermièsses
+    - atermièsse
+    - atermièssem
+    - atermièssetz
+    - atermièssen
+    plus-que-perfècte:
+    - auessa atermiat
+    - auesses atermiat
+    - auesse atermiat
+    - auéssem atermiat
+    - auéssetz atermiat
+    - auessen atermiat
+notes: ''

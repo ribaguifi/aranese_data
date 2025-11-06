@@ -1,0 +1,105 @@
+verb: panotejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - panotegi
+    - panoteges
+    - panotege
+    - panotejam
+    - panotejatz
+    - panotegen
+    passat compausat:
+    - è panotejat
+    - as panotejat
+    - a panotejat
+    - auem panotejat
+    - auetz panotejat
+    - an panotejat
+    imperfècte:
+    - panotejaua o panotejava
+    - panotejaues o panotejaves
+    - panotejaue o panotejave
+    - panotejàuem o panotejàvem
+    - panotejàuetz o panotejàvetz
+    - panotejauen o panotejaven
+    plus-que-perfècte:
+    - auia panotejat
+    - auies panotejat
+    - auie panotejat
+    - auíem panotejat
+    - auíetz panotejat
+    - auien panotejat
+    preterit:
+    - panotegè
+    - panotegès o panotegères
+    - panotegèc
+    - panotegèrem
+    - panotegèretz
+    - panotegèren
+    preterit anterior:
+    - auí panotejat
+    - auís panotejat
+    - auec panotejat
+    - auérem panotejat
+    - auéretz panotejat
+    - auren panotejat
+    futur:
+    - panotejarè
+    - panotejaràs
+    - panotejarà
+    - panotejaram
+    - panotejaratz
+    - panotejaràn
+    futur anterior:
+    - aurè panotejat
+    - auràs panotejat
+    - aurà panotejat
+    - aurem panotejat
+    - auretz panotejat
+    - auràn panotejat
+  subjunctiu:
+    present:
+    - panotejaria
+    - panotejaries
+    - panotejarie
+    - panotejaríem
+    - panotejaríetz
+    - panotejarien
+    passat compausat:
+    - auria panotejat
+    - auries panotejat
+    - aurie panotejat
+    - auríem panotejat
+    - auríetz panotejat
+    - aurien panotejat
+  imperatiu:
+    present:
+    - panoteja
+    - panoteges
+    - panotege
+    - panotegem
+    - panotegetz
+    - panotegen
+    passat compausat:
+    - aja panotejat
+    - ages panotejat
+    - age panotejat
+    - ajam panotejat
+    - ajatz panotejat
+    - agen panotejat
+    imperfècte:
+    - panotegèssa
+    - panotegèsses
+    - panotegèsse
+    - panotegèssem
+    - panotegèssetz
+    - panotegèssen
+    plus-que-perfècte:
+    - auessa panotejat
+    - auesses panotejat
+    - auesse panotejat
+    - auéssem panotejat
+    - auéssetz panotejat
+    - auessen panotejat
+notes: ''

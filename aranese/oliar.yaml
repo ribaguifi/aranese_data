@@ -1,0 +1,105 @@
+verb: oliar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - òlii
+    - òlies
+    - òlie
+    - oliam
+    - oliatz
+    - òlien
+    passat compausat:
+    - è oliat
+    - as oliat
+    - a oliat
+    - auem oliat
+    - auetz oliat
+    - an oliat
+    imperfècte:
+    - oliaua o oliava
+    - oliaues o oliaves
+    - oliaue o oliave
+    - oliàuem o oliàvem
+    - oliàuetz o oliàvetz
+    - oliauen o oliaven
+    plus-que-perfècte:
+    - auia oliat
+    - auies oliat
+    - auie oliat
+    - auíem oliat
+    - auíetz oliat
+    - auien oliat
+    preterit:
+    - oliè
+    - oliès o olières
+    - olièc
+    - olièrem
+    - olièretz
+    - olièren
+    preterit anterior:
+    - auí oliat
+    - auís oliat
+    - auec oliat
+    - auérem oliat
+    - auéretz oliat
+    - auren oliat
+    futur:
+    - oliarè
+    - oliaràs
+    - oliarà
+    - oliaram
+    - oliaratz
+    - oliaràn
+    futur anterior:
+    - aurè oliat
+    - auràs oliat
+    - aurà oliat
+    - aurem oliat
+    - auretz oliat
+    - auràn oliat
+  subjunctiu:
+    present:
+    - oliaria
+    - oliaries
+    - oliarie
+    - oliaríem
+    - oliaríetz
+    - oliarien
+    passat compausat:
+    - auria oliat
+    - auries oliat
+    - aurie oliat
+    - auríem oliat
+    - auríetz oliat
+    - aurien oliat
+  imperatiu:
+    present:
+    - òlia
+    - òlies
+    - òlie
+    - oliem
+    - olietz
+    - òlien
+    passat compausat:
+    - aja oliat
+    - ages oliat
+    - age oliat
+    - ajam oliat
+    - ajatz oliat
+    - agen oliat
+    imperfècte:
+    - olièssa
+    - olièsses
+    - olièsse
+    - olièssem
+    - olièssetz
+    - olièssen
+    plus-que-perfècte:
+    - auessa oliat
+    - auesses oliat
+    - auesse oliat
+    - auéssem oliat
+    - auéssetz oliat
+    - auessen oliat
+notes: ''

@@ -1,0 +1,105 @@
+verb: substituïr
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - substituïsqui
+    - substituïsses
+    - substituís
+    - substituïm
+    - substituïtz
+    - substituïssen
+    passat compausat:
+    - è substituït
+    - as substituït
+    - a substituït
+    - auem substituït
+    - auetz substituït
+    - an substituït
+    imperfècte:
+    - substituïa o substituïva
+    - substituïes o substituïves
+    - substituïe o substituïve
+    - substituíem o substituívem
+    - substituíetz o substituívetz
+    - substituïen o substituïven
+    plus-que-perfècte:
+    - auia substituït
+    - auies substituït
+    - auie substituït
+    - auíem substituït
+    - auíetz substituït
+    - auien substituït
+    preterit:
+    - substituí
+    - substituís o substituïres
+    - substituïc
+    - substituírem
+    - substituíretz
+    - substituïren
+    preterit anterior:
+    - auí substituït
+    - auís substituït
+    - auec substituït
+    - auérem substituït
+    - auéretz substituït
+    - auren substituït
+    futur:
+    - substituïré
+    - substituïràs
+    - substituïrà
+    - substituïram
+    - substituïratz
+    - substituïràn
+    futur anterior:
+    - aurè substituït
+    - auràs substituït
+    - aurà substituït
+    - aurem substituït
+    - auretz substituït
+    - auràn substituït
+  subjunctiu:
+    present:
+    - substituïria
+    - substituïries
+    - substituïrie
+    - substituïríem
+    - substituïríetz
+    - substituïrien
+    passat compausat:
+    - auria substituït
+    - auries substituït
+    - aurie substituït
+    - auríem substituït
+    - auríetz substituït
+    - aurien substituït
+  imperatiu:
+    present:
+    - substituïsca
+    - substituïsques
+    - substituïsque
+    - substituïsgam
+    - substituïsgatz
+    - substituïsquen
+    passat compausat:
+    - aja substituït
+    - ages substituït
+    - age substituït
+    - ajam substituït
+    - ajatz substituït
+    - agen substituït
+    imperfècte:
+    - substituïssa
+    - substituïsses
+    - substituïsse
+    - substituíssem
+    - substituíssetz
+    - substituïssen
+    plus-que-perfècte:
+    - auessa substituït
+    - auesses substituït
+    - auesse substituït
+    - auéssem substituït
+    - auéssetz substituït
+    - auessen substituït
+notes: ''

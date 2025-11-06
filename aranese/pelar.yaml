@@ -1,0 +1,105 @@
+verb: pelar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - peli
+    - peles
+    - pele
+    - pelam
+    - pelatz
+    - pelen
+    passat compausat:
+    - è pelat
+    - as pelat
+    - a pelat
+    - auem pelat
+    - auetz pelat
+    - an pelat
+    imperfècte:
+    - pelaua o pelava
+    - pelaues o pelaves
+    - pelaue o pelave
+    - pelàuem o pelàvem
+    - pelàuetz o pelàvetz
+    - pelauen o pelaven
+    plus-que-perfècte:
+    - auia pelat
+    - auies pelat
+    - auie pelat
+    - auíem pelat
+    - auíetz pelat
+    - auien pelat
+    preterit:
+    - pelè
+    - pelès o pelères
+    - pelèc
+    - pelèrem
+    - pelèretz
+    - pelèren
+    preterit anterior:
+    - auí pelat
+    - auís pelat
+    - auec pelat
+    - auérem pelat
+    - auéretz pelat
+    - auren pelat
+    futur:
+    - pelarè
+    - pelaràs
+    - pelarà
+    - pelaram
+    - pelaratz
+    - pelaràn
+    futur anterior:
+    - aurè pelat
+    - auràs pelat
+    - aurà pelat
+    - aurem pelat
+    - auretz pelat
+    - auràn pelat
+  subjunctiu:
+    present:
+    - pelaria
+    - pelaries
+    - pelarie
+    - pelaríem
+    - pelaríetz
+    - pelarien
+    passat compausat:
+    - auria pelat
+    - auries pelat
+    - aurie pelat
+    - auríem pelat
+    - auríetz pelat
+    - aurien pelat
+  imperatiu:
+    present:
+    - pela
+    - peles
+    - pele
+    - pelem
+    - peletz
+    - pelen
+    passat compausat:
+    - aja pelat
+    - ages pelat
+    - age pelat
+    - ajam pelat
+    - ajatz pelat
+    - agen pelat
+    imperfècte:
+    - pelèssa
+    - pelèsses
+    - pelèsse
+    - pelèssem
+    - pelèssetz
+    - pelèssen
+    plus-que-perfècte:
+    - auessa pelat
+    - auesses pelat
+    - auesse pelat
+    - auéssem pelat
+    - auéssetz pelat
+    - auessen pelat
+notes: ''

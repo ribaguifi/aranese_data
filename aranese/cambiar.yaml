@@ -1,0 +1,105 @@
+verb: cambiar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - càmbii
+    - càmbies
+    - càmbie
+    - cambiam
+    - cambiatz
+    - càmbien
+    passat compausat:
+    - è cambiat
+    - as cambiat
+    - a cambiat
+    - auem cambiat
+    - auetz cambiat
+    - an cambiat
+    imperfècte:
+    - cambiaua
+    - cambiaues
+    - cambiaue
+    - cambiàuem
+    - cambiàuetz
+    - cambiauen
+    plus-que-perfècte:
+    - auia cambiat
+    - auies cambiat
+    - auia cambiat
+    - auíem cambiat
+    - auíetz cambiat
+    - auien cambiat
+    preterit:
+    - cambiè
+    - cambiès
+    - cambièc
+    - cambièrem
+    - cambièretz
+    - cambièren
+    preterit anterior:
+    - auí cambiat
+    - auís cambiat
+    - auec cambiat
+    - auérem cambiat
+    - auéretz cambiat
+    - aueren cambiat
+    futur:
+    - cambiarè
+    - cambiaràs
+    - cambiarà
+    - cambiaram
+    - cambiaratz
+    - cambiaràn
+    futur anterior:
+    - aurè cambiat
+    - auràs cambiat
+    - aurà cambiat
+    - auram cambiat
+    - auratz cambiat
+    - auràn cambiat
+  subjunctiu:
+    present:
+    - cambiaria
+    - cambiaries
+    - cambiarie
+    - cambiaríem
+    - cambiaríetz
+    - cambiarien
+    passat compausat:
+    - auria cambiat
+    - auries cambiat
+    - aurie cambiat
+    - auríem cambiat
+    - auríetz cambiat
+    - aurien cambiat
+  imperatiu:
+    present:
+    - càmbia
+    - càmbies
+    - càmbie
+    - cambiem
+    - cambietz
+    - càmbien
+    passat compausat:
+    - aja cambiat
+    - ages cambiat
+    - age cambiat
+    - ajam cambiat
+    - ajatz cambiat
+    - agen cambiat
+    imperfècte:
+    - cambièssa
+    - cambièsses
+    - cambièsse
+    - cambièssem
+    - cambièssetz
+    - cambièssen
+    plus-que-perfècte:
+    - auessa cambiat
+    - auesses cambiat
+    - auesse cambiat
+    - auéssem cambiat
+    - auéssetz cambiat
+    - auessen cambiat
+notes: ''

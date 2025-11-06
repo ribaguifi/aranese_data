@@ -1,0 +1,105 @@
+verb: interpausar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - interpausi
+    - interpauses
+    - interpause
+    - interpausam
+    - interpausatz
+    - interpausen
+    passat compausat:
+    - è interpausat
+    - as interpausat
+    - a interpausat
+    - auem interpausat
+    - auetz interpausat
+    - an interpausat
+    imperfècte:
+    - interpausaua o interpausava
+    - interpausaues o interpausaves
+    - interpausaue o interpausave
+    - interpausàuem o interpausàvem
+    - interpausàuetz o interpausàvetz
+    - interpausauen o interpausaven
+    plus-que-perfècte:
+    - auia interpausat
+    - auies interpausat
+    - auie interpausat
+    - auíem interpausat
+    - auíetz interpausat
+    - auien interpausat
+    preterit:
+    - interpausè
+    - interpausès o interpausères
+    - interpausèc
+    - interpausèrem
+    - interpausèretz
+    - interpausèren
+    preterit anterior:
+    - auí interpausat
+    - auís interpausat
+    - auec interpausat
+    - auérem interpausat
+    - auéretz interpausat
+    - auren interpausat
+    futur:
+    - interpausarè
+    - interpausaràs
+    - interpausarà
+    - interpausaram
+    - interpausaratz
+    - interpausaràn
+    futur anterior:
+    - aurè interpausat
+    - auràs interpausat
+    - aurà interpausat
+    - aurem interpausat
+    - auretz interpausat
+    - auràn interpausat
+  subjunctiu:
+    present:
+    - interpausaria
+    - interpausaries
+    - interpausarie
+    - interpausaríem
+    - interpausaríetz
+    - interpausarien
+    passat compausat:
+    - auria interpausat
+    - auries interpausat
+    - aurie interpausat
+    - auríem interpausat
+    - auríetz interpausat
+    - aurien interpausat
+  imperatiu:
+    present:
+    - interpausa
+    - interpauses
+    - interpause
+    - interpausem
+    - interpausetz
+    - interpausen
+    passat compausat:
+    - aja interpausat
+    - ages interpausat
+    - age interpausat
+    - ajam interpausat
+    - ajatz interpausat
+    - agen interpausat
+    imperfècte:
+    - interpausèssa
+    - interpausèsses
+    - interpausèsse
+    - interpausèssem
+    - interpausèssetz
+    - interpausèssen
+    plus-que-perfècte:
+    - auessa interpausat
+    - auesses interpausat
+    - auesse interpausat
+    - auéssem interpausat
+    - auéssetz interpausat
+    - auessen interpausat
+notes: ''

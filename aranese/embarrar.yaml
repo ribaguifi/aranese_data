@@ -1,0 +1,105 @@
+verb: embarrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - embarri
+    - embarres
+    - embarre
+    - embarram
+    - embarratz
+    - embarren
+    passat compausat:
+    - è embarrat
+    - as embarrat
+    - a embarrat
+    - auem embarrat
+    - auetz embarrat
+    - an embarrat
+    imperfècte:
+    - embarraua o embarrava
+    - embarraues o embarraves
+    - embarraue o embarrave
+    - embarràuem o embarràvem
+    - embarràuetz o embarràvetz
+    - embarrauen o embarraven
+    plus-que-perfècte:
+    - auia embarrat
+    - auies embarrat
+    - auie embarrat
+    - auíem embarrat
+    - auíetz embarrat
+    - auien embarrat
+    preterit:
+    - embarrè
+    - embarrès o embarrères
+    - embarrèc
+    - embarrèrem
+    - embarrèretz
+    - embarrèren
+    preterit anterior:
+    - auí embarrat
+    - auís embarrat
+    - auec embarrat
+    - auérem embarrat
+    - auéretz embarrat
+    - auren embarrat
+    futur:
+    - embarrarè
+    - embarraràs
+    - embarrarà
+    - embarraram
+    - embarraratz
+    - embarraràn
+    futur anterior:
+    - aurè embarrat
+    - auràs embarrat
+    - aurà embarrat
+    - aurem embarrat
+    - auretz embarrat
+    - auràn embarrat
+  subjunctiu:
+    present:
+    - embarraria
+    - embarraries
+    - embarrarie
+    - embarraríem
+    - embarraríetz
+    - embarrarien
+    passat compausat:
+    - auria embarrat
+    - auries embarrat
+    - aurie embarrat
+    - auríem embarrat
+    - auríetz embarrat
+    - aurien embarrat
+  imperatiu:
+    present:
+    - embarra
+    - embarres
+    - embarre
+    - embarrem
+    - embarretz
+    - embarren
+    passat compausat:
+    - aja embarrat
+    - ages embarrat
+    - age embarrat
+    - ajam embarrat
+    - ajatz embarrat
+    - agen embarrat
+    imperfècte:
+    - embarrèssa
+    - embarrèsses
+    - embarrèsse
+    - embarrèssem
+    - embarrèssetz
+    - embarrèssen
+    plus-que-perfècte:
+    - auessa embarrat
+    - auesses embarrat
+    - auesse embarrat
+    - auéssem embarrat
+    - auéssetz embarrat
+    - auessen embarrat
+notes: ''

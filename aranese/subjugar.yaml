@@ -1,0 +1,105 @@
+verb: subjugar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - subjugui
+    - subjugues
+    - subjugue
+    - subjugam
+    - subjugatz
+    - subjuguen
+    passat compausat:
+    - è subjugat
+    - as subjugat
+    - a subjugat
+    - auem subjugat
+    - auetz subjugat
+    - an subjugat
+    imperfècte:
+    - subjugaua o subjugava
+    - subjugaues o subjugaves
+    - subjugaue o subjugave
+    - subjugàuem o subjugàvem
+    - subjugàuetz o subjugàvetz
+    - subjugauen o subjugaven
+    plus-que-perfècte:
+    - auia subjugat
+    - auies subjugat
+    - auie subjugat
+    - auíem subjugat
+    - auíetz subjugat
+    - auien subjugat
+    preterit:
+    - subjuguè
+    - subjuguès o subjuguères
+    - subjuguèc
+    - subjuguèm
+    - subjuguètz
+    - subjuguèren
+    preterit anterior:
+    - auí subjugat
+    - auís subjugat
+    - auec subjugat
+    - auérem subjugat
+    - auéretz subjugat
+    - auren subjugat
+    futur:
+    - subjugarè
+    - subjugaràs
+    - subjugarà
+    - subjugaram
+    - subjugaratz
+    - subjugaràn
+    futur anterior:
+    - aurè subjugat
+    - auràs subjugat
+    - aurà subjugat
+    - aurem subjugat
+    - auretz subjugat
+    - auràn subjugat
+  subjunctiu:
+    present:
+    - subjugaria
+    - subjugaries
+    - subjugarie
+    - subjugaríem
+    - subjugaríetz
+    - subjugarien
+    passat compausat:
+    - auria subjugat
+    - auries subjugat
+    - aurie subjugat
+    - auríem subjugat
+    - auríetz subjugat
+    - aurien subjugat
+  imperatiu:
+    present:
+    - subjuga
+    - subjugues
+    - subjugue
+    - subjuguem
+    - subjuguetz
+    - subjuguen
+    passat compausat:
+    - aja subjugat
+    - ages subjugat
+    - age subjugat
+    - ajam subjugat
+    - ajatz subjugat
+    - agen subjugat
+    imperfècte:
+    - subjuguèssa
+    - subjuguèsses
+    - subjuguèsse
+    - subjuguèssem
+    - subjuguèssetz
+    - subjuguèssen
+    plus-que-perfècte:
+    - auessa subjugat
+    - auesses subjugat
+    - auesse subjugat
+    - auéssem subjugat
+    - auéssetz subjugat
+    - auessen subjugat
+notes: ''

@@ -1,0 +1,105 @@
+verb: alegrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - alègri
+    - alègres
+    - alègre
+    - alegram
+    - alegratz
+    - alègren
+    passat compausat:
+    - è alegrat
+    - as alegrat
+    - a alegrat
+    - auem alegrat
+    - auetz alegrat
+    - an alegrat
+    imperfècte:
+    - alegraua o alegrava
+    - alegraues o alegraves
+    - alegraue o alegrave
+    - alegràuem o alegràvem
+    - alegràuetz o alegràvetz
+    - alegrauen o alegraven
+    plus-que-perfècte:
+    - auia alegrat
+    - auies alegrat
+    - auie alegrat
+    - auíem alegrat
+    - auíetz alegrat
+    - auien alegrat
+    preterit:
+    - alegrè
+    - alegrès o alegrères
+    - alegrèc
+    - alegrèrem
+    - alegrèretz
+    - alegrèren
+    preterit anterior:
+    - auí alegrat
+    - auís alegrat
+    - auec alegrat
+    - auérem alegrat
+    - auéretz alegrat
+    - auren alegrat
+    futur:
+    - alegrarè
+    - alegraràs
+    - alegrarà
+    - alegraram
+    - alegraratz
+    - alegraràn
+    futur anterior:
+    - aurè alegrat
+    - auràs alegrat
+    - aurà alegrat
+    - aurem alegrat
+    - auretz alegrat
+    - auràn alegrat
+  subjunctiu:
+    present:
+    - alegraria
+    - alegraries
+    - alegrarie
+    - alegraríem
+    - alegraríetz
+    - alegrarien
+    passat compausat:
+    - auria alegrat
+    - auries alegrat
+    - aurie alegrat
+    - auríem alegrat
+    - auríetz alegrat
+    - aurien alegrat
+  imperatiu:
+    present:
+    - alègra
+    - alègres
+    - alègre
+    - alegrem
+    - alegretz
+    - alègren
+    passat compausat:
+    - aja alegrat
+    - ages alegrat
+    - age alegrat
+    - ajam alegrat
+    - ajatz alegrat
+    - agen alegrat
+    imperfècte:
+    - alegrèssa
+    - alegrèsses
+    - alegrèsse
+    - alegrèssem
+    - alegrèssetz
+    - alegrèssen
+    plus-que-perfècte:
+    - auessa alegrat
+    - auesses alegrat
+    - auesse alegrat
+    - auéssem alegrat
+    - auéssetz alegrat
+    - auessen alegrat
+notes: ''

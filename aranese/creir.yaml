@@ -1,0 +1,105 @@
+verb: creir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - creigui
+    - cres
+    - cre
+    - credem o creiguem
+    - credetz o creiguetz
+    - cren
+    passat compausat:
+    - è creigut
+    - as creigut
+    - a creigut
+    - auem creigut
+    - auetz creigut
+    - an creigut
+    imperfècte:
+    - credia o credeva
+    - credies o credeves
+    - credie o credeve
+    - credíem o credévem
+    - credíetz o credévetz
+    - credien o credeven
+    plus-que-perfècte:
+    - auia creigut
+    - auies creigut
+    - auie creigut
+    - auíem creigut
+    - auíetz creigut
+    - auien creigut
+    preterit:
+    - credí
+    - credís o crederes
+    - credec
+    - credérem
+    - credéretz
+    - crederen
+    preterit anterior:
+    - auí creigut
+    - auís creigut
+    - auec creigut
+    - auérem creigut
+    - auéretz creigut
+    - auren creigut
+    futur:
+    - creirè
+    - creiràs
+    - creirà
+    - creiram
+    - creiratz
+    - creiràn
+    futur anterior:
+    - aurè creigut
+    - auràs creigut
+    - aurà creigut
+    - aurem creigut
+    - auretz creigut
+    - auràn creigut
+  subjunctiu:
+    present:
+    - creiria
+    - creiries
+    - creirie
+    - creiríem
+    - creiríetz
+    - creirien
+    passat compausat:
+    - auria creigut
+    - auries creigut
+    - aurie creigut
+    - auríem creigut
+    - auríetz creigut
+    - aurien creigut
+  imperatiu:
+    present:
+    - creiga
+    - creigues
+    - creigue
+    - creigam o creiguésquem
+    - creigatz o creiguésquetz
+    - creiguen
+    passat compausat:
+    - aja creigut
+    - ages creigut
+    - age creigut
+    - ajam creigut
+    - ajatz creigut
+    - agen creigut
+    imperfècte:
+    - credessa
+    - credesses
+    - credesse
+    - credéssem
+    - credéssetz
+    - credessen
+    plus-que-perfècte:
+    - auessa creigut
+    - auesses creigut
+    - auesse creigut
+    - auéssem creigut
+    - auéssetz creigut
+    - auessen creigut
+notes: ''

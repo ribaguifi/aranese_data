@@ -1,0 +1,105 @@
+verb: manar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - mani
+    - manes
+    - mane
+    - manam
+    - manatz
+    - manen
+    passat compausat:
+    - è manat
+    - as manat
+    - a manat
+    - auem manat
+    - auetz manat
+    - an manat
+    imperfècte:
+    - manaua o manava
+    - manaues o manaves
+    - manaue o manave
+    - manàuem o manàvem
+    - manàuetz o manàvetz
+    - manauen o manaven
+    plus-que-perfècte:
+    - auia manat
+    - auies manat
+    - auie manat
+    - auíem manat
+    - auíetz manat
+    - auien manat
+    preterit:
+    - manè
+    - manès o manères
+    - manèc
+    - manèrem
+    - manèretz
+    - manèren
+    preterit anterior:
+    - auí manat
+    - auís manat
+    - auec manat
+    - auérem manat
+    - auéretz manat
+    - auren manat
+    futur:
+    - manarè
+    - manaràs
+    - manarà
+    - manaram
+    - manaratz
+    - manaràn
+    futur anterior:
+    - aurè manat
+    - auràs manat
+    - aurà manat
+    - aurem manat
+    - auretz manat
+    - auràn manat
+  subjunctiu:
+    present:
+    - manaria
+    - manaries
+    - manarie
+    - manaríem
+    - manaríetz
+    - manarien
+    passat compausat:
+    - auria manat
+    - auries manat
+    - aurie manat
+    - auríem manat
+    - auríetz manat
+    - aurien manat
+  imperatiu:
+    present:
+    - mana
+    - manes
+    - mane
+    - manem
+    - manetz
+    - manen
+    passat compausat:
+    - aja manat
+    - ages manat
+    - age manat
+    - ajam manat
+    - ajatz manat
+    - agen manat
+    imperfècte:
+    - manèssa
+    - manèsses
+    - manèsse
+    - manèssem
+    - manèssetz
+    - manèssen
+    plus-que-perfècte:
+    - auessa manat
+    - auesses manat
+    - auesse manat
+    - auéssem manat
+    - auéssetz manat
+    - auessen manat
+notes: ''

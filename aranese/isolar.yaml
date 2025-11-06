@@ -1,0 +1,105 @@
+verb: isolar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - isòli
+    - isòles
+    - isòle
+    - isolam
+    - isolatz
+    - isòlen
+    passat compausat:
+    - è isolat
+    - as isolat
+    - a isolat
+    - auem isolat
+    - auetz isolat
+    - an isolat
+    imperfècte:
+    - isolaua o isolava
+    - isolaues o isolaves
+    - isolaue o isolave
+    - isolàuem o isolàvem
+    - isolàuetz o isolàvetz
+    - isolauen o isolaven
+    plus-que-perfècte:
+    - auia isolat
+    - auies isolat
+    - auie isolat
+    - auíem isolat
+    - auíetz isolat
+    - auien isolat
+    preterit:
+    - isolè
+    - isolès o isolères
+    - isolèc
+    - isolèrem
+    - isolèretz
+    - isolèren
+    preterit anterior:
+    - auí isolat
+    - auís isolat
+    - auec isolat
+    - auérem isolat
+    - auéretz isolat
+    - auren isolat
+    futur:
+    - isolarè
+    - isolaràs
+    - isolarà
+    - isolaram
+    - isolaratz
+    - isolaràn
+    futur anterior:
+    - aurè isolat
+    - auràs isolat
+    - aurà isolat
+    - aurem isolat
+    - auretz isolat
+    - auràn isolat
+  subjunctiu:
+    present:
+    - isolaria
+    - isolaries
+    - isolarie
+    - isolaríem
+    - isolaríetz
+    - isolarien
+    passat compausat:
+    - auria isolat
+    - auries isolat
+    - aurie isolat
+    - auríem isolat
+    - auríetz isolat
+    - aurien isolat
+  imperatiu:
+    present:
+    - isòla
+    - isòles
+    - isòle
+    - isolem
+    - isoletz
+    - isòlen
+    passat compausat:
+    - aja isolat
+    - ages isolat
+    - age isolat
+    - ajam isolat
+    - ajatz isolat
+    - agen isolat
+    imperfècte:
+    - isolèssa
+    - isolèsses
+    - isolèsse
+    - isolèssem
+    - isolèssetz
+    - isolèssen
+    plus-que-perfècte:
+    - auessa isolat
+    - auesses isolat
+    - auesse isolat
+    - auéssem isolat
+    - auéssetz isolat
+    - auessen isolat
+notes: ''

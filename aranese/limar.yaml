@@ -1,0 +1,105 @@
+verb: limar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - limi
+    - limes
+    - lime
+    - limam
+    - limatz
+    - limen
+    passat compausat:
+    - è limat
+    - as limat
+    - a limat
+    - auem limat
+    - auetz limat
+    - an limat
+    imperfècte:
+    - limaua o limava
+    - limaues o limaves
+    - limaue o limave
+    - limàuem o limàvem
+    - limàuetz o limàvetz
+    - limauen o limaven
+    plus-que-perfècte:
+    - auia limat
+    - auies limat
+    - auie limat
+    - auíem limat
+    - auíetz limat
+    - auien limat
+    preterit:
+    - limè
+    - limès o limères
+    - limèc
+    - limèrem
+    - limèretz
+    - limèren
+    preterit anterior:
+    - auí limat
+    - auís limat
+    - auec limat
+    - auérem limat
+    - auéretz limat
+    - auren limat
+    futur:
+    - limarè
+    - limaràs
+    - limarà
+    - limaram
+    - limaratz
+    - limaràn
+    futur anterior:
+    - aurè limat
+    - auràs limat
+    - aurà limat
+    - aurem limat
+    - auretz limat
+    - auràn limat
+  subjunctiu:
+    present:
+    - limaria
+    - limaries
+    - limarie
+    - limaríem
+    - limaríetz
+    - limarien
+    passat compausat:
+    - auria limat
+    - auries limat
+    - aurie limat
+    - auríem limat
+    - auríetz limat
+    - aurien limat
+  imperatiu:
+    present:
+    - lima
+    - limes
+    - lime
+    - limem
+    - limetz
+    - limen
+    passat compausat:
+    - aja limat
+    - ages limat
+    - age limat
+    - ajam limat
+    - ajatz limat
+    - agen limat
+    imperfècte:
+    - limèssa
+    - limèsses
+    - limèsse
+    - limèssem
+    - limèssetz
+    - limèssen
+    plus-que-perfècte:
+    - auessa limat
+    - auesses limat
+    - auesse limat
+    - auéssem limat
+    - auéssetz limat
+    - auessen limat
+notes: ''

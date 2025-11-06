@@ -1,0 +1,105 @@
+verb: atomizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - atomizi
+    - atomizes
+    - atomize
+    - atomizam
+    - atomizatz
+    - atomizen
+    passat compausat:
+    - è atomizat
+    - as atomizat
+    - a atomizat
+    - auem atomizat
+    - auetz atomizat
+    - an atomizat
+    imperfècte:
+    - atomizaua o atomizava
+    - atomizaues o atomizaves
+    - atomizaue o atomizave
+    - atomizàuem o atomizàvem
+    - atomizàuetz o atomizàvetz
+    - atomizauen o atomizaven
+    plus-que-perfècte:
+    - auia atomizat
+    - auies atomizat
+    - auie atomizat
+    - auíem atomizat
+    - auíetz atomizat
+    - auien atomizat
+    preterit:
+    - atomizè
+    - atomizès o atomizères
+    - atomizèc
+    - atomizèrem
+    - atomizèretz
+    - atomizèren
+    preterit anterior:
+    - auí atomizat
+    - auís atomizat
+    - auec atomizat
+    - auérem atomizat
+    - auéretz atomizat
+    - auren atomizat
+    futur:
+    - atomizarè
+    - atomizaràs
+    - atomizarà
+    - atomizaram
+    - atomizaratz
+    - atomizaràn
+    futur anterior:
+    - aurè atomizat
+    - auràs atomizat
+    - aurà atomizat
+    - aurem atomizat
+    - auretz atomizat
+    - auràn atomizat
+  subjunctiu:
+    present:
+    - atomizaria
+    - atomizaries
+    - atomizarie
+    - atomizaríem
+    - atomizaríetz
+    - atomizarien
+    passat compausat:
+    - auria atomizat
+    - auries atomizat
+    - aurie atomizat
+    - auríem atomizat
+    - auríetz atomizat
+    - aurien atomizat
+  imperatiu:
+    present:
+    - atomiza
+    - atomizes
+    - atomize
+    - atomizem
+    - atomizetz
+    - atomizen
+    passat compausat:
+    - aja atomizat
+    - ages atomizat
+    - age atomizat
+    - ajam atomizat
+    - ajatz atomizat
+    - agen atomizat
+    imperfècte:
+    - atomizèssa
+    - atomizèsses
+    - atomizèsse
+    - atomizèssem
+    - atomizèssetz
+    - atomizèssen
+    plus-que-perfècte:
+    - auessa atomizat
+    - auesses atomizat
+    - auesse atomizat
+    - auéssem atomizat
+    - auéssetz atomizat
+    - auessen atomizat
+notes: ''

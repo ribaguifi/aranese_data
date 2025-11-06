@@ -1,0 +1,105 @@
+verb: fabricar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - fabriqui
+    - fabriques
+    - fabrique
+    - fabricam
+    - fabricatz
+    - fabriquen
+    passat compausat:
+    - è fabricat
+    - as fabricat
+    - a fabricat
+    - auem fabricat
+    - auetz fabricat
+    - an fabricat
+    imperfècte:
+    - fabricaua o fabricava
+    - fabricaues o fabricaves
+    - fabricaue o fabricave
+    - fabricàuem o fabricàvem
+    - fabricàuetz o fabricàvetz
+    - fabricauen o fabricaven
+    plus-que-perfècte:
+    - auia fabricat
+    - auies fabricat
+    - auie fabricat
+    - auíem fabricat
+    - auíetz fabricat
+    - auien fabricat
+    preterit:
+    - fabriquè
+    - fabriquès o fabriquères
+    - fabriquèc
+    - fabriquèrem
+    - fabriquèretz
+    - fabriquèren
+    preterit anterior:
+    - auí fabricat
+    - auís fabricat
+    - auec fabricat
+    - auérem fabricat
+    - auéretz fabricat
+    - auren fabricat
+    futur:
+    - fabricarè
+    - fabricaràs
+    - fabricarà
+    - fabricaram
+    - fabricaratz
+    - fabricaràn
+    futur anterior:
+    - aurè fabricat
+    - auràs fabricat
+    - aurà fabricat
+    - aurem fabricat
+    - auretz fabricat
+    - auràn fabricat
+  subjunctiu:
+    present:
+    - fabricaria
+    - fabricaries
+    - fabricarie
+    - fabricaríem
+    - fabricaríetz
+    - fabricarien
+    passat compausat:
+    - auria fabricat
+    - auries fabricat
+    - aurie fabricat
+    - auríem fabricat
+    - auríetz fabricat
+    - aurien fabricat
+  imperatiu:
+    present:
+    - fabrica
+    - fabriques
+    - fabrique
+    - fabriquem
+    - fabriquetz
+    - fabriquen
+    passat compausat:
+    - aja fabricat
+    - ages fabricat
+    - age fabricat
+    - ajam fabricat
+    - ajatz fabricat
+    - agen fabricat
+    imperfècte:
+    - fabriquèssa
+    - fabriquèsses
+    - fabriquèsse
+    - fabriquèssem
+    - fabriquèssetz
+    - fabriquèssen
+    plus-que-perfècte:
+    - auessa fabricat
+    - auesses fabricat
+    - auesse fabricat
+    - auéssem fabricat
+    - auéssetz fabricat
+    - auessen fabricat
+notes: ''

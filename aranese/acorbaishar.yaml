@@ -1,0 +1,105 @@
+verb: acorbaishar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - acorbaishi
+    - acorbaishes
+    - acorbaishe
+    - acorbaisham
+    - acorbaishatz
+    - acorbaishen
+    passat compausat:
+    - è acorbaishat
+    - as acorbaishat
+    - a acorbaishat
+    - auem acorbaishat
+    - auetz acorbaishat
+    - an acorbaishat
+    imperfècte:
+    - acorbaishaua o acorbaishava
+    - acorbaishaues o acorbaishaves
+    - acorbaishaue o acorbaishave
+    - acorbaishàuem o acorbaishàvem
+    - acorbaishàuetz o acorbaishàvetz
+    - acorbaishauen o acorbaishaven
+    plus-que-perfècte:
+    - auia acorbaishat
+    - auies acorbaishat
+    - auie acorbaishat
+    - auíem acorbaishat
+    - auíetz acorbaishat
+    - auien acorbaishat
+    preterit:
+    - acorbaishè
+    - acorbaishès o acorbaishères
+    - acorbaishèc
+    - acorbaishèrem
+    - acorbaishèretz
+    - acorbaishèren
+    preterit anterior:
+    - auí acorbaishat
+    - auís acorbaishat
+    - auec acorbaishat
+    - auérem acorbaishat
+    - auéretz acorbaishat
+    - auren acorbaishat
+    futur:
+    - acorbaisharè
+    - acorbaisharàs
+    - acorbaisharà
+    - acorbaisharam
+    - acorbaisharatz
+    - acorbaisharàn
+    futur anterior:
+    - aurè acorbaishat
+    - auràs acorbaishat
+    - aurà acorbaishat
+    - aurem acorbaishat
+    - auretz acorbaishat
+    - auràn acorbaishat
+  subjunctiu:
+    present:
+    - acorbaisharia
+    - acorbaisharies
+    - acorbaisharie
+    - acorbaisharíem
+    - acorbaisharíetz
+    - acorbaisharien
+    passat compausat:
+    - auria acorbaishat
+    - auries acorbaishat
+    - aurie acorbaishat
+    - auríem acorbaishat
+    - auríetz acorbaishat
+    - aurien acorbaishat
+  imperatiu:
+    present:
+    - acorbaisha
+    - acorbaishes
+    - acorbaishe
+    - acorbaishem
+    - acorbaishetz
+    - acorbaishen
+    passat compausat:
+    - aja acorbaishat
+    - ages acorbaishat
+    - age acorbaishat
+    - ajam acorbaishat
+    - ajatz acorbaishat
+    - agen acorbaishat
+    imperfècte:
+    - acorbaishèssa
+    - acorbaishèsses
+    - acorbaishèsse
+    - acorbaishèssem
+    - acorbaishèssetz
+    - acorbaishèssen
+    plus-que-perfècte:
+    - auessa acorbaishat
+    - auesses acorbaishat
+    - auesse acorbaishat
+    - auéssem acorbaishat
+    - auéssetz acorbaishat
+    - auessen acorbaishat
+notes: ''

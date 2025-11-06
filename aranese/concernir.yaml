@@ -1,0 +1,105 @@
+verb: concernir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - concernisqui
+    - concernisses
+    - concernís
+    - concernim
+    - concernitz
+    - concernissen
+    passat compausat:
+    - è concernit
+    - as concernit
+    - a concernit
+    - auem concernit
+    - auetz concernit
+    - an concernit
+    imperfècte:
+    - concernia o concerniva
+    - concernies o concernives
+    - concernie o concernive
+    - concerníem o concernívem
+    - concerníetz o concernívetz
+    - concernien o concerniven
+    plus-que-perfècte:
+    - auia concernit
+    - auies concernit
+    - auie concernit
+    - auíem concernit
+    - auíetz concernit
+    - auien concernit
+    preterit:
+    - concerní
+    - concernís o concernires
+    - concernic
+    - concernírem
+    - concerníretz
+    - concerniren
+    preterit anterior:
+    - auí concernit
+    - auís concernit
+    - auec concernit
+    - auérem concernit
+    - auéretz concernit
+    - auren concernit
+    futur:
+    - concernirè
+    - concerniràs
+    - concernirà
+    - concerniram
+    - concerniratz
+    - concerniràn
+    futur anterior:
+    - aurè concernit
+    - auràs concernit
+    - aurà concernit
+    - aurem concernit
+    - auretz concernit
+    - auràn concernit
+  subjunctiu:
+    present:
+    - concerniria
+    - concerniries
+    - concernirie
+    - concerniríem
+    - concerniríetz
+    - concernirien
+    passat compausat:
+    - auria concernit
+    - auries concernit
+    - aurie concernit
+    - auríem concernit
+    - auríetz concernit
+    - aurien concernit
+  imperatiu:
+    present:
+    - concernisca
+    - concernisques
+    - concernisque
+    - concernigam
+    - concernigatz
+    - concernisquen
+    passat compausat:
+    - aja concernit
+    - ages concernit
+    - age concernit
+    - ajam concernit
+    - ajatz concernit
+    - agen concernit
+    imperfècte:
+    - concernissa
+    - concernisses
+    - concernisse
+    - concerníssem
+    - concerníssetz
+    - concernissen
+    plus-que-perfècte:
+    - auessa concernit
+    - auesses concernit
+    - auesse concernit
+    - auéssem concernit
+    - auéssetz concernit
+    - auessen concernit
+notes: ''

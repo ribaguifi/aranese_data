@@ -1,0 +1,105 @@
+verb: culpar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - culpi
+    - culpes
+    - culpe
+    - culpam
+    - culpatz
+    - culpen
+    passat compausat:
+    - è culpat
+    - as culpat
+    - a culpat
+    - auem culpat
+    - auetz culpat
+    - an culpat
+    imperfècte:
+    - culpaua o culpava
+    - culpaues o culpaves
+    - culpaue o culpave
+    - culpàuem o culpàvem
+    - culpàuetz o culpàvetz
+    - culpauen o culpaven
+    plus-que-perfècte:
+    - auia culpat
+    - auies culpat
+    - auie culpat
+    - auíem culpat
+    - auíetz culpat
+    - auien culpat
+    preterit:
+    - culpè
+    - culpès o culpères
+    - culpèc
+    - culpèrem
+    - culpèretz
+    - culpèren
+    preterit anterior:
+    - auí culpat
+    - auís culpat
+    - auec culpat
+    - auérem culpat
+    - auéretz culpat
+    - auren culpat
+    futur:
+    - culparè
+    - culparàs
+    - culparà
+    - culparam
+    - culparatz
+    - culparàn
+    futur anterior:
+    - aurè culpat
+    - auràs culpat
+    - aurà culpat
+    - aurem culpat
+    - auretz culpat
+    - auràn culpat
+  subjunctiu:
+    present:
+    - culparia
+    - culparies
+    - culparie
+    - culparíem
+    - culparíetz
+    - culparien
+    passat compausat:
+    - auria culpat
+    - auries culpat
+    - aurie culpat
+    - auríem culpat
+    - auríetz culpat
+    - aurien culpat
+  imperatiu:
+    present:
+    - culpa
+    - culpes
+    - culpe
+    - culpem
+    - culpetz
+    - culpen
+    passat compausat:
+    - aja culpat
+    - ages culpat
+    - age culpat
+    - ajam culpat
+    - ajatz culpat
+    - agen culpat
+    imperfècte:
+    - culpèssa
+    - culpèsses
+    - culpèsse
+    - culpèssem
+    - culpèssetz
+    - culpèssen
+    plus-que-perfècte:
+    - auessa culpat
+    - auesses culpat
+    - auesse culpat
+    - auéssem culpat
+    - auéssetz culpat
+    - auessen culpat
+notes: ''

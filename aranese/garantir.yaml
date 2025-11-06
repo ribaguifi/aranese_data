@@ -1,0 +1,105 @@
+verb: garantir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - garantisqui
+    - garantisses
+    - garantís
+    - garantim
+    - garantitz
+    - garantissen
+    passat compausat:
+    - è garantit
+    - as garantit
+    - a garantit
+    - auem garantit
+    - auetz garantit
+    - an garantit
+    imperfècte:
+    - garantia o garantiva
+    - garanties o garantives
+    - garantie o garantive
+    - garantíem o garantívem
+    - garantíetz o garantívetz
+    - garantien o garantiven
+    plus-que-perfècte:
+    - auia garantit
+    - auies garantit
+    - auie garantit
+    - auíem garantit
+    - auíetz garantit
+    - auien garantit
+    preterit:
+    - garantí
+    - garantís o garantires
+    - garantic
+    - garantírem
+    - garantíretz
+    - garantiren
+    preterit anterior:
+    - auí garantit
+    - auís garantit
+    - auec garantit
+    - auérem garantit
+    - auéretz garantit
+    - auren garantit
+    futur:
+    - garantirè
+    - garantiràs
+    - garantirà
+    - garantiram
+    - garantiratz
+    - garantiràn
+    futur anterior:
+    - aurè garantit
+    - auràs garantit
+    - aurà garantit
+    - aurem garantit
+    - auretz garantit
+    - auràn garantit
+  subjunctiu:
+    present:
+    - garantiria
+    - garantiries
+    - garantirie
+    - garantiríem
+    - garantiríetz
+    - garantirien
+    passat compausat:
+    - auria garantit
+    - auries garantit
+    - aurie garantit
+    - auríem garantit
+    - auríetz garantit
+    - aurien garantit
+  imperatiu:
+    present:
+    - garantisca
+    - garantisques
+    - garantisque
+    - garantigam
+    - garantigatz
+    - garantisquen
+    passat compausat:
+    - aja garantit
+    - ages garantit
+    - age garantit
+    - ajam garantit
+    - ajatz garantit
+    - agen garantit
+    imperfècte:
+    - garantissa
+    - garantisses
+    - garantisse
+    - garantíssem
+    - garantíssetz
+    - garantissen
+    plus-que-perfècte:
+    - auessa garantit
+    - auesses garantit
+    - auesse garantit
+    - auéssem garantit
+    - auéssetz garantit
+    - auessen garantit
+notes: ''

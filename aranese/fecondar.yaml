@@ -1,0 +1,105 @@
+verb: fecondar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - fecondi
+    - fecondes
+    - feconde
+    - fecondam
+    - fecondatz
+    - feconden
+    passat compausat:
+    - è fecondat
+    - as fecondat
+    - a fecondat
+    - auem fecondat
+    - auetz fecondat
+    - an fecondat
+    imperfècte:
+    - fecondaua o fecondava
+    - fecondaues o fecondaves
+    - fecondaue o fecondave
+    - fecondàuem o fecondàvem
+    - fecondàuetz o fecondàvetz
+    - fecondauen o fecondaven
+    plus-que-perfècte:
+    - auia fecondat
+    - auies fecondat
+    - auie fecondat
+    - auíem fecondat
+    - auíetz fecondat
+    - auien fecondat
+    preterit:
+    - fecondè
+    - fecondès o fecondères
+    - fecondèc
+    - fecondèrem
+    - fecondèretz
+    - fecondèren
+    preterit anterior:
+    - auí fecondat
+    - auís fecondat
+    - auec fecondat
+    - auérem fecondat
+    - auéretz fecondat
+    - auren fecondat
+    futur:
+    - fecondarè
+    - fecondaràs
+    - fecondarà
+    - fecondaram
+    - fecondaratz
+    - fecondaràn
+    futur anterior:
+    - aurè fecondat
+    - auràs fecondat
+    - aurà fecondat
+    - aurem fecondat
+    - auretz fecondat
+    - auràn fecondat
+  subjunctiu:
+    present:
+    - fecondaria
+    - fecondaries
+    - fecondarie
+    - fecondaríem
+    - fecondaríetz
+    - fecondarien
+    passat compausat:
+    - auria fecondat
+    - auries fecondat
+    - aurie fecondat
+    - auríem fecondat
+    - auríetz fecondat
+    - aurien fecondat
+  imperatiu:
+    present:
+    - feconda
+    - fecondes
+    - feconde
+    - fecondem
+    - fecondetz
+    - feconden
+    passat compausat:
+    - aja fecondat
+    - ages fecondat
+    - age fecondat
+    - ajam fecondat
+    - ajatz fecondat
+    - agen fecondat
+    imperfècte:
+    - fecondèssa
+    - fecondèsses
+    - fecondèsse
+    - fecondèssem
+    - fecondèssetz
+    - fecondèssen
+    plus-que-perfècte:
+    - auessa fecondat
+    - auesses fecondat
+    - auesse fecondat
+    - auéssem fecondat
+    - auéssetz fecondat
+    - auessen fecondat
+notes: ''

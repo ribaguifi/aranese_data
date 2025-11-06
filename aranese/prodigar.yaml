@@ -1,0 +1,105 @@
+verb: prodigar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - prodigui
+    - prodigues
+    - prodigue
+    - prodigam
+    - prodigatz
+    - prodiguen
+    passat compausat:
+    - è prodigat
+    - as prodigat
+    - a prodigat
+    - auem prodigat
+    - auetz prodigat
+    - an prodigat
+    imperfècte:
+    - prodigaua o prodigava
+    - prodigaues o prodigaves
+    - prodigaue o prodigave
+    - prodigàuem o prodigàvem
+    - prodigàuetz o prodigàvetz
+    - prodigauen o prodigaven
+    plus-que-perfècte:
+    - auia prodigat
+    - auies prodigat
+    - auie prodigat
+    - auíem prodigat
+    - auíetz prodigat
+    - auien prodigat
+    preterit:
+    - prodiguè
+    - prodiguès o prodiguères
+    - prodiguèc
+    - prodiguèm
+    - prodiguètz
+    - prodiguèren
+    preterit anterior:
+    - auí prodigat
+    - auís prodigat
+    - auec prodigat
+    - auérem prodigat
+    - auéretz prodigat
+    - auren prodigat
+    futur:
+    - prodigarè
+    - prodigaràs
+    - prodigarà
+    - prodigaram
+    - prodigaratz
+    - prodigaràn
+    futur anterior:
+    - aurè prodigat
+    - auràs prodigat
+    - aurà prodigat
+    - aurem prodigat
+    - auretz prodigat
+    - auràn prodigat
+  subjunctiu:
+    present:
+    - prodigaria
+    - prodigaries
+    - prodigarie
+    - prodigaríem
+    - prodigaríetz
+    - prodigarien
+    passat compausat:
+    - auria prodigat
+    - auries prodigat
+    - aurie prodigat
+    - auríem prodigat
+    - auríetz prodigat
+    - aurien prodigat
+  imperatiu:
+    present:
+    - prodiga
+    - prodigues
+    - prodigue
+    - prodiguem
+    - prodiguetz
+    - prodiguen
+    passat compausat:
+    - aja prodigat
+    - ages prodigat
+    - age prodigat
+    - ajam prodigat
+    - ajatz prodigat
+    - agen prodigat
+    imperfècte:
+    - prodiguèssa
+    - prodiguèsses
+    - prodiguèsse
+    - prodiguèssem
+    - prodiguèssetz
+    - prodiguèssen
+    plus-que-perfècte:
+    - auessa prodigat
+    - auesses prodigat
+    - auesse prodigat
+    - auéssem prodigat
+    - auéssetz prodigat
+    - auessen prodigat
+notes: ''

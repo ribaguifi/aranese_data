@@ -1,0 +1,105 @@
+verb: suplicar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - supliqui
+    - supliques
+    - suplique
+    - suplicam
+    - suplicatz
+    - supliquen
+    passat compausat:
+    - è suplicat
+    - as suplicat
+    - a suplicat
+    - auem suplicat
+    - auetz suplicat
+    - an suplicat
+    imperfècte:
+    - suplicaua o suplicava
+    - suplicaues o suplicaves
+    - suplicaue o suplicave
+    - suplicàuem o suplicàvem
+    - suplicàuetz o suplicàvetz
+    - suplicauen o suplicaven
+    plus-que-perfècte:
+    - auia suplicat
+    - auies suplicat
+    - auie suplicat
+    - auíem suplicat
+    - auíetz suplicat
+    - auien suplicat
+    preterit:
+    - supliquè
+    - supliquès o supliquères
+    - supliquèc
+    - supliquèrem
+    - supliquèretz
+    - supliquèren
+    preterit anterior:
+    - auí suplicat
+    - auís suplicat
+    - auec suplicat
+    - auérem suplicat
+    - auéretz suplicat
+    - auren suplicat
+    futur:
+    - suplicarè
+    - suplicaràs
+    - suplicarà
+    - suplicaram
+    - suplicaratz
+    - suplicaràn
+    futur anterior:
+    - aurè suplicat
+    - auràs suplicat
+    - aurà suplicat
+    - aurem suplicat
+    - auretz suplicat
+    - auràn suplicat
+  subjunctiu:
+    present:
+    - suplicaria
+    - suplicaries
+    - suplicarie
+    - suplicaríem
+    - suplicaríetz
+    - suplicarien
+    passat compausat:
+    - auria suplicat
+    - auries suplicat
+    - aurie suplicat
+    - auríem suplicat
+    - auríetz suplicat
+    - aurien suplicat
+  imperatiu:
+    present:
+    - suplica
+    - supliques
+    - suplique
+    - supliquem
+    - supliquetz
+    - supliquen
+    passat compausat:
+    - aja suplicat
+    - ages suplicat
+    - age suplicat
+    - ajam suplicat
+    - ajatz suplicat
+    - agen suplicat
+    imperfècte:
+    - supliquèssa
+    - supliquèsses
+    - supliquèsse
+    - supliquèssem
+    - supliquèssetz
+    - supliquèssen
+    plus-que-perfècte:
+    - auessa suplicat
+    - auesses suplicat
+    - auesse suplicat
+    - auéssem suplicat
+    - auéssetz suplicat
+    - auessen suplicat
+notes: ''

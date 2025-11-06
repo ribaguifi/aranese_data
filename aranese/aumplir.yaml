@@ -1,0 +1,105 @@
+verb: aumplir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aumplisqui
+    - aumplisses
+    - aumplís
+    - aumplim
+    - aumplitz
+    - aumplissen
+    passat compausat:
+    - è aumplit
+    - as aumplit
+    - a aumplit
+    - auem aumplit
+    - auetz aumplit
+    - an aumplit
+    imperfècte:
+    - aumplia o aumpliva
+    - aumplies o aumplives
+    - aumplie o aumplive
+    - aumplíem o aumplívem
+    - aumplíetz o aumplívetz
+    - aumplien o aumpliven
+    plus-que-perfècte:
+    - auia aumplit
+    - auies aumplit
+    - auie aumplit
+    - auíem aumplit
+    - auíetz aumplit
+    - auien aumplit
+    preterit:
+    - aumplí
+    - aumplís o aumplires
+    - aumplic
+    - aumplírem
+    - aumplíretz
+    - aumpliren
+    preterit anterior:
+    - auí aumplit
+    - auís aumplit
+    - auec aumplit
+    - auérem aumplit
+    - auéretz aumplit
+    - auren aumplit
+    futur:
+    - aumplirè
+    - aumpliràs
+    - aumplirà
+    - aumpliram
+    - aumpliratz
+    - aumpliràn
+    futur anterior:
+    - aurè aumplit
+    - auràs aumplit
+    - aurà aumplit
+    - aurem aumplit
+    - auretz aumplit
+    - auràn aumplit
+  subjunctiu:
+    present:
+    - aumpliria
+    - aumpliries
+    - aumplirie
+    - aumpliríem
+    - aumpliríetz
+    - aumplirien
+    passat compausat:
+    - auria aumplit
+    - auries aumplit
+    - aurie aumplit
+    - auríem aumplit
+    - auríetz aumplit
+    - aurien aumplit
+  imperatiu:
+    present:
+    - aumplisca
+    - aumplisques
+    - aumplisque
+    - aumpligam
+    - aumpligatz
+    - aumplisquen
+    passat compausat:
+    - aja aumplit
+    - ages aumplit
+    - age aumplit
+    - ajam aumplit
+    - ajatz aumplit
+    - agen aumplit
+    imperfècte:
+    - aumplissa
+    - aumplisses
+    - aumplisse
+    - aumplíssem
+    - aumplíssetz
+    - aumplissen
+    plus-que-perfècte:
+    - auessa aumplit
+    - auesses aumplit
+    - auesse aumplit
+    - auéssem aumplit
+    - auéssetz aumplit
+    - auessen aumplit
+notes: ''

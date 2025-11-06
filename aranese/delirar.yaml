@@ -1,0 +1,105 @@
+verb: delirar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - deliri
+    - delires
+    - delire
+    - deliram
+    - deliratz
+    - deliren
+    passat compausat:
+    - è delirat
+    - as delirat
+    - a delirat
+    - auem delirat
+    - auetz delirat
+    - an delirat
+    imperfècte:
+    - deliraua o delirava
+    - deliraues o deliraves
+    - deliraue o delirave
+    - deliràuem o deliràvem
+    - deliràuetz o deliràvetz
+    - delirauen o deliraven
+    plus-que-perfècte:
+    - auia delirat
+    - auies delirat
+    - auie delirat
+    - auíem delirat
+    - auíetz delirat
+    - auien delirat
+    preterit:
+    - delirè
+    - delirès o delirères
+    - delirèc
+    - delirèrem
+    - delirèretz
+    - delirèren
+    preterit anterior:
+    - auí delirat
+    - auís delirat
+    - auec delirat
+    - auérem delirat
+    - auéretz delirat
+    - auren delirat
+    futur:
+    - delirarè
+    - deliraràs
+    - delirarà
+    - deliraram
+    - deliraratz
+    - deliraràn
+    futur anterior:
+    - aurè delirat
+    - auràs delirat
+    - aurà delirat
+    - aurem delirat
+    - auretz delirat
+    - auràn delirat
+  subjunctiu:
+    present:
+    - deliraria
+    - deliraries
+    - delirarie
+    - deliraríem
+    - deliraríetz
+    - delirarien
+    passat compausat:
+    - auria delirat
+    - auries delirat
+    - aurie delirat
+    - auríem delirat
+    - auríetz delirat
+    - aurien delirat
+  imperatiu:
+    present:
+    - delira
+    - delires
+    - delire
+    - delirem
+    - deliretz
+    - deliren
+    passat compausat:
+    - aja delirat
+    - ages delirat
+    - age delirat
+    - ajam delirat
+    - ajatz delirat
+    - agen delirat
+    imperfècte:
+    - delirèssa
+    - delirèsses
+    - delirèsse
+    - delirèssem
+    - delirèssetz
+    - delirèssen
+    plus-que-perfècte:
+    - auessa delirat
+    - auesses delirat
+    - auesse delirat
+    - auéssem delirat
+    - auéssetz delirat
+    - auessen delirat
+notes: ''

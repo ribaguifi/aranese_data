@@ -1,0 +1,105 @@
+verb: dissimular
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - dissimuli
+    - dissimules
+    - dissimule
+    - dissimulam
+    - dissimulatz
+    - dissimulen
+    passat compausat:
+    - è dissimulat
+    - as dissimulat
+    - a dissimulat
+    - auem dissimulat
+    - auetz dissimulat
+    - an dissimulat
+    imperfècte:
+    - dissimulaua o dissimulava
+    - dissimulaues o dissimulaves
+    - dissimulaue o dissimulave
+    - dissimulàuem o dissimulàvem
+    - dissimulàuetz o dissimulàvetz
+    - dissimulauen o dissimulaven
+    plus-que-perfècte:
+    - auia dissimulat
+    - auies dissimulat
+    - auie dissimulat
+    - auíem dissimulat
+    - auíetz dissimulat
+    - auien dissimulat
+    preterit:
+    - dissimulè
+    - dissimulès o dissimulères
+    - dissimulèc
+    - dissimulèrem
+    - dissimulèretz
+    - dissimulèren
+    preterit anterior:
+    - auí dissimulat
+    - auís dissimulat
+    - auec dissimulat
+    - auérem dissimulat
+    - auéretz dissimulat
+    - auren dissimulat
+    futur:
+    - dissimularè
+    - dissimularàs
+    - dissimularà
+    - dissimularam
+    - dissimularatz
+    - dissimularàn
+    futur anterior:
+    - aurè dissimulat
+    - auràs dissimulat
+    - aurà dissimulat
+    - aurem dissimulat
+    - auretz dissimulat
+    - auràn dissimulat
+  subjunctiu:
+    present:
+    - dissimularia
+    - dissimularies
+    - dissimularie
+    - dissimularíem
+    - dissimularíetz
+    - dissimularien
+    passat compausat:
+    - auria dissimulat
+    - auries dissimulat
+    - aurie dissimulat
+    - auríem dissimulat
+    - auríetz dissimulat
+    - aurien dissimulat
+  imperatiu:
+    present:
+    - dissimula
+    - dissimules
+    - dissimule
+    - dissimulem
+    - dissimuletz
+    - dissimulen
+    passat compausat:
+    - aja dissimulat
+    - ages dissimulat
+    - age dissimulat
+    - ajam dissimulat
+    - ajatz dissimulat
+    - agen dissimulat
+    imperfècte:
+    - dissimulèssa
+    - dissimulèsses
+    - dissimulèsse
+    - dissimulèssem
+    - dissimulèssetz
+    - dissimulèssen
+    plus-que-perfècte:
+    - auessa dissimulat
+    - auesses dissimulat
+    - auesse dissimulat
+    - auéssem dissimulat
+    - auéssetz dissimulat
+    - auessen dissimulat
+notes: ''

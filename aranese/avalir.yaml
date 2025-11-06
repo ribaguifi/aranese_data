@@ -1,0 +1,105 @@
+verb: avalir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - avalisqui
+    - avalisses
+    - avalís
+    - avalim
+    - avalitz
+    - avalissen
+    passat compausat:
+    - è avalit
+    - as avalit
+    - a avalit
+    - auem avalit
+    - auetz avalit
+    - an avalit
+    imperfècte:
+    - avalia o avaliva
+    - avalies o avalives
+    - avalie o avalive
+    - avalíem o avalívem
+    - avalíetz o avalívetz
+    - avalien o avaliven
+    plus-que-perfècte:
+    - auia avalit
+    - auies avalit
+    - auie avalit
+    - auíem avalit
+    - auíetz avalit
+    - auien avalit
+    preterit:
+    - avalí
+    - avalís o avalires
+    - avalic
+    - avalírem
+    - avalíretz
+    - avaliren
+    preterit anterior:
+    - auí avalit
+    - auís avalit
+    - auec avalit
+    - auérem avalit
+    - auéretz avalit
+    - auren avalit
+    futur:
+    - avalirè
+    - avaliràs
+    - avalirà
+    - avaliram
+    - avaliratz
+    - avaliràn
+    futur anterior:
+    - aurè avalit
+    - auràs avalit
+    - aurà avalit
+    - aurem avalit
+    - auretz avalit
+    - auràn avalit
+  subjunctiu:
+    present:
+    - avaliria
+    - avaliries
+    - avalirie
+    - avaliríem
+    - avaliríetz
+    - avalirien
+    passat compausat:
+    - auria avalit
+    - auries avalit
+    - aurie avalit
+    - auríem avalit
+    - auríetz avalit
+    - aurien avalit
+  imperatiu:
+    present:
+    - avalisca
+    - avalisques
+    - avalisque
+    - avaligam
+    - avaligatz
+    - avalisquen
+    passat compausat:
+    - aja avalit
+    - ages avalit
+    - age avalit
+    - ajam avalit
+    - ajatz avalit
+    - agen avalit
+    imperfècte:
+    - avalissa
+    - avalisses
+    - avalisse
+    - avalíssem
+    - avalíssetz
+    - avalissen
+    plus-que-perfècte:
+    - auessa avalit
+    - auesses avalit
+    - auesse avalit
+    - auéssem avalit
+    - auéssetz avalit
+    - auessen avalit
+notes: ''

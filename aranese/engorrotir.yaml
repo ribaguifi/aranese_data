@@ -1,0 +1,105 @@
+verb: engorrotir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - engorrotisqui
+    - engorrotisses
+    - engorrotís
+    - engorrotim
+    - engorrotitz
+    - engorrotissen
+    passat compausat:
+    - è engorrotit
+    - as engorrotit
+    - a engorrotit
+    - auem engorrotit
+    - auetz engorrotit
+    - an engorrotit
+    imperfècte:
+    - engorrotia o engorrotiva
+    - engorroties o engorrotives
+    - engorrotie o engorrotive
+    - engorrotíem o engorrotívem
+    - engorrotíetz o engorrotívetz
+    - engorrotien o engorrotiven
+    plus-que-perfècte:
+    - auia engorrotit
+    - auies engorrotit
+    - auie engorrotit
+    - auíem engorrotit
+    - auíetz engorrotit
+    - auien engorrotit
+    preterit:
+    - engorrotí
+    - engorrotís o engorrotires
+    - engorrotic
+    - engorrotírem
+    - engorrotíretz
+    - engorrotiren
+    preterit anterior:
+    - auí engorrotit
+    - auís engorrotit
+    - auec engorrotit
+    - auérem engorrotit
+    - auéretz engorrotit
+    - auren engorrotit
+    futur:
+    - engorrotirè
+    - engorrotiràs
+    - engorrotirà
+    - engorrotiram
+    - engorrotiratz
+    - engorrotiràn
+    futur anterior:
+    - aurè engorrotit
+    - auràs engorrotit
+    - aurà engorrotit
+    - aurem engorrotit
+    - auretz engorrotit
+    - auràn engorrotit
+  subjunctiu:
+    present:
+    - engorrotiria
+    - engorrotiries
+    - engorrotirie
+    - engorrotiríem
+    - engorrotiríetz
+    - engorrotirien
+    passat compausat:
+    - auria engorrotit
+    - auries engorrotit
+    - aurie engorrotit
+    - auríem engorrotit
+    - auríetz engorrotit
+    - aurien engorrotit
+  imperatiu:
+    present:
+    - engorrotisca
+    - engorrotisques
+    - engorrotisque
+    - engorrotigam
+    - engorrotigatz
+    - engorrotisquen
+    passat compausat:
+    - aja engorrotit
+    - ages engorrotit
+    - age engorrotit
+    - ajam engorrotit
+    - ajatz engorrotit
+    - agen engorrotit
+    imperfècte:
+    - engorrotissa
+    - engorrotisses
+    - engorrotisse
+    - engorrotíssem
+    - engorrotíssetz
+    - engorrotissen
+    plus-que-perfècte:
+    - auessa engorrotit
+    - auesses engorrotit
+    - auesse engorrotit
+    - auéssem engorrotit
+    - auéssetz engorrotit
+    - auessen engorrotit
+notes: ''

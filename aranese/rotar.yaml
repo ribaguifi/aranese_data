@@ -1,0 +1,105 @@
+verb: rotar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ròti
+    - ròtes
+    - ròte
+    - rotam
+    - rotatz
+    - ròten
+    passat compausat:
+    - è rotat
+    - as rotat
+    - a rotat
+    - auem rotat
+    - auetz rotat
+    - an rotat
+    imperfècte:
+    - rotaua o rotava
+    - rotaues o rotaves
+    - rotaue o rotave
+    - rotàuem o rotàvem
+    - rotàuetz o rotàvetz
+    - rotauen o rotaven
+    plus-que-perfècte:
+    - auia rotat
+    - auies rotat
+    - auie rotat
+    - auíem rotat
+    - auíetz rotat
+    - auien rotat
+    preterit:
+    - rotè
+    - rotès o rotères
+    - rotèc
+    - rotèrem
+    - rotèretz
+    - rotèren
+    preterit anterior:
+    - auí rotat
+    - auís rotat
+    - auec rotat
+    - auérem rotat
+    - auéretz rotat
+    - auren rotat
+    futur:
+    - rotarè
+    - rotaràs
+    - rotarà
+    - rotaram
+    - rotaratz
+    - rotaràn
+    futur anterior:
+    - aurè rotat
+    - auràs rotat
+    - aurà rotat
+    - aurem rotat
+    - auretz rotat
+    - auràn rotat
+  subjunctiu:
+    present:
+    - rotaria
+    - rotaries
+    - rotarie
+    - rotaríem
+    - rotaríetz
+    - rotarien
+    passat compausat:
+    - auria rotat
+    - auries rotat
+    - aurie rotat
+    - auríem rotat
+    - auríetz rotat
+    - aurien rotat
+  imperatiu:
+    present:
+    - ròta
+    - ròtes
+    - ròte
+    - rotem
+    - rotetz
+    - ròten
+    passat compausat:
+    - aja rotat
+    - ages rotat
+    - age rotat
+    - ajam rotat
+    - ajatz rotat
+    - agen rotat
+    imperfècte:
+    - rotèssa
+    - rotèsses
+    - rotèsse
+    - rotèssem
+    - rotèssetz
+    - rotèssen
+    plus-que-perfècte:
+    - auessa rotat
+    - auesses rotat
+    - auesse rotat
+    - auéssem rotat
+    - auéssetz rotat
+    - auessen rotat
+notes: ''

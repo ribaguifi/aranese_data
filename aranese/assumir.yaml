@@ -1,0 +1,105 @@
+verb: assumir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - assumisqui
+    - assumisses
+    - assumís
+    - assumim
+    - assumitz
+    - assumissen
+    passat compausat:
+    - è assumit
+    - as assumit
+    - a assumit
+    - auem assumit
+    - auetz assumit
+    - an assumit
+    imperfècte:
+    - assumia o assumiva
+    - assumies o assumives
+    - assumie o assumive
+    - assumíem o assumívem
+    - assumíetz o assumívetz
+    - assumien o assumiven
+    plus-que-perfècte:
+    - auia assumit
+    - auies assumit
+    - auie assumit
+    - auíem assumit
+    - auíetz assumit
+    - auien assumit
+    preterit:
+    - assumí
+    - assumís o assumires
+    - assumic
+    - assumírem
+    - assumíretz
+    - assumiren
+    preterit anterior:
+    - auí assumit
+    - auís assumit
+    - auec assumit
+    - auérem assumit
+    - auéretz assumit
+    - auren assumit
+    futur:
+    - assumirè
+    - assumiràs
+    - assumirà
+    - assumiram
+    - assumiratz
+    - assumiràn
+    futur anterior:
+    - aurè assumit
+    - auràs assumit
+    - aurà assumit
+    - aurem assumit
+    - auretz assumit
+    - auràn assumit
+  subjunctiu:
+    present:
+    - assumiria
+    - assumiries
+    - assumirie
+    - assumiríem
+    - assumiríetz
+    - assumirien
+    passat compausat:
+    - auria assumit
+    - auries assumit
+    - aurie assumit
+    - auríem assumit
+    - auríetz assumit
+    - aurien assumit
+  imperatiu:
+    present:
+    - assumisca
+    - assumisques
+    - assumisque
+    - assumigam
+    - assumigatz
+    - assumisquen
+    passat compausat:
+    - aja assumit
+    - ages assumit
+    - age assumit
+    - ajam assumit
+    - ajatz assumit
+    - agen assumit
+    imperfècte:
+    - assumissa
+    - assumisses
+    - assumisse
+    - assumíssem
+    - assumíssetz
+    - assumissen
+    plus-que-perfècte:
+    - auessa assumit
+    - auesses assumit
+    - auesse assumit
+    - auéssem assumit
+    - auéssetz assumit
+    - auessen assumit
+notes: ''

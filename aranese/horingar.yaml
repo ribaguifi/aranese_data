@@ -1,0 +1,105 @@
+verb: horingar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - horingui
+    - horingues
+    - horingue
+    - horingam
+    - horingatz
+    - horinguen
+    passat compausat:
+    - è horingat
+    - as horingat
+    - a horingat
+    - auem horingat
+    - auetz horingat
+    - an horingat
+    imperfècte:
+    - horingaua o horingava
+    - horingaues o horingaves
+    - horingaue o horingave
+    - horingàuem o horingàvem
+    - horingàuetz o horingàvetz
+    - horingauen o horingaven
+    plus-que-perfècte:
+    - auia horingat
+    - auies horingat
+    - auie horingat
+    - auíem horingat
+    - auíetz horingat
+    - auien horingat
+    preterit:
+    - horinguè
+    - horinguès o horinguères
+    - horinguèc
+    - horinguèm
+    - horinguètz
+    - horinguèren
+    preterit anterior:
+    - auí horingat
+    - auís horingat
+    - auec horingat
+    - auérem horingat
+    - auéretz horingat
+    - auren horingat
+    futur:
+    - horingarè
+    - horingaràs
+    - horingarà
+    - horingaram
+    - horingaratz
+    - horingaràn
+    futur anterior:
+    - aurè horingat
+    - auràs horingat
+    - aurà horingat
+    - aurem horingat
+    - auretz horingat
+    - auràn horingat
+  subjunctiu:
+    present:
+    - horingaria
+    - horingaries
+    - horingarie
+    - horingaríem
+    - horingaríetz
+    - horingarien
+    passat compausat:
+    - auria horingat
+    - auries horingat
+    - aurie horingat
+    - auríem horingat
+    - auríetz horingat
+    - aurien horingat
+  imperatiu:
+    present:
+    - horinga
+    - horingues
+    - horingue
+    - horinguem
+    - horinguetz
+    - horinguen
+    passat compausat:
+    - aja horingat
+    - ages horingat
+    - age horingat
+    - ajam horingat
+    - ajatz horingat
+    - agen horingat
+    imperfècte:
+    - horinguèssa
+    - horinguèsses
+    - horinguèsse
+    - horinguèssem
+    - horinguèssetz
+    - horinguèssen
+    plus-que-perfècte:
+    - auessa horingat
+    - auesses horingat
+    - auesse horingat
+    - auéssem horingat
+    - auéssetz horingat
+    - auessen horingat
+notes: ''

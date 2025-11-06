@@ -1,0 +1,105 @@
+verb: emblanquir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - emblanquisqui
+    - emblanquisses
+    - emblanquís
+    - emblanquim
+    - emblanquitz
+    - emblanquissen
+    passat compausat:
+    - è emblanquit
+    - as emblanquit
+    - a emblanquit
+    - auem emblanquit
+    - auetz emblanquit
+    - an emblanquit
+    imperfècte:
+    - emblanquia o emblanquiva
+    - emblanquies o emblanquives
+    - emblanquie o emblanquive
+    - emblanquíem o emblanquívem
+    - emblanquíetz o emblanquívetz
+    - emblanquien o emblanquiven
+    plus-que-perfècte:
+    - auia emblanquit
+    - auies emblanquit
+    - auie emblanquit
+    - auíem emblanquit
+    - auíetz emblanquit
+    - auien emblanquit
+    preterit:
+    - emblanquí
+    - emblanquís o emblanquires
+    - emblanquic
+    - emblanquírem
+    - emblanquíretz
+    - emblanquiren
+    preterit anterior:
+    - auí emblanquit
+    - auís emblanquit
+    - auec emblanquit
+    - auérem emblanquit
+    - auéretz emblanquit
+    - auren emblanquit
+    futur:
+    - emblanquirè
+    - emblanquiràs
+    - emblanquirà
+    - emblanquiram
+    - emblanquiratz
+    - emblanquiràn
+    futur anterior:
+    - aurè emblanquit
+    - auràs emblanquit
+    - aurà emblanquit
+    - aurem emblanquit
+    - auretz emblanquit
+    - auràn emblanquit
+  subjunctiu:
+    present:
+    - emblanquiria
+    - emblanquiries
+    - emblanquirie
+    - emblanquiríem
+    - emblanquiríetz
+    - emblanquirien
+    passat compausat:
+    - auria emblanquit
+    - auries emblanquit
+    - aurie emblanquit
+    - auríem emblanquit
+    - auríetz emblanquit
+    - aurien emblanquit
+  imperatiu:
+    present:
+    - emblanquisca
+    - emblanquisques
+    - emblanquisque
+    - emblanquigam
+    - emblanquigatz
+    - emblanquisquen
+    passat compausat:
+    - aja emblanquit
+    - ages emblanquit
+    - age emblanquit
+    - ajam emblanquit
+    - ajatz emblanquit
+    - agen emblanquit
+    imperfècte:
+    - emblanquissa
+    - emblanquisses
+    - emblanquisse
+    - emblanquíssem
+    - emblanquíssetz
+    - emblanquissen
+    plus-que-perfècte:
+    - auessa emblanquit
+    - auesses emblanquit
+    - auesse emblanquit
+    - auéssem emblanquit
+    - auéssetz emblanquit
+    - auessen emblanquit
+notes: ''

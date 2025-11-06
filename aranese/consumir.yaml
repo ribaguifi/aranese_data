@@ -1,0 +1,105 @@
+verb: consumir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - consumisqui
+    - consumisses
+    - consumís
+    - consumim
+    - consumitz
+    - consumissen
+    passat compausat:
+    - è consumit
+    - as consumit
+    - a consumit
+    - auem consumit
+    - auetz consumit
+    - an consumit
+    imperfècte:
+    - consumia o consumiva
+    - consumies o consumives
+    - consumie o consumive
+    - consumíem o consumívem
+    - consumíetz o consumívetz
+    - consumien o consumiven
+    plus-que-perfècte:
+    - auia consumit
+    - auies consumit
+    - auie consumit
+    - auíem consumit
+    - auíetz consumit
+    - auien consumit
+    preterit:
+    - consumí
+    - consumís o consumires
+    - consumic
+    - consumírem
+    - consumíretz
+    - consumiren
+    preterit anterior:
+    - auí consumit
+    - auís consumit
+    - auec consumit
+    - auérem consumit
+    - auéretz consumit
+    - auren consumit
+    futur:
+    - consumirè
+    - consumiràs
+    - consumirà
+    - consumiram
+    - consumiratz
+    - consumiràn
+    futur anterior:
+    - aurè consumit
+    - auràs consumit
+    - aurà consumit
+    - aurem consumit
+    - auretz consumit
+    - auràn consumit
+  subjunctiu:
+    present:
+    - consumiria
+    - consumiries
+    - consumirie
+    - consumiríem
+    - consumiríetz
+    - consumirien
+    passat compausat:
+    - auria consumit
+    - auries consumit
+    - aurie consumit
+    - auríem consumit
+    - auríetz consumit
+    - aurien consumit
+  imperatiu:
+    present:
+    - consumisca
+    - consumisques
+    - consumisque
+    - consumigam
+    - consumigatz
+    - consumisquen
+    passat compausat:
+    - aja consumit
+    - ages consumit
+    - age consumit
+    - ajam consumit
+    - ajatz consumit
+    - agen consumit
+    imperfècte:
+    - consumissa
+    - consumisses
+    - consumisse
+    - consumíssem
+    - consumíssetz
+    - consumissen
+    plus-que-perfècte:
+    - auessa consumit
+    - auesses consumit
+    - auesse consumit
+    - auéssem consumit
+    - auéssetz consumit
+    - auessen consumit
+notes: ''

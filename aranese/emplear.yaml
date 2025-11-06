@@ -1,0 +1,105 @@
+verb: emplear
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - empleï
+    - emplees
+    - emplee
+    - empleam
+    - empleatz
+    - empleen
+    passat compausat:
+    - è empleat
+    - as empleat
+    - a empleat
+    - auem empleat
+    - auetz empleat
+    - an empleat
+    imperfècte:
+    - empleaua o empleava
+    - empleaues o empleaves
+    - empleaue o empleave
+    - empleàuem o empleàvem
+    - empleàuetz o empleàvetz
+    - empleauen o empleaven
+    plus-que-perfècte:
+    - auia empleat
+    - auies empleat
+    - auie empleat
+    - auíem empleat
+    - auíetz empleat
+    - auien empleat
+    preterit:
+    - empleè
+    - empleès o empleères
+    - empleèc
+    - empleèrem
+    - empleèretz
+    - empleèren
+    preterit anterior:
+    - auí empleat
+    - auís empleat
+    - auec empleat
+    - auérem empleat
+    - auéretz empleat
+    - auren empleat
+    futur:
+    - emplearè
+    - emplearàs
+    - emplearà
+    - emplearam
+    - emplearatz
+    - emplearàn
+    futur anterior:
+    - aurè empleat
+    - auràs empleat
+    - aurà empleat
+    - aurem empleat
+    - auretz empleat
+    - auràn empleat
+  subjunctiu:
+    present:
+    - emplearia
+    - emplearies
+    - emplearie
+    - emplearíem
+    - emplearíetz
+    - emplearien
+    passat compausat:
+    - auria empleat
+    - auries empleat
+    - aurie empleat
+    - auríem empleat
+    - auríetz empleat
+    - aurien empleat
+  imperatiu:
+    present:
+    - emplea
+    - emplees
+    - emplee
+    - empleem
+    - empleetz
+    - empleen
+    passat compausat:
+    - aja empleat
+    - ages empleat
+    - age empleat
+    - ajam empleat
+    - ajatz empleat
+    - agen empleat
+    imperfècte:
+    - empleèssa
+    - empleèsses
+    - empleèsse
+    - empleèssem
+    - empleèssetz
+    - empleèssen
+    plus-que-perfècte:
+    - auessa empleat
+    - auesses empleat
+    - auesse empleat
+    - auéssem empleat
+    - auéssetz empleat
+    - auessen empleat
+notes: ''

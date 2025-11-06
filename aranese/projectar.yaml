@@ -1,0 +1,105 @@
+verb: projectar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - projècti
+    - projèctes
+    - projècte
+    - projectam
+    - projectatz
+    - projècten
+    passat compausat:
+    - è projectat
+    - as projectat
+    - a projectat
+    - auem projectat
+    - auetz projectat
+    - an projectat
+    imperfècte:
+    - projectaua o projectava
+    - projectaues o projectaves
+    - projectaue o projectave
+    - projectàuem o projectàvem
+    - projectàuetz o projectàvetz
+    - projectauen o projectaven
+    plus-que-perfècte:
+    - auia projectat
+    - auies projectat
+    - auie projectat
+    - auíem projectat
+    - auíetz projectat
+    - auien projectat
+    preterit:
+    - projectè
+    - projectès o projectères
+    - projectèc
+    - projectèrem
+    - projectèretz
+    - projectèren
+    preterit anterior:
+    - auí projectat
+    - auís projectat
+    - auec projectat
+    - auérem projectat
+    - auéretz projectat
+    - auren projectat
+    futur:
+    - projectarè
+    - projectaràs
+    - projectarà
+    - projectaram
+    - projectaratz
+    - projectaràn
+    futur anterior:
+    - aurè projectat
+    - auràs projectat
+    - aurà projectat
+    - aurem projectat
+    - auretz projectat
+    - auràn projectat
+  subjunctiu:
+    present:
+    - projectaria
+    - projectaries
+    - projectarie
+    - projectaríem
+    - projectaríetz
+    - projectarien
+    passat compausat:
+    - auria projectat
+    - auries projectat
+    - aurie projectat
+    - auríem projectat
+    - auríetz projectat
+    - aurien projectat
+  imperatiu:
+    present:
+    - projècta
+    - projèctes
+    - projècte
+    - projectem
+    - projectetz
+    - projècten
+    passat compausat:
+    - aja projectat
+    - ages projectat
+    - age projectat
+    - ajam projectat
+    - ajatz projectat
+    - agen projectat
+    imperfècte:
+    - projectèssa
+    - projectèsses
+    - projectèsse
+    - projectèssem
+    - projectèssetz
+    - projectèssen
+    plus-que-perfècte:
+    - auessa projectat
+    - auesses projectat
+    - auesse projectat
+    - auéssem projectat
+    - auéssetz projectat
+    - auessen projectat
+notes: ''

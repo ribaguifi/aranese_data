@@ -1,0 +1,105 @@
+verb: resistir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - resistisqui
+    - resistisses
+    - resistís
+    - resistim
+    - resistitz
+    - resistissen
+    passat compausat:
+    - è resistit
+    - as resistit
+    - a resistit
+    - auem resistit
+    - auetz resistit
+    - an resistit
+    imperfècte:
+    - resistia o resistiva
+    - resisties o resistives
+    - resistie o resistive
+    - resistíem o resistívem
+    - resistíetz o resistívetz
+    - resistien o resistiven
+    plus-que-perfècte:
+    - auia resistit
+    - auies resistit
+    - auie resistit
+    - auíem resistit
+    - auíetz resistit
+    - auien resistit
+    preterit:
+    - resistí
+    - resistís o resistires
+    - resistic
+    - resistírem
+    - resistíretz
+    - resistiren
+    preterit anterior:
+    - auí resistit
+    - auís resistit
+    - auec resistit
+    - auérem resistit
+    - auéretz resistit
+    - auren resistit
+    futur:
+    - resistirè
+    - resistiràs
+    - resistirà
+    - resistiram
+    - resistiratz
+    - resistiràn
+    futur anterior:
+    - aurè resistit
+    - auràs resistit
+    - aurà resistit
+    - aurem resistit
+    - auretz resistit
+    - auràn resistit
+  subjunctiu:
+    present:
+    - resistiria
+    - resistiries
+    - resistirie
+    - resistiríem
+    - resistiríetz
+    - resistirien
+    passat compausat:
+    - auria resistit
+    - auries resistit
+    - aurie resistit
+    - auríem resistit
+    - auríetz resistit
+    - aurien resistit
+  imperatiu:
+    present:
+    - resistisca
+    - resistisques
+    - resistisque
+    - resistigam
+    - resistigatz
+    - resistisquen
+    passat compausat:
+    - aja resistit
+    - ages resistit
+    - age resistit
+    - ajam resistit
+    - ajatz resistit
+    - agen resistit
+    imperfècte:
+    - resistissa
+    - resistisses
+    - resistisse
+    - resistíssem
+    - resistíssetz
+    - resistissen
+    plus-que-perfècte:
+    - auessa resistit
+    - auesses resistit
+    - auesse resistit
+    - auéssem resistit
+    - auéssetz resistit
+    - auessen resistit
+notes: ''

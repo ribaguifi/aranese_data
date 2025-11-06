@@ -1,0 +1,105 @@
+verb: estraviar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - estravii
+    - estravies
+    - estravie
+    - estraviam
+    - estraviatz
+    - estravien
+    passat compausat:
+    - è estraviat
+    - as estraviat
+    - a estraviat
+    - auem estraviat
+    - auetz estraviat
+    - an estraviat
+    imperfècte:
+    - estraviaua o estraviava
+    - estraviaues o estraviaves
+    - estraviaue o estraviave
+    - estraviàuem o estraviàvem
+    - estraviàuetz o estraviàvetz
+    - estraviauen o estraviaven
+    plus-que-perfècte:
+    - auia estraviat
+    - auies estraviat
+    - auie estraviat
+    - auíem estraviat
+    - auíetz estraviat
+    - auien estraviat
+    preterit:
+    - estraviè
+    - estraviès o estravières
+    - estravièc
+    - estravièrem
+    - estravièretz
+    - estravièren
+    preterit anterior:
+    - auí estraviat
+    - auís estraviat
+    - auec estraviat
+    - auérem estraviat
+    - auéretz estraviat
+    - auren estraviat
+    futur:
+    - estraviarè
+    - estraviaràs
+    - estraviarà
+    - estraviaram
+    - estraviaratz
+    - estraviaràn
+    futur anterior:
+    - aurè estraviat
+    - auràs estraviat
+    - aurà estraviat
+    - aurem estraviat
+    - auretz estraviat
+    - auràn estraviat
+  subjunctiu:
+    present:
+    - estraviaria
+    - estraviaries
+    - estraviarie
+    - estraviaríem
+    - estraviaríetz
+    - estraviarien
+    passat compausat:
+    - auria estraviat
+    - auries estraviat
+    - aurie estraviat
+    - auríem estraviat
+    - auríetz estraviat
+    - aurien estraviat
+  imperatiu:
+    present:
+    - estravia
+    - estravies
+    - estravie
+    - estraviem
+    - estravietz
+    - estravien
+    passat compausat:
+    - aja estraviat
+    - ages estraviat
+    - age estraviat
+    - ajam estraviat
+    - ajatz estraviat
+    - agen estraviat
+    imperfècte:
+    - estravièssa
+    - estravièsses
+    - estravièsse
+    - estravièssem
+    - estravièssetz
+    - estravièssen
+    plus-que-perfècte:
+    - auessa estraviat
+    - auesses estraviat
+    - auesse estraviat
+    - auéssem estraviat
+    - auéssetz estraviat
+    - auessen estraviat
+notes: ''

@@ -1,0 +1,105 @@
+verb: esmostar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - esmòsti
+    - esmòstes
+    - esmòste
+    - esmostam
+    - esmostatz
+    - esmòsten
+    passat compausat:
+    - è esmostat
+    - as esmostat
+    - a esmostat
+    - auem esmostat
+    - auetz esmostat
+    - an esmostat
+    imperfècte:
+    - esmostaua o esmostava
+    - esmostaues o esmostaves
+    - esmostaue o esmostave
+    - esmostàuem o esmostàvem
+    - esmostàuetz o esmostàvetz
+    - esmostauen o esmostaven
+    plus-que-perfècte:
+    - auia esmostat
+    - auies esmostat
+    - auie esmostat
+    - auíem esmostat
+    - auíetz esmostat
+    - auien esmostat
+    preterit:
+    - esmostè
+    - esmostès o esmostères
+    - esmostèc
+    - esmostèrem
+    - esmostèretz
+    - esmostèren
+    preterit anterior:
+    - auí esmostat
+    - auís esmostat
+    - auec esmostat
+    - auérem esmostat
+    - auéretz esmostat
+    - auren esmostat
+    futur:
+    - esmostarè
+    - esmostaràs
+    - esmostarà
+    - esmostaram
+    - esmostaratz
+    - esmostaràn
+    futur anterior:
+    - aurè esmostat
+    - auràs esmostat
+    - aurà esmostat
+    - aurem esmostat
+    - auretz esmostat
+    - auràn esmostat
+  subjunctiu:
+    present:
+    - esmostaria
+    - esmostaries
+    - esmostarie
+    - esmostaríem
+    - esmostaríetz
+    - esmostarien
+    passat compausat:
+    - auria esmostat
+    - auries esmostat
+    - aurie esmostat
+    - auríem esmostat
+    - auríetz esmostat
+    - aurien esmostat
+  imperatiu:
+    present:
+    - esmòsta
+    - esmòstes
+    - esmòste
+    - esmostem
+    - esmostetz
+    - esmòsten
+    passat compausat:
+    - aja esmostat
+    - ages esmostat
+    - age esmostat
+    - ajam esmostat
+    - ajatz esmostat
+    - agen esmostat
+    imperfècte:
+    - esmostèssa
+    - esmostèsses
+    - esmostèsse
+    - esmostèssem
+    - esmostèssetz
+    - esmostèssen
+    plus-que-perfècte:
+    - auessa esmostat
+    - auesses esmostat
+    - auesse esmostat
+    - auéssem esmostat
+    - auéssetz esmostat
+    - auessen esmostat
+notes: ''

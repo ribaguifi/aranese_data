@@ -1,0 +1,105 @@
+verb: drenar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - dreni
+    - drenes
+    - drene
+    - drenam
+    - drenatz
+    - drenen
+    passat compausat:
+    - è drenat
+    - as drenat
+    - a drenat
+    - auem drenat
+    - auetz drenat
+    - an drenat
+    imperfècte:
+    - drenaua o drenava
+    - drenaues o drenaves
+    - drenaue o drenave
+    - drenàuem o drenàvem
+    - drenàuetz o drenàvetz
+    - drenauen o drenaven
+    plus-que-perfècte:
+    - auia drenat
+    - auies drenat
+    - auie drenat
+    - auíem drenat
+    - auíetz drenat
+    - auien drenat
+    preterit:
+    - drenè
+    - drenès o drenères
+    - drenèc
+    - drenèrem
+    - drenèretz
+    - drenèren
+    preterit anterior:
+    - auí drenat
+    - auís drenat
+    - auec drenat
+    - auérem drenat
+    - auéretz drenat
+    - auren drenat
+    futur:
+    - drenarè
+    - drenaràs
+    - drenarà
+    - drenaram
+    - drenaratz
+    - drenaràn
+    futur anterior:
+    - aurè drenat
+    - auràs drenat
+    - aurà drenat
+    - aurem drenat
+    - auretz drenat
+    - auràn drenat
+  subjunctiu:
+    present:
+    - drenaria
+    - drenaries
+    - drenarie
+    - drenaríem
+    - drenaríetz
+    - drenarien
+    passat compausat:
+    - auria drenat
+    - auries drenat
+    - aurie drenat
+    - auríem drenat
+    - auríetz drenat
+    - aurien drenat
+  imperatiu:
+    present:
+    - drena
+    - drenes
+    - drene
+    - drenem
+    - drenetz
+    - drenen
+    passat compausat:
+    - aja drenat
+    - ages drenat
+    - age drenat
+    - ajam drenat
+    - ajatz drenat
+    - agen drenat
+    imperfècte:
+    - drenèssa
+    - drenèsses
+    - drenèsse
+    - drenèssem
+    - drenèssetz
+    - drenèssen
+    plus-que-perfècte:
+    - auessa drenat
+    - auesses drenat
+    - auesse drenat
+    - auéssem drenat
+    - auéssetz drenat
+    - auessen drenat
+notes: ''

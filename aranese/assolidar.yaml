@@ -1,0 +1,105 @@
+verb: assolidar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - assolidi
+    - assolides
+    - assolide
+    - assolidam
+    - assolidatz
+    - assoliden
+    passat compausat:
+    - è assolidat
+    - as assolidat
+    - a assolidat
+    - auem assolidat
+    - auetz assolidat
+    - an assolidat
+    imperfècte:
+    - assolidaua o assolidava
+    - assolidaues o assolidaves
+    - assolidaue o assolidave
+    - assolidàuem o assolidàvem
+    - assolidàuetz o assolidàvetz
+    - assolidauen o assolidaven
+    plus-que-perfècte:
+    - auia assolidat
+    - auies assolidat
+    - auie assolidat
+    - auíem assolidat
+    - auíetz assolidat
+    - auien assolidat
+    preterit:
+    - assolidè
+    - assolidès o assolidères
+    - assolidèc
+    - assolidèrem
+    - assolidèretz
+    - assolidèren
+    preterit anterior:
+    - auí assolidat
+    - auís assolidat
+    - auec assolidat
+    - auérem assolidat
+    - auéretz assolidat
+    - auren assolidat
+    futur:
+    - assolidarè
+    - assolidaràs
+    - assolidarà
+    - assolidaram
+    - assolidaratz
+    - assolidaràn
+    futur anterior:
+    - aurè assolidat
+    - auràs assolidat
+    - aurà assolidat
+    - aurem assolidat
+    - auretz assolidat
+    - auràn assolidat
+  subjunctiu:
+    present:
+    - assolidaria
+    - assolidaries
+    - assolidarie
+    - assolidaríem
+    - assolidaríetz
+    - assolidarien
+    passat compausat:
+    - auria assolidat
+    - auries assolidat
+    - aurie assolidat
+    - auríem assolidat
+    - auríetz assolidat
+    - aurien assolidat
+  imperatiu:
+    present:
+    - assolida
+    - assolides
+    - assolide
+    - assolidem
+    - assolidetz
+    - assoliden
+    passat compausat:
+    - aja assolidat
+    - ages assolidat
+    - age assolidat
+    - ajam assolidat
+    - ajatz assolidat
+    - agen assolidat
+    imperfècte:
+    - assolidèssa
+    - assolidèsses
+    - assolidèsse
+    - assolidèssem
+    - assolidèssetz
+    - assolidèssen
+    plus-que-perfècte:
+    - auessa assolidat
+    - auesses assolidat
+    - auesse assolidat
+    - auéssem assolidat
+    - auéssetz assolidat
+    - auessen assolidat
+notes: ''

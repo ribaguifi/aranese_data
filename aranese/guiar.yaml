@@ -1,0 +1,105 @@
+verb: guiar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - guii
+    - guies
+    - guie
+    - guiam
+    - guiatz
+    - guien
+    passat compausat:
+    - è guiat
+    - as guiat
+    - a guiat
+    - auem guiat
+    - auetz guiat
+    - an guiat
+    imperfècte:
+    - guiaua o guiava
+    - guiaues o guiaves
+    - guiaue o guiave
+    - guiàuem o guiàvem
+    - guiàuetz o guiàvetz
+    - guiauen o guiaven
+    plus-que-perfècte:
+    - auia guiat
+    - auies guiat
+    - auie guiat
+    - auíem guiat
+    - auíetz guiat
+    - auien guiat
+    preterit:
+    - guiè
+    - guiès o guières
+    - guièc
+    - guièrem
+    - guièretz
+    - guièren
+    preterit anterior:
+    - auí guiat
+    - auís guiat
+    - auec guiat
+    - auérem guiat
+    - auéretz guiat
+    - auren guiat
+    futur:
+    - guiarè
+    - guiaràs
+    - guiarà
+    - guiaram
+    - guiaratz
+    - guiaràn
+    futur anterior:
+    - aurè guiat
+    - auràs guiat
+    - aurà guiat
+    - aurem guiat
+    - auretz guiat
+    - auràn guiat
+  subjunctiu:
+    present:
+    - guiaria
+    - guiaries
+    - guiarie
+    - guiaríem
+    - guiaríetz
+    - guiarien
+    passat compausat:
+    - auria guiat
+    - auries guiat
+    - aurie guiat
+    - auríem guiat
+    - auríetz guiat
+    - aurien guiat
+  imperatiu:
+    present:
+    - guia
+    - guies
+    - guie
+    - guiem
+    - guietz
+    - guien
+    passat compausat:
+    - aja guiat
+    - ages guiat
+    - age guiat
+    - ajam guiat
+    - ajatz guiat
+    - agen guiat
+    imperfècte:
+    - guièssa
+    - guièsses
+    - guièsse
+    - guièssem
+    - guièssetz
+    - guièssen
+    plus-que-perfècte:
+    - auessa guiat
+    - auesses guiat
+    - auesse guiat
+    - auéssem guiat
+    - auéssetz guiat
+    - auessen guiat
+notes: ''

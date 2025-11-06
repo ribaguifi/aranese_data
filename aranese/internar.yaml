@@ -1,0 +1,105 @@
+verb: internar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - intèrni
+    - intèrnes
+    - intèrne
+    - internam
+    - internatz
+    - intèrnen
+    passat compausat:
+    - è internat
+    - as internat
+    - a internat
+    - auem internat
+    - auetz internat
+    - an internat
+    imperfècte:
+    - internaua o internava
+    - internaues o internaves
+    - internaue o internave
+    - internàuem o internàvem
+    - internàuetz o internàvetz
+    - internauen o internaven
+    plus-que-perfècte:
+    - auia internat
+    - auies internat
+    - auie internat
+    - auíem internat
+    - auíetz internat
+    - auien internat
+    preterit:
+    - internè
+    - internès o internères
+    - internèc
+    - internèrem
+    - internèretz
+    - internèren
+    preterit anterior:
+    - auí internat
+    - auís internat
+    - auec internat
+    - auérem internat
+    - auéretz internat
+    - auren internat
+    futur:
+    - internarè
+    - internaràs
+    - internarà
+    - internaram
+    - internaratz
+    - internaràn
+    futur anterior:
+    - aurè internat
+    - auràs internat
+    - aurà internat
+    - aurem internat
+    - auretz internat
+    - auràn internat
+  subjunctiu:
+    present:
+    - internaria
+    - internaries
+    - internarie
+    - internaríem
+    - internaríetz
+    - internarien
+    passat compausat:
+    - auria internat
+    - auries internat
+    - aurie internat
+    - auríem internat
+    - auríetz internat
+    - aurien internat
+  imperatiu:
+    present:
+    - intèrna
+    - intèrnes
+    - intèrne
+    - internem
+    - internetz
+    - intèrnen
+    passat compausat:
+    - aja internat
+    - ages internat
+    - age internat
+    - ajam internat
+    - ajatz internat
+    - agen internat
+    imperfècte:
+    - internèssa
+    - internèsses
+    - internèsse
+    - internèssem
+    - internèssetz
+    - internèssen
+    plus-que-perfècte:
+    - auessa internat
+    - auesses internat
+    - auesse internat
+    - auéssem internat
+    - auéssetz internat
+    - auessen internat
+notes: ''

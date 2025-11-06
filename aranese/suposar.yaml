@@ -1,0 +1,105 @@
+verb: suposar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - supòsi
+    - supòses
+    - supòse
+    - suposam
+    - suposatz
+    - supòsen
+    passat compausat:
+    - è suposat
+    - as suposat
+    - a suposat
+    - auem suposat
+    - auetz suposat
+    - an suposat
+    imperfècte:
+    - suposaua o suposava
+    - suposaues o suposaves
+    - suposaue o suposave
+    - suposàuem o suposàvem
+    - suposàuetz o suposàvetz
+    - suposauen o suposaven
+    plus-que-perfècte:
+    - auia suposat
+    - auies suposat
+    - auie suposat
+    - auíem suposat
+    - auíetz suposat
+    - auien suposat
+    preterit:
+    - suposè
+    - suposès o suposères
+    - suposèc
+    - suposèrem
+    - suposèretz
+    - suposèren
+    preterit anterior:
+    - auí suposat
+    - auís suposat
+    - auec suposat
+    - auérem suposat
+    - auéretz suposat
+    - auren suposat
+    futur:
+    - suposarè
+    - suposaràs
+    - suposarà
+    - suposaram
+    - suposaratz
+    - suposaràn
+    futur anterior:
+    - aurè suposat
+    - auràs suposat
+    - aurà suposat
+    - aurem suposat
+    - auretz suposat
+    - auràn suposat
+  subjunctiu:
+    present:
+    - suposaria
+    - suposaries
+    - suposarie
+    - suposaríem
+    - suposaríetz
+    - suposarien
+    passat compausat:
+    - auria suposat
+    - auries suposat
+    - aurie suposat
+    - auríem suposat
+    - auríetz suposat
+    - aurien suposat
+  imperatiu:
+    present:
+    - supòsa
+    - supòses
+    - supòse
+    - suposem
+    - suposetz
+    - supòsen
+    passat compausat:
+    - aja suposat
+    - ages suposat
+    - age suposat
+    - ajam suposat
+    - ajatz suposat
+    - agen suposat
+    imperfècte:
+    - suposèssa
+    - suposèsses
+    - suposèsse
+    - suposèssem
+    - suposèssetz
+    - suposèssen
+    plus-que-perfècte:
+    - auessa suposat
+    - auesses suposat
+    - auesse suposat
+    - auéssem suposat
+    - auéssetz suposat
+    - auessen suposat
+notes: ''

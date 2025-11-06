@@ -1,0 +1,105 @@
+verb: detalhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - detalhi
+    - detalhes
+    - detalhe
+    - detalham
+    - detalhatz
+    - detalhen
+    passat compausat:
+    - è detalhat
+    - as detalhat
+    - a detalhat
+    - auem detalhat
+    - auetz detalhat
+    - an detalhat
+    imperfècte:
+    - detalhaua o detalhava
+    - detalhaues o detalhaves
+    - detalhaue o detalhave
+    - detalhàuem o detalhàvem
+    - detalhàuetz o detalhàvetz
+    - detalhauen o detalhaven
+    plus-que-perfècte:
+    - auia detalhat
+    - auies detalhat
+    - auie detalhat
+    - auíem detalhat
+    - auíetz detalhat
+    - auien detalhat
+    preterit:
+    - detalhè
+    - detalhès o detalhères
+    - detalhèc
+    - detalhèrem
+    - detalhèretz
+    - detalhèren
+    preterit anterior:
+    - auí detalhat
+    - auís detalhat
+    - auec detalhat
+    - auérem detalhat
+    - auéretz detalhat
+    - auren detalhat
+    futur:
+    - detalharè
+    - detalharàs
+    - detalharà
+    - detalharam
+    - detalharatz
+    - detalharàn
+    futur anterior:
+    - aurè detalhat
+    - auràs detalhat
+    - aurà detalhat
+    - aurem detalhat
+    - auretz detalhat
+    - auràn detalhat
+  subjunctiu:
+    present:
+    - detalharia
+    - detalharies
+    - detalharie
+    - detalharíem
+    - detalharíetz
+    - detalharien
+    passat compausat:
+    - auria detalhat
+    - auries detalhat
+    - aurie detalhat
+    - auríem detalhat
+    - auríetz detalhat
+    - aurien detalhat
+  imperatiu:
+    present:
+    - detalha
+    - detalhes
+    - detalhe
+    - detalhem
+    - detalhetz
+    - detalhen
+    passat compausat:
+    - aja detalhat
+    - ages detalhat
+    - age detalhat
+    - ajam detalhat
+    - ajatz detalhat
+    - agen detalhat
+    imperfècte:
+    - detalhèssa
+    - detalhèsses
+    - detalhèsse
+    - detalhèssem
+    - detalhèssetz
+    - detalhèssen
+    plus-que-perfècte:
+    - auessa detalhat
+    - auesses detalhat
+    - auesse detalhat
+    - auéssem detalhat
+    - auéssetz detalhat
+    - auessen detalhat
+notes: ''

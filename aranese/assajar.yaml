@@ -1,0 +1,105 @@
+verb: assajar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - assagi
+    - assages
+    - assage
+    - assajam
+    - assajatz
+    - assagen
+    passat compausat:
+    - è assajat
+    - as assajat
+    - a assajat
+    - auem assajat
+    - auetz assajat
+    - an assajat
+    imperfècte:
+    - assajaua o assajava
+    - assajaues o assajaves
+    - assajaue o assajave
+    - assajàuem o assajàvem
+    - assajàuetz o assajàvetz
+    - assajauen o assajaven
+    plus-que-perfècte:
+    - auia assajat
+    - auies assajat
+    - auie assajat
+    - auíem assajat
+    - auíetz assajat
+    - auien assajat
+    preterit:
+    - assagè
+    - assagès o assagères
+    - assagèc
+    - assagèrem
+    - assagèretz
+    - assagèren
+    preterit anterior:
+    - auí assajat
+    - auís assajat
+    - auec assajat
+    - auérem assajat
+    - auéretz assajat
+    - auren assajat
+    futur:
+    - assajarè
+    - assajaràs
+    - assajarà
+    - assajaram
+    - assajaratz
+    - assajaràn
+    futur anterior:
+    - aurè assajat
+    - auràs assajat
+    - aurà assajat
+    - aurem assajat
+    - auretz assajat
+    - auràn assajat
+  subjunctiu:
+    present:
+    - assajaria
+    - assajaries
+    - assajarie
+    - assajaríem
+    - assajaríetz
+    - assajarien
+    passat compausat:
+    - auria assajat
+    - auries assajat
+    - aurie assajat
+    - auríem assajat
+    - auríetz assajat
+    - aurien assajat
+  imperatiu:
+    present:
+    - assaja
+    - assages
+    - assage
+    - assagem
+    - assagetz
+    - assagen
+    passat compausat:
+    - aja assajat
+    - ages assajat
+    - age assajat
+    - ajam assajat
+    - ajatz assajat
+    - agen assajat
+    imperfècte:
+    - assagèssa
+    - assagèsses
+    - assagèsse
+    - assagèssem
+    - assagèssetz
+    - assagèssen
+    plus-que-perfècte:
+    - auessa assajat
+    - auesses assajat
+    - auesse assajat
+    - auéssem assajat
+    - auéssetz assajat
+    - auessen assajat
+notes: ''

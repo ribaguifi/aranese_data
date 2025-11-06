@@ -1,0 +1,105 @@
+verb: destrossar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - destròssi
+    - destròsses
+    - destròsse
+    - destrossam
+    - destrossatz
+    - destròssen
+    passat compausat:
+    - è destrossat
+    - as destrossat
+    - a destrossat
+    - auem destrossat
+    - auetz destrossat
+    - an destrossat
+    imperfècte:
+    - destrossaua o destrossava
+    - destrossaues o destrossaves
+    - destrossaue o destrossave
+    - destrossàuem o destrossàvem
+    - destrossàuetz o destrossàvetz
+    - destrossauen o destrossaven
+    plus-que-perfècte:
+    - auia destrossat
+    - auies destrossat
+    - auie destrossat
+    - auíem destrossat
+    - auíetz destrossat
+    - auien destrossat
+    preterit:
+    - destrossè
+    - destrossès o destrossères
+    - destrossèc
+    - destrossèrem
+    - destrossèretz
+    - destrossèren
+    preterit anterior:
+    - auí destrossat
+    - auís destrossat
+    - auec destrossat
+    - auérem destrossat
+    - auéretz destrossat
+    - auren destrossat
+    futur:
+    - destrossarè
+    - destrossaràs
+    - destrossarà
+    - destrossaram
+    - destrossaratz
+    - destrossaràn
+    futur anterior:
+    - aurè destrossat
+    - auràs destrossat
+    - aurà destrossat
+    - aurem destrossat
+    - auretz destrossat
+    - auràn destrossat
+  subjunctiu:
+    present:
+    - destrossaria
+    - destrossaries
+    - destrossarie
+    - destrossaríem
+    - destrossaríetz
+    - destrossarien
+    passat compausat:
+    - auria destrossat
+    - auries destrossat
+    - aurie destrossat
+    - auríem destrossat
+    - auríetz destrossat
+    - aurien destrossat
+  imperatiu:
+    present:
+    - destròssa
+    - destròsses
+    - destròsse
+    - destrossem
+    - destrossetz
+    - destròssen
+    passat compausat:
+    - aja destrossat
+    - ages destrossat
+    - age destrossat
+    - ajam destrossat
+    - ajatz destrossat
+    - agen destrossat
+    imperfècte:
+    - destrossèssa
+    - destrossèsses
+    - destrossèsse
+    - destrossèssem
+    - destrossèssetz
+    - destrossèssen
+    plus-que-perfècte:
+    - auessa destrossat
+    - auesses destrossat
+    - auesse destrossat
+    - auéssem destrossat
+    - auéssetz destrossat
+    - auessen destrossat
+notes: ''

@@ -1,0 +1,105 @@
+verb: reconciliar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - reconcílii
+    - reconcílies
+    - reconcílie
+    - reconciliam
+    - reconciliatz
+    - reconcílien
+    passat compausat:
+    - è reconciliat
+    - as reconciliat
+    - a reconciliat
+    - auem reconciliat
+    - auetz reconciliat
+    - an reconciliat
+    imperfècte:
+    - reconciliaua o reconciliava
+    - reconciliaes o reconciliaves
+    - reconciliae o reconciliave
+    - reconciliàuem o reconciliàvem
+    - reconciliàuetz o reconciliàvetz
+    - reconciliauen o reconciliaven
+    plus-que-perfècte:
+    - auia reconciliat
+    - auies reconciliat
+    - auie reconciliat
+    - auíem reconciliat
+    - auíetz reconciliat
+    - auien reconciliat
+    preterit:
+    - reconciliè
+    - reconciliès o reconcilières
+    - reconcilièc
+    - reconcilièrem
+    - reconcilièretz
+    - reconcilièren
+    preterit anterior:
+    - auí reconciliat
+    - auís reconciliat
+    - auec reconciliat
+    - auérem reconciliat
+    - auéretz reconciliat
+    - auren reconciliat
+    futur:
+    - reconciliarè
+    - reconciliaràs
+    - reconciliarà
+    - reconciliaram
+    - reconciliaratz
+    - reconciliaràn
+    futur anterior:
+    - aurè reconciliat
+    - auràs reconciliat
+    - aurà reconciliat
+    - aurem reconciliat
+    - auretz reconciliat
+    - auràn reconciliat
+  subjunctiu:
+    present:
+    - reconciliaria
+    - reconciliaries
+    - reconciliarie
+    - reconciliaríem
+    - reconciliaríetz
+    - reconciliarien
+    passat compausat:
+    - auria reconciliat
+    - auries reconciliat
+    - aurie reconciliat
+    - auríem reconciliat
+    - auríetz reconciliat
+    - aurien reconciliat
+  imperatiu:
+    present:
+    - reconcília
+    - reconcílies
+    - reconcílie
+    - reconciliem
+    - reconcilietz
+    - reconcílien
+    passat compausat:
+    - aja reconciliat
+    - ages reconciliat
+    - age reconciliat
+    - ajam reconciliat
+    - ajatz reconciliat
+    - agen reconciliat
+    imperfècte:
+    - reconcilièssa
+    - reconcilièsses
+    - reconcilièsse
+    - reconcilièssem
+    - reconcilièssetz
+    - reconcilièssen
+    plus-que-perfècte:
+    - auessa reconciliat
+    - auesses reconciliat
+    - auesse reconciliat
+    - auéssem reconciliat
+    - auéssetz reconciliat
+    - auessen reconciliat
+notes: ''

@@ -1,0 +1,105 @@
+verb: testimoniar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - testimònii
+    - testimònies
+    - testimònie
+    - testimoniam
+    - testimoniatz
+    - testimònien
+    passat compausat:
+    - è testimoniat
+    - as testimoniat
+    - a testimoniat
+    - auem testimoniat
+    - auetz testimoniat
+    - an testimoniat
+    imperfècte:
+    - testimoniaua o testimoniava
+    - testimoniaues o testimoniaves
+    - testimoniaue o testimoniave
+    - testimoniàuem o testimoniàvem
+    - testimoniàuetz o testimoniàvetz
+    - testimoniauen o testimoniaven
+    plus-que-perfècte:
+    - auia testimoniat
+    - auies testimoniat
+    - auie testimoniat
+    - auíem testimoniat
+    - auíetz testimoniat
+    - auien testimoniat
+    preterit:
+    - testimoniè
+    - testimoniès o testimonières
+    - testimonièc
+    - testimonièrem
+    - testimonièretz
+    - testimonièren
+    preterit anterior:
+    - auí testimoniat
+    - auís testimoniat
+    - auec testimoniat
+    - auérem testimoniat
+    - auéretz testimoniat
+    - auren testimoniat
+    futur:
+    - testimoniarè
+    - testimoniaràs
+    - testimoniarà
+    - testimoniaram
+    - testimoniaratz
+    - testimoniaràn
+    futur anterior:
+    - aurè testimoniat
+    - auràs testimoniat
+    - aurà testimoniat
+    - aurem testimoniat
+    - auretz testimoniat
+    - auràn testimoniat
+  subjunctiu:
+    present:
+    - testimoniaria
+    - testimoniaries
+    - testimoniarie
+    - testimoniaríem
+    - testimoniaríetz
+    - testimoniarien
+    passat compausat:
+    - auria testimoniat
+    - auries testimoniat
+    - aurie testimoniat
+    - auríem testimoniat
+    - auríetz testimoniat
+    - aurien testimoniat
+  imperatiu:
+    present:
+    - testimònia
+    - testimònies
+    - testimònie
+    - testimoniem
+    - testimonietz
+    - testimònien
+    passat compausat:
+    - aja testimoniat
+    - ages testimoniat
+    - age testimoniat
+    - ajam testimoniat
+    - ajatz testimoniat
+    - agen testimoniat
+    imperfècte:
+    - testimonièssa
+    - testimonièsses
+    - testimonièsse
+    - testimonièssem
+    - testimonièssetz
+    - testimonièssen
+    plus-que-perfècte:
+    - auessa testimoniat
+    - auesses testimoniat
+    - auesse testimoniat
+    - auéssem testimoniat
+    - auéssetz testimoniat
+    - auessen testimoniat
+notes: ''

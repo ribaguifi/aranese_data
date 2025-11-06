@@ -1,0 +1,105 @@
+verb: presagiar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - presàgii
+    - presàgies
+    - presàgie
+    - presagiam
+    - presagiatz
+    - presàgien
+    passat compausat:
+    - è presagiat
+    - as presagiat
+    - a presagiat
+    - auem presagiat
+    - auetz presagiat
+    - an presagiat
+    imperfècte:
+    - presagiaua o presagiava
+    - presagiaes o presagiaves
+    - presagiae o presagiave
+    - presagiàuem o presagiàvem
+    - presagiàuetz o presagiàvetz
+    - presagiauen o presagiaven
+    plus-que-perfècte:
+    - auia presagiat
+    - auies presagiat
+    - auie presagiat
+    - auíem presagiat
+    - auíetz presagiat
+    - auien presagiat
+    preterit:
+    - presagiè
+    - presagiès o presagières
+    - presagièc
+    - presagièrem
+    - presagièretz
+    - presagièren
+    preterit anterior:
+    - auí presagiat
+    - auís presagiat
+    - auec presagiat
+    - auérem presagiat
+    - auéretz presagiat
+    - auren presagiat
+    futur:
+    - presagiarè
+    - presagiaràs
+    - presagiarà
+    - presagiaram
+    - presagiaratz
+    - presagiaràn
+    futur anterior:
+    - aurè presagiat
+    - auràs presagiat
+    - aurà presagiat
+    - aurem presagiat
+    - auretz presagiat
+    - auràn presagiat
+  subjunctiu:
+    present:
+    - presagiaria
+    - presagiaries
+    - presagiarie
+    - presagiaríem
+    - presagiaríetz
+    - presagiarien
+    passat compausat:
+    - auria presagiat
+    - auries presagiat
+    - aurie presagiat
+    - auríem presagiat
+    - auríetz presagiat
+    - aurien presagiat
+  imperatiu:
+    present:
+    - presàgia
+    - presàgies
+    - presàgie
+    - presagiem
+    - presagietz
+    - presàgien
+    passat compausat:
+    - aja presagiat
+    - ages presagiat
+    - age presagiat
+    - ajam presagiat
+    - ajatz presagiat
+    - agen presagiat
+    imperfècte:
+    - presagièssa
+    - presagièsses
+    - presagièsse
+    - presagièssem
+    - presagièssetz
+    - presagièssen
+    plus-que-perfècte:
+    - auessa presagiat
+    - auesses presagiat
+    - auesse presagiat
+    - auéssem presagiat
+    - auéssetz presagiat
+    - auessen presagiat
+notes: ''

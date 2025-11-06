@@ -1,0 +1,105 @@
+verb: dramatizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - dramatizi
+    - dramatizes
+    - dramatize
+    - dramatizam
+    - dramatizatz
+    - dramatizen
+    passat compausat:
+    - è dramatizat
+    - as dramatizat
+    - a dramatizat
+    - auem dramatizat
+    - auetz dramatizat
+    - an dramatizat
+    imperfècte:
+    - dramatizaua o dramatizava
+    - dramatizaues o dramatizaves
+    - dramatizaue o dramatizave
+    - dramatizàuem o dramatizàvem
+    - dramatizàuetz o dramatizàvetz
+    - dramatizauen o dramatizaven
+    plus-que-perfècte:
+    - auia dramatizat
+    - auies dramatizat
+    - auie dramatizat
+    - auíem dramatizat
+    - auíetz dramatizat
+    - auien dramatizat
+    preterit:
+    - dramatizè
+    - dramatizès o dramatizères
+    - dramatizèc
+    - dramatizèrem
+    - dramatizèretz
+    - dramatizèren
+    preterit anterior:
+    - auí dramatizat
+    - auís dramatizat
+    - auec dramatizat
+    - auérem dramatizat
+    - auéretz dramatizat
+    - auren dramatizat
+    futur:
+    - dramatizarè
+    - dramatizaràs
+    - dramatizarà
+    - dramatizaram
+    - dramatizaratz
+    - dramatizaràn
+    futur anterior:
+    - aurè dramatizat
+    - auràs dramatizat
+    - aurà dramatizat
+    - aurem dramatizat
+    - auretz dramatizat
+    - auràn dramatizat
+  subjunctiu:
+    present:
+    - dramatizaria
+    - dramatizaries
+    - dramatizarie
+    - dramatizaríem
+    - dramatizaríetz
+    - dramatizarien
+    passat compausat:
+    - auria dramatizat
+    - auries dramatizat
+    - aurie dramatizat
+    - auríem dramatizat
+    - auríetz dramatizat
+    - aurien dramatizat
+  imperatiu:
+    present:
+    - dramatiza
+    - dramatizes
+    - dramatize
+    - dramatizem
+    - dramatizetz
+    - dramatizen
+    passat compausat:
+    - aja dramatizat
+    - ages dramatizat
+    - age dramatizat
+    - ajam dramatizat
+    - ajatz dramatizat
+    - agen dramatizat
+    imperfècte:
+    - dramatizèssa
+    - dramatizèsses
+    - dramatizèsse
+    - dramatizèssem
+    - dramatizèssetz
+    - dramatizèssen
+    plus-que-perfècte:
+    - auessa dramatizat
+    - auesses dramatizat
+    - auesse dramatizat
+    - auéssem dramatizat
+    - auéssetz dramatizat
+    - auessen dramatizat
+notes: ''

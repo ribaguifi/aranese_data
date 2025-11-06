@@ -1,0 +1,105 @@
+verb: tacanhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - tacanhi
+    - tacanhes
+    - tacanhe
+    - tacanham
+    - tacanhatz
+    - tacanhen
+    passat compausat:
+    - è tacanhat
+    - as tacanhat
+    - a tacanhat
+    - auem tacanhat
+    - auetz tacanhat
+    - an tacanhat
+    imperfècte:
+    - tacanhaua o tacanhava
+    - tacanhaues o tacanhaves
+    - tacanhaue o tacanhave
+    - tacanhàuem o tacanhàvem
+    - tacanhàuetz o tacanhàvetz
+    - tacanhauen o tacanhaven
+    plus-que-perfècte:
+    - auia tacanhat
+    - auies tacanhat
+    - auie tacanhat
+    - auíem tacanhat
+    - auíetz tacanhat
+    - auien tacanhat
+    preterit:
+    - tacanhè
+    - tacanhès o tacanhères
+    - tacanhèc
+    - tacanhèrem
+    - tacanhèretz
+    - tacanhèren
+    preterit anterior:
+    - auí tacanhat
+    - auís tacanhat
+    - auec tacanhat
+    - auérem tacanhat
+    - auéretz tacanhat
+    - auren tacanhat
+    futur:
+    - tacanharè
+    - tacanharàs
+    - tacanharà
+    - tacanharam
+    - tacanharatz
+    - tacanharàn
+    futur anterior:
+    - aurè tacanhat
+    - auràs tacanhat
+    - aurà tacanhat
+    - aurem tacanhat
+    - auretz tacanhat
+    - auràn tacanhat
+  subjunctiu:
+    present:
+    - tacanharia
+    - tacanharies
+    - tacanharie
+    - tacanharíem
+    - tacanharíetz
+    - tacanharien
+    passat compausat:
+    - auria tacanhat
+    - auries tacanhat
+    - aurie tacanhat
+    - auríem tacanhat
+    - auríetz tacanhat
+    - aurien tacanhat
+  imperatiu:
+    present:
+    - tacanha
+    - tacanhes
+    - tacanhe
+    - tacanhem
+    - tacanhetz
+    - tacanhen
+    passat compausat:
+    - aja tacanhat
+    - ages tacanhat
+    - age tacanhat
+    - ajam tacanhat
+    - ajatz tacanhat
+    - agen tacanhat
+    imperfècte:
+    - tacanhèssa
+    - tacanhèsses
+    - tacanhèsse
+    - tacanhèssem
+    - tacanhèssetz
+    - tacanhèssen
+    plus-que-perfècte:
+    - auessa tacanhat
+    - auesses tacanhat
+    - auesse tacanhat
+    - auéssem tacanhat
+    - auéssetz tacanhat
+    - auessen tacanhat
+notes: ''

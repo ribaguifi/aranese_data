@@ -1,0 +1,105 @@
+verb: representar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - representi
+    - representes
+    - represente
+    - representam
+    - representatz
+    - representen
+    passat compausat:
+    - è representat
+    - as representat
+    - a representat
+    - auem representat
+    - auetz representat
+    - an representat
+    imperfècte:
+    - representaua o representava
+    - representaues o representaves
+    - representaue o representave
+    - representàuem o representàvem
+    - representàuetz o representàvetz
+    - representauen o representaven
+    plus-que-perfècte:
+    - auia representat
+    - auies representat
+    - auie representat
+    - auíem representat
+    - auíetz representat
+    - auien representat
+    preterit:
+    - representè
+    - representès o representères
+    - representèc
+    - representèrem
+    - representèretz
+    - representèren
+    preterit anterior:
+    - auí representat
+    - auís representat
+    - auec representat
+    - auérem representat
+    - auéretz representat
+    - auren representat
+    futur:
+    - representarè
+    - representaràs
+    - representarà
+    - representaram
+    - representaratz
+    - representaràn
+    futur anterior:
+    - aurè representat
+    - auràs representat
+    - aurà representat
+    - aurem representat
+    - auretz representat
+    - auràn representat
+  subjunctiu:
+    present:
+    - representaria
+    - representaries
+    - representarie
+    - representaríem
+    - representaríetz
+    - representarien
+    passat compausat:
+    - auria representat
+    - auries representat
+    - aurie representat
+    - auríem representat
+    - auríetz representat
+    - aurien representat
+  imperatiu:
+    present:
+    - representa
+    - representes
+    - represente
+    - representem
+    - representetz
+    - representen
+    passat compausat:
+    - aja representat
+    - ages representat
+    - age representat
+    - ajam representat
+    - ajatz representat
+    - agen representat
+    imperfècte:
+    - representèssa
+    - representèsses
+    - representèsse
+    - representèssem
+    - representèssetz
+    - representèssen
+    plus-que-perfècte:
+    - auessa representat
+    - auesses representat
+    - auesse representat
+    - auéssem representat
+    - auéssetz representat
+    - auessen representat
+notes: ''

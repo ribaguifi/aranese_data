@@ -1,0 +1,105 @@
+verb: illuminar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - illumini
+    - illumines
+    - illumine
+    - illuminam
+    - illuminatz
+    - illuminen
+    passat compausat:
+    - è illuminat
+    - as illuminat
+    - a illuminat
+    - auem illuminat
+    - auetz illuminat
+    - an illuminat
+    imperfècte:
+    - illuminaua o illuminava
+    - illuminaues o illuminaves
+    - illuminaue o illuminave
+    - illuminàuem o illuminàvem
+    - illuminàuetz o illuminàvetz
+    - illuminauen o illuminaven
+    plus-que-perfècte:
+    - auia illuminat
+    - auies illuminat
+    - auie illuminat
+    - auíem illuminat
+    - auíetz illuminat
+    - auien illuminat
+    preterit:
+    - illuminè
+    - illuminès o illuminères
+    - illuminèc
+    - illuminèrem
+    - illuminèretz
+    - illuminèren
+    preterit anterior:
+    - auí illuminat
+    - auís illuminat
+    - auec illuminat
+    - auérem illuminat
+    - auéretz illuminat
+    - auren illuminat
+    futur:
+    - illuminarè
+    - illuminaràs
+    - illuminarà
+    - illuminaram
+    - illuminaratz
+    - illuminaràn
+    futur anterior:
+    - aurè illuminat
+    - auràs illuminat
+    - aurà illuminat
+    - aurem illuminat
+    - auretz illuminat
+    - auràn illuminat
+  subjunctiu:
+    present:
+    - illuminaria
+    - illuminaries
+    - illuminarie
+    - illuminaríem
+    - illuminaríetz
+    - illuminarien
+    passat compausat:
+    - auria illuminat
+    - auries illuminat
+    - aurie illuminat
+    - auríem illuminat
+    - auríetz illuminat
+    - aurien illuminat
+  imperatiu:
+    present:
+    - illumina
+    - illumines
+    - illumine
+    - illuminem
+    - illuminetz
+    - illuminen
+    passat compausat:
+    - aja illuminat
+    - ages illuminat
+    - age illuminat
+    - ajam illuminat
+    - ajatz illuminat
+    - agen illuminat
+    imperfècte:
+    - illuminèssa
+    - illuminèsses
+    - illuminèsse
+    - illuminèssem
+    - illuminèssetz
+    - illuminèssen
+    plus-que-perfècte:
+    - auessa illuminat
+    - auesses illuminat
+    - auesse illuminat
+    - auéssem illuminat
+    - auéssetz illuminat
+    - auessen illuminat
+notes: ''

@@ -1,0 +1,105 @@
+verb: obrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - òbri
+    - òbres
+    - òbre
+    - obram
+    - obratz
+    - òbren
+    passat compausat:
+    - è obrat
+    - as obrat
+    - a obrat
+    - auem obrat
+    - auetz obrat
+    - an obrat
+    imperfècte:
+    - obraua o obrava
+    - obraues o obraves
+    - obraue o obrave
+    - obràuem o obràvem
+    - obràuetz o obràvetz
+    - obrauen o obraven
+    plus-que-perfècte:
+    - auia obrat
+    - auies obrat
+    - auie obrat
+    - auíem obrat
+    - auíetz obrat
+    - auien obrat
+    preterit:
+    - obrè
+    - obrès o obrères
+    - obrèc
+    - obrèrem
+    - obrèretz
+    - obrèren
+    preterit anterior:
+    - auí obrat
+    - auís obrat
+    - auec obrat
+    - auérem obrat
+    - auéretz obrat
+    - auren obrat
+    futur:
+    - obrarè
+    - obraràs
+    - obrarà
+    - obraram
+    - obraratz
+    - obraràn
+    futur anterior:
+    - aurè obrat
+    - auràs obrat
+    - aurà obrat
+    - aurem obrat
+    - auretz obrat
+    - auràn obrat
+  imperatiu:
+    present:
+    - òbra
+    - òbres
+    - òbre
+    - obrem
+    - obretz
+    - òbren
+    passat compausat:
+    - aja obrat
+    - ages obrat
+    - age obrat
+    - ajam obrat
+    - ajatz obrat
+    - agen obrat
+    imperfècte:
+    - obrèssa
+    - obrèsses
+    - obrèsse
+    - obrèssem
+    - obrèssetz
+    - obrèssen
+    plus-que-perfècte:
+    - auessa obrat
+    - auesses obrat
+    - auesse obrat
+    - auéssem obrat
+    - auéssetz obrat
+    - auessen obrat
+  subjunctiu:
+    present:
+    - obraria
+    - obraries
+    - obrarie
+    - obraríem
+    - obraríetz
+    - obrarien
+    passat compausat:
+    - auria obrat
+    - auries obrat
+    - aurie obrat
+    - auríem obrat
+    - auríetz obrat
+    - aurien obrat
+notes: ''

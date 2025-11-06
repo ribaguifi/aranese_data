@@ -1,0 +1,105 @@
+verb: segregar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - segrègui
+    - segrègues
+    - segrègue
+    - segregam
+    - segregatz
+    - segrèguen
+    passat compausat:
+    - è segregat
+    - as segregat
+    - a segregat
+    - auem segregat
+    - auetz segregat
+    - an segregat
+    imperfècte:
+    - segregaua o segregava
+    - segregaues o segregaves
+    - segregaue o segregave
+    - segregàuem o segregàvem
+    - segregàuetz o segregàvetz
+    - segregauen o segregaven
+    plus-que-perfècte:
+    - auia segregat
+    - auies segregat
+    - auie segregat
+    - auíem segregat
+    - auíetz segregat
+    - auien segregat
+    preterit:
+    - segreguè
+    - segreguès o segreguères
+    - segreguèc
+    - segreguèm
+    - segreguètz
+    - segreguèren
+    preterit anterior:
+    - auí segregat
+    - auís segregat
+    - auec segregat
+    - auérem segregat
+    - auéretz segregat
+    - auren segregat
+    futur:
+    - segregarè
+    - segregaràs
+    - segregarà
+    - segregaram
+    - segregaratz
+    - segregaràn
+    futur anterior:
+    - aurè segregat
+    - auràs segregat
+    - aurà segregat
+    - aurem segregat
+    - auretz segregat
+    - auràn segregat
+  subjunctiu:
+    present:
+    - segregaria
+    - segregaries
+    - segregarie
+    - segregaríem
+    - segregaríetz
+    - segregarien
+    passat compausat:
+    - auria segregat
+    - auries segregat
+    - aurie segregat
+    - auríem segregat
+    - auríetz segregat
+    - aurien segregat
+  imperatiu:
+    present:
+    - segrèga
+    - segrègues
+    - segrègue
+    - segreguem
+    - segreguetz
+    - segrèguen
+    passat compausat:
+    - aja segregat
+    - ages segregat
+    - age segregat
+    - ajam segregat
+    - ajatz segregat
+    - agen segregat
+    imperfècte:
+    - segreguèssa
+    - segreguèsses
+    - segreguèsse
+    - segreguèssem
+    - segreguèssetz
+    - segreguèssen
+    plus-que-perfècte:
+    - auessa segregat
+    - auesses segregat
+    - auesse segregat
+    - auéssem segregat
+    - auéssetz segregat
+    - auessen segregat
+notes: ''

@@ -1,0 +1,105 @@
+verb: escórrer
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - escorri
+    - escorres
+    - escor
+    - escorrem
+    - escorretz
+    - escorren
+    passat compausat:
+    - è escorrut o escorgut
+    - as escorrut o escorgut
+    - a escorrut o escorgut
+    - auem escorrut o escorgut
+    - auetz escorrut o escorgut
+    - an escorrut o escorgut
+    imperfècte:
+    - escorria o escorreva
+    - escorries o escorreves
+    - escorrie o escorreve
+    - escorríem o escorrévem
+    - escorríetz o escorrévetz
+    - escorrien o escorreven
+    plus-que-perfècte:
+    - auia escorrut o escorgut
+    - auies escorrut o escorgut
+    - auie escorrut o escorgut
+    - auíem escorrut o escorgut
+    - auíetz escorrut o escorgut
+    - auien escorrut o escorgut
+    preterit:
+    - escorrí
+    - escorrís o escorreres
+    - escorrec
+    - escorrérem
+    - escorréretz
+    - escorreren
+    preterit anterior:
+    - auí escorrut o escorgut
+    - auís escorrut o escorgut
+    - auec escorrut o escorgut
+    - auérem escorrut o escorgut
+    - auéretz escorrut o escorgut
+    - auren escorrut o escorgut
+    futur:
+    - escorrerè
+    - escorreràs
+    - escorrerà
+    - escorreram
+    - escorreratz
+    - escorreràn
+    futur anterior:
+    - aurè escorrut o escorgut
+    - auràs escorrut o escorgut
+    - aurà escorrut o escorgut
+    - aurem escorrut o escorgut
+    - auretz escorrut o escorgut
+    - auràn escorrut o escorgut
+  subjunctiu:
+    present:
+    - escorreria
+    - escorreries
+    - escorrerie
+    - escorreríem
+    - escorreríetz
+    - escorrerien
+    passat compausat:
+    - auria escorrut o escorgut
+    - auries escorrut o escorgut
+    - aurie escorrut o escorgut
+    - auríem escorrut o escorgut
+    - auríetz escorrut o escorgut
+    - aurien escorrut o escorgut
+  imperatiu:
+    present:
+    - escorra o escorga
+    - escorres o escorgues
+    - escorre o escorgue
+    - escorram o escorgam
+    - escorratz o escorgatz
+    - escorren o escorguen
+    passat compausat:
+    - aja escorrut o escorgut
+    - ages escorrut o escorgut
+    - age escorrut o escorgut
+    - ajam escorrut o escorgut
+    - ajatz escorrut o escorgut
+    - agen escorrut o escorgut
+    imperfècte:
+    - escorressa
+    - escorresses
+    - escorresse
+    - escorréssem
+    - escorréssetz
+    - escorressen
+    plus-que-perfècte:
+    - auessa escorrut o escorgut
+    - auesses escorrut o escorgut
+    - auesse escorrut o escorgut
+    - auéssem escorrut o escorgut
+    - auéssetz escorrut o escorgut
+    - auessen escorrut o escorgut
+notes: ''

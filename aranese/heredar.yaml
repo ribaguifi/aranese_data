@@ -1,0 +1,105 @@
+verb: heredar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - heredi
+    - heredes
+    - herede
+    - heredam
+    - heredatz
+    - hereden
+    passat compausat:
+    - è heredat
+    - as heredat
+    - a heredat
+    - auem heredat
+    - auetz heredat
+    - an heredat
+    imperfècte:
+    - heredaua o heredava
+    - heredaues o heredaves
+    - heredaue o heredave
+    - heredàuem o heredàvem
+    - heredàuetz o heredàvetz
+    - heredauen o heredaven
+    plus-que-perfècte:
+    - auia heredat
+    - auies heredat
+    - auie heredat
+    - auíem heredat
+    - auíetz heredat
+    - auien heredat
+    preterit:
+    - heredè
+    - heredès o heredères
+    - heredèc
+    - heredèrem
+    - heredèretz
+    - heredèren
+    preterit anterior:
+    - auí heredat
+    - auís heredat
+    - auec heredat
+    - auérem heredat
+    - auéretz heredat
+    - auren heredat
+    futur:
+    - heredarè
+    - heredaràs
+    - heredarà
+    - heredaram
+    - heredaratz
+    - heredaràn
+    futur anterior:
+    - aurè heredat
+    - auràs heredat
+    - aurà heredat
+    - aurem heredat
+    - auretz heredat
+    - auràn heredat
+  subjunctiu:
+    present:
+    - heredaria
+    - heredaries
+    - heredarie
+    - heredaríem
+    - heredaríetz
+    - heredarien
+    passat compausat:
+    - auria heredat
+    - auries heredat
+    - aurie heredat
+    - auríem heredat
+    - auríetz heredat
+    - aurien heredat
+  imperatiu:
+    present:
+    - hereda
+    - heredes
+    - herede
+    - heredem
+    - heredetz
+    - hereden
+    passat compausat:
+    - aja heredat
+    - ages heredat
+    - age heredat
+    - ajam heredat
+    - ajatz heredat
+    - agen heredat
+    imperfècte:
+    - heredèssa
+    - heredèsses
+    - heredèsse
+    - heredèssem
+    - heredèssetz
+    - heredèssen
+    plus-que-perfècte:
+    - auessa heredat
+    - auesses heredat
+    - auesse heredat
+    - auéssem heredat
+    - auéssetz heredat
+    - auessen heredat
+notes: ''

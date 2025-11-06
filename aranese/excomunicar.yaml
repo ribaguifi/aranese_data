@@ -1,0 +1,105 @@
+verb: excomunicar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - excomuniqui
+    - excomuniques
+    - excomunique
+    - excomunicam
+    - excomunicatz
+    - excomuniquen
+    passat compausat:
+    - è excomunicat
+    - as excomunicat
+    - a excomunicat
+    - auem excomunicat
+    - auetz excomunicat
+    - an excomunicat
+    imperfècte:
+    - excomunicaua o excomunicava
+    - excomunicaues o excomunicaves
+    - excomunicaue o excomunicave
+    - excomunicàuem o excomunicàvem
+    - excomunicàuetz o excomunicàvetz
+    - excomunicauen o excomunicaven
+    plus-que-perfècte:
+    - auia excomunicat
+    - auies excomunicat
+    - auie excomunicat
+    - auíem excomunicat
+    - auíetz excomunicat
+    - auien excomunicat
+    preterit:
+    - excomuniquè
+    - excomuniquès o excomuniquères
+    - excomuniquèc
+    - excomuniquèrem
+    - excomuniquèretz
+    - excomuniquèren
+    preterit anterior:
+    - auí excomunicat
+    - auís excomunicat
+    - auec excomunicat
+    - auérem excomunicat
+    - auéretz excomunicat
+    - auren excomunicat
+    futur:
+    - excomunicarè
+    - excomunicaràs
+    - excomunicarà
+    - excomunicaram
+    - excomunicaratz
+    - excomunicaràn
+    futur anterior:
+    - aurè excomunicat
+    - auràs excomunicat
+    - aurà excomunicat
+    - aurem excomunicat
+    - auretz excomunicat
+    - auràn excomunicat
+  subjunctiu:
+    present:
+    - excomunicaria
+    - excomunicaries
+    - excomunicarie
+    - excomunicaríem
+    - excomunicaríetz
+    - excomunicarien
+    passat compausat:
+    - auria excomunicat
+    - auries excomunicat
+    - aurie excomunicat
+    - auríem excomunicat
+    - auríetz excomunicat
+    - aurien excomunicat
+  imperatiu:
+    present:
+    - excomunica
+    - excomuniques
+    - excomunique
+    - excomuniquem
+    - excomuniquetz
+    - excomuniquen
+    passat compausat:
+    - aja excomunicat
+    - ages excomunicat
+    - age excomunicat
+    - ajam excomunicat
+    - ajatz excomunicat
+    - agen excomunicat
+    imperfècte:
+    - excomuniquèssa
+    - excomuniquèsses
+    - excomuniquèsse
+    - excomuniquèssem
+    - excomuniquèssetz
+    - excomuniquèssen
+    plus-que-perfècte:
+    - auessa excomunicat
+    - auesses excomunicat
+    - auesse excomunicat
+    - auéssem excomunicat
+    - auéssetz excomunicat
+    - auessen excomunicat
+notes: ''

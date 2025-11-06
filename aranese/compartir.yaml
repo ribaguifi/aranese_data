@@ -1,0 +1,105 @@
+verb: compartir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - compartisqui
+    - compartisses
+    - compartís
+    - compartim
+    - compartitz
+    - compartissen
+    passat compausat:
+    - è compartit
+    - as compartit
+    - a compartit
+    - auem compartit
+    - auetz compartit
+    - an compartit
+    imperfècte:
+    - compartia o compartiva
+    - comparties o compartives
+    - compartie o compartive
+    - compartíem o compartívem
+    - compartíetz o compartívetz
+    - compartien o compartiven
+    plus-que-perfècte:
+    - auia compartit
+    - auies compartit
+    - auie compartit
+    - auíem compartit
+    - auíetz compartit
+    - auien compartit
+    preterit:
+    - compartí
+    - compartís o compartires
+    - compartic
+    - compartírem
+    - compartíretz
+    - compartiren
+    preterit anterior:
+    - auí compartit
+    - auís compartit
+    - auec compartit
+    - auérem compartit
+    - auéretz compartit
+    - auren compartit
+    futur:
+    - compartirè
+    - compartiràs
+    - compartirà
+    - compartiram
+    - compartiratz
+    - compartiràn
+    futur anterior:
+    - aurè compartit
+    - auràs compartit
+    - aurà compartit
+    - aurem compartit
+    - auretz compartit
+    - auràn compartit
+  subjunctiu:
+    present:
+    - compartiria
+    - compartiries
+    - compartirie
+    - compartiríem
+    - compartiríetz
+    - compartirien
+    passat compausat:
+    - auria compartit
+    - auries compartit
+    - aurie compartit
+    - auríem compartit
+    - auríetz compartit
+    - aurien compartit
+  imperatiu:
+    present:
+    - compartisca
+    - compartisques
+    - compartisque
+    - compartigam
+    - compartigatz
+    - compartisquen
+    passat compausat:
+    - aja compartit
+    - ages compartit
+    - age compartit
+    - ajam compartit
+    - ajatz compartit
+    - agen compartit
+    imperfècte:
+    - compartissa
+    - compartisses
+    - compartisse
+    - compartíssem
+    - compartíssetz
+    - compartissen
+    plus-que-perfècte:
+    - auessa compartit
+    - auesses compartit
+    - auesse compartit
+    - auéssem compartit
+    - auéssetz compartit
+    - auessen compartit
+notes: ''

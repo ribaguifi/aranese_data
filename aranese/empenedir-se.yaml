@@ -1,0 +1,105 @@
+verb: empenedir-se
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - m' empenedisqui
+    - t' empenedisses
+    - s' empenedís
+    - mos empenedim
+    - vos empeneditz
+    - s' empenedissen
+    passat compausat:
+    - m' è empenedit
+    - t' as empenedit
+    - s' a empenedit
+    - mos auem empenedit
+    - vos auetz empenedit
+    - s' an empenedit
+    imperfècte:
+    - m' empenedia o empenediva
+    - t' empenedies o empenedives
+    - s' empenedie o empenedive
+    - mos empenedíem o empenedívem
+    - vos empenedíetz o empenedívetz
+    - s' empenedien o empenediven
+    plus-que-perfècte:
+    - m' auia empenedit
+    - t' auies empenedit
+    - s' auie empenedit
+    - mos auíem empenedit
+    - vos auíetz empenedit
+    - s' auien empenedit
+    preterit:
+    - m' empenedí
+    - t' empenedís o empenedires
+    - s' empenedic
+    - mos empenedírem
+    - vos empenedíretz
+    - s' empenediren
+    preterit anterior:
+    - m' auí empenedit
+    - t' auís empenedit
+    - s' auec empenedit
+    - mos auérem empenedit
+    - vos auéretz empenedit
+    - s' auren empenedit
+    futur:
+    - m' empenedirè
+    - t' empenediràs
+    - s' empenedirà
+    - mos empenediram
+    - vos empenediratz
+    - s' empenediràn
+    futur anterior:
+    - m' aurè empenedit
+    - t' auràs empenedit
+    - s' aurà empenedit
+    - mos aurem empenedit
+    - vos auretz empenedit
+    - s' auràn empenedit
+  subjunctiu:
+    present:
+    - m' empenediria
+    - t' empenediries
+    - s' empenedirie
+    - mos empenediríem
+    - vos empenediríetz
+    - s' empenedirien
+    passat compausat:
+    - m' auria empenedit
+    - t' auries empenedit
+    - s' aurie empenedit
+    - mos auríem empenedit
+    - vos auríetz empenedit
+    - s' aurien empenedit
+  imperatiu:
+    present:
+    - m' empenedisca
+    - t' empenedisques
+    - s' empenedisque
+    - mos empenedigam
+    - vos empenedigatz
+    - s' empenedisquen
+    passat compausat:
+    - m' aja empenedit
+    - t' ages empenedit
+    - s' age empenedit
+    - mos ajam empenedit
+    - vos ajatz empenedit
+    - s' agen empenedit
+    imperfècte:
+    - m' empenedissa
+    - t' empenedisses
+    - s' empenedisse
+    - mos empenedíssem
+    - vos empenedíssetz
+    - s' empenedissen
+    plus-que-perfècte:
+    - m' auessa empenedit
+    - t' auesses empenedit
+    - s' auesse empenedit
+    - mos auéssem empenedit
+    - vos auéssetz empenedit
+    - s' auessen empenedit
+notes: ''

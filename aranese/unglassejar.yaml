@@ -1,0 +1,105 @@
+verb: unglassejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - unglassegi
+    - unglasseges
+    - unglassege
+    - unglassejam
+    - unglassejatz
+    - unglassegen
+    passat compausat:
+    - è unglassejat
+    - as unglassejat
+    - a unglassejat
+    - auem unglassejat
+    - auetz unglassejat
+    - an unglassejat
+    imperfècte:
+    - unglassejaua o unglassejava
+    - unglassejaues o unglassejaves
+    - unglassejaue o unglassejave
+    - unglassejàuem o unglassejàvem
+    - unglassejàuetz o unglassejàvetz
+    - unglassejauen o unglassejaven
+    plus-que-perfècte:
+    - auia unglassejat
+    - auies unglassejat
+    - auie unglassejat
+    - auíem unglassejat
+    - auíetz unglassejat
+    - auien unglassejat
+    preterit:
+    - unglassegè
+    - unglassegès o unglassegères
+    - unglassegèc
+    - unglassegèrem
+    - unglassegèretz
+    - unglassegèren
+    preterit anterior:
+    - auí unglassejat
+    - auís unglassejat
+    - auec unglassejat
+    - auérem unglassejat
+    - auéretz unglassejat
+    - auren unglassejat
+    futur:
+    - unglassejarè
+    - unglassejaràs
+    - unglassejarà
+    - unglassejaram
+    - unglassejaratz
+    - unglassejaràn
+    futur anterior:
+    - aurè unglassejat
+    - auràs unglassejat
+    - aurà unglassejat
+    - aurem unglassejat
+    - auretz unglassejat
+    - auràn unglassejat
+  subjunctiu:
+    present:
+    - unglassejaria
+    - unglassejaries
+    - unglassejarie
+    - unglassejaríem
+    - unglassejaríetz
+    - unglassejarien
+    passat compausat:
+    - auria unglassejat
+    - auries unglassejat
+    - aurie unglassejat
+    - auríem unglassejat
+    - auríetz unglassejat
+    - aurien unglassejat
+  imperatiu:
+    present:
+    - unglasseja
+    - unglasseges
+    - unglassege
+    - unglassegem
+    - unglassegetz
+    - unglassegen
+    passat compausat:
+    - aja unglassejat
+    - ages unglassejat
+    - age unglassejat
+    - ajam unglassejat
+    - ajatz unglassejat
+    - agen unglassejat
+    imperfècte:
+    - unglassegèssa
+    - unglassegèsses
+    - unglassegèsse
+    - unglassegèssem
+    - unglassegèssetz
+    - unglassegèssen
+    plus-que-perfècte:
+    - auessa unglassejat
+    - auesses unglassejat
+    - auesse unglassejat
+    - auéssem unglassejat
+    - auéssetz unglassejat
+    - auessen unglassejat
+notes: ''

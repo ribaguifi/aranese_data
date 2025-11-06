@@ -1,0 +1,105 @@
+verb: signar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - signi
+    - signes
+    - signe
+    - signam
+    - signatz
+    - signen
+    passat compausat:
+    - è signat
+    - as signat
+    - a signat
+    - auem signat
+    - auetz signat
+    - an signat
+    imperfècte:
+    - signaua o signava
+    - signaues o signaves
+    - signaue o signave
+    - signàuem o signàvem
+    - signàuetz o signàvetz
+    - signauen o signaven
+    plus-que-perfècte:
+    - auia signat
+    - auies signat
+    - auie signat
+    - auíem signat
+    - auíetz signat
+    - auien signat
+    preterit:
+    - signè
+    - signès o signères
+    - signèc
+    - signèrem
+    - signèretz
+    - signèren
+    preterit anterior:
+    - auí signat
+    - auís signat
+    - auec signat
+    - auérem signat
+    - auéretz signat
+    - auren signat
+    futur:
+    - signarè
+    - signaràs
+    - signarà
+    - signaram
+    - signaratz
+    - signaràn
+    futur anterior:
+    - aurè signat
+    - auràs signat
+    - aurà signat
+    - aurem signat
+    - auretz signat
+    - auràn signat
+  subjunctiu:
+    present:
+    - signaria
+    - signaries
+    - signarie
+    - signaríem
+    - signaríetz
+    - signarien
+    passat compausat:
+    - auria signat
+    - auries signat
+    - aurie signat
+    - auríem signat
+    - auríetz signat
+    - aurien signat
+  imperatiu:
+    present:
+    - signa
+    - signes
+    - signe
+    - signem
+    - signetz
+    - signen
+    passat compausat:
+    - aja signat
+    - ages signat
+    - age signat
+    - ajam signat
+    - ajatz signat
+    - agen signat
+    imperfècte:
+    - signèssa
+    - signèsses
+    - signèsse
+    - signèssem
+    - signèssetz
+    - signèssen
+    plus-que-perfècte:
+    - auessa signat
+    - auesses signat
+    - auesse signat
+    - auéssem signat
+    - auéssetz signat
+    - auessen signat
+notes: ''

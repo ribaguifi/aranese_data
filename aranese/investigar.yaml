@@ -1,0 +1,105 @@
+verb: investigar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - investigui
+    - investigues
+    - investigue
+    - investigam
+    - investigatz
+    - investiguen
+    passat compausat:
+    - è investigat
+    - as investigat
+    - a investigat
+    - auem investigat
+    - auetz investigat
+    - an investigat
+    imperfècte:
+    - investigaua o investigava
+    - investigaues o investigaves
+    - investigaue o investigave
+    - investigàuem o investigàvem
+    - investigàuetz o investigàvetz
+    - investigauen o investigaven
+    plus-que-perfècte:
+    - auia investigat
+    - auies investigat
+    - auie investigat
+    - auíem investigat
+    - auíetz investigat
+    - auien investigat
+    preterit:
+    - investiguè
+    - investiguès o investiguères
+    - investiguèc
+    - investiguèm
+    - investiguètz
+    - investiguèren
+    preterit anterior:
+    - auí investigat
+    - auís investigat
+    - auec investigat
+    - auérem investigat
+    - auéretz investigat
+    - auren investigat
+    futur:
+    - investigarè
+    - investigaràs
+    - investigarà
+    - investigaram
+    - investigaratz
+    - investigaràn
+    futur anterior:
+    - aurè investigat
+    - auràs investigat
+    - aurà investigat
+    - aurem investigat
+    - auretz investigat
+    - auràn investigat
+  subjunctiu:
+    present:
+    - investigaria
+    - investigaries
+    - investigarie
+    - investigaríem
+    - investigaríetz
+    - investigarien
+    passat compausat:
+    - auria investigat
+    - auries investigat
+    - aurie investigat
+    - auríem investigat
+    - auríetz investigat
+    - aurien investigat
+  imperatiu:
+    present:
+    - investiga
+    - investigues
+    - investigue
+    - investiguem
+    - investiguetz
+    - investiguen
+    passat compausat:
+    - aja investigat
+    - ages investigat
+    - age investigat
+    - ajam investigat
+    - ajatz investigat
+    - agen investigat
+    imperfècte:
+    - investiguèssa
+    - investiguèsses
+    - investiguèsse
+    - investiguèssem
+    - investiguèssetz
+    - investiguèssen
+    plus-que-perfècte:
+    - auessa investigat
+    - auesses investigat
+    - auesse investigat
+    - auéssem investigat
+    - auéssetz investigat
+    - auessen investigat
+notes: ''

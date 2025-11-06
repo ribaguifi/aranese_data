@@ -1,0 +1,105 @@
+verb: celar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - celi
+    - celes
+    - cele
+    - celam
+    - celatz
+    - celen
+    passat compausat:
+    - è celat
+    - as celat
+    - a celat
+    - auem celat
+    - auetz celat
+    - an celat
+    imperfècte:
+    - celaua o celava
+    - celaues o celaves
+    - celaue o celave
+    - celàuem o celàvem
+    - celàuetz o celàvetz
+    - celauen o celaven
+    plus-que-perfècte:
+    - auia celat
+    - auies celat
+    - auie celat
+    - auíem celat
+    - auíetz celat
+    - auien celat
+    preterit:
+    - celè
+    - celès o celères
+    - celèc
+    - celèrem
+    - celèretz
+    - celèren
+    preterit anterior:
+    - auí celat
+    - auís celat
+    - auec celat
+    - auérem celat
+    - auéretz celat
+    - auren celat
+    futur:
+    - celarè
+    - celaràs
+    - celarà
+    - celaram
+    - celaratz
+    - celaràn
+    futur anterior:
+    - aurè celat
+    - auràs celat
+    - aurà celat
+    - aurem celat
+    - auretz celat
+    - auràn celat
+  subjunctiu:
+    present:
+    - celaria
+    - celaries
+    - celarie
+    - celaríem
+    - celaríetz
+    - celarien
+    passat compausat:
+    - auria celat
+    - auries celat
+    - aurie celat
+    - auríem celat
+    - auríetz celat
+    - aurien celat
+  imperatiu:
+    present:
+    - cela
+    - celes
+    - cele
+    - celem
+    - celetz
+    - celen
+    passat compausat:
+    - aja celat
+    - ages celat
+    - age celat
+    - ajam celat
+    - ajatz celat
+    - agen celat
+    imperfècte:
+    - celèssa
+    - celèsses
+    - celèsse
+    - celèssem
+    - celèssetz
+    - celèssen
+    plus-que-perfècte:
+    - auessa celat
+    - auesses celat
+    - auesse celat
+    - auéssem celat
+    - auéssetz celat
+    - auessen celat
+notes: ''

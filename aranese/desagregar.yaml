@@ -1,0 +1,105 @@
+verb: desagregar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desagrègui
+    - desagrègues
+    - desagrègue
+    - desagregam
+    - desagregatz
+    - desagrèguen
+    passat compausat:
+    - è desagregat
+    - as desagregat
+    - a desagregat
+    - auem desagregat
+    - auetz desagregat
+    - an desagregat
+    imperfècte:
+    - desagregaua o desagregava
+    - desagregaues o desagregaves
+    - desagregaue o desagregave
+    - desagregàuem o desagregàvem
+    - desagregàuetz o desagregàvetz
+    - desagregauen o desagregaven
+    plus-que-perfècte:
+    - auia desagregat
+    - auies desagregat
+    - auie desagregat
+    - auíem desagregat
+    - auíetz desagregat
+    - auien desagregat
+    preterit:
+    - desagreguè
+    - desagreguès o desagreguères
+    - desagreguèc
+    - desagreguèm
+    - desagreguètz
+    - desagreguèren
+    preterit anterior:
+    - auí desagregat
+    - auís desagregat
+    - auec desagregat
+    - auérem desagregat
+    - auéretz desagregat
+    - auren desagregat
+    futur:
+    - desagregarè
+    - desagregaràs
+    - desagregarà
+    - desagregaram
+    - desagregaratz
+    - desagregaràn
+    futur anterior:
+    - aurè desagregat
+    - auràs desagregat
+    - aurà desagregat
+    - aurem desagregat
+    - auretz desagregat
+    - auràn desagregat
+  subjunctiu:
+    present:
+    - desagregaria
+    - desagregaries
+    - desagregarie
+    - desagregaríem
+    - desagregaríetz
+    - desagregarien
+    passat compausat:
+    - auria desagregat
+    - auries desagregat
+    - aurie desagregat
+    - auríem desagregat
+    - auríetz desagregat
+    - aurien desagregat
+  imperatiu:
+    present:
+    - desagrèga
+    - desagrègues
+    - desagrègue
+    - desagreguem
+    - desagreguetz
+    - desagrèguen
+    passat compausat:
+    - aja desagregat
+    - ages desagregat
+    - age desagregat
+    - ajam desagregat
+    - ajatz desagregat
+    - agen desagregat
+    imperfècte:
+    - desagreguèssa
+    - desagreguèsses
+    - desagreguèsse
+    - desagreguèssem
+    - desagreguèssetz
+    - desagreguèssen
+    plus-que-perfècte:
+    - auessa desagregat
+    - auesses desagregat
+    - auesse desagregat
+    - auéssem desagregat
+    - auéssetz desagregat
+    - auessen desagregat
+notes: ''

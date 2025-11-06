@@ -1,0 +1,105 @@
+verb: arramar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - arrami
+    - arrames
+    - arrame
+    - arramam
+    - arramatz
+    - arramen
+    passat compausat:
+    - è arramat
+    - as arramat
+    - a arramat
+    - auem arramat
+    - auetz arramat
+    - an arramat
+    imperfècte:
+    - arramaua o arramava
+    - arramaues o arramaves
+    - arramaue o arramave
+    - arramàuem o arramàvem
+    - arramàuetz o arramàvetz
+    - arramauen o arramaven
+    plus-que-perfècte:
+    - auia arramat
+    - auies arramat
+    - auie arramat
+    - auíem arramat
+    - auíetz arramat
+    - auien arramat
+    preterit:
+    - arramè
+    - arramès o arramères
+    - arramèc
+    - arramèrem
+    - arramèretz
+    - arramèren
+    preterit anterior:
+    - auí arramat
+    - auís arramat
+    - auec arramat
+    - auérem arramat
+    - auéretz arramat
+    - auren arramat
+    futur:
+    - arramarè
+    - arramaràs
+    - arramarà
+    - arramaram
+    - arramaratz
+    - arramaràn
+    futur anterior:
+    - aurè arramat
+    - auràs arramat
+    - aurà arramat
+    - aurem arramat
+    - auretz arramat
+    - auràn arramat
+  subjunctiu:
+    present:
+    - arramaria
+    - arramaries
+    - arramarie
+    - arramaríem
+    - arramaríetz
+    - arramarien
+    passat compausat:
+    - auria arramat
+    - auries arramat
+    - aurie arramat
+    - auríem arramat
+    - auríetz arramat
+    - aurien arramat
+  imperatiu:
+    present:
+    - arrama
+    - arrames
+    - arrame
+    - arramem
+    - arrametz
+    - arramen
+    passat compausat:
+    - aja arramat
+    - ages arramat
+    - age arramat
+    - ajam arramat
+    - ajatz arramat
+    - agen arramat
+    imperfècte:
+    - arramèssa
+    - arramèsses
+    - arramèsse
+    - arramèssem
+    - arramèssetz
+    - arramèssen
+    plus-que-perfècte:
+    - auessa arramat
+    - auesses arramat
+    - auesse arramat
+    - auéssem arramat
+    - auéssetz arramat
+    - auessen arramat
+notes: ''

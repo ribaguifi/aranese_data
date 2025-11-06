@@ -1,0 +1,105 @@
+verb: repartir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - repartisqui
+    - repartisses
+    - repartís
+    - repartim
+    - repartitz
+    - repartissen
+    passat compausat:
+    - è repartit
+    - as repartit
+    - a repartit
+    - auem repartit
+    - auetz repartit
+    - an repartit
+    imperfècte:
+    - repartia o repartiva
+    - reparties o repartives
+    - repartie o repartive
+    - repartíem o repartívem
+    - repartíetz o repartívetz
+    - repartien o repartiven
+    plus-que-perfècte:
+    - auia repartit
+    - auies repartit
+    - auie repartit
+    - auíem repartit
+    - auíetz repartit
+    - auien repartit
+    preterit:
+    - repartí
+    - repartís o repartires
+    - repartic
+    - repartírem
+    - repartíretz
+    - repartiren
+    preterit anterior:
+    - auí repartit
+    - auís repartit
+    - auec repartit
+    - auérem repartit
+    - auéretz repartit
+    - auren repartit
+    futur:
+    - repartirè
+    - repartiràs
+    - repartirà
+    - repartiram
+    - repartiratz
+    - repartiràn
+    futur anterior:
+    - aurè repartit
+    - auràs repartit
+    - aurà repartit
+    - aurem repartit
+    - auretz repartit
+    - auràn repartit
+  imperatiu:
+    present:
+    - repartisca
+    - repartisques
+    - repartisque
+    - repartigam
+    - repartigatz
+    - repartisquen
+    passat compausat:
+    - aja repartit
+    - ages repartit
+    - age repartit
+    - ajam repartit
+    - ajatz repartit
+    - agen repartit
+    imperfècte:
+    - repartissa
+    - repartisses
+    - repartisse
+    - repartíssem
+    - repartíssetz
+    - repartissen
+    plus-que-perfècte:
+    - auessa repartit
+    - auesses repartit
+    - auesse repartit
+    - auéssem repartit
+    - auéssetz repartit
+    - auessen repartit
+  subjunctiu:
+    present:
+    - repartiria
+    - repartiries
+    - repartirie
+    - repartiríem
+    - repartiríetz
+    - repartirien
+    passat compausat:
+    - auria repartit
+    - auries repartit
+    - aurie repartit
+    - auríem repartit
+    - auríetz repartit
+    - aurien repartit
+notes: ''

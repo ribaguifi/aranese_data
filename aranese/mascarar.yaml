@@ -1,0 +1,105 @@
+verb: mascarar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - mascari
+    - mascares
+    - mascare
+    - mascaram
+    - mascaratz
+    - mascaren
+    passat compausat:
+    - è mascarat
+    - as mascarat
+    - a mascarat
+    - auem mascarat
+    - auetz mascarat
+    - an mascarat
+    imperfècte:
+    - mascaraua o mascarava
+    - mascaraues o mascaraves
+    - mascaraue o mascarave
+    - mascaràuem o mascaràvem
+    - mascaràuetz o mascaràvetz
+    - mascarauen o mascaraven
+    plus-que-perfècte:
+    - auia mascarat
+    - auies mascarat
+    - auie mascarat
+    - auíem mascarat
+    - auíetz mascarat
+    - auien mascarat
+    preterit:
+    - mascarè
+    - mascarès o mascarères
+    - mascarèc
+    - mascarèrem
+    - mascarèretz
+    - mascarèren
+    preterit anterior:
+    - auí mascarat
+    - auís mascarat
+    - auec mascarat
+    - auérem mascarat
+    - auéretz mascarat
+    - auren mascarat
+    futur:
+    - mascararè
+    - mascararàs
+    - mascararà
+    - mascararam
+    - mascararatz
+    - mascararàn
+    futur anterior:
+    - aurè mascarat
+    - auràs mascarat
+    - aurà mascarat
+    - aurem mascarat
+    - auretz mascarat
+    - auràn mascarat
+  subjunctiu:
+    present:
+    - mascararia
+    - mascararies
+    - mascararie
+    - mascararíem
+    - mascararíetz
+    - mascararien
+    passat compausat:
+    - auria mascarat
+    - auries mascarat
+    - aurie mascarat
+    - auríem mascarat
+    - auríetz mascarat
+    - aurien mascarat
+  imperatiu:
+    present:
+    - mascara
+    - mascares
+    - mascare
+    - mascarem
+    - mascaretz
+    - mascaren
+    passat compausat:
+    - aja mascarat
+    - ages mascarat
+    - age mascarat
+    - ajam mascarat
+    - ajatz mascarat
+    - agen mascarat
+    imperfècte:
+    - mascarèssa
+    - mascarèsses
+    - mascarèsse
+    - mascarèssem
+    - mascarèssetz
+    - mascarèssen
+    plus-que-perfècte:
+    - auessa mascarat
+    - auesses mascarat
+    - auesse mascarat
+    - auéssem mascarat
+    - auéssetz mascarat
+    - auessen mascarat
+notes: ''

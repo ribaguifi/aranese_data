@@ -1,0 +1,105 @@
+verb: aquerir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aquerisqui
+    - aquerisses
+    - aquerís
+    - aquerim
+    - aqueritz
+    - aquerissen
+    passat compausat:
+    - è aquerit
+    - as aquerit
+    - a aquerit
+    - auem aquerit
+    - auetz aquerit
+    - an aquerit
+    imperfècte:
+    - aqueria o aqueriva
+    - aqueries o aquerives
+    - aquerie o aquerive
+    - aqueríem o aquerívem
+    - aqueríetz o aquerívetz
+    - aquerien o aqueriven
+    plus-que-perfècte:
+    - auia aquerit
+    - auies aquerit
+    - auie aquerit
+    - auíem aquerit
+    - auíetz aquerit
+    - auien aquerit
+    preterit:
+    - aquerí
+    - aquerís o aquerires
+    - aqueric
+    - aquerírem
+    - aqueríretz
+    - aqueriren
+    preterit anterior:
+    - auí aquerit
+    - auís aquerit
+    - auec aquerit
+    - auérem aquerit
+    - auéretz aquerit
+    - auren aquerit
+    futur:
+    - aquerirè
+    - aqueriràs
+    - aquerirà
+    - aqueriram
+    - aqueriratz
+    - aqueriràn
+    futur anterior:
+    - aurè aquerit
+    - auràs aquerit
+    - aurà aquerit
+    - aurem aquerit
+    - auretz aquerit
+    - auràn aquerit
+  subjunctiu:
+    present:
+    - aqueriria
+    - aqueriries
+    - aqueririe
+    - aqueriríem
+    - aqueriríetz
+    - aqueririen
+    passat compausat:
+    - auria aquerit
+    - auries aquerit
+    - aurie aquerit
+    - auríem aquerit
+    - auríetz aquerit
+    - aurien aquerit
+  imperatiu:
+    present:
+    - aquerisca
+    - aquerisques
+    - aquerisque
+    - aquerigam
+    - aquerigatz
+    - aquerisquen
+    passat compausat:
+    - aja aquerit
+    - ages aquerit
+    - age aquerit
+    - ajam aquerit
+    - ajatz aquerit
+    - agen aquerit
+    imperfècte:
+    - aquerissa
+    - aquerisses
+    - aquerisse
+    - aqueríssem
+    - aqueríssetz
+    - aquerissen
+    plus-que-perfècte:
+    - auessa aquerit
+    - auesses aquerit
+    - auesse aquerit
+    - auéssem aquerit
+    - auéssetz aquerit
+    - auessen aquerit
+notes: ''

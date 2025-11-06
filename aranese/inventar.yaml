@@ -1,0 +1,105 @@
+verb: inventar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - inventi
+    - inventes
+    - invente
+    - inventam
+    - inventatz
+    - inventen
+    passat compausat:
+    - è inventat
+    - as inventat
+    - a inventat
+    - auem inventat
+    - auetz inventat
+    - an inventat
+    imperfècte:
+    - inventaua o inventava
+    - inventaues o inventaves
+    - inventaue o inventave
+    - inventàuem o inventàvem
+    - inventàuetz o inventàvetz
+    - inventauen o inventaven
+    plus-que-perfècte:
+    - auia inventat
+    - auies inventat
+    - auie inventat
+    - auíem inventat
+    - auíetz inventat
+    - auien inventat
+    preterit:
+    - inventè
+    - inventès o inventères
+    - inventèc
+    - inventèrem
+    - inventèretz
+    - inventèren
+    preterit anterior:
+    - auí inventat
+    - auís inventat
+    - auec inventat
+    - auérem inventat
+    - auéretz inventat
+    - auren inventat
+    futur:
+    - inventarè
+    - inventaràs
+    - inventarà
+    - inventaram
+    - inventaratz
+    - inventaràn
+    futur anterior:
+    - aurè inventat
+    - auràs inventat
+    - aurà inventat
+    - aurem inventat
+    - auretz inventat
+    - auràn inventat
+  subjunctiu:
+    present:
+    - inventaria
+    - inventaries
+    - inventarie
+    - inventaríem
+    - inventaríetz
+    - inventarien
+    passat compausat:
+    - auria inventat
+    - auries inventat
+    - aurie inventat
+    - auríem inventat
+    - auríetz inventat
+    - aurien inventat
+  imperatiu:
+    present:
+    - inventa
+    - inventes
+    - invente
+    - inventem
+    - inventetz
+    - inventen
+    passat compausat:
+    - aja inventat
+    - ages inventat
+    - age inventat
+    - ajam inventat
+    - ajatz inventat
+    - agen inventat
+    imperfècte:
+    - inventèssa
+    - inventèsses
+    - inventèsse
+    - inventèssem
+    - inventèssetz
+    - inventèssen
+    plus-que-perfècte:
+    - auessa inventat
+    - auesses inventat
+    - auesse inventat
+    - auéssem inventat
+    - auéssetz inventat
+    - auessen inventat
+notes: ''

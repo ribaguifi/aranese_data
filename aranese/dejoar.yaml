@@ -1,0 +1,105 @@
+verb: dejoar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - dejoï
+    - dejoes
+    - dejoe
+    - dejoam
+    - dejoatz
+    - dejoen
+    passat compausat:
+    - è dejoat
+    - as dejoat
+    - a dejoat
+    - auem dejoat
+    - auetz dejoat
+    - an dejoat
+    imperfècte:
+    - dejoaua o dejoava
+    - dejoaues o dejoaves
+    - dejoaue o dejoave
+    - dejoàuem o dejoàvem
+    - dejoàuetz o dejoàvetz
+    - dejoauen o dejoaven
+    plus-que-perfècte:
+    - auia dejoat
+    - auies dejoat
+    - auie dejoat
+    - auíem dejoat
+    - auíetz dejoat
+    - auien dejoat
+    preterit:
+    - dejoè
+    - dejoès o dejoères
+    - dejoèc
+    - dejoèrem
+    - dejoèretz
+    - dejoèren
+    preterit anterior:
+    - auí dejoat
+    - auís dejoat
+    - auec dejoat
+    - auérem dejoat
+    - auéretz dejoat
+    - auren dejoat
+    futur:
+    - dejoarè
+    - dejoaràs
+    - dejoarà
+    - dejoaram
+    - dejoaratz
+    - dejoaràn
+    futur anterior:
+    - aurè dejoat
+    - auràs dejoat
+    - aurà dejoat
+    - aurem dejoat
+    - auretz dejoat
+    - auràn dejoat
+  subjunctiu:
+    present:
+    - dejoaria
+    - dejoaries
+    - dejoarie
+    - dejoaríem
+    - dejoaríetz
+    - dejoarien
+    passat compausat:
+    - auria dejoat
+    - auries dejoat
+    - aurie dejoat
+    - auríem dejoat
+    - auríetz dejoat
+    - aurien dejoat
+  imperatiu:
+    present:
+    - dejoa
+    - dejoes
+    - dejoe
+    - dejoem
+    - dejoetz
+    - dejoen
+    passat compausat:
+    - aja dejoat
+    - ages dejoat
+    - age dejoat
+    - ajam dejoat
+    - ajatz dejoat
+    - agen dejoat
+    imperfècte:
+    - dejoèssa
+    - dejoèsses
+    - dejoèsse
+    - dejoèssem
+    - dejoèssetz
+    - dejoèssen
+    plus-que-perfècte:
+    - auessa dejoat
+    - auesses dejoat
+    - auesse dejoat
+    - auéssem dejoat
+    - auéssetz dejoat
+    - auessen dejoat
+notes: ''

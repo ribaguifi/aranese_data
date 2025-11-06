@@ -1,0 +1,105 @@
+verb: gotejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - gotegi
+    - goteges
+    - gotege
+    - gotejam
+    - gotejatz
+    - gotegen
+    passat compausat:
+    - è gotejat
+    - as gotejat
+    - a gotejat
+    - auem gotejat
+    - auetz gotejat
+    - an gotejat
+    imperfècte:
+    - gotejaua o gotejava
+    - gotejaues o gotejaves
+    - gotejaue o gotejave
+    - gotejàuem o gotejàvem
+    - gotejàuetz o gotejàvetz
+    - gotejauen o gotejaven
+    plus-que-perfècte:
+    - auia gotejat
+    - auies gotejat
+    - auie gotejat
+    - auíem gotejat
+    - auíetz gotejat
+    - auien gotejat
+    preterit:
+    - gotegè
+    - gotegès o gotegères
+    - gotegèc
+    - gotegèrem
+    - gotegèretz
+    - gotegèren
+    preterit anterior:
+    - auí gotejat
+    - auís gotejat
+    - auec gotejat
+    - auérem gotejat
+    - auéretz gotejat
+    - auren gotejat
+    futur:
+    - gotejarè
+    - gotejaràs
+    - gotejarà
+    - gotejaram
+    - gotejaratz
+    - gotejaràn
+    futur anterior:
+    - aurè gotejat
+    - auràs gotejat
+    - aurà gotejat
+    - aurem gotejat
+    - auretz gotejat
+    - auràn gotejat
+  subjunctiu:
+    present:
+    - gotejaria
+    - gotejaries
+    - gotejarie
+    - gotejaríem
+    - gotejaríetz
+    - gotejarien
+    passat compausat:
+    - auria gotejat
+    - auries gotejat
+    - aurie gotejat
+    - auríem gotejat
+    - auríetz gotejat
+    - aurien gotejat
+  imperatiu:
+    present:
+    - goteja
+    - goteges
+    - gotege
+    - gotegem
+    - gotegetz
+    - gotegen
+    passat compausat:
+    - aja gotejat
+    - ages gotejat
+    - age gotejat
+    - ajam gotejat
+    - ajatz gotejat
+    - agen gotejat
+    imperfècte:
+    - gotegèssa
+    - gotegèsses
+    - gotegèsse
+    - gotegèssem
+    - gotegèssetz
+    - gotegèssen
+    plus-que-perfècte:
+    - auessa gotejat
+    - auesses gotejat
+    - auesse gotejat
+    - auéssem gotejat
+    - auéssetz gotejat
+    - auessen gotejat
+notes: ''

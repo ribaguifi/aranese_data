@@ -1,0 +1,105 @@
+verb: repassar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - repassi
+    - repasses
+    - repasse
+    - repassam
+    - repassatz
+    - repassen
+    passat compausat:
+    - è repassat
+    - as repassat
+    - a repassat
+    - auem repassat
+    - auetz repassat
+    - an repassat
+    imperfècte:
+    - repassaua o repassava
+    - repassaues o repassaves
+    - repassaue o repassave
+    - repassàuem o repassàvem
+    - repassàuetz o repassàvetz
+    - repassauen o repassaven
+    plus-que-perfècte:
+    - auia repassat
+    - auies repassat
+    - auie repassat
+    - auíem repassat
+    - auíetz repassat
+    - auien repassat
+    preterit:
+    - repassè
+    - repassès o repassères
+    - repassèc
+    - repassèrem
+    - repassèretz
+    - repassèren
+    preterit anterior:
+    - auí repassat
+    - auís repassat
+    - auec repassat
+    - auérem repassat
+    - auéretz repassat
+    - auren repassat
+    futur:
+    - repassarè
+    - repassaràs
+    - repassarà
+    - repassaram
+    - repassaratz
+    - repassaràn
+    futur anterior:
+    - aurè repassat
+    - auràs repassat
+    - aurà repassat
+    - aurem repassat
+    - auretz repassat
+    - auràn repassat
+  subjunctiu:
+    present:
+    - repassaria
+    - repassaries
+    - repassarie
+    - repassaríem
+    - repassaríetz
+    - repassarien
+    passat compausat:
+    - auria repassat
+    - auries repassat
+    - aurie repassat
+    - auríem repassat
+    - auríetz repassat
+    - aurien repassat
+  imperatiu:
+    present:
+    - repassa
+    - repasses
+    - repasse
+    - repassem
+    - repassetz
+    - repassen
+    passat compausat:
+    - aja repassat
+    - ages repassat
+    - age repassat
+    - ajam repassat
+    - ajatz repassat
+    - agen repassat
+    imperfècte:
+    - repassèssa
+    - repassèsses
+    - repassèsse
+    - repassèssem
+    - repassèssetz
+    - repassèssen
+    plus-que-perfècte:
+    - auessa repassat
+    - auesses repassat
+    - auesse repassat
+    - auéssem repassat
+    - auéssetz repassat
+    - auessen repassat
+notes: ''

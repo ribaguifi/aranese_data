@@ -1,0 +1,105 @@
+verb: espatlar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - espatli
+    - espatles
+    - espatle
+    - espatlam
+    - espatlatz
+    - espatlen
+    passat compausat:
+    - è espatlat
+    - as espatlat
+    - a espatlat
+    - auem espatlat
+    - auetz espatlat
+    - an espatlat
+    imperfècte:
+    - espatlaua o espatlava
+    - espatlaues o espatlaves
+    - espatlaue o espatlave
+    - espatlàuem o espatlàvem
+    - espatlàuetz o espatlàvetz
+    - espatlauen o espatlaven
+    plus-que-perfècte:
+    - auia espatlat
+    - auies espatlat
+    - auie espatlat
+    - auíem espatlat
+    - auíetz espatlat
+    - auien espatlat
+    preterit:
+    - espatlè
+    - espatlès o espatlères
+    - espatlèc
+    - espatlèrem
+    - espatlèretz
+    - espatlèren
+    preterit anterior:
+    - auí espatlat
+    - auís espatlat
+    - auec espatlat
+    - auérem espatlat
+    - auéretz espatlat
+    - auren espatlat
+    futur:
+    - espatlarè
+    - espatlaràs
+    - espatlarà
+    - espatlaram
+    - espatlaratz
+    - espatlaràn
+    futur anterior:
+    - aurè espatlat
+    - auràs espatlat
+    - aurà espatlat
+    - aurem espatlat
+    - auretz espatlat
+    - auràn espatlat
+  subjunctiu:
+    present:
+    - espatlaria
+    - espatlaries
+    - espatlarie
+    - espatlaríem
+    - espatlaríetz
+    - espatlarien
+    passat compausat:
+    - auria espatlat
+    - auries espatlat
+    - aurie espatlat
+    - auríem espatlat
+    - auríetz espatlat
+    - aurien espatlat
+  imperatiu:
+    present:
+    - espatla
+    - espatles
+    - espatle
+    - espatlem
+    - espatletz
+    - espatlen
+    passat compausat:
+    - aja espatlat
+    - ages espatlat
+    - age espatlat
+    - ajam espatlat
+    - ajatz espatlat
+    - agen espatlat
+    imperfècte:
+    - espatlèssa
+    - espatlèsses
+    - espatlèsse
+    - espatlèssem
+    - espatlèssetz
+    - espatlèssen
+    plus-que-perfècte:
+    - auessa espatlat
+    - auesses espatlat
+    - auesse espatlat
+    - auéssem espatlat
+    - auéssetz espatlat
+    - auessen espatlat
+notes: ''

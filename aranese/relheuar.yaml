@@ -1,0 +1,105 @@
+verb: relheuar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - relhèui
+    - relhèues
+    - relhèue
+    - relheuam
+    - relheuatz
+    - relhèuen
+    passat compausat:
+    - è relheuat
+    - as relheuat
+    - a relheuat
+    - auem relheuat
+    - auetz relheuat
+    - an relheuat
+    imperfècte:
+    - relheuaua o relheuava
+    - relheuaues o relheuaves
+    - relheuaue o relheuave
+    - relheuàuem o relheuàvem
+    - relheuàuetz o relheuàvetz
+    - relheuauen o relheuaven
+    plus-que-perfècte:
+    - auia relheuat
+    - auies relheuat
+    - auie relheuat
+    - auíem relheuat
+    - auíetz relheuat
+    - auien relheuat
+    preterit:
+    - relheuè
+    - relheuès o relheuères
+    - relheuèc
+    - relheuèrem
+    - relheuèretz
+    - relheuèren
+    preterit anterior:
+    - auí relheuat
+    - auís relheuat
+    - auec relheuat
+    - auérem relheuat
+    - auéretz relheuat
+    - auren relheuat
+    futur:
+    - relheuarè
+    - relheuaràs
+    - relheuarà
+    - relheuaram
+    - relheuaratz
+    - relheuaràn
+    futur anterior:
+    - aurè relheuat
+    - auràs relheuat
+    - aurà relheuat
+    - aurem relheuat
+    - auretz relheuat
+    - auràn relheuat
+  subjunctiu:
+    present:
+    - relheuaria
+    - relheuaries
+    - relheuarie
+    - relheuaríem
+    - relheuaríetz
+    - relheuarien
+    passat compausat:
+    - auria relheuat
+    - auries relheuat
+    - aurie relheuat
+    - auríem relheuat
+    - auríetz relheuat
+    - aurien relheuat
+  imperatiu:
+    present:
+    - relhèua
+    - relhèues
+    - relhèue
+    - relheuem
+    - relheuetz
+    - relhèuen
+    passat compausat:
+    - aja relheuat
+    - ages relheuat
+    - age relheuat
+    - ajam relheuat
+    - ajatz relheuat
+    - agen relheuat
+    imperfècte:
+    - relheuèssa
+    - relheuèsses
+    - relheuèsse
+    - relheuèssem
+    - relheuèssetz
+    - relheuèssen
+    plus-que-perfècte:
+    - auessa relheuat
+    - auesses relheuat
+    - auesse relheuat
+    - auéssem relheuat
+    - auéssetz relheuat
+    - auessen relheuat
+notes: ''

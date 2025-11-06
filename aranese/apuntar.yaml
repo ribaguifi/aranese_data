@@ -1,0 +1,105 @@
+verb: apuntar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - apunti
+    - apuntes
+    - apunte
+    - apuntam
+    - apuntatz
+    - apunten
+    passat compausat:
+    - è apuntat
+    - as apuntat
+    - a apuntat
+    - auem apuntat
+    - auetz apuntat
+    - an apuntat
+    imperfècte:
+    - apuntaua o apuntava
+    - apuntaues o apuntaves
+    - apuntaue o apuntave
+    - apuntàuem o apuntàvem
+    - apuntàuetz o apuntàvetz
+    - apuntauen o apuntaven
+    plus-que-perfècte:
+    - auia apuntat
+    - auies apuntat
+    - auie apuntat
+    - auíem apuntat
+    - auíetz apuntat
+    - auien apuntat
+    preterit:
+    - apuntè
+    - apuntès o apuntères
+    - apuntèc
+    - apuntèrem
+    - apuntèretz
+    - apuntèren
+    preterit anterior:
+    - auí apuntat
+    - auís apuntat
+    - auec apuntat
+    - auérem apuntat
+    - auéretz apuntat
+    - auren apuntat
+    futur:
+    - apuntarè
+    - apuntaràs
+    - apuntarà
+    - apuntaram
+    - apuntaratz
+    - apuntaràn
+    futur anterior:
+    - aurè apuntat
+    - auràs apuntat
+    - aurà apuntat
+    - aurem apuntat
+    - auretz apuntat
+    - auràn apuntat
+  subjunctiu:
+    present:
+    - apuntaria
+    - apuntaries
+    - apuntarie
+    - apuntaríem
+    - apuntaríetz
+    - apuntarien
+    passat compausat:
+    - auria apuntat
+    - auries apuntat
+    - aurie apuntat
+    - auríem apuntat
+    - auríetz apuntat
+    - aurien apuntat
+  imperatiu:
+    present:
+    - apunta
+    - apuntes
+    - apunte
+    - apuntem
+    - apuntetz
+    - apunten
+    passat compausat:
+    - aja apuntat
+    - ages apuntat
+    - age apuntat
+    - ajam apuntat
+    - ajatz apuntat
+    - agen apuntat
+    imperfècte:
+    - apuntèssa
+    - apuntèsses
+    - apuntèsse
+    - apuntèssem
+    - apuntèssetz
+    - apuntèssen
+    plus-que-perfècte:
+    - auessa apuntat
+    - auesses apuntat
+    - auesse apuntat
+    - auéssem apuntat
+    - auéssetz apuntat
+    - auessen apuntat
+notes: ''

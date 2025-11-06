@@ -1,0 +1,105 @@
+verb: hilar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - hili
+    - hiles
+    - hile
+    - hilam
+    - hilatz
+    - hilen
+    passat compausat:
+    - è hilat
+    - as hilat
+    - a hilat
+    - auem hilat
+    - auetz hilat
+    - an hilat
+    imperfècte:
+    - hilaua o hilava
+    - hilaues o hilaves
+    - hilaue o hilave
+    - hilàuem o hilàvem
+    - hilàuetz o hilàvetz
+    - hilauen o hilaven
+    plus-que-perfècte:
+    - auia hilat
+    - auies hilat
+    - auie hilat
+    - auíem hilat
+    - auíetz hilat
+    - auien hilat
+    preterit:
+    - hilè
+    - hilès o hilères
+    - hilèc
+    - hilèrem
+    - hilèretz
+    - hilèren
+    preterit anterior:
+    - auí hilat
+    - auís hilat
+    - auec hilat
+    - auérem hilat
+    - auéretz hilat
+    - auren hilat
+    futur:
+    - hilarè
+    - hilaràs
+    - hilarà
+    - hilaram
+    - hilaratz
+    - hilaràn
+    futur anterior:
+    - aurè hilat
+    - auràs hilat
+    - aurà hilat
+    - aurem hilat
+    - auretz hilat
+    - auràn hilat
+  subjunctiu:
+    present:
+    - hilaria
+    - hilaries
+    - hilarie
+    - hilaríem
+    - hilaríetz
+    - hilarien
+    passat compausat:
+    - auria hilat
+    - auries hilat
+    - aurie hilat
+    - auríem hilat
+    - auríetz hilat
+    - aurien hilat
+  imperatiu:
+    present:
+    - hila
+    - hiles
+    - hile
+    - hilem
+    - hiletz
+    - hilen
+    passat compausat:
+    - aja hilat
+    - ages hilat
+    - age hilat
+    - ajam hilat
+    - ajatz hilat
+    - agen hilat
+    imperfècte:
+    - hilèssa
+    - hilèsses
+    - hilèsse
+    - hilèssem
+    - hilèssetz
+    - hilèssen
+    plus-que-perfècte:
+    - auessa hilat
+    - auesses hilat
+    - auesse hilat
+    - auéssem hilat
+    - auéssetz hilat
+    - auessen hilat
+notes: ''

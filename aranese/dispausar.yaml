@@ -1,0 +1,105 @@
+verb: dispausar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - dispausi
+    - dispauses
+    - dispause
+    - dispausam
+    - dispausatz
+    - dispausen
+    passat compausat:
+    - è dispausat
+    - as dispausat
+    - a dispausat
+    - auem dispausat
+    - auetz dispausat
+    - an dispausat
+    imperfècte:
+    - dispausaua o dispausava
+    - dispausaues o dispausaves
+    - dispausaue o dispausave
+    - dispausàuem o dispausàvem
+    - dispausàuetz o dispausàvetz
+    - dispausauen o dispausaven
+    plus-que-perfècte:
+    - auia dispausat
+    - auies dispausat
+    - auie dispausat
+    - auíem dispausat
+    - auíetz dispausat
+    - auien dispausat
+    preterit:
+    - dispausè
+    - dispausès o dispausères
+    - dispausèc
+    - dispausèrem
+    - dispausèretz
+    - dispausèren
+    preterit anterior:
+    - auí dispausat
+    - auís dispausat
+    - auec dispausat
+    - auérem dispausat
+    - auéretz dispausat
+    - auren dispausat
+    futur:
+    - dispausarè
+    - dispausaràs
+    - dispausarà
+    - dispausaram
+    - dispausaratz
+    - dispausaràn
+    futur anterior:
+    - aurè dispausat
+    - auràs dispausat
+    - aurà dispausat
+    - aurem dispausat
+    - auretz dispausat
+    - auràn dispausat
+  subjunctiu:
+    present:
+    - dispausaria
+    - dispausaries
+    - dispausarie
+    - dispausaríem
+    - dispausaríetz
+    - dispausarien
+    passat compausat:
+    - auria dispausat
+    - auries dispausat
+    - aurie dispausat
+    - auríem dispausat
+    - auríetz dispausat
+    - aurien dispausat
+  imperatiu:
+    present:
+    - dispausa
+    - dispauses
+    - dispause
+    - dispausem
+    - dispausetz
+    - dispausen
+    passat compausat:
+    - aja dispausat
+    - ages dispausat
+    - age dispausat
+    - ajam dispausat
+    - ajatz dispausat
+    - agen dispausat
+    imperfècte:
+    - dispausèssa
+    - dispausèsses
+    - dispausèsse
+    - dispausèssem
+    - dispausèssetz
+    - dispausèssen
+    plus-que-perfècte:
+    - auessa dispausat
+    - auesses dispausat
+    - auesse dispausat
+    - auéssem dispausat
+    - auéssetz dispausat
+    - auessen dispausat
+notes: ''

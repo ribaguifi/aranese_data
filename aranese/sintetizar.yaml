@@ -1,0 +1,105 @@
+verb: sintetizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - sintetizi
+    - sintetizes
+    - sintetize
+    - sintetizam
+    - sintetizatz
+    - sintetizen
+    passat compausat:
+    - è sintetizat
+    - as sintetizat
+    - a sintetizat
+    - auem sintetizat
+    - auetz sintetizat
+    - an sintetizat
+    imperfècte:
+    - sintetizaua o sintetizava
+    - sintetizaues o sintetizaves
+    - sintetizaue o sintetizave
+    - sintetizàuem o sintetizàvem
+    - sintetizàuetz o sintetizàvetz
+    - sintetizauen o sintetizaven
+    plus-que-perfècte:
+    - auia sintetizat
+    - auies sintetizat
+    - auie sintetizat
+    - auíem sintetizat
+    - auíetz sintetizat
+    - auien sintetizat
+    preterit:
+    - sintetizè
+    - sintetizès o sintetizères
+    - sintetizèc
+    - sintetizèrem
+    - sintetizèretz
+    - sintetizèren
+    preterit anterior:
+    - auí sintetizat
+    - auís sintetizat
+    - auec sintetizat
+    - auérem sintetizat
+    - auéretz sintetizat
+    - auren sintetizat
+    futur:
+    - sintetizarè
+    - sintetizaràs
+    - sintetizarà
+    - sintetizaram
+    - sintetizaratz
+    - sintetizaràn
+    futur anterior:
+    - aurè sintetizat
+    - auràs sintetizat
+    - aurà sintetizat
+    - aurem sintetizat
+    - auretz sintetizat
+    - auràn sintetizat
+  subjunctiu:
+    present:
+    - sintetizaria
+    - sintetizaries
+    - sintetizarie
+    - sintetizaríem
+    - sintetizaríetz
+    - sintetizarien
+    passat compausat:
+    - auria sintetizat
+    - auries sintetizat
+    - aurie sintetizat
+    - auríem sintetizat
+    - auríetz sintetizat
+    - aurien sintetizat
+  imperatiu:
+    present:
+    - sintetiza
+    - sintetizes
+    - sintetize
+    - sintetizem
+    - sintetizetz
+    - sintetizen
+    passat compausat:
+    - aja sintetizat
+    - ages sintetizat
+    - age sintetizat
+    - ajam sintetizat
+    - ajatz sintetizat
+    - agen sintetizat
+    imperfècte:
+    - sintetizèssa
+    - sintetizèsses
+    - sintetizèsse
+    - sintetizèssem
+    - sintetizèssetz
+    - sintetizèssen
+    plus-que-perfècte:
+    - auessa sintetizat
+    - auesses sintetizat
+    - auesse sintetizat
+    - auéssem sintetizat
+    - auéssetz sintetizat
+    - auessen sintetizat
+notes: ''

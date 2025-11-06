@@ -1,0 +1,105 @@
+verb: tapissar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - tapissi
+    - tapisses
+    - tapisse
+    - tapissam
+    - tapissatz
+    - tapissen
+    passat compausat:
+    - è tapissat
+    - as tapissat
+    - a tapissat
+    - auem tapissat
+    - auetz tapissat
+    - an tapissat
+    imperfècte:
+    - tapissaua o tapissava
+    - tapissaues o tapissaves
+    - tapissaue o tapissave
+    - tapissàuem o tapissàvem
+    - tapissàuetz o tapissàvetz
+    - tapissauen o tapissaven
+    plus-que-perfècte:
+    - auia tapissat
+    - auies tapissat
+    - auie tapissat
+    - auíem tapissat
+    - auíetz tapissat
+    - auien tapissat
+    preterit:
+    - tapissè
+    - tapissès o tapissères
+    - tapissèc
+    - tapissèrem
+    - tapissèretz
+    - tapissèren
+    preterit anterior:
+    - auí tapissat
+    - auís tapissat
+    - auec tapissat
+    - auérem tapissat
+    - auéretz tapissat
+    - auren tapissat
+    futur:
+    - tapissarè
+    - tapissaràs
+    - tapissarà
+    - tapissaram
+    - tapissaratz
+    - tapissaràn
+    futur anterior:
+    - aurè tapissat
+    - auràs tapissat
+    - aurà tapissat
+    - aurem tapissat
+    - auretz tapissat
+    - auràn tapissat
+  subjunctiu:
+    present:
+    - tapissaria
+    - tapissaries
+    - tapissarie
+    - tapissaríem
+    - tapissaríetz
+    - tapissarien
+    passat compausat:
+    - auria tapissat
+    - auries tapissat
+    - aurie tapissat
+    - auríem tapissat
+    - auríetz tapissat
+    - aurien tapissat
+  imperatiu:
+    present:
+    - tapissa
+    - tapisses
+    - tapisse
+    - tapissem
+    - tapissetz
+    - tapissen
+    passat compausat:
+    - aja tapissat
+    - ages tapissat
+    - age tapissat
+    - ajam tapissat
+    - ajatz tapissat
+    - agen tapissat
+    imperfècte:
+    - tapissèssa
+    - tapissèsses
+    - tapissèsse
+    - tapissèssem
+    - tapissèssetz
+    - tapissèssen
+    plus-que-perfècte:
+    - auessa tapissat
+    - auesses tapissat
+    - auesse tapissat
+    - auéssem tapissat
+    - auéssetz tapissat
+    - auessen tapissat
+notes: ''

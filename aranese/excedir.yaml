@@ -1,0 +1,105 @@
+verb: excedir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - excedisqui
+    - excedisses
+    - excedís
+    - excedim
+    - exceditz
+    - excedissen
+    passat compausat:
+    - è excedit
+    - as excedit
+    - a excedit
+    - auem excedit
+    - auetz excedit
+    - an excedit
+    imperfècte:
+    - excedia o excediva
+    - excedies o excedives
+    - excedie o excedive
+    - excedíem o excedívem
+    - excedíetz o excedívetz
+    - excedien o excediven
+    plus-que-perfècte:
+    - auia excedit
+    - auies excedit
+    - auie excedit
+    - auíem excedit
+    - auíetz excedit
+    - auien excedit
+    preterit:
+    - excedí
+    - excedís o excedires
+    - excedic
+    - excedírem
+    - excedíretz
+    - excediren
+    preterit anterior:
+    - auí excedit
+    - auís excedit
+    - auec excedit
+    - auérem excedit
+    - auéretz excedit
+    - auren excedit
+    futur:
+    - excedirè
+    - excediràs
+    - excedirà
+    - excediram
+    - excediratz
+    - excediràn
+    futur anterior:
+    - aurè excedit
+    - auràs excedit
+    - aurà excedit
+    - aurem excedit
+    - auretz excedit
+    - auràn excedit
+  subjunctiu:
+    present:
+    - excediria
+    - excediries
+    - excedirie
+    - excediríem
+    - excediríetz
+    - excedirien
+    passat compausat:
+    - auria excedit
+    - auries excedit
+    - aurie excedit
+    - auríem excedit
+    - auríetz excedit
+    - aurien excedit
+  imperatiu:
+    present:
+    - excedisca
+    - excedisques
+    - excedisque
+    - excedigam
+    - excedigatz
+    - excedisquen
+    passat compausat:
+    - aja excedit
+    - ages excedit
+    - age excedit
+    - ajam excedit
+    - ajatz excedit
+    - agen excedit
+    imperfècte:
+    - excedissa
+    - excedisses
+    - excedisse
+    - excedíssem
+    - excedíssetz
+    - excedissen
+    plus-que-perfècte:
+    - auessa excedit
+    - auesses excedit
+    - auesse excedit
+    - auéssem excedit
+    - auéssetz excedit
+    - auessen excedit
+notes: ''

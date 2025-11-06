@@ -1,0 +1,105 @@
+verb: delatar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - delati
+    - delates
+    - delate
+    - delatam
+    - delatatz
+    - delaten
+    passat compausat:
+    - è delatat
+    - as delatat
+    - a delatat
+    - auem delatat
+    - auetz delatat
+    - an delatat
+    imperfècte:
+    - delataua o delatava
+    - delataues o delataves
+    - delataue o delatave
+    - delatàuem o delatàvem
+    - delatàuetz o delatàvetz
+    - delatauen o delataven
+    plus-que-perfècte:
+    - auia delatat
+    - auies delatat
+    - auie delatat
+    - auíem delatat
+    - auíetz delatat
+    - auien delatat
+    preterit:
+    - delatè
+    - delatès o delatères
+    - delatèc
+    - delatèrem
+    - delatèretz
+    - delatèren
+    preterit anterior:
+    - auí delatat
+    - auís delatat
+    - auec delatat
+    - auérem delatat
+    - auéretz delatat
+    - auren delatat
+    futur:
+    - delatarè
+    - delataràs
+    - delatarà
+    - delataram
+    - delataratz
+    - delataràn
+    futur anterior:
+    - aurè delatat
+    - auràs delatat
+    - aurà delatat
+    - aurem delatat
+    - auretz delatat
+    - auràn delatat
+  subjunctiu:
+    present:
+    - delataria
+    - delataries
+    - delatarie
+    - delataríem
+    - delataríetz
+    - delatarien
+    passat compausat:
+    - auria delatat
+    - auries delatat
+    - aurie delatat
+    - auríem delatat
+    - auríetz delatat
+    - aurien delatat
+  imperatiu:
+    present:
+    - delata
+    - delates
+    - delate
+    - delatem
+    - delatetz
+    - delaten
+    passat compausat:
+    - aja delatat
+    - ages delatat
+    - age delatat
+    - ajam delatat
+    - ajatz delatat
+    - agen delatat
+    imperfècte:
+    - delatèssa
+    - delatèsses
+    - delatèsse
+    - delatèssem
+    - delatèssetz
+    - delatèssen
+    plus-que-perfècte:
+    - auessa delatat
+    - auesses delatat
+    - auesse delatat
+    - auéssem delatat
+    - auéssetz delatat
+    - auessen delatat
+notes: ''

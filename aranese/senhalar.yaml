@@ -1,0 +1,105 @@
+verb: senhalar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - senhali
+    - senhales
+    - senhale
+    - senhalam
+    - senhalatz
+    - senhalen
+    passat compausat:
+    - è senhalat
+    - as senhalat
+    - a senhalat
+    - auem senhalat
+    - auetz senhalat
+    - an senhalat
+    imperfècte:
+    - senhalaua o senhalava
+    - senhalaues o senhalaves
+    - senhalaue o senhalave
+    - senhalàuem o senhalàvem
+    - senhalàuetz o senhalàvetz
+    - senhalauen o senhalaven
+    plus-que-perfècte:
+    - auia senhalat
+    - auies senhalat
+    - auie senhalat
+    - auíem senhalat
+    - auíetz senhalat
+    - auien senhalat
+    preterit:
+    - senhalè
+    - senhalès o senhalères
+    - senhalèc
+    - senhalèrem
+    - senhalèretz
+    - senhalèren
+    preterit anterior:
+    - auí senhalat
+    - auís senhalat
+    - auec senhalat
+    - auérem senhalat
+    - auéretz senhalat
+    - auren senhalat
+    futur:
+    - senhalarè
+    - senhalaràs
+    - senhalarà
+    - senhalaram
+    - senhalaratz
+    - senhalaràn
+    futur anterior:
+    - aurè senhalat
+    - auràs senhalat
+    - aurà senhalat
+    - aurem senhalat
+    - auretz senhalat
+    - auràn senhalat
+  subjunctiu:
+    present:
+    - senhalaria
+    - senhalaries
+    - senhalarie
+    - senhalaríem
+    - senhalaríetz
+    - senhalarien
+    passat compausat:
+    - auria senhalat
+    - auries senhalat
+    - aurie senhalat
+    - auríem senhalat
+    - auríetz senhalat
+    - aurien senhalat
+  imperatiu:
+    present:
+    - senhala
+    - senhales
+    - senhale
+    - senhalem
+    - senhaletz
+    - senhalen
+    passat compausat:
+    - aja senhalat
+    - ages senhalat
+    - age senhalat
+    - ajam senhalat
+    - ajatz senhalat
+    - agen senhalat
+    imperfècte:
+    - senhalèssa
+    - senhalèsses
+    - senhalèsse
+    - senhalèssem
+    - senhalèssetz
+    - senhalèssen
+    plus-que-perfècte:
+    - auessa senhalat
+    - auesses senhalat
+    - auesse senhalat
+    - auéssem senhalat
+    - auéssetz senhalat
+    - auessen senhalat
+notes: ''

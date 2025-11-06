@@ -1,0 +1,105 @@
+verb: trepanar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - trepani
+    - trepanes
+    - trepane
+    - trepanam
+    - trepanatz
+    - trepanen
+    passat compausat:
+    - è trepanat
+    - as trepanat
+    - a trepanat
+    - auem trepanat
+    - auetz trepanat
+    - an trepanat
+    imperfècte:
+    - trepanaua o trepanava
+    - trepanaues o trepanaves
+    - trepanaue o trepanave
+    - trepanàuem o trepanàvem
+    - trepanàuetz o trepanàvetz
+    - trepanauen o trepanaven
+    plus-que-perfècte:
+    - auia trepanat
+    - auies trepanat
+    - auie trepanat
+    - auíem trepanat
+    - auíetz trepanat
+    - auien trepanat
+    preterit:
+    - trepanè
+    - trepanès o trepanères
+    - trepanèc
+    - trepanèrem
+    - trepanèretz
+    - trepanèren
+    preterit anterior:
+    - auí trepanat
+    - auís trepanat
+    - auec trepanat
+    - auérem trepanat
+    - auéretz trepanat
+    - auren trepanat
+    futur:
+    - trepanarè
+    - trepanaràs
+    - trepanarà
+    - trepanaram
+    - trepanaratz
+    - trepanaràn
+    futur anterior:
+    - aurè trepanat
+    - auràs trepanat
+    - aurà trepanat
+    - aurem trepanat
+    - auretz trepanat
+    - auràn trepanat
+  subjunctiu:
+    present:
+    - trepanaria
+    - trepanaries
+    - trepanarie
+    - trepanaríem
+    - trepanaríetz
+    - trepanarien
+    passat compausat:
+    - auria trepanat
+    - auries trepanat
+    - aurie trepanat
+    - auríem trepanat
+    - auríetz trepanat
+    - aurien trepanat
+  imperatiu:
+    present:
+    - trepana
+    - trepanes
+    - trepane
+    - trepanem
+    - trepanetz
+    - trepanen
+    passat compausat:
+    - aja trepanat
+    - ages trepanat
+    - age trepanat
+    - ajam trepanat
+    - ajatz trepanat
+    - agen trepanat
+    imperfècte:
+    - trepanèssa
+    - trepanèsses
+    - trepanèsse
+    - trepanèssem
+    - trepanèssetz
+    - trepanèssen
+    plus-que-perfècte:
+    - auessa trepanat
+    - auesses trepanat
+    - auesse trepanat
+    - auéssem trepanat
+    - auéssetz trepanat
+    - auessen trepanat
+notes: ''

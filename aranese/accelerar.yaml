@@ -1,0 +1,105 @@
+verb: accelerar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - accelèri
+    - accelères
+    - accelère
+    - acceleram
+    - acceleratz
+    - accelèren
+    passat compausat:
+    - è accelerat
+    - as accelerat
+    - a accelerat
+    - auem accelerat
+    - auetz accelerat
+    - an accelerat
+    imperfècte:
+    - acceleraua o accelerava
+    - acceleraues o acceleraves
+    - acceleraue o accelerave
+    - acceleràuem o acceleràvem
+    - acceleràuetz o acceleràvetz
+    - accelerauen o acceleraven
+    plus-que-perfècte:
+    - auia accelerat
+    - auies accelerat
+    - auie accelerat
+    - auíem accelerat
+    - auíetz accelerat
+    - auien accelerat
+    preterit:
+    - accelerè
+    - accelerès o accelerères
+    - accelerèc
+    - accelerèrem
+    - accelerèretz
+    - accelerèren
+    preterit anterior:
+    - auí accelerat
+    - auís accelerat
+    - auec accelerat
+    - auérem accelerat
+    - auéretz accelerat
+    - auren accelerat
+    futur:
+    - accelerarè
+    - acceleraràs
+    - accelerarà
+    - acceleraram
+    - acceleraratz
+    - acceleraràn
+    futur anterior:
+    - aurè accelerat
+    - auràs accelerat
+    - aurà accelerat
+    - aurem accelerat
+    - auretz accelerat
+    - auràn accelerat
+  subjunctiu:
+    present:
+    - acceleraria
+    - acceleraries
+    - accelerarie
+    - acceleraríem
+    - acceleraríetz
+    - accelerarien
+    passat compausat:
+    - auria accelerat
+    - auries accelerat
+    - aurie accelerat
+    - auríem accelerat
+    - auríetz accelerat
+    - aurien accelerat
+  imperatiu:
+    present:
+    - accelèra
+    - accelères
+    - accelère
+    - accelerem
+    - acceleretz
+    - accelèren
+    passat compausat:
+    - aja accelerat
+    - ages accelerat
+    - age accelerat
+    - ajam accelerat
+    - ajatz accelerat
+    - agen accelerat
+    imperfècte:
+    - accelerèssa
+    - accelerèsses
+    - accelerèsse
+    - accelerèssem
+    - accelerèssetz
+    - accelerèssen
+    plus-que-perfècte:
+    - auessa accelerat
+    - auesses accelerat
+    - auesse accelerat
+    - auéssem accelerat
+    - auéssetz accelerat
+    - auessen accelerat
+notes: ''

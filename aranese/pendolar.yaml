@@ -1,0 +1,105 @@
+verb: pendolar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pendoli
+    - pendoles
+    - pendole
+    - pendolam
+    - pendolatz
+    - pendolen
+    passat compausat:
+    - è pendolat
+    - as pendolat
+    - a pendolat
+    - auem pendolat
+    - auetz pendolat
+    - an pendolat
+    imperfècte:
+    - pendolaua o pendolava
+    - pendolaues o pendolaves
+    - pendolaue o pendolave
+    - pendolàuem o pendolàvem
+    - pendolàuetz o pendolàvetz
+    - pendolauen o pendolaven
+    plus-que-perfècte:
+    - auia pendolat
+    - auies pendolat
+    - auie pendolat
+    - auíem pendolat
+    - auíetz pendolat
+    - auien pendolat
+    preterit:
+    - pendolè
+    - pendolès o pendolères
+    - pendolèc
+    - pendolèrem
+    - pendolèretz
+    - pendolèren
+    preterit anterior:
+    - auí pendolat
+    - auís pendolat
+    - auec pendolat
+    - auérem pendolat
+    - auéretz pendolat
+    - auren pendolat
+    futur:
+    - pendolarè
+    - pendolaràs
+    - pendolarà
+    - pendolaram
+    - pendolaratz
+    - pendolaràn
+    futur anterior:
+    - aurè pendolat
+    - auràs pendolat
+    - aurà pendolat
+    - aurem pendolat
+    - auretz pendolat
+    - auràn pendolat
+  subjunctiu:
+    present:
+    - pendolaria
+    - pendolaries
+    - pendolarie
+    - pendolaríem
+    - pendolaríetz
+    - pendolarien
+    passat compausat:
+    - auria pendolat
+    - auries pendolat
+    - aurie pendolat
+    - auríem pendolat
+    - auríetz pendolat
+    - aurien pendolat
+  imperatiu:
+    present:
+    - pendola
+    - pendoles
+    - pendole
+    - pendolem
+    - pendoletz
+    - pendolen
+    passat compausat:
+    - aja pendolat
+    - ages pendolat
+    - age pendolat
+    - ajam pendolat
+    - ajatz pendolat
+    - agen pendolat
+    imperfècte:
+    - pendolèssa
+    - pendolèsses
+    - pendolèsse
+    - pendolèssem
+    - pendolèssetz
+    - pendolèssen
+    plus-que-perfècte:
+    - auessa pendolat
+    - auesses pendolat
+    - auesse pendolat
+    - auéssem pendolat
+    - auéssetz pendolat
+    - auessen pendolat
+notes: ''

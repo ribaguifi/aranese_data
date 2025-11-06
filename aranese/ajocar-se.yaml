@@ -1,0 +1,105 @@
+verb: ajocar-se
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - m' ajoqui
+    - t' ajoques
+    - s' ajoque
+    - mos ajocam
+    - vos ajocatz
+    - s' ajoquen
+    passat compausat:
+    - m' è ajocat
+    - t' as ajocat
+    - s' a ajocat
+    - mos auem ajocat
+    - vos auetz ajocat
+    - s' an ajocat
+    imperfècte:
+    - m' ajocaua o ajocava
+    - t' ajocaues o ajocaves
+    - s' ajocaue o ajocave
+    - mos ajocàuem o ajocàvem
+    - vos ajocàuetz o ajocàvetz
+    - s' ajocauen o ajocaven
+    plus-que-perfècte:
+    - m' auia ajocat
+    - t' auies ajocat
+    - s' auie ajocat
+    - mos auíem ajocat
+    - vos auíetz ajocat
+    - s' auien ajocat
+    preterit:
+    - m' ajoquè
+    - t' ajoquès o ajoquères
+    - s' ajoquèc
+    - mos ajoquèrem
+    - vos ajoquèretz
+    - s' ajoquèren
+    preterit anterior:
+    - m' auí ajocat
+    - t' auís ajocat
+    - s' auec ajocat
+    - mos auérem ajocat
+    - vos auéretz ajocat
+    - s' auren ajocat
+    futur:
+    - m' ajocarè
+    - t' ajocaràs
+    - s' ajocarà
+    - mos ajocaram
+    - vos ajocaratz
+    - s' ajocaràn
+    futur anterior:
+    - m' aurè ajocat
+    - t' auràs ajocat
+    - s' aurà ajocat
+    - mos aurem ajocat
+    - vos auretz ajocat
+    - s' auràn ajocat
+  subjunctiu:
+    present:
+    - m' ajocaria
+    - t' ajocaries
+    - s' ajocarie
+    - mos ajocaríem
+    - vos ajocaríetz
+    - s' ajocarien
+    passat compausat:
+    - m' auria ajocat
+    - t' auries ajocat
+    - s' aurie ajocat
+    - mos auríem ajocat
+    - vos auríetz ajocat
+    - s' aurien ajocat
+  imperatiu:
+    present:
+    - m' ajoca
+    - t' ajoques
+    - s' ajoque
+    - mos ajoquem
+    - vos ajoquetz
+    - s' ajoquen
+    passat compausat:
+    - m' aja ajocat
+    - t' ages ajocat
+    - s' age ajocat
+    - mos ajam ajocat
+    - vos ajatz ajocat
+    - s' agen ajocat
+    imperfècte:
+    - m' ajoquèssa
+    - t' ajoquèsses
+    - s' ajoquèsse
+    - mos ajoquèssem
+    - vos ajoquèssetz
+    - s' ajoquèssen
+    plus-que-perfècte:
+    - m' auessa ajocat
+    - t' auesses ajocat
+    - s' auesse ajocat
+    - mos auéssem ajocat
+    - vos auéssetz ajocat
+    - s' auessen ajocat
+notes: ''

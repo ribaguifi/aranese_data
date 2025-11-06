@@ -1,0 +1,105 @@
+verb: degradar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - degradi
+    - degrades
+    - degrade
+    - degradam
+    - degradatz
+    - degraden
+    passat compausat:
+    - è degradat
+    - as degradat
+    - a degradat
+    - auem degradat
+    - auetz degradat
+    - an degradat
+    imperfècte:
+    - degradaua o degradava
+    - degradaues o degradaves
+    - degradaue o degradave
+    - degradàuem o degradàvem
+    - degradàuetz o degradàvetz
+    - degradauen o degradaven
+    plus-que-perfècte:
+    - auia degradat
+    - auies degradat
+    - auie degradat
+    - auíem degradat
+    - auíetz degradat
+    - auien degradat
+    preterit:
+    - degradè
+    - degradès o degradères
+    - degradèc
+    - degradèrem
+    - degradèretz
+    - degradèren
+    preterit anterior:
+    - auí degradat
+    - auís degradat
+    - auec degradat
+    - auérem degradat
+    - auéretz degradat
+    - auren degradat
+    futur:
+    - degradarè
+    - degradaràs
+    - degradarà
+    - degradaram
+    - degradaratz
+    - degradaràn
+    futur anterior:
+    - aurè degradat
+    - auràs degradat
+    - aurà degradat
+    - aurem degradat
+    - auretz degradat
+    - auràn degradat
+  subjunctiu:
+    present:
+    - degradaria
+    - degradaries
+    - degradarie
+    - degradaríem
+    - degradaríetz
+    - degradarien
+    passat compausat:
+    - auria degradat
+    - auries degradat
+    - aurie degradat
+    - auríem degradat
+    - auríetz degradat
+    - aurien degradat
+  imperatiu:
+    present:
+    - degrada
+    - degrades
+    - degrade
+    - degradem
+    - degradetz
+    - degraden
+    passat compausat:
+    - aja degradat
+    - ages degradat
+    - age degradat
+    - ajam degradat
+    - ajatz degradat
+    - agen degradat
+    imperfècte:
+    - degradèssa
+    - degradèsses
+    - degradèsse
+    - degradèssem
+    - degradèssetz
+    - degradèssen
+    plus-que-perfècte:
+    - auessa degradat
+    - auesses degradat
+    - auesse degradat
+    - auéssem degradat
+    - auéssetz degradat
+    - auessen degradat
+notes: ''

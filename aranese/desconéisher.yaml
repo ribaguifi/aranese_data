@@ -1,0 +1,105 @@
+verb: desconéisher
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desconeishi
+    - desconeishes
+    - desconeish
+    - desconeishem
+    - desconeishetz
+    - desconeishen
+    passat compausat:
+    - è desconeishut o desconegut
+    - as desconeishut o desconegut
+    - a desconeishut o desconegut
+    - auem desconeishut o desconegut
+    - auetz desconeishut o desconegut
+    - an desconeishut o desconegut
+    imperfècte:
+    - desconeishia o desconeisheva
+    - desconeishies o desconeisheves
+    - desconeishie o desconeisheve
+    - desconeishíem o desconeishévem
+    - desconeishíetz o desconeishévetz
+    - desconeishien o desconeisheven
+    plus-que-perfècte:
+    - auia desconeishut o desconegut
+    - auies desconeishut o desconegut
+    - auie desconeishut o desconegut
+    - auíem desconeishut o desconegut
+    - auíetz desconeishut o desconegut
+    - auien desconeishut o desconegut
+    preterit:
+    - desconeishí
+    - desconeishís o desconeisheres
+    - desconeishec
+    - desconeishérem
+    - desconeishéretz
+    - desconeisheren
+    preterit anterior:
+    - auí desconeishut o desconegut
+    - auís desconeishut o desconegut
+    - auec desconeishut o desconegut
+    - auérem desconeishut o desconegut
+    - auéretz desconeishut o desconegut
+    - auren desconeishut o desconegut
+    futur:
+    - desconeisherè
+    - desconeisheràs
+    - desconeisherà
+    - desconeisheram
+    - desconeisheratz
+    - desconeisheràn
+    futur anterior:
+    - aurè desconeishut o desconegut
+    - auràs desconeishut o desconegut
+    - aurà desconeishut o desconegut
+    - aurem desconeishut o desconegut
+    - auretz desconeishut o desconegut
+    - auràn desconeishut o desconegut
+  subjunctiu:
+    present:
+    - desconeisheria
+    - desconeisheries
+    - desconeisherie
+    - desconeisheríem
+    - desconeisheríetz
+    - desconeisherien
+    passat compausat:
+    - auria desconeishut o desconegut
+    - auries desconeishut o desconegut
+    - aurie desconeishut o desconegut
+    - auríem desconeishut o desconegut
+    - auríetz desconeishut o desconegut
+    - aurien desconeishut o desconegut
+  imperatiu:
+    present:
+    - desconeisha
+    - desconeishes
+    - desconeishe
+    - desconeisham
+    - desconeishatz
+    - desconeishen
+    passat compausat:
+    - aja desconeishut o desconegut
+    - ages desconeishut o desconegut
+    - age desconeishut o desconegut
+    - ajam desconeishut o desconegut
+    - ajatz desconeishut o desconegut
+    - agen desconeishut o desconegut
+    imperfècte:
+    - desconeishessa
+    - desconeishesses
+    - desconeishesse
+    - desconeishéssem
+    - desconeishéssetz
+    - desconeishessen
+    plus-que-perfècte:
+    - auessa desconeishut o desconegut
+    - auesses desconeishut o desconegut
+    - auesse desconeishut o desconegut
+    - auéssem desconeishut o desconegut
+    - auéssetz desconeishut o desconegut
+    - auessen desconeishut o desconegut
+notes: ''

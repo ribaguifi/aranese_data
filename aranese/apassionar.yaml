@@ -1,0 +1,105 @@
+verb: apassionar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - apassioni
+    - apassiones
+    - apassione
+    - apassionam
+    - apassionatz
+    - apassionen
+    passat compausat:
+    - è apassionat
+    - as apassionat
+    - a apassionat
+    - auem apassionat
+    - auetz apassionat
+    - an apassionat
+    imperfècte:
+    - apassionaua o apassionava
+    - apassionaues o apassionaves
+    - apassionaue o apassionave
+    - apassionàuem o apassionàvem
+    - apassionàuetz o apassionàvetz
+    - apassionauen o apassionaven
+    plus-que-perfècte:
+    - auia apassionat
+    - auies apassionat
+    - auie apassionat
+    - auíem apassionat
+    - auíetz apassionat
+    - auien apassionat
+    preterit:
+    - apassionè
+    - apassionès o apassionères
+    - apassionèc
+    - apassionèrem
+    - apassionèretz
+    - apassionèren
+    preterit anterior:
+    - auí apassionat
+    - auís apassionat
+    - auec apassionat
+    - auérem apassionat
+    - auéretz apassionat
+    - auren apassionat
+    futur:
+    - apassionarè
+    - apassionaràs
+    - apassionarà
+    - apassionaram
+    - apassionaratz
+    - apassionaràn
+    futur anterior:
+    - aurè apassionat
+    - auràs apassionat
+    - aurà apassionat
+    - aurem apassionat
+    - auretz apassionat
+    - auràn apassionat
+  subjunctiu:
+    present:
+    - apassionaria
+    - apassionaries
+    - apassionarie
+    - apassionaríem
+    - apassionaríetz
+    - apassionarien
+    passat compausat:
+    - auria apassionat
+    - auries apassionat
+    - aurie apassionat
+    - auríem apassionat
+    - auríetz apassionat
+    - aurien apassionat
+  imperatiu:
+    present:
+    - apassiona
+    - apassiones
+    - apassione
+    - apassionem
+    - apassionetz
+    - apassionen
+    passat compausat:
+    - aja apassionat
+    - ages apassionat
+    - age apassionat
+    - ajam apassionat
+    - ajatz apassionat
+    - agen apassionat
+    imperfècte:
+    - apassionèssa
+    - apassionèsses
+    - apassionèsse
+    - apassionèssem
+    - apassionèssetz
+    - apassionèssen
+    plus-que-perfècte:
+    - auessa apassionat
+    - auesses apassionat
+    - auesse apassionat
+    - auéssem apassionat
+    - auéssetz apassionat
+    - auessen apassionat
+notes: ''

@@ -1,0 +1,105 @@
+verb: regularizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - regularizi
+    - regularizes
+    - regularize
+    - regularizam
+    - regularizatz
+    - regularizen
+    passat compausat:
+    - è regularizat
+    - as regularizat
+    - a regularizat
+    - auem regularizat
+    - auetz regularizat
+    - an regularizat
+    imperfècte:
+    - regularizaua o regularizava
+    - regularizaues o regularizaves
+    - regularizaue o regularizave
+    - regularizàuem o regularizàvem
+    - regularizàuetz o regularizàvetz
+    - regularizauen o regularizaven
+    plus-que-perfècte:
+    - auia regularizat
+    - auies regularizat
+    - auie regularizat
+    - auíem regularizat
+    - auíetz regularizat
+    - auien regularizat
+    preterit:
+    - regularizè
+    - regularizès o regularizères
+    - regularizèc
+    - regularizèrem
+    - regularizèretz
+    - regularizèren
+    preterit anterior:
+    - auí regularizat
+    - auís regularizat
+    - auec regularizat
+    - auérem regularizat
+    - auéretz regularizat
+    - auren regularizat
+    futur:
+    - regularizarè
+    - regularizaràs
+    - regularizarà
+    - regularizaram
+    - regularizaratz
+    - regularizaràn
+    futur anterior:
+    - aurè regularizat
+    - auràs regularizat
+    - aurà regularizat
+    - aurem regularizat
+    - auretz regularizat
+    - auràn regularizat
+  subjunctiu:
+    present:
+    - regularizaria
+    - regularizaries
+    - regularizarie
+    - regularizaríem
+    - regularizaríetz
+    - regularizarien
+    passat compausat:
+    - auria regularizat
+    - auries regularizat
+    - aurie regularizat
+    - auríem regularizat
+    - auríetz regularizat
+    - aurien regularizat
+  imperatiu:
+    present:
+    - regulariza
+    - regularizes
+    - regularize
+    - regularizem
+    - regularizetz
+    - regularizen
+    passat compausat:
+    - aja regularizat
+    - ages regularizat
+    - age regularizat
+    - ajam regularizat
+    - ajatz regularizat
+    - agen regularizat
+    imperfècte:
+    - regularizèssa
+    - regularizèsses
+    - regularizèsse
+    - regularizèssem
+    - regularizèssetz
+    - regularizèssen
+    plus-que-perfècte:
+    - auessa regularizat
+    - auesses regularizat
+    - auesse regularizat
+    - auéssem regularizat
+    - auéssetz regularizat
+    - auessen regularizat
+notes: ''

@@ -1,0 +1,105 @@
+verb: otratjar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - otratgi
+    - otratges
+    - otratge
+    - otratjam
+    - otratjatz
+    - otratgen
+    passat compausat:
+    - è otratjat
+    - as otratjat
+    - a otratjat
+    - auem otratjat
+    - auetz otratjat
+    - an otratjat
+    imperfècte:
+    - otratjaua o otratjava
+    - otratjaues o otratjaves
+    - otratjaue o otratjave
+    - otratjàuem o otratjàvem
+    - otratjàuetz o otratjàvetz
+    - otratjauen o otratjaven
+    plus-que-perfècte:
+    - auia otratjat
+    - auies otratjat
+    - auie otratjat
+    - auíem otratjat
+    - auíetz otratjat
+    - auien otratjat
+    preterit:
+    - otratgè
+    - otratgès o otratgères
+    - otratgèc
+    - otratgèrem
+    - otratgèretz
+    - otratgèren
+    preterit anterior:
+    - auí otratjat
+    - auís otratjat
+    - auec otratjat
+    - auérem otratjat
+    - auéretz otratjat
+    - auren otratjat
+    futur:
+    - otratjarè
+    - otratjaràs
+    - otratjarà
+    - otratjaram
+    - otratjaratz
+    - otratjaràn
+    futur anterior:
+    - aurè otratjat
+    - auràs otratjat
+    - aurà otratjat
+    - aurem otratjat
+    - auretz otratjat
+    - auràn otratjat
+  subjunctiu:
+    present:
+    - otratjaria
+    - otratjaries
+    - otratjarie
+    - otratjaríem
+    - otratjaríetz
+    - otratjarien
+    passat compausat:
+    - auria otratjat
+    - auries otratjat
+    - aurie otratjat
+    - auríem otratjat
+    - auríetz otratjat
+    - aurien otratjat
+  imperatiu:
+    present:
+    - otratja
+    - otratges
+    - otratge
+    - otratgem
+    - otratgetz
+    - otratgen
+    passat compausat:
+    - aja otratjat
+    - ages otratjat
+    - age otratjat
+    - ajam otratjat
+    - ajatz otratjat
+    - agen otratjat
+    imperfècte:
+    - otratgèssa
+    - otratgèsses
+    - otratgèsse
+    - otratgèssem
+    - otratgèssetz
+    - otratgèssen
+    plus-que-perfècte:
+    - auessa otratjat
+    - auesses otratjat
+    - auesse otratjat
+    - auéssem otratjat
+    - auéssetz otratjat
+    - auessen otratjat
+notes: ''

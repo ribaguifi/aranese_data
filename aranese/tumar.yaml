@@ -1,0 +1,105 @@
+verb: tumar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - tumi
+    - tumes
+    - tume
+    - tumam
+    - tumatz
+    - tumen
+    passat compausat:
+    - è tumat
+    - as tumat
+    - a tumat
+    - auem tumat
+    - auetz tumat
+    - an tumat
+    imperfècte:
+    - tumaua o tumava
+    - tumaues o tumaves
+    - tumaue o tumave
+    - tumàuem o tumàvem
+    - tumàuetz o tumàvetz
+    - tumauen o tumaven
+    plus-que-perfècte:
+    - auia tumat
+    - auies tumat
+    - auie tumat
+    - auíem tumat
+    - auíetz tumat
+    - auien tumat
+    preterit:
+    - tumè
+    - tumès o tumères
+    - tumèc
+    - tumèrem
+    - tumèretz
+    - tumèren
+    preterit anterior:
+    - auí tumat
+    - auís tumat
+    - auec tumat
+    - auérem tumat
+    - auéretz tumat
+    - auren tumat
+    futur:
+    - tumarè
+    - tumaràs
+    - tumarà
+    - tumaram
+    - tumaratz
+    - tumaràn
+    futur anterior:
+    - aurè tumat
+    - auràs tumat
+    - aurà tumat
+    - aurem tumat
+    - auretz tumat
+    - auràn tumat
+  subjunctiu:
+    present:
+    - tumaria
+    - tumaries
+    - tumarie
+    - tumaríem
+    - tumaríetz
+    - tumarien
+    passat compausat:
+    - auria tumat
+    - auries tumat
+    - aurie tumat
+    - auríem tumat
+    - auríetz tumat
+    - aurien tumat
+  imperatiu:
+    present:
+    - tuma
+    - tumes
+    - tume
+    - tumem
+    - tumetz
+    - tumen
+    passat compausat:
+    - aja tumat
+    - ages tumat
+    - age tumat
+    - ajam tumat
+    - ajatz tumat
+    - agen tumat
+    imperfècte:
+    - tumèssa
+    - tumèsses
+    - tumèsse
+    - tumèssem
+    - tumèssetz
+    - tumèssen
+    plus-que-perfècte:
+    - auessa tumat
+    - auesses tumat
+    - auesse tumat
+    - auéssem tumat
+    - auéssetz tumat
+    - auessen tumat
+notes: ''

@@ -1,0 +1,105 @@
+verb: infectar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - infècti
+    - infèctes
+    - infècte
+    - infectam
+    - infectatz
+    - infècten
+    passat compausat:
+    - è infectat
+    - as infectat
+    - a infectat
+    - auem infectat
+    - auetz infectat
+    - an infectat
+    imperfècte:
+    - infectaua o infectava
+    - infectaues o infectaves
+    - infectaue o infectave
+    - infectàuem o infectàvem
+    - infectàuetz o infectàvetz
+    - infectauen o infectaven
+    plus-que-perfècte:
+    - auia infectat
+    - auies infectat
+    - auie infectat
+    - auíem infectat
+    - auíetz infectat
+    - auien infectat
+    preterit:
+    - infectè
+    - infectès o infectères
+    - infectèc
+    - infectèrem
+    - infectèretz
+    - infectèren
+    preterit anterior:
+    - auí infectat
+    - auís infectat
+    - auec infectat
+    - auérem infectat
+    - auéretz infectat
+    - auren infectat
+    futur:
+    - infectarè
+    - infectaràs
+    - infectarà
+    - infectaram
+    - infectaratz
+    - infectaràn
+    futur anterior:
+    - aurè infectat
+    - auràs infectat
+    - aurà infectat
+    - aurem infectat
+    - auretz infectat
+    - auràn infectat
+  subjunctiu:
+    present:
+    - infectaria
+    - infectaries
+    - infectarie
+    - infectaríem
+    - infectaríetz
+    - infectarien
+    passat compausat:
+    - auria infectat
+    - auries infectat
+    - aurie infectat
+    - auríem infectat
+    - auríetz infectat
+    - aurien infectat
+  imperatiu:
+    present:
+    - infècta
+    - infèctes
+    - infècte
+    - infectem
+    - infectetz
+    - infècten
+    passat compausat:
+    - aja infectat
+    - ages infectat
+    - age infectat
+    - ajam infectat
+    - ajatz infectat
+    - agen infectat
+    imperfècte:
+    - infectèssa
+    - infectèsses
+    - infectèsse
+    - infectèssem
+    - infectèssetz
+    - infectèssen
+    plus-que-perfècte:
+    - auessa infectat
+    - auesses infectat
+    - auesse infectat
+    - auéssem infectat
+    - auéssetz infectat
+    - auessen infectat
+notes: ''

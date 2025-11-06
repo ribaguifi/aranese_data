@@ -1,0 +1,105 @@
+verb: tatoar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - tatoï
+    - tatoes
+    - tatoe
+    - tatoam
+    - tatoatz
+    - tatoen
+    passat compausat:
+    - è tatoat
+    - as tatoat
+    - a tatoat
+    - auem tatoat
+    - auetz tatoat
+    - an tatoat
+    imperfècte:
+    - tatoaua o tatoava
+    - tatoaues o tatoaves
+    - tatoaue o tatoave
+    - tatoàuem o tatoàvem
+    - tatoàuetz o tatoàvetz
+    - tatoauen o tatoaven
+    plus-que-perfècte:
+    - auia tatoat
+    - auies tatoat
+    - auie tatoat
+    - auíem tatoat
+    - auíetz tatoat
+    - auien tatoat
+    preterit:
+    - tatoè
+    - tatoès o tatoères
+    - tatoèc
+    - tatoèrem
+    - tatoèretz
+    - tatoèren
+    preterit anterior:
+    - auí tatoat
+    - auís tatoat
+    - auec tatoat
+    - auérem tatoat
+    - auéretz tatoat
+    - auren tatoat
+    futur:
+    - tatoarè
+    - tatoaràs
+    - tatoarà
+    - tatoaram
+    - tatoaratz
+    - tatoaràn
+    futur anterior:
+    - aurè tatoat
+    - auràs tatoat
+    - aurà tatoat
+    - aurem tatoat
+    - auretz tatoat
+    - auràn tatoat
+  subjunctiu:
+    present:
+    - tatoaria
+    - tatoaries
+    - tatoarie
+    - tatoaríem
+    - tatoaríetz
+    - tatoarien
+    passat compausat:
+    - auria tatoat
+    - auries tatoat
+    - aurie tatoat
+    - auríem tatoat
+    - auríetz tatoat
+    - aurien tatoat
+  imperatiu:
+    present:
+    - tatoa
+    - tatoes
+    - tatoe
+    - tatoem
+    - tatoetz
+    - tatoen
+    passat compausat:
+    - aja tatoat
+    - ages tatoat
+    - age tatoat
+    - ajam tatoat
+    - ajatz tatoat
+    - agen tatoat
+    imperfècte:
+    - tatoèssa
+    - tatoèsses
+    - tatoèsse
+    - tatoèssem
+    - tatoèssetz
+    - tatoèssen
+    plus-que-perfècte:
+    - auessa tatoat
+    - auesses tatoat
+    - auesse tatoat
+    - auéssem tatoat
+    - auéssetz tatoat
+    - auessen tatoat
+notes: ''

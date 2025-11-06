@@ -1,0 +1,105 @@
+verb: prémer
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - premi
+    - premes
+    - prem
+    - premem
+    - premetz
+    - premen
+    passat compausat:
+    - è premut
+    - as premut
+    - a premut
+    - auem premut
+    - auetz premut
+    - an premut
+    imperfècte:
+    - premia o premeva
+    - premies o premeves
+    - premie o premeve
+    - premíem o premévem
+    - premíetz o premévetz
+    - premien o premeven
+    plus-que-perfècte:
+    - auia premut
+    - auies premut
+    - auie premut
+    - auíem premut
+    - auíetz premut
+    - auien premut
+    preterit:
+    - premí
+    - premís o premeres
+    - premec
+    - premérem
+    - preméretz
+    - preméren
+    preterit anterior:
+    - auí premut
+    - auís premut
+    - auec premut
+    - auérem premut
+    - auéretz premut
+    - auren premut
+    futur:
+    - premerè
+    - premeràs
+    - premerà
+    - premeram
+    - premeratz
+    - premeràn
+    futur anterior:
+    - aurè premut
+    - auràs premut
+    - aurà premut
+    - aurem premut
+    - auretz premut
+    - auràn premut
+  subjunctiu:
+    present:
+    - premeria
+    - premeries
+    - premerie
+    - premeríem
+    - premeríetz
+    - premerien
+    passat compausat:
+    - auria premut
+    - auries premut
+    - aurie premut
+    - auríem premut
+    - auríetz premut
+    - aurien premut
+  imperatiu:
+    present:
+    - prema
+    - premes
+    - preme
+    - premam
+    - prematz
+    - premen
+    passat compausat:
+    - aja premut
+    - ages premut
+    - age premut
+    - ajam premut
+    - ajatz premut
+    - agen premut
+    imperfècte:
+    - premessa
+    - premesses
+    - premesse
+    - preméssem
+    - preméssetz
+    - premessen
+    plus-que-perfècte:
+    - auessa premut
+    - auesses premut
+    - auesse premut
+    - auéssem premut
+    - auéssetz premut
+    - auessen premut
+notes: ''

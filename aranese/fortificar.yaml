@@ -1,0 +1,105 @@
+verb: fortificar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - fortifiqui
+    - fortifiques
+    - fortifique
+    - fortificam
+    - fortificatz
+    - fortifiquen
+    passat compausat:
+    - è fortificat
+    - as fortificat
+    - a fortificat
+    - auem fortificat
+    - auetz fortificat
+    - an fortificat
+    imperfècte:
+    - fortificaua o fortificava
+    - fortificaues o fortificaves
+    - fortificaue o fortificave
+    - fortificàuem o fortificàvem
+    - fortificàuetz o fortificàvetz
+    - fortificauen o fortificaven
+    plus-que-perfècte:
+    - auia fortificat
+    - auies fortificat
+    - auie fortificat
+    - auíem fortificat
+    - auíetz fortificat
+    - auien fortificat
+    preterit:
+    - fortifiquè
+    - fortifiquès o fortifiquères
+    - fortifiquèc
+    - fortifiquèrem
+    - fortifiquèretz
+    - fortifiquèren
+    preterit anterior:
+    - auí fortificat
+    - auís fortificat
+    - auec fortificat
+    - auérem fortificat
+    - auéretz fortificat
+    - auren fortificat
+    futur:
+    - fortificarè
+    - fortificaràs
+    - fortificarà
+    - fortificaram
+    - fortificaratz
+    - fortificaràn
+    futur anterior:
+    - aurè fortificat
+    - auràs fortificat
+    - aurà fortificat
+    - aurem fortificat
+    - auretz fortificat
+    - auràn fortificat
+  subjunctiu:
+    present:
+    - fortificaria
+    - fortificaries
+    - fortificarie
+    - fortificaríem
+    - fortificaríetz
+    - fortificarien
+    passat compausat:
+    - auria fortificat
+    - auries fortificat
+    - aurie fortificat
+    - auríem fortificat
+    - auríetz fortificat
+    - aurien fortificat
+  imperatiu:
+    present:
+    - fortifica
+    - fortifiques
+    - fortifique
+    - fortifiquem
+    - fortifiquetz
+    - fortifiquen
+    passat compausat:
+    - aja fortificat
+    - ages fortificat
+    - age fortificat
+    - ajam fortificat
+    - ajatz fortificat
+    - agen fortificat
+    imperfècte:
+    - fortifiquèssa
+    - fortifiquèsses
+    - fortifiquèsse
+    - fortifiquèssem
+    - fortifiquèssetz
+    - fortifiquèssen
+    plus-que-perfècte:
+    - auessa fortificat
+    - auesses fortificat
+    - auesse fortificat
+    - auéssem fortificat
+    - auéssetz fortificat
+    - auessen fortificat
+notes: ''

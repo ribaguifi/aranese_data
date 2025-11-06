@@ -1,0 +1,105 @@
+verb: contractar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - contracti
+    - contractes
+    - contracte
+    - contractam
+    - contractatz
+    - contracten
+    passat compausat:
+    - è contractat
+    - as contractat
+    - a contractat
+    - auem contractat
+    - auetz contractat
+    - an contractat
+    imperfècte:
+    - contractaua o contractava
+    - contractaues o contractaves
+    - contractaue o contractave
+    - contractàuem o contractàvem
+    - contractàuetz o contractàvetz
+    - contractauen o contractaven
+    plus-que-perfècte:
+    - auia contractat
+    - auies contractat
+    - auie contractat
+    - auíem contractat
+    - auíetz contractat
+    - auien contractat
+    preterit:
+    - contractè
+    - contractès o contractères
+    - contractèc
+    - contractèrem
+    - contractèretz
+    - contractèren
+    preterit anterior:
+    - auí contractat
+    - auís contractat
+    - auec contractat
+    - auérem contractat
+    - auéretz contractat
+    - auren contractat
+    futur:
+    - contractarè
+    - contractaràs
+    - contractarà
+    - contractaram
+    - contractaratz
+    - contractaràn
+    futur anterior:
+    - aurè contractat
+    - auràs contractat
+    - aurà contractat
+    - aurem contractat
+    - auretz contractat
+    - auràn contractat
+  subjunctiu:
+    present:
+    - contractaria
+    - contractaries
+    - contractarie
+    - contractaríem
+    - contractaríetz
+    - contractarien
+    passat compausat:
+    - auria contractat
+    - auries contractat
+    - aurie contractat
+    - auríem contractat
+    - auríetz contractat
+    - aurien contractat
+  imperatiu:
+    present:
+    - contracta
+    - contractes
+    - contracte
+    - contractem
+    - contractetz
+    - contracten
+    passat compausat:
+    - aja contractat
+    - ages contractat
+    - age contractat
+    - ajam contractat
+    - ajatz contractat
+    - agen contractat
+    imperfècte:
+    - contractèssa
+    - contractèsses
+    - contractèsse
+    - contractèssem
+    - contractèssetz
+    - contractèssen
+    plus-que-perfècte:
+    - auessa contractat
+    - auesses contractat
+    - auesse contractat
+    - auéssem contractat
+    - auéssetz contractat
+    - auessen contractat
+notes: ''

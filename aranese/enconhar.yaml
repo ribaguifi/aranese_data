@@ -1,0 +1,105 @@
+verb: enconhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - enconhi
+    - enconhes
+    - enconhe
+    - enconham
+    - enconhatz
+    - enconhen
+    passat compausat:
+    - è enconhat
+    - as enconhat
+    - a enconhat
+    - auem enconhat
+    - auetz enconhat
+    - an enconhat
+    imperfècte:
+    - enconhaua o enconhava
+    - enconhaues o enconhaves
+    - enconhaue o enconhave
+    - enconhàuem o enconhàvem
+    - enconhàuetz o enconhàvetz
+    - enconhauen o enconhaven
+    plus-que-perfècte:
+    - auia enconhat
+    - auies enconhat
+    - auie enconhat
+    - auíem enconhat
+    - auíetz enconhat
+    - auien enconhat
+    preterit:
+    - enconhè
+    - enconhès o enconhères
+    - enconhèc
+    - enconhèrem
+    - enconhèretz
+    - enconhèren
+    preterit anterior:
+    - auí enconhat
+    - auís enconhat
+    - auec enconhat
+    - auérem enconhat
+    - auéretz enconhat
+    - auren enconhat
+    futur:
+    - enconharè
+    - enconharàs
+    - enconharà
+    - enconharam
+    - enconharatz
+    - enconharàn
+    futur anterior:
+    - aurè enconhat
+    - auràs enconhat
+    - aurà enconhat
+    - aurem enconhat
+    - auretz enconhat
+    - auràn enconhat
+  subjunctiu:
+    present:
+    - enconharia
+    - enconharies
+    - enconharie
+    - enconharíem
+    - enconharíetz
+    - enconharien
+    passat compausat:
+    - auria enconhat
+    - auries enconhat
+    - aurie enconhat
+    - auríem enconhat
+    - auríetz enconhat
+    - aurien enconhat
+  imperatiu:
+    present:
+    - enconha
+    - enconhes
+    - enconhe
+    - enconhem
+    - enconhetz
+    - enconhen
+    passat compausat:
+    - aja enconhat
+    - ages enconhat
+    - age enconhat
+    - ajam enconhat
+    - ajatz enconhat
+    - agen enconhat
+    imperfècte:
+    - enconhèssa
+    - enconhèsses
+    - enconhèsse
+    - enconhèssem
+    - enconhèssetz
+    - enconhèssen
+    plus-que-perfècte:
+    - auessa enconhat
+    - auesses enconhat
+    - auesse enconhat
+    - auéssem enconhat
+    - auéssetz enconhat
+    - auessen enconhat
+notes: ''

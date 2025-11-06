@@ -1,0 +1,105 @@
+verb: repudiar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - repúdii
+    - repúdies
+    - repúdie
+    - repudiam
+    - repudiatz
+    - repúdien
+    passat compausat:
+    - è repudiat
+    - as repudiat
+    - a repudiat
+    - auem repudiat
+    - auetz repudiat
+    - an repudiat
+    imperfècte:
+    - repudiaua o repudiava
+    - repudiaes o repudiaves
+    - repudiae o repudiave
+    - repudiàuem o repudiàvem
+    - repudiàuetz o repudiàvetz
+    - repudiauen o repudiaven
+    plus-que-perfècte:
+    - auia repudiat
+    - auies repudiat
+    - auie repudiat
+    - auíem repudiat
+    - auíetz repudiat
+    - auien repudiat
+    preterit:
+    - repudiè
+    - repudiès o repudières
+    - repudièc
+    - repudièrem
+    - repudièretz
+    - repudièren
+    preterit anterior:
+    - auí repudiat
+    - auís repudiat
+    - auec repudiat
+    - auérem repudiat
+    - auéretz repudiat
+    - auren repudiat
+    futur:
+    - repudiarè
+    - repudiaràs
+    - repudiarà
+    - repudiaram
+    - repudiaratz
+    - repudiaràn
+    futur anterior:
+    - aurè repudiat
+    - auràs repudiat
+    - aurà repudiat
+    - aurem repudiat
+    - auretz repudiat
+    - auràn repudiat
+  subjunctiu:
+    present:
+    - repudiaria
+    - repudiaries
+    - repudiarie
+    - repudiaríem
+    - repudiaríetz
+    - repudiarien
+    passat compausat:
+    - auria repudiat
+    - auries repudiat
+    - aurie repudiat
+    - auríem repudiat
+    - auríetz repudiat
+    - aurien repudiat
+  imperatiu:
+    present:
+    - repúdia
+    - repúdies
+    - repúdie
+    - repudiem
+    - repudietz
+    - repúdien
+    passat compausat:
+    - aja repudiat
+    - ages repudiat
+    - age repudiat
+    - ajam repudiat
+    - ajatz repudiat
+    - agen repudiat
+    imperfècte:
+    - repudièssa
+    - repudièsses
+    - repudièsse
+    - repudièssem
+    - repudièssetz
+    - repudièssen
+    plus-que-perfècte:
+    - auessa repudiat
+    - auesses repudiat
+    - auesse repudiat
+    - auéssem repudiat
+    - auéssetz repudiat
+    - auessen repudiat
+notes: ''

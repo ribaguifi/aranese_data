@@ -1,0 +1,105 @@
+verb: embarcar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - embarqui
+    - embarques
+    - embarque
+    - embarcam
+    - embarcatz
+    - embarquen
+    passat compausat:
+    - è embarcat
+    - as embarcat
+    - a embarcat
+    - auem embarcat
+    - auetz embarcat
+    - an embarcat
+    imperfècte:
+    - embarcaua o embarcava
+    - embarcaues o embarcaves
+    - embarcaue o embarcave
+    - embarcàuem o embarcàvem
+    - embarcàuetz o embarcàvetz
+    - embarcauen o embarcaven
+    plus-que-perfècte:
+    - auia embarcat
+    - auies embarcat
+    - auie embarcat
+    - auíem embarcat
+    - auíetz embarcat
+    - auien embarcat
+    preterit:
+    - embarquè
+    - embarquès o embarquères
+    - embarquèc
+    - embarquèrem
+    - embarquèretz
+    - embarquèren
+    preterit anterior:
+    - auí embarcat
+    - auís embarcat
+    - auec embarcat
+    - auérem embarcat
+    - auéretz embarcat
+    - auren embarcat
+    futur:
+    - embarcarè
+    - embarcaràs
+    - embarcarà
+    - embarcaram
+    - embarcaratz
+    - embarcaràn
+    futur anterior:
+    - aurè embarcat
+    - auràs embarcat
+    - aurà embarcat
+    - aurem embarcat
+    - auretz embarcat
+    - auràn embarcat
+  subjunctiu:
+    present:
+    - embarcaria
+    - embarcaries
+    - embarcarie
+    - embarcaríem
+    - embarcaríetz
+    - embarcarien
+    passat compausat:
+    - auria embarcat
+    - auries embarcat
+    - aurie embarcat
+    - auríem embarcat
+    - auríetz embarcat
+    - aurien embarcat
+  imperatiu:
+    present:
+    - embarca
+    - embarques
+    - embarque
+    - embarquem
+    - embarquetz
+    - embarquen
+    passat compausat:
+    - aja embarcat
+    - ages embarcat
+    - age embarcat
+    - ajam embarcat
+    - ajatz embarcat
+    - agen embarcat
+    imperfècte:
+    - embarquèssa
+    - embarquèsses
+    - embarquèsse
+    - embarquèssem
+    - embarquèssetz
+    - embarquèssen
+    plus-que-perfècte:
+    - auessa embarcat
+    - auesses embarcat
+    - auesse embarcat
+    - auéssem embarcat
+    - auéssetz embarcat
+    - auessen embarcat
+notes: ''

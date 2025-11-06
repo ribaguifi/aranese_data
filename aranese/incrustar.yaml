@@ -1,0 +1,105 @@
+verb: incrustar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - incrusti
+    - incrustes
+    - incruste
+    - incrustam
+    - incrustatz
+    - incrusten
+    passat compausat:
+    - è incrustat
+    - as incrustat
+    - a incrustat
+    - auem incrustat
+    - auetz incrustat
+    - an incrustat
+    imperfècte:
+    - incrustaua o incrustava
+    - incrustaues o incrustaves
+    - incrustaue o incrustave
+    - incrustàuem o incrustàvem
+    - incrustàuetz o incrustàvetz
+    - incrustauen o incrustaven
+    plus-que-perfècte:
+    - auia incrustat
+    - auies incrustat
+    - auie incrustat
+    - auíem incrustat
+    - auíetz incrustat
+    - auien incrustat
+    preterit:
+    - incrustè
+    - incrustès o incrustères
+    - incrustèc
+    - incrustèrem
+    - incrustèretz
+    - incrustèren
+    preterit anterior:
+    - auí incrustat
+    - auís incrustat
+    - auec incrustat
+    - auérem incrustat
+    - auéretz incrustat
+    - auren incrustat
+    futur:
+    - incrustarè
+    - incrustaràs
+    - incrustarà
+    - incrustaram
+    - incrustaratz
+    - incrustaràn
+    futur anterior:
+    - aurè incrustat
+    - auràs incrustat
+    - aurà incrustat
+    - aurem incrustat
+    - auretz incrustat
+    - auràn incrustat
+  subjunctiu:
+    present:
+    - incrustaria
+    - incrustaries
+    - incrustarie
+    - incrustaríem
+    - incrustaríetz
+    - incrustarien
+    passat compausat:
+    - auria incrustat
+    - auries incrustat
+    - aurie incrustat
+    - auríem incrustat
+    - auríetz incrustat
+    - aurien incrustat
+  imperatiu:
+    present:
+    - incrusta
+    - incrustes
+    - incruste
+    - incrustem
+    - incrustetz
+    - incrusten
+    passat compausat:
+    - aja incrustat
+    - ages incrustat
+    - age incrustat
+    - ajam incrustat
+    - ajatz incrustat
+    - agen incrustat
+    imperfècte:
+    - incrustèssa
+    - incrustèsses
+    - incrustèsse
+    - incrustèssem
+    - incrustèssetz
+    - incrustèssen
+    plus-que-perfècte:
+    - auessa incrustat
+    - auesses incrustat
+    - auesse incrustat
+    - auéssem incrustat
+    - auéssetz incrustat
+    - auessen incrustat
+notes: ''

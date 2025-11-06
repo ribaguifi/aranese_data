@@ -1,0 +1,105 @@
+verb: relançar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - relanci
+    - relances
+    - relance
+    - relançam
+    - relançatz
+    - relancen
+    passat compausat:
+    - è relançat
+    - as relançat
+    - a relançat
+    - auem relançat
+    - auetz relançat
+    - an relançat
+    imperfècte:
+    - relançaua o relançava
+    - relançaues o relançaves
+    - relançaue o relançave
+    - relançàuem o relançàvem
+    - relançàuetz o relançàvetz
+    - relançauen o relançaven
+    plus-que-perfècte:
+    - auia relançat
+    - auies relançat
+    - auie relançat
+    - auíem relançat
+    - auíetz relançat
+    - auien relançat
+    preterit:
+    - relancè
+    - relancès o relancères
+    - relancèc
+    - relancèrem
+    - relancèretz
+    - relancèren
+    preterit anterior:
+    - auí relançat
+    - auís relançat
+    - auec relançat
+    - auérem relançat
+    - auéretz relançat
+    - auren relançat
+    futur:
+    - relançarè
+    - relançaràs
+    - relançarà
+    - relançaram
+    - relançaratz
+    - relançaràn
+    futur anterior:
+    - aurè relançat
+    - auràs relançat
+    - aurà relançat
+    - aurem relançat
+    - auretz relançat
+    - auràn relançat
+  subjunctiu:
+    present:
+    - relançaria
+    - relançaries
+    - relançarie
+    - relançaríem
+    - relançaríetz
+    - relançarien
+    passat compausat:
+    - auria relançat
+    - auries relançat
+    - aurie relançat
+    - auríem relançat
+    - auríetz relançat
+    - aurien relançat
+  imperatiu:
+    present:
+    - relança
+    - relances
+    - relance
+    - relancem
+    - relancetz
+    - relancen
+    passat compausat:
+    - aja relançat
+    - ages relançat
+    - age relançat
+    - ajam relançat
+    - ajatz relançat
+    - agen relançat
+    imperfècte:
+    - relancèssa
+    - relancèsses
+    - relancèsse
+    - relancèssem
+    - relancèssetz
+    - relancèssen
+    plus-que-perfècte:
+    - auessa relançat
+    - auesses relançat
+    - auesse relançat
+    - auéssem relançat
+    - auéssetz relançat
+    - auessen relançat
+notes: ''

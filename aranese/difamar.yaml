@@ -1,0 +1,105 @@
+verb: difamar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - difami
+    - difames
+    - difame
+    - difamam
+    - difamatz
+    - difamen
+    passat compausat:
+    - è difamat
+    - as difamat
+    - a difamat
+    - auem difamat
+    - auetz difamat
+    - an difamat
+    imperfècte:
+    - difamaua o difamava
+    - difamaues o difamaves
+    - difamaue o difamave
+    - difamàuem o difamàvem
+    - difamàuetz o difamàvetz
+    - difamauen o difamaven
+    plus-que-perfècte:
+    - auia difamat
+    - auies difamat
+    - auie difamat
+    - auíem difamat
+    - auíetz difamat
+    - auien difamat
+    preterit:
+    - difamè
+    - difamès o difamères
+    - difamèc
+    - difamèrem
+    - difamèretz
+    - difamèren
+    preterit anterior:
+    - auí difamat
+    - auís difamat
+    - auec difamat
+    - auérem difamat
+    - auéretz difamat
+    - auren difamat
+    futur:
+    - difamarè
+    - difamaràs
+    - difamarà
+    - difamaram
+    - difamaratz
+    - difamaràn
+    futur anterior:
+    - aurè difamat
+    - auràs difamat
+    - aurà difamat
+    - aurem difamat
+    - auretz difamat
+    - auràn difamat
+  subjunctiu:
+    present:
+    - difamaria
+    - difamaries
+    - difamarie
+    - difamaríem
+    - difamaríetz
+    - difamarien
+    passat compausat:
+    - auria difamat
+    - auries difamat
+    - aurie difamat
+    - auríem difamat
+    - auríetz difamat
+    - aurien difamat
+  imperatiu:
+    present:
+    - difama
+    - difames
+    - difame
+    - difamem
+    - difametz
+    - difamen
+    passat compausat:
+    - aja difamat
+    - ages difamat
+    - age difamat
+    - ajam difamat
+    - ajatz difamat
+    - agen difamat
+    imperfècte:
+    - difamèssa
+    - difamèsses
+    - difamèsse
+    - difamèssem
+    - difamèssetz
+    - difamèssen
+    plus-que-perfècte:
+    - auessa difamat
+    - auesses difamat
+    - auesse difamat
+    - auéssem difamat
+    - auéssetz difamat
+    - auessen difamat
+notes: ''

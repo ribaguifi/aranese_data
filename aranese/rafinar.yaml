@@ -1,0 +1,105 @@
+verb: rafinar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - rafini
+    - rafines
+    - rafine
+    - rafinam
+    - rafinatz
+    - rafinen
+    passat compausat:
+    - è rafinat
+    - as rafinat
+    - a rafinat
+    - auem rafinat
+    - auetz rafinat
+    - an rafinat
+    imperfècte:
+    - rafinaua o rafinava
+    - rafinaues o rafinaves
+    - rafinaue o rafinave
+    - rafinàuem o rafinàvem
+    - rafinàuetz o rafinàvetz
+    - rafinauen o rafinaven
+    plus-que-perfècte:
+    - auia rafinat
+    - auies rafinat
+    - auie rafinat
+    - auíem rafinat
+    - auíetz rafinat
+    - auien rafinat
+    preterit:
+    - rafinè
+    - rafinès o rafinères
+    - rafinèc
+    - rafinèrem
+    - rafinèretz
+    - rafinèren
+    preterit anterior:
+    - auí rafinat
+    - auís rafinat
+    - auec rafinat
+    - auérem rafinat
+    - auéretz rafinat
+    - auren rafinat
+    futur:
+    - rafinarè
+    - rafinaràs
+    - rafinarà
+    - rafinaram
+    - rafinaratz
+    - rafinaràn
+    futur anterior:
+    - aurè rafinat
+    - auràs rafinat
+    - aurà rafinat
+    - aurem rafinat
+    - auretz rafinat
+    - auràn rafinat
+  subjunctiu:
+    present:
+    - rafinaria
+    - rafinaries
+    - rafinarie
+    - rafinaríem
+    - rafinaríetz
+    - rafinarien
+    passat compausat:
+    - auria rafinat
+    - auries rafinat
+    - aurie rafinat
+    - auríem rafinat
+    - auríetz rafinat
+    - aurien rafinat
+  imperatiu:
+    present:
+    - rafina
+    - rafines
+    - rafine
+    - rafinem
+    - rafinetz
+    - rafinen
+    passat compausat:
+    - aja rafinat
+    - ages rafinat
+    - age rafinat
+    - ajam rafinat
+    - ajatz rafinat
+    - agen rafinat
+    imperfècte:
+    - rafinèssa
+    - rafinèsses
+    - rafinèsse
+    - rafinèssem
+    - rafinèssetz
+    - rafinèssen
+    plus-que-perfècte:
+    - auessa rafinat
+    - auesses rafinat
+    - auesse rafinat
+    - auéssem rafinat
+    - auéssetz rafinat
+    - auessen rafinat
+notes: ''

@@ -1,0 +1,105 @@
+verb: adaptar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - adapti
+    - adaptes
+    - adapte
+    - adaptam
+    - adaptatz
+    - adapten
+    passat compausat:
+    - è adaptat
+    - as adaptat
+    - a adaptat
+    - auem adaptat
+    - auetz adaptat
+    - an adaptat
+    imperfècte:
+    - adaptaua o adaptava
+    - adaptaues o adaptaves
+    - adaptaue o adaptave
+    - adaptàuem o adaptàvem
+    - adaptàuetz o adaptàvetz
+    - adaptauen o adaptaven
+    plus-que-perfècte:
+    - auia adaptat
+    - auies adaptat
+    - auie adaptat
+    - auíem adaptat
+    - auíetz adaptat
+    - auien adaptat
+    preterit:
+    - adaptè
+    - adaptès o adaptères
+    - adaptèc
+    - adaptèrem
+    - adaptèretz
+    - adaptèren
+    preterit anterior:
+    - auí adaptat
+    - auís adaptat
+    - auec adaptat
+    - auérem adaptat
+    - auéretz adaptat
+    - auren adaptat
+    futur:
+    - adaptarè
+    - adaptaràs
+    - adaptarà
+    - adaptaram
+    - adaptaratz
+    - adaptaràn
+    futur anterior:
+    - aurè adaptat
+    - auràs adaptat
+    - aurà adaptat
+    - aurem adaptat
+    - auretz adaptat
+    - auràn adaptat
+  subjunctiu:
+    present:
+    - adaptaria
+    - adaptaries
+    - adaptarie
+    - adaptaríem
+    - adaptaríetz
+    - adaptarien
+    passat compausat:
+    - auria adaptat
+    - auries adaptat
+    - aurie adaptat
+    - auríem adaptat
+    - auríetz adaptat
+    - aurien adaptat
+  imperatiu:
+    present:
+    - adapta
+    - adaptes
+    - adapte
+    - adaptem
+    - adaptetz
+    - adapten
+    passat compausat:
+    - aja adaptat
+    - ages adaptat
+    - age adaptat
+    - ajam adaptat
+    - ajatz adaptat
+    - agen adaptat
+    imperfècte:
+    - adaptèssa
+    - adaptèsses
+    - adaptèsse
+    - adaptèssem
+    - adaptèssetz
+    - adaptèssen
+    plus-que-perfècte:
+    - auessa adaptat
+    - auesses adaptat
+    - auesse adaptat
+    - auéssem adaptat
+    - auéssetz adaptat
+    - auessen adaptat
+notes: ''

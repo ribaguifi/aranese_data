@@ -1,0 +1,105 @@
+verb: atribuïr
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - atribuïsqui
+    - atribuïsses
+    - atribuís
+    - atribuïm
+    - atribuïtz
+    - atribuïssen
+    passat compausat:
+    - è atribuït
+    - as atribuït
+    - a atribuït
+    - auem atribuït
+    - auetz atribuït
+    - an atribuït
+    imperfècte:
+    - atribuïa o atribuïva
+    - atribuïes o atribuïves
+    - atribuïe o atribuïve
+    - atribuíem o atribuívem
+    - atribuíetz o atribuívetz
+    - atribuïen o atribuïven
+    plus-que-perfècte:
+    - auia atribuït
+    - auies atribuït
+    - auie atribuït
+    - auíem atribuït
+    - auíetz atribuït
+    - auien atribuït
+    preterit:
+    - atribuí
+    - atribuís o atribuïres
+    - atribuïc
+    - atribuírem
+    - atribuíretz
+    - atribuïren
+    preterit anterior:
+    - auí atribuït
+    - auís atribuït
+    - auec atribuït
+    - auérem atribuït
+    - auéretz atribuït
+    - auren atribuït
+    futur:
+    - atribuïré
+    - atribuïràs
+    - atribuïrà
+    - atribuïram
+    - atribuïratz
+    - atribuïràn
+    futur anterior:
+    - aurè atribuït
+    - auràs atribuït
+    - aurà atribuït
+    - aurem atribuït
+    - auretz atribuït
+    - auràn atribuït
+  subjunctiu:
+    present:
+    - atribuïria
+    - atribuïries
+    - atribuïrie
+    - atribuïríem
+    - atribuïríetz
+    - atribuïrien
+    passat compausat:
+    - auria atribuït
+    - auries atribuït
+    - aurie atribuït
+    - auríem atribuït
+    - auríetz atribuït
+    - aurien atribuït
+  imperatiu:
+    present:
+    - atribuïsca
+    - atribuïsques
+    - atribuïsque
+    - atribuïsgam
+    - atribuïsgatz
+    - atribuïsquen
+    passat compausat:
+    - aja atribuït
+    - ages atribuït
+    - age atribuït
+    - ajam atribuït
+    - ajatz atribuït
+    - agen atribuït
+    imperfècte:
+    - atribuïssa
+    - atribuïsses
+    - atribuïsse
+    - atribuíssem
+    - atribuíssetz
+    - atribuïssen
+    plus-que-perfècte:
+    - auessa atribuït
+    - auesses atribuït
+    - auesse atribuït
+    - auéssem atribuït
+    - auéssetz atribuït
+    - auessen atribuït
+notes: ''

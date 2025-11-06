@@ -1,0 +1,105 @@
+verb: generar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - genèri
+    - genères
+    - genère
+    - generam
+    - generatz
+    - genèren
+    passat compausat:
+    - è generat
+    - as generat
+    - a generat
+    - auem generat
+    - auetz generat
+    - an generat
+    imperfècte:
+    - generaua o generava
+    - generaues o generaves
+    - generaue o generave
+    - generàuem o generàvem
+    - generàuetz o generàvetz
+    - generauen o generaven
+    plus-que-perfècte:
+    - auia generat
+    - auies generat
+    - auie generat
+    - auíem generat
+    - auíetz generat
+    - auien generat
+    preterit:
+    - generè
+    - generès o generères
+    - generèc
+    - generèrem
+    - generèretz
+    - generèren
+    preterit anterior:
+    - auí generat
+    - auís generat
+    - auec generat
+    - auérem generat
+    - auéretz generat
+    - auren generat
+    futur:
+    - generarè
+    - generaràs
+    - generarà
+    - generaram
+    - generaratz
+    - generaràn
+    futur anterior:
+    - aurè generat
+    - auràs generat
+    - aurà generat
+    - aurem generat
+    - auretz generat
+    - auràn generat
+  subjunctiu:
+    present:
+    - generaria
+    - generaries
+    - generarie
+    - generaríem
+    - generaríetz
+    - generarien
+    passat compausat:
+    - auria generat
+    - auries generat
+    - aurie generat
+    - auríem generat
+    - auríetz generat
+    - aurien generat
+  imperatiu:
+    present:
+    - genèra
+    - genères
+    - genère
+    - generem
+    - generetz
+    - genèren
+    passat compausat:
+    - aja generat
+    - ages generat
+    - age generat
+    - ajam generat
+    - ajatz generat
+    - agen generat
+    imperfècte:
+    - generèssa
+    - generèsses
+    - generèsse
+    - generèssem
+    - generèssetz
+    - generèssen
+    plus-que-perfècte:
+    - auessa generat
+    - auesses generat
+    - auesse generat
+    - auéssem generat
+    - auéssetz generat
+    - auessen generat
+notes: ''

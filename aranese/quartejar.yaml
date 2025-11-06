@@ -1,0 +1,105 @@
+verb: quartejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - quartegi
+    - quarteges
+    - quartege
+    - quartejam
+    - quartejatz
+    - quartegen
+    passat compausat:
+    - è quartejat
+    - as quartejat
+    - a quartejat
+    - auem quartejat
+    - auetz quartejat
+    - an quartejat
+    imperfècte:
+    - quartejaua o quartejava
+    - quartejaues o quartejaves
+    - quartejaue o quartejave
+    - quartejàuem o quartejàvem
+    - quartejàuetz o quartejàvetz
+    - quartejauen o quartejaven
+    plus-que-perfècte:
+    - auia quartejat
+    - auies quartejat
+    - auie quartejat
+    - auíem quartejat
+    - auíetz quartejat
+    - auien quartejat
+    preterit:
+    - quartegè
+    - quartegès o quartegères
+    - quartegèc
+    - quartegèrem
+    - quartegèretz
+    - quartegèren
+    preterit anterior:
+    - auí quartejat
+    - auís quartejat
+    - auec quartejat
+    - auérem quartejat
+    - auéretz quartejat
+    - auren quartejat
+    futur:
+    - quartejarè
+    - quartejaràs
+    - quartejarà
+    - quartejaram
+    - quartejaratz
+    - quartejaràn
+    futur anterior:
+    - aurè quartejat
+    - auràs quartejat
+    - aurà quartejat
+    - aurem quartejat
+    - auretz quartejat
+    - auràn quartejat
+  subjunctiu:
+    present:
+    - quartejaria
+    - quartejaries
+    - quartejarie
+    - quartejaríem
+    - quartejaríetz
+    - quartejarien
+    passat compausat:
+    - auria quartejat
+    - auries quartejat
+    - aurie quartejat
+    - auríem quartejat
+    - auríetz quartejat
+    - aurien quartejat
+  imperatiu:
+    present:
+    - quarteja
+    - quarteges
+    - quartege
+    - quartegem
+    - quartegetz
+    - quartegen
+    passat compausat:
+    - aja quartejat
+    - ages quartejat
+    - age quartejat
+    - ajam quartejat
+    - ajatz quartejat
+    - agen quartejat
+    imperfècte:
+    - quartegèssa
+    - quartegèsses
+    - quartegèsse
+    - quartegèssem
+    - quartegèssetz
+    - quartegèssen
+    plus-que-perfècte:
+    - auessa quartejat
+    - auesses quartejat
+    - auesse quartejat
+    - auéssem quartejat
+    - auéssetz quartejat
+    - auessen quartejat
+notes: ''

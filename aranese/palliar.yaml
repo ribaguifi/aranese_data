@@ -1,0 +1,105 @@
+verb: palliar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pàllii
+    - pàllies
+    - pàllie
+    - palliam
+    - palliatz
+    - pàllien
+    passat compausat:
+    - è palliat
+    - as palliat
+    - a palliat
+    - auem palliat
+    - auetz palliat
+    - an palliat
+    imperfècte:
+    - palliaua o palliava
+    - palliaes o palliaves
+    - palliae o palliave
+    - palliàuem o palliàvem
+    - palliàuetz o palliàvetz
+    - palliauen o palliaven
+    plus-que-perfècte:
+    - auia palliat
+    - auies palliat
+    - auie palliat
+    - auíem palliat
+    - auíetz palliat
+    - auien palliat
+    preterit:
+    - palliè
+    - palliès o pallières
+    - pallièc
+    - pallièrem
+    - pallièretz
+    - pallièren
+    preterit anterior:
+    - auí palliat
+    - auís palliat
+    - auec palliat
+    - auérem palliat
+    - auéretz palliat
+    - auren palliat
+    futur:
+    - palliarè
+    - palliaràs
+    - palliarà
+    - palliaram
+    - palliaratz
+    - palliaràn
+    futur anterior:
+    - aurè palliat
+    - auràs palliat
+    - aurà palliat
+    - aurem palliat
+    - auretz palliat
+    - auràn palliat
+  subjunctiu:
+    present:
+    - palliaria
+    - palliaries
+    - palliarie
+    - palliaríem
+    - palliaríetz
+    - palliarien
+    passat compausat:
+    - auria palliat
+    - auries palliat
+    - aurie palliat
+    - auríem palliat
+    - auríetz palliat
+    - aurien palliat
+  imperatiu:
+    present:
+    - pàllia
+    - pàllies
+    - pàllie
+    - palliem
+    - pallietz
+    - pàllien
+    passat compausat:
+    - aja palliat
+    - ages palliat
+    - age palliat
+    - ajam palliat
+    - ajatz palliat
+    - agen palliat
+    imperfècte:
+    - pallièssa
+    - pallièsses
+    - pallièsse
+    - pallièssem
+    - pallièssetz
+    - pallièssen
+    plus-que-perfècte:
+    - auessa palliat
+    - auesses palliat
+    - auesse palliat
+    - auéssem palliat
+    - auéssetz palliat
+    - auessen palliat
+notes: ''

@@ -1,0 +1,105 @@
+verb: entaular-se
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - m' entauli
+    - t' entaules
+    - s' entaule
+    - mos entaulam
+    - vos entaulatz
+    - s' entaulen
+    passat compausat:
+    - m' è entaulat
+    - t' as entaulat
+    - s' a entaulat
+    - mos auem entaulat
+    - vos auetz entaulat
+    - s' an entaulat
+    imperfècte:
+    - m' entaulaua o entaulava
+    - t' entaulaues o entaulaves
+    - s' entaulaue o entaulave
+    - mos entaulàuem o entaulàvem
+    - vos entaulàuetz o entaulàvetz
+    - s' entaulauen o entaulaven
+    plus-que-perfècte:
+    - m' auia entaulat
+    - t' auies entaulat
+    - s' auie entaulat
+    - mos auíem entaulat
+    - vos auíetz entaulat
+    - s' auien entaulat
+    preterit:
+    - m' entaulè
+    - t' entaulès o entaulères
+    - s' entaulèc
+    - mos entaulèrem
+    - vos entaulèretz
+    - s' entaulèren
+    preterit anterior:
+    - m' auí entaulat
+    - t' auís entaulat
+    - s' auec entaulat
+    - mos auérem entaulat
+    - vos auéretz entaulat
+    - s' auren entaulat
+    futur:
+    - m' entaularè
+    - t' entaularàs
+    - s' entaularà
+    - mos entaularam
+    - vos entaularatz
+    - s' entaularàn
+    futur anterior:
+    - m' aurè entaulat
+    - t' auràs entaulat
+    - s' aurà entaulat
+    - mos aurem entaulat
+    - vos auretz entaulat
+    - s' auràn entaulat
+  subjunctiu:
+    present:
+    - m' entaularia
+    - t' entaularies
+    - s' entaularie
+    - mos entaularíem
+    - vos entaularíetz
+    - s' entaularien
+    passat compausat:
+    - m' auria entaulat
+    - t' auries entaulat
+    - s' aurie entaulat
+    - mos auríem entaulat
+    - vos auríetz entaulat
+    - s' aurien entaulat
+  imperatiu:
+    present:
+    - m' entaula
+    - t' entaules
+    - s' entaule
+    - mos entaulem
+    - vos entauletz
+    - s' entaulen
+    passat compausat:
+    - m' aja entaulat
+    - t' ages entaulat
+    - s' age entaulat
+    - mos ajam entaulat
+    - vos ajatz entaulat
+    - s' agen entaulat
+    imperfècte:
+    - m' entaulèssa
+    - t' entaulèsses
+    - s' entaulèsse
+    - mos entaulèssem
+    - vos entaulèssetz
+    - s' entaulèssen
+    plus-que-perfècte:
+    - m' auessa entaulat
+    - t' auesses entaulat
+    - s' auesse entaulat
+    - mos auéssem entaulat
+    - vos auéssetz entaulat
+    - s' auessen entaulat
+notes: ''

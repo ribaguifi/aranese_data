@@ -1,0 +1,105 @@
+verb: trissar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - trissi
+    - trisses
+    - trisse
+    - trissam
+    - trissatz
+    - trissen
+    passat compausat:
+    - è trissat
+    - as trissat
+    - a trissat
+    - auem trissat
+    - auetz trissat
+    - an trissat
+    imperfècte:
+    - trissaua o trissava
+    - trissaues o trissaves
+    - trissaue o trissave
+    - trissàuem o trissàvem
+    - trissàuetz o trissàvetz
+    - trissauen o trissaven
+    plus-que-perfècte:
+    - auia trissat
+    - auies trissat
+    - auie trissat
+    - auíem trissat
+    - auíetz trissat
+    - auien trissat
+    preterit:
+    - trissè
+    - trissès o trissères
+    - trissèc
+    - trissèrem
+    - trissèretz
+    - trissèren
+    preterit anterior:
+    - auí trissat
+    - auís trissat
+    - auec trissat
+    - auérem trissat
+    - auéretz trissat
+    - auren trissat
+    futur:
+    - trissarè
+    - trissaràs
+    - trissarà
+    - trissaram
+    - trissaratz
+    - trissaràn
+    futur anterior:
+    - aurè trissat
+    - auràs trissat
+    - aurà trissat
+    - aurem trissat
+    - auretz trissat
+    - auràn trissat
+  subjunctiu:
+    present:
+    - trissaria
+    - trissaries
+    - trissarie
+    - trissaríem
+    - trissaríetz
+    - trissarien
+    passat compausat:
+    - auria trissat
+    - auries trissat
+    - aurie trissat
+    - auríem trissat
+    - auríetz trissat
+    - aurien trissat
+  imperatiu:
+    present:
+    - trissa
+    - trisses
+    - trisse
+    - trissem
+    - trissetz
+    - trissen
+    passat compausat:
+    - aja trissat
+    - ages trissat
+    - age trissat
+    - ajam trissat
+    - ajatz trissat
+    - agen trissat
+    imperfècte:
+    - trissèssa
+    - trissèsses
+    - trissèsse
+    - trissèssem
+    - trissèssetz
+    - trissèssen
+    plus-que-perfècte:
+    - auessa trissat
+    - auesses trissat
+    - auesse trissat
+    - auéssem trissat
+    - auéssetz trissat
+    - auessen trissat
+notes: ''

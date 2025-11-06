@@ -1,0 +1,105 @@
+verb: aleitar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - alèiti
+    - alèites
+    - alèite
+    - aleitam
+    - aleitatz
+    - alèiten
+    passat compausat:
+    - è aleitat
+    - as aleitat
+    - a aleitat
+    - auem aleitat
+    - auetz aleitat
+    - an aleitat
+    imperfècte:
+    - aleitaua o aleitava
+    - aleitaues o aleitaves
+    - aleitaue o aleitave
+    - aleitàuem o aleitàvem
+    - aleitàuetz o aleitàvetz
+    - aleitauen o aleitaven
+    plus-que-perfècte:
+    - auia aleitat
+    - auies aleitat
+    - auie aleitat
+    - auíem aleitat
+    - auíetz aleitat
+    - auien aleitat
+    preterit:
+    - aleitè
+    - aleitès o aleitères
+    - aleitèc
+    - aleitèrem
+    - aleitèretz
+    - aleitèren
+    preterit anterior:
+    - auí aleitat
+    - auís aleitat
+    - auec aleitat
+    - auérem aleitat
+    - auéretz aleitat
+    - auren aleitat
+    futur:
+    - aleitarè
+    - aleitaràs
+    - aleitarà
+    - aleitaram
+    - aleitaratz
+    - aleitaràn
+    futur anterior:
+    - aurè aleitat
+    - auràs aleitat
+    - aurà aleitat
+    - aurem aleitat
+    - auretz aleitat
+    - auràn aleitat
+  subjunctiu:
+    present:
+    - aleitaria
+    - aleitaries
+    - aleitarie
+    - aleitaríem
+    - aleitaríetz
+    - aleitarien
+    passat compausat:
+    - auria aleitat
+    - auries aleitat
+    - aurie aleitat
+    - auríem aleitat
+    - auríetz aleitat
+    - aurien aleitat
+  imperatiu:
+    present:
+    - alèita
+    - alèites
+    - alèite
+    - aleitem
+    - aleitetz
+    - alèiten
+    passat compausat:
+    - aja aleitat
+    - ages aleitat
+    - age aleitat
+    - ajam aleitat
+    - ajatz aleitat
+    - agen aleitat
+    imperfècte:
+    - aleitèssa
+    - aleitèsses
+    - aleitèsse
+    - aleitèssem
+    - aleitèssetz
+    - aleitèssen
+    plus-que-perfècte:
+    - auessa aleitat
+    - auesses aleitat
+    - auesse aleitat
+    - auéssem aleitat
+    - auéssetz aleitat
+    - auessen aleitat
+notes: ''

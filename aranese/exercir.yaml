@@ -1,0 +1,105 @@
+verb: exercir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - exercisqui
+    - exercisses
+    - exercís
+    - exercim
+    - exercitz
+    - exercissen
+    passat compausat:
+    - è exercit
+    - as exercit
+    - a exercit
+    - auem exercit
+    - auetz exercit
+    - an exercit
+    imperfècte:
+    - exercia o exerciva
+    - exercies o exercives
+    - exercie o exercive
+    - exercíem o exercívem
+    - exercíetz o exercívetz
+    - exercien o exerciven
+    plus-que-perfècte:
+    - auia exercit
+    - auies exercit
+    - auie exercit
+    - auíem exercit
+    - auíetz exercit
+    - auien exercit
+    preterit:
+    - exercí
+    - exercís o exercires
+    - exercic
+    - exercírem
+    - exercíretz
+    - exerciren
+    preterit anterior:
+    - auí exercit
+    - auís exercit
+    - auec exercit
+    - auérem exercit
+    - auéretz exercit
+    - auren exercit
+    futur:
+    - exercirè
+    - exerciràs
+    - exercirà
+    - exerciram
+    - exerciratz
+    - exerciràn
+    futur anterior:
+    - aurè exercit
+    - auràs exercit
+    - aurà exercit
+    - aurem exercit
+    - auretz exercit
+    - auràn exercit
+  subjunctiu:
+    present:
+    - exerciria
+    - exerciries
+    - exercirie
+    - exerciríem
+    - exerciríetz
+    - exercirien
+    passat compausat:
+    - auria exercit
+    - auries exercit
+    - aurie exercit
+    - auríem exercit
+    - auríetz exercit
+    - aurien exercit
+  imperatiu:
+    present:
+    - exercisca
+    - exercisques
+    - exercisque
+    - exercigam
+    - exercigatz
+    - exercisquen
+    passat compausat:
+    - aja exercit
+    - ages exercit
+    - age exercit
+    - ajam exercit
+    - ajatz exercit
+    - agen exercit
+    imperfècte:
+    - exercissa
+    - exercisses
+    - exercisse
+    - exercíssem
+    - exercíssetz
+    - exercissen
+    plus-que-perfècte:
+    - auessa exercit
+    - auesses exercit
+    - auesse exercit
+    - auéssem exercit
+    - auéssetz exercit
+    - auessen exercit
+notes: ''

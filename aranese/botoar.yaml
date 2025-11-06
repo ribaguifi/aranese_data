@@ -1,0 +1,105 @@
+verb: botoar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - botoï
+    - botoes
+    - botoe
+    - botoam
+    - botoatz
+    - botoen
+    passat compausat:
+    - è botoat
+    - as botoat
+    - a botoat
+    - auem botoat
+    - auetz botoat
+    - an botoat
+    imperfècte:
+    - botoaua o botoava
+    - botoaues o botoaves
+    - botoaue o botoave
+    - botoàuem o botoàvem
+    - botoàuetz o botoàvetz
+    - botoauen o botoaven
+    plus-que-perfècte:
+    - auia botoat
+    - auies botoat
+    - auie botoat
+    - auíem botoat
+    - auíetz botoat
+    - auien botoat
+    preterit:
+    - botoè
+    - botoès o botoères
+    - botoèc
+    - botoèrem
+    - botoèretz
+    - botoèren
+    preterit anterior:
+    - auí botoat
+    - auís botoat
+    - auec botoat
+    - auérem botoat
+    - auéretz botoat
+    - auren botoat
+    futur:
+    - botoarè
+    - botoaràs
+    - botoarà
+    - botoaram
+    - botoaratz
+    - botoaràn
+    futur anterior:
+    - aurè botoat
+    - auràs botoat
+    - aurà botoat
+    - aurem botoat
+    - auretz botoat
+    - auràn botoat
+  subjunctiu:
+    present:
+    - botoaria
+    - botoaries
+    - botoarie
+    - botoaríem
+    - botoaríetz
+    - botoarien
+    passat compausat:
+    - auria botoat
+    - auries botoat
+    - aurie botoat
+    - auríem botoat
+    - auríetz botoat
+    - aurien botoat
+  imperatiu:
+    present:
+    - botoa
+    - botoes
+    - botoe
+    - botoem
+    - botoetz
+    - botoen
+    passat compausat:
+    - aja botoat
+    - ages botoat
+    - age botoat
+    - ajam botoat
+    - ajatz botoat
+    - agen botoat
+    imperfècte:
+    - botoèssa
+    - botoèsses
+    - botoèsse
+    - botoèssem
+    - botoèssetz
+    - botoèssen
+    plus-que-perfècte:
+    - auessa botoat
+    - auesses botoat
+    - auesse botoat
+    - auéssem botoat
+    - auéssetz botoat
+    - auessen botoat
+notes: ''

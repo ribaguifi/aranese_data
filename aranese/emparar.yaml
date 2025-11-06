@@ -1,0 +1,105 @@
+verb: emparar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - empari
+    - empares
+    - empare
+    - emparam
+    - emparatz
+    - emparen
+    passat compausat:
+    - è emparat
+    - as emparat
+    - a emparat
+    - auem emparat
+    - auetz emparat
+    - an emparat
+    imperfècte:
+    - emparaua o emparava
+    - emparaues o emparaves
+    - emparaue o emparave
+    - emparàuem o emparàvem
+    - emparàuetz o emparàvetz
+    - emparauen o emparaven
+    plus-que-perfècte:
+    - auia emparat
+    - auies emparat
+    - auie emparat
+    - auíem emparat
+    - auíetz emparat
+    - auien emparat
+    preterit:
+    - emparè
+    - emparès o emparères
+    - emparèc
+    - emparèrem
+    - emparèretz
+    - emparèren
+    preterit anterior:
+    - auí emparat
+    - auís emparat
+    - auec emparat
+    - auérem emparat
+    - auéretz emparat
+    - auren emparat
+    futur:
+    - empararè
+    - empararàs
+    - empararà
+    - empararam
+    - empararatz
+    - empararàn
+    futur anterior:
+    - aurè emparat
+    - auràs emparat
+    - aurà emparat
+    - aurem emparat
+    - auretz emparat
+    - auràn emparat
+  subjunctiu:
+    present:
+    - empararia
+    - empararies
+    - empararie
+    - empararíem
+    - empararíetz
+    - empararien
+    passat compausat:
+    - auria emparat
+    - auries emparat
+    - aurie emparat
+    - auríem emparat
+    - auríetz emparat
+    - aurien emparat
+  imperatiu:
+    present:
+    - empara
+    - empares
+    - empare
+    - emparem
+    - emparetz
+    - emparen
+    passat compausat:
+    - aja emparat
+    - ages emparat
+    - age emparat
+    - ajam emparat
+    - ajatz emparat
+    - agen emparat
+    imperfècte:
+    - emparèssa
+    - emparèsses
+    - emparèsse
+    - emparèssem
+    - emparèssetz
+    - emparèssen
+    plus-que-perfècte:
+    - auessa emparat
+    - auesses emparat
+    - auesse emparat
+    - auéssem emparat
+    - auéssetz emparat
+    - auessen emparat
+notes: ''

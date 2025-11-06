@@ -1,0 +1,105 @@
+verb: sancionar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - sancioni
+    - sanciones
+    - sancione
+    - sancionam
+    - sancionatz
+    - sancionen
+    passat compausat:
+    - è sancionat
+    - as sancionat
+    - a sancionat
+    - auem sancionat
+    - auetz sancionat
+    - an sancionat
+    imperfècte:
+    - sancionaua o sancionava
+    - sancionaues o sancionaves
+    - sancionaue o sancionave
+    - sancionàuem o sancionàvem
+    - sancionàuetz o sancionàvetz
+    - sancionauen o sancionaven
+    plus-que-perfècte:
+    - auia sancionat
+    - auies sancionat
+    - auie sancionat
+    - auíem sancionat
+    - auíetz sancionat
+    - auien sancionat
+    preterit:
+    - sancionè
+    - sancionès o sancionères
+    - sancionèc
+    - sancionèrem
+    - sancionèretz
+    - sancionèren
+    preterit anterior:
+    - auí sancionat
+    - auís sancionat
+    - auec sancionat
+    - auérem sancionat
+    - auéretz sancionat
+    - auren sancionat
+    futur:
+    - sancionarè
+    - sancionaràs
+    - sancionarà
+    - sancionaram
+    - sancionaratz
+    - sancionaràn
+    futur anterior:
+    - aurè sancionat
+    - auràs sancionat
+    - aurà sancionat
+    - aurem sancionat
+    - auretz sancionat
+    - auràn sancionat
+  subjunctiu:
+    present:
+    - sancionaria
+    - sancionaries
+    - sancionarie
+    - sancionaríem
+    - sancionaríetz
+    - sancionarien
+    passat compausat:
+    - auria sancionat
+    - auries sancionat
+    - aurie sancionat
+    - auríem sancionat
+    - auríetz sancionat
+    - aurien sancionat
+  imperatiu:
+    present:
+    - sanciona
+    - sanciones
+    - sancione
+    - sancionem
+    - sancionetz
+    - sancionen
+    passat compausat:
+    - aja sancionat
+    - ages sancionat
+    - age sancionat
+    - ajam sancionat
+    - ajatz sancionat
+    - agen sancionat
+    imperfècte:
+    - sancionèssa
+    - sancionèsses
+    - sancionèsse
+    - sancionèssem
+    - sancionèssetz
+    - sancionèssen
+    plus-que-perfècte:
+    - auessa sancionat
+    - auesses sancionat
+    - auesse sancionat
+    - auéssem sancionat
+    - auéssetz sancionat
+    - auessen sancionat
+notes: ''

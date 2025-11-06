@@ -1,0 +1,105 @@
+verb: divergir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - divergisqui
+    - divergisses
+    - divergís
+    - divergim
+    - divergitz
+    - divergissen
+    passat compausat:
+    - è divergit
+    - as divergit
+    - a divergit
+    - auem divergit
+    - auetz divergit
+    - an divergit
+    imperfècte:
+    - divergia o divergiva
+    - divergies o divergives
+    - divergie o divergive
+    - divergíem o divergívem
+    - divergíetz o divergívetz
+    - divergien o divergiven
+    plus-que-perfècte:
+    - auia divergit
+    - auies divergit
+    - auie divergit
+    - auíem divergit
+    - auíetz divergit
+    - auien divergit
+    preterit:
+    - divergí
+    - divergís o divergires
+    - divergic
+    - divergírem
+    - divergíretz
+    - divergiren
+    preterit anterior:
+    - auí divergit
+    - auís divergit
+    - auec divergit
+    - auérem divergit
+    - auéretz divergit
+    - auren divergit
+    futur:
+    - divergirè
+    - divergiràs
+    - divergirà
+    - divergiram
+    - divergiratz
+    - divergiràn
+    futur anterior:
+    - aurè divergit
+    - auràs divergit
+    - aurà divergit
+    - aurem divergit
+    - auretz divergit
+    - auràn divergit
+  subjunctiu:
+    present:
+    - divergiria
+    - divergiries
+    - divergirie
+    - divergiríem
+    - divergiríetz
+    - divergirien
+    passat compausat:
+    - auria divergit
+    - auries divergit
+    - aurie divergit
+    - auríem divergit
+    - auríetz divergit
+    - aurien divergit
+  imperatiu:
+    present:
+    - divergisca
+    - divergisques
+    - divergisque
+    - divergigam
+    - divergigatz
+    - divergisquen
+    passat compausat:
+    - aja divergit
+    - ages divergit
+    - age divergit
+    - ajam divergit
+    - ajatz divergit
+    - agen divergit
+    imperfècte:
+    - divergissa
+    - divergisses
+    - divergisse
+    - divergíssem
+    - divergíssetz
+    - divergissen
+    plus-que-perfècte:
+    - auessa divergit
+    - auesses divergit
+    - auesse divergit
+    - auéssem divergit
+    - auéssetz divergit
+    - auessen divergit
+notes: ''

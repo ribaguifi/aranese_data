@@ -1,0 +1,105 @@
+verb: aparelhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aparelhi
+    - aparelhes
+    - aparelhe
+    - aparelham
+    - aparelhatz
+    - aparelhen
+    passat compausat:
+    - è aparelhat
+    - as aparelhat
+    - a aparelhat
+    - auem aparelhat
+    - auetz aparelhat
+    - an aparelhat
+    imperfècte:
+    - aparelhaua o aparelhava
+    - aparelhaues o aparelhaves
+    - aparelhaue o aparelhave
+    - aparelhàuem o aparelhàvem
+    - aparelhàuetz o aparelhàvetz
+    - aparelhauen o aparelhaven
+    plus-que-perfècte:
+    - auia aparelhat
+    - auies aparelhat
+    - auie aparelhat
+    - auíem aparelhat
+    - auíetz aparelhat
+    - auien aparelhat
+    preterit:
+    - aparelhè
+    - aparelhès o aparelhères
+    - aparelhèc
+    - aparelhèrem
+    - aparelhèretz
+    - aparelhèren
+    preterit anterior:
+    - auí aparelhat
+    - auís aparelhat
+    - auec aparelhat
+    - auérem aparelhat
+    - auéretz aparelhat
+    - auren aparelhat
+    futur:
+    - aparelharè
+    - aparelharàs
+    - aparelharà
+    - aparelharam
+    - aparelharatz
+    - aparelharàn
+    futur anterior:
+    - aurè aparelhat
+    - auràs aparelhat
+    - aurà aparelhat
+    - aurem aparelhat
+    - auretz aparelhat
+    - auràn aparelhat
+  subjunctiu:
+    present:
+    - aparelharia
+    - aparelharies
+    - aparelharie
+    - aparelharíem
+    - aparelharíetz
+    - aparelharien
+    passat compausat:
+    - auria aparelhat
+    - auries aparelhat
+    - aurie aparelhat
+    - auríem aparelhat
+    - auríetz aparelhat
+    - aurien aparelhat
+  imperatiu:
+    present:
+    - aparelha
+    - aparelhes
+    - aparelhe
+    - aparelhem
+    - aparelhetz
+    - aparelhen
+    passat compausat:
+    - aja aparelhat
+    - ages aparelhat
+    - age aparelhat
+    - ajam aparelhat
+    - ajatz aparelhat
+    - agen aparelhat
+    imperfècte:
+    - aparelhèssa
+    - aparelhèsses
+    - aparelhèsse
+    - aparelhèssem
+    - aparelhèssetz
+    - aparelhèssen
+    plus-que-perfècte:
+    - auessa aparelhat
+    - auesses aparelhat
+    - auesse aparelhat
+    - auéssem aparelhat
+    - auéssetz aparelhat
+    - auessen aparelhat
+notes: ''

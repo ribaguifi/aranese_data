@@ -1,0 +1,105 @@
+verb: lauar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - laui
+    - laues
+    - laue
+    - lauam
+    - lauatz
+    - lauen
+    passat compausat:
+    - è lauat
+    - as lauat
+    - a lauat
+    - auem lauat
+    - auetz lauat
+    - an lauat
+    imperfècte:
+    - lauaua o lauava
+    - lauaues o lauaves
+    - lauaue o lauave
+    - lauàuem o lauàvem
+    - lauàuetz o lauàvetz
+    - lauauen o lauaven
+    plus-que-perfècte:
+    - auia lauat
+    - auies lauat
+    - auie lauat
+    - auíem lauat
+    - auíetz lauat
+    - auien lauat
+    preterit:
+    - lauè
+    - lauès o lauères
+    - lauèc
+    - lauèrem
+    - lauèretz
+    - lauèren
+    preterit anterior:
+    - auí lauat
+    - auís lauat
+    - auec lauat
+    - auérem lauat
+    - auéretz lauat
+    - auren lauat
+    futur:
+    - lauarè
+    - lauaràs
+    - lauarà
+    - lauaram
+    - lauaratz
+    - lauaràn
+    futur anterior:
+    - aurè lauat
+    - auràs lauat
+    - aurà lauat
+    - aurem lauat
+    - auretz lauat
+    - auràn lauat
+  subjunctiu:
+    present:
+    - lauaria
+    - lauaries
+    - lauarie
+    - lauaríem
+    - lauaríetz
+    - lauarien
+    passat compausat:
+    - auria lauat
+    - auries lauat
+    - aurie lauat
+    - auríem lauat
+    - auríetz lauat
+    - aurien lauat
+  imperatiu:
+    present:
+    - laua
+    - laues
+    - laue
+    - lauem
+    - lauetz
+    - lauen
+    passat compausat:
+    - aja lauat
+    - ages lauat
+    - age lauat
+    - ajam lauat
+    - ajatz lauat
+    - agen lauat
+    imperfècte:
+    - lauèssa
+    - lauèsses
+    - lauèsse
+    - lauèssem
+    - lauèssetz
+    - lauèssen
+    plus-que-perfècte:
+    - auessa lauat
+    - auesses lauat
+    - auesse lauat
+    - auéssem lauat
+    - auéssetz lauat
+    - auessen lauat
+notes: ''

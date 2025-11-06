@@ -1,0 +1,105 @@
+verb: redíder
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - redigui
+    - redides
+    - reditz
+    - redidem
+    - redidetz
+    - rediden
+    passat compausat:
+    - è redit
+    - as redit
+    - a redit
+    - auem redit
+    - auetz redit
+    - an redit
+    imperfècte:
+    - redidia o redideva
+    - redidies o redideves
+    - redidie o redideve
+    - redidíem o redidévem
+    - redidíetz o redidévetz
+    - redidien o redideven
+    plus-que-perfècte:
+    - auia redit
+    - auies redit
+    - auie redit
+    - auíem redit
+    - auíetz redit
+    - auien redit
+    preterit:
+    - redidí
+    - redidís o rediguís o redigueres
+    - redidec
+    - redidérem o rediguérem
+    - redidéretz o rediguéretz
+    - redideren o redigueren
+    preterit anterior:
+    - auí redit
+    - auís redit
+    - auec redit
+    - auérem redit
+    - auéretz redit
+    - auren redit
+    futur:
+    - rediderè
+    - redideràs
+    - rediderà
+    - redideram
+    - redideratz
+    - redideràn
+    futur anterior:
+    - aurè redit
+    - auràs redit
+    - aurà redit
+    - aurem redit
+    - auretz redit
+    - auràn redit
+  subjunctiu:
+    present:
+    - redideria
+    - redideries
+    - rediderie
+    - redideríem
+    - redideríetz
+    - rediderien
+    passat compausat:
+    - auria redit
+    - auries redit
+    - aurie redit
+    - auríem redit
+    - auríetz redit
+    - aurien redit
+  imperatiu:
+    present:
+    - rediga
+    - redigues
+    - redigue
+    - redigam
+    - redigatz
+    - rediguen
+    passat compausat:
+    - aja redit
+    - ages redit
+    - age redit
+    - ajam redit
+    - ajatz redit
+    - agen redit
+    imperfècte:
+    - redidessa o rediguessa
+    - redidesses o rediguesses
+    - redidesse o rediguesse
+    - redidéssem o rediguéssem
+    - redidéssetz o rediguéssetz
+    - redidessen o rediguessen
+    plus-que-perfècte:
+    - auessa redit
+    - auesses redit
+    - auesse redit
+    - auéssem redit
+    - auéssetz redit
+    - auessen redit
+notes: ''

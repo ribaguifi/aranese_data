@@ -1,0 +1,105 @@
+verb: seleccionar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - seleccioni
+    - selecciones
+    - seleccione
+    - seleccionam
+    - seleccionatz
+    - seleccionen
+    passat compausat:
+    - è seleccionat
+    - as seleccionat
+    - a seleccionat
+    - auem seleccionat
+    - auetz seleccionat
+    - an seleccionat
+    imperfècte:
+    - seleccionaua o seleccionava
+    - seleccionaues o seleccionaves
+    - seleccionaue o seleccionave
+    - seleccionàuem o seleccionàvem
+    - seleccionàuetz o seleccionàvetz
+    - seleccionauen o seleccionaven
+    plus-que-perfècte:
+    - auia seleccionat
+    - auies seleccionat
+    - auie seleccionat
+    - auíem seleccionat
+    - auíetz seleccionat
+    - auien seleccionat
+    preterit:
+    - seleccionè
+    - seleccionès o seleccionères
+    - seleccionèc
+    - seleccionèrem
+    - seleccionèretz
+    - seleccionèren
+    preterit anterior:
+    - auí seleccionat
+    - auís seleccionat
+    - auec seleccionat
+    - auérem seleccionat
+    - auéretz seleccionat
+    - auren seleccionat
+    futur:
+    - seleccionarè
+    - seleccionaràs
+    - seleccionarà
+    - seleccionaram
+    - seleccionaratz
+    - seleccionaràn
+    futur anterior:
+    - aurè seleccionat
+    - auràs seleccionat
+    - aurà seleccionat
+    - aurem seleccionat
+    - auretz seleccionat
+    - auràn seleccionat
+  subjunctiu:
+    present:
+    - seleccionaria
+    - seleccionaries
+    - seleccionarie
+    - seleccionaríem
+    - seleccionaríetz
+    - seleccionarien
+    passat compausat:
+    - auria seleccionat
+    - auries seleccionat
+    - aurie seleccionat
+    - auríem seleccionat
+    - auríetz seleccionat
+    - aurien seleccionat
+  imperatiu:
+    present:
+    - selecciona
+    - selecciones
+    - seleccione
+    - seleccionem
+    - seleccionetz
+    - seleccionen
+    passat compausat:
+    - aja seleccionat
+    - ages seleccionat
+    - age seleccionat
+    - ajam seleccionat
+    - ajatz seleccionat
+    - agen seleccionat
+    imperfècte:
+    - seleccionèssa
+    - seleccionèsses
+    - seleccionèsse
+    - seleccionèssem
+    - seleccionèssetz
+    - seleccionèssen
+    plus-que-perfècte:
+    - auessa seleccionat
+    - auesses seleccionat
+    - auesse seleccionat
+    - auéssem seleccionat
+    - auéssetz seleccionat
+    - auessen seleccionat
+notes: ''

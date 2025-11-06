@@ -1,0 +1,105 @@
+verb: curar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - curi
+    - cures
+    - cure
+    - curam
+    - curatz
+    - curen
+    passat compausat:
+    - è curat
+    - as curat
+    - a curat
+    - auem curat
+    - auetz curat
+    - an curat
+    imperfècte:
+    - curaua o curava
+    - curaues o curaves
+    - curaue o curave
+    - curàuem o curàvem
+    - curàuetz o curàvetz
+    - curauen o curaven
+    plus-que-perfècte:
+    - auia curat
+    - auies curat
+    - auie curat
+    - auíem curat
+    - auíetz curat
+    - auien curat
+    preterit:
+    - curè
+    - curès o curères
+    - curèc
+    - curèrem
+    - curèretz
+    - curèren
+    preterit anterior:
+    - auí curat
+    - auís curat
+    - auec curat
+    - auérem curat
+    - auéretz curat
+    - auren curat
+    futur:
+    - curarè
+    - curaràs
+    - curarà
+    - curaram
+    - curaratz
+    - curaràn
+    futur anterior:
+    - aurè curat
+    - auràs curat
+    - aurà curat
+    - aurem curat
+    - auretz curat
+    - auràn curat
+  subjunctiu:
+    present:
+    - curaria
+    - curaries
+    - curarie
+    - curaríem
+    - curaríetz
+    - curarien
+    passat compausat:
+    - auria curat
+    - auries curat
+    - aurie curat
+    - auríem curat
+    - auríetz curat
+    - aurien curat
+  imperatiu:
+    present:
+    - cura
+    - cures
+    - cure
+    - curem
+    - curetz
+    - curen
+    passat compausat:
+    - aja curat
+    - ages curat
+    - age curat
+    - ajam curat
+    - ajatz curat
+    - agen curat
+    imperfècte:
+    - curèssa
+    - curèsses
+    - curèsse
+    - curèssem
+    - curèssetz
+    - curèssen
+    plus-que-perfècte:
+    - auessa curat
+    - auesses curat
+    - auesse curat
+    - auéssem curat
+    - auéssetz curat
+    - auessen curat
+notes: ''

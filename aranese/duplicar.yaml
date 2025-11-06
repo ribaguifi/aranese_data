@@ -1,0 +1,105 @@
+verb: duplicar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - dupliqui
+    - dupliques
+    - duplique
+    - duplicam
+    - duplicatz
+    - dupliquen
+    passat compausat:
+    - è duplicat
+    - as duplicat
+    - a duplicat
+    - auem duplicat
+    - auetz duplicat
+    - an duplicat
+    imperfècte:
+    - duplicaua o duplicava
+    - duplicaues o duplicaves
+    - duplicaue o duplicave
+    - duplicàuem o duplicàvem
+    - duplicàuetz o duplicàvetz
+    - duplicauen o duplicaven
+    plus-que-perfècte:
+    - auia duplicat
+    - auies duplicat
+    - auie duplicat
+    - auíem duplicat
+    - auíetz duplicat
+    - auien duplicat
+    preterit:
+    - dupliquè
+    - dupliquès o dupliquères
+    - dupliquèc
+    - dupliquèrem
+    - dupliquèretz
+    - dupliquèren
+    preterit anterior:
+    - auí duplicat
+    - auís duplicat
+    - auec duplicat
+    - auérem duplicat
+    - auéretz duplicat
+    - auren duplicat
+    futur:
+    - duplicarè
+    - duplicaràs
+    - duplicarà
+    - duplicaram
+    - duplicaratz
+    - duplicaràn
+    futur anterior:
+    - aurè duplicat
+    - auràs duplicat
+    - aurà duplicat
+    - aurem duplicat
+    - auretz duplicat
+    - auràn duplicat
+  subjunctiu:
+    present:
+    - duplicaria
+    - duplicaries
+    - duplicarie
+    - duplicaríem
+    - duplicaríetz
+    - duplicarien
+    passat compausat:
+    - auria duplicat
+    - auries duplicat
+    - aurie duplicat
+    - auríem duplicat
+    - auríetz duplicat
+    - aurien duplicat
+  imperatiu:
+    present:
+    - duplica
+    - dupliques
+    - duplique
+    - dupliquem
+    - dupliquetz
+    - dupliquen
+    passat compausat:
+    - aja duplicat
+    - ages duplicat
+    - age duplicat
+    - ajam duplicat
+    - ajatz duplicat
+    - agen duplicat
+    imperfècte:
+    - dupliquèssa
+    - dupliquèsses
+    - dupliquèsse
+    - dupliquèssem
+    - dupliquèssetz
+    - dupliquèssen
+    plus-que-perfècte:
+    - auessa duplicat
+    - auesses duplicat
+    - auesse duplicat
+    - auéssem duplicat
+    - auéssetz duplicat
+    - auessen duplicat
+notes: ''

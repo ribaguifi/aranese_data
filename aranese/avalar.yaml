@@ -1,0 +1,105 @@
+verb: avalar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - avali
+    - avales
+    - avale
+    - avalam
+    - avalatz
+    - avalen
+    passat compausat:
+    - è avalat
+    - as avalat
+    - a avalat
+    - auem avalat
+    - auetz avalat
+    - an avalat
+    imperfècte:
+    - avalaua o avalava
+    - avalaues o avalaves
+    - avalaue o avalave
+    - avalàuem o avalàvem
+    - avalàuetz o avalàvetz
+    - avalauen o avalaven
+    plus-que-perfècte:
+    - auia avalat
+    - auies avalat
+    - auie avalat
+    - auíem avalat
+    - auíetz avalat
+    - auien avalat
+    preterit:
+    - avalè
+    - avalès o avalères
+    - avalèc
+    - avalèrem
+    - avalèretz
+    - avalèren
+    preterit anterior:
+    - auí avalat
+    - auís avalat
+    - auec avalat
+    - auérem avalat
+    - auéretz avalat
+    - auren avalat
+    futur:
+    - avalarè
+    - avalaràs
+    - avalarà
+    - avalaram
+    - avalaratz
+    - avalaràn
+    futur anterior:
+    - aurè avalat
+    - auràs avalat
+    - aurà avalat
+    - aurem avalat
+    - auretz avalat
+    - auràn avalat
+  subjunctiu:
+    present:
+    - avalaria
+    - avalaries
+    - avalarie
+    - avalaríem
+    - avalaríetz
+    - avalarien
+    passat compausat:
+    - auria avalat
+    - auries avalat
+    - aurie avalat
+    - auríem avalat
+    - auríetz avalat
+    - aurien avalat
+  imperatiu:
+    present:
+    - avala
+    - avales
+    - avale
+    - avalem
+    - avaletz
+    - avalen
+    passat compausat:
+    - aja avalat
+    - ages avalat
+    - age avalat
+    - ajam avalat
+    - ajatz avalat
+    - agen avalat
+    imperfècte:
+    - avalèssa
+    - avalèsses
+    - avalèsse
+    - avalèssem
+    - avalèssetz
+    - avalèssen
+    plus-que-perfècte:
+    - auessa avalat
+    - auesses avalat
+    - auesse avalat
+    - auéssem avalat
+    - auéssetz avalat
+    - auessen avalat
+notes: ''

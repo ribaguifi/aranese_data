@@ -1,0 +1,105 @@
+verb: esborrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - esborri
+    - esborres
+    - esborre
+    - esborram
+    - esborratz
+    - esborren
+    passat compausat:
+    - è esborrat
+    - as esborrat
+    - a esborrat
+    - auem esborrat
+    - auetz esborrat
+    - an esborrat
+    imperfècte:
+    - esborraua o esborrava
+    - esborraues o esborraves
+    - esborraue o esborrave
+    - esborràuem o esborràvem
+    - esborràuetz o esborràvetz
+    - esborrauen o esborraven
+    plus-que-perfècte:
+    - auia esborrat
+    - auies esborrat
+    - auie esborrat
+    - auíem esborrat
+    - auíetz esborrat
+    - auien esborrat
+    preterit:
+    - esborrè
+    - esborrès o esborrères
+    - esborrèc
+    - esborrèrem
+    - esborrèretz
+    - esborrèren
+    preterit anterior:
+    - auí esborrat
+    - auís esborrat
+    - auec esborrat
+    - auérem esborrat
+    - auéretz esborrat
+    - auren esborrat
+    futur:
+    - esborrarè
+    - esborraràs
+    - esborrarà
+    - esborraram
+    - esborraratz
+    - esborraràn
+    futur anterior:
+    - aurè esborrat
+    - auràs esborrat
+    - aurà esborrat
+    - aurem esborrat
+    - auretz esborrat
+    - auràn esborrat
+  subjunctiu:
+    present:
+    - esborraria
+    - esborraries
+    - esborrarie
+    - esborraríem
+    - esborraríetz
+    - esborrarien
+    passat compausat:
+    - auria esborrat
+    - auries esborrat
+    - aurie esborrat
+    - auríem esborrat
+    - auríetz esborrat
+    - aurien esborrat
+  imperatiu:
+    present:
+    - esborra
+    - esborres
+    - esborre
+    - esborrem
+    - esborretz
+    - esborren
+    passat compausat:
+    - aja esborrat
+    - ages esborrat
+    - age esborrat
+    - ajam esborrat
+    - ajatz esborrat
+    - agen esborrat
+    imperfècte:
+    - esborrèssa
+    - esborrèsses
+    - esborrèsse
+    - esborrèssem
+    - esborrèssetz
+    - esborrèssen
+    plus-que-perfècte:
+    - auessa esborrat
+    - auesses esborrat
+    - auesse esborrat
+    - auéssem esborrat
+    - auéssetz esborrat
+    - auessen esborrat
+notes: ''

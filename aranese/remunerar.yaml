@@ -1,0 +1,105 @@
+verb: remunerar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - remunèri
+    - remunères
+    - remunère
+    - remuneram
+    - remuneratz
+    - remunèren
+    passat compausat:
+    - è remunerat
+    - as remunerat
+    - a remunerat
+    - auem remunerat
+    - auetz remunerat
+    - an remunerat
+    imperfècte:
+    - remuneraua o remunerava
+    - remuneraues o remuneraves
+    - remuneraue o remunerave
+    - remuneràuem o remuneràvem
+    - remuneràuetz o remuneràvetz
+    - remunerauen o remuneraven
+    plus-que-perfècte:
+    - auia remunerat
+    - auies remunerat
+    - auie remunerat
+    - auíem remunerat
+    - auíetz remunerat
+    - auien remunerat
+    preterit:
+    - remunerè
+    - remunerès o remunerères
+    - remunerèc
+    - remunerèrem
+    - remunerèretz
+    - remunerèren
+    preterit anterior:
+    - auí remunerat
+    - auís remunerat
+    - auec remunerat
+    - auérem remunerat
+    - auéretz remunerat
+    - auren remunerat
+    futur:
+    - remunerarè
+    - remuneraràs
+    - remunerarà
+    - remuneraram
+    - remuneraratz
+    - remuneraràn
+    futur anterior:
+    - aurè remunerat
+    - auràs remunerat
+    - aurà remunerat
+    - aurem remunerat
+    - auretz remunerat
+    - auràn remunerat
+  subjunctiu:
+    present:
+    - remuneraria
+    - remuneraries
+    - remunerarie
+    - remuneraríem
+    - remuneraríetz
+    - remunerarien
+    passat compausat:
+    - auria remunerat
+    - auries remunerat
+    - aurie remunerat
+    - auríem remunerat
+    - auríetz remunerat
+    - aurien remunerat
+  imperatiu:
+    present:
+    - remunèra
+    - remunères
+    - remunère
+    - remunerem
+    - remuneretz
+    - remunèren
+    passat compausat:
+    - aja remunerat
+    - ages remunerat
+    - age remunerat
+    - ajam remunerat
+    - ajatz remunerat
+    - agen remunerat
+    imperfècte:
+    - remunerèssa
+    - remunerèsses
+    - remunerèsse
+    - remunerèssem
+    - remunerèssetz
+    - remunerèssen
+    plus-que-perfècte:
+    - auessa remunerat
+    - auesses remunerat
+    - auesse remunerat
+    - auéssem remunerat
+    - auéssetz remunerat
+    - auessen remunerat
+notes: ''

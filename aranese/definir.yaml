@@ -1,0 +1,105 @@
+verb: definir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - definisqui
+    - definisses
+    - definís
+    - definim
+    - definitz
+    - definissen
+    passat compausat:
+    - è definit
+    - as definit
+    - a definit
+    - auem definit
+    - auetz definit
+    - an definit
+    imperfècte:
+    - definia o definiva
+    - definies o definives
+    - definie o definive
+    - definíem o definívem
+    - definíetz o definívetz
+    - definien o definiven
+    plus-que-perfècte:
+    - auia definit
+    - auies definit
+    - auie definit
+    - auíem definit
+    - auíetz definit
+    - auien definit
+    preterit:
+    - definí
+    - definís o definires
+    - definic
+    - definírem
+    - definíretz
+    - definiren
+    preterit anterior:
+    - auí definit
+    - auís definit
+    - auec definit
+    - auérem definit
+    - auéretz definit
+    - auren definit
+    futur:
+    - definirè
+    - definiràs
+    - definirà
+    - definiram
+    - definiratz
+    - definiràn
+    futur anterior:
+    - aurè definit
+    - auràs definit
+    - aurà definit
+    - aurem definit
+    - auretz definit
+    - auràn definit
+  subjunctiu:
+    present:
+    - definiria
+    - definiries
+    - definirie
+    - definiríem
+    - definiríetz
+    - definirien
+    passat compausat:
+    - auria definit
+    - auries definit
+    - aurie definit
+    - auríem definit
+    - auríetz definit
+    - aurien definit
+  imperatiu:
+    present:
+    - definisca
+    - definisques
+    - definisque
+    - definigam
+    - definigatz
+    - definisquen
+    passat compausat:
+    - aja definit
+    - ages definit
+    - age definit
+    - ajam definit
+    - ajatz definit
+    - agen definit
+    imperfècte:
+    - definissa
+    - definisses
+    - definisse
+    - definíssem
+    - definíssetz
+    - definissen
+    plus-que-perfècte:
+    - auessa definit
+    - auesses definit
+    - auesse definit
+    - auéssem definit
+    - auéssetz definit
+    - auessen definit
+notes: ''

@@ -1,0 +1,105 @@
+verb: classar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - classi
+    - classes
+    - classe
+    - classam
+    - classatz
+    - classen
+    passat compausat:
+    - è classat
+    - as classat
+    - a classat
+    - auem classat
+    - auetz classat
+    - an classat
+    imperfècte:
+    - classaua o classava
+    - classaues o classaves
+    - classaue o classave
+    - classàuem o classàvem
+    - classàuetz o classàvetz
+    - classauen o classaven
+    plus-que-perfècte:
+    - auia classat
+    - auies classat
+    - auie classat
+    - auíem classat
+    - auíetz classat
+    - auien classat
+    preterit:
+    - classè
+    - classès o classères
+    - classèc
+    - classèrem
+    - classèretz
+    - classèren
+    preterit anterior:
+    - auí classat
+    - auís classat
+    - auec classat
+    - auérem classat
+    - auéretz classat
+    - auren classat
+    futur:
+    - classarè
+    - classaràs
+    - classarà
+    - classaram
+    - classaratz
+    - classaràn
+    futur anterior:
+    - aurè classat
+    - auràs classat
+    - aurà classat
+    - aurem classat
+    - auretz classat
+    - auràn classat
+  subjunctiu:
+    present:
+    - classaria
+    - classaries
+    - classarie
+    - classaríem
+    - classaríetz
+    - classarien
+    passat compausat:
+    - auria classat
+    - auries classat
+    - aurie classat
+    - auríem classat
+    - auríetz classat
+    - aurien classat
+  imperatiu:
+    present:
+    - classa
+    - classes
+    - classe
+    - classem
+    - classetz
+    - classen
+    passat compausat:
+    - aja classat
+    - ages classat
+    - age classat
+    - ajam classat
+    - ajatz classat
+    - agen classat
+    imperfècte:
+    - classèssa
+    - classèsses
+    - classèsse
+    - classèssem
+    - classèssetz
+    - classèssen
+    plus-que-perfècte:
+    - auessa classat
+    - auesses classat
+    - auesse classat
+    - auéssem classat
+    - auéssetz classat
+    - auessen classat
+notes: ''

@@ -1,0 +1,105 @@
+verb: gibrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - gibri
+    - gibres
+    - gibre
+    - gibram
+    - gibratz
+    - gibren
+    passat compausat:
+    - è gibrat
+    - as gibrat
+    - a gibrat
+    - auem gibrat
+    - auetz gibrat
+    - an gibrat
+    imperfècte:
+    - gibraua o gibrava
+    - gibraues o gibraves
+    - gibraue o gibrave
+    - gibràuem o gibràvem
+    - gibràuetz o gibràvetz
+    - gibrauen o gibraven
+    plus-que-perfècte:
+    - auia gibrat
+    - auies gibrat
+    - auie gibrat
+    - auíem gibrat
+    - auíetz gibrat
+    - auien gibrat
+    preterit:
+    - gibrè
+    - gibrès o gibrères
+    - gibrèc
+    - gibrèrem
+    - gibrèretz
+    - gibrèren
+    preterit anterior:
+    - auí gibrat
+    - auís gibrat
+    - auec gibrat
+    - auérem gibrat
+    - auéretz gibrat
+    - auren gibrat
+    futur:
+    - gibrarè
+    - gibraràs
+    - gibrarà
+    - gibraram
+    - gibraratz
+    - gibraràn
+    futur anterior:
+    - aurè gibrat
+    - auràs gibrat
+    - aurà gibrat
+    - aurem gibrat
+    - auretz gibrat
+    - auràn gibrat
+  subjunctiu:
+    present:
+    - gibraria
+    - gibraries
+    - gibrarie
+    - gibraríem
+    - gibraríetz
+    - gibrarien
+    passat compausat:
+    - auria gibrat
+    - auries gibrat
+    - aurie gibrat
+    - auríem gibrat
+    - auríetz gibrat
+    - aurien gibrat
+  imperatiu:
+    present:
+    - gibra
+    - gibres
+    - gibre
+    - gibrem
+    - gibretz
+    - gibren
+    passat compausat:
+    - aja gibrat
+    - ages gibrat
+    - age gibrat
+    - ajam gibrat
+    - ajatz gibrat
+    - agen gibrat
+    imperfècte:
+    - gibrèssa
+    - gibrèsses
+    - gibrèsse
+    - gibrèssem
+    - gibrèssetz
+    - gibrèssen
+    plus-que-perfècte:
+    - auessa gibrat
+    - auesses gibrat
+    - auesse gibrat
+    - auéssem gibrat
+    - auéssetz gibrat
+    - auessen gibrat
+notes: ''

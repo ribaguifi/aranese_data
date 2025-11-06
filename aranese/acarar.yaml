@@ -1,0 +1,105 @@
+verb: acarar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - acari
+    - acares
+    - acare
+    - acaram
+    - acaratz
+    - acaren
+    passat compausat:
+    - è acarat
+    - as acarat
+    - a acarat
+    - auem acarat
+    - auetz acarat
+    - an acarat
+    imperfècte:
+    - acaraua o acarava
+    - acaraues o acaraves
+    - acaraue o acarave
+    - acaràuem o acaràvem
+    - acaràuetz o acaràvetz
+    - acarauen o acaraven
+    plus-que-perfècte:
+    - auia acarat
+    - auies acarat
+    - auie acarat
+    - auíem acarat
+    - auíetz acarat
+    - auien acarat
+    preterit:
+    - acarè
+    - acarès o acarères
+    - acarèc
+    - acarèrem
+    - acarèretz
+    - acarèren
+    preterit anterior:
+    - auí acarat
+    - auís acarat
+    - auec acarat
+    - auérem acarat
+    - auéretz acarat
+    - auren acarat
+    futur:
+    - acararè
+    - acararàs
+    - acararà
+    - acararam
+    - acararatz
+    - acararàn
+    futur anterior:
+    - aurè acarat
+    - auràs acarat
+    - aurà acarat
+    - aurem acarat
+    - auretz acarat
+    - auràn acarat
+  subjunctiu:
+    present:
+    - acararia
+    - acararies
+    - acararie
+    - acararíem
+    - acararíetz
+    - acararien
+    passat compausat:
+    - auria acarat
+    - auries acarat
+    - aurie acarat
+    - auríem acarat
+    - auríetz acarat
+    - aurien acarat
+  imperatiu:
+    present:
+    - acara
+    - acares
+    - acare
+    - acarem
+    - acaretz
+    - acaren
+    passat compausat:
+    - aja acarat
+    - ages acarat
+    - age acarat
+    - ajam acarat
+    - ajatz acarat
+    - agen acarat
+    imperfècte:
+    - acarèssa
+    - acarèsses
+    - acarèsse
+    - acarèssem
+    - acarèssetz
+    - acarèssen
+    plus-que-perfècte:
+    - auessa acarat
+    - auesses acarat
+    - auesse acarat
+    - auéssem acarat
+    - auéssetz acarat
+    - auessen acarat
+notes: ''

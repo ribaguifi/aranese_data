@@ -1,0 +1,105 @@
+verb: fichar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - fichi
+    - fiches
+    - fiche
+    - ficham
+    - fichatz
+    - fichen
+    passat compausat:
+    - è fichat
+    - as fichat
+    - a fichat
+    - auem fichat
+    - auetz fichat
+    - an fichat
+    imperfècte:
+    - fichaua o fichava
+    - fichaues o fichaves
+    - fichaue o fichave
+    - fichàuem o fichàvem
+    - fichàuetz o fichàvetz
+    - fichauen o fichaven
+    plus-que-perfècte:
+    - auia fichat
+    - auies fichat
+    - auie fichat
+    - auíem fichat
+    - auíetz fichat
+    - auien fichat
+    preterit:
+    - fichè
+    - fichès o fichères
+    - fichèc
+    - fichèrem
+    - fichèretz
+    - fichèren
+    preterit anterior:
+    - auí fichat
+    - auís fichat
+    - auec fichat
+    - auérem fichat
+    - auéretz fichat
+    - auren fichat
+    futur:
+    - ficharè
+    - ficharàs
+    - ficharà
+    - ficharam
+    - ficharatz
+    - ficharàn
+    futur anterior:
+    - aurè fichat
+    - auràs fichat
+    - aurà fichat
+    - aurem fichat
+    - auretz fichat
+    - auràn fichat
+  subjunctiu:
+    present:
+    - ficharia
+    - ficharies
+    - ficharie
+    - ficharíem
+    - ficharíetz
+    - ficharien
+    passat compausat:
+    - auria fichat
+    - auries fichat
+    - aurie fichat
+    - auríem fichat
+    - auríetz fichat
+    - aurien fichat
+  imperatiu:
+    present:
+    - ficha
+    - fiches
+    - fiche
+    - fichem
+    - fichetz
+    - fichen
+    passat compausat:
+    - aja fichat
+    - ages fichat
+    - age fichat
+    - ajam fichat
+    - ajatz fichat
+    - agen fichat
+    imperfècte:
+    - fichèssa
+    - fichèsses
+    - fichèsse
+    - fichèssem
+    - fichèssetz
+    - fichèssen
+    plus-que-perfècte:
+    - auessa fichat
+    - auesses fichat
+    - auesse fichat
+    - auéssem fichat
+    - auéssetz fichat
+    - auessen fichat
+notes: ''

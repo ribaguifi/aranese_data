@@ -1,0 +1,105 @@
+verb: esforçar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - esfòci
+    - esfòces
+    - esfòce
+    - esfoçam
+    - esfoçatz
+    - esfòcen
+    passat compausat:
+    - è esfoçat
+    - as esfoçat
+    - a esfoçat
+    - auem esfoçat
+    - auetz esfoçat
+    - an esfoçat
+    imperfècte:
+    - esfoçaua o esfoçava
+    - esfoçaues o esfoçaves
+    - esfoçaue o esfoçave
+    - esfoçàuem o esfoçàvem
+    - esfoçàuetz o esfoçàvetz
+    - esfoçauen o esfoçaven
+    plus-que-perfècte:
+    - auia esfoçat
+    - auies esfoçat
+    - auie esfoçat
+    - auíem esfoçat
+    - auíetz esfoçat
+    - auien esfoçat
+    preterit:
+    - esfocè
+    - esfocès o esfocères
+    - esfocèoc
+    - esfocèrem
+    - esfocèretz
+    - esfocèren
+    preterit anterior:
+    - auí esfoçat
+    - auís esfoçat
+    - auec esfoçat
+    - auérem esfoçat
+    - auéretz esfoçat
+    - auren esfoçat
+    futur:
+    - esfoçarè
+    - esfoçaràs
+    - esfoçarà
+    - esfoçaram
+    - esfoçaratz
+    - esfoçaràn
+    futur anterior:
+    - aurè esfoçat
+    - auràs esfoçat
+    - aurà esfoçat
+    - aurem esfoçat
+    - auretz esfoçat
+    - auràn esfoçat
+  subjunctiu:
+    present:
+    - esfoçaria
+    - esfoçaries
+    - esfoçarie
+    - esfoçaríem
+    - esfoçaríetz
+    - esfoçarien
+    passat compausat:
+    - auria esfoçat
+    - auries esfoçat
+    - aurie esfoçat
+    - auríem esfoçat
+    - auríetz esfoçat
+    - aurien esfoçat
+  imperatiu:
+    present:
+    - esfòça
+    - esfòces
+    - esfòce
+    - esfocem
+    - esfocetz
+    - esfòcen
+    passat compausat:
+    - aja esfoçat
+    - ages esfoçat
+    - age esfoçat
+    - ajam esfoçat
+    - ajatz esfoçat
+    - agen esfoçat
+    imperfècte:
+    - esfocèssa
+    - esfocèsses
+    - esfocèsse
+    - esfocèssem
+    - esfocèssetz
+    - esfocèssen
+    plus-que-perfècte:
+    - auessa esfoçat
+    - auesses esfoçat
+    - auesse esfoçat
+    - auéssem esfoçat
+    - auéssetz esfoçat
+    - auessen esfoçat
+notes: ''

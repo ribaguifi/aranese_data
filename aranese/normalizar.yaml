@@ -1,0 +1,105 @@
+verb: normalizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - normalizi
+    - normalizes
+    - normalize
+    - normalizam
+    - normalizatz
+    - normalizen
+    passat compausat:
+    - è normalizat
+    - as normalizat
+    - a normalizat
+    - auem normalizat
+    - auetz normalizat
+    - an normalizat
+    imperfècte:
+    - normalizaua o normalizava
+    - normalizaues o normalizaves
+    - normalizaue o normalizave
+    - normalizàuem o normalizàvem
+    - normalizàuetz o normalizàvetz
+    - normalizauen o normalizaven
+    plus-que-perfècte:
+    - auia normalizat
+    - auies normalizat
+    - auie normalizat
+    - auíem normalizat
+    - auíetz normalizat
+    - auien normalizat
+    preterit:
+    - normalizè
+    - normalizès o normalizères
+    - normalizèc
+    - normalizèrem
+    - normalizèretz
+    - normalizèren
+    preterit anterior:
+    - auí normalizat
+    - auís normalizat
+    - auec normalizat
+    - auérem normalizat
+    - auéretz normalizat
+    - auren normalizat
+    futur:
+    - normalizarè
+    - normalizaràs
+    - normalizarà
+    - normalizaram
+    - normalizaratz
+    - normalizaràn
+    futur anterior:
+    - aurè normalizat
+    - auràs normalizat
+    - aurà normalizat
+    - aurem normalizat
+    - auretz normalizat
+    - auràn normalizat
+  subjunctiu:
+    present:
+    - normalizaria
+    - normalizaries
+    - normalizarie
+    - normalizaríem
+    - normalizaríetz
+    - normalizarien
+    passat compausat:
+    - auria normalizat
+    - auries normalizat
+    - aurie normalizat
+    - auríem normalizat
+    - auríetz normalizat
+    - aurien normalizat
+  imperatiu:
+    present:
+    - normaliza
+    - normalizes
+    - normalize
+    - normalizem
+    - normalizetz
+    - normalizen
+    passat compausat:
+    - aja normalizat
+    - ages normalizat
+    - age normalizat
+    - ajam normalizat
+    - ajatz normalizat
+    - agen normalizat
+    imperfècte:
+    - normalizèssa
+    - normalizèsses
+    - normalizèsse
+    - normalizèssem
+    - normalizèssetz
+    - normalizèssen
+    plus-que-perfècte:
+    - auessa normalizat
+    - auesses normalizat
+    - auesse normalizat
+    - auéssem normalizat
+    - auéssetz normalizat
+    - auessen normalizat
+notes: ''

@@ -1,0 +1,105 @@
+verb: dominar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - domini
+    - domines
+    - domine
+    - dominam
+    - dominatz
+    - dominen
+    passat compausat:
+    - è dominat
+    - as dominat
+    - a dominat
+    - auem dominat
+    - auetz dominat
+    - an dominat
+    imperfècte:
+    - dominaua o dominava
+    - dominaues o dominaves
+    - dominaue o dominave
+    - dominàuem o dominàvem
+    - dominàuetz o dominàvetz
+    - dominauen o dominaven
+    plus-que-perfècte:
+    - auia dominat
+    - auies dominat
+    - auie dominat
+    - auíem dominat
+    - auíetz dominat
+    - auien dominat
+    preterit:
+    - dominè
+    - dominès o dominères
+    - dominèc
+    - dominèrem
+    - dominèretz
+    - dominèren
+    preterit anterior:
+    - auí dominat
+    - auís dominat
+    - auec dominat
+    - auérem dominat
+    - auéretz dominat
+    - auren dominat
+    futur:
+    - dominarè
+    - dominaràs
+    - dominarà
+    - dominaram
+    - dominaratz
+    - dominaràn
+    futur anterior:
+    - aurè dominat
+    - auràs dominat
+    - aurà dominat
+    - aurem dominat
+    - auretz dominat
+    - auràn dominat
+  subjunctiu:
+    present:
+    - dominaria
+    - dominaries
+    - dominarie
+    - dominaríem
+    - dominaríetz
+    - dominarien
+    passat compausat:
+    - auria dominat
+    - auries dominat
+    - aurie dominat
+    - auríem dominat
+    - auríetz dominat
+    - aurien dominat
+  imperatiu:
+    present:
+    - domina
+    - domines
+    - domine
+    - dominem
+    - dominetz
+    - dominen
+    passat compausat:
+    - aja dominat
+    - ages dominat
+    - age dominat
+    - ajam dominat
+    - ajatz dominat
+    - agen dominat
+    imperfècte:
+    - dominèssa
+    - dominèsses
+    - dominèsse
+    - dominèssem
+    - dominèssetz
+    - dominèssen
+    plus-que-perfècte:
+    - auessa dominat
+    - auesses dominat
+    - auesse dominat
+    - auéssem dominat
+    - auéssetz dominat
+    - auessen dominat
+notes: ''

@@ -1,0 +1,105 @@
+verb: utilizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - utilizi
+    - utilizes
+    - utilize
+    - utilizam
+    - utilizatz
+    - utilizen
+    passat compausat:
+    - è utilizat
+    - as utilizat
+    - a utilizat
+    - auem utilizat
+    - auetz utilizat
+    - an utilizat
+    imperfècte:
+    - utilizaua o utilizava
+    - utilizaues o utilizaves
+    - utilizaue o utilizave
+    - utilizàuem o utilizàvem
+    - utilizàuetz o utilizàvetz
+    - utilizauen o utilizaven
+    plus-que-perfècte:
+    - auia utilizat
+    - auies utilizat
+    - auie utilizat
+    - auíem utilizat
+    - auíetz utilizat
+    - auien utilizat
+    preterit:
+    - utilizè
+    - utilizès o utilizères
+    - utilizèc
+    - utilizèrem
+    - utilizèretz
+    - utilizèren
+    preterit anterior:
+    - auí utilizat
+    - auís utilizat
+    - auec utilizat
+    - auérem utilizat
+    - auéretz utilizat
+    - auren utilizat
+    futur:
+    - utilizarè
+    - utilizaràs
+    - utilizarà
+    - utilizaram
+    - utilizaratz
+    - utilizaràn
+    futur anterior:
+    - aurè utilizat
+    - auràs utilizat
+    - aurà utilizat
+    - aurem utilizat
+    - auretz utilizat
+    - auràn utilizat
+  subjunctiu:
+    present:
+    - utilizaria
+    - utilizaries
+    - utilizarie
+    - utilizaríem
+    - utilizaríetz
+    - utilizarien
+    passat compausat:
+    - auria utilizat
+    - auries utilizat
+    - aurie utilizat
+    - auríem utilizat
+    - auríetz utilizat
+    - aurien utilizat
+  imperatiu:
+    present:
+    - utiliza
+    - utilizes
+    - utilize
+    - utilizem
+    - utilizetz
+    - utilizen
+    passat compausat:
+    - aja utilizat
+    - ages utilizat
+    - age utilizat
+    - ajam utilizat
+    - ajatz utilizat
+    - agen utilizat
+    imperfècte:
+    - utilizèssa
+    - utilizèsses
+    - utilizèsse
+    - utilizèssem
+    - utilizèssetz
+    - utilizèssen
+    plus-que-perfècte:
+    - auessa utilizat
+    - auesses utilizat
+    - auesse utilizat
+    - auéssem utilizat
+    - auéssetz utilizat
+    - auessen utilizat
+notes: ''

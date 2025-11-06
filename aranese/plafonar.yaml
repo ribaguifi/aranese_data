@@ -1,0 +1,105 @@
+verb: plafonar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - plafoni
+    - plafones
+    - plafone
+    - plafonam
+    - plafonatz
+    - plafonen
+    passat compausat:
+    - è plafonat
+    - as plafonat
+    - a plafonat
+    - auem plafonat
+    - auetz plafonat
+    - an plafonat
+    imperfècte:
+    - plafonaua o plafonava
+    - plafonaues o plafonaves
+    - plafonaue o plafonave
+    - plafonàuem o plafonàvem
+    - plafonàuetz o plafonàvetz
+    - plafonauen o plafonaven
+    plus-que-perfècte:
+    - auia plafonat
+    - auies plafonat
+    - auie plafonat
+    - auíem plafonat
+    - auíetz plafonat
+    - auien plafonat
+    preterit:
+    - plafonè
+    - plafonès o plafonères
+    - plafonèc
+    - plafonèrem
+    - plafonèretz
+    - plafonèren
+    preterit anterior:
+    - auí plafonat
+    - auís plafonat
+    - auec plafonat
+    - auérem plafonat
+    - auéretz plafonat
+    - auren plafonat
+    futur:
+    - plafonarè
+    - plafonaràs
+    - plafonarà
+    - plafonaram
+    - plafonaratz
+    - plafonaràn
+    futur anterior:
+    - aurè plafonat
+    - auràs plafonat
+    - aurà plafonat
+    - aurem plafonat
+    - auretz plafonat
+    - auràn plafonat
+  subjunctiu:
+    present:
+    - plafonaria
+    - plafonaries
+    - plafonarie
+    - plafonaríem
+    - plafonaríetz
+    - plafonarien
+    passat compausat:
+    - auria plafonat
+    - auries plafonat
+    - aurie plafonat
+    - auríem plafonat
+    - auríetz plafonat
+    - aurien plafonat
+  imperatiu:
+    present:
+    - plafona
+    - plafones
+    - plafone
+    - plafonem
+    - plafonetz
+    - plafonen
+    passat compausat:
+    - aja plafonat
+    - ages plafonat
+    - age plafonat
+    - ajam plafonat
+    - ajatz plafonat
+    - agen plafonat
+    imperfècte:
+    - plafonèssa
+    - plafonèsses
+    - plafonèsse
+    - plafonèssem
+    - plafonèssetz
+    - plafonèssen
+    plus-que-perfècte:
+    - auessa plafonat
+    - auesses plafonat
+    - auesse plafonat
+    - auéssem plafonat
+    - auéssetz plafonat
+    - auessen plafonat
+notes: ''

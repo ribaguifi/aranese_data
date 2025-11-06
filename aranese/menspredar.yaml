@@ -1,0 +1,105 @@
+verb: menspredar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - mensprèdi
+    - mensprèdes
+    - mensprède
+    - menspredam
+    - menspredatz
+    - mensprèden
+    passat compausat:
+    - è menspredat
+    - as menspredat
+    - a menspredat
+    - auem menspredat
+    - auetz menspredat
+    - an menspredat
+    imperfècte:
+    - menspredaua o menspredava
+    - menspredaues o menspredaves
+    - menspredaue o menspredave
+    - menspredàuem o menspredàvem
+    - menspredàuetz o menspredàvetz
+    - menspredauen o menspredaven
+    plus-que-perfècte:
+    - auia menspredat
+    - auies menspredat
+    - auie menspredat
+    - auíem menspredat
+    - auíetz menspredat
+    - auien menspredat
+    preterit:
+    - menspredè
+    - menspredès o menspredères
+    - menspredèc
+    - menspredèrem
+    - menspredèretz
+    - menspredèren
+    preterit anterior:
+    - auí menspredat
+    - auís menspredat
+    - auec menspredat
+    - auérem menspredat
+    - auéretz menspredat
+    - auren menspredat
+    futur:
+    - menspredarè
+    - menspredaràs
+    - menspredarà
+    - menspredaram
+    - menspredaratz
+    - menspredaràn
+    futur anterior:
+    - aurè menspredat
+    - auràs menspredat
+    - aurà menspredat
+    - aurem menspredat
+    - auretz menspredat
+    - auràn menspredat
+  subjunctiu:
+    present:
+    - menspredaria
+    - menspredaries
+    - menspredarie
+    - menspredaríem
+    - menspredaríetz
+    - menspredarien
+    passat compausat:
+    - auria menspredat
+    - auries menspredat
+    - aurie menspredat
+    - auríem menspredat
+    - auríetz menspredat
+    - aurien menspredat
+  imperatiu:
+    present:
+    - mensprèda
+    - mensprèdes
+    - mensprède
+    - menspredem
+    - menspredetz
+    - mensprèden
+    passat compausat:
+    - aja menspredat
+    - ages menspredat
+    - age menspredat
+    - ajam menspredat
+    - ajatz menspredat
+    - agen menspredat
+    imperfècte:
+    - menspredèssa
+    - menspredèsses
+    - menspredèsse
+    - menspredèssem
+    - menspredèssetz
+    - menspredèssen
+    plus-que-perfècte:
+    - auessa menspredat
+    - auesses menspredat
+    - auesse menspredat
+    - auéssem menspredat
+    - auéssetz menspredat
+    - auessen menspredat
+notes: ''

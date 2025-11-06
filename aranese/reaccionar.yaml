@@ -1,0 +1,105 @@
+verb: reaccionar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - reaccioni
+    - reacciones
+    - reaccione
+    - reaccionam
+    - reaccionatz
+    - reaccionen
+    passat compausat:
+    - è reaccionat
+    - as reaccionat
+    - a reaccionat
+    - auem reaccionat
+    - auetz reaccionat
+    - an reaccionat
+    imperfècte:
+    - reaccionaua o reaccionava
+    - reaccionaues o reaccionaves
+    - reaccionaue o reaccionave
+    - reaccionàuem o reaccionàvem
+    - reaccionàuetz o reaccionàvetz
+    - reaccionauen o reaccionaven
+    plus-que-perfècte:
+    - auia reaccionat
+    - auies reaccionat
+    - auie reaccionat
+    - auíem reaccionat
+    - auíetz reaccionat
+    - auien reaccionat
+    preterit:
+    - reaccionè
+    - reaccionès o reaccionères
+    - reaccionèc
+    - reaccionèrem
+    - reaccionèretz
+    - reaccionèren
+    preterit anterior:
+    - auí reaccionat
+    - auís reaccionat
+    - auec reaccionat
+    - auérem reaccionat
+    - auéretz reaccionat
+    - auren reaccionat
+    futur:
+    - reaccionarè
+    - reaccionaràs
+    - reaccionarà
+    - reaccionaram
+    - reaccionaratz
+    - reaccionaràn
+    futur anterior:
+    - aurè reaccionat
+    - auràs reaccionat
+    - aurà reaccionat
+    - aurem reaccionat
+    - auretz reaccionat
+    - auràn reaccionat
+  subjunctiu:
+    present:
+    - reaccionaria
+    - reaccionaries
+    - reaccionarie
+    - reaccionaríem
+    - reaccionaríetz
+    - reaccionarien
+    passat compausat:
+    - auria reaccionat
+    - auries reaccionat
+    - aurie reaccionat
+    - auríem reaccionat
+    - auríetz reaccionat
+    - aurien reaccionat
+  imperatiu:
+    present:
+    - reacciona
+    - reacciones
+    - reaccione
+    - reaccionem
+    - reaccionetz
+    - reaccionen
+    passat compausat:
+    - aja reaccionat
+    - ages reaccionat
+    - age reaccionat
+    - ajam reaccionat
+    - ajatz reaccionat
+    - agen reaccionat
+    imperfècte:
+    - reaccionèssa
+    - reaccionèsses
+    - reaccionèsse
+    - reaccionèssem
+    - reaccionèssetz
+    - reaccionèssen
+    plus-que-perfècte:
+    - auessa reaccionat
+    - auesses reaccionat
+    - auesse reaccionat
+    - auéssem reaccionat
+    - auéssetz reaccionat
+    - auessen reaccionat
+notes: ''

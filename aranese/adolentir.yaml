@@ -1,0 +1,105 @@
+verb: adolentir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - adolentisqui
+    - adolentisses
+    - adolentís
+    - adolentim
+    - adolentitz
+    - adolentissen
+    passat compausat:
+    - è adolentit
+    - as adolentit
+    - a adolentit
+    - auem adolentit
+    - auetz adolentit
+    - an adolentit
+    imperfècte:
+    - adolentia o adolentiva
+    - adolenties o adolentives
+    - adolentie o adolentive
+    - adolentíem o adolentívem
+    - adolentíetz o adolentívetz
+    - adolentien o adolentiven
+    plus-que-perfècte:
+    - auia adolentit
+    - auies adolentit
+    - auie adolentit
+    - auíem adolentit
+    - auíetz adolentit
+    - auien adolentit
+    preterit:
+    - adolentí
+    - adolentís o adolentires
+    - adolentic
+    - adolentírem
+    - adolentíretz
+    - adolentiren
+    preterit anterior:
+    - auí adolentit
+    - auís adolentit
+    - auec adolentit
+    - auérem adolentit
+    - auéretz adolentit
+    - auren adolentit
+    futur:
+    - adolentirè
+    - adolentiràs
+    - adolentirà
+    - adolentiram
+    - adolentiratz
+    - adolentiràn
+    futur anterior:
+    - aurè adolentit
+    - auràs adolentit
+    - aurà adolentit
+    - aurem adolentit
+    - auretz adolentit
+    - auràn adolentit
+  subjunctiu:
+    present:
+    - adolentiria
+    - adolentiries
+    - adolentirie
+    - adolentiríem
+    - adolentiríetz
+    - adolentirien
+    passat compausat:
+    - auria adolentit
+    - auries adolentit
+    - aurie adolentit
+    - auríem adolentit
+    - auríetz adolentit
+    - aurien adolentit
+  imperatiu:
+    present:
+    - adolentisca
+    - adolentisques
+    - adolentisque
+    - adolentigam
+    - adolentigatz
+    - adolentisquen
+    passat compausat:
+    - aja adolentit
+    - ages adolentit
+    - age adolentit
+    - ajam adolentit
+    - ajatz adolentit
+    - agen adolentit
+    imperfècte:
+    - adolentissa
+    - adolentisses
+    - adolentisse
+    - adolentíssem
+    - adolentíssetz
+    - adolentissen
+    plus-que-perfècte:
+    - auessa adolentit
+    - auesses adolentit
+    - auesse adolentit
+    - auéssem adolentit
+    - auéssetz adolentit
+    - auessen adolentit
+notes: ''

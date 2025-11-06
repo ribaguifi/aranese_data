@@ -1,0 +1,105 @@
+verb: acaçar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - acaci
+    - acaces
+    - acace
+    - acaçam
+    - acaçatz
+    - acacen
+    passat compausat:
+    - è acaçat
+    - as acaçat
+    - a acaçat
+    - auem acaçat
+    - auetz acaçat
+    - an acaçat
+    imperfècte:
+    - acaçaua o acaçava
+    - acaçaues o acaçaves
+    - acaçaue o acaçave
+    - acaçàuem o acaçàvem
+    - acaçàuetz o acaçàvetz
+    - acaçauen o acaçaven
+    plus-que-perfècte:
+    - auia acaçat
+    - auies acaçat
+    - auie acaçat
+    - auíem acaçat
+    - auíetz acaçat
+    - auien acaçat
+    preterit:
+    - acacè
+    - acacès o acacères
+    - acacèc
+    - acacèrem
+    - acacèretz
+    - acacèren
+    preterit anterior:
+    - auí acaçat
+    - auís acaçat
+    - auec acaçat
+    - auérem acaçat
+    - auéretz acaçat
+    - auren acaçat
+    futur:
+    - acaçarè
+    - acaçaràs
+    - acaçarà
+    - acaçaram
+    - acaçaratz
+    - acaçaràn
+    futur anterior:
+    - aurè acaçat
+    - auràs acaçat
+    - aurà acaçat
+    - aurem acaçat
+    - auretz acaçat
+    - auràn acaçat
+  subjunctiu:
+    present:
+    - acaçaria
+    - acaçaries
+    - acaçarie
+    - acaçaríem
+    - acaçaríetz
+    - acaçarien
+    passat compausat:
+    - auria acaçat
+    - auries acaçat
+    - aurie acaçat
+    - auríem acaçat
+    - auríetz acaçat
+    - aurien acaçat
+  imperatiu:
+    present:
+    - acaça
+    - acaces
+    - acace
+    - acacem
+    - acacetz
+    - acacen
+    passat compausat:
+    - aja acaçat
+    - ages acaçat
+    - age acaçat
+    - ajam acaçat
+    - ajatz acaçat
+    - agen acaçat
+    imperfècte:
+    - acacèssa
+    - acacèsses
+    - acacèsse
+    - acacèssem
+    - acacèssetz
+    - acacèssen
+    plus-que-perfècte:
+    - auessa acaçat
+    - auesses acaçat
+    - auesse acaçat
+    - auéssem acaçat
+    - auéssetz acaçat
+    - auessen acaçat
+notes: ''

@@ -1,0 +1,105 @@
+verb: resultar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - resulti
+    - resultes
+    - resulte
+    - resultam
+    - resultatz
+    - resulten
+    passat compausat:
+    - è resultat
+    - as resultat
+    - a resultat
+    - auem resultat
+    - auetz resultat
+    - an resultat
+    imperfècte:
+    - resultaua o resultava
+    - resultaues o resultaves
+    - resultaue o resultave
+    - resultàuem o resultàvem
+    - resultàuetz o resultàvetz
+    - resultauen o resultaven
+    plus-que-perfècte:
+    - auia resultat
+    - auies resultat
+    - auie resultat
+    - auíem resultat
+    - auíetz resultat
+    - auien resultat
+    preterit:
+    - resultè
+    - resultès o resultères
+    - resultèc
+    - resultèrem
+    - resultèretz
+    - resultèren
+    preterit anterior:
+    - auí resultat
+    - auís resultat
+    - auec resultat
+    - auérem resultat
+    - auéretz resultat
+    - auren resultat
+    futur:
+    - resultarè
+    - resultaràs
+    - resultarà
+    - resultaram
+    - resultaratz
+    - resultaràn
+    futur anterior:
+    - aurè resultat
+    - auràs resultat
+    - aurà resultat
+    - aurem resultat
+    - auretz resultat
+    - auràn resultat
+  subjunctiu:
+    present:
+    - resultaria
+    - resultaries
+    - resultarie
+    - resultaríem
+    - resultaríetz
+    - resultarien
+    passat compausat:
+    - auria resultat
+    - auries resultat
+    - aurie resultat
+    - auríem resultat
+    - auríetz resultat
+    - aurien resultat
+  imperatiu:
+    present:
+    - resulta
+    - resultes
+    - resulte
+    - resultem
+    - resultetz
+    - resulten
+    passat compausat:
+    - aja resultat
+    - ages resultat
+    - age resultat
+    - ajam resultat
+    - ajatz resultat
+    - agen resultat
+    imperfècte:
+    - resultèssa
+    - resultèsses
+    - resultèsse
+    - resultèssem
+    - resultèssetz
+    - resultèssen
+    plus-que-perfècte:
+    - auessa resultat
+    - auesses resultat
+    - auesse resultat
+    - auéssem resultat
+    - auéssetz resultat
+    - auessen resultat
+notes: ''

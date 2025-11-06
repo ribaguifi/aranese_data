@@ -1,0 +1,105 @@
+verb: shautar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - shauti
+    - shautes
+    - shaute
+    - shautam
+    - shautatz
+    - shauten
+    passat compausat:
+    - è shautat
+    - as shautat
+    - a shautat
+    - auem shautat
+    - auetz shautat
+    - an shautat
+    imperfècte:
+    - shautaua o shautava
+    - shautaues o shautaves
+    - shautaue o shautave
+    - shautàuem o shautàvem
+    - shautàuetz o shautàvetz
+    - shautauen o shautaven
+    plus-que-perfècte:
+    - auia shautat
+    - auies shautat
+    - auie shautat
+    - auíem shautat
+    - auíetz shautat
+    - auien shautat
+    preterit:
+    - shautè
+    - shautès o shautères
+    - shautèc
+    - shautèrem
+    - shautèretz
+    - shautèren
+    preterit anterior:
+    - auí shautat
+    - auís shautat
+    - auec shautat
+    - auérem shautat
+    - auéretz shautat
+    - auren shautat
+    futur:
+    - shautarè
+    - shautaràs
+    - shautarà
+    - shautaram
+    - shautaratz
+    - shautaràn
+    futur anterior:
+    - aurè shautat
+    - auràs shautat
+    - aurà shautat
+    - aurem shautat
+    - auretz shautat
+    - auràn shautat
+  subjunctiu:
+    present:
+    - shautaria
+    - shautaries
+    - shautarie
+    - shautaríem
+    - shautaríetz
+    - shautarien
+    passat compausat:
+    - auria shautat
+    - auries shautat
+    - aurie shautat
+    - auríem shautat
+    - auríetz shautat
+    - aurien shautat
+  imperatiu:
+    present:
+    - shauta
+    - shautes
+    - shaute
+    - shautem
+    - shautetz
+    - shauten
+    passat compausat:
+    - aja shautat
+    - ages shautat
+    - age shautat
+    - ajam shautat
+    - ajatz shautat
+    - agen shautat
+    imperfècte:
+    - shautèssa
+    - shautèsses
+    - shautèsse
+    - shautèssem
+    - shautèssetz
+    - shautèssen
+    plus-que-perfècte:
+    - auessa shautat
+    - auesses shautat
+    - auesse shautat
+    - auéssem shautat
+    - auéssetz shautat
+    - auessen shautat
+notes: ''

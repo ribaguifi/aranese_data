@@ -1,0 +1,105 @@
+verb: mantier
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - mantengui
+    - manties
+    - manten o mantie
+    - mantiem o mantenguem
+    - mantietz o mantenguetz
+    - mantien
+    passat compausat:
+    - è mantengut
+    - as mantengut
+    - a mantengut
+    - auem mantengut
+    - auetz mantengut
+    - an mantengut
+    imperfècte:
+    - mantieja o mantenguia o mantieva
+    - mantieges o mantenguies o mantieves
+    - mantiege o mantenguie o mantieve
+    - mantiégem o mantenguíem o mantiévem
+    - mantiégetz o mantenguíetz o mantiévetz
+    - mantiegen o mantenguien o mantieven
+    plus-que-perfècte:
+    - auia mantengut
+    - auies mantengut
+    - auie mantengut
+    - auíem mantengut
+    - auíetz mantengut
+    - auien mantengut
+    preterit:
+    - mantenguí
+    - mantenguís o mantengueres
+    - mantenguec
+    - mantenguérem
+    - mantenguéretz
+    - mantengueren
+    preterit anterior:
+    - auí mantengut
+    - auís mantengut
+    - auec mantengut
+    - auérem mantengut
+    - auéretz mantengut
+    - auren mantengut
+    futur:
+    - mantierè
+    - mantieràs
+    - mantierà
+    - mantieram
+    - mantieratz
+    - mantieràn
+    futur anterior:
+    - aurè mantengut
+    - auràs mantengut
+    - aurà mantengut
+    - aurem mantengut
+    - auretz mantengut
+    - auràn mantengut
+  subjunctiu:
+    present:
+    - mantieria
+    - mantieries
+    - mantierie
+    - mantieríem
+    - mantieríetz
+    - mantierien
+    passat compausat:
+    - auria mantengut
+    - auries mantengut
+    - aurie mantengut
+    - auríem mantengut
+    - auríetz mantengut
+    - aurien mantengut
+  imperatiu:
+    present:
+    - mantenga
+    - mantengues
+    - mantengue
+    - mantengam o mantenguésquem
+    - mantengatz o mantenguésquetz
+    - mantenguen
+    passat compausat:
+    - aja mantengut
+    - ages mantengut
+    - age mantengut
+    - ajam mantengut
+    - ajatz mantengut
+    - agen mantengut
+    imperfècte:
+    - mantenguessa
+    - mantenguesses
+    - mantenguesse
+    - mantenguéssem
+    - mantenguéssetz
+    - mantenguessen
+    plus-que-perfècte:
+    - auessa mantengut
+    - auesses mantengut
+    - auesse mantengut
+    - auéssem mantengut
+    - auéssetz mantengut
+    - auessen mantengut
+notes: ''

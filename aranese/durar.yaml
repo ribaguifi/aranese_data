@@ -1,0 +1,105 @@
+verb: durar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - duri
+    - dures
+    - dure
+    - duram
+    - duratz
+    - duren
+    passat compausat:
+    - è durat
+    - as durat
+    - a durat
+    - auem durat
+    - auetz durat
+    - an durat
+    imperfècte:
+    - duraua o durava
+    - duraues o duraves
+    - duraue o durave
+    - duràuem o duràvem
+    - duràuetz o duràvetz
+    - durauen o duraven
+    plus-que-perfècte:
+    - auia durat
+    - auies durat
+    - auie durat
+    - auíem durat
+    - auíetz durat
+    - auien durat
+    preterit:
+    - durè
+    - durès o durères
+    - durèc
+    - durèrem
+    - durèretz
+    - durèren
+    preterit anterior:
+    - auí durat
+    - auís durat
+    - auec durat
+    - auérem durat
+    - auéretz durat
+    - auren durat
+    futur:
+    - durarè
+    - duraràs
+    - durarà
+    - duraram
+    - duraratz
+    - duraràn
+    futur anterior:
+    - aurè durat
+    - auràs durat
+    - aurà durat
+    - aurem durat
+    - auretz durat
+    - auràn durat
+  subjunctiu:
+    present:
+    - duraria
+    - duraries
+    - durarie
+    - duraríem
+    - duraríetz
+    - durarien
+    passat compausat:
+    - auria durat
+    - auries durat
+    - aurie durat
+    - auríem durat
+    - auríetz durat
+    - aurien durat
+  imperatiu:
+    present:
+    - dura
+    - dures
+    - dure
+    - durem
+    - duretz
+    - duren
+    passat compausat:
+    - aja durat
+    - ages durat
+    - age durat
+    - ajam durat
+    - ajatz durat
+    - agen durat
+    imperfècte:
+    - durèssa
+    - durèsses
+    - durèsse
+    - durèssem
+    - durèssetz
+    - durèssen
+    plus-que-perfècte:
+    - auessa durat
+    - auesses durat
+    - auesse durat
+    - auéssem durat
+    - auéssetz durat
+    - auessen durat
+notes: ''

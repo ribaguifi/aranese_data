@@ -1,0 +1,105 @@
+verb: objectar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - objècti
+    - objèctes
+    - objècte
+    - objectam
+    - objectatz
+    - objècten
+    passat compausat:
+    - è objectat
+    - as objectat
+    - a objectat
+    - auem objectat
+    - auetz objectat
+    - an objectat
+    imperfècte:
+    - objectaua o objectava
+    - objectaues o objectaves
+    - objectaue o objectave
+    - objectàuem o objectàvem
+    - objectàuetz o objectàvetz
+    - objectauen o objectaven
+    plus-que-perfècte:
+    - auia objectat
+    - auies objectat
+    - auie objectat
+    - auíem objectat
+    - auíetz objectat
+    - auien objectat
+    preterit:
+    - objectè
+    - objectès o objectères
+    - objectèc
+    - objectèrem
+    - objectèretz
+    - objectèren
+    preterit anterior:
+    - auí objectat
+    - auís objectat
+    - auec objectat
+    - auérem objectat
+    - auéretz objectat
+    - auren objectat
+    futur:
+    - objectarè
+    - objectaràs
+    - objectarà
+    - objectaram
+    - objectaratz
+    - objectaràn
+    futur anterior:
+    - aurè objectat
+    - auràs objectat
+    - aurà objectat
+    - aurem objectat
+    - auretz objectat
+    - auràn objectat
+  subjunctiu:
+    present:
+    - objectaria
+    - objectaries
+    - objectarie
+    - objectaríem
+    - objectaríetz
+    - objectarien
+    passat compausat:
+    - auria objectat
+    - auries objectat
+    - aurie objectat
+    - auríem objectat
+    - auríetz objectat
+    - aurien objectat
+  imperatiu:
+    present:
+    - objècta
+    - objèctes
+    - objècte
+    - objectem
+    - objectetz
+    - objècten
+    passat compausat:
+    - aja objectat
+    - ages objectat
+    - age objectat
+    - ajam objectat
+    - ajatz objectat
+    - agen objectat
+    imperfècte:
+    - objectèssa
+    - objectèsses
+    - objectèsse
+    - objectèssem
+    - objectèssetz
+    - objectèssen
+    plus-que-perfècte:
+    - auessa objectat
+    - auesses objectat
+    - auesse objectat
+    - auéssem objectat
+    - auéssetz objectat
+    - auessen objectat
+notes: ''

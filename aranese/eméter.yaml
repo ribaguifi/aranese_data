@@ -1,0 +1,105 @@
+verb: eméter
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - emeti
+    - emetes
+    - emet
+    - emetem
+    - emetetz
+    - emeten
+    passat compausat:
+    - è emetut
+    - as emetut
+    - a emetut
+    - auem emetut
+    - auetz emetut
+    - an emetut
+    imperfècte:
+    - emetia o emeteva
+    - emeties o emeteves
+    - emetie o emeteve
+    - emetíem o emetévem
+    - emetíetz o emetévetz
+    - emetien o emeteven
+    plus-que-perfècte:
+    - auia emetut
+    - auies emetut
+    - auie emetut
+    - auíem emetut
+    - auíetz emetut
+    - auien emetut
+    preterit:
+    - emetí
+    - emetís o emeteres
+    - emetec
+    - emetérem
+    - emetéretz
+    - emeteren
+    preterit anterior:
+    - auí emetut
+    - auís emetut
+    - auec emetut
+    - auérem emetut
+    - auéretz emetut
+    - auren emetut
+    futur:
+    - emeterè
+    - emeteràs
+    - emeterà
+    - emeteram
+    - emeteratz
+    - emeteràn
+    futur anterior:
+    - aurè emetut
+    - auràs emetut
+    - aurà emetut
+    - aurem emetut
+    - auretz emetut
+    - auràn emetut
+  subjunctiu:
+    present:
+    - emeteria
+    - emeteries
+    - emeterie
+    - emeteríem
+    - emeteríetz
+    - emeterien
+    passat compausat:
+    - auria emetut
+    - auries emetut
+    - aurie emetut
+    - auríem emetut
+    - auríetz emetut
+    - aurien emetut
+  imperatiu:
+    present:
+    - emeta
+    - emetes
+    - emete
+    - emetam
+    - emetatz
+    - emeten
+    passat compausat:
+    - aja emetut
+    - ages emetut
+    - age emetut
+    - ajam emetut
+    - ajatz emetut
+    - agen emetut
+    imperfècte:
+    - emetessa
+    - emetesses
+    - emetesse
+    - emetéssem
+    - emetéssetz
+    - emetessen
+    plus-que-perfècte:
+    - auessa emetut
+    - auesses emetut
+    - auesse emetut
+    - auéssem emetut
+    - auéssetz emetut
+    - auessen emetut
+notes: ''

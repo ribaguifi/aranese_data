@@ -1,0 +1,105 @@
+verb: precisar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - precisi
+    - precises
+    - precise
+    - precisam
+    - precisatz
+    - precisen
+    passat compausat:
+    - è precisat
+    - as precisat
+    - a precisat
+    - auem precisat
+    - auetz precisat
+    - an precisat
+    imperfècte:
+    - precisaua o precisava
+    - precisaues o precisaves
+    - precisaue o precisave
+    - precisàuem o precisàvem
+    - precisàuetz o precisàvetz
+    - precisauen o precisaven
+    plus-que-perfècte:
+    - auia precisat
+    - auies precisat
+    - auie precisat
+    - auíem precisat
+    - auíetz precisat
+    - auien precisat
+    preterit:
+    - precisè
+    - precisès o precisères
+    - precisèc
+    - precisèrem
+    - precisèretz
+    - precisèren
+    preterit anterior:
+    - auí precisat
+    - auís precisat
+    - auec precisat
+    - auérem precisat
+    - auéretz precisat
+    - auren precisat
+    futur:
+    - precisarè
+    - precisaràs
+    - precisarà
+    - precisaram
+    - precisaratz
+    - precisaràn
+    futur anterior:
+    - aurè precisat
+    - auràs precisat
+    - aurà precisat
+    - aurem precisat
+    - auretz precisat
+    - auràn precisat
+  subjunctiu:
+    present:
+    - precisaria
+    - precisaries
+    - precisarie
+    - precisaríem
+    - precisaríetz
+    - precisarien
+    passat compausat:
+    - auria precisat
+    - auries precisat
+    - aurie precisat
+    - auríem precisat
+    - auríetz precisat
+    - aurien precisat
+  imperatiu:
+    present:
+    - precisa
+    - precises
+    - precise
+    - precisem
+    - precisetz
+    - precisen
+    passat compausat:
+    - aja precisat
+    - ages precisat
+    - age precisat
+    - ajam precisat
+    - ajatz precisat
+    - agen precisat
+    imperfècte:
+    - precisèssa
+    - precisèsses
+    - precisèsse
+    - precisèssem
+    - precisèssetz
+    - precisèssen
+    plus-que-perfècte:
+    - auessa precisat
+    - auesses precisat
+    - auesse precisat
+    - auéssem precisat
+    - auéssetz precisat
+    - auessen precisat
+notes: ''

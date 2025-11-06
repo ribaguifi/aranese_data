@@ -1,0 +1,105 @@
+verb: indemnizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - indemnizi
+    - indemnizes
+    - indemnize
+    - indemnizam
+    - indemnizatz
+    - indemnizen
+    passat compausat:
+    - è indemnizat
+    - as indemnizat
+    - a indemnizat
+    - auem indemnizat
+    - auetz indemnizat
+    - an indemnizat
+    imperfècte:
+    - indemnizaua o indemnizava
+    - indemnizaues o indemnizaves
+    - indemnizaue o indemnizave
+    - indemnizàuem o indemnizàvem
+    - indemnizàuetz o indemnizàvetz
+    - indemnizauen o indemnizaven
+    plus-que-perfècte:
+    - auia indemnizat
+    - auies indemnizat
+    - auie indemnizat
+    - auíem indemnizat
+    - auíetz indemnizat
+    - auien indemnizat
+    preterit:
+    - indemnizè
+    - indemnizès o indemnizères
+    - indemnizèc
+    - indemnizèrem
+    - indemnizèretz
+    - indemnizèren
+    preterit anterior:
+    - auí indemnizat
+    - auís indemnizat
+    - auec indemnizat
+    - auérem indemnizat
+    - auéretz indemnizat
+    - auren indemnizat
+    futur:
+    - indemnizarè
+    - indemnizaràs
+    - indemnizarà
+    - indemnizaram
+    - indemnizaratz
+    - indemnizaràn
+    futur anterior:
+    - aurè indemnizat
+    - auràs indemnizat
+    - aurà indemnizat
+    - aurem indemnizat
+    - auretz indemnizat
+    - auràn indemnizat
+  subjunctiu:
+    present:
+    - indemnizaria
+    - indemnizaries
+    - indemnizarie
+    - indemnizaríem
+    - indemnizaríetz
+    - indemnizarien
+    passat compausat:
+    - auria indemnizat
+    - auries indemnizat
+    - aurie indemnizat
+    - auríem indemnizat
+    - auríetz indemnizat
+    - aurien indemnizat
+  imperatiu:
+    present:
+    - indemniza
+    - indemnizes
+    - indemnize
+    - indemnizem
+    - indemnizetz
+    - indemnizen
+    passat compausat:
+    - aja indemnizat
+    - ages indemnizat
+    - age indemnizat
+    - ajam indemnizat
+    - ajatz indemnizat
+    - agen indemnizat
+    imperfècte:
+    - indemnizèssa
+    - indemnizèsses
+    - indemnizèsse
+    - indemnizèssem
+    - indemnizèssetz
+    - indemnizèssen
+    plus-que-perfècte:
+    - auessa indemnizat
+    - auesses indemnizat
+    - auesse indemnizat
+    - auéssem indemnizat
+    - auéssetz indemnizat
+    - auessen indemnizat
+notes: ''

@@ -1,0 +1,105 @@
+verb: contrastar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - contrasti
+    - contrastes
+    - contraste
+    - contrastam
+    - contrastatz
+    - contrasten
+    passat compausat:
+    - è contrastat
+    - as contrastat
+    - a contrastat
+    - auem contrastat
+    - auetz contrastat
+    - an contrastat
+    imperfècte:
+    - contrastaua o contrastava
+    - contrastaues o contrastaves
+    - contrastaue o contrastave
+    - contrastàuem o contrastàvem
+    - contrastàuetz o contrastàvetz
+    - contrastauen o contrastaven
+    plus-que-perfècte:
+    - auia contrastat
+    - auies contrastat
+    - auie contrastat
+    - auíem contrastat
+    - auíetz contrastat
+    - auien contrastat
+    preterit:
+    - contrastè
+    - contrastès o contrastères
+    - contrastèc
+    - contrastèrem
+    - contrastèretz
+    - contrastèren
+    preterit anterior:
+    - auí contrastat
+    - auís contrastat
+    - auec contrastat
+    - auérem contrastat
+    - auéretz contrastat
+    - auren contrastat
+    futur:
+    - contrastarè
+    - contrastaràs
+    - contrastarà
+    - contrastaram
+    - contrastaratz
+    - contrastaràn
+    futur anterior:
+    - aurè contrastat
+    - auràs contrastat
+    - aurà contrastat
+    - aurem contrastat
+    - auretz contrastat
+    - auràn contrastat
+  subjunctiu:
+    present:
+    - contrastaria
+    - contrastaries
+    - contrastarie
+    - contrastaríem
+    - contrastaríetz
+    - contrastarien
+    passat compausat:
+    - auria contrastat
+    - auries contrastat
+    - aurie contrastat
+    - auríem contrastat
+    - auríetz contrastat
+    - aurien contrastat
+  imperatiu:
+    present:
+    - contrasta
+    - contrastes
+    - contraste
+    - contrastem
+    - contrastetz
+    - contrasten
+    passat compausat:
+    - aja contrastat
+    - ages contrastat
+    - age contrastat
+    - ajam contrastat
+    - ajatz contrastat
+    - agen contrastat
+    imperfècte:
+    - contrastèssa
+    - contrastèsses
+    - contrastèsse
+    - contrastèssem
+    - contrastèssetz
+    - contrastèssen
+    plus-que-perfècte:
+    - auessa contrastat
+    - auesses contrastat
+    - auesse contrastat
+    - auéssem contrastat
+    - auéssetz contrastat
+    - auessen contrastat
+notes: ''

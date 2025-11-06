@@ -1,0 +1,105 @@
+verb: purificar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - purifiqui
+    - purifiques
+    - purifique
+    - purificam
+    - purificatz
+    - purifiquen
+    passat compausat:
+    - è purificat
+    - as purificat
+    - a purificat
+    - auem purificat
+    - auetz purificat
+    - an purificat
+    imperfècte:
+    - purificaua o purificava
+    - purificaues o purificaves
+    - purificaue o purificave
+    - purificàuem o purificàvem
+    - purificàuetz o purificàvetz
+    - purificauen o purificaven
+    plus-que-perfècte:
+    - auia purificat
+    - auies purificat
+    - auie purificat
+    - auíem purificat
+    - auíetz purificat
+    - auien purificat
+    preterit:
+    - purifiquè
+    - purifiquès o purifiquères
+    - purifiquèc
+    - purifiquèrem
+    - purifiquèretz
+    - purifiquèren
+    preterit anterior:
+    - auí purificat
+    - auís purificat
+    - auec purificat
+    - auérem purificat
+    - auéretz purificat
+    - auren purificat
+    futur:
+    - purificarè
+    - purificaràs
+    - purificarà
+    - purificaram
+    - purificaratz
+    - purificaràn
+    futur anterior:
+    - aurè purificat
+    - auràs purificat
+    - aurà purificat
+    - aurem purificat
+    - auretz purificat
+    - auràn purificat
+  subjunctiu:
+    present:
+    - purificaria
+    - purificaries
+    - purificarie
+    - purificaríem
+    - purificaríetz
+    - purificarien
+    passat compausat:
+    - auria purificat
+    - auries purificat
+    - aurie purificat
+    - auríem purificat
+    - auríetz purificat
+    - aurien purificat
+  imperatiu:
+    present:
+    - purifica
+    - purifiques
+    - purifique
+    - purifiquem
+    - purifiquetz
+    - purifiquen
+    passat compausat:
+    - aja purificat
+    - ages purificat
+    - age purificat
+    - ajam purificat
+    - ajatz purificat
+    - agen purificat
+    imperfècte:
+    - purifiquèssa
+    - purifiquèsses
+    - purifiquèsse
+    - purifiquèssem
+    - purifiquèssetz
+    - purifiquèssen
+    plus-que-perfècte:
+    - auessa purificat
+    - auesses purificat
+    - auesse purificat
+    - auéssem purificat
+    - auéssetz purificat
+    - auessen purificat
+notes: ''

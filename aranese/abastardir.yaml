@@ -1,0 +1,105 @@
+verb: abastardir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - abastardisqui
+    - abastardisses
+    - abastardís
+    - abastardim
+    - abastarditz
+    - abastardissen
+    passat compausat:
+    - è abastardit
+    - as abastardit
+    - a abastardit
+    - auem abastardit
+    - auetz abastardit
+    - an abastardit
+    imperfècte:
+    - abastardia o abastardiva
+    - abastardies o abastardives
+    - abastardie o abastardive
+    - abastardíem o abastardívem
+    - abastardíetz o abastardívetz
+    - abastardien o abastardiven
+    plus-que-perfècte:
+    - auia abastardit
+    - auies abastardit
+    - auie abastardit
+    - auíem abastardit
+    - auíetz abastardit
+    - auien abastardit
+    preterit:
+    - abastardí
+    - abastardís o abastardires
+    - abastardic
+    - abastardírem
+    - abastardíretz
+    - abastardiren
+    preterit anterior:
+    - auí abastardit
+    - auís abastardit
+    - auec abastardit
+    - auérem abastardit
+    - auéretz abastardit
+    - auren abastardit
+    futur:
+    - abastardirè
+    - abastardiràs
+    - abastardirà
+    - abastardiram
+    - abastardiratz
+    - abastardiràn
+    futur anterior:
+    - aurè abastardit
+    - auràs abastardit
+    - aurà abastardit
+    - aurem abastardit
+    - auretz abastardit
+    - auràn abastardit
+  subjunctiu:
+    present:
+    - abastardiria
+    - abastardiries
+    - abastardirie
+    - abastardiríem
+    - abastardiríetz
+    - abastardirien
+    passat compausat:
+    - auria abastardit
+    - auries abastardit
+    - aurie abastardit
+    - auríem abastardit
+    - auríetz abastardit
+    - aurien abastardit
+  imperatiu:
+    present:
+    - abastardisca
+    - abastardisques
+    - abastardisque
+    - abastardigam
+    - abastardigatz
+    - abastardisquen
+    passat compausat:
+    - aja abastardit
+    - ages abastardit
+    - age abastardit
+    - ajam abastardit
+    - ajatz abastardit
+    - agen abastardit
+    imperfècte:
+    - abastardissa
+    - abastardisses
+    - abastardisse
+    - abastardíssem
+    - abastardíssetz
+    - abastardissen
+    plus-que-perfècte:
+    - auessa abastardit
+    - auesses abastardit
+    - auesse abastardit
+    - auéssem abastardit
+    - auéssetz abastardit
+    - auessen abastardit
+notes: ''

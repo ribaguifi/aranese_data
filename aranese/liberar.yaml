@@ -1,0 +1,105 @@
+verb: liberar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - libèri
+    - libères
+    - libère
+    - liberam
+    - liberatz
+    - libèren
+    passat compausat:
+    - è liberat
+    - as liberat
+    - a liberat
+    - auem liberat
+    - auetz liberat
+    - an liberat
+    imperfècte:
+    - liberaua o liberava
+    - liberaues o liberaves
+    - liberaue o liberave
+    - liberàuem o liberàvem
+    - liberàuetz o liberàvetz
+    - liberauen o liberaven
+    plus-que-perfècte:
+    - auia liberat
+    - auies liberat
+    - auie liberat
+    - auíem liberat
+    - auíetz liberat
+    - auien liberat
+    preterit:
+    - liberè
+    - liberès o liberères
+    - liberèc
+    - liberèrem
+    - liberèretz
+    - liberèren
+    preterit anterior:
+    - auí liberat
+    - auís liberat
+    - auec liberat
+    - auérem liberat
+    - auéretz liberat
+    - auren liberat
+    futur:
+    - liberarè
+    - liberaràs
+    - liberarà
+    - liberaram
+    - liberaratz
+    - liberaràn
+    futur anterior:
+    - aurè liberat
+    - auràs liberat
+    - aurà liberat
+    - aurem liberat
+    - auretz liberat
+    - auràn liberat
+  subjunctiu:
+    present:
+    - liberaria
+    - liberaries
+    - liberarie
+    - liberaríem
+    - liberaríetz
+    - liberarien
+    passat compausat:
+    - auria liberat
+    - auries liberat
+    - aurie liberat
+    - auríem liberat
+    - auríetz liberat
+    - aurien liberat
+  imperatiu:
+    present:
+    - libèra
+    - libères
+    - libère
+    - liberem
+    - liberetz
+    - libèren
+    passat compausat:
+    - aja liberat
+    - ages liberat
+    - age liberat
+    - ajam liberat
+    - ajatz liberat
+    - agen liberat
+    imperfècte:
+    - liberèssa
+    - liberèsses
+    - liberèsse
+    - liberèssem
+    - liberèssetz
+    - liberèssen
+    plus-que-perfècte:
+    - auessa liberat
+    - auesses liberat
+    - auesse liberat
+    - auéssem liberat
+    - auéssetz liberat
+    - auessen liberat
+notes: ''

@@ -1,0 +1,105 @@
+verb: traficar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - trafiqui
+    - trafiques
+    - trafique
+    - traficam
+    - traficatz
+    - trafiquen
+    passat compausat:
+    - è traficat
+    - as traficat
+    - a traficat
+    - auem traficat
+    - auetz traficat
+    - an traficat
+    imperfècte:
+    - traficaua o traficava
+    - traficaues o traficaves
+    - traficaue o traficave
+    - traficàuem o traficàvem
+    - traficàuetz o traficàvetz
+    - traficauen o traficaven
+    plus-que-perfècte:
+    - auia traficat
+    - auies traficat
+    - auie traficat
+    - auíem traficat
+    - auíetz traficat
+    - auien traficat
+    preterit:
+    - trafiquè
+    - trafiquès o trafiquères
+    - trafiquèc
+    - trafiquèrem
+    - trafiquèretz
+    - trafiquèren
+    preterit anterior:
+    - auí traficat
+    - auís traficat
+    - auec traficat
+    - auérem traficat
+    - auéretz traficat
+    - auren traficat
+    futur:
+    - traficarè
+    - traficaràs
+    - traficarà
+    - traficaram
+    - traficaratz
+    - traficaràn
+    futur anterior:
+    - aurè traficat
+    - auràs traficat
+    - aurà traficat
+    - aurem traficat
+    - auretz traficat
+    - auràn traficat
+  subjunctiu:
+    present:
+    - traficaria
+    - traficaries
+    - traficarie
+    - traficaríem
+    - traficaríetz
+    - traficarien
+    passat compausat:
+    - auria traficat
+    - auries traficat
+    - aurie traficat
+    - auríem traficat
+    - auríetz traficat
+    - aurien traficat
+  imperatiu:
+    present:
+    - trafica
+    - trafiques
+    - trafique
+    - trafiquem
+    - trafiquetz
+    - trafiquen
+    passat compausat:
+    - aja traficat
+    - ages traficat
+    - age traficat
+    - ajam traficat
+    - ajatz traficat
+    - agen traficat
+    imperfècte:
+    - trafiquèssa
+    - trafiquèsses
+    - trafiquèsse
+    - trafiquèssem
+    - trafiquèssetz
+    - trafiquèssen
+    plus-que-perfècte:
+    - auessa traficat
+    - auesses traficat
+    - auesse traficat
+    - auéssem traficat
+    - auéssetz traficat
+    - auessen traficat
+notes: ''

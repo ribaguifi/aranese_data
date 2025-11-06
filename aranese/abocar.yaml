@@ -1,0 +1,105 @@
+verb: abocar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aboqui
+    - aboques
+    - aboque
+    - abocam
+    - abocatz
+    - aboquen
+    passat compausat:
+    - è abocat
+    - as abocat
+    - a abocat
+    - auem abocat
+    - auetz abocat
+    - an abocat
+    imperfècte:
+    - abocaua
+    - abocaues
+    - abocaue
+    - abocàuem
+    - abocàuetz
+    - abocauen
+    plus-que-perfècte:
+    - auia abocat
+    - auies abocat
+    - auia abocat
+    - auíem abocat
+    - auíetz abocat
+    - auien abocat
+    preterit:
+    - aboquè
+    - aboquès
+    - aboquèc
+    - aboquèrem
+    - aboquèretz
+    - aboquèren
+    preterit anterior:
+    - auí abocat
+    - auís abocat
+    - auec abocat
+    - auérem abocat
+    - auéretz abocat
+    - aueren abocat
+    futur:
+    - abocarè
+    - abocaràs
+    - abocarà
+    - abocaram
+    - abocaratz
+    - abocaràn
+    futur anterior:
+    - aurè abocat
+    - auràs abocat
+    - aurà abocat
+    - auram abocat
+    - auratz abocat
+    - auràn abocat
+  subjunctiu:
+    present:
+    - abocaria
+    - abocaries
+    - abocarie
+    - abocaríem
+    - abocaríetz
+    - abocarien
+    passat compausat:
+    - auria abocat
+    - auries abocat
+    - aurie abocat
+    - auríem abocat
+    - auríetz abocat
+    - aurien abocat
+  imperatiu:
+    present:
+    - aboca
+    - aboques
+    - aboque
+    - aboquem
+    - aboquetz
+    - aboquen
+    passat compausat:
+    - aja abocat
+    - ages abocat
+    - age abocat
+    - ajam abocat
+    - ajatz abocat
+    - agen abocat
+    imperfècte:
+    - aboquèssa
+    - aboquèsses
+    - aboquèsse
+    - aboquèssem
+    - aboquèssetz
+    - aboquèssen
+    plus-que-perfècte:
+    - auessa abocat
+    - auesses abocat
+    - auesse abocat
+    - auéssem abocat
+    - auéssetz abocat
+    - auessen abocat
+notes: ''

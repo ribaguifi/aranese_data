@@ -1,0 +1,105 @@
+verb: balançar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - balanci
+    - balances
+    - balance
+    - balançam
+    - balançatz
+    - balancen
+    passat compausat:
+    - è balançat
+    - as balançat
+    - a balançat
+    - auem balançat
+    - auetz balançat
+    - an balançat
+    imperfècte:
+    - balançaua o balançava
+    - balançaues o balançaves
+    - balançaue o balançave
+    - balançàuem o balançàvem
+    - balançàuetz o balançàvetz
+    - balançauen o balançaven
+    plus-que-perfècte:
+    - auia balançat
+    - auies balançat
+    - auie balançat
+    - auíem balançat
+    - auíetz balançat
+    - auien balançat
+    preterit:
+    - balancè
+    - balancès o balancères
+    - balancèc
+    - balancèrem
+    - balancèretz
+    - balancèren
+    preterit anterior:
+    - auí balançat
+    - auís balançat
+    - auec balançat
+    - auérem balançat
+    - auéretz balançat
+    - auren balançat
+    futur:
+    - balançarè
+    - balançaràs
+    - balançarà
+    - balançaram
+    - balançaratz
+    - balançaràn
+    futur anterior:
+    - aurè balançat
+    - auràs balançat
+    - aurà balançat
+    - aurem balançat
+    - auretz balançat
+    - auràn balançat
+  subjunctiu:
+    present:
+    - balançaria
+    - balançaries
+    - balançarie
+    - balançaríem
+    - balançaríetz
+    - balançarien
+    passat compausat:
+    - auria balançat
+    - auries balançat
+    - aurie balançat
+    - auríem balançat
+    - auríetz balançat
+    - aurien balançat
+  imperatiu:
+    present:
+    - balança
+    - balances
+    - balance
+    - balancem
+    - balancetz
+    - balancen
+    passat compausat:
+    - aja balançat
+    - ages balançat
+    - age balançat
+    - ajam balançat
+    - ajatz balançat
+    - agen balançat
+    imperfècte:
+    - balancèssa
+    - balancèsses
+    - balancèsse
+    - balancèssem
+    - balancèssetz
+    - balancèssen
+    plus-que-perfècte:
+    - auessa balançat
+    - auesses balançat
+    - auesse balançat
+    - auéssem balançat
+    - auéssetz balançat
+    - auessen balançat
+notes: ''

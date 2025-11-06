@@ -1,0 +1,105 @@
+verb: aunorar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aunori
+    - aunores
+    - aunore
+    - aunoram
+    - aunoratz
+    - aunoren
+    passat compausat:
+    - è aunorat
+    - as aunorat
+    - a aunorat
+    - auem aunorat
+    - auetz aunorat
+    - an aunorat
+    imperfècte:
+    - aunoraua o aunorava
+    - aunoraues o aunoraves
+    - aunoraue o aunorave
+    - aunoràuem o aunoràvem
+    - aunoràuetz o aunoràvetz
+    - aunorauen o aunoraven
+    plus-que-perfècte:
+    - auia aunorat
+    - auies aunorat
+    - auie aunorat
+    - auíem aunorat
+    - auíetz aunorat
+    - auien aunorat
+    preterit:
+    - aunorè
+    - aunorès o aunorères
+    - aunorèc
+    - aunorèrem
+    - aunorèretz
+    - aunorèren
+    preterit anterior:
+    - auí aunorat
+    - auís aunorat
+    - auec aunorat
+    - auérem aunorat
+    - auéretz aunorat
+    - auren aunorat
+    futur:
+    - aunorarè
+    - aunoraràs
+    - aunorarà
+    - aunoraram
+    - aunoraratz
+    - aunoraràn
+    futur anterior:
+    - aurè aunorat
+    - auràs aunorat
+    - aurà aunorat
+    - aurem aunorat
+    - auretz aunorat
+    - auràn aunorat
+  subjunctiu:
+    present:
+    - aunoraria
+    - aunoraries
+    - aunorarie
+    - aunoraríem
+    - aunoraríetz
+    - aunorarien
+    passat compausat:
+    - auria aunorat
+    - auries aunorat
+    - aurie aunorat
+    - auríem aunorat
+    - auríetz aunorat
+    - aurien aunorat
+  imperatiu:
+    present:
+    - aunora
+    - aunores
+    - aunore
+    - aunorem
+    - aunoretz
+    - aunoren
+    passat compausat:
+    - aja aunorat
+    - ages aunorat
+    - age aunorat
+    - ajam aunorat
+    - ajatz aunorat
+    - agen aunorat
+    imperfècte:
+    - aunorèssa
+    - aunorèsses
+    - aunorèsse
+    - aunorèssem
+    - aunorèssetz
+    - aunorèssen
+    plus-que-perfècte:
+    - auessa aunorat
+    - auesses aunorat
+    - auesse aunorat
+    - auéssem aunorat
+    - auéssetz aunorat
+    - auessen aunorat
+notes: ''

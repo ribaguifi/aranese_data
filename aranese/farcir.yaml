@@ -1,0 +1,105 @@
+verb: farcir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - farcisqui
+    - farcisses
+    - farcís
+    - farcim
+    - farcitz
+    - farcissen
+    passat compausat:
+    - è farcit
+    - as farcit
+    - a farcit
+    - auem farcit
+    - auetz farcit
+    - an farcit
+    imperfècte:
+    - farcia o farciva
+    - farcies o farcives
+    - farcie o farcive
+    - farcíem o farcívem
+    - farcíetz o farcívetz
+    - farcien o farciven
+    plus-que-perfècte:
+    - auia farcit
+    - auies farcit
+    - auie farcit
+    - auíem farcit
+    - auíetz farcit
+    - auien farcit
+    preterit:
+    - farcí
+    - farcís o farcires
+    - farcic
+    - farcírem
+    - farcíretz
+    - farciren
+    preterit anterior:
+    - auí farcit
+    - auís farcit
+    - auec farcit
+    - auérem farcit
+    - auéretz farcit
+    - auren farcit
+    futur:
+    - farcirè
+    - farciràs
+    - farcirà
+    - farciram
+    - farciratz
+    - farciràn
+    futur anterior:
+    - aurè farcit
+    - auràs farcit
+    - aurà farcit
+    - aurem farcit
+    - auretz farcit
+    - auràn farcit
+  subjunctiu:
+    present:
+    - farciria
+    - farciries
+    - farcirie
+    - farciríem
+    - farciríetz
+    - farcirien
+    passat compausat:
+    - auria farcit
+    - auries farcit
+    - aurie farcit
+    - auríem farcit
+    - auríetz farcit
+    - aurien farcit
+  imperatiu:
+    present:
+    - farcisca
+    - farcisques
+    - farcisque
+    - farcigam
+    - farcigatz
+    - farcisquen
+    passat compausat:
+    - aja farcit
+    - ages farcit
+    - age farcit
+    - ajam farcit
+    - ajatz farcit
+    - agen farcit
+    imperfècte:
+    - farcissa
+    - farcisses
+    - farcisse
+    - farcíssem
+    - farcíssetz
+    - farcissen
+    plus-que-perfècte:
+    - auessa farcit
+    - auesses farcit
+    - auesse farcit
+    - auéssem farcit
+    - auéssetz farcit
+    - auessen farcit
+notes: ''

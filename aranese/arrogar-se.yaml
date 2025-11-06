@@ -1,0 +1,105 @@
+verb: arrogar-se
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - m' arrògui
+    - t' arrògues
+    - s' arrògue
+    - mos arrogam
+    - vos arrogatz
+    - s' arròguen
+    passat compausat:
+    - m' è arrogat
+    - t' as arrogat
+    - s' a arrogat
+    - mos auem arrogat
+    - vos auetz arrogat
+    - s' an arrogat
+    imperfècte:
+    - m' arrogaua o arrogava
+    - t' arrogaues o arrogaves
+    - s' arrogaue o arrogave
+    - mos arrogàuem o arrogàvem
+    - vos arrogàuetz o arrogàvetz
+    - s' arrogauen o arrogaven
+    plus-que-perfècte:
+    - m' auia arrogat
+    - t' auies arrogat
+    - s' auie arrogat
+    - mos auíem arrogat
+    - vos auíetz arrogat
+    - s' auien arrogat
+    preterit:
+    - m' arroguè
+    - t' arroguès o arroguères
+    - s' arroguèc
+    - mos arroguèm
+    - vos arroguètz
+    - s' arroguèren
+    preterit anterior:
+    - m' auí arrogat
+    - t' auís arrogat
+    - s' auec arrogat
+    - mos auérem arrogat
+    - vos auéretz arrogat
+    - s' auren arrogat
+    futur:
+    - m' arrogarè
+    - t' arrogaràs
+    - s' arrogarà
+    - mos arrogaram
+    - vos arrogaratz
+    - s' arrogaràn
+    futur anterior:
+    - m' aurè arrogat
+    - t' auràs arrogat
+    - s' aurà arrogat
+    - mos aurem arrogat
+    - vos auretz arrogat
+    - s' auràn arrogat
+  subjunctiu:
+    present:
+    - m' arrogaria
+    - t' arrogaries
+    - s' arrogarie
+    - mos arrogaríem
+    - vos arrogaríetz
+    - s' arrogarien
+    passat compausat:
+    - m' auria arrogat
+    - t' auries arrogat
+    - s' aurie arrogat
+    - mos auríem arrogat
+    - vos auríetz arrogat
+    - s' aurien arrogat
+  imperatiu:
+    present:
+    - m' arròga
+    - t' arrògues
+    - s' arrògue
+    - mos arroguem
+    - vos arroguetz
+    - s' arròguen
+    passat compausat:
+    - m' aja arrogat
+    - t' ages arrogat
+    - s' age arrogat
+    - mos ajam arrogat
+    - vos ajatz arrogat
+    - s' agen arrogat
+    imperfècte:
+    - m' arroguèssa
+    - t' arroguèsses
+    - s' arroguèsse
+    - mos arroguèssem
+    - vos arroguèssetz
+    - s' arroguèssen
+    plus-que-perfècte:
+    - m' auessa arrogat
+    - t' auesses arrogat
+    - s' auesse arrogat
+    - mos auéssem arrogat
+    - vos auéssetz arrogat
+    - s' auessen arrogat
+notes: ''

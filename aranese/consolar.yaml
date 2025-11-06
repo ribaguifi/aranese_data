@@ -1,0 +1,105 @@
+verb: consolar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - consòli
+    - consòles
+    - consòle
+    - consolam
+    - consolatz
+    - consòlen
+    passat compausat:
+    - è consolat
+    - as consolat
+    - a consolat
+    - auem consolat
+    - auetz consolat
+    - an consolat
+    imperfècte:
+    - consolaua o consolava
+    - consolaues o consolaves
+    - consolaue o consolave
+    - consolàuem o consolàvem
+    - consolàuetz o consolàvetz
+    - consolauen o consolaven
+    plus-que-perfècte:
+    - auia consolat
+    - auies consolat
+    - auie consolat
+    - auíem consolat
+    - auíetz consolat
+    - auien consolat
+    preterit:
+    - consolè
+    - consolès o consolères
+    - consolèc
+    - consolèrem
+    - consolèretz
+    - consolèren
+    preterit anterior:
+    - auí consolat
+    - auís consolat
+    - auec consolat
+    - auérem consolat
+    - auéretz consolat
+    - auren consolat
+    futur:
+    - consolarè
+    - consolaràs
+    - consolarà
+    - consolaram
+    - consolaratz
+    - consolaràn
+    futur anterior:
+    - aurè consolat
+    - auràs consolat
+    - aurà consolat
+    - aurem consolat
+    - auretz consolat
+    - auràn consolat
+  subjunctiu:
+    present:
+    - consolaria
+    - consolaries
+    - consolarie
+    - consolaríem
+    - consolaríetz
+    - consolarien
+    passat compausat:
+    - auria consolat
+    - auries consolat
+    - aurie consolat
+    - auríem consolat
+    - auríetz consolat
+    - aurien consolat
+  imperatiu:
+    present:
+    - consòla
+    - consòles
+    - consòle
+    - consolem
+    - consoletz
+    - consòlen
+    passat compausat:
+    - aja consolat
+    - ages consolat
+    - age consolat
+    - ajam consolat
+    - ajatz consolat
+    - agen consolat
+    imperfècte:
+    - consolèssa
+    - consolèsses
+    - consolèsse
+    - consolèssem
+    - consolèssetz
+    - consolèssen
+    plus-que-perfècte:
+    - auessa consolat
+    - auesses consolat
+    - auesse consolat
+    - auéssem consolat
+    - auéssetz consolat
+    - auessen consolat
+notes: ''

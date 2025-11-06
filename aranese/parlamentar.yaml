@@ -1,0 +1,105 @@
+verb: parlamentar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - parlamenti
+    - parlamentes
+    - parlamente
+    - parlamentam
+    - parlamentatz
+    - parlamenten
+    passat compausat:
+    - è parlamentat
+    - as parlamentat
+    - a parlamentat
+    - auem parlamentat
+    - auetz parlamentat
+    - an parlamentat
+    imperfècte:
+    - parlamentaua o parlamentava
+    - parlamentaues o parlamentaves
+    - parlamentaue o parlamentave
+    - parlamentàuem o parlamentàvem
+    - parlamentàuetz o parlamentàvetz
+    - parlamentauen o parlamentaven
+    plus-que-perfècte:
+    - auia parlamentat
+    - auies parlamentat
+    - auie parlamentat
+    - auíem parlamentat
+    - auíetz parlamentat
+    - auien parlamentat
+    preterit:
+    - parlamentè
+    - parlamentès o parlamentères
+    - parlamentèc
+    - parlamentèrem
+    - parlamentèretz
+    - parlamentèren
+    preterit anterior:
+    - auí parlamentat
+    - auís parlamentat
+    - auec parlamentat
+    - auérem parlamentat
+    - auéretz parlamentat
+    - auren parlamentat
+    futur:
+    - parlamentarè
+    - parlamentaràs
+    - parlamentarà
+    - parlamentaram
+    - parlamentaratz
+    - parlamentaràn
+    futur anterior:
+    - aurè parlamentat
+    - auràs parlamentat
+    - aurà parlamentat
+    - aurem parlamentat
+    - auretz parlamentat
+    - auràn parlamentat
+  subjunctiu:
+    present:
+    - parlamentaria
+    - parlamentaries
+    - parlamentarie
+    - parlamentaríem
+    - parlamentaríetz
+    - parlamentarien
+    passat compausat:
+    - auria parlamentat
+    - auries parlamentat
+    - aurie parlamentat
+    - auríem parlamentat
+    - auríetz parlamentat
+    - aurien parlamentat
+  imperatiu:
+    present:
+    - parlamenta
+    - parlamentes
+    - parlamente
+    - parlamentem
+    - parlamentetz
+    - parlamenten
+    passat compausat:
+    - aja parlamentat
+    - ages parlamentat
+    - age parlamentat
+    - ajam parlamentat
+    - ajatz parlamentat
+    - agen parlamentat
+    imperfècte:
+    - parlamentèssa
+    - parlamentèsses
+    - parlamentèsse
+    - parlamentèssem
+    - parlamentèssetz
+    - parlamentèssen
+    plus-que-perfècte:
+    - auessa parlamentat
+    - auesses parlamentat
+    - auesse parlamentat
+    - auéssem parlamentat
+    - auéssetz parlamentat
+    - auessen parlamentat
+notes: ''

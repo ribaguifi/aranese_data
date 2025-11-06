@@ -1,0 +1,105 @@
+verb: rebotegar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - rebotegui
+    - rebotegues
+    - rebotegue
+    - rebotegam
+    - rebotegatz
+    - reboteguen
+    passat compausat:
+    - è rebotegat
+    - as rebotegat
+    - a rebotegat
+    - auem rebotegat
+    - auetz rebotegat
+    - an rebotegat
+    imperfècte:
+    - rebotegaua o rebotegava
+    - rebotegaues o rebotegaves
+    - rebotegaue o rebotegave
+    - rebotegàuem o rebotegàvem
+    - rebotegàuetz o rebotegàvetz
+    - rebotegauen o rebotegaven
+    plus-que-perfècte:
+    - auia rebotegat
+    - auies rebotegat
+    - auie rebotegat
+    - auíem rebotegat
+    - auíetz rebotegat
+    - auien rebotegat
+    preterit:
+    - reboteguè
+    - reboteguès o reboteguères
+    - reboteguèc
+    - reboteguèrem
+    - reboteguèretz
+    - reboteguèren
+    preterit anterior:
+    - auí rebotegat
+    - auís rebotegat
+    - auec rebotegat
+    - auérem rebotegat
+    - auéretz rebotegat
+    - auren rebotegat
+    futur:
+    - rebotegarè
+    - rebotegaràs
+    - rebotegarà
+    - rebotegaram
+    - rebotegaratz
+    - rebotegaràn
+    futur anterior:
+    - aurè rebotegat
+    - auràs rebotegat
+    - aurà rebotegat
+    - aurem rebotegat
+    - auretz rebotegat
+    - auràn rebotegat
+  subjunctiu:
+    present:
+    - rebotegaria
+    - rebotegaries
+    - rebotegarie
+    - rebotegaríem
+    - rebotegaríetz
+    - rebotegarien
+    passat compausat:
+    - auria rebotegat
+    - auries rebotegat
+    - aurie rebotegat
+    - auríem rebotegat
+    - auríetz rebotegat
+    - aurien rebotegat
+  imperatiu:
+    present:
+    - rebotega
+    - rebotegues
+    - rebotegue
+    - reboteguem
+    - reboteguetz
+    - reboteguen
+    passat compausat:
+    - aja rebotegat
+    - ages rebotegat
+    - age rebotegat
+    - ajam rebotegat
+    - ajatz rebotegat
+    - agen rebotegat
+    imperfècte:
+    - reboteguèssa
+    - reboteguèsses
+    - reboteguèsse
+    - reboteguèssem
+    - reboteguèssetz
+    - reboteguèssen
+    plus-que-perfècte:
+    - auessa rebotegat
+    - auesses rebotegat
+    - auesse rebotegat
+    - auéssem rebotegat
+    - auéssetz rebotegat
+    - auessen rebotegat
+notes: ''

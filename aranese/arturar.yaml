@@ -1,0 +1,105 @@
+verb: arturar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - arturi
+    - artures
+    - arture
+    - arturam
+    - arturatz
+    - arturen
+    passat compausat:
+    - è arturat
+    - as arturat
+    - a arturat
+    - auem arturat
+    - auetz arturat
+    - an arturat
+    imperfècte:
+    - arturaua o arturava
+    - arturaues o arturaves
+    - arturaue o arturave
+    - arturàuem o arturàvem
+    - arturàuetz o arturàvetz
+    - arturauen o arturaven
+    plus-que-perfècte:
+    - auia arturat
+    - auies arturat
+    - auie arturat
+    - auíem arturat
+    - auíetz arturat
+    - auien arturat
+    preterit:
+    - arturè
+    - arturès o arturères
+    - arturèc
+    - arturèrem
+    - arturèretz
+    - arturèren
+    preterit anterior:
+    - auí arturat
+    - auís arturat
+    - auec arturat
+    - auérem arturat
+    - auéretz arturat
+    - auren arturat
+    futur:
+    - arturarè
+    - arturaràs
+    - arturarà
+    - arturaram
+    - arturaratz
+    - arturaràn
+    futur anterior:
+    - aurè arturat
+    - auràs arturat
+    - aurà arturat
+    - aurem arturat
+    - auretz arturat
+    - auràn arturat
+  subjunctiu:
+    present:
+    - arturaria
+    - arturaries
+    - arturarie
+    - arturaríem
+    - arturaríetz
+    - arturarien
+    passat compausat:
+    - auria arturat
+    - auries arturat
+    - aurie arturat
+    - auríem arturat
+    - auríetz arturat
+    - aurien arturat
+  imperatiu:
+    present:
+    - artura
+    - artures
+    - arture
+    - arturem
+    - arturetz
+    - arturen
+    passat compausat:
+    - aja arturat
+    - ages arturat
+    - age arturat
+    - ajam arturat
+    - ajatz arturat
+    - agen arturat
+    imperfècte:
+    - arturèssa
+    - arturèsses
+    - arturèsse
+    - arturèssem
+    - arturèssetz
+    - arturèssen
+    plus-que-perfècte:
+    - auessa arturat
+    - auesses arturat
+    - auesse arturat
+    - auéssem arturat
+    - auéssetz arturat
+    - auessen arturat
+notes: ''

@@ -1,0 +1,105 @@
+verb: fotografiar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - fotografii
+    - fotografies
+    - fotografie
+    - fotografiam
+    - fotografiatz
+    - fotografien
+    passat compausat:
+    - è fotografiat
+    - as fotografiat
+    - a fotografiat
+    - auem fotografiat
+    - auetz fotografiat
+    - an fotografiat
+    imperfècte:
+    - fotografiaua o fotografiava
+    - fotografiaues o fotografiaves
+    - fotografiaue o fotografiave
+    - fotografiàuem o fotografiàvem
+    - fotografiàuetz o fotografiàvetz
+    - fotografiauen o fotografiaven
+    plus-que-perfècte:
+    - auia fotografiat
+    - auies fotografiat
+    - auie fotografiat
+    - auíem fotografiat
+    - auíetz fotografiat
+    - auien fotografiat
+    preterit:
+    - fotografiè
+    - fotografiès o fotografières
+    - fotografièc
+    - fotografièrem
+    - fotografièretz
+    - fotografièren
+    preterit anterior:
+    - auí fotografiat
+    - auís fotografiat
+    - auec fotografiat
+    - auérem fotografiat
+    - auéretz fotografiat
+    - auren fotografiat
+    futur:
+    - fotografiarè
+    - fotografiaràs
+    - fotografiarà
+    - fotografiaram
+    - fotografiaratz
+    - fotografiaràn
+    futur anterior:
+    - aurè fotografiat
+    - auràs fotografiat
+    - aurà fotografiat
+    - aurem fotografiat
+    - auretz fotografiat
+    - auràn fotografiat
+  subjunctiu:
+    present:
+    - fotografiaria
+    - fotografiaries
+    - fotografiarie
+    - fotografiaríem
+    - fotografiaríetz
+    - fotografiarien
+    passat compausat:
+    - auria fotografiat
+    - auries fotografiat
+    - aurie fotografiat
+    - auríem fotografiat
+    - auríetz fotografiat
+    - aurien fotografiat
+  imperatiu:
+    present:
+    - fotografia
+    - fotografies
+    - fotografie
+    - fotografiem
+    - fotografietz
+    - fotografien
+    passat compausat:
+    - aja fotografiat
+    - ages fotografiat
+    - age fotografiat
+    - ajam fotografiat
+    - ajatz fotografiat
+    - agen fotografiat
+    imperfècte:
+    - fotografièssa
+    - fotografièsses
+    - fotografièsse
+    - fotografièssem
+    - fotografièssetz
+    - fotografièssen
+    plus-que-perfècte:
+    - auessa fotografiat
+    - auesses fotografiat
+    - auesse fotografiat
+    - auéssem fotografiat
+    - auéssetz fotografiat
+    - auessen fotografiat
+notes: ''

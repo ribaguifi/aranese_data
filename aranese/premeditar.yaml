@@ -1,0 +1,105 @@
+verb: premeditar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - premediti
+    - premedites
+    - premedite
+    - premeditam
+    - premeditatz
+    - premediten
+    passat compausat:
+    - è premeditat
+    - as premeditat
+    - a premeditat
+    - auem premeditat
+    - auetz premeditat
+    - an premeditat
+    imperfècte:
+    - premeditaua o premeditava
+    - premeditaues o premeditaves
+    - premeditaue o premeditave
+    - premeditàuem o premeditàvem
+    - premeditàuetz o premeditàvetz
+    - premeditauen o premeditaven
+    plus-que-perfècte:
+    - auia premeditat
+    - auies premeditat
+    - auie premeditat
+    - auíem premeditat
+    - auíetz premeditat
+    - auien premeditat
+    preterit:
+    - premeditè
+    - premeditès o premeditères
+    - premeditèc
+    - premeditèrem
+    - premeditèretz
+    - premeditèren
+    preterit anterior:
+    - auí premeditat
+    - auís premeditat
+    - auec premeditat
+    - auérem premeditat
+    - auéretz premeditat
+    - auren premeditat
+    futur:
+    - premeditarè
+    - premeditaràs
+    - premeditarà
+    - premeditaram
+    - premeditaratz
+    - premeditaràn
+    futur anterior:
+    - aurè premeditat
+    - auràs premeditat
+    - aurà premeditat
+    - aurem premeditat
+    - auretz premeditat
+    - auràn premeditat
+  subjunctiu:
+    present:
+    - premeditaria
+    - premeditaries
+    - premeditarie
+    - premeditaríem
+    - premeditaríetz
+    - premeditarien
+    passat compausat:
+    - auria premeditat
+    - auries premeditat
+    - aurie premeditat
+    - auríem premeditat
+    - auríetz premeditat
+    - aurien premeditat
+  imperatiu:
+    present:
+    - premedita
+    - premedites
+    - premedite
+    - premeditem
+    - premeditetz
+    - premediten
+    passat compausat:
+    - aja premeditat
+    - ages premeditat
+    - age premeditat
+    - ajam premeditat
+    - ajatz premeditat
+    - agen premeditat
+    imperfècte:
+    - premeditèssa
+    - premeditèsses
+    - premeditèsse
+    - premeditèssem
+    - premeditèssetz
+    - premeditèssen
+    plus-que-perfècte:
+    - auessa premeditat
+    - auesses premeditat
+    - auesse premeditat
+    - auéssem premeditat
+    - auéssetz premeditat
+    - auessen premeditat
+notes: ''

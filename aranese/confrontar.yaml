@@ -1,0 +1,105 @@
+verb: confrontar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - confronti
+    - confrontes
+    - confronte
+    - confrontam
+    - confrontatz
+    - confronten
+    passat compausat:
+    - è confrontat
+    - as confrontat
+    - a confrontat
+    - auem confrontat
+    - auetz confrontat
+    - an confrontat
+    imperfècte:
+    - confrontaua o confrontava
+    - confrontaues o confrontaves
+    - confrontaue o confrontave
+    - confrontàuem o confrontàvem
+    - confrontàuetz o confrontàvetz
+    - confrontauen o confrontaven
+    plus-que-perfècte:
+    - auia confrontat
+    - auies confrontat
+    - auie confrontat
+    - auíem confrontat
+    - auíetz confrontat
+    - auien confrontat
+    preterit:
+    - confrontè
+    - confrontès o confrontères
+    - confrontèc
+    - confrontèrem
+    - confrontèretz
+    - confrontèren
+    preterit anterior:
+    - auí confrontat
+    - auís confrontat
+    - auec confrontat
+    - auérem confrontat
+    - auéretz confrontat
+    - auren confrontat
+    futur:
+    - confrontarè
+    - confrontaràs
+    - confrontarà
+    - confrontaram
+    - confrontaratz
+    - confrontaràn
+    futur anterior:
+    - aurè confrontat
+    - auràs confrontat
+    - aurà confrontat
+    - aurem confrontat
+    - auretz confrontat
+    - auràn confrontat
+  subjunctiu:
+    present:
+    - confrontaria
+    - confrontaries
+    - confrontarie
+    - confrontaríem
+    - confrontaríetz
+    - confrontarien
+    passat compausat:
+    - auria confrontat
+    - auries confrontat
+    - aurie confrontat
+    - auríem confrontat
+    - auríetz confrontat
+    - aurien confrontat
+  imperatiu:
+    present:
+    - confronta
+    - confrontes
+    - confronte
+    - confrontem
+    - confrontetz
+    - confronten
+    passat compausat:
+    - aja confrontat
+    - ages confrontat
+    - age confrontat
+    - ajam confrontat
+    - ajatz confrontat
+    - agen confrontat
+    imperfècte:
+    - confrontèssa
+    - confrontèsses
+    - confrontèsse
+    - confrontèssem
+    - confrontèssetz
+    - confrontèssen
+    plus-que-perfècte:
+    - auessa confrontat
+    - auesses confrontat
+    - auesse confrontat
+    - auéssem confrontat
+    - auéssetz confrontat
+    - auessen confrontat
+notes: ''

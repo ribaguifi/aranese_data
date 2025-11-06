@@ -1,0 +1,105 @@
+verb: arrapar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - arrapi
+    - arrapes
+    - arrape
+    - arrapam
+    - arrapatz
+    - arrapen
+    passat compausat:
+    - è arrapat
+    - as arrapat
+    - a arrapat
+    - auem arrapat
+    - auetz arrapat
+    - an arrapat
+    imperfècte:
+    - arrapaua o arrapava
+    - arrapaues o arrapaves
+    - arrapaue o arrapave
+    - arrapàuem o arrapàvem
+    - arrapàuetz o arrapàvetz
+    - arrapauen o arrapaven
+    plus-que-perfècte:
+    - auia arrapat
+    - auies arrapat
+    - auie arrapat
+    - auíem arrapat
+    - auíetz arrapat
+    - auien arrapat
+    preterit:
+    - arrapè
+    - arrapès o arrapères
+    - arrapèc
+    - arrapèrem
+    - arrapèretz
+    - arrapèren
+    preterit anterior:
+    - auí arrapat
+    - auís arrapat
+    - auec arrapat
+    - auérem arrapat
+    - auéretz arrapat
+    - auren arrapat
+    futur:
+    - arraparè
+    - arraparàs
+    - arraparà
+    - arraparam
+    - arraparatz
+    - arraparàn
+    futur anterior:
+    - aurè arrapat
+    - auràs arrapat
+    - aurà arrapat
+    - aurem arrapat
+    - auretz arrapat
+    - auràn arrapat
+  subjunctiu:
+    present:
+    - arraparia
+    - arraparies
+    - arraparie
+    - arraparíem
+    - arraparíetz
+    - arraparien
+    passat compausat:
+    - auria arrapat
+    - auries arrapat
+    - aurie arrapat
+    - auríem arrapat
+    - auríetz arrapat
+    - aurien arrapat
+  imperatiu:
+    present:
+    - arrapa
+    - arrapes
+    - arrape
+    - arrapem
+    - arrapetz
+    - arrapen
+    passat compausat:
+    - aja arrapat
+    - ages arrapat
+    - age arrapat
+    - ajam arrapat
+    - ajatz arrapat
+    - agen arrapat
+    imperfècte:
+    - arrapèssa
+    - arrapèsses
+    - arrapèsse
+    - arrapèssem
+    - arrapèssetz
+    - arrapèssen
+    plus-que-perfècte:
+    - auessa arrapat
+    - auesses arrapat
+    - auesse arrapat
+    - auéssem arrapat
+    - auéssetz arrapat
+    - auessen arrapat
+notes: ''

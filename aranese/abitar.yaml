@@ -1,0 +1,105 @@
+verb: abitar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - abiti
+    - abites
+    - abite
+    - abitam
+    - abitatz
+    - abiten
+    passat compausat:
+    - è abitat
+    - as abitat
+    - a abitat
+    - auem abitat
+    - auetz abitat
+    - an abitat
+    imperfècte:
+    - abitaua o abitava
+    - abitaues o abitaves
+    - abitaue o abitave
+    - abitàuem o abitàvem
+    - abitàuetz o abitàvetz
+    - abitauen o abitaven
+    plus-que-perfècte:
+    - auia abitat
+    - auies abitat
+    - auie abitat
+    - auíem abitat
+    - auíetz abitat
+    - auien abitat
+    preterit:
+    - abitè
+    - abitès o abitères
+    - abitèc
+    - abitèrem
+    - abitèretz
+    - abitèren
+    preterit anterior:
+    - auí abitat
+    - auís abitat
+    - auec abitat
+    - auérem abitat
+    - auéretz abitat
+    - auren abitat
+    futur:
+    - abitarè
+    - abitaràs
+    - abitarà
+    - abitaram
+    - abitaratz
+    - abitaràn
+    futur anterior:
+    - aurè abitat
+    - auràs abitat
+    - aurà abitat
+    - aurem abitat
+    - auretz abitat
+    - auràn abitat
+  subjunctiu:
+    present:
+    - abitaria
+    - abitaries
+    - abitarie
+    - abitaríem
+    - abitaríetz
+    - abitarien
+    passat compausat:
+    - auria abitat
+    - auries abitat
+    - aurie abitat
+    - auríem abitat
+    - auríetz abitat
+    - aurien abitat
+  imperatiu:
+    present:
+    - abita
+    - abites
+    - abite
+    - abitem
+    - abitetz
+    - abiten
+    passat compausat:
+    - aja abitat
+    - ages abitat
+    - age abitat
+    - ajam abitat
+    - ajatz abitat
+    - agen abitat
+    imperfècte:
+    - abitèssa
+    - abitèsses
+    - abitèsse
+    - abitèssem
+    - abitèssetz
+    - abitèssen
+    plus-que-perfècte:
+    - auessa abitat
+    - auesses abitat
+    - auesse abitat
+    - auéssem abitat
+    - auéssetz abitat
+    - auessen abitat
+notes: ''

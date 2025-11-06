@@ -1,0 +1,105 @@
+verb: estranhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - estranhi
+    - estranhes
+    - estranhe
+    - estranham
+    - estranhatz
+    - estranhen
+    passat compausat:
+    - è estranhat
+    - as estranhat
+    - a estranhat
+    - auem estranhat
+    - auetz estranhat
+    - an estranhat
+    imperfècte:
+    - estranhaua o estranhava
+    - estranhaues o estranhaves
+    - estranhaue o estranhave
+    - estranhàuem o estranhàvem
+    - estranhàuetz o estranhàvetz
+    - estranhauen o estranhaven
+    plus-que-perfècte:
+    - auia estranhat
+    - auies estranhat
+    - auie estranhat
+    - auíem estranhat
+    - auíetz estranhat
+    - auien estranhat
+    preterit:
+    - estranhè
+    - estranhès o estranhères
+    - estranhèc
+    - estranhèrem
+    - estranhèretz
+    - estranhèren
+    preterit anterior:
+    - auí estranhat
+    - auís estranhat
+    - auec estranhat
+    - auérem estranhat
+    - auéretz estranhat
+    - auren estranhat
+    futur:
+    - estranharè
+    - estranharàs
+    - estranharà
+    - estranharam
+    - estranharatz
+    - estranharàn
+    futur anterior:
+    - aurè estranhat
+    - auràs estranhat
+    - aurà estranhat
+    - aurem estranhat
+    - auretz estranhat
+    - auràn estranhat
+  subjunctiu:
+    present:
+    - estranharia
+    - estranharies
+    - estranharie
+    - estranharíem
+    - estranharíetz
+    - estranharien
+    passat compausat:
+    - auria estranhat
+    - auries estranhat
+    - aurie estranhat
+    - auríem estranhat
+    - auríetz estranhat
+    - aurien estranhat
+  imperatiu:
+    present:
+    - estranha
+    - estranhes
+    - estranhe
+    - estranhem
+    - estranhetz
+    - estranhen
+    passat compausat:
+    - aja estranhat
+    - ages estranhat
+    - age estranhat
+    - ajam estranhat
+    - ajatz estranhat
+    - agen estranhat
+    imperfècte:
+    - estranhèssa
+    - estranhèsses
+    - estranhèsse
+    - estranhèssem
+    - estranhèssetz
+    - estranhèssen
+    plus-que-perfècte:
+    - auessa estranhat
+    - auesses estranhat
+    - auesse estranhat
+    - auéssem estranhat
+    - auéssetz estranhat
+    - auessen estranhat
+notes: ''

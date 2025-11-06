@@ -1,0 +1,105 @@
+verb: reverdir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - reverdisqui
+    - reverdisses
+    - reverdís
+    - reverdim
+    - reverditz
+    - reverdissen
+    passat compausat:
+    - è reverdit
+    - as reverdit
+    - a reverdit
+    - auem reverdit
+    - auetz reverdit
+    - an reverdit
+    imperfècte:
+    - reverdia o reverdiva
+    - reverdies o reverdives
+    - reverdie o reverdive
+    - reverdíem o reverdívem
+    - reverdíetz o reverdívetz
+    - reverdien o reverdiven
+    plus-que-perfècte:
+    - auia reverdit
+    - auies reverdit
+    - auie reverdit
+    - auíem reverdit
+    - auíetz reverdit
+    - auien reverdit
+    preterit:
+    - reverdí
+    - reverdís o reverdires
+    - reverdic
+    - reverdírem
+    - reverdíretz
+    - reverdiren
+    preterit anterior:
+    - auí reverdit
+    - auís reverdit
+    - auec reverdit
+    - auérem reverdit
+    - auéretz reverdit
+    - auren reverdit
+    futur:
+    - reverdirè
+    - reverdiràs
+    - reverdirà
+    - reverdiram
+    - reverdiratz
+    - reverdiràn
+    futur anterior:
+    - aurè reverdit
+    - auràs reverdit
+    - aurà reverdit
+    - aurem reverdit
+    - auretz reverdit
+    - auràn reverdit
+  subjunctiu:
+    present:
+    - reverdiria
+    - reverdiries
+    - reverdirie
+    - reverdiríem
+    - reverdiríetz
+    - reverdirien
+    passat compausat:
+    - auria reverdit
+    - auries reverdit
+    - aurie reverdit
+    - auríem reverdit
+    - auríetz reverdit
+    - aurien reverdit
+  imperatiu:
+    present:
+    - reverdisca
+    - reverdisques
+    - reverdisque
+    - reverdigam
+    - reverdigatz
+    - reverdisquen
+    passat compausat:
+    - aja reverdit
+    - ages reverdit
+    - age reverdit
+    - ajam reverdit
+    - ajatz reverdit
+    - agen reverdit
+    imperfècte:
+    - reverdissa
+    - reverdisses
+    - reverdisse
+    - reverdíssem
+    - reverdíssetz
+    - reverdissen
+    plus-que-perfècte:
+    - auessa reverdit
+    - auesses reverdit
+    - auesse reverdit
+    - auéssem reverdit
+    - auéssetz reverdit
+    - auessen reverdit
+notes: ''

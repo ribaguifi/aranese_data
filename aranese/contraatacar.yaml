@@ -1,0 +1,105 @@
+verb: contraatacar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - contraataqui
+    - contraataques
+    - contraataque
+    - contraatacam
+    - contraatacatz
+    - contraataquen
+    passat compausat:
+    - è contraatacat
+    - as contraatacat
+    - a contraatacat
+    - auem contraatacat
+    - auetz contraatacat
+    - an contraatacat
+    imperfècte:
+    - contraatacaua o contraatacava
+    - contraatacaues o contraatacaves
+    - contraatacaue o contraatacave
+    - contraatacàuem o contraatacàvem
+    - contraatacàuetz o contraatacàvetz
+    - contraatacauen o contraatacaven
+    plus-que-perfècte:
+    - auia contraatacat
+    - auies contraatacat
+    - auie contraatacat
+    - auíem contraatacat
+    - auíetz contraatacat
+    - auien contraatacat
+    preterit:
+    - contraataquè
+    - contraataquès o contraataquères
+    - contraataquèc
+    - contraataquèrem
+    - contraataquèretz
+    - contraataquèren
+    preterit anterior:
+    - auí contraatacat
+    - auís contraatacat
+    - auec contraatacat
+    - auérem contraatacat
+    - auéretz contraatacat
+    - auren contraatacat
+    futur:
+    - contraatacarè
+    - contraatacaràs
+    - contraatacarà
+    - contraatacaram
+    - contraatacaratz
+    - contraatacaràn
+    futur anterior:
+    - aurè contraatacat
+    - auràs contraatacat
+    - aurà contraatacat
+    - aurem contraatacat
+    - auretz contraatacat
+    - auràn contraatacat
+  subjunctiu:
+    present:
+    - contraatacaria
+    - contraatacaries
+    - contraatacarie
+    - contraatacaríem
+    - contraatacaríetz
+    - contraatacarien
+    passat compausat:
+    - auria contraatacat
+    - auries contraatacat
+    - aurie contraatacat
+    - auríem contraatacat
+    - auríetz contraatacat
+    - aurien contraatacat
+  imperatiu:
+    present:
+    - contraataca
+    - contraataques
+    - contraataque
+    - contraataquem
+    - contraataquetz
+    - contraataquen
+    passat compausat:
+    - aja contraatacat
+    - ages contraatacat
+    - age contraatacat
+    - ajam contraatacat
+    - ajatz contraatacat
+    - agen contraatacat
+    imperfècte:
+    - contraataquèssa
+    - contraataquèsses
+    - contraataquèsse
+    - contraataquèssem
+    - contraataquèssetz
+    - contraataquèssen
+    plus-que-perfècte:
+    - auessa contraatacat
+    - auesses contraatacat
+    - auesse contraatacat
+    - auéssem contraatacat
+    - auéssetz contraatacat
+    - auessen contraatacat
+notes: ''

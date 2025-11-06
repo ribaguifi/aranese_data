@@ -1,0 +1,105 @@
+verb: preconizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - preconizi
+    - preconizes
+    - preconize
+    - preconizam
+    - preconizatz
+    - preconizen
+    passat compausat:
+    - è preconizat
+    - as preconizat
+    - a preconizat
+    - auem preconizat
+    - auetz preconizat
+    - an preconizat
+    imperfècte:
+    - preconizaua o preconizava
+    - preconizaues o preconizaves
+    - preconizaue o preconizave
+    - preconizàuem o preconizàvem
+    - preconizàuetz o preconizàvetz
+    - preconizauen o preconizaven
+    plus-que-perfècte:
+    - auia preconizat
+    - auies preconizat
+    - auie preconizat
+    - auíem preconizat
+    - auíetz preconizat
+    - auien preconizat
+    preterit:
+    - preconizè
+    - preconizès o preconizères
+    - preconizèc
+    - preconizèrem
+    - preconizèretz
+    - preconizèren
+    preterit anterior:
+    - auí preconizat
+    - auís preconizat
+    - auec preconizat
+    - auérem preconizat
+    - auéretz preconizat
+    - auren preconizat
+    futur:
+    - preconizarè
+    - preconizaràs
+    - preconizarà
+    - preconizaram
+    - preconizaratz
+    - preconizaràn
+    futur anterior:
+    - aurè preconizat
+    - auràs preconizat
+    - aurà preconizat
+    - aurem preconizat
+    - auretz preconizat
+    - auràn preconizat
+  subjunctiu:
+    present:
+    - preconizaria
+    - preconizaries
+    - preconizarie
+    - preconizaríem
+    - preconizaríetz
+    - preconizarien
+    passat compausat:
+    - auria preconizat
+    - auries preconizat
+    - aurie preconizat
+    - auríem preconizat
+    - auríetz preconizat
+    - aurien preconizat
+  imperatiu:
+    present:
+    - preconiza
+    - preconizes
+    - preconize
+    - preconizem
+    - preconizetz
+    - preconizen
+    passat compausat:
+    - aja preconizat
+    - ages preconizat
+    - age preconizat
+    - ajam preconizat
+    - ajatz preconizat
+    - agen preconizat
+    imperfècte:
+    - preconizèssa
+    - preconizèsses
+    - preconizèsse
+    - preconizèssem
+    - preconizèssetz
+    - preconizèssen
+    plus-que-perfècte:
+    - auessa preconizat
+    - auesses preconizat
+    - auesse preconizat
+    - auéssem preconizat
+    - auéssetz preconizat
+    - auessen preconizat
+notes: ''

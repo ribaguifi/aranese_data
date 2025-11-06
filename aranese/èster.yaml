@@ -1,0 +1,105 @@
+verb: èster
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - sò
+    - ès
+    - ei
+    - èm
+    - ètz
+    - son
+    passat compausat:
+    - è estat
+    - as estat
+    - a estat
+    - auem estat
+    - auetz estat
+    - an estat
+    imperfècte:
+    - èra
+    - ères
+    - ère
+    - èrem
+    - èretz
+    - èren
+    plus-que-perfècte:
+    - auia estat
+    - auies estat
+    - auia estat
+    - auíem estat
+    - auíetz estat
+    - auien estat
+    preterit:
+    - siguí
+    - siguís/sigueres
+    - siguec
+    - siguérem
+    - siguéretz
+    - sigueren
+    preterit anterior:
+    - auí estat
+    - auís estat
+    - auec estat
+    - auérem estat
+    - auéretz estat
+    - aueren estat
+    futur:
+    - serè
+    - seràs
+    - serà
+    - seram
+    - seratz
+    - seràn
+    futur anterior:
+    - aurè estat
+    - auràs estat
+    - aurà estat
+    - auram estat
+    - auratz estat
+    - auràn estat
+  subjunctiu:
+    present:
+    - seria
+    - series
+    - serie
+    - seríem
+    - seríetz
+    - serien
+    passat compausat:
+    - auria estat
+    - auries estat
+    - aurie estat
+    - auríem estat
+    - auríetz estat
+    - aurien estat
+  imperatiu:
+    present:
+    - siga
+    - sigues
+    - sigue
+    - sigam
+    - sigatz
+    - siguen
+    passat compausat:
+    - aja estat
+    - ages estat
+    - age estat
+    - ajam estat
+    - ajatz estat
+    - agen estat
+    imperfècte:
+    - siguessa/estèssa
+    - siguesses/estèsses
+    - siguesse/estèsse
+    - siguéssem/estèssem
+    - siguéssetz/estèssetz
+    - siguessen/estèssen
+    plus-que-perfècte:
+    - auessa estat
+    - auesses estat
+    - auesse estat
+    - auéssem estat
+    - auéssetz estat
+    - auessen estat
+notes: ''

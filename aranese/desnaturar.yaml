@@ -1,0 +1,105 @@
+verb: desnaturar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desnaturi
+    - desnatures
+    - desnature
+    - desnaturam
+    - desnaturatz
+    - desnaturen
+    passat compausat:
+    - è desnaturat
+    - as desnaturat
+    - a desnaturat
+    - auem desnaturat
+    - auetz desnaturat
+    - an desnaturat
+    imperfècte:
+    - desnaturaua o desnaturava
+    - desnaturaues o desnaturaves
+    - desnaturaue o desnaturave
+    - desnaturàuem o desnaturàvem
+    - desnaturàuetz o desnaturàvetz
+    - desnaturauen o desnaturaven
+    plus-que-perfècte:
+    - auia desnaturat
+    - auies desnaturat
+    - auie desnaturat
+    - auíem desnaturat
+    - auíetz desnaturat
+    - auien desnaturat
+    preterit:
+    - desnaturè
+    - desnaturès o desnaturères
+    - desnaturèc
+    - desnaturèrem
+    - desnaturèretz
+    - desnaturèren
+    preterit anterior:
+    - auí desnaturat
+    - auís desnaturat
+    - auec desnaturat
+    - auérem desnaturat
+    - auéretz desnaturat
+    - auren desnaturat
+    futur:
+    - desnaturarè
+    - desnaturaràs
+    - desnaturarà
+    - desnaturaram
+    - desnaturaratz
+    - desnaturaràn
+    futur anterior:
+    - aurè desnaturat
+    - auràs desnaturat
+    - aurà desnaturat
+    - aurem desnaturat
+    - auretz desnaturat
+    - auràn desnaturat
+  subjunctiu:
+    present:
+    - desnaturaria
+    - desnaturaries
+    - desnaturarie
+    - desnaturaríem
+    - desnaturaríetz
+    - desnaturarien
+    passat compausat:
+    - auria desnaturat
+    - auries desnaturat
+    - aurie desnaturat
+    - auríem desnaturat
+    - auríetz desnaturat
+    - aurien desnaturat
+  imperatiu:
+    present:
+    - desnatura
+    - desnatures
+    - desnature
+    - desnaturem
+    - desnaturetz
+    - desnaturen
+    passat compausat:
+    - aja desnaturat
+    - ages desnaturat
+    - age desnaturat
+    - ajam desnaturat
+    - ajatz desnaturat
+    - agen desnaturat
+    imperfècte:
+    - desnaturèssa
+    - desnaturèsses
+    - desnaturèsse
+    - desnaturèssem
+    - desnaturèssetz
+    - desnaturèssen
+    plus-que-perfècte:
+    - auessa desnaturat
+    - auesses desnaturat
+    - auesse desnaturat
+    - auéssem desnaturat
+    - auéssetz desnaturat
+    - auessen desnaturat
+notes: ''

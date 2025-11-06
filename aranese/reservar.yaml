@@ -1,0 +1,105 @@
+verb: reservar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - resèrvi
+    - resèrves
+    - resèrve
+    - reservam
+    - reservatz
+    - resèrven
+    passat compausat:
+    - è reservat
+    - as reservat
+    - a reservat
+    - auem reservat
+    - auetz reservat
+    - an reservat
+    imperfècte:
+    - reservaua o reservava
+    - reservaues o reservaves
+    - reservaue o reservave
+    - reservàuem o reservàvem
+    - reservàuetz o reservàvetz
+    - reservauen o reservaven
+    plus-que-perfècte:
+    - auia reservat
+    - auies reservat
+    - auie reservat
+    - auíem reservat
+    - auíetz reservat
+    - auien reservat
+    preterit:
+    - reservè
+    - reservès o reservères
+    - reservèc
+    - reservèrem
+    - reservèretz
+    - reservèren
+    preterit anterior:
+    - auí reservat
+    - auís reservat
+    - auec reservat
+    - auérem reservat
+    - auéretz reservat
+    - auren reservat
+    futur:
+    - reservarè
+    - reservaràs
+    - reservarà
+    - reservaram
+    - reservaratz
+    - reservaràn
+    futur anterior:
+    - aurè reservat
+    - auràs reservat
+    - aurà reservat
+    - aurem reservat
+    - auretz reservat
+    - auràn reservat
+  subjunctiu:
+    present:
+    - reservaria
+    - reservaries
+    - reservarie
+    - reservaríem
+    - reservaríetz
+    - reservarien
+    passat compausat:
+    - auria reservat
+    - auries reservat
+    - aurie reservat
+    - auríem reservat
+    - auríetz reservat
+    - aurien reservat
+  imperatiu:
+    present:
+    - resèrva
+    - resèrves
+    - resèrve
+    - reservem
+    - reservetz
+    - resèrven
+    passat compausat:
+    - aja reservat
+    - ages reservat
+    - age reservat
+    - ajam reservat
+    - ajatz reservat
+    - agen reservat
+    imperfècte:
+    - reservèssa
+    - reservèsses
+    - reservèsse
+    - reservèssem
+    - reservèssetz
+    - reservèssen
+    plus-que-perfècte:
+    - auessa reservat
+    - auesses reservat
+    - auesse reservat
+    - auéssem reservat
+    - auéssetz reservat
+    - auessen reservat
+notes: ''

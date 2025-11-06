@@ -1,0 +1,105 @@
+verb: condemnar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - condemni
+    - condemnes
+    - condemne
+    - condemnam
+    - condemnatz
+    - condemnen
+    passat compausat:
+    - è condemnat
+    - as condemnat
+    - a condemnat
+    - auem condemnat
+    - auetz condemnat
+    - an condemnat
+    imperfècte:
+    - condemnaua o condemnava
+    - condemnaues o condemnaves
+    - condemnaue o condemnave
+    - condemnàuem o condemnàvem
+    - condemnàuetz o condemnàvetz
+    - condemnauen o condemnaven
+    plus-que-perfècte:
+    - auia condemnat
+    - auies condemnat
+    - auie condemnat
+    - auíem condemnat
+    - auíetz condemnat
+    - auien condemnat
+    preterit:
+    - condemnè
+    - condemnès o condemnères
+    - condemnèc
+    - condemnèrem
+    - condemnèretz
+    - condemnèren
+    preterit anterior:
+    - auí condemnat
+    - auís condemnat
+    - auec condemnat
+    - auérem condemnat
+    - auéretz condemnat
+    - auren condemnat
+    futur:
+    - condemnarè
+    - condemnaràs
+    - condemnarà
+    - condemnaram
+    - condemnaratz
+    - condemnaràn
+    futur anterior:
+    - aurè condemnat
+    - auràs condemnat
+    - aurà condemnat
+    - aurem condemnat
+    - auretz condemnat
+    - auràn condemnat
+  subjunctiu:
+    present:
+    - condemnaria
+    - condemnaries
+    - condemnarie
+    - condemnaríem
+    - condemnaríetz
+    - condemnarien
+    passat compausat:
+    - auria condemnat
+    - auries condemnat
+    - aurie condemnat
+    - auríem condemnat
+    - auríetz condemnat
+    - aurien condemnat
+  imperatiu:
+    present:
+    - condemna
+    - condemnes
+    - condemne
+    - condemnem
+    - condemnetz
+    - condemnen
+    passat compausat:
+    - aja condemnat
+    - ages condemnat
+    - age condemnat
+    - ajam condemnat
+    - ajatz condemnat
+    - agen condemnat
+    imperfècte:
+    - condemnèssa
+    - condemnèsses
+    - condemnèsse
+    - condemnèssem
+    - condemnèssetz
+    - condemnèssen
+    plus-que-perfècte:
+    - auessa condemnat
+    - auesses condemnat
+    - auesse condemnat
+    - auéssem condemnat
+    - auéssetz condemnat
+    - auessen condemnat
+notes: ''

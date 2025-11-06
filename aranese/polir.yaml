@@ -1,0 +1,105 @@
+verb: polir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - polisqui
+    - polisses
+    - polís
+    - polim
+    - politz
+    - polissen
+    passat compausat:
+    - è polit
+    - as polit
+    - a polit
+    - auem polit
+    - auetz polit
+    - an polit
+    imperfècte:
+    - polia o poliva
+    - polies o polives
+    - polie o polive
+    - políem o polívem
+    - políetz o polívetz
+    - polien o poliven
+    plus-que-perfècte:
+    - auia polit
+    - auies polit
+    - auie polit
+    - auíem polit
+    - auíetz polit
+    - auien polit
+    preterit:
+    - polí
+    - polís o polires
+    - polic
+    - polírem
+    - políretz
+    - poliren
+    preterit anterior:
+    - auí polit
+    - auís polit
+    - auec polit
+    - auérem polit
+    - auéretz polit
+    - auren polit
+    futur:
+    - polirè
+    - poliràs
+    - polirà
+    - poliram
+    - poliratz
+    - poliràn
+    futur anterior:
+    - aurè polit
+    - auràs polit
+    - aurà polit
+    - aurem polit
+    - auretz polit
+    - auràn polit
+  subjunctiu:
+    present:
+    - poliria
+    - poliries
+    - polirie
+    - poliríem
+    - poliríetz
+    - polirien
+    passat compausat:
+    - auria polit
+    - auries polit
+    - aurie polit
+    - auríem polit
+    - auríetz polit
+    - aurien polit
+  imperatiu:
+    present:
+    - polisca
+    - polisques
+    - polisque
+    - poligam
+    - poligatz
+    - polisquen
+    passat compausat:
+    - aja polit
+    - ages polit
+    - age polit
+    - ajam polit
+    - ajatz polit
+    - agen polit
+    imperfècte:
+    - polissa
+    - polisses
+    - polisse
+    - políssem
+    - políssetz
+    - polissen
+    plus-que-perfècte:
+    - auessa polit
+    - auesses polit
+    - auesse polit
+    - auéssem polit
+    - auéssetz polit
+    - auessen polit
+notes: ''

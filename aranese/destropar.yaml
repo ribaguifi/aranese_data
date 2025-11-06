@@ -1,0 +1,105 @@
+verb: destropar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - destròpi
+    - destròpes
+    - destròpe
+    - destropam
+    - destropatz
+    - destròpen
+    passat compausat:
+    - è destropat
+    - as destropat
+    - a destropat
+    - auem destropat
+    - auetz destropat
+    - an destropat
+    imperfècte:
+    - destropaua o destropava
+    - destropaues o destropaves
+    - destropaue o destropave
+    - destropàuem o destropàvem
+    - destropàuetz o destropàvetz
+    - destropauen o destropaven
+    plus-que-perfècte:
+    - auia destropat
+    - auies destropat
+    - auie destropat
+    - auíem destropat
+    - auíetz destropat
+    - auien destropat
+    preterit:
+    - destropè
+    - destropès o destropères
+    - destropèc
+    - destropèrem
+    - destropèretz
+    - destropèren
+    preterit anterior:
+    - auí destropat
+    - auís destropat
+    - auec destropat
+    - auérem destropat
+    - auéretz destropat
+    - auren destropat
+    futur:
+    - destroparè
+    - destroparàs
+    - destroparà
+    - destroparam
+    - destroparatz
+    - destroparàn
+    futur anterior:
+    - aurè destropat
+    - auràs destropat
+    - aurà destropat
+    - aurem destropat
+    - auretz destropat
+    - auràn destropat
+  subjunctiu:
+    present:
+    - destroparia
+    - destroparies
+    - destroparie
+    - destroparíem
+    - destroparíetz
+    - destroparien
+    passat compausat:
+    - auria destropat
+    - auries destropat
+    - aurie destropat
+    - auríem destropat
+    - auríetz destropat
+    - aurien destropat
+  imperatiu:
+    present:
+    - destròpa
+    - destròpes
+    - destròpe
+    - destropem
+    - destropetz
+    - destròpen
+    passat compausat:
+    - aja destropat
+    - ages destropat
+    - age destropat
+    - ajam destropat
+    - ajatz destropat
+    - agen destropat
+    imperfècte:
+    - destropèssa
+    - destropèsses
+    - destropèsse
+    - destropèssem
+    - destropèssetz
+    - destropèssen
+    plus-que-perfècte:
+    - auessa destropat
+    - auesses destropat
+    - auesse destropat
+    - auéssem destropat
+    - auéssetz destropat
+    - auessen destropat
+notes: ''

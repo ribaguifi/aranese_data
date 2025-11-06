@@ -1,0 +1,105 @@
+verb: bandar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - bandi
+    - bandes
+    - bande
+    - bandam
+    - bandatz
+    - banden
+    passat compausat:
+    - è bandat
+    - as bandat
+    - a bandat
+    - auem bandat
+    - auetz bandat
+    - an bandat
+    imperfècte:
+    - bandaua o bandava
+    - bandaues o bandaves
+    - bandaue o bandave
+    - bandàuem o bandàvem
+    - bandàuetz o bandàvetz
+    - bandauen o bandaven
+    plus-que-perfècte:
+    - auia bandat
+    - auies bandat
+    - auie bandat
+    - auíem bandat
+    - auíetz bandat
+    - auien bandat
+    preterit:
+    - bandè
+    - bandès o bandères
+    - bandèc
+    - bandèrem
+    - bandèretz
+    - bandèren
+    preterit anterior:
+    - auí bandat
+    - auís bandat
+    - auec bandat
+    - auérem bandat
+    - auéretz bandat
+    - auren bandat
+    futur:
+    - bandarè
+    - bandaràs
+    - bandarà
+    - bandaram
+    - bandaratz
+    - bandaràn
+    futur anterior:
+    - aurè bandat
+    - auràs bandat
+    - aurà bandat
+    - aurem bandat
+    - auretz bandat
+    - auràn bandat
+  subjunctiu:
+    present:
+    - bandaria
+    - bandaries
+    - bandarie
+    - bandaríem
+    - bandaríetz
+    - bandarien
+    passat compausat:
+    - auria bandat
+    - auries bandat
+    - aurie bandat
+    - auríem bandat
+    - auríetz bandat
+    - aurien bandat
+  imperatiu:
+    present:
+    - banda
+    - bandes
+    - bande
+    - bandem
+    - bandetz
+    - banden
+    passat compausat:
+    - aja bandat
+    - ages bandat
+    - age bandat
+    - ajam bandat
+    - ajatz bandat
+    - agen bandat
+    imperfècte:
+    - bandèssa
+    - bandèsses
+    - bandèsse
+    - bandèssem
+    - bandèssetz
+    - bandèssen
+    plus-que-perfècte:
+    - auessa bandat
+    - auesses bandat
+    - auesse bandat
+    - auéssem bandat
+    - auéssetz bandat
+    - auessen bandat
+notes: ''

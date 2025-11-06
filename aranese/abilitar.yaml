@@ -1,0 +1,105 @@
+verb: abilitar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - abiliti
+    - abilites
+    - abilite
+    - abilitam
+    - abilitatz
+    - abiliten
+    passat compausat:
+    - è abilitat
+    - as abilitat
+    - a abilitat
+    - auem abilitat
+    - auetz abilitat
+    - an abilitat
+    imperfècte:
+    - abilitaua o abilitava
+    - abilitaues o abilitaves
+    - abilitaue o abilitave
+    - abilitàuem o abilitàvem
+    - abilitàuetz o abilitàvetz
+    - abilitauen o abilitaven
+    plus-que-perfècte:
+    - auia abilitat
+    - auies abilitat
+    - auie abilitat
+    - auíem abilitat
+    - auíetz abilitat
+    - auien abilitat
+    preterit:
+    - abilitè
+    - abilitès o abilitères
+    - abilitèc
+    - abilitèrem
+    - abilitèretz
+    - abilitèren
+    preterit anterior:
+    - auí abilitat
+    - auís abilitat
+    - auec abilitat
+    - auérem abilitat
+    - auéretz abilitat
+    - auren abilitat
+    futur:
+    - abilitarè
+    - abilitaràs
+    - abilitarà
+    - abilitaram
+    - abilitaratz
+    - abilitaràn
+    futur anterior:
+    - aurè abilitat
+    - auràs abilitat
+    - aurà abilitat
+    - aurem abilitat
+    - auretz abilitat
+    - auràn abilitat
+  subjunctiu:
+    present:
+    - abilitaria
+    - abilitaries
+    - abilitarie
+    - abilitaríem
+    - abilitaríetz
+    - abilitarien
+    passat compausat:
+    - auria abilitat
+    - auries abilitat
+    - aurie abilitat
+    - auríem abilitat
+    - auríetz abilitat
+    - aurien abilitat
+  imperatiu:
+    present:
+    - abilita
+    - abilites
+    - abilite
+    - abilitem
+    - abilitetz
+    - abiliten
+    passat compausat:
+    - aja abilitat
+    - ages abilitat
+    - age abilitat
+    - ajam abilitat
+    - ajatz abilitat
+    - agen abilitat
+    imperfècte:
+    - abilitèssa
+    - abilitèsses
+    - abilitèsse
+    - abilitèssem
+    - abilitèssetz
+    - abilitèssen
+    plus-que-perfècte:
+    - auessa abilitat
+    - auesses abilitat
+    - auesse abilitat
+    - auéssem abilitat
+    - auéssetz abilitat
+    - auessen abilitat
+notes: ''

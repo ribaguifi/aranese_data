@@ -1,0 +1,105 @@
+verb: arrevirar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - arreviri
+    - arrevires
+    - arrevire
+    - arreviram
+    - arreviratz
+    - arreviren
+    passat compausat:
+    - è arrevirat
+    - as arrevirat
+    - a arrevirat
+    - auem arrevirat
+    - auetz arrevirat
+    - an arrevirat
+    imperfècte:
+    - arreviraua o arrevirava
+    - arreviraues o arreviraves
+    - arreviraue o arrevirave
+    - arreviràuem o arreviràvem
+    - arreviràuetz o arreviràvetz
+    - arrevirauen o arreviraven
+    plus-que-perfècte:
+    - auia arrevirat
+    - auies arrevirat
+    - auie arrevirat
+    - auíem arrevirat
+    - auíetz arrevirat
+    - auien arrevirat
+    preterit:
+    - arrevirè
+    - arrevirès o arrevirères
+    - arrevirèc
+    - arrevirèrem
+    - arrevirèretz
+    - arrevirèren
+    preterit anterior:
+    - auí arrevirat
+    - auís arrevirat
+    - auec arrevirat
+    - auérem arrevirat
+    - auéretz arrevirat
+    - auren arrevirat
+    futur:
+    - arrevirarè
+    - arreviraràs
+    - arrevirarà
+    - arreviraram
+    - arreviraratz
+    - arreviraràn
+    futur anterior:
+    - aurè arrevirat
+    - auràs arrevirat
+    - aurà arrevirat
+    - aurem arrevirat
+    - auretz arrevirat
+    - auràn arrevirat
+  subjunctiu:
+    present:
+    - arreviraria
+    - arreviraries
+    - arrevirarie
+    - arreviraríem
+    - arreviraríetz
+    - arrevirarien
+    passat compausat:
+    - auria arrevirat
+    - auries arrevirat
+    - aurie arrevirat
+    - auríem arrevirat
+    - auríetz arrevirat
+    - aurien arrevirat
+  imperatiu:
+    present:
+    - arrevira
+    - arrevires
+    - arrevire
+    - arrevirem
+    - arreviretz
+    - arreviren
+    passat compausat:
+    - aja arrevirat
+    - ages arrevirat
+    - age arrevirat
+    - ajam arrevirat
+    - ajatz arrevirat
+    - agen arrevirat
+    imperfècte:
+    - arrevirèssa
+    - arrevirèsses
+    - arrevirèsse
+    - arrevirèssem
+    - arrevirèssetz
+    - arrevirèssen
+    plus-que-perfècte:
+    - auessa arrevirat
+    - auesses arrevirat
+    - auesse arrevirat
+    - auéssem arrevirat
+    - auéssetz arrevirat
+    - auessen arrevirat
+notes: ''

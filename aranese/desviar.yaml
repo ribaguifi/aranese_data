@@ -1,0 +1,105 @@
+verb: desviar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desvii
+    - desvies
+    - desvie
+    - desviam
+    - desviatz
+    - desvien
+    passat compausat:
+    - è desviat
+    - as desviat
+    - a desviat
+    - auem desviat
+    - auetz desviat
+    - an desviat
+    imperfècte:
+    - desviaua o desviava
+    - desviaues o desviaves
+    - desviaue o desviave
+    - desviàuem o desviàvem
+    - desviàuetz o desviàvetz
+    - desviauen o desviaven
+    plus-que-perfècte:
+    - auia desviat
+    - auies desviat
+    - auie desviat
+    - auíem desviat
+    - auíetz desviat
+    - auien desviat
+    preterit:
+    - desviè
+    - desviès o desvières
+    - desvièc
+    - desvièrem
+    - desvièretz
+    - desvièren
+    preterit anterior:
+    - auí desviat
+    - auís desviat
+    - auec desviat
+    - auérem desviat
+    - auéretz desviat
+    - auren desviat
+    futur:
+    - desviarè
+    - desviaràs
+    - desviarà
+    - desviaram
+    - desviaratz
+    - desviaràn
+    futur anterior:
+    - aurè desviat
+    - auràs desviat
+    - aurà desviat
+    - aurem desviat
+    - auretz desviat
+    - auràn desviat
+  subjunctiu:
+    present:
+    - desviaria
+    - desviaries
+    - desviarie
+    - desviaríem
+    - desviaríetz
+    - desviarien
+    passat compausat:
+    - auria desviat
+    - auries desviat
+    - aurie desviat
+    - auríem desviat
+    - auríetz desviat
+    - aurien desviat
+  imperatiu:
+    present:
+    - desvia
+    - desvies
+    - desvie
+    - desviem
+    - desvietz
+    - desvien
+    passat compausat:
+    - aja desviat
+    - ages desviat
+    - age desviat
+    - ajam desviat
+    - ajatz desviat
+    - agen desviat
+    imperfècte:
+    - desvièssa
+    - desvièsses
+    - desvièsse
+    - desvièssem
+    - desvièssetz
+    - desvièssen
+    plus-que-perfècte:
+    - auessa desviat
+    - auesses desviat
+    - auesse desviat
+    - auéssem desviat
+    - auéssetz desviat
+    - auessen desviat
+notes: ''

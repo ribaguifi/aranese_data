@@ -1,0 +1,105 @@
+verb: satirizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - satirizi
+    - satirizes
+    - satirize
+    - satirizam
+    - satirizatz
+    - satirizen
+    passat compausat:
+    - è satirizat
+    - as satirizat
+    - a satirizat
+    - auem satirizat
+    - auetz satirizat
+    - an satirizat
+    imperfècte:
+    - satirizaua o satirizava
+    - satirizaues o satirizaves
+    - satirizaue o satirizave
+    - satirizàuem o satirizàvem
+    - satirizàuetz o satirizàvetz
+    - satirizauen o satirizaven
+    plus-que-perfècte:
+    - auia satirizat
+    - auies satirizat
+    - auie satirizat
+    - auíem satirizat
+    - auíetz satirizat
+    - auien satirizat
+    preterit:
+    - satirizè
+    - satirizès o satirizères
+    - satirizèc
+    - satirizèrem
+    - satirizèretz
+    - satirizèren
+    preterit anterior:
+    - auí satirizat
+    - auís satirizat
+    - auec satirizat
+    - auérem satirizat
+    - auéretz satirizat
+    - auren satirizat
+    futur:
+    - satirizarè
+    - satirizaràs
+    - satirizarà
+    - satirizaram
+    - satirizaratz
+    - satirizaràn
+    futur anterior:
+    - aurè satirizat
+    - auràs satirizat
+    - aurà satirizat
+    - aurem satirizat
+    - auretz satirizat
+    - auràn satirizat
+  subjunctiu:
+    present:
+    - satirizaria
+    - satirizaries
+    - satirizarie
+    - satirizaríem
+    - satirizaríetz
+    - satirizarien
+    passat compausat:
+    - auria satirizat
+    - auries satirizat
+    - aurie satirizat
+    - auríem satirizat
+    - auríetz satirizat
+    - aurien satirizat
+  imperatiu:
+    present:
+    - satiriza
+    - satirizes
+    - satirize
+    - satirizem
+    - satirizetz
+    - satirizen
+    passat compausat:
+    - aja satirizat
+    - ages satirizat
+    - age satirizat
+    - ajam satirizat
+    - ajatz satirizat
+    - agen satirizat
+    imperfècte:
+    - satirizèssa
+    - satirizèsses
+    - satirizèsse
+    - satirizèssem
+    - satirizèssetz
+    - satirizèssen
+    plus-que-perfècte:
+    - auessa satirizat
+    - auesses satirizat
+    - auesse satirizat
+    - auéssem satirizat
+    - auéssetz satirizat
+    - auessen satirizat
+notes: ''

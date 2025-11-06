@@ -1,0 +1,105 @@
+verb: localizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - localizi
+    - localizes
+    - localize
+    - localizam
+    - localizatz
+    - localizen
+    passat compausat:
+    - è localizat
+    - as localizat
+    - a localizat
+    - auem localizat
+    - auetz localizat
+    - an localizat
+    imperfècte:
+    - localizaua o localizava
+    - localizaues o localizaves
+    - localizaue o localizave
+    - localizàuem o localizàvem
+    - localizàuetz o localizàvetz
+    - localizauen o localizaven
+    plus-que-perfècte:
+    - auia localizat
+    - auies localizat
+    - auie localizat
+    - auíem localizat
+    - auíetz localizat
+    - auien localizat
+    preterit:
+    - localizè
+    - localizès o localizères
+    - localizèc
+    - localizèrem
+    - localizèretz
+    - localizèren
+    preterit anterior:
+    - auí localizat
+    - auís localizat
+    - auec localizat
+    - auérem localizat
+    - auéretz localizat
+    - auren localizat
+    futur:
+    - localizarè
+    - localizaràs
+    - localizarà
+    - localizaram
+    - localizaratz
+    - localizaràn
+    futur anterior:
+    - aurè localizat
+    - auràs localizat
+    - aurà localizat
+    - aurem localizat
+    - auretz localizat
+    - auràn localizat
+  subjunctiu:
+    present:
+    - localizaria
+    - localizaries
+    - localizarie
+    - localizaríem
+    - localizaríetz
+    - localizarien
+    passat compausat:
+    - auria localizat
+    - auries localizat
+    - aurie localizat
+    - auríem localizat
+    - auríetz localizat
+    - aurien localizat
+  imperatiu:
+    present:
+    - localiza
+    - localizes
+    - localize
+    - localizem
+    - localizetz
+    - localizen
+    passat compausat:
+    - aja localizat
+    - ages localizat
+    - age localizat
+    - ajam localizat
+    - ajatz localizat
+    - agen localizat
+    imperfècte:
+    - localizèssa
+    - localizèsses
+    - localizèsse
+    - localizèssem
+    - localizèssetz
+    - localizèssen
+    plus-que-perfècte:
+    - auessa localizat
+    - auesses localizat
+    - auesse localizat
+    - auéssem localizat
+    - auéssetz localizat
+    - auessen localizat
+notes: ''

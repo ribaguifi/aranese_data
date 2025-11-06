@@ -1,0 +1,105 @@
+verb: distrèir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - distrèigui
+    - distrès
+    - distrè
+    - distrèm o distreiguem
+    - distrètz o distreiguetz
+    - distrèn
+    passat compausat:
+    - è distrèt
+    - as distrèt
+    - a distrèt
+    - auem distrèt
+    - auetz distrèt
+    - an distrèt
+    imperfècte:
+    - distrèja o distreiguia o distrèva
+    - distrèges o distreiguies o distrèves
+    - distrège o distreiguie o distrève
+    - distrègem o distreiguíem o distrèvem
+    - distrègetz o distreiguíetz o distrèvetz
+    - distrègen o distreiguien o distrèven
+    plus-que-perfècte:
+    - auia distrèt
+    - auies distrèt
+    - auie distrèt
+    - auíem distrèt
+    - auíetz distrèt
+    - auien distrèt
+    preterit:
+    - distreiguí
+    - distreiguís o distreigueres
+    - distreiguec
+    - distreiguérem
+    - distreiguéretz
+    - distreigueren
+    preterit anterior:
+    - auí distrèt
+    - auís distrèt
+    - auec distrèt
+    - auérem distrèt
+    - auéretz distrèt
+    - auren distrèt
+    futur:
+    - distreirè
+    - distreiràs
+    - distreirà
+    - distreiram
+    - distreiratz
+    - distreiràn
+    futur anterior:
+    - aurè distrèt
+    - auràs distrèt
+    - aurà distrèt
+    - aurem distrèt
+    - auretz distrèt
+    - auràn distrèt
+  subjunctiu:
+    present:
+    - distreiria
+    - distreiries
+    - distreirie
+    - distreiríem
+    - distreiríetz
+    - distreirien
+    passat compausat:
+    - auria distrèt
+    - auries distrèt
+    - aurie distrèt
+    - auríem distrèt
+    - auríetz distrèt
+    - aurien distrèt
+  imperatiu:
+    present:
+    - distrèiga
+    - distrèigues
+    - distrèigue
+    - distreigam
+    - distreigatz
+    - distrèiguen
+    passat compausat:
+    - aja distrèt
+    - ages distrèt
+    - age distrèt
+    - ajam distrèt
+    - ajatz distrèt
+    - agen distrèt
+    imperfècte:
+    - distreiguessa
+    - distreiguesses
+    - distreiguesse
+    - distreiguéssem
+    - distreiguéssetz
+    - distreiguessen
+    plus-que-perfècte:
+    - auessa distrèt
+    - auesses distrèt
+    - auesse distrèt
+    - auéssem distrèt
+    - auéssetz distrèt
+    - auessen distrèt
+notes: ''

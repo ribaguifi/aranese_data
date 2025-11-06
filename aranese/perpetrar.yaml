@@ -1,0 +1,105 @@
+verb: perpetrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - perpètri
+    - perpètres
+    - perpètre
+    - perpetram
+    - perpetratz
+    - perpètren
+    passat compausat:
+    - è perpetrat
+    - as perpetrat
+    - a perpetrat
+    - auem perpetrat
+    - auetz perpetrat
+    - an perpetrat
+    imperfècte:
+    - perpetraua o perpetrava
+    - perpetraues o perpetraves
+    - perpetraue o perpetrave
+    - perpetràuem o perpetràvem
+    - perpetràuetz o perpetràvetz
+    - perpetrauen o perpetraven
+    plus-que-perfècte:
+    - auia perpetrat
+    - auies perpetrat
+    - auie perpetrat
+    - auíem perpetrat
+    - auíetz perpetrat
+    - auien perpetrat
+    preterit:
+    - perpetrè
+    - perpetrès o perpetrères
+    - perpetrèc
+    - perpetrèrem
+    - perpetrèretz
+    - perpetrèren
+    preterit anterior:
+    - auí perpetrat
+    - auís perpetrat
+    - auec perpetrat
+    - auérem perpetrat
+    - auéretz perpetrat
+    - auren perpetrat
+    futur:
+    - perpetrarè
+    - perpetraràs
+    - perpetrarà
+    - perpetraram
+    - perpetraratz
+    - perpetraràn
+    futur anterior:
+    - aurè perpetrat
+    - auràs perpetrat
+    - aurà perpetrat
+    - aurem perpetrat
+    - auretz perpetrat
+    - auràn perpetrat
+  subjunctiu:
+    present:
+    - perpetraria
+    - perpetraries
+    - perpetrarie
+    - perpetraríem
+    - perpetraríetz
+    - perpetrarien
+    passat compausat:
+    - auria perpetrat
+    - auries perpetrat
+    - aurie perpetrat
+    - auríem perpetrat
+    - auríetz perpetrat
+    - aurien perpetrat
+  imperatiu:
+    present:
+    - perpètra
+    - perpètres
+    - perpètre
+    - perpetrem
+    - perpetretz
+    - perpètren
+    passat compausat:
+    - aja perpetrat
+    - ages perpetrat
+    - age perpetrat
+    - ajam perpetrat
+    - ajatz perpetrat
+    - agen perpetrat
+    imperfècte:
+    - perpetrèssa
+    - perpetrèsses
+    - perpetrèsse
+    - perpetrèssem
+    - perpetrèssetz
+    - perpetrèssen
+    plus-que-perfècte:
+    - auessa perpetrat
+    - auesses perpetrat
+    - auesse perpetrat
+    - auéssem perpetrat
+    - auéssetz perpetrat
+    - auessen perpetrat
+notes: ''

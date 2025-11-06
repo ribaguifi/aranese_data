@@ -1,0 +1,105 @@
+verb: persuadir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - persuadisqui
+    - persuadisses
+    - persuadís
+    - persuadim
+    - persuaditz
+    - persuadissen
+    passat compausat:
+    - è persuadit
+    - as persuadit
+    - a persuadit
+    - auem persuadit
+    - auetz persuadit
+    - an persuadit
+    imperfècte:
+    - persuadia o persuadiva
+    - persuadies o persuadives
+    - persuadie o persuadive
+    - persuadíem o persuadívem
+    - persuadíetz o persuadívetz
+    - persuadien o persuadiven
+    plus-que-perfècte:
+    - auia persuadit
+    - auies persuadit
+    - auie persuadit
+    - auíem persuadit
+    - auíetz persuadit
+    - auien persuadit
+    preterit:
+    - persuadí
+    - persuadís o persuadires
+    - persuadic
+    - persuadírem
+    - persuadíretz
+    - persuadiren
+    preterit anterior:
+    - auí persuadit
+    - auís persuadit
+    - auec persuadit
+    - auérem persuadit
+    - auéretz persuadit
+    - auren persuadit
+    futur:
+    - persuadirè
+    - persuadiràs
+    - persuadirà
+    - persuadiram
+    - persuadiratz
+    - persuadiràn
+    futur anterior:
+    - aurè persuadit
+    - auràs persuadit
+    - aurà persuadit
+    - aurem persuadit
+    - auretz persuadit
+    - auràn persuadit
+  subjunctiu:
+    present:
+    - persuadiria
+    - persuadiries
+    - persuadirie
+    - persuadiríem
+    - persuadiríetz
+    - persuadirien
+    passat compausat:
+    - auria persuadit
+    - auries persuadit
+    - aurie persuadit
+    - auríem persuadit
+    - auríetz persuadit
+    - aurien persuadit
+  imperatiu:
+    present:
+    - persuadisca
+    - persuadisques
+    - persuadisque
+    - persuadigam
+    - persuadigatz
+    - persuadisquen
+    passat compausat:
+    - aja persuadit
+    - ages persuadit
+    - age persuadit
+    - ajam persuadit
+    - ajatz persuadit
+    - agen persuadit
+    imperfècte:
+    - persuadissa
+    - persuadisses
+    - persuadisse
+    - persuadíssem
+    - persuadíssetz
+    - persuadissen
+    plus-que-perfècte:
+    - auessa persuadit
+    - auesses persuadit
+    - auesse persuadit
+    - auéssem persuadit
+    - auéssetz persuadit
+    - auessen persuadit
+notes: ''

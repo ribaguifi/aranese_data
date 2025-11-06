@@ -1,0 +1,105 @@
+verb: esgatussar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - esgatussi
+    - esgatusses
+    - esgatusse
+    - esgatussam
+    - esgatussatz
+    - esgatussen
+    passat compausat:
+    - è esgatussat
+    - as esgatussat
+    - a esgatussat
+    - auem esgatussat
+    - auetz esgatussat
+    - an esgatussat
+    imperfècte:
+    - esgatussaua o esgatussava
+    - esgatussaues o esgatussaves
+    - esgatussaue o esgatussave
+    - esgatussàuem o esgatussàvem
+    - esgatussàuetz o esgatussàvetz
+    - esgatussauen o esgatussaven
+    plus-que-perfècte:
+    - auia esgatussat
+    - auies esgatussat
+    - auie esgatussat
+    - auíem esgatussat
+    - auíetz esgatussat
+    - auien esgatussat
+    preterit:
+    - esgatussè
+    - esgatussès o esgatussères
+    - esgatussèc
+    - esgatussèrem
+    - esgatussèretz
+    - esgatussèren
+    preterit anterior:
+    - auí esgatussat
+    - auís esgatussat
+    - auec esgatussat
+    - auérem esgatussat
+    - auéretz esgatussat
+    - auren esgatussat
+    futur:
+    - esgatussarè
+    - esgatussaràs
+    - esgatussarà
+    - esgatussaram
+    - esgatussaratz
+    - esgatussaràn
+    futur anterior:
+    - aurè esgatussat
+    - auràs esgatussat
+    - aurà esgatussat
+    - aurem esgatussat
+    - auretz esgatussat
+    - auràn esgatussat
+  subjunctiu:
+    present:
+    - esgatussaria
+    - esgatussaries
+    - esgatussarie
+    - esgatussaríem
+    - esgatussaríetz
+    - esgatussarien
+    passat compausat:
+    - auria esgatussat
+    - auries esgatussat
+    - aurie esgatussat
+    - auríem esgatussat
+    - auríetz esgatussat
+    - aurien esgatussat
+  imperatiu:
+    present:
+    - esgatussa
+    - esgatusses
+    - esgatusse
+    - esgatussem
+    - esgatussetz
+    - esgatussen
+    passat compausat:
+    - aja esgatussat
+    - ages esgatussat
+    - age esgatussat
+    - ajam esgatussat
+    - ajatz esgatussat
+    - agen esgatussat
+    imperfècte:
+    - esgatussèssa
+    - esgatussèsses
+    - esgatussèsse
+    - esgatussèssem
+    - esgatussèssetz
+    - esgatussèssen
+    plus-que-perfècte:
+    - auessa esgatussat
+    - auesses esgatussat
+    - auesse esgatussat
+    - auéssem esgatussat
+    - auéssetz esgatussat
+    - auessen esgatussat
+notes: ''

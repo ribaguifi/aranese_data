@@ -1,0 +1,105 @@
+verb: racionalizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - racionalizi
+    - racionalizes
+    - racionalize
+    - racionalizam
+    - racionalizatz
+    - racionalizen
+    passat compausat:
+    - è racionalizat
+    - as racionalizat
+    - a racionalizat
+    - auem racionalizat
+    - auetz racionalizat
+    - an racionalizat
+    imperfècte:
+    - racionalizaua o racionalizava
+    - racionalizaues o racionalizaves
+    - racionalizaue o racionalizave
+    - racionalizàuem o racionalizàvem
+    - racionalizàuetz o racionalizàvetz
+    - racionalizauen o racionalizaven
+    plus-que-perfècte:
+    - auia racionalizat
+    - auies racionalizat
+    - auie racionalizat
+    - auíem racionalizat
+    - auíetz racionalizat
+    - auien racionalizat
+    preterit:
+    - racionalizè
+    - racionalizès o racionalizères
+    - racionalizèc
+    - racionalizèrem
+    - racionalizèretz
+    - racionalizèren
+    preterit anterior:
+    - auí racionalizat
+    - auís racionalizat
+    - auec racionalizat
+    - auérem racionalizat
+    - auéretz racionalizat
+    - auren racionalizat
+    futur:
+    - racionalizarè
+    - racionalizaràs
+    - racionalizarà
+    - racionalizaram
+    - racionalizaratz
+    - racionalizaràn
+    futur anterior:
+    - aurè racionalizat
+    - auràs racionalizat
+    - aurà racionalizat
+    - aurem racionalizat
+    - auretz racionalizat
+    - auràn racionalizat
+  subjunctiu:
+    present:
+    - racionalizaria
+    - racionalizaries
+    - racionalizarie
+    - racionalizaríem
+    - racionalizaríetz
+    - racionalizarien
+    passat compausat:
+    - auria racionalizat
+    - auries racionalizat
+    - aurie racionalizat
+    - auríem racionalizat
+    - auríetz racionalizat
+    - aurien racionalizat
+  imperatiu:
+    present:
+    - racionaliza
+    - racionalizes
+    - racionalize
+    - racionalizem
+    - racionalizetz
+    - racionalizen
+    passat compausat:
+    - aja racionalizat
+    - ages racionalizat
+    - age racionalizat
+    - ajam racionalizat
+    - ajatz racionalizat
+    - agen racionalizat
+    imperfècte:
+    - racionalizèssa
+    - racionalizèsses
+    - racionalizèsse
+    - racionalizèssem
+    - racionalizèssetz
+    - racionalizèssen
+    plus-que-perfècte:
+    - auessa racionalizat
+    - auesses racionalizat
+    - auesse racionalizat
+    - auéssem racionalizat
+    - auéssetz racionalizat
+    - auessen racionalizat
+notes: ''

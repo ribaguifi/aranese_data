@@ -1,0 +1,105 @@
+verb: superpausar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - superpausi
+    - superpauses
+    - superpause
+    - superpausam
+    - superpausatz
+    - superpausen
+    passat compausat:
+    - è superpausat
+    - as superpausat
+    - a superpausat
+    - auem superpausat
+    - auetz superpausat
+    - an superpausat
+    imperfècte:
+    - superpausaua o superpausava
+    - superpausaues o superpausaves
+    - superpausaue o superpausave
+    - superpausàuem o superpausàvem
+    - superpausàuetz o superpausàvetz
+    - superpausauen o superpausaven
+    plus-que-perfècte:
+    - auia superpausat
+    - auies superpausat
+    - auie superpausat
+    - auíem superpausat
+    - auíetz superpausat
+    - auien superpausat
+    preterit:
+    - superpausè
+    - superpausès o superpausères
+    - superpausèc
+    - superpausèrem
+    - superpausèretz
+    - superpausèren
+    preterit anterior:
+    - auí superpausat
+    - auís superpausat
+    - auec superpausat
+    - auérem superpausat
+    - auéretz superpausat
+    - auren superpausat
+    futur:
+    - superpausarè
+    - superpausaràs
+    - superpausarà
+    - superpausaram
+    - superpausaratz
+    - superpausaràn
+    futur anterior:
+    - aurè superpausat
+    - auràs superpausat
+    - aurà superpausat
+    - aurem superpausat
+    - auretz superpausat
+    - auràn superpausat
+  subjunctiu:
+    present:
+    - superpausaria
+    - superpausaries
+    - superpausarie
+    - superpausaríem
+    - superpausaríetz
+    - superpausarien
+    passat compausat:
+    - auria superpausat
+    - auries superpausat
+    - aurie superpausat
+    - auríem superpausat
+    - auríetz superpausat
+    - aurien superpausat
+  imperatiu:
+    present:
+    - superpausa
+    - superpauses
+    - superpause
+    - superpausem
+    - superpausetz
+    - superpausen
+    passat compausat:
+    - aja superpausat
+    - ages superpausat
+    - age superpausat
+    - ajam superpausat
+    - ajatz superpausat
+    - agen superpausat
+    imperfècte:
+    - superpausèssa
+    - superpausèsses
+    - superpausèsse
+    - superpausèssem
+    - superpausèssetz
+    - superpausèssen
+    plus-que-perfècte:
+    - auessa superpausat
+    - auesses superpausat
+    - auesse superpausat
+    - auéssem superpausat
+    - auéssetz superpausat
+    - auessen superpausat
+notes: ''

@@ -1,0 +1,105 @@
+verb: cacarejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - cacaregi
+    - cacareges
+    - cacarege
+    - cacarejam
+    - cacarejatz
+    - cacaregen
+    passat compausat:
+    - è cacarejat
+    - as cacarejat
+    - a cacarejat
+    - auem cacarejat
+    - auetz cacarejat
+    - an cacarejat
+    imperfècte:
+    - cacarejaua o cacarejava
+    - cacarejaues o cacarejaves
+    - cacarejaue o cacarejave
+    - cacarejàuem o cacarejàvem
+    - cacarejàuetz o cacarejàvetz
+    - cacarejauen o cacarejaven
+    plus-que-perfècte:
+    - auia cacarejat
+    - auies cacarejat
+    - auie cacarejat
+    - auíem cacarejat
+    - auíetz cacarejat
+    - auien cacarejat
+    preterit:
+    - cacaregè
+    - cacaregès o cacaregères
+    - cacaregèc
+    - cacaregèrem
+    - cacaregèretz
+    - cacaregèren
+    preterit anterior:
+    - auí cacarejat
+    - auís cacarejat
+    - auec cacarejat
+    - auérem cacarejat
+    - auéretz cacarejat
+    - auren cacarejat
+    futur:
+    - cacarejarè
+    - cacarejaràs
+    - cacarejarà
+    - cacarejaram
+    - cacarejaratz
+    - cacarejaràn
+    futur anterior:
+    - aurè cacarejat
+    - auràs cacarejat
+    - aurà cacarejat
+    - aurem cacarejat
+    - auretz cacarejat
+    - auràn cacarejat
+  subjunctiu:
+    present:
+    - cacarejaria
+    - cacarejaries
+    - cacarejarie
+    - cacarejaríem
+    - cacarejaríetz
+    - cacarejarien
+    passat compausat:
+    - auria cacarejat
+    - auries cacarejat
+    - aurie cacarejat
+    - auríem cacarejat
+    - auríetz cacarejat
+    - aurien cacarejat
+  imperatiu:
+    present:
+    - cacareja
+    - cacareges
+    - cacarege
+    - cacaregem
+    - cacaregetz
+    - cacaregen
+    passat compausat:
+    - aja cacarejat
+    - ages cacarejat
+    - age cacarejat
+    - ajam cacarejat
+    - ajatz cacarejat
+    - agen cacarejat
+    imperfècte:
+    - cacaregèssa
+    - cacaregèsses
+    - cacaregèsse
+    - cacaregèssem
+    - cacaregèssetz
+    - cacaregèssen
+    plus-que-perfècte:
+    - auessa cacarejat
+    - auesses cacarejat
+    - auesse cacarejat
+    - auéssem cacarejat
+    - auéssetz cacarejat
+    - auessen cacarejat
+notes: ''

@@ -1,0 +1,105 @@
+verb: docejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - docegi
+    - doceges
+    - docege
+    - docejam
+    - docejatz
+    - docegen
+    passat compausat:
+    - è docejat
+    - as docejat
+    - a docejat
+    - auem docejat
+    - auetz docejat
+    - an docejat
+    imperfècte:
+    - docejaua o docejava
+    - docejaues o docejaves
+    - docejaue o docejave
+    - docejàuem o docejàvem
+    - docejàuetz o docejàvetz
+    - docejauen o docejaven
+    plus-que-perfècte:
+    - auia docejat
+    - auies docejat
+    - auie docejat
+    - auíem docejat
+    - auíetz docejat
+    - auien docejat
+    preterit:
+    - docegè
+    - docegès o docegères
+    - docegèc
+    - docegèrem
+    - docegèretz
+    - docegèren
+    preterit anterior:
+    - auí docejat
+    - auís docejat
+    - auec docejat
+    - auérem docejat
+    - auéretz docejat
+    - auren docejat
+    futur:
+    - docejarè
+    - docejaràs
+    - docejarà
+    - docejaram
+    - docejaratz
+    - docejaràn
+    futur anterior:
+    - aurè docejat
+    - auràs docejat
+    - aurà docejat
+    - aurem docejat
+    - auretz docejat
+    - auràn docejat
+  subjunctiu:
+    present:
+    - docejaria
+    - docejaries
+    - docejarie
+    - docejaríem
+    - docejaríetz
+    - docejarien
+    passat compausat:
+    - auria docejat
+    - auries docejat
+    - aurie docejat
+    - auríem docejat
+    - auríetz docejat
+    - aurien docejat
+  imperatiu:
+    present:
+    - doceja
+    - doceges
+    - docege
+    - docegem
+    - docegetz
+    - docegen
+    passat compausat:
+    - aja docejat
+    - ages docejat
+    - age docejat
+    - ajam docejat
+    - ajatz docejat
+    - agen docejat
+    imperfècte:
+    - docegèssa
+    - docegèsses
+    - docegèsse
+    - docegèssem
+    - docegèssetz
+    - docegèssen
+    plus-que-perfècte:
+    - auessa docejat
+    - auesses docejat
+    - auesse docejat
+    - auéssem docejat
+    - auéssetz docejat
+    - auessen docejat
+notes: ''

@@ -1,0 +1,105 @@
+verb: batanar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - batani
+    - batanes
+    - batane
+    - batanam
+    - batanatz
+    - batanen
+    passat compausat:
+    - è batanat
+    - as batanat
+    - a batanat
+    - auem batanat
+    - auetz batanat
+    - an batanat
+    imperfècte:
+    - batanaua o batanava
+    - batanaues o batanaves
+    - batanaue o batanave
+    - batanàuem o batanàvem
+    - batanàuetz o batanàvetz
+    - batanauen o batanaven
+    plus-que-perfècte:
+    - auia batanat
+    - auies batanat
+    - auie batanat
+    - auíem batanat
+    - auíetz batanat
+    - auien batanat
+    preterit:
+    - batanè
+    - batanès o batanères
+    - batanèc
+    - batanèrem
+    - batanèretz
+    - batanèren
+    preterit anterior:
+    - auí batanat
+    - auís batanat
+    - auec batanat
+    - auérem batanat
+    - auéretz batanat
+    - auren batanat
+    futur:
+    - batanarè
+    - batanaràs
+    - batanarà
+    - batanaram
+    - batanaratz
+    - batanaràn
+    futur anterior:
+    - aurè batanat
+    - auràs batanat
+    - aurà batanat
+    - aurem batanat
+    - auretz batanat
+    - auràn batanat
+  subjunctiu:
+    present:
+    - batanaria
+    - batanaries
+    - batanarie
+    - batanaríem
+    - batanaríetz
+    - batanarien
+    passat compausat:
+    - auria batanat
+    - auries batanat
+    - aurie batanat
+    - auríem batanat
+    - auríetz batanat
+    - aurien batanat
+  imperatiu:
+    present:
+    - batana
+    - batanes
+    - batane
+    - batanem
+    - batanetz
+    - batanen
+    passat compausat:
+    - aja batanat
+    - ages batanat
+    - age batanat
+    - ajam batanat
+    - ajatz batanat
+    - agen batanat
+    imperfècte:
+    - batanèssa
+    - batanèsses
+    - batanèsse
+    - batanèssem
+    - batanèssetz
+    - batanèssen
+    plus-que-perfècte:
+    - auessa batanat
+    - auesses batanat
+    - auesse batanat
+    - auéssem batanat
+    - auéssetz batanat
+    - auessen batanat
+notes: ''

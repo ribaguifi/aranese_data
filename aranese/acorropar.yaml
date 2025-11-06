@@ -1,0 +1,105 @@
+verb: acorropar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - acorròpi
+    - acorròpes
+    - acorròpe
+    - acorropam
+    - acorropatz
+    - acorròpen
+    passat compausat:
+    - è acorropat
+    - as acorropat
+    - a acorropat
+    - auem acorropat
+    - auetz acorropat
+    - an acorropat
+    imperfècte:
+    - acorropaua o acorropava
+    - acorropaues o acorropaves
+    - acorropaue o acorropave
+    - acorropàuem o acorropàvem
+    - acorropàuetz o acorropàvetz
+    - acorropauen o acorropaven
+    plus-que-perfècte:
+    - auia acorropat
+    - auies acorropat
+    - auie acorropat
+    - auíem acorropat
+    - auíetz acorropat
+    - auien acorropat
+    preterit:
+    - acorropè
+    - acorropès o acorropères
+    - acorropèc
+    - acorropèrem
+    - acorropèretz
+    - acorropèren
+    preterit anterior:
+    - auí acorropat
+    - auís acorropat
+    - auec acorropat
+    - auérem acorropat
+    - auéretz acorropat
+    - auren acorropat
+    futur:
+    - acorroparè
+    - acorroparàs
+    - acorroparà
+    - acorroparam
+    - acorroparatz
+    - acorroparàn
+    futur anterior:
+    - aurè acorropat
+    - auràs acorropat
+    - aurà acorropat
+    - aurem acorropat
+    - auretz acorropat
+    - auràn acorropat
+  subjunctiu:
+    present:
+    - acorroparia
+    - acorroparies
+    - acorroparie
+    - acorroparíem
+    - acorroparíetz
+    - acorroparien
+    passat compausat:
+    - auria acorropat
+    - auries acorropat
+    - aurie acorropat
+    - auríem acorropat
+    - auríetz acorropat
+    - aurien acorropat
+  imperatiu:
+    present:
+    - acorròpa
+    - acorròpes
+    - acorròpe
+    - acorropem
+    - acorropetz
+    - acorròpen
+    passat compausat:
+    - aja acorropat
+    - ages acorropat
+    - age acorropat
+    - ajam acorropat
+    - ajatz acorropat
+    - agen acorropat
+    imperfècte:
+    - acorropèssa
+    - acorropèsses
+    - acorropèsse
+    - acorropèssem
+    - acorropèssetz
+    - acorropèssen
+    plus-que-perfècte:
+    - auessa acorropat
+    - auesses acorropat
+    - auesse acorropat
+    - auéssem acorropat
+    - auéssetz acorropat
+    - auessen acorropat
+notes: ''

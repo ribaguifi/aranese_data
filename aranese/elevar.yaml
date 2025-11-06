@@ -1,0 +1,105 @@
+verb: elevar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - elèvi
+    - elèves
+    - elève
+    - elevam
+    - elevatz
+    - elèven
+    passat compausat:
+    - è elevat
+    - as elevat
+    - a elevat
+    - auem elevat
+    - auetz elevat
+    - an elevat
+    imperfècte:
+    - elevaua o elevava
+    - elevaues o elevaves
+    - elevaue o elevave
+    - elevàuem o elevàvem
+    - elevàuetz o elevàvetz
+    - elevauen o elevaven
+    plus-que-perfècte:
+    - auia elevat
+    - auies elevat
+    - auie elevat
+    - auíem elevat
+    - auíetz elevat
+    - auien elevat
+    preterit:
+    - elevè
+    - elevès o elevères
+    - elevèc
+    - elevèrem
+    - elevèretz
+    - elevèren
+    preterit anterior:
+    - auí elevat
+    - auís elevat
+    - auec elevat
+    - auérem elevat
+    - auéretz elevat
+    - auren elevat
+    futur:
+    - elevarè
+    - elevaràs
+    - elevarà
+    - elevaram
+    - elevaratz
+    - elevaràn
+    futur anterior:
+    - aurè elevat
+    - auràs elevat
+    - aurà elevat
+    - aurem elevat
+    - auretz elevat
+    - auràn elevat
+  subjunctiu:
+    present:
+    - elevaria
+    - elevaries
+    - elevarie
+    - elevaríem
+    - elevaríetz
+    - elevarien
+    passat compausat:
+    - auria elevat
+    - auries elevat
+    - aurie elevat
+    - auríem elevat
+    - auríetz elevat
+    - aurien elevat
+  imperatiu:
+    present:
+    - elèva
+    - elèves
+    - elève
+    - elevem
+    - elevetz
+    - elèven
+    passat compausat:
+    - aja elevat
+    - ages elevat
+    - age elevat
+    - ajam elevat
+    - ajatz elevat
+    - agen elevat
+    imperfècte:
+    - elevèssa
+    - elevèsses
+    - elevèsse
+    - elevèssem
+    - elevèssetz
+    - elevèssen
+    plus-que-perfècte:
+    - auessa elevat
+    - auesses elevat
+    - auesse elevat
+    - auéssem elevat
+    - auéssetz elevat
+    - auessen elevat
+notes: ''

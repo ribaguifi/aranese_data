@@ -1,0 +1,105 @@
+verb: predominar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - predomini
+    - predomines
+    - predomine
+    - predominam
+    - predominatz
+    - predominen
+    passat compausat:
+    - è predominat
+    - as predominat
+    - a predominat
+    - auem predominat
+    - auetz predominat
+    - an predominat
+    imperfècte:
+    - predominaua o predominava
+    - predominaues o predominaves
+    - predominaue o predominave
+    - predominàuem o predominàvem
+    - predominàuetz o predominàvetz
+    - predominauen o predominaven
+    plus-que-perfècte:
+    - auia predominat
+    - auies predominat
+    - auie predominat
+    - auíem predominat
+    - auíetz predominat
+    - auien predominat
+    preterit:
+    - predominè
+    - predominès o predominères
+    - predominèc
+    - predominèrem
+    - predominèretz
+    - predominèren
+    preterit anterior:
+    - auí predominat
+    - auís predominat
+    - auec predominat
+    - auérem predominat
+    - auéretz predominat
+    - auren predominat
+    futur:
+    - predominarè
+    - predominaràs
+    - predominarà
+    - predominaram
+    - predominaratz
+    - predominaràn
+    futur anterior:
+    - aurè predominat
+    - auràs predominat
+    - aurà predominat
+    - aurem predominat
+    - auretz predominat
+    - auràn predominat
+  subjunctiu:
+    present:
+    - predominaria
+    - predominaries
+    - predominarie
+    - predominaríem
+    - predominaríetz
+    - predominarien
+    passat compausat:
+    - auria predominat
+    - auries predominat
+    - aurie predominat
+    - auríem predominat
+    - auríetz predominat
+    - aurien predominat
+  imperatiu:
+    present:
+    - predomina
+    - predomines
+    - predomine
+    - predominem
+    - predominetz
+    - predominen
+    passat compausat:
+    - aja predominat
+    - ages predominat
+    - age predominat
+    - ajam predominat
+    - ajatz predominat
+    - agen predominat
+    imperfècte:
+    - predominèssa
+    - predominèsses
+    - predominèsse
+    - predominèssem
+    - predominèssetz
+    - predominèssen
+    plus-que-perfècte:
+    - auessa predominat
+    - auesses predominat
+    - auesse predominat
+    - auéssem predominat
+    - auéssetz predominat
+    - auessen predominat
+notes: ''

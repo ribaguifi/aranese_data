@@ -1,0 +1,105 @@
+verb: entecar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - entequi
+    - enteques
+    - enteque
+    - entecam
+    - entecatz
+    - entequen
+    passat compausat:
+    - è entecat
+    - as entecat
+    - a entecat
+    - auem entecat
+    - auetz entecat
+    - an entecat
+    imperfècte:
+    - entecaua o entecava
+    - entecaues o entecaves
+    - entecaue o entecave
+    - entecàuem o entecàvem
+    - entecàuetz o entecàvetz
+    - entecauen o entecaven
+    plus-que-perfècte:
+    - auia entecat
+    - auies entecat
+    - auie entecat
+    - auíem entecat
+    - auíetz entecat
+    - auien entecat
+    preterit:
+    - entequè
+    - entequès o entequères
+    - entequèc
+    - entequèrem
+    - entequèretz
+    - entequèren
+    preterit anterior:
+    - auí entecat
+    - auís entecat
+    - auec entecat
+    - auérem entecat
+    - auéretz entecat
+    - auren entecat
+    futur:
+    - entecarè
+    - entecaràs
+    - entecarà
+    - entecaram
+    - entecaratz
+    - entecaràn
+    futur anterior:
+    - aurè entecat
+    - auràs entecat
+    - aurà entecat
+    - aurem entecat
+    - auretz entecat
+    - auràn entecat
+  subjunctiu:
+    present:
+    - entecaria
+    - entecaries
+    - entecarie
+    - entecaríem
+    - entecaríetz
+    - entecarien
+    passat compausat:
+    - auria entecat
+    - auries entecat
+    - aurie entecat
+    - auríem entecat
+    - auríetz entecat
+    - aurien entecat
+  imperatiu:
+    present:
+    - enteca
+    - enteques
+    - enteque
+    - entequem
+    - entequetz
+    - entequen
+    passat compausat:
+    - aja entecat
+    - ages entecat
+    - age entecat
+    - ajam entecat
+    - ajatz entecat
+    - agen entecat
+    imperfècte:
+    - entequèssa
+    - entequèsses
+    - entequèsse
+    - entequèssem
+    - entequèssetz
+    - entequèssen
+    plus-que-perfècte:
+    - auessa entecat
+    - auesses entecat
+    - auesse entecat
+    - auéssem entecat
+    - auéssetz entecat
+    - auessen entecat
+notes: ''

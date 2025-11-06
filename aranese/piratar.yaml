@@ -1,0 +1,105 @@
+verb: piratar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pirati
+    - pirates
+    - pirate
+    - piratam
+    - piratatz
+    - piraten
+    passat compausat:
+    - è piratat
+    - as piratat
+    - a piratat
+    - auem piratat
+    - auetz piratat
+    - an piratat
+    imperfècte:
+    - pirataua o piratava
+    - pirataues o pirataves
+    - pirataue o piratave
+    - piratàuem o piratàvem
+    - piratàuetz o piratàvetz
+    - piratauen o pirataven
+    plus-que-perfècte:
+    - auia piratat
+    - auies piratat
+    - auie piratat
+    - auíem piratat
+    - auíetz piratat
+    - auien piratat
+    preterit:
+    - piratè
+    - piratès o piratères
+    - piratèc
+    - piratèrem
+    - piratèretz
+    - piratèren
+    preterit anterior:
+    - auí piratat
+    - auís piratat
+    - auec piratat
+    - auérem piratat
+    - auéretz piratat
+    - auren piratat
+    futur:
+    - piratarè
+    - pirataràs
+    - piratarà
+    - pirataram
+    - pirataratz
+    - pirataràn
+    futur anterior:
+    - aurè piratat
+    - auràs piratat
+    - aurà piratat
+    - aurem piratat
+    - auretz piratat
+    - auràn piratat
+  subjunctiu:
+    present:
+    - pirataria
+    - pirataries
+    - piratarie
+    - pirataríem
+    - pirataríetz
+    - piratarien
+    passat compausat:
+    - auria piratat
+    - auries piratat
+    - aurie piratat
+    - auríem piratat
+    - auríetz piratat
+    - aurien piratat
+  imperatiu:
+    present:
+    - pirata
+    - pirates
+    - pirate
+    - piratem
+    - piratetz
+    - piraten
+    passat compausat:
+    - aja piratat
+    - ages piratat
+    - age piratat
+    - ajam piratat
+    - ajatz piratat
+    - agen piratat
+    imperfècte:
+    - piratèssa
+    - piratèsses
+    - piratèsse
+    - piratèssem
+    - piratèssetz
+    - piratèssen
+    plus-que-perfècte:
+    - auessa piratat
+    - auesses piratat
+    - auesse piratat
+    - auéssem piratat
+    - auéssetz piratat
+    - auessen piratat
+notes: ''

@@ -1,0 +1,105 @@
+verb: gastar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - gasti
+    - gastes
+    - gaste
+    - gastam
+    - gastatz
+    - gasten
+    passat compausat:
+    - è gastat
+    - as gastat
+    - a gastat
+    - auem gastat
+    - auetz gastat
+    - an gastat
+    imperfècte:
+    - gastaua o gastava
+    - gastaues o gastaves
+    - gastaue o gastave
+    - gastàuem o gastàvem
+    - gastàuetz o gastàvetz
+    - gastauen o gastaven
+    plus-que-perfècte:
+    - auia gastat
+    - auies gastat
+    - auie gastat
+    - auíem gastat
+    - auíetz gastat
+    - auien gastat
+    preterit:
+    - gastè
+    - gastès o gastères
+    - gastèc
+    - gastèrem
+    - gastèretz
+    - gastèren
+    preterit anterior:
+    - auí gastat
+    - auís gastat
+    - auec gastat
+    - auérem gastat
+    - auéretz gastat
+    - auren gastat
+    futur:
+    - gastarè
+    - gastaràs
+    - gastarà
+    - gastaram
+    - gastaratz
+    - gastaràn
+    futur anterior:
+    - aurè gastat
+    - auràs gastat
+    - aurà gastat
+    - aurem gastat
+    - auretz gastat
+    - auràn gastat
+  subjunctiu:
+    present:
+    - gastaria
+    - gastaries
+    - gastarie
+    - gastaríem
+    - gastaríetz
+    - gastarien
+    passat compausat:
+    - auria gastat
+    - auries gastat
+    - aurie gastat
+    - auríem gastat
+    - auríetz gastat
+    - aurien gastat
+  imperatiu:
+    present:
+    - gasta
+    - gastes
+    - gaste
+    - gastem
+    - gastetz
+    - gasten
+    passat compausat:
+    - aja gastat
+    - ages gastat
+    - age gastat
+    - ajam gastat
+    - ajatz gastat
+    - agen gastat
+    imperfècte:
+    - gastèssa
+    - gastèsses
+    - gastèsse
+    - gastèssem
+    - gastèssetz
+    - gastèssen
+    plus-que-perfècte:
+    - auessa gastat
+    - auesses gastat
+    - auesse gastat
+    - auéssem gastat
+    - auéssetz gastat
+    - auessen gastat
+notes: ''

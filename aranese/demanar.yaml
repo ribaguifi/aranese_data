@@ -1,0 +1,105 @@
+verb: demanar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - demani
+    - demanes
+    - demane
+    - demanam
+    - demanatz
+    - demanen
+    passat compausat:
+    - è demanat
+    - as demanat
+    - a demanat
+    - auem demanat
+    - auetz demanat
+    - an demanat
+    imperfècte:
+    - demanaua o demanava
+    - demanaues o demanaves
+    - demanaue o demanave
+    - demanàuem o demanàvem
+    - demanàuetz o demanàvetz
+    - demanauen o demanaven
+    plus-que-perfècte:
+    - auia demanat
+    - auies demanat
+    - auie demanat
+    - auíem demanat
+    - auíetz demanat
+    - auien demanat
+    preterit:
+    - demanè
+    - demanès o demanères
+    - demanèc
+    - demanèrem
+    - demanèretz
+    - demanèren
+    preterit anterior:
+    - auí demanat
+    - auís demanat
+    - auec demanat
+    - auérem demanat
+    - auéretz demanat
+    - auren demanat
+    futur:
+    - demanarè
+    - demanaràs
+    - demanarà
+    - demanaram
+    - demanaratz
+    - demanaràn
+    futur anterior:
+    - aurè demanat
+    - auràs demanat
+    - aurà demanat
+    - aurem demanat
+    - auretz demanat
+    - auràn demanat
+  subjunctiu:
+    present:
+    - demanaria
+    - demanaries
+    - demanarie
+    - demanaríem
+    - demanaríetz
+    - demanarien
+    passat compausat:
+    - auria demanat
+    - auries demanat
+    - aurie demanat
+    - auríem demanat
+    - auríetz demanat
+    - aurien demanat
+  imperatiu:
+    present:
+    - demana
+    - demanes
+    - demane
+    - demanem
+    - demanetz
+    - demanen
+    passat compausat:
+    - aja demanat
+    - ages demanat
+    - age demanat
+    - ajam demanat
+    - ajatz demanat
+    - agen demanat
+    imperfècte:
+    - demanèssa
+    - demanèsses
+    - demanèsse
+    - demanèssem
+    - demanèssetz
+    - demanèssen
+    plus-que-perfècte:
+    - auessa demanat
+    - auesses demanat
+    - auesse demanat
+    - auéssem demanat
+    - auéssetz demanat
+    - auessen demanat
+notes: ''

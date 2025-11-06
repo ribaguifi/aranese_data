@@ -1,0 +1,105 @@
+verb: breçar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - brèci
+    - brèces
+    - brèce
+    - breçam
+    - breçatz
+    - brècen
+    passat compausat:
+    - è breçat
+    - as breçat
+    - a breçat
+    - auem breçat
+    - auetz breçat
+    - an breçat
+    imperfècte:
+    - breçaua o breçava
+    - breçaues o breçaves
+    - breçaue o breçave
+    - breçàuem o breçàvem
+    - breçàuetz o breçàvetz
+    - breçauen o breçaven
+    plus-que-perfècte:
+    - auia breçat
+    - auies breçat
+    - auie breçat
+    - auíem breçat
+    - auíetz breçat
+    - auien breçat
+    preterit:
+    - brecè
+    - brecès o brecères
+    - brecèc
+    - brecèrem
+    - brecèretz
+    - brecèren
+    preterit anterior:
+    - auí breçat
+    - auís breçat
+    - auec breçat
+    - auérem breçat
+    - auéretz breçat
+    - auren breçat
+    futur:
+    - breçarè
+    - breçaràs
+    - breçarà
+    - breçaram
+    - breçaratz
+    - breçaràn
+    futur anterior:
+    - aurè breçat
+    - auràs breçat
+    - aurà breçat
+    - aurem breçat
+    - auretz breçat
+    - auràn breçat
+  subjunctiu:
+    present:
+    - breçaria
+    - breçaries
+    - breçarie
+    - breçaríem
+    - breçaríetz
+    - breçarien
+    passat compausat:
+    - auria breçat
+    - auries breçat
+    - aurie breçat
+    - auríem breçat
+    - auríetz breçat
+    - aurien breçat
+  imperatiu:
+    present:
+    - brèça
+    - brèces
+    - brèce
+    - brecem
+    - brecetz
+    - brècen
+    passat compausat:
+    - aja breçat
+    - ages breçat
+    - age breçat
+    - ajam breçat
+    - ajatz breçat
+    - agen breçat
+    imperfècte:
+    - brecèssa
+    - brecèsses
+    - brecèsse
+    - brecèssem
+    - brecèssetz
+    - brecèssen
+    plus-que-perfècte:
+    - auessa breçat
+    - auesses breçat
+    - auesse breçat
+    - auéssem breçat
+    - auéssetz breçat
+    - auessen breçat
+notes: ''

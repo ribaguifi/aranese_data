@@ -1,0 +1,105 @@
+verb: paginar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pagini
+    - pagines
+    - pagine
+    - paginam
+    - paginatz
+    - paginen
+    passat compausat:
+    - è paginat
+    - as paginat
+    - a paginat
+    - auem paginat
+    - auetz paginat
+    - an paginat
+    imperfècte:
+    - paginaua o paginava
+    - paginaues o paginaves
+    - paginaue o paginave
+    - paginàuem o paginàvem
+    - paginàuetz o paginàvetz
+    - paginauen o paginaven
+    plus-que-perfècte:
+    - auia paginat
+    - auies paginat
+    - auie paginat
+    - auíem paginat
+    - auíetz paginat
+    - auien paginat
+    preterit:
+    - paginè
+    - paginès o paginères
+    - paginèc
+    - paginèrem
+    - paginèretz
+    - paginèren
+    preterit anterior:
+    - auí paginat
+    - auís paginat
+    - auec paginat
+    - auérem paginat
+    - auéretz paginat
+    - auren paginat
+    futur:
+    - paginarè
+    - paginaràs
+    - paginarà
+    - paginaram
+    - paginaratz
+    - paginaràn
+    futur anterior:
+    - aurè paginat
+    - auràs paginat
+    - aurà paginat
+    - aurem paginat
+    - auretz paginat
+    - auràn paginat
+  subjunctiu:
+    present:
+    - paginaria
+    - paginaries
+    - paginarie
+    - paginaríem
+    - paginaríetz
+    - paginarien
+    passat compausat:
+    - auria paginat
+    - auries paginat
+    - aurie paginat
+    - auríem paginat
+    - auríetz paginat
+    - aurien paginat
+  imperatiu:
+    present:
+    - pagina
+    - pagines
+    - pagine
+    - paginem
+    - paginetz
+    - paginen
+    passat compausat:
+    - aja paginat
+    - ages paginat
+    - age paginat
+    - ajam paginat
+    - ajatz paginat
+    - agen paginat
+    imperfècte:
+    - paginèssa
+    - paginèsses
+    - paginèsse
+    - paginèssem
+    - paginèssetz
+    - paginèssen
+    plus-que-perfècte:
+    - auessa paginat
+    - auesses paginat
+    - auesse paginat
+    - auéssem paginat
+    - auéssetz paginat
+    - auessen paginat
+notes: ''

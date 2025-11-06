@@ -1,0 +1,105 @@
+verb: esquiar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - esquii
+    - esquies
+    - esquie
+    - esquiam
+    - esquiatz
+    - esquien
+    passat compausat:
+    - è esquiat
+    - as esquiat
+    - a esquiat
+    - auem esquiat
+    - auetz esquiat
+    - an esquiat
+    imperfècte:
+    - esquiaua o esquiava
+    - esquiaues o esquiaves
+    - esquiaue o esquiave
+    - esquiàuem o esquiàvem
+    - esquiàuetz o esquiàvetz
+    - esquiauen o esquiaven
+    plus-que-perfècte:
+    - auia esquiat
+    - auies esquiat
+    - auie esquiat
+    - auíem esquiat
+    - auíetz esquiat
+    - auien esquiat
+    preterit:
+    - esquiè
+    - esquiès o esquières
+    - esquièc
+    - esquièrem
+    - esquièretz
+    - esquièren
+    preterit anterior:
+    - auí esquiat
+    - auís esquiat
+    - auec esquiat
+    - auérem esquiat
+    - auéretz esquiat
+    - auren esquiat
+    futur:
+    - esquiarè
+    - esquiaràs
+    - esquiarà
+    - esquiaram
+    - esquiaratz
+    - esquiaràn
+    futur anterior:
+    - aurè esquiat
+    - auràs esquiat
+    - aurà esquiat
+    - aurem esquiat
+    - auretz esquiat
+    - auràn esquiat
+  subjunctiu:
+    present:
+    - esquiaria
+    - esquiaries
+    - esquiarie
+    - esquiaríem
+    - esquiaríetz
+    - esquiarien
+    passat compausat:
+    - auria esquiat
+    - auries esquiat
+    - aurie esquiat
+    - auríem esquiat
+    - auríetz esquiat
+    - aurien esquiat
+  imperatiu:
+    present:
+    - esquia
+    - esquies
+    - esquie
+    - esquiem
+    - esquietz
+    - esquien
+    passat compausat:
+    - aja esquiat
+    - ages esquiat
+    - age esquiat
+    - ajam esquiat
+    - ajatz esquiat
+    - agen esquiat
+    imperfècte:
+    - esquièssa
+    - esquièsses
+    - esquièsse
+    - esquièssem
+    - esquièssetz
+    - esquièssen
+    plus-que-perfècte:
+    - auessa esquiat
+    - auesses esquiat
+    - auesse esquiat
+    - auéssem esquiat
+    - auéssetz esquiat
+    - auessen esquiat
+notes: ''

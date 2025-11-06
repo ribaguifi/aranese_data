@@ -1,0 +1,105 @@
+verb: ressuscitar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ressusciti
+    - ressuscites
+    - ressuscite
+    - ressuscitam
+    - ressuscitatz
+    - ressusciten
+    passat compausat:
+    - è ressuscitat
+    - as ressuscitat
+    - a ressuscitat
+    - auem ressuscitat
+    - auetz ressuscitat
+    - an ressuscitat
+    imperfècte:
+    - ressuscitaua o ressuscitava
+    - ressuscitaues o ressuscitaves
+    - ressuscitaue o ressuscitave
+    - ressuscitàuem o ressuscitàvem
+    - ressuscitàuetz o ressuscitàvetz
+    - ressuscitauen o ressuscitaven
+    plus-que-perfècte:
+    - auia ressuscitat
+    - auies ressuscitat
+    - auie ressuscitat
+    - auíem ressuscitat
+    - auíetz ressuscitat
+    - auien ressuscitat
+    preterit:
+    - ressuscitè
+    - ressuscitès o ressuscitères
+    - ressuscitèc
+    - ressuscitèrem
+    - ressuscitèretz
+    - ressuscitèren
+    preterit anterior:
+    - auí ressuscitat
+    - auís ressuscitat
+    - auec ressuscitat
+    - auérem ressuscitat
+    - auéretz ressuscitat
+    - auren ressuscitat
+    futur:
+    - ressuscitarè
+    - ressuscitaràs
+    - ressuscitarà
+    - ressuscitaram
+    - ressuscitaratz
+    - ressuscitaràn
+    futur anterior:
+    - aurè ressuscitat
+    - auràs ressuscitat
+    - aurà ressuscitat
+    - aurem ressuscitat
+    - auretz ressuscitat
+    - auràn ressuscitat
+  subjunctiu:
+    present:
+    - ressuscitaria
+    - ressuscitaries
+    - ressuscitarie
+    - ressuscitaríem
+    - ressuscitaríetz
+    - ressuscitarien
+    passat compausat:
+    - auria ressuscitat
+    - auries ressuscitat
+    - aurie ressuscitat
+    - auríem ressuscitat
+    - auríetz ressuscitat
+    - aurien ressuscitat
+  imperatiu:
+    present:
+    - ressuscita
+    - ressuscites
+    - ressuscite
+    - ressuscitem
+    - ressuscitetz
+    - ressusciten
+    passat compausat:
+    - aja ressuscitat
+    - ages ressuscitat
+    - age ressuscitat
+    - ajam ressuscitat
+    - ajatz ressuscitat
+    - agen ressuscitat
+    imperfècte:
+    - ressuscitèssa
+    - ressuscitèsses
+    - ressuscitèsse
+    - ressuscitèssem
+    - ressuscitèssetz
+    - ressuscitèssen
+    plus-que-perfècte:
+    - auessa ressuscitat
+    - auesses ressuscitat
+    - auesse ressuscitat
+    - auéssem ressuscitat
+    - auéssetz ressuscitat
+    - auessen ressuscitat
+notes: ''

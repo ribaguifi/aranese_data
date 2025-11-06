@@ -1,0 +1,105 @@
+verb: elaborar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - elabòri
+    - elabòres
+    - elabòre
+    - elaboram
+    - elaboratz
+    - elabòren
+    passat compausat:
+    - è elaborat
+    - as elaborat
+    - a elaborat
+    - auem elaborat
+    - auetz elaborat
+    - an elaborat
+    imperfècte:
+    - elaboraua o elaborava
+    - elaboraues o elaboraves
+    - elaboraue o elaborave
+    - elaboràuem o elaboràvem
+    - elaboràuetz o elaboràvetz
+    - elaborauen o elaboraven
+    plus-que-perfècte:
+    - auia elaborat
+    - auies elaborat
+    - auie elaborat
+    - auíem elaborat
+    - auíetz elaborat
+    - auien elaborat
+    preterit:
+    - elaborè
+    - elaborès o elaborères
+    - elaborèc
+    - elaborèrem
+    - elaborèretz
+    - elaborèren
+    preterit anterior:
+    - auí elaborat
+    - auís elaborat
+    - auec elaborat
+    - auérem elaborat
+    - auéretz elaborat
+    - auren elaborat
+    futur:
+    - elaborarè
+    - elaboraràs
+    - elaborarà
+    - elaboraram
+    - elaboraratz
+    - elaboraràn
+    futur anterior:
+    - aurè elaborat
+    - auràs elaborat
+    - aurà elaborat
+    - aurem elaborat
+    - auretz elaborat
+    - auràn elaborat
+  subjunctiu:
+    present:
+    - elaboraria
+    - elaboraries
+    - elaborarie
+    - elaboraríem
+    - elaboraríetz
+    - elaborarien
+    passat compausat:
+    - auria elaborat
+    - auries elaborat
+    - aurie elaborat
+    - auríem elaborat
+    - auríetz elaborat
+    - aurien elaborat
+  imperatiu:
+    present:
+    - elabòra
+    - elabòres
+    - elabòre
+    - elaborem
+    - elaboretz
+    - elabòren
+    passat compausat:
+    - aja elaborat
+    - ages elaborat
+    - age elaborat
+    - ajam elaborat
+    - ajatz elaborat
+    - agen elaborat
+    imperfècte:
+    - elaborèssa
+    - elaborèsses
+    - elaborèsse
+    - elaborèssem
+    - elaborèssetz
+    - elaborèssen
+    plus-que-perfècte:
+    - auessa elaborat
+    - auesses elaborat
+    - auesse elaborat
+    - auéssem elaborat
+    - auéssetz elaborat
+    - auessen elaborat
+notes: ''

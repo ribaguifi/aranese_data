@@ -1,0 +1,105 @@
+verb: desavitzar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desavitzi
+    - desavitzes
+    - desavitze
+    - desavitzam
+    - desavitzatz
+    - desavitzen
+    passat compausat:
+    - è desavitzat
+    - as desavitzat
+    - a desavitzat
+    - auem desavitzat
+    - auetz desavitzat
+    - an desavitzat
+    imperfècte:
+    - desavitzaua o desavitzava
+    - desavitzaues o desavitzaves
+    - desavitzaue o desavitzave
+    - desavitzàuem o desavitzàvem
+    - desavitzàuetz o desavitzàvetz
+    - desavitzauen o desavitzaven
+    plus-que-perfècte:
+    - auia desavitzat
+    - auies desavitzat
+    - auie desavitzat
+    - auíem desavitzat
+    - auíetz desavitzat
+    - auien desavitzat
+    preterit:
+    - desavitzè
+    - desavitzès o desavitzères
+    - desavitzèc
+    - desavitzèrem
+    - desavitzèretz
+    - desavitzèren
+    preterit anterior:
+    - auí desavitzat
+    - auís desavitzat
+    - auec desavitzat
+    - auérem desavitzat
+    - auéretz desavitzat
+    - auren desavitzat
+    futur:
+    - desavitzarè
+    - desavitzaràs
+    - desavitzarà
+    - desavitzaram
+    - desavitzaratz
+    - desavitzaràn
+    futur anterior:
+    - aurè desavitzat
+    - auràs desavitzat
+    - aurà desavitzat
+    - aurem desavitzat
+    - auretz desavitzat
+    - auràn desavitzat
+  subjunctiu:
+    present:
+    - desavitzaria
+    - desavitzaries
+    - desavitzarie
+    - desavitzaríem
+    - desavitzaríetz
+    - desavitzarien
+    passat compausat:
+    - auria desavitzat
+    - auries desavitzat
+    - aurie desavitzat
+    - auríem desavitzat
+    - auríetz desavitzat
+    - aurien desavitzat
+  imperatiu:
+    present:
+    - desavitza
+    - desavitzes
+    - desavitze
+    - desavitzem
+    - desavitzetz
+    - desavitzen
+    passat compausat:
+    - aja desavitzat
+    - ages desavitzat
+    - age desavitzat
+    - ajam desavitzat
+    - ajatz desavitzat
+    - agen desavitzat
+    imperfècte:
+    - desavitzèssa
+    - desavitzèsses
+    - desavitzèsse
+    - desavitzèssem
+    - desavitzèssetz
+    - desavitzèssen
+    plus-que-perfècte:
+    - auessa desavitzat
+    - auesses desavitzat
+    - auesse desavitzat
+    - auéssem desavitzat
+    - auéssetz desavitzat
+    - auessen desavitzat
+notes: ''

@@ -1,0 +1,105 @@
+verb: esprémer
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - espremi
+    - espremes
+    - esprem
+    - espremem
+    - espremetz
+    - espremen
+    passat compausat:
+    - è espremut
+    - as espremut
+    - a espremut
+    - auem espremut
+    - auetz espremut
+    - an espremut
+    imperfècte:
+    - espremia o espremeva
+    - espremies o espremeves
+    - espremie o espremeve
+    - espremíem o espremévem
+    - espremíetz o espremévetz
+    - espremien o espremeven
+    plus-que-perfècte:
+    - auia espremut
+    - auies espremut
+    - auie espremut
+    - auíem espremut
+    - auíetz espremut
+    - auien espremut
+    preterit:
+    - espremí
+    - espremís o espremeres
+    - espremec
+    - espremérem
+    - espreméretz
+    - espreméren
+    preterit anterior:
+    - auí espremut
+    - auís espremut
+    - auec espremut
+    - auérem espremut
+    - auéretz espremut
+    - auren espremut
+    futur:
+    - espremerè
+    - espremeràs
+    - espremerà
+    - espremeram
+    - espremeratz
+    - espremeràn
+    futur anterior:
+    - aurè espremut
+    - auràs espremut
+    - aurà espremut
+    - aurem espremut
+    - auretz espremut
+    - auràn espremut
+  subjunctiu:
+    present:
+    - espremeria
+    - espremeries
+    - espremerie
+    - espremeríem
+    - espremeríetz
+    - espremerien
+    passat compausat:
+    - auria espremut
+    - auries espremut
+    - aurie espremut
+    - auríem espremut
+    - auríetz espremut
+    - aurien espremut
+  imperatiu:
+    present:
+    - esprema
+    - espremes
+    - espreme
+    - espremam
+    - esprematz
+    - espremen
+    passat compausat:
+    - aja espremut
+    - ages espremut
+    - age espremut
+    - ajam espremut
+    - ajatz espremut
+    - agen espremut
+    imperfècte:
+    - espremessa
+    - espremesses
+    - espremesse
+    - espreméssem
+    - espreméssetz
+    - espremessen
+    plus-que-perfècte:
+    - auessa espremut
+    - auesses espremut
+    - auesse espremut
+    - auéssem espremut
+    - auéssetz espremut
+    - auessen espremut
+notes: ''

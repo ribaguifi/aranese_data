@@ -1,0 +1,105 @@
+verb: esquinçar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - esquinci
+    - esquinces
+    - esquince
+    - esquinçam
+    - esquinçatz
+    - esquincen
+    passat compausat:
+    - è esquinçat
+    - as esquinçat
+    - a esquinçat
+    - auem esquinçat
+    - auetz esquinçat
+    - an esquinçat
+    imperfècte:
+    - esquinçaua o esquinçava
+    - esquinçaues o esquinçaves
+    - esquinçaue o esquinçave
+    - esquinçàuem o esquinçàvem
+    - esquinçàuetz o esquinçàvetz
+    - esquinçauen o esquinçaven
+    plus-que-perfècte:
+    - auia esquinçat
+    - auies esquinçat
+    - auie esquinçat
+    - auíem esquinçat
+    - auíetz esquinçat
+    - auien esquinçat
+    preterit:
+    - esquincè
+    - esquincès o esquincères
+    - esquincèc
+    - esquincèrem
+    - esquincèretz
+    - esquincèren
+    preterit anterior:
+    - auí esquinçat
+    - auís esquinçat
+    - auec esquinçat
+    - auérem esquinçat
+    - auéretz esquinçat
+    - auren esquinçat
+    futur:
+    - esquinçarè
+    - esquinçaràs
+    - esquinçarà
+    - esquinçaram
+    - esquinçaratz
+    - esquinçaràn
+    futur anterior:
+    - aurè esquinçat
+    - auràs esquinçat
+    - aurà esquinçat
+    - aurem esquinçat
+    - auretz esquinçat
+    - auràn esquinçat
+  subjunctiu:
+    present:
+    - esquinçaria
+    - esquinçaries
+    - esquinçarie
+    - esquinçaríem
+    - esquinçaríetz
+    - esquinçarien
+    passat compausat:
+    - auria esquinçat
+    - auries esquinçat
+    - aurie esquinçat
+    - auríem esquinçat
+    - auríetz esquinçat
+    - aurien esquinçat
+  imperatiu:
+    present:
+    - esquinça
+    - esquinces
+    - esquince
+    - esquincem
+    - esquincetz
+    - esquincen
+    passat compausat:
+    - aja esquinçat
+    - ages esquinçat
+    - age esquinçat
+    - ajam esquinçat
+    - ajatz esquinçat
+    - agen esquinçat
+    imperfècte:
+    - esquincèssa
+    - esquincèsses
+    - esquincèsse
+    - esquincèssem
+    - esquincèssetz
+    - esquincèssen
+    plus-que-perfècte:
+    - auessa esquinçat
+    - auesses esquinçat
+    - auesse esquinçat
+    - auéssem esquinçat
+    - auéssetz esquinçat
+    - auessen esquinçat
+notes: ''

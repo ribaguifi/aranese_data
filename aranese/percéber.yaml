@@ -1,0 +1,105 @@
+verb: percéber
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - percebi
+    - percebes
+    - percep
+    - percebem
+    - percebetz
+    - perceben
+    passat compausat:
+    - è percebut
+    - as percebut
+    - a percebut
+    - auem percebut
+    - auetz percebut
+    - an percebut
+    imperfècte:
+    - percebia o percebeva
+    - percebies o percebeves
+    - percebie o percebeve
+    - percebíem o percebévem
+    - percebíetz o percebévetz
+    - percebien o percebeven
+    plus-que-perfècte:
+    - auia percebut
+    - auies percebut
+    - auie percebut
+    - auíem percebut
+    - auíetz percebut
+    - auien percebut
+    preterit:
+    - percebí
+    - percebís o perceberes
+    - percebec
+    - percebérem
+    - percebéretz
+    - percebéren
+    preterit anterior:
+    - auí percebut
+    - auís percebut
+    - auec percebut
+    - auérem percebut
+    - auéretz percebut
+    - auren percebut
+    futur:
+    - perceberè
+    - perceberàs
+    - perceberà
+    - perceberam
+    - perceberatz
+    - perceberàn
+    futur anterior:
+    - aurè percebut
+    - auràs percebut
+    - aurà percebut
+    - aurem percebut
+    - auretz percebut
+    - auràn percebut
+  subjunctiu:
+    present:
+    - perceberia
+    - perceberies
+    - perceberie
+    - perceberíem
+    - perceberíetz
+    - perceberien
+    passat compausat:
+    - auria percebut
+    - auries percebut
+    - aurie percebut
+    - auríem percebut
+    - auríetz percebut
+    - aurien percebut
+  imperatiu:
+    present:
+    - perceba
+    - percebes
+    - percebe
+    - percebam
+    - percebatz
+    - perceben
+    passat compausat:
+    - aja percebut
+    - ages percebut
+    - age percebut
+    - ajam percebut
+    - ajatz percebut
+    - agen percebut
+    imperfècte:
+    - percebessa
+    - percebesses
+    - percebesse
+    - percebéssem
+    - percebéssetz
+    - percebessen
+    plus-que-perfècte:
+    - auessa percebut
+    - auesses percebut
+    - auesse percebut
+    - auéssem percebut
+    - auéssetz percebut
+    - auessen percebut
+notes: ''

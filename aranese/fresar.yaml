@@ -1,0 +1,105 @@
+verb: fresar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - fresi
+    - freses
+    - frese
+    - fresam
+    - fresatz
+    - fresen
+    passat compausat:
+    - è fresat
+    - as fresat
+    - a fresat
+    - auem fresat
+    - auetz fresat
+    - an fresat
+    imperfècte:
+    - fresaua o fresava
+    - fresaues o fresaves
+    - fresaue o fresave
+    - fresàuem o fresàvem
+    - fresàuetz o fresàvetz
+    - fresauen o fresaven
+    plus-que-perfècte:
+    - auia fresat
+    - auies fresat
+    - auie fresat
+    - auíem fresat
+    - auíetz fresat
+    - auien fresat
+    preterit:
+    - fresè
+    - fresès o fresères
+    - fresèc
+    - fresèrem
+    - fresèretz
+    - fresèren
+    preterit anterior:
+    - auí fresat
+    - auís fresat
+    - auec fresat
+    - auérem fresat
+    - auéretz fresat
+    - auren fresat
+    futur:
+    - fresarè
+    - fresaràs
+    - fresarà
+    - fresaram
+    - fresaratz
+    - fresaràn
+    futur anterior:
+    - aurè fresat
+    - auràs fresat
+    - aurà fresat
+    - aurem fresat
+    - auretz fresat
+    - auràn fresat
+  subjunctiu:
+    present:
+    - fresaria
+    - fresaries
+    - fresarie
+    - fresaríem
+    - fresaríetz
+    - fresarien
+    passat compausat:
+    - auria fresat
+    - auries fresat
+    - aurie fresat
+    - auríem fresat
+    - auríetz fresat
+    - aurien fresat
+  imperatiu:
+    present:
+    - fresa
+    - freses
+    - frese
+    - fresem
+    - fresetz
+    - fresen
+    passat compausat:
+    - aja fresat
+    - ages fresat
+    - age fresat
+    - ajam fresat
+    - ajatz fresat
+    - agen fresat
+    imperfècte:
+    - fresèssa
+    - fresèsses
+    - fresèsse
+    - fresèssem
+    - fresèssetz
+    - fresèssen
+    plus-que-perfècte:
+    - auessa fresat
+    - auesses fresat
+    - auesse fresat
+    - auéssem fresat
+    - auéssetz fresat
+    - auessen fresat
+notes: ''

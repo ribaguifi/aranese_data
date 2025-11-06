@@ -1,0 +1,105 @@
+verb: tricotar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - tricòti
+    - tricòtes
+    - tricòte
+    - tricotam
+    - tricotatz
+    - tricòten
+    passat compausat:
+    - è tricotat
+    - as tricotat
+    - a tricotat
+    - auem tricotat
+    - auetz tricotat
+    - an tricotat
+    imperfècte:
+    - tricotaua o tricotava
+    - tricotaues o tricotaves
+    - tricotaue o tricotave
+    - tricotàuem o tricotàvem
+    - tricotàuetz o tricotàvetz
+    - tricotauen o tricotaven
+    plus-que-perfècte:
+    - auia tricotat
+    - auies tricotat
+    - auie tricotat
+    - auíem tricotat
+    - auíetz tricotat
+    - auien tricotat
+    preterit:
+    - tricotè
+    - tricotès o tricotères
+    - tricotèc
+    - tricotèrem
+    - tricotèretz
+    - tricotèren
+    preterit anterior:
+    - auí tricotat
+    - auís tricotat
+    - auec tricotat
+    - auérem tricotat
+    - auéretz tricotat
+    - auren tricotat
+    futur:
+    - tricotarè
+    - tricotaràs
+    - tricotarà
+    - tricotaram
+    - tricotaratz
+    - tricotaràn
+    futur anterior:
+    - aurè tricotat
+    - auràs tricotat
+    - aurà tricotat
+    - aurem tricotat
+    - auretz tricotat
+    - auràn tricotat
+  subjunctiu:
+    present:
+    - tricotaria
+    - tricotaries
+    - tricotarie
+    - tricotaríem
+    - tricotaríetz
+    - tricotarien
+    passat compausat:
+    - auria tricotat
+    - auries tricotat
+    - aurie tricotat
+    - auríem tricotat
+    - auríetz tricotat
+    - aurien tricotat
+  imperatiu:
+    present:
+    - tricòta
+    - tricòtes
+    - tricòte
+    - tricotem
+    - tricotetz
+    - tricòten
+    passat compausat:
+    - aja tricotat
+    - ages tricotat
+    - age tricotat
+    - ajam tricotat
+    - ajatz tricotat
+    - agen tricotat
+    imperfècte:
+    - tricotèssa
+    - tricotèsses
+    - tricotèsse
+    - tricotèssem
+    - tricotèssetz
+    - tricotèssen
+    plus-que-perfècte:
+    - auessa tricotat
+    - auesses tricotat
+    - auesse tricotat
+    - auéssem tricotat
+    - auéssetz tricotat
+    - auessen tricotat
+notes: ''

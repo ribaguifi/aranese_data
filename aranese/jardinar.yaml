@@ -1,0 +1,105 @@
+verb: jardinar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - jardini
+    - jardines
+    - jardine
+    - jardinam
+    - jardinatz
+    - jardinen
+    passat compausat:
+    - è jardinat
+    - as jardinat
+    - a jardinat
+    - auem jardinat
+    - auetz jardinat
+    - an jardinat
+    imperfècte:
+    - jardinaua o jardinava
+    - jardinaues o jardinaves
+    - jardinaue o jardinave
+    - jardinàuem o jardinàvem
+    - jardinàuetz o jardinàvetz
+    - jardinauen o jardinaven
+    plus-que-perfècte:
+    - auia jardinat
+    - auies jardinat
+    - auie jardinat
+    - auíem jardinat
+    - auíetz jardinat
+    - auien jardinat
+    preterit:
+    - jardinè
+    - jardinès o jardinères
+    - jardinèc
+    - jardinèrem
+    - jardinèretz
+    - jardinèren
+    preterit anterior:
+    - auí jardinat
+    - auís jardinat
+    - auec jardinat
+    - auérem jardinat
+    - auéretz jardinat
+    - auren jardinat
+    futur:
+    - jardinarè
+    - jardinaràs
+    - jardinarà
+    - jardinaram
+    - jardinaratz
+    - jardinaràn
+    futur anterior:
+    - aurè jardinat
+    - auràs jardinat
+    - aurà jardinat
+    - aurem jardinat
+    - auretz jardinat
+    - auràn jardinat
+  subjunctiu:
+    present:
+    - jardinaria
+    - jardinaries
+    - jardinarie
+    - jardinaríem
+    - jardinaríetz
+    - jardinarien
+    passat compausat:
+    - auria jardinat
+    - auries jardinat
+    - aurie jardinat
+    - auríem jardinat
+    - auríetz jardinat
+    - aurien jardinat
+  imperatiu:
+    present:
+    - jardina
+    - jardines
+    - jardine
+    - jardinem
+    - jardinetz
+    - jardinen
+    passat compausat:
+    - aja jardinat
+    - ages jardinat
+    - age jardinat
+    - ajam jardinat
+    - ajatz jardinat
+    - agen jardinat
+    imperfècte:
+    - jardinèssa
+    - jardinèsses
+    - jardinèsse
+    - jardinèssem
+    - jardinèssetz
+    - jardinèssen
+    plus-que-perfècte:
+    - auessa jardinat
+    - auesses jardinat
+    - auesse jardinat
+    - auéssem jardinat
+    - auéssetz jardinat
+    - auessen jardinat
+notes: ''

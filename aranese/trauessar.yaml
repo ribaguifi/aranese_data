@@ -1,0 +1,105 @@
+verb: trauessar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - trauèssi
+    - trauèsses
+    - trauèsse
+    - trauessam
+    - trauessatz
+    - trauèssen
+    passat compausat:
+    - è trauessat
+    - as trauessat
+    - a trauessat
+    - auem trauessat
+    - auetz trauessat
+    - an trauessat
+    imperfècte:
+    - trauessaua o trauessava
+    - trauessaues o trauessaves
+    - trauessaue o trauessave
+    - trauessàuem o trauessàvem
+    - trauessàuetz o trauessàvetz
+    - trauessauen o trauessaven
+    plus-que-perfècte:
+    - auia trauessat
+    - auies trauessat
+    - auie trauessat
+    - auíem trauessat
+    - auíetz trauessat
+    - auien trauessat
+    preterit:
+    - trauessè
+    - trauessès o trauessères
+    - trauessèc
+    - trauessèrem
+    - trauessèretz
+    - trauessèren
+    preterit anterior:
+    - auí trauessat
+    - auís trauessat
+    - auec trauessat
+    - auérem trauessat
+    - auéretz trauessat
+    - auren trauessat
+    futur:
+    - trauessarè
+    - trauessaràs
+    - trauessarà
+    - trauessaram
+    - trauessaratz
+    - trauessaràn
+    futur anterior:
+    - aurè trauessat
+    - auràs trauessat
+    - aurà trauessat
+    - aurem trauessat
+    - auretz trauessat
+    - auràn trauessat
+  subjunctiu:
+    present:
+    - trauessaria
+    - trauessaries
+    - trauessarie
+    - trauessaríem
+    - trauessaríetz
+    - trauessarien
+    passat compausat:
+    - auria trauessat
+    - auries trauessat
+    - aurie trauessat
+    - auríem trauessat
+    - auríetz trauessat
+    - aurien trauessat
+  imperatiu:
+    present:
+    - trauèssa
+    - trauèsses
+    - trauèsse
+    - trauessem
+    - trauessetz
+    - trauèssen
+    passat compausat:
+    - aja trauessat
+    - ages trauessat
+    - age trauessat
+    - ajam trauessat
+    - ajatz trauessat
+    - agen trauessat
+    imperfècte:
+    - trauessèssa
+    - trauessèsses
+    - trauessèsse
+    - trauessèssem
+    - trauessèssetz
+    - trauessèssen
+    plus-que-perfècte:
+    - auessa trauessat
+    - auesses trauessat
+    - auesse trauessat
+    - auéssem trauessat
+    - auéssetz trauessat
+    - auessen trauessat
+notes: ''

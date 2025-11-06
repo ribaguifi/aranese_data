@@ -1,0 +1,105 @@
+verb: vrespalhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - vrespalhi
+    - vrespalhes
+    - vrespalhe
+    - vrespalham
+    - vrespalhatz
+    - vrespalhen
+    passat compausat:
+    - è vrespalhat
+    - as vrespalhat
+    - a vrespalhat
+    - auem vrespalhat
+    - auetz vrespalhat
+    - an vrespalhat
+    imperfècte:
+    - vrespalhaua o vrespalhava
+    - vrespalhaues o vrespalhaves
+    - vrespalhaue o vrespalhave
+    - vrespalhàuem o vrespalhàvem
+    - vrespalhàuetz o vrespalhàvetz
+    - vrespalhauen o vrespalhaven
+    plus-que-perfècte:
+    - auia vrespalhat
+    - auies vrespalhat
+    - auie vrespalhat
+    - auíem vrespalhat
+    - auíetz vrespalhat
+    - auien vrespalhat
+    preterit:
+    - vrespalhè
+    - vrespalhès o vrespalhères
+    - vrespalhèc
+    - vrespalhèrem
+    - vrespalhèretz
+    - vrespalhèren
+    preterit anterior:
+    - auí vrespalhat
+    - auís vrespalhat
+    - auec vrespalhat
+    - auérem vrespalhat
+    - auéretz vrespalhat
+    - auren vrespalhat
+    futur:
+    - vrespalharè
+    - vrespalharàs
+    - vrespalharà
+    - vrespalharam
+    - vrespalharatz
+    - vrespalharàn
+    futur anterior:
+    - aurè vrespalhat
+    - auràs vrespalhat
+    - aurà vrespalhat
+    - aurem vrespalhat
+    - auretz vrespalhat
+    - auràn vrespalhat
+  subjunctiu:
+    present:
+    - vrespalharia
+    - vrespalharies
+    - vrespalharie
+    - vrespalharíem
+    - vrespalharíetz
+    - vrespalharien
+    passat compausat:
+    - auria vrespalhat
+    - auries vrespalhat
+    - aurie vrespalhat
+    - auríem vrespalhat
+    - auríetz vrespalhat
+    - aurien vrespalhat
+  imperatiu:
+    present:
+    - vrespalha
+    - vrespalhes
+    - vrespalhe
+    - vrespalhem
+    - vrespalhetz
+    - vrespalhen
+    passat compausat:
+    - aja vrespalhat
+    - ages vrespalhat
+    - age vrespalhat
+    - ajam vrespalhat
+    - ajatz vrespalhat
+    - agen vrespalhat
+    imperfècte:
+    - vrespalhèssa
+    - vrespalhèsses
+    - vrespalhèsse
+    - vrespalhèssem
+    - vrespalhèssetz
+    - vrespalhèssen
+    plus-que-perfècte:
+    - auessa vrespalhat
+    - auesses vrespalhat
+    - auesse vrespalhat
+    - auéssem vrespalhat
+    - auéssetz vrespalhat
+    - auessen vrespalhat
+notes: ''

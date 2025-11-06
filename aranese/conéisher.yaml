@@ -1,0 +1,105 @@
+verb: conéisher
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - coneishi
+    - coneishes
+    - coneish
+    - coneishem
+    - coneishetz
+    - coneishen
+    passat compausat:
+    - è coneishut
+    - as coneishut
+    - a coneishut
+    - auem coneishut
+    - auetz coneishut
+    - an coneishut
+    imperfècte:
+    - coneishia
+    - coneishies
+    - coneishie
+    - coneishíem
+    - coneishíetz
+    - coneishien
+    plus-que-perfècte:
+    - auia coneishut
+    - auies coneishut
+    - auia coneishut
+    - auíem coneishut
+    - auíetz coneishut
+    - auien coneishut
+    preterit:
+    - coneishí
+    - coneishís
+    - coneishec
+    - coneishérem
+    - coneishéretz
+    - coneisheren
+    preterit anterior:
+    - auí coneishut
+    - auís coneishut
+    - auec coneishut
+    - auérem coneishut
+    - auéretz coneishut
+    - aueren coneishut
+    futur:
+    - coneisherè
+    - coneisheràs
+    - coneisherà
+    - coneisheram
+    - coneisheratz
+    - coneisheràn
+    futur anterior:
+    - aurè coneishut
+    - auràs coneishut
+    - aurà coneishut
+    - auram coneishut
+    - auratz coneishut
+    - auràn coneishut
+  subjunctiu:
+    present:
+    - coneisheria
+    - coneisheries
+    - coneisherie
+    - coneisheríem
+    - coneisheríetz
+    - coneisherien
+    passat compausat:
+    - auria coneishut
+    - auries coneishut
+    - aurie coneishut
+    - auríem coneishut
+    - auríetz coneishut
+    - aurien coneishut
+  imperatiu:
+    present:
+    - coneisha
+    - coneishes
+    - coneishe
+    - coneisham
+    - coneishatz
+    - coneishen
+    passat compausat:
+    - aja coneishut
+    - ages coneishut
+    - age coneishut
+    - ajam coneishut
+    - ajatz coneishut
+    - agen coneishut
+    imperfècte:
+    - coneishessa
+    - coneishesses
+    - coneishesse
+    - coneishéssem
+    - coneishéssetz
+    - coneishessen
+    plus-que-perfècte:
+    - auessa coneishut
+    - auesses coneishut
+    - auesse coneishut
+    - auéssem coneishut
+    - auéssetz coneishut
+    - auessen coneishut
+notes: ''

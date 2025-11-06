@@ -1,0 +1,105 @@
+verb: encrastar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - encrasti
+    - encrastes
+    - encraste
+    - encrastam
+    - encrastatz
+    - encrasten
+    passat compausat:
+    - è encrastat
+    - as encrastat
+    - a encrastat
+    - auem encrastat
+    - auetz encrastat
+    - an encrastat
+    imperfècte:
+    - encrastaua o encrastava
+    - encrastaues o encrastaves
+    - encrastaue o encrastave
+    - encrastàuem o encrastàvem
+    - encrastàuetz o encrastàvetz
+    - encrastauen o encrastaven
+    plus-que-perfècte:
+    - auia encrastat
+    - auies encrastat
+    - auie encrastat
+    - auíem encrastat
+    - auíetz encrastat
+    - auien encrastat
+    preterit:
+    - encrastè
+    - encrastès o encrastères
+    - encrastèc
+    - encrastèrem
+    - encrastèretz
+    - encrastèren
+    preterit anterior:
+    - auí encrastat
+    - auís encrastat
+    - auec encrastat
+    - auérem encrastat
+    - auéretz encrastat
+    - auren encrastat
+    futur:
+    - encrastarè
+    - encrastaràs
+    - encrastarà
+    - encrastaram
+    - encrastaratz
+    - encrastaràn
+    futur anterior:
+    - aurè encrastat
+    - auràs encrastat
+    - aurà encrastat
+    - aurem encrastat
+    - auretz encrastat
+    - auràn encrastat
+  subjunctiu:
+    present:
+    - encrastaria
+    - encrastaries
+    - encrastarie
+    - encrastaríem
+    - encrastaríetz
+    - encrastarien
+    passat compausat:
+    - auria encrastat
+    - auries encrastat
+    - aurie encrastat
+    - auríem encrastat
+    - auríetz encrastat
+    - aurien encrastat
+  imperatiu:
+    present:
+    - encrasta
+    - encrastes
+    - encraste
+    - encrastem
+    - encrastetz
+    - encrasten
+    passat compausat:
+    - aja encrastat
+    - ages encrastat
+    - age encrastat
+    - ajam encrastat
+    - ajatz encrastat
+    - agen encrastat
+    imperfècte:
+    - encrastèssa
+    - encrastèsses
+    - encrastèsse
+    - encrastèssem
+    - encrastèssetz
+    - encrastèssen
+    plus-que-perfècte:
+    - auessa encrastat
+    - auesses encrastat
+    - auesse encrastat
+    - auéssem encrastat
+    - auéssetz encrastat
+    - auessen encrastat
+notes: ''

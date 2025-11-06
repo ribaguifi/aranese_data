@@ -1,0 +1,105 @@
+verb: pipar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pipi
+    - pipes
+    - pipe
+    - pipam
+    - pipatz
+    - pipen
+    passat compausat:
+    - è pipat
+    - as pipat
+    - a pipat
+    - auem pipat
+    - auetz pipat
+    - an pipat
+    imperfècte:
+    - pipaua o pipava
+    - pipaues o pipaves
+    - pipaue o pipave
+    - pipàuem o pipàvem
+    - pipàuetz o pipàvetz
+    - pipauen o pipaven
+    plus-que-perfècte:
+    - auia pipat
+    - auies pipat
+    - auie pipat
+    - auíem pipat
+    - auíetz pipat
+    - auien pipat
+    preterit:
+    - pipè
+    - pipès o pipères
+    - pipèc
+    - pipèrem
+    - pipèretz
+    - pipèren
+    preterit anterior:
+    - auí pipat
+    - auís pipat
+    - auec pipat
+    - auérem pipat
+    - auéretz pipat
+    - auren pipat
+    futur:
+    - piparè
+    - piparàs
+    - piparà
+    - piparam
+    - piparatz
+    - piparàn
+    futur anterior:
+    - aurè pipat
+    - auràs pipat
+    - aurà pipat
+    - aurem pipat
+    - auretz pipat
+    - auràn pipat
+  subjunctiu:
+    present:
+    - piparia
+    - piparies
+    - piparie
+    - piparíem
+    - piparíetz
+    - piparien
+    passat compausat:
+    - auria pipat
+    - auries pipat
+    - aurie pipat
+    - auríem pipat
+    - auríetz pipat
+    - aurien pipat
+  imperatiu:
+    present:
+    - pipa
+    - pipes
+    - pipe
+    - pipem
+    - pipetz
+    - pipen
+    passat compausat:
+    - aja pipat
+    - ages pipat
+    - age pipat
+    - ajam pipat
+    - ajatz pipat
+    - agen pipat
+    imperfècte:
+    - pipèssa
+    - pipèsses
+    - pipèsse
+    - pipèssem
+    - pipèssetz
+    - pipèssen
+    plus-que-perfècte:
+    - auessa pipat
+    - auesses pipat
+    - auesse pipat
+    - auéssem pipat
+    - auéssetz pipat
+    - auessen pipat
+notes: ''

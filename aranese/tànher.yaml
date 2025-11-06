@@ -1,0 +1,105 @@
+verb: tànher
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - tanhi
+    - tanhes
+    - tanh
+    - tanhem
+    - tanhetz
+    - tanhen
+    passat compausat:
+    - è tanhut
+    - as tanhut
+    - a tanhut
+    - auem tanhut
+    - auetz tanhut
+    - an tanhut
+    imperfècte:
+    - tanhia o tanheva
+    - tanhies o tanheves
+    - tanhie o tanheve
+    - tanhíem o tanhévem
+    - tanhíetz o tanhévetz
+    - tanhien o tanheven
+    plus-que-perfècte:
+    - auia tanhut
+    - auies tanhut
+    - auie tanhut
+    - auíem tanhut
+    - auíetz tanhut
+    - auien tanhut
+    preterit:
+    - tanhí
+    - tanhís o tanheres
+    - tanhec
+    - tanhérem
+    - tanhéretz
+    - tanhéren
+    preterit anterior:
+    - auí tanhut
+    - auís tanhut
+    - auec tanhut
+    - auérem tanhut
+    - auéretz tanhut
+    - auren tanhut
+    futur:
+    - tanherè
+    - tanheràs
+    - tanherà
+    - tanheram
+    - tanheratz
+    - tanheràn
+    futur anterior:
+    - aurè tanhut
+    - auràs tanhut
+    - aurà tanhut
+    - aurem tanhut
+    - auretz tanhut
+    - auràn tanhut
+  subjunctiu:
+    present:
+    - tanheria
+    - tanheries
+    - tanherie
+    - tanheríem
+    - tanheríetz
+    - tanherien
+    passat compausat:
+    - auria tanhut
+    - auries tanhut
+    - aurie tanhut
+    - auríem tanhut
+    - auríetz tanhut
+    - aurien tanhut
+  imperatiu:
+    present:
+    - tanha
+    - tanhes
+    - tanhe
+    - tanham
+    - tanhatz
+    - tanhen
+    passat compausat:
+    - aja tanhut
+    - ages tanhut
+    - age tanhut
+    - ajam tanhut
+    - ajatz tanhut
+    - agen tanhut
+    imperfècte:
+    - tanhessa
+    - tanhesses
+    - tanhesse
+    - tanhéssem
+    - tanhéssetz
+    - tanhessen
+    plus-que-perfècte:
+    - auessa tanhut
+    - auesses tanhut
+    - auesse tanhut
+    - auéssem tanhut
+    - auéssetz tanhut
+    - auessen tanhut
+notes: ''

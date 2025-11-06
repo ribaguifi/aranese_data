@@ -1,0 +1,105 @@
+verb: recóser
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - recosi
+    - recoses
+    - recos
+    - recosem
+    - recosetz
+    - recosen
+    passat compausat:
+    - è recosut
+    - as recosut
+    - a recosut
+    - auem recosut
+    - auetz recosut
+    - an recosut
+    imperfècte:
+    - recosia o recoseva
+    - recosies o recoseves
+    - recosie o recoseve
+    - recosíem o recosévem
+    - recosíetz o recosévetz
+    - recosien o recoseven
+    plus-que-perfècte:
+    - auia recosut
+    - auies recosut
+    - auie recosut
+    - auíem recosut
+    - auíetz recosut
+    - auien recosut
+    preterit:
+    - recosí
+    - recosís o recoseres
+    - recosec
+    - recosérem
+    - recoséretz
+    - recoséren
+    preterit anterior:
+    - auí recosut
+    - auís recosut
+    - auec recosut
+    - auérem recosut
+    - auéretz recosut
+    - auren recosut
+    futur:
+    - recoserè
+    - recoseràs
+    - recoserà
+    - recoseram
+    - recoseratz
+    - recoseràn
+    futur anterior:
+    - aurè recosut
+    - auràs recosut
+    - aurà recosut
+    - aurem recosut
+    - auretz recosut
+    - auràn recosut
+  subjunctiu:
+    present:
+    - recoseria
+    - recoseries
+    - recoserie
+    - recoseríem
+    - recoseríetz
+    - recoserien
+    passat compausat:
+    - auria recosut
+    - auries recosut
+    - aurie recosut
+    - auríem recosut
+    - auríetz recosut
+    - aurien recosut
+  imperatiu:
+    present:
+    - recosa
+    - recoses
+    - recose
+    - recosam
+    - recosatz
+    - recosen
+    passat compausat:
+    - aja recosut
+    - ages recosut
+    - age recosut
+    - ajam recosut
+    - ajatz recosut
+    - agen recosut
+    imperfècte:
+    - recosessa
+    - recosesses
+    - recosesse
+    - recoséssem
+    - recoséssetz
+    - recosessen
+    plus-que-perfècte:
+    - auessa recosut
+    - auesses recosut
+    - auesse recosut
+    - auéssem recosut
+    - auéssetz recosut
+    - auessen recosut
+notes: ''

@@ -1,0 +1,105 @@
+verb: galopar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - galòpi
+    - galòpes
+    - galòpe
+    - galopam
+    - galopatz
+    - galòpen
+    passat compausat:
+    - è galopat
+    - as galopat
+    - a galopat
+    - auem galopat
+    - auetz galopat
+    - an galopat
+    imperfècte:
+    - galopaua o galopava
+    - galopaues o galopaves
+    - galopaue o galopave
+    - galopàuem o galopàvem
+    - galopàuetz o galopàvetz
+    - galopauen o galopaven
+    plus-que-perfècte:
+    - auia galopat
+    - auies galopat
+    - auie galopat
+    - auíem galopat
+    - auíetz galopat
+    - auien galopat
+    preterit:
+    - galopè
+    - galopès o galopères
+    - galopèc
+    - galopèrem
+    - galopèretz
+    - galopèren
+    preterit anterior:
+    - auí galopat
+    - auís galopat
+    - auec galopat
+    - auérem galopat
+    - auéretz galopat
+    - auren galopat
+    futur:
+    - galoparè
+    - galoparàs
+    - galoparà
+    - galoparam
+    - galoparatz
+    - galoparàn
+    futur anterior:
+    - aurè galopat
+    - auràs galopat
+    - aurà galopat
+    - aurem galopat
+    - auretz galopat
+    - auràn galopat
+  subjunctiu:
+    present:
+    - galoparia
+    - galoparies
+    - galoparie
+    - galoparíem
+    - galoparíetz
+    - galoparien
+    passat compausat:
+    - auria galopat
+    - auries galopat
+    - aurie galopat
+    - auríem galopat
+    - auríetz galopat
+    - aurien galopat
+  imperatiu:
+    present:
+    - galòpa
+    - galòpes
+    - galòpe
+    - galopem
+    - galopetz
+    - galòpen
+    passat compausat:
+    - aja galopat
+    - ages galopat
+    - age galopat
+    - ajam galopat
+    - ajatz galopat
+    - agen galopat
+    imperfècte:
+    - galopèssa
+    - galopèsses
+    - galopèsse
+    - galopèssem
+    - galopèssetz
+    - galopèssen
+    plus-que-perfècte:
+    - auessa galopat
+    - auesses galopat
+    - auesse galopat
+    - auéssem galopat
+    - auéssetz galopat
+    - auessen galopat
+notes: ''

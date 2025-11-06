@@ -1,0 +1,105 @@
+verb: respirar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - respiri
+    - respires
+    - respire
+    - respiram
+    - respiratz
+    - respiren
+    passat compausat:
+    - è respirat
+    - as respirat
+    - a respirat
+    - auem respirat
+    - auetz respirat
+    - an respirat
+    imperfècte:
+    - respiraua o respirava
+    - respiraues o respiraves
+    - respiraue o respirave
+    - respiràuem o respiràvem
+    - respiràuetz o respiràvetz
+    - respirauen o respiraven
+    plus-que-perfècte:
+    - auia respirat
+    - auies respirat
+    - auie respirat
+    - auíem respirat
+    - auíetz respirat
+    - auien respirat
+    preterit:
+    - respirè
+    - respirès o respirères
+    - respirèc
+    - respirèrem
+    - respirèretz
+    - respirèren
+    preterit anterior:
+    - auí respirat
+    - auís respirat
+    - auec respirat
+    - auérem respirat
+    - auéretz respirat
+    - auren respirat
+    futur:
+    - respirarè
+    - respiraràs
+    - respirarà
+    - respiraram
+    - respiraratz
+    - respiraràn
+    futur anterior:
+    - aurè respirat
+    - auràs respirat
+    - aurà respirat
+    - aurem respirat
+    - auretz respirat
+    - auràn respirat
+  subjunctiu:
+    present:
+    - respiraria
+    - respiraries
+    - respirarie
+    - respiraríem
+    - respiraríetz
+    - respirarien
+    passat compausat:
+    - auria respirat
+    - auries respirat
+    - aurie respirat
+    - auríem respirat
+    - auríetz respirat
+    - aurien respirat
+  imperatiu:
+    present:
+    - respira
+    - respires
+    - respire
+    - respirem
+    - respiretz
+    - respiren
+    passat compausat:
+    - aja respirat
+    - ages respirat
+    - age respirat
+    - ajam respirat
+    - ajatz respirat
+    - agen respirat
+    imperfècte:
+    - respirèssa
+    - respirèsses
+    - respirèsse
+    - respirèssem
+    - respirèssetz
+    - respirèssen
+    plus-que-perfècte:
+    - auessa respirat
+    - auesses respirat
+    - auesse respirat
+    - auéssem respirat
+    - auéssetz respirat
+    - auessen respirat
+notes: ''

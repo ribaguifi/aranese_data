@@ -1,0 +1,105 @@
+verb: enlaçar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - enlaci
+    - enlaces
+    - enlace
+    - enlaçam
+    - enlaçatz
+    - enlacen
+    passat compausat:
+    - è enlaçat
+    - as enlaçat
+    - a enlaçat
+    - auem enlaçat
+    - auetz enlaçat
+    - an enlaçat
+    imperfècte:
+    - enlaçaua o enlaçava
+    - enlaçaues o enlaçaves
+    - enlaçaue o enlaçave
+    - enlaçàuem o enlaçàvem
+    - enlaçàuetz o enlaçàvetz
+    - enlaçauen o enlaçaven
+    plus-que-perfècte:
+    - auia enlaçat
+    - auies enlaçat
+    - auie enlaçat
+    - auíem enlaçat
+    - auíetz enlaçat
+    - auien enlaçat
+    preterit:
+    - enlacè
+    - enlacès o enlacères
+    - enlacèc
+    - enlacèrem
+    - enlacèretz
+    - enlacèren
+    preterit anterior:
+    - auí enlaçat
+    - auís enlaçat
+    - auec enlaçat
+    - auérem enlaçat
+    - auéretz enlaçat
+    - auren enlaçat
+    futur:
+    - enlaçarè
+    - enlaçaràs
+    - enlaçarà
+    - enlaçaram
+    - enlaçaratz
+    - enlaçaràn
+    futur anterior:
+    - aurè enlaçat
+    - auràs enlaçat
+    - aurà enlaçat
+    - aurem enlaçat
+    - auretz enlaçat
+    - auràn enlaçat
+  subjunctiu:
+    present:
+    - enlaçaria
+    - enlaçaries
+    - enlaçarie
+    - enlaçaríem
+    - enlaçaríetz
+    - enlaçarien
+    passat compausat:
+    - auria enlaçat
+    - auries enlaçat
+    - aurie enlaçat
+    - auríem enlaçat
+    - auríetz enlaçat
+    - aurien enlaçat
+  imperatiu:
+    present:
+    - enlaça
+    - enlaces
+    - enlace
+    - enlacem
+    - enlacetz
+    - enlacen
+    passat compausat:
+    - aja enlaçat
+    - ages enlaçat
+    - age enlaçat
+    - ajam enlaçat
+    - ajatz enlaçat
+    - agen enlaçat
+    imperfècte:
+    - enlacèssa
+    - enlacèsses
+    - enlacèsse
+    - enlacèssem
+    - enlacèssetz
+    - enlacèssen
+    plus-que-perfècte:
+    - auessa enlaçat
+    - auesses enlaçat
+    - auesse enlaçat
+    - auéssem enlaçat
+    - auéssetz enlaçat
+    - auessen enlaçat
+notes: ''

@@ -1,0 +1,105 @@
+verb: captar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - capti
+    - captes
+    - capte
+    - captam
+    - captatz
+    - capten
+    passat compausat:
+    - è captat
+    - as captat
+    - a captat
+    - auem captat
+    - auetz captat
+    - an captat
+    imperfècte:
+    - captaua o captava
+    - captaues o captaves
+    - captaue o captave
+    - captàuem o captàvem
+    - captàuetz o captàvetz
+    - captauen o captaven
+    plus-que-perfècte:
+    - auia captat
+    - auies captat
+    - auie captat
+    - auíem captat
+    - auíetz captat
+    - auien captat
+    preterit:
+    - captè
+    - captès o captères
+    - captèc
+    - captèrem
+    - captèretz
+    - captèren
+    preterit anterior:
+    - auí captat
+    - auís captat
+    - auec captat
+    - auérem captat
+    - auéretz captat
+    - auren captat
+    futur:
+    - captarè
+    - captaràs
+    - captarà
+    - captaram
+    - captaratz
+    - captaràn
+    futur anterior:
+    - aurè captat
+    - auràs captat
+    - aurà captat
+    - aurem captat
+    - auretz captat
+    - auràn captat
+  subjunctiu:
+    present:
+    - captaria
+    - captaries
+    - captarie
+    - captaríem
+    - captaríetz
+    - captarien
+    passat compausat:
+    - auria captat
+    - auries captat
+    - aurie captat
+    - auríem captat
+    - auríetz captat
+    - aurien captat
+  imperatiu:
+    present:
+    - capta
+    - captes
+    - capte
+    - captem
+    - captetz
+    - capten
+    passat compausat:
+    - aja captat
+    - ages captat
+    - age captat
+    - ajam captat
+    - ajatz captat
+    - agen captat
+    imperfècte:
+    - captèssa
+    - captèsses
+    - captèsse
+    - captèssem
+    - captèssetz
+    - captèssen
+    plus-que-perfècte:
+    - auessa captat
+    - auesses captat
+    - auesse captat
+    - auéssem captat
+    - auéssetz captat
+    - auessen captat
+notes: ''

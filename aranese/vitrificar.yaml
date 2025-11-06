@@ -1,0 +1,105 @@
+verb: vitrificar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - vitrifiqui
+    - vitrifiques
+    - vitrifique
+    - vitrificam
+    - vitrificatz
+    - vitrifiquen
+    passat compausat:
+    - è vitrificat
+    - as vitrificat
+    - a vitrificat
+    - auem vitrificat
+    - auetz vitrificat
+    - an vitrificat
+    imperfècte:
+    - vitrificaua o vitrificava
+    - vitrificaues o vitrificaves
+    - vitrificaue o vitrificave
+    - vitrificàuem o vitrificàvem
+    - vitrificàuetz o vitrificàvetz
+    - vitrificauen o vitrificaven
+    plus-que-perfècte:
+    - auia vitrificat
+    - auies vitrificat
+    - auie vitrificat
+    - auíem vitrificat
+    - auíetz vitrificat
+    - auien vitrificat
+    preterit:
+    - vitrifiquè
+    - vitrifiquès o vitrifiquères
+    - vitrifiquèc
+    - vitrifiquèrem
+    - vitrifiquèretz
+    - vitrifiquèren
+    preterit anterior:
+    - auí vitrificat
+    - auís vitrificat
+    - auec vitrificat
+    - auérem vitrificat
+    - auéretz vitrificat
+    - auren vitrificat
+    futur:
+    - vitrificarè
+    - vitrificaràs
+    - vitrificarà
+    - vitrificaram
+    - vitrificaratz
+    - vitrificaràn
+    futur anterior:
+    - aurè vitrificat
+    - auràs vitrificat
+    - aurà vitrificat
+    - aurem vitrificat
+    - auretz vitrificat
+    - auràn vitrificat
+  subjunctiu:
+    present:
+    - vitrificaria
+    - vitrificaries
+    - vitrificarie
+    - vitrificaríem
+    - vitrificaríetz
+    - vitrificarien
+    passat compausat:
+    - auria vitrificat
+    - auries vitrificat
+    - aurie vitrificat
+    - auríem vitrificat
+    - auríetz vitrificat
+    - aurien vitrificat
+  imperatiu:
+    present:
+    - vitrifica
+    - vitrifiques
+    - vitrifique
+    - vitrifiquem
+    - vitrifiquetz
+    - vitrifiquen
+    passat compausat:
+    - aja vitrificat
+    - ages vitrificat
+    - age vitrificat
+    - ajam vitrificat
+    - ajatz vitrificat
+    - agen vitrificat
+    imperfècte:
+    - vitrifiquèssa
+    - vitrifiquèsses
+    - vitrifiquèsse
+    - vitrifiquèssem
+    - vitrifiquèssetz
+    - vitrifiquèssen
+    plus-que-perfècte:
+    - auessa vitrificat
+    - auesses vitrificat
+    - auesse vitrificat
+    - auéssem vitrificat
+    - auéssetz vitrificat
+    - auessen vitrificat
+notes: ''

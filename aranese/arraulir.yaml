@@ -1,0 +1,105 @@
+verb: arraulir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - arraulisqui
+    - arraulisses
+    - arraulís
+    - arraulim
+    - arraulitz
+    - arraulissen
+    passat compausat:
+    - è arraulit
+    - as arraulit
+    - a arraulit
+    - auem arraulit
+    - auetz arraulit
+    - an arraulit
+    imperfècte:
+    - arraulia o arrauliva
+    - arraulies o arraulives
+    - arraulie o arraulive
+    - arraulíem o arraulívem
+    - arraulíetz o arraulívetz
+    - arraulien o arrauliven
+    plus-que-perfècte:
+    - auia arraulit
+    - auies arraulit
+    - auie arraulit
+    - auíem arraulit
+    - auíetz arraulit
+    - auien arraulit
+    preterit:
+    - arraulí
+    - arraulís o arraulires
+    - arraulic
+    - arraulírem
+    - arraulíretz
+    - arrauliren
+    preterit anterior:
+    - auí arraulit
+    - auís arraulit
+    - auec arraulit
+    - auérem arraulit
+    - auéretz arraulit
+    - auren arraulit
+    futur:
+    - arraulirè
+    - arrauliràs
+    - arraulirà
+    - arrauliram
+    - arrauliratz
+    - arrauliràn
+    futur anterior:
+    - aurè arraulit
+    - auràs arraulit
+    - aurà arraulit
+    - aurem arraulit
+    - auretz arraulit
+    - auràn arraulit
+  subjunctiu:
+    present:
+    - arrauliria
+    - arrauliries
+    - arraulirie
+    - arrauliríem
+    - arrauliríetz
+    - arraulirien
+    passat compausat:
+    - auria arraulit
+    - auries arraulit
+    - aurie arraulit
+    - auríem arraulit
+    - auríetz arraulit
+    - aurien arraulit
+  imperatiu:
+    present:
+    - arraulisca
+    - arraulisques
+    - arraulisque
+    - arrauligam
+    - arrauligatz
+    - arraulisquen
+    passat compausat:
+    - aja arraulit
+    - ages arraulit
+    - age arraulit
+    - ajam arraulit
+    - ajatz arraulit
+    - agen arraulit
+    imperfècte:
+    - arraulissa
+    - arraulisses
+    - arraulisse
+    - arraulíssem
+    - arraulíssetz
+    - arraulissen
+    plus-que-perfècte:
+    - auessa arraulit
+    - auesses arraulit
+    - auesse arraulit
+    - auéssem arraulit
+    - auéssetz arraulit
+    - auessen arraulit
+notes: ''

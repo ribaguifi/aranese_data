@@ -1,0 +1,105 @@
+verb: diferir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - diferisqui
+    - diferisses
+    - diferís
+    - diferim
+    - diferitz
+    - diferissen
+    passat compausat:
+    - è diferit
+    - as diferit
+    - a diferit
+    - auem diferit
+    - auetz diferit
+    - an diferit
+    imperfècte:
+    - diferia o diferiva
+    - diferies o diferives
+    - diferie o diferive
+    - diferíem o diferívem
+    - diferíetz o diferívetz
+    - diferien o diferiven
+    plus-que-perfècte:
+    - auia diferit
+    - auies diferit
+    - auie diferit
+    - auíem diferit
+    - auíetz diferit
+    - auien diferit
+    preterit:
+    - diferí
+    - diferís o diferires
+    - diferic
+    - diferírem
+    - diferíretz
+    - diferiren
+    preterit anterior:
+    - auí diferit
+    - auís diferit
+    - auec diferit
+    - auérem diferit
+    - auéretz diferit
+    - auren diferit
+    futur:
+    - diferirè
+    - diferiràs
+    - diferirà
+    - diferiram
+    - diferiratz
+    - diferiràn
+    futur anterior:
+    - aurè diferit
+    - auràs diferit
+    - aurà diferit
+    - aurem diferit
+    - auretz diferit
+    - auràn diferit
+  subjunctiu:
+    present:
+    - diferiria
+    - diferiries
+    - diferirie
+    - diferiríem
+    - diferiríetz
+    - diferirien
+    passat compausat:
+    - auria diferit
+    - auries diferit
+    - aurie diferit
+    - auríem diferit
+    - auríetz diferit
+    - aurien diferit
+  imperatiu:
+    present:
+    - diferisca
+    - diferisques
+    - diferisque
+    - diferigam
+    - diferigatz
+    - diferisquen
+    passat compausat:
+    - aja diferit
+    - ages diferit
+    - age diferit
+    - ajam diferit
+    - ajatz diferit
+    - agen diferit
+    imperfècte:
+    - diferissa
+    - diferisses
+    - diferisse
+    - diferíssem
+    - diferíssetz
+    - diferissen
+    plus-que-perfècte:
+    - auessa diferit
+    - auesses diferit
+    - auesse diferit
+    - auéssem diferit
+    - auéssetz diferit
+    - auessen diferit
+notes: ''

@@ -1,0 +1,105 @@
+verb: restaurar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - restauri
+    - restaures
+    - restaure
+    - restauram
+    - restauratz
+    - restauren
+    passat compausat:
+    - è restaurat
+    - as restaurat
+    - a restaurat
+    - auem restaurat
+    - auetz restaurat
+    - an restaurat
+    imperfècte:
+    - restauraua o restaurava
+    - restauraues o restauraves
+    - restauraue o restaurave
+    - restauràuem o restauràvem
+    - restauràuetz o restauràvetz
+    - restaurauen o restauraven
+    plus-que-perfècte:
+    - auia restaurat
+    - auies restaurat
+    - auie restaurat
+    - auíem restaurat
+    - auíetz restaurat
+    - auien restaurat
+    preterit:
+    - restaurè
+    - restaurès o restaurères
+    - restaurèc
+    - restaurèrem
+    - restaurèretz
+    - restaurèren
+    preterit anterior:
+    - auí restaurat
+    - auís restaurat
+    - auec restaurat
+    - auérem restaurat
+    - auéretz restaurat
+    - auren restaurat
+    futur:
+    - restaurarè
+    - restauraràs
+    - restaurarà
+    - restauraram
+    - restauraratz
+    - restauraràn
+    futur anterior:
+    - aurè restaurat
+    - auràs restaurat
+    - aurà restaurat
+    - aurem restaurat
+    - auretz restaurat
+    - auràn restaurat
+  subjunctiu:
+    present:
+    - restauraria
+    - restauraries
+    - restaurarie
+    - restauraríem
+    - restauraríetz
+    - restaurarien
+    passat compausat:
+    - auria restaurat
+    - auries restaurat
+    - aurie restaurat
+    - auríem restaurat
+    - auríetz restaurat
+    - aurien restaurat
+  imperatiu:
+    present:
+    - restaura
+    - restaures
+    - restaure
+    - restaurem
+    - restauretz
+    - restauren
+    passat compausat:
+    - aja restaurat
+    - ages restaurat
+    - age restaurat
+    - ajam restaurat
+    - ajatz restaurat
+    - agen restaurat
+    imperfècte:
+    - restaurèssa
+    - restaurèsses
+    - restaurèsse
+    - restaurèssem
+    - restaurèssetz
+    - restaurèssen
+    plus-que-perfècte:
+    - auessa restaurat
+    - auesses restaurat
+    - auesse restaurat
+    - auéssem restaurat
+    - auéssetz restaurat
+    - auessen restaurat
+notes: ''

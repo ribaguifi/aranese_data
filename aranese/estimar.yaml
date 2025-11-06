@@ -1,0 +1,105 @@
+verb: estimar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - estimi
+    - estimes
+    - estime
+    - estimam
+    - estimatz
+    - estimen
+    passat compausat:
+    - è estimat
+    - as estimat
+    - a estimat
+    - auem estimat
+    - auetz estimat
+    - an estimat
+    imperfècte:
+    - estimaua o estimava
+    - estimaues o estimaves
+    - estimaue o estimave
+    - estimàuem o estimàvem
+    - estimàuetz o estimàvetz
+    - estimauen o estimaven
+    plus-que-perfècte:
+    - auia estimat
+    - auies estimat
+    - auie estimat
+    - auíem estimat
+    - auíetz estimat
+    - auien estimat
+    preterit:
+    - estimè
+    - estimès o estimères
+    - estimèc
+    - estimèrem
+    - estimèretz
+    - estimèren
+    preterit anterior:
+    - auí estimat
+    - auís estimat
+    - auec estimat
+    - auérem estimat
+    - auéretz estimat
+    - auren estimat
+    futur:
+    - estimarè
+    - estimaràs
+    - estimarà
+    - estimaram
+    - estimaratz
+    - estimaràn
+    futur anterior:
+    - aurè estimat
+    - auràs estimat
+    - aurà estimat
+    - aurem estimat
+    - auretz estimat
+    - auràn estimat
+  subjunctiu:
+    present:
+    - estimaria
+    - estimaries
+    - estimarie
+    - estimaríem
+    - estimaríetz
+    - estimarien
+    passat compausat:
+    - auria estimat
+    - auries estimat
+    - aurie estimat
+    - auríem estimat
+    - auríetz estimat
+    - aurien estimat
+  imperatiu:
+    present:
+    - estima
+    - estimes
+    - estime
+    - estimem
+    - estimetz
+    - estimen
+    passat compausat:
+    - aja estimat
+    - ages estimat
+    - age estimat
+    - ajam estimat
+    - ajatz estimat
+    - agen estimat
+    imperfècte:
+    - estimèssa
+    - estimèsses
+    - estimèsse
+    - estimèssem
+    - estimèssetz
+    - estimèssen
+    plus-que-perfècte:
+    - auessa estimat
+    - auesses estimat
+    - auesse estimat
+    - auéssem estimat
+    - auéssetz estimat
+    - auessen estimat
+notes: ''

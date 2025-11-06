@@ -1,0 +1,105 @@
+verb: recurbir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - recurbisqui
+    - recurbisses
+    - recurbís
+    - recurbim
+    - recurbitz
+    - recurbissen
+    passat compausat:
+    - è recurbit
+    - as recurbit
+    - a recurbit
+    - auem recurbit
+    - auetz recurbit
+    - an recurbit
+    imperfècte:
+    - recurbia o recurbiva
+    - recurbies o recurbives
+    - recurbie o recurbive
+    - recurbíem o recurbívem
+    - recurbíetz o recurbívetz
+    - recurbien o recurbiven
+    plus-que-perfècte:
+    - auia recurbit
+    - auies recurbit
+    - auie recurbit
+    - auíem recurbit
+    - auíetz recurbit
+    - auien recurbit
+    preterit:
+    - recurbí
+    - recurbís o recurbires
+    - recurbic
+    - recurbírem
+    - recurbíretz
+    - recurbiren
+    preterit anterior:
+    - auí recurbit
+    - auís recurbit
+    - auec recurbit
+    - auérem recurbit
+    - auéretz recurbit
+    - auren recurbit
+    futur:
+    - recurbirè
+    - recurbiràs
+    - recurbirà
+    - recurbiram
+    - recurbiratz
+    - recurbiràn
+    futur anterior:
+    - aurè recurbit
+    - auràs recurbit
+    - aurà recurbit
+    - aurem recurbit
+    - auretz recurbit
+    - auràn recurbit
+  subjunctiu:
+    present:
+    - recurbiria
+    - recurbiries
+    - recurbirie
+    - recurbiríem
+    - recurbiríetz
+    - recurbirien
+    passat compausat:
+    - auria recurbit
+    - auries recurbit
+    - aurie recurbit
+    - auríem recurbit
+    - auríetz recurbit
+    - aurien recurbit
+  imperatiu:
+    present:
+    - recurbisca
+    - recurbisques
+    - recurbisque
+    - recurbigam
+    - recurbigatz
+    - recurbisquen
+    passat compausat:
+    - aja recurbit
+    - ages recurbit
+    - age recurbit
+    - ajam recurbit
+    - ajatz recurbit
+    - agen recurbit
+    imperfècte:
+    - recurbissa
+    - recurbisses
+    - recurbisse
+    - recurbíssem
+    - recurbíssetz
+    - recurbissen
+    plus-que-perfècte:
+    - auessa recurbit
+    - auesses recurbit
+    - auesse recurbit
+    - auéssem recurbit
+    - auéssetz recurbit
+    - auessen recurbit
+notes: ''

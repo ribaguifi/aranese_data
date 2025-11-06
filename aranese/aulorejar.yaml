@@ -1,0 +1,105 @@
+verb: aulorejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - auloregi
+    - auloreges
+    - aulorege
+    - aulorejam
+    - aulorejatz
+    - auloregen
+    passat compausat:
+    - è aulorejat
+    - as aulorejat
+    - a aulorejat
+    - auem aulorejat
+    - auetz aulorejat
+    - an aulorejat
+    imperfècte:
+    - aulorejaua o aulorejava
+    - aulorejaues o aulorejaves
+    - aulorejaue o aulorejave
+    - aulorejàuem o aulorejàvem
+    - aulorejàuetz o aulorejàvetz
+    - aulorejauen o aulorejaven
+    plus-que-perfècte:
+    - auia aulorejat
+    - auies aulorejat
+    - auie aulorejat
+    - auíem aulorejat
+    - auíetz aulorejat
+    - auien aulorejat
+    preterit:
+    - auloregè
+    - auloregès o auloregères
+    - auloregèc
+    - auloregèrem
+    - auloregèretz
+    - auloregèren
+    preterit anterior:
+    - auí aulorejat
+    - auís aulorejat
+    - auec aulorejat
+    - auérem aulorejat
+    - auéretz aulorejat
+    - auren aulorejat
+    futur:
+    - aulorejarè
+    - aulorejaràs
+    - aulorejarà
+    - aulorejaram
+    - aulorejaratz
+    - aulorejaràn
+    futur anterior:
+    - aurè aulorejat
+    - auràs aulorejat
+    - aurà aulorejat
+    - aurem aulorejat
+    - auretz aulorejat
+    - auràn aulorejat
+  subjunctiu:
+    present:
+    - aulorejaria
+    - aulorejaries
+    - aulorejarie
+    - aulorejaríem
+    - aulorejaríetz
+    - aulorejarien
+    passat compausat:
+    - auria aulorejat
+    - auries aulorejat
+    - aurie aulorejat
+    - auríem aulorejat
+    - auríetz aulorejat
+    - aurien aulorejat
+  imperatiu:
+    present:
+    - auloreja
+    - auloreges
+    - aulorege
+    - auloregem
+    - auloregetz
+    - auloregen
+    passat compausat:
+    - aja aulorejat
+    - ages aulorejat
+    - age aulorejat
+    - ajam aulorejat
+    - ajatz aulorejat
+    - agen aulorejat
+    imperfècte:
+    - auloregèssa
+    - auloregèsses
+    - auloregèsse
+    - auloregèssem
+    - auloregèssetz
+    - auloregèssen
+    plus-que-perfècte:
+    - auessa aulorejat
+    - auesses aulorejat
+    - auesse aulorejat
+    - auéssem aulorejat
+    - auéssetz aulorejat
+    - auessen aulorejat
+notes: ''

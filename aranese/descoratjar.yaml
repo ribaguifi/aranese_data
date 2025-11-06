@@ -1,0 +1,105 @@
+verb: descoratjar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - descoratgi
+    - descoratges
+    - descoratge
+    - descoratjam
+    - descoratjatz
+    - descoratgen
+    passat compausat:
+    - è descoratjat
+    - as descoratjat
+    - a descoratjat
+    - auem descoratjat
+    - auetz descoratjat
+    - an descoratjat
+    imperfècte:
+    - descoratjaua o descoratjava
+    - descoratjaues o descoratjaves
+    - descoratjaue o descoratjave
+    - descoratjàuem o descoratjàvem
+    - descoratjàuetz o descoratjàvetz
+    - descoratjauen o descoratjaven
+    plus-que-perfècte:
+    - auia descoratjat
+    - auies descoratjat
+    - auie descoratjat
+    - auíem descoratjat
+    - auíetz descoratjat
+    - auien descoratjat
+    preterit:
+    - descoratgè
+    - descoratgès o descoratgères
+    - descoratgèc
+    - descoratgèrem
+    - descoratgèretz
+    - descoratgèren
+    preterit anterior:
+    - auí descoratjat
+    - auís descoratjat
+    - auec descoratjat
+    - auérem descoratjat
+    - auéretz descoratjat
+    - auren descoratjat
+    futur:
+    - descoratjarè
+    - descoratjaràs
+    - descoratjarà
+    - descoratjaram
+    - descoratjaratz
+    - descoratjaràn
+    futur anterior:
+    - aurè descoratjat
+    - auràs descoratjat
+    - aurà descoratjat
+    - aurem descoratjat
+    - auretz descoratjat
+    - auràn descoratjat
+  subjunctiu:
+    present:
+    - descoratjaria
+    - descoratjaries
+    - descoratjarie
+    - descoratjaríem
+    - descoratjaríetz
+    - descoratjarien
+    passat compausat:
+    - auria descoratjat
+    - auries descoratjat
+    - aurie descoratjat
+    - auríem descoratjat
+    - auríetz descoratjat
+    - aurien descoratjat
+  imperatiu:
+    present:
+    - descoratja
+    - descoratges
+    - descoratge
+    - descoratgem
+    - descoratgetz
+    - descoratgen
+    passat compausat:
+    - aja descoratjat
+    - ages descoratjat
+    - age descoratjat
+    - ajam descoratjat
+    - ajatz descoratjat
+    - agen descoratjat
+    imperfècte:
+    - descoratgèssa
+    - descoratgèsses
+    - descoratgèsse
+    - descoratgèssem
+    - descoratgèssetz
+    - descoratgèssen
+    plus-que-perfècte:
+    - auessa descoratjat
+    - auesses descoratjat
+    - auesse descoratjat
+    - auéssem descoratjat
+    - auéssetz descoratjat
+    - auessen descoratjat
+notes: ''

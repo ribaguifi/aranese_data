@@ -1,0 +1,105 @@
+verb: equipar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - equipi
+    - equipes
+    - equipe
+    - equipam
+    - equipatz
+    - equipen
+    passat compausat:
+    - è equipat
+    - as equipat
+    - a equipat
+    - auem equipat
+    - auetz equipat
+    - an equipat
+    imperfècte:
+    - equipaua o equipava
+    - equipaues o equipaves
+    - equipaue o equipave
+    - equipàuem o equipàvem
+    - equipàuetz o equipàvetz
+    - equipauen o equipaven
+    plus-que-perfècte:
+    - auia equipat
+    - auies equipat
+    - auie equipat
+    - auíem equipat
+    - auíetz equipat
+    - auien equipat
+    preterit:
+    - equipè
+    - equipès o equipères
+    - equipèc
+    - equipèrem
+    - equipèretz
+    - equipèren
+    preterit anterior:
+    - auí equipat
+    - auís equipat
+    - auec equipat
+    - auérem equipat
+    - auéretz equipat
+    - auren equipat
+    futur:
+    - equiparè
+    - equiparàs
+    - equiparà
+    - equiparam
+    - equiparatz
+    - equiparàn
+    futur anterior:
+    - aurè equipat
+    - auràs equipat
+    - aurà equipat
+    - aurem equipat
+    - auretz equipat
+    - auràn equipat
+  subjunctiu:
+    present:
+    - equiparia
+    - equiparies
+    - equiparie
+    - equiparíem
+    - equiparíetz
+    - equiparien
+    passat compausat:
+    - auria equipat
+    - auries equipat
+    - aurie equipat
+    - auríem equipat
+    - auríetz equipat
+    - aurien equipat
+  imperatiu:
+    present:
+    - equipa
+    - equipes
+    - equipe
+    - equipem
+    - equipetz
+    - equipen
+    passat compausat:
+    - aja equipat
+    - ages equipat
+    - age equipat
+    - ajam equipat
+    - ajatz equipat
+    - agen equipat
+    imperfècte:
+    - equipèssa
+    - equipèsses
+    - equipèsse
+    - equipèssem
+    - equipèssetz
+    - equipèssen
+    plus-que-perfècte:
+    - auessa equipat
+    - auesses equipat
+    - auesse equipat
+    - auéssem equipat
+    - auéssetz equipat
+    - auessen equipat
+notes: ''

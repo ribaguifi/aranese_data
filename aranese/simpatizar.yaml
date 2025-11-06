@@ -1,0 +1,105 @@
+verb: simpatizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - simpatizi
+    - simpatizes
+    - simpatize
+    - simpatizam
+    - simpatizatz
+    - simpatizen
+    passat compausat:
+    - è simpatizat
+    - as simpatizat
+    - a simpatizat
+    - auem simpatizat
+    - auetz simpatizat
+    - an simpatizat
+    imperfècte:
+    - simpatizaua o simpatizava
+    - simpatizaues o simpatizaves
+    - simpatizaue o simpatizave
+    - simpatizàuem o simpatizàvem
+    - simpatizàuetz o simpatizàvetz
+    - simpatizauen o simpatizaven
+    plus-que-perfècte:
+    - auia simpatizat
+    - auies simpatizat
+    - auie simpatizat
+    - auíem simpatizat
+    - auíetz simpatizat
+    - auien simpatizat
+    preterit:
+    - simpatizè
+    - simpatizès o simpatizères
+    - simpatizèc
+    - simpatizèrem
+    - simpatizèretz
+    - simpatizèren
+    preterit anterior:
+    - auí simpatizat
+    - auís simpatizat
+    - auec simpatizat
+    - auérem simpatizat
+    - auéretz simpatizat
+    - auren simpatizat
+    futur:
+    - simpatizarè
+    - simpatizaràs
+    - simpatizarà
+    - simpatizaram
+    - simpatizaratz
+    - simpatizaràn
+    futur anterior:
+    - aurè simpatizat
+    - auràs simpatizat
+    - aurà simpatizat
+    - aurem simpatizat
+    - auretz simpatizat
+    - auràn simpatizat
+  subjunctiu:
+    present:
+    - simpatizaria
+    - simpatizaries
+    - simpatizarie
+    - simpatizaríem
+    - simpatizaríetz
+    - simpatizarien
+    passat compausat:
+    - auria simpatizat
+    - auries simpatizat
+    - aurie simpatizat
+    - auríem simpatizat
+    - auríetz simpatizat
+    - aurien simpatizat
+  imperatiu:
+    present:
+    - simpatiza
+    - simpatizes
+    - simpatize
+    - simpatizem
+    - simpatizetz
+    - simpatizen
+    passat compausat:
+    - aja simpatizat
+    - ages simpatizat
+    - age simpatizat
+    - ajam simpatizat
+    - ajatz simpatizat
+    - agen simpatizat
+    imperfècte:
+    - simpatizèssa
+    - simpatizèsses
+    - simpatizèsse
+    - simpatizèssem
+    - simpatizèssetz
+    - simpatizèssen
+    plus-que-perfècte:
+    - auessa simpatizat
+    - auesses simpatizat
+    - auesse simpatizat
+    - auéssem simpatizat
+    - auéssetz simpatizat
+    - auessen simpatizat
+notes: ''

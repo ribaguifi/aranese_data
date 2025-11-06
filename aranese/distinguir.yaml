@@ -1,0 +1,105 @@
+verb: distinguir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - distinguisqui
+    - distinguisses
+    - distinguís
+    - distinguim
+    - distinguitz
+    - distinguissen
+    passat compausat:
+    - è distinguit
+    - as distinguit
+    - a distinguit
+    - auem distinguit
+    - auetz distinguit
+    - an distinguit
+    imperfècte:
+    - distinguia o distinguiva
+    - distinguies o distinguives
+    - distinguie o distinguive
+    - distinguíem o distinguívem
+    - distinguíetz o distinguívetz
+    - distinguien o distinguiven
+    plus-que-perfècte:
+    - auia distinguit
+    - auies distinguit
+    - auie distinguit
+    - auíem distinguit
+    - auíetz distinguit
+    - auien distinguit
+    preterit:
+    - distinguí
+    - distinguís o distinguires
+    - distinguic
+    - distinguírem
+    - distinguíretz
+    - distinguiren
+    preterit anterior:
+    - auí distinguit
+    - auís distinguit
+    - auec distinguit
+    - auérem distinguit
+    - auéretz distinguit
+    - auren distinguit
+    futur:
+    - distinguirè
+    - distinguiràs
+    - distinguirà
+    - distinguiram
+    - distinguiratz
+    - distinguiràn
+    futur anterior:
+    - aurè distinguit
+    - auràs distinguit
+    - aurà distinguit
+    - aurem distinguit
+    - auretz distinguit
+    - auràn distinguit
+  subjunctiu:
+    present:
+    - distinguiria
+    - distinguiries
+    - distinguirie
+    - distinguiríem
+    - distinguiríetz
+    - distinguirien
+    passat compausat:
+    - auria distinguit
+    - auries distinguit
+    - aurie distinguit
+    - auríem distinguit
+    - auríetz distinguit
+    - aurien distinguit
+  imperatiu:
+    present:
+    - distinguisca
+    - distinguisques
+    - distinguisque
+    - distinguigam
+    - distinguigatz
+    - distinguisquen
+    passat compausat:
+    - aja distinguit
+    - ages distinguit
+    - age distinguit
+    - ajam distinguit
+    - ajatz distinguit
+    - agen distinguit
+    imperfècte:
+    - distinguissa
+    - distinguisses
+    - distinguisse
+    - distinguíssem
+    - distinguíssetz
+    - distinguissen
+    plus-que-perfècte:
+    - auessa distinguit
+    - auesses distinguit
+    - auesse distinguit
+    - auéssem distinguit
+    - auéssetz distinguit
+    - auessen distinguit
+notes: ''

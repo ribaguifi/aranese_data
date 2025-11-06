@@ -1,0 +1,105 @@
+verb: reabilitar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - reabiliti
+    - reabilites
+    - reabilite
+    - reabilitam
+    - reabilitatz
+    - reabiliten
+    passat compausat:
+    - è reabilitat
+    - as reabilitat
+    - a reabilitat
+    - auem reabilitat
+    - auetz reabilitat
+    - an reabilitat
+    imperfècte:
+    - reabilitaua o reabilitava
+    - reabilitaues o reabilitaves
+    - reabilitaue o reabilitave
+    - reabilitàuem o reabilitàvem
+    - reabilitàuetz o reabilitàvetz
+    - reabilitauen o reabilitaven
+    plus-que-perfècte:
+    - auia reabilitat
+    - auies reabilitat
+    - auie reabilitat
+    - auíem reabilitat
+    - auíetz reabilitat
+    - auien reabilitat
+    preterit:
+    - reabilitè
+    - reabilitès o reabilitères
+    - reabilitèc
+    - reabilitèrem
+    - reabilitèretz
+    - reabilitèren
+    preterit anterior:
+    - auí reabilitat
+    - auís reabilitat
+    - auec reabilitat
+    - auérem reabilitat
+    - auéretz reabilitat
+    - auren reabilitat
+    futur:
+    - reabilitarè
+    - reabilitaràs
+    - reabilitarà
+    - reabilitaram
+    - reabilitaratz
+    - reabilitaràn
+    futur anterior:
+    - aurè reabilitat
+    - auràs reabilitat
+    - aurà reabilitat
+    - aurem reabilitat
+    - auretz reabilitat
+    - auràn reabilitat
+  subjunctiu:
+    present:
+    - reabilitaria
+    - reabilitaries
+    - reabilitarie
+    - reabilitaríem
+    - reabilitaríetz
+    - reabilitarien
+    passat compausat:
+    - auria reabilitat
+    - auries reabilitat
+    - aurie reabilitat
+    - auríem reabilitat
+    - auríetz reabilitat
+    - aurien reabilitat
+  imperatiu:
+    present:
+    - reabilita
+    - reabilites
+    - reabilite
+    - reabilitem
+    - reabilitetz
+    - reabiliten
+    passat compausat:
+    - aja reabilitat
+    - ages reabilitat
+    - age reabilitat
+    - ajam reabilitat
+    - ajatz reabilitat
+    - agen reabilitat
+    imperfècte:
+    - reabilitèssa
+    - reabilitèsses
+    - reabilitèsse
+    - reabilitèssem
+    - reabilitèssetz
+    - reabilitèssen
+    plus-que-perfècte:
+    - auessa reabilitat
+    - auesses reabilitat
+    - auesse reabilitat
+    - auéssem reabilitat
+    - auéssetz reabilitat
+    - auessen reabilitat
+notes: ''

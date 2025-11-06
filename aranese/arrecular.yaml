@@ -1,0 +1,105 @@
+verb: arrecular
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - arreculi
+    - arrecules
+    - arrecule
+    - arreculam
+    - arreculatz
+    - arreculen
+    passat compausat:
+    - è arreculat
+    - as arreculat
+    - a arreculat
+    - auem arreculat
+    - auetz arreculat
+    - an arreculat
+    imperfècte:
+    - arreculaua o arreculava
+    - arreculaues o arreculaves
+    - arreculaue o arreculave
+    - arreculàuem o arreculàvem
+    - arreculàuetz o arreculàvetz
+    - arreculauen o arreculaven
+    plus-que-perfècte:
+    - auia arreculat
+    - auies arreculat
+    - auie arreculat
+    - auíem arreculat
+    - auíetz arreculat
+    - auien arreculat
+    preterit:
+    - arreculè
+    - arreculès o arreculères
+    - arreculèc
+    - arreculèrem
+    - arreculèretz
+    - arreculèren
+    preterit anterior:
+    - auí arreculat
+    - auís arreculat
+    - auec arreculat
+    - auérem arreculat
+    - auéretz arreculat
+    - auren arreculat
+    futur:
+    - arrecularè
+    - arrecularàs
+    - arrecularà
+    - arrecularam
+    - arrecularatz
+    - arrecularàn
+    futur anterior:
+    - aurè arreculat
+    - auràs arreculat
+    - aurà arreculat
+    - aurem arreculat
+    - auretz arreculat
+    - auràn arreculat
+  subjunctiu:
+    present:
+    - arrecularia
+    - arrecularies
+    - arrecularie
+    - arrecularíem
+    - arrecularíetz
+    - arrecularien
+    passat compausat:
+    - auria arreculat
+    - auries arreculat
+    - aurie arreculat
+    - auríem arreculat
+    - auríetz arreculat
+    - aurien arreculat
+  imperatiu:
+    present:
+    - arrecula
+    - arrecules
+    - arrecule
+    - arreculem
+    - arreculetz
+    - arreculen
+    passat compausat:
+    - aja arreculat
+    - ages arreculat
+    - age arreculat
+    - ajam arreculat
+    - ajatz arreculat
+    - agen arreculat
+    imperfècte:
+    - arreculèssa
+    - arreculèsses
+    - arreculèsse
+    - arreculèssem
+    - arreculèssetz
+    - arreculèssen
+    plus-que-perfècte:
+    - auessa arreculat
+    - auesses arreculat
+    - auesse arreculat
+    - auéssem arreculat
+    - auéssetz arreculat
+    - auessen arreculat
+notes: ''

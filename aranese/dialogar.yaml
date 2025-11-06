@@ -1,0 +1,105 @@
+verb: dialogar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - dialògui
+    - dialògues
+    - dialògue
+    - dialogam
+    - dialogatz
+    - dialòguen
+    passat compausat:
+    - è dialogat
+    - as dialogat
+    - a dialogat
+    - auem dialogat
+    - auetz dialogat
+    - an dialogat
+    imperfècte:
+    - dialogaua o dialogava
+    - dialogaues o dialogaves
+    - dialogaue o dialogave
+    - dialogàuem o dialogàvem
+    - dialogàuetz o dialogàvetz
+    - dialogauen o dialogaven
+    plus-que-perfècte:
+    - auia dialogat
+    - auies dialogat
+    - auie dialogat
+    - auíem dialogat
+    - auíetz dialogat
+    - auien dialogat
+    preterit:
+    - dialoguè
+    - dialoguès o dialoguères
+    - dialoguèc
+    - dialoguèm
+    - dialoguètz
+    - dialoguèren
+    preterit anterior:
+    - auí dialogat
+    - auís dialogat
+    - auec dialogat
+    - auérem dialogat
+    - auéretz dialogat
+    - auren dialogat
+    futur:
+    - dialogarè
+    - dialogaràs
+    - dialogarà
+    - dialogaram
+    - dialogaratz
+    - dialogaràn
+    futur anterior:
+    - aurè dialogat
+    - auràs dialogat
+    - aurà dialogat
+    - aurem dialogat
+    - auretz dialogat
+    - auràn dialogat
+  subjunctiu:
+    present:
+    - dialogaria
+    - dialogaries
+    - dialogarie
+    - dialogaríem
+    - dialogaríetz
+    - dialogarien
+    passat compausat:
+    - auria dialogat
+    - auries dialogat
+    - aurie dialogat
+    - auríem dialogat
+    - auríetz dialogat
+    - aurien dialogat
+  imperatiu:
+    present:
+    - dialòga
+    - dialògues
+    - dialògue
+    - dialoguem
+    - dialoguetz
+    - dialòguen
+    passat compausat:
+    - aja dialogat
+    - ages dialogat
+    - age dialogat
+    - ajam dialogat
+    - ajatz dialogat
+    - agen dialogat
+    imperfècte:
+    - dialoguèssa
+    - dialoguèsses
+    - dialoguèsse
+    - dialoguèssem
+    - dialoguèssetz
+    - dialoguèssen
+    plus-que-perfècte:
+    - auessa dialogat
+    - auesses dialogat
+    - auesse dialogat
+    - auéssem dialogat
+    - auéssetz dialogat
+    - auessen dialogat
+notes: ''

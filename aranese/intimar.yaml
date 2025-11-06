@@ -1,0 +1,105 @@
+verb: intimar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - intimi
+    - intimes
+    - intime
+    - intimam
+    - intimatz
+    - intimen
+    passat compausat:
+    - è intimat
+    - as intimat
+    - a intimat
+    - auem intimat
+    - auetz intimat
+    - an intimat
+    imperfècte:
+    - intimaua o intimava
+    - intimaues o intimaves
+    - intimaue o intimave
+    - intimàuem o intimàvem
+    - intimàuetz o intimàvetz
+    - intimauen o intimaven
+    plus-que-perfècte:
+    - auia intimat
+    - auies intimat
+    - auie intimat
+    - auíem intimat
+    - auíetz intimat
+    - auien intimat
+    preterit:
+    - intimè
+    - intimès o intimères
+    - intimèc
+    - intimèrem
+    - intimèretz
+    - intimèren
+    preterit anterior:
+    - auí intimat
+    - auís intimat
+    - auec intimat
+    - auérem intimat
+    - auéretz intimat
+    - auren intimat
+    futur:
+    - intimarè
+    - intimaràs
+    - intimarà
+    - intimaram
+    - intimaratz
+    - intimaràn
+    futur anterior:
+    - aurè intimat
+    - auràs intimat
+    - aurà intimat
+    - aurem intimat
+    - auretz intimat
+    - auràn intimat
+  subjunctiu:
+    present:
+    - intimaria
+    - intimaries
+    - intimarie
+    - intimaríem
+    - intimaríetz
+    - intimarien
+    passat compausat:
+    - auria intimat
+    - auries intimat
+    - aurie intimat
+    - auríem intimat
+    - auríetz intimat
+    - aurien intimat
+  imperatiu:
+    present:
+    - intima
+    - intimes
+    - intime
+    - intimem
+    - intimetz
+    - intimen
+    passat compausat:
+    - aja intimat
+    - ages intimat
+    - age intimat
+    - ajam intimat
+    - ajatz intimat
+    - agen intimat
+    imperfècte:
+    - intimèssa
+    - intimèsses
+    - intimèsse
+    - intimèssem
+    - intimèssetz
+    - intimèssen
+    plus-que-perfècte:
+    - auessa intimat
+    - auesses intimat
+    - auesse intimat
+    - auéssem intimat
+    - auéssetz intimat
+    - auessen intimat
+notes: ''

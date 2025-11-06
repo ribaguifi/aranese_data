@@ -1,0 +1,105 @@
+verb: enonciar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - enóncii
+    - enóncies
+    - enóncie
+    - enonciam
+    - enonciatz
+    - enóncien
+    passat compausat:
+    - è enonciat
+    - as enonciat
+    - a enonciat
+    - auem enonciat
+    - auetz enonciat
+    - an enonciat
+    imperfècte:
+    - enonciaua o enonciava
+    - enonciaues o enonciaves
+    - enonciaue o enonciave
+    - enonciàuem o enonciàvem
+    - enonciàuetz o enonciàvetz
+    - enonciauen o enonciaven
+    plus-que-perfècte:
+    - auia enonciat
+    - auies enonciat
+    - auie enonciat
+    - auíem enonciat
+    - auíetz enonciat
+    - auien enonciat
+    preterit:
+    - enonciè
+    - enonciès o enoncières
+    - enoncièc
+    - enoncièrem
+    - enoncièretz
+    - enoncièren
+    preterit anterior:
+    - auí enonciat
+    - auís enonciat
+    - auec enonciat
+    - auérem enonciat
+    - auéretz enonciat
+    - auren enonciat
+    futur:
+    - enonciarè
+    - enonciaràs
+    - enonciarà
+    - enonciaram
+    - enonciaratz
+    - enonciaràn
+    futur anterior:
+    - aurè enonciat
+    - auràs enonciat
+    - aurà enonciat
+    - aurem enonciat
+    - auretz enonciat
+    - auràn enonciat
+  subjunctiu:
+    present:
+    - enonciaria
+    - enonciaries
+    - enonciarie
+    - enonciaríem
+    - enonciaríetz
+    - enonciarien
+    passat compausat:
+    - auria enonciat
+    - auries enonciat
+    - aurie enonciat
+    - auríem enonciat
+    - auríetz enonciat
+    - aurien enonciat
+  imperatiu:
+    present:
+    - enóncia
+    - enóncies
+    - enóncie
+    - enonciem
+    - enoncietz
+    - enóncien
+    passat compausat:
+    - aja enonciat
+    - ages enonciat
+    - age enonciat
+    - ajam enonciat
+    - ajatz enonciat
+    - agen enonciat
+    imperfècte:
+    - enoncièssa
+    - enoncièsses
+    - enoncièsse
+    - enoncièssem
+    - enoncièssetz
+    - enoncièssen
+    plus-que-perfècte:
+    - auessa enonciat
+    - auesses enonciat
+    - auesse enonciat
+    - auéssem enonciat
+    - auéssetz enonciat
+    - auessen enonciat
+notes: ''

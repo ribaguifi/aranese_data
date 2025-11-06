@@ -1,0 +1,105 @@
+verb: bordonejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - bordonegi
+    - bordoneges
+    - bordonege
+    - bordonejam
+    - bordonejatz
+    - bordonegen
+    passat compausat:
+    - è bordonejat
+    - as bordonejat
+    - a bordonejat
+    - auem bordonejat
+    - auetz bordonejat
+    - an bordonejat
+    imperfècte:
+    - bordonejaua o bordonejava
+    - bordonejaues o bordonejaves
+    - bordonejaue o bordonejave
+    - bordonejàuem o bordonejàvem
+    - bordonejàuetz o bordonejàvetz
+    - bordonejauen o bordonejaven
+    plus-que-perfècte:
+    - auia bordonejat
+    - auies bordonejat
+    - auie bordonejat
+    - auíem bordonejat
+    - auíetz bordonejat
+    - auien bordonejat
+    preterit:
+    - bordonegè
+    - bordonegès o bordonegères
+    - bordonegèc
+    - bordonegèrem
+    - bordonegèretz
+    - bordonegèren
+    preterit anterior:
+    - auí bordonejat
+    - auís bordonejat
+    - auec bordonejat
+    - auérem bordonejat
+    - auéretz bordonejat
+    - auren bordonejat
+    futur:
+    - bordonejarè
+    - bordonejaràs
+    - bordonejarà
+    - bordonejaram
+    - bordonejaratz
+    - bordonejaràn
+    futur anterior:
+    - aurè bordonejat
+    - auràs bordonejat
+    - aurà bordonejat
+    - aurem bordonejat
+    - auretz bordonejat
+    - auràn bordonejat
+  subjunctiu:
+    present:
+    - bordonejaria
+    - bordonejaries
+    - bordonejarie
+    - bordonejaríem
+    - bordonejaríetz
+    - bordonejarien
+    passat compausat:
+    - auria bordonejat
+    - auries bordonejat
+    - aurie bordonejat
+    - auríem bordonejat
+    - auríetz bordonejat
+    - aurien bordonejat
+  imperatiu:
+    present:
+    - bordoneja
+    - bordoneges
+    - bordonege
+    - bordonegem
+    - bordonegetz
+    - bordonegen
+    passat compausat:
+    - aja bordonejat
+    - ages bordonejat
+    - age bordonejat
+    - ajam bordonejat
+    - ajatz bordonejat
+    - agen bordonejat
+    imperfècte:
+    - bordonegèssa
+    - bordonegèsses
+    - bordonegèsse
+    - bordonegèssem
+    - bordonegèssetz
+    - bordonegèssen
+    plus-que-perfècte:
+    - auessa bordonejat
+    - auesses bordonejat
+    - auesse bordonejat
+    - auéssem bordonejat
+    - auéssetz bordonejat
+    - auessen bordonejat
+notes: ''

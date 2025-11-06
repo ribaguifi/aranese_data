@@ -1,0 +1,105 @@
+verb: froncir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - froncisqui
+    - froncisses
+    - froncís
+    - froncim
+    - froncitz
+    - froncissen
+    passat compausat:
+    - è froncit
+    - as froncit
+    - a froncit
+    - auem froncit
+    - auetz froncit
+    - an froncit
+    imperfècte:
+    - froncia o fronciva
+    - froncies o froncives
+    - froncie o froncive
+    - froncíem o froncívem
+    - froncíetz o froncívetz
+    - froncien o fronciven
+    plus-que-perfècte:
+    - auia froncit
+    - auies froncit
+    - auie froncit
+    - auíem froncit
+    - auíetz froncit
+    - auien froncit
+    preterit:
+    - froncí
+    - froncís o froncires
+    - froncic
+    - froncírem
+    - froncíretz
+    - fronciren
+    preterit anterior:
+    - auí froncit
+    - auís froncit
+    - auec froncit
+    - auérem froncit
+    - auéretz froncit
+    - auren froncit
+    futur:
+    - froncirè
+    - fronciràs
+    - froncirà
+    - fronciram
+    - fronciratz
+    - fronciràn
+    futur anterior:
+    - aurè froncit
+    - auràs froncit
+    - aurà froncit
+    - aurem froncit
+    - auretz froncit
+    - auràn froncit
+  subjunctiu:
+    present:
+    - fronciria
+    - fronciries
+    - froncirie
+    - fronciríem
+    - fronciríetz
+    - froncirien
+    passat compausat:
+    - auria froncit
+    - auries froncit
+    - aurie froncit
+    - auríem froncit
+    - auríetz froncit
+    - aurien froncit
+  imperatiu:
+    present:
+    - froncisca
+    - froncisques
+    - froncisque
+    - froncigam
+    - froncigatz
+    - froncisquen
+    passat compausat:
+    - aja froncit
+    - ages froncit
+    - age froncit
+    - ajam froncit
+    - ajatz froncit
+    - agen froncit
+    imperfècte:
+    - froncissa
+    - froncisses
+    - froncisse
+    - froncíssem
+    - froncíssetz
+    - froncissen
+    plus-que-perfècte:
+    - auessa froncit
+    - auesses froncit
+    - auesse froncit
+    - auéssem froncit
+    - auéssetz froncit
+    - auessen froncit
+notes: ''

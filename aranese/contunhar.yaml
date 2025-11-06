@@ -1,0 +1,105 @@
+verb: contunhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - contunhi
+    - contunhes
+    - contunhe
+    - contunham
+    - contunhatz
+    - contunhen
+    passat compausat:
+    - è contunhat
+    - as contunhat
+    - a contunhat
+    - auem contunhat
+    - auetz contunhat
+    - an contunhat
+    imperfècte:
+    - contunhaua o contunhava
+    - contunhaues o contunhaves
+    - contunhaue o contunhave
+    - contunhàuem o contunhàvem
+    - contunhàuetz o contunhàvetz
+    - contunhauen o contunhaven
+    plus-que-perfècte:
+    - auia contunhat
+    - auies contunhat
+    - auie contunhat
+    - auíem contunhat
+    - auíetz contunhat
+    - auien contunhat
+    preterit:
+    - contunhè
+    - contunhès o contunhères
+    - contunhèc
+    - contunhèrem
+    - contunhèretz
+    - contunhèren
+    preterit anterior:
+    - auí contunhat
+    - auís contunhat
+    - auec contunhat
+    - auérem contunhat
+    - auéretz contunhat
+    - auren contunhat
+    futur:
+    - contunharè
+    - contunharàs
+    - contunharà
+    - contunharam
+    - contunharatz
+    - contunharàn
+    futur anterior:
+    - aurè contunhat
+    - auràs contunhat
+    - aurà contunhat
+    - aurem contunhat
+    - auretz contunhat
+    - auràn contunhat
+  subjunctiu:
+    present:
+    - contunharia
+    - contunharies
+    - contunharie
+    - contunharíem
+    - contunharíetz
+    - contunharien
+    passat compausat:
+    - auria contunhat
+    - auries contunhat
+    - aurie contunhat
+    - auríem contunhat
+    - auríetz contunhat
+    - aurien contunhat
+  imperatiu:
+    present:
+    - contunha
+    - contunhes
+    - contunhe
+    - contunhem
+    - contunhetz
+    - contunhen
+    passat compausat:
+    - aja contunhat
+    - ages contunhat
+    - age contunhat
+    - ajam contunhat
+    - ajatz contunhat
+    - agen contunhat
+    imperfècte:
+    - contunhèssa
+    - contunhèsses
+    - contunhèsse
+    - contunhèssem
+    - contunhèssetz
+    - contunhèssen
+    plus-que-perfècte:
+    - auessa contunhat
+    - auesses contunhat
+    - auesse contunhat
+    - auéssem contunhat
+    - auéssetz contunhat
+    - auessen contunhat
+notes: ''

@@ -1,0 +1,105 @@
+verb: conselhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - conselhi
+    - conselhes
+    - conselhe
+    - conselham
+    - conselhatz
+    - conselhen
+    passat compausat:
+    - è conselhat
+    - as conselhat
+    - a conselhat
+    - auem conselhat
+    - auetz conselhat
+    - an conselhat
+    imperfècte:
+    - conselhaua o conselhava
+    - conselhaues o conselhaves
+    - conselhaue o conselhave
+    - conselhàuem o conselhàvem
+    - conselhàuetz o conselhàvetz
+    - conselhauen o conselhaven
+    plus-que-perfècte:
+    - auia conselhat
+    - auies conselhat
+    - auie conselhat
+    - auíem conselhat
+    - auíetz conselhat
+    - auien conselhat
+    preterit:
+    - conselhè
+    - conselhès o conselhères
+    - conselhèc
+    - conselhèrem
+    - conselhèretz
+    - conselhèren
+    preterit anterior:
+    - auí conselhat
+    - auís conselhat
+    - auec conselhat
+    - auérem conselhat
+    - auéretz conselhat
+    - auren conselhat
+    futur:
+    - conselharè
+    - conselharàs
+    - conselharà
+    - conselharam
+    - conselharatz
+    - conselharàn
+    futur anterior:
+    - aurè conselhat
+    - auràs conselhat
+    - aurà conselhat
+    - aurem conselhat
+    - auretz conselhat
+    - auràn conselhat
+  subjunctiu:
+    present:
+    - conselharia
+    - conselharies
+    - conselharie
+    - conselharíem
+    - conselharíetz
+    - conselharien
+    passat compausat:
+    - auria conselhat
+    - auries conselhat
+    - aurie conselhat
+    - auríem conselhat
+    - auríetz conselhat
+    - aurien conselhat
+  imperatiu:
+    present:
+    - conselha
+    - conselhes
+    - conselhe
+    - conselhem
+    - conselhetz
+    - conselhen
+    passat compausat:
+    - aja conselhat
+    - ages conselhat
+    - age conselhat
+    - ajam conselhat
+    - ajatz conselhat
+    - agen conselhat
+    imperfècte:
+    - conselhèssa
+    - conselhèsses
+    - conselhèsse
+    - conselhèssem
+    - conselhèssetz
+    - conselhèssen
+    plus-que-perfècte:
+    - auessa conselhat
+    - auesses conselhat
+    - auesse conselhat
+    - auéssem conselhat
+    - auéssetz conselhat
+    - auessen conselhat
+notes: ''

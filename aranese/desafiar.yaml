@@ -1,0 +1,105 @@
+verb: desafiar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desafii
+    - desafies
+    - desafie
+    - desafiam
+    - desafiatz
+    - desafien
+    passat compausat:
+    - è desafiat
+    - as desafiat
+    - a desafiat
+    - auem desafiat
+    - auetz desafiat
+    - an desafiat
+    imperfècte:
+    - desafiaua o desafiava
+    - desafiaues o desafiaves
+    - desafiaue o desafiave
+    - desafiàuem o desafiàvem
+    - desafiàuetz o desafiàvetz
+    - desafiauen o desafiaven
+    plus-que-perfècte:
+    - auia desafiat
+    - auies desafiat
+    - auie desafiat
+    - auíem desafiat
+    - auíetz desafiat
+    - auien desafiat
+    preterit:
+    - desafiè
+    - desafiès o desafières
+    - desafièc
+    - desafièrem
+    - desafièretz
+    - desafièren
+    preterit anterior:
+    - auí desafiat
+    - auís desafiat
+    - auec desafiat
+    - auérem desafiat
+    - auéretz desafiat
+    - auren desafiat
+    futur:
+    - desafiarè
+    - desafiaràs
+    - desafiarà
+    - desafiaram
+    - desafiaratz
+    - desafiaràn
+    futur anterior:
+    - aurè desafiat
+    - auràs desafiat
+    - aurà desafiat
+    - aurem desafiat
+    - auretz desafiat
+    - auràn desafiat
+  subjunctiu:
+    present:
+    - desafiaria
+    - desafiaries
+    - desafiarie
+    - desafiaríem
+    - desafiaríetz
+    - desafiarien
+    passat compausat:
+    - auria desafiat
+    - auries desafiat
+    - aurie desafiat
+    - auríem desafiat
+    - auríetz desafiat
+    - aurien desafiat
+  imperatiu:
+    present:
+    - desafia
+    - desafies
+    - desafie
+    - desafiem
+    - desafietz
+    - desafien
+    passat compausat:
+    - aja desafiat
+    - ages desafiat
+    - age desafiat
+    - ajam desafiat
+    - ajatz desafiat
+    - agen desafiat
+    imperfècte:
+    - desafièssa
+    - desafièsses
+    - desafièsse
+    - desafièssem
+    - desafièssetz
+    - desafièssen
+    plus-que-perfècte:
+    - auessa desafiat
+    - auesses desafiat
+    - auesse desafiat
+    - auéssem desafiat
+    - auéssetz desafiat
+    - auessen desafiat
+notes: ''

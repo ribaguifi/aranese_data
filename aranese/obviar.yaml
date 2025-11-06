@@ -1,0 +1,105 @@
+verb: obviar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - obvii
+    - obvies
+    - obvie
+    - obviam
+    - obviatz
+    - obvien
+    passat compausat:
+    - è obviat
+    - as obviat
+    - a obviat
+    - auem obviat
+    - auetz obviat
+    - an obviat
+    imperfècte:
+    - obviaua o obviava
+    - obviaues o obviaves
+    - obviaue o obviave
+    - obviàuem o obviàvem
+    - obviàuetz o obviàvetz
+    - obviauen o obviaven
+    plus-que-perfècte:
+    - auia obviat
+    - auies obviat
+    - auie obviat
+    - auíem obviat
+    - auíetz obviat
+    - auien obviat
+    preterit:
+    - obviè
+    - obviès o obvières
+    - obvièc
+    - obvièrem
+    - obvièretz
+    - obvièren
+    preterit anterior:
+    - auí obviat
+    - auís obviat
+    - auec obviat
+    - auérem obviat
+    - auéretz obviat
+    - auren obviat
+    futur:
+    - obviarè
+    - obviaràs
+    - obviarà
+    - obviaram
+    - obviaratz
+    - obviaràn
+    futur anterior:
+    - aurè obviat
+    - auràs obviat
+    - aurà obviat
+    - aurem obviat
+    - auretz obviat
+    - auràn obviat
+  subjunctiu:
+    present:
+    - obviaria
+    - obviaries
+    - obviarie
+    - obviaríem
+    - obviaríetz
+    - obviarien
+    passat compausat:
+    - auria obviat
+    - auries obviat
+    - aurie obviat
+    - auríem obviat
+    - auríetz obviat
+    - aurien obviat
+  imperatiu:
+    present:
+    - obvia
+    - obvies
+    - obvie
+    - obviem
+    - obvietz
+    - obvien
+    passat compausat:
+    - aja obviat
+    - ages obviat
+    - age obviat
+    - ajam obviat
+    - ajatz obviat
+    - agen obviat
+    imperfècte:
+    - obvièssa
+    - obvièsses
+    - obvièsse
+    - obvièssem
+    - obvièssetz
+    - obvièssen
+    plus-que-perfècte:
+    - auessa obviat
+    - auesses obviat
+    - auesse obviat
+    - auéssem obviat
+    - auéssetz obviat
+    - auessen obviat
+notes: ''

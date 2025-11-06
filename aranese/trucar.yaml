@@ -1,0 +1,105 @@
+verb: trucar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - truqui
+    - truques
+    - truque
+    - trucam
+    - trucatz
+    - truquen
+    passat compausat:
+    - è trucat
+    - as trucat
+    - a trucat
+    - auem trucat
+    - auetz trucat
+    - an trucat
+    imperfècte:
+    - trucaua o trucava
+    - trucaues o trucaves
+    - trucaue o trucave
+    - trucàuem o trucàvem
+    - trucàuetz o trucàvetz
+    - trucauen o trucaven
+    plus-que-perfècte:
+    - auia trucat
+    - auies trucat
+    - auie trucat
+    - auíem trucat
+    - auíetz trucat
+    - auien trucat
+    preterit:
+    - truquè
+    - truquès o truquères
+    - truquèc
+    - truquèrem
+    - truquèretz
+    - truquèren
+    preterit anterior:
+    - auí trucat
+    - auís trucat
+    - auec trucat
+    - auérem trucat
+    - auéretz trucat
+    - auren trucat
+    futur:
+    - trucarè
+    - trucaràs
+    - trucarà
+    - trucaram
+    - trucaratz
+    - trucaràn
+    futur anterior:
+    - aurè trucat
+    - auràs trucat
+    - aurà trucat
+    - aurem trucat
+    - auretz trucat
+    - auràn trucat
+  subjunctiu:
+    present:
+    - trucaria
+    - trucaries
+    - trucarie
+    - trucaríem
+    - trucaríetz
+    - trucarien
+    passat compausat:
+    - auria trucat
+    - auries trucat
+    - aurie trucat
+    - auríem trucat
+    - auríetz trucat
+    - aurien trucat
+  imperatiu:
+    present:
+    - truca
+    - truques
+    - truque
+    - truquem
+    - truquetz
+    - truquen
+    passat compausat:
+    - aja trucat
+    - ages trucat
+    - age trucat
+    - ajam trucat
+    - ajatz trucat
+    - agen trucat
+    imperfècte:
+    - truquèssa
+    - truquèsses
+    - truquèsse
+    - truquèssem
+    - truquèssetz
+    - truquèssen
+    plus-que-perfècte:
+    - auessa trucat
+    - auesses trucat
+    - auesse trucat
+    - auéssem trucat
+    - auéssetz trucat
+    - auessen trucat
+notes: ''

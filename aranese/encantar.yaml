@@ -1,0 +1,105 @@
+verb: encantar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - encanti
+    - encantes
+    - encante
+    - encantam
+    - encantatz
+    - encanten
+    passat compausat:
+    - è encantat
+    - as encantat
+    - a encantat
+    - auem encantat
+    - auetz encantat
+    - an encantat
+    imperfècte:
+    - encantaua o encantava
+    - encantaues o encantaves
+    - encantaue o encantave
+    - encantàuem o encantàvem
+    - encantàuetz o encantàvetz
+    - encantauen o encantaven
+    plus-que-perfècte:
+    - auia encantat
+    - auies encantat
+    - auie encantat
+    - auíem encantat
+    - auíetz encantat
+    - auien encantat
+    preterit:
+    - encantè
+    - encantès o encantères
+    - encantèc
+    - encantèrem
+    - encantèretz
+    - encantèren
+    preterit anterior:
+    - auí encantat
+    - auís encantat
+    - auec encantat
+    - auérem encantat
+    - auéretz encantat
+    - auren encantat
+    futur:
+    - encantarè
+    - encantaràs
+    - encantarà
+    - encantaram
+    - encantaratz
+    - encantaràn
+    futur anterior:
+    - aurè encantat
+    - auràs encantat
+    - aurà encantat
+    - aurem encantat
+    - auretz encantat
+    - auràn encantat
+  subjunctiu:
+    present:
+    - encantaria
+    - encantaries
+    - encantarie
+    - encantaríem
+    - encantaríetz
+    - encantarien
+    passat compausat:
+    - auria encantat
+    - auries encantat
+    - aurie encantat
+    - auríem encantat
+    - auríetz encantat
+    - aurien encantat
+  imperatiu:
+    present:
+    - encanta
+    - encantes
+    - encante
+    - encantem
+    - encantetz
+    - encanten
+    passat compausat:
+    - aja encantat
+    - ages encantat
+    - age encantat
+    - ajam encantat
+    - ajatz encantat
+    - agen encantat
+    imperfècte:
+    - encantèssa
+    - encantèsses
+    - encantèsse
+    - encantèssem
+    - encantèssetz
+    - encantèssen
+    plus-que-perfècte:
+    - auessa encantat
+    - auesses encantat
+    - auesse encantat
+    - auéssem encantat
+    - auéssetz encantat
+    - auessen encantat
+notes: ''

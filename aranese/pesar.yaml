@@ -1,0 +1,105 @@
+verb: pesar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pesi
+    - peses
+    - pese
+    - pesam
+    - pesatz
+    - pesen
+    passat compausat:
+    - è pesat
+    - as pesat
+    - a pesat
+    - auem pesat
+    - auetz pesat
+    - an pesat
+    imperfècte:
+    - pesaua o pesava
+    - pesaues o pesaves
+    - pesaue o pesave
+    - pesàuem o pesàvem
+    - pesàuetz o pesàvetz
+    - pesauen o pesaven
+    plus-que-perfècte:
+    - auia pesat
+    - auies pesat
+    - auie pesat
+    - auíem pesat
+    - auíetz pesat
+    - auien pesat
+    preterit:
+    - pesè
+    - pesès o pesères
+    - pesèc
+    - pesèrem
+    - pesèretz
+    - pesèren
+    preterit anterior:
+    - auí pesat
+    - auís pesat
+    - auec pesat
+    - auérem pesat
+    - auéretz pesat
+    - auren pesat
+    futur:
+    - pesarè
+    - pesaràs
+    - pesarà
+    - pesaram
+    - pesaratz
+    - pesaràn
+    futur anterior:
+    - aurè pesat
+    - auràs pesat
+    - aurà pesat
+    - aurem pesat
+    - auretz pesat
+    - auràn pesat
+  subjunctiu:
+    present:
+    - pesaria
+    - pesaries
+    - pesarie
+    - pesaríem
+    - pesaríetz
+    - pesarien
+    passat compausat:
+    - auria pesat
+    - auries pesat
+    - aurie pesat
+    - auríem pesat
+    - auríetz pesat
+    - aurien pesat
+  imperatiu:
+    present:
+    - pesa
+    - peses
+    - pese
+    - pesem
+    - pesetz
+    - pesen
+    passat compausat:
+    - aja pesat
+    - ages pesat
+    - age pesat
+    - ajam pesat
+    - ajatz pesat
+    - agen pesat
+    imperfècte:
+    - pesèssa
+    - pesèsses
+    - pesèsse
+    - pesèssem
+    - pesèssetz
+    - pesèssen
+    plus-que-perfècte:
+    - auessa pesat
+    - auesses pesat
+    - auesse pesat
+    - auéssem pesat
+    - auéssetz pesat
+    - auessen pesat
+notes: ''

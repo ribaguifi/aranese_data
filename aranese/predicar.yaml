@@ -1,0 +1,105 @@
+verb: predicar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - prediqui
+    - prediques
+    - predique
+    - predicam
+    - predicatz
+    - prediquen
+    passat compausat:
+    - è predicat
+    - as predicat
+    - a predicat
+    - auem predicat
+    - auetz predicat
+    - an predicat
+    imperfècte:
+    - predicaua o predicava
+    - predicaues o predicaves
+    - predicaue o predicave
+    - predicàuem o predicàvem
+    - predicàuetz o predicàvetz
+    - predicauen o predicaven
+    plus-que-perfècte:
+    - auia predicat
+    - auies predicat
+    - auie predicat
+    - auíem predicat
+    - auíetz predicat
+    - auien predicat
+    preterit:
+    - prediquè
+    - prediquès o prediquères
+    - prediquèc
+    - prediquèrem
+    - prediquèretz
+    - prediquèren
+    preterit anterior:
+    - auí predicat
+    - auís predicat
+    - auec predicat
+    - auérem predicat
+    - auéretz predicat
+    - auren predicat
+    futur:
+    - predicarè
+    - predicaràs
+    - predicarà
+    - predicaram
+    - predicaratz
+    - predicaràn
+    futur anterior:
+    - aurè predicat
+    - auràs predicat
+    - aurà predicat
+    - aurem predicat
+    - auretz predicat
+    - auràn predicat
+  subjunctiu:
+    present:
+    - predicaria
+    - predicaries
+    - predicarie
+    - predicaríem
+    - predicaríetz
+    - predicarien
+    passat compausat:
+    - auria predicat
+    - auries predicat
+    - aurie predicat
+    - auríem predicat
+    - auríetz predicat
+    - aurien predicat
+  imperatiu:
+    present:
+    - predica
+    - prediques
+    - predique
+    - prediquem
+    - prediquetz
+    - prediquen
+    passat compausat:
+    - aja predicat
+    - ages predicat
+    - age predicat
+    - ajam predicat
+    - ajatz predicat
+    - agen predicat
+    imperfècte:
+    - prediquèssa
+    - prediquèsses
+    - prediquèsse
+    - prediquèssem
+    - prediquèssetz
+    - prediquèssen
+    plus-que-perfècte:
+    - auessa predicat
+    - auesses predicat
+    - auesse predicat
+    - auéssem predicat
+    - auéssetz predicat
+    - auessen predicat
+notes: ''

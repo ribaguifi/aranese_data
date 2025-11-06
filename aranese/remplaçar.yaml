@@ -1,0 +1,105 @@
+verb: remplaçar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - remplaci
+    - remplaces
+    - remplace
+    - remplaçam
+    - remplaçatz
+    - remplacen
+    passat compausat:
+    - è remplaçat
+    - as remplaçat
+    - a remplaçat
+    - auem remplaçat
+    - auetz remplaçat
+    - an remplaçat
+    imperfècte:
+    - remplaçaua o remplaçava
+    - remplaçaues o remplaçaves
+    - remplaçaue o remplaçave
+    - remplaçàuem o remplaçàvem
+    - remplaçàuetz o remplaçàvetz
+    - remplaçauen o remplaçaven
+    plus-que-perfècte:
+    - auia remplaçat
+    - auies remplaçat
+    - auie remplaçat
+    - auíem remplaçat
+    - auíetz remplaçat
+    - auien remplaçat
+    preterit:
+    - remplacè
+    - remplacès o remplacères
+    - remplacèc
+    - remplacèrem
+    - remplacèretz
+    - remplacèren
+    preterit anterior:
+    - auí remplaçat
+    - auís remplaçat
+    - auec remplaçat
+    - auérem remplaçat
+    - auéretz remplaçat
+    - auren remplaçat
+    futur:
+    - remplaçarè
+    - remplaçaràs
+    - remplaçarà
+    - remplaçaram
+    - remplaçaratz
+    - remplaçaràn
+    futur anterior:
+    - aurè remplaçat
+    - auràs remplaçat
+    - aurà remplaçat
+    - aurem remplaçat
+    - auretz remplaçat
+    - auràn remplaçat
+  subjunctiu:
+    present:
+    - remplaçaria
+    - remplaçaries
+    - remplaçarie
+    - remplaçaríem
+    - remplaçaríetz
+    - remplaçarien
+    passat compausat:
+    - auria remplaçat
+    - auries remplaçat
+    - aurie remplaçat
+    - auríem remplaçat
+    - auríetz remplaçat
+    - aurien remplaçat
+  imperatiu:
+    present:
+    - remplaça
+    - remplaces
+    - remplace
+    - remplacem
+    - remplacetz
+    - remplacen
+    passat compausat:
+    - aja remplaçat
+    - ages remplaçat
+    - age remplaçat
+    - ajam remplaçat
+    - ajatz remplaçat
+    - agen remplaçat
+    imperfècte:
+    - remplacèssa
+    - remplacèsses
+    - remplacèsse
+    - remplacèssem
+    - remplacèssetz
+    - remplacèssen
+    plus-que-perfècte:
+    - auessa remplaçat
+    - auesses remplaçat
+    - auesse remplaçat
+    - auéssem remplaçat
+    - auéssetz remplaçat
+    - auessen remplaçat
+notes: ''

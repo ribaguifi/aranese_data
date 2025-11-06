@@ -1,0 +1,105 @@
+verb: intimidar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - intimidi
+    - intimides
+    - intimide
+    - intimidam
+    - intimidatz
+    - intimiden
+    passat compausat:
+    - è intimidat
+    - as intimidat
+    - a intimidat
+    - auem intimidat
+    - auetz intimidat
+    - an intimidat
+    imperfècte:
+    - intimidaua o intimidava
+    - intimidaues o intimidaves
+    - intimidaue o intimidave
+    - intimidàuem o intimidàvem
+    - intimidàuetz o intimidàvetz
+    - intimidauen o intimidaven
+    plus-que-perfècte:
+    - auia intimidat
+    - auies intimidat
+    - auie intimidat
+    - auíem intimidat
+    - auíetz intimidat
+    - auien intimidat
+    preterit:
+    - intimidè
+    - intimidès o intimidères
+    - intimidèc
+    - intimidèrem
+    - intimidèretz
+    - intimidèren
+    preterit anterior:
+    - auí intimidat
+    - auís intimidat
+    - auec intimidat
+    - auérem intimidat
+    - auéretz intimidat
+    - auren intimidat
+    futur:
+    - intimidarè
+    - intimidaràs
+    - intimidarà
+    - intimidaram
+    - intimidaratz
+    - intimidaràn
+    futur anterior:
+    - aurè intimidat
+    - auràs intimidat
+    - aurà intimidat
+    - aurem intimidat
+    - auretz intimidat
+    - auràn intimidat
+  subjunctiu:
+    present:
+    - intimidaria
+    - intimidaries
+    - intimidarie
+    - intimidaríem
+    - intimidaríetz
+    - intimidarien
+    passat compausat:
+    - auria intimidat
+    - auries intimidat
+    - aurie intimidat
+    - auríem intimidat
+    - auríetz intimidat
+    - aurien intimidat
+  imperatiu:
+    present:
+    - intimida
+    - intimides
+    - intimide
+    - intimidem
+    - intimidetz
+    - intimiden
+    passat compausat:
+    - aja intimidat
+    - ages intimidat
+    - age intimidat
+    - ajam intimidat
+    - ajatz intimidat
+    - agen intimidat
+    imperfècte:
+    - intimidèssa
+    - intimidèsses
+    - intimidèsse
+    - intimidèssem
+    - intimidèssetz
+    - intimidèssen
+    plus-que-perfècte:
+    - auessa intimidat
+    - auesses intimidat
+    - auesse intimidat
+    - auéssem intimidat
+    - auéssetz intimidat
+    - auessen intimidat
+notes: ''

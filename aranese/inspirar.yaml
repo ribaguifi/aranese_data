@@ -1,0 +1,105 @@
+verb: inspirar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - inspiri
+    - inspires
+    - inspire
+    - inspiram
+    - inspiratz
+    - inspiren
+    passat compausat:
+    - è inspirat
+    - as inspirat
+    - a inspirat
+    - auem inspirat
+    - auetz inspirat
+    - an inspirat
+    imperfècte:
+    - inspiraua o inspirava
+    - inspiraues o inspiraves
+    - inspiraue o inspirave
+    - inspiràuem o inspiràvem
+    - inspiràuetz o inspiràvetz
+    - inspirauen o inspiraven
+    plus-que-perfècte:
+    - auia inspirat
+    - auies inspirat
+    - auie inspirat
+    - auíem inspirat
+    - auíetz inspirat
+    - auien inspirat
+    preterit:
+    - inspirè
+    - inspirès o inspirères
+    - inspirèc
+    - inspirèrem
+    - inspirèretz
+    - inspirèren
+    preterit anterior:
+    - auí inspirat
+    - auís inspirat
+    - auec inspirat
+    - auérem inspirat
+    - auéretz inspirat
+    - auren inspirat
+    futur:
+    - inspirarè
+    - inspiraràs
+    - inspirarà
+    - inspiraram
+    - inspiraratz
+    - inspiraràn
+    futur anterior:
+    - aurè inspirat
+    - auràs inspirat
+    - aurà inspirat
+    - aurem inspirat
+    - auretz inspirat
+    - auràn inspirat
+  subjunctiu:
+    present:
+    - inspiraria
+    - inspiraries
+    - inspirarie
+    - inspiraríem
+    - inspiraríetz
+    - inspirarien
+    passat compausat:
+    - auria inspirat
+    - auries inspirat
+    - aurie inspirat
+    - auríem inspirat
+    - auríetz inspirat
+    - aurien inspirat
+  imperatiu:
+    present:
+    - inspira
+    - inspires
+    - inspire
+    - inspirem
+    - inspiretz
+    - inspiren
+    passat compausat:
+    - aja inspirat
+    - ages inspirat
+    - age inspirat
+    - ajam inspirat
+    - ajatz inspirat
+    - agen inspirat
+    imperfècte:
+    - inspirèssa
+    - inspirèsses
+    - inspirèsse
+    - inspirèssem
+    - inspirèssetz
+    - inspirèssen
+    plus-que-perfècte:
+    - auessa inspirat
+    - auesses inspirat
+    - auesse inspirat
+    - auéssem inspirat
+    - auéssetz inspirat
+    - auessen inspirat
+notes: ''

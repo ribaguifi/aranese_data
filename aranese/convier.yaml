@@ -1,0 +1,105 @@
+verb: convier
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - convengui
+    - convies
+    - conven o convie
+    - conviem o convenguem
+    - convietz o convenguetz
+    - convien
+    passat compausat:
+    - è convengut
+    - as convengut
+    - a convengut
+    - auem convengut
+    - auetz convengut
+    - an convengut
+    imperfècte:
+    - convieja o convenguia o convieva
+    - convieges o convenguies o convieves
+    - conviege o convenguie o convieve
+    - conviégem o convenguíem o conviévem
+    - conviégetz o convenguíetz o conviévetz
+    - conviegen o convenguien o convieven
+    plus-que-perfècte:
+    - auia convengut
+    - auies convengut
+    - auie convengut
+    - auíem convengut
+    - auíetz convengut
+    - auien convengut
+    preterit:
+    - convenguí
+    - convenguís o convengueres
+    - convenguec
+    - convenguérem
+    - convenguéretz
+    - convengueren
+    preterit anterior:
+    - auí convengut
+    - auís convengut
+    - auec convengut
+    - auérem convengut
+    - auéretz convengut
+    - auren convengut
+    futur:
+    - convierè
+    - convieràs
+    - convierà
+    - convieram
+    - convieratz
+    - convieràn
+    futur anterior:
+    - aurè convengut
+    - auràs convengut
+    - aurà convengut
+    - aurem convengut
+    - auretz convengut
+    - auràn convengut
+  subjunctiu:
+    present:
+    - convieria
+    - convieries
+    - convierie
+    - convieríem
+    - convieríetz
+    - convierien
+    passat compausat:
+    - auria convengut
+    - auries convengut
+    - aurie convengut
+    - auríem convengut
+    - auríetz convengut
+    - aurien convengut
+  imperatiu:
+    present:
+    - convenga
+    - convengues
+    - convengue
+    - convengam o convenguésquem
+    - convengatz o convenguésquetz
+    - convenguen
+    passat compausat:
+    - aja convengut
+    - ages convengut
+    - age convengut
+    - ajam convengut
+    - ajatz convengut
+    - agen convengut
+    imperfècte:
+    - convenguessa
+    - convenguesses
+    - convenguesse
+    - convenguéssem
+    - convenguéssetz
+    - convenguessen
+    plus-que-perfècte:
+    - auessa convengut
+    - auesses convengut
+    - auesse convengut
+    - auéssem convengut
+    - auéssetz convengut
+    - auessen convengut
+notes: ''

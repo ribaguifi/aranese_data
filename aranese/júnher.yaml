@@ -1,0 +1,105 @@
+verb: júnher
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - junhi
+    - junhes
+    - junh
+    - junhem
+    - junhetz
+    - junhen
+    passat compausat:
+    - è junhut
+    - as junhut
+    - a junhut
+    - auem junhut
+    - auetz junhut
+    - an junhut
+    imperfècte:
+    - junhia o junheva
+    - junhies o junheves
+    - junhie o junheve
+    - junhíem o junhévem
+    - junhíetz o junhévetz
+    - junhien o junheven
+    plus-que-perfècte:
+    - auia junhut
+    - auies junhut
+    - auie junhut
+    - auíem junhut
+    - auíetz junhut
+    - auien junhut
+    preterit:
+    - junhí
+    - junhís o junheres
+    - junhec
+    - junhérem
+    - junhéretz
+    - junhéren
+    preterit anterior:
+    - auí junhut
+    - auís junhut
+    - auec junhut
+    - auérem junhut
+    - auéretz junhut
+    - auren junhut
+    futur:
+    - junherè
+    - junheràs
+    - junherà
+    - junheram
+    - junheratz
+    - junheràn
+    futur anterior:
+    - aurè junhut
+    - auràs junhut
+    - aurà junhut
+    - aurem junhut
+    - auretz junhut
+    - auràn junhut
+  subjunctiu:
+    present:
+    - junheria
+    - junheries
+    - junherie
+    - junheríem
+    - junheríetz
+    - junherien
+    passat compausat:
+    - auria junhut
+    - auries junhut
+    - aurie junhut
+    - auríem junhut
+    - auríetz junhut
+    - aurien junhut
+  imperatiu:
+    present:
+    - junha
+    - junhes
+    - junhe
+    - junham
+    - junhatz
+    - junhen
+    passat compausat:
+    - aja junhut
+    - ages junhut
+    - age junhut
+    - ajam junhut
+    - ajatz junhut
+    - agen junhut
+    imperfècte:
+    - junhessa
+    - junhesses
+    - junhesse
+    - junhéssem
+    - junhéssetz
+    - junhessen
+    plus-que-perfècte:
+    - auessa junhut
+    - auesses junhut
+    - auesse junhut
+    - auéssem junhut
+    - auéssetz junhut
+    - auessen junhut
+notes: ''

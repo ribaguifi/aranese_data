@@ -1,0 +1,105 @@
+verb: excitar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - exciti
+    - excites
+    - excite
+    - excitam
+    - excitatz
+    - exciten
+    passat compausat:
+    - è excitat
+    - as excitat
+    - a excitat
+    - auem excitat
+    - auetz excitat
+    - an excitat
+    imperfècte:
+    - excitaua o excitava
+    - excitaues o excitaves
+    - excitaue o excitave
+    - excitàuem o excitàvem
+    - excitàuetz o excitàvetz
+    - excitauen o excitaven
+    plus-que-perfècte:
+    - auia excitat
+    - auies excitat
+    - auie excitat
+    - auíem excitat
+    - auíetz excitat
+    - auien excitat
+    preterit:
+    - excitè
+    - excitès o excitères
+    - excitèc
+    - excitèrem
+    - excitèretz
+    - excitèren
+    preterit anterior:
+    - auí excitat
+    - auís excitat
+    - auec excitat
+    - auérem excitat
+    - auéretz excitat
+    - auren excitat
+    futur:
+    - excitarè
+    - excitaràs
+    - excitarà
+    - excitaram
+    - excitaratz
+    - excitaràn
+    futur anterior:
+    - aurè excitat
+    - auràs excitat
+    - aurà excitat
+    - aurem excitat
+    - auretz excitat
+    - auràn excitat
+  subjunctiu:
+    present:
+    - excitaria
+    - excitaries
+    - excitarie
+    - excitaríem
+    - excitaríetz
+    - excitarien
+    passat compausat:
+    - auria excitat
+    - auries excitat
+    - aurie excitat
+    - auríem excitat
+    - auríetz excitat
+    - aurien excitat
+  imperatiu:
+    present:
+    - excita
+    - excites
+    - excite
+    - excitem
+    - excitetz
+    - exciten
+    passat compausat:
+    - aja excitat
+    - ages excitat
+    - age excitat
+    - ajam excitat
+    - ajatz excitat
+    - agen excitat
+    imperfècte:
+    - excitèssa
+    - excitèsses
+    - excitèsse
+    - excitèssem
+    - excitèssetz
+    - excitèssen
+    plus-que-perfècte:
+    - auessa excitat
+    - auesses excitat
+    - auesse excitat
+    - auéssem excitat
+    - auéssetz excitat
+    - auessen excitat
+notes: ''

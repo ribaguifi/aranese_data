@@ -1,0 +1,105 @@
+verb: embromar-se
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - m' embromi
+    - t' embromes
+    - s' embrome
+    - mos embromam
+    - vos embromatz
+    - s' embromen
+    passat compausat:
+    - m' è embromat
+    - t' as embromat
+    - s' a embromat
+    - mos auem embromat
+    - vos auetz embromat
+    - s' an embromat
+    imperfècte:
+    - m' embromaua o embromava
+    - t' embromaues o embromaves
+    - s' embromaue o embromave
+    - mos embromàuem o embromàvem
+    - vos embromàuetz o embromàvetz
+    - s' embromauen o embromaven
+    plus-que-perfècte:
+    - m' auia embromat
+    - t' auies embromat
+    - s' auie embromat
+    - mos auíem embromat
+    - vos auíetz embromat
+    - s' auien embromat
+    preterit:
+    - m' embromè
+    - t' embromès o embromères
+    - s' embromèc
+    - mos embromèrem
+    - vos embromèretz
+    - s' embromèren
+    preterit anterior:
+    - m' auí embromat
+    - t' auís embromat
+    - s' auec embromat
+    - mos auérem embromat
+    - vos auéretz embromat
+    - s' auren embromat
+    futur:
+    - m' embromarè
+    - t' embromaràs
+    - s' embromarà
+    - mos embromaram
+    - vos embromaratz
+    - s' embromaràn
+    futur anterior:
+    - m' aurè embromat
+    - t' auràs embromat
+    - s' aurà embromat
+    - mos aurem embromat
+    - vos auretz embromat
+    - s' auràn embromat
+  subjunctiu:
+    present:
+    - m' embromaria
+    - t' embromaries
+    - s' embromarie
+    - mos embromaríem
+    - vos embromaríetz
+    - s' embromarien
+    passat compausat:
+    - m' auria embromat
+    - t' auries embromat
+    - s' aurie embromat
+    - mos auríem embromat
+    - vos auríetz embromat
+    - s' aurien embromat
+  imperatiu:
+    present:
+    - m' embroma
+    - t' embromes
+    - s' embrome
+    - mos embromem
+    - vos embrometz
+    - s' embromen
+    passat compausat:
+    - m' aja embromat
+    - t' ages embromat
+    - s' age embromat
+    - mos ajam embromat
+    - vos ajatz embromat
+    - s' agen embromat
+    imperfècte:
+    - m' embromèssa
+    - t' embromèsses
+    - s' embromèsse
+    - mos embromèssem
+    - vos embromèssetz
+    - s' embromèssen
+    plus-que-perfècte:
+    - m' auessa embromat
+    - t' auesses embromat
+    - s' auesse embromat
+    - mos auéssem embromat
+    - vos auéssetz embromat
+    - s' auessen embromat
+notes: ''

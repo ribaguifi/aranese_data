@@ -1,0 +1,105 @@
+verb: encargar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - encargui
+    - encargues
+    - encargue
+    - encargam
+    - encargatz
+    - encarguen
+    passat compausat:
+    - è encargat
+    - as encargat
+    - a encargat
+    - auem encargat
+    - auetz encargat
+    - an encargat
+    imperfècte:
+    - encargaua o encargava
+    - encargaues o encargaves
+    - encargaue o encargave
+    - encargàuem o encargàvem
+    - encargàuetz o encargàvetz
+    - encargauen o encargaven
+    plus-que-perfècte:
+    - auia encargat
+    - auies encargat
+    - auie encargat
+    - auíem encargat
+    - auíetz encargat
+    - auien encargat
+    preterit:
+    - encarguè
+    - encarguès o encarguères
+    - encarguèc
+    - encarguèm
+    - encarguètz
+    - encarguèren
+    preterit anterior:
+    - auí encargat
+    - auís encargat
+    - auec encargat
+    - auérem encargat
+    - auéretz encargat
+    - auren encargat
+    futur:
+    - encargarè
+    - encargaràs
+    - encargarà
+    - encargaram
+    - encargaratz
+    - encargaràn
+    futur anterior:
+    - aurè encargat
+    - auràs encargat
+    - aurà encargat
+    - aurem encargat
+    - auretz encargat
+    - auràn encargat
+  subjunctiu:
+    present:
+    - encargaria
+    - encargaries
+    - encargarie
+    - encargaríem
+    - encargaríetz
+    - encargarien
+    passat compausat:
+    - auria encargat
+    - auries encargat
+    - aurie encargat
+    - auríem encargat
+    - auríetz encargat
+    - aurien encargat
+  imperatiu:
+    present:
+    - encarga
+    - encargues
+    - encargue
+    - encarguem
+    - encarguetz
+    - encarguen
+    passat compausat:
+    - aja encargat
+    - ages encargat
+    - age encargat
+    - ajam encargat
+    - ajatz encargat
+    - agen encargat
+    imperfècte:
+    - encarguèssa
+    - encarguèsses
+    - encarguèsse
+    - encarguèssem
+    - encarguèssetz
+    - encarguèssen
+    plus-que-perfècte:
+    - auessa encargat
+    - auesses encargat
+    - auesse encargat
+    - auéssem encargat
+    - auéssetz encargat
+    - auessen encargat
+notes: ''

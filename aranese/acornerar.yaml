@@ -1,0 +1,105 @@
+verb: acornerar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - acornèri
+    - acornères
+    - acornère
+    - acorneram
+    - acorneratz
+    - acornèren
+    passat compausat:
+    - è acornerat
+    - as acornerat
+    - a acornerat
+    - auem acornerat
+    - auetz acornerat
+    - an acornerat
+    imperfècte:
+    - acorneraua o acornerava
+    - acorneraues o acorneraves
+    - acorneraue o acornerave
+    - acorneràuem o acorneràvem
+    - acorneràuetz o acorneràvetz
+    - acornerauen o acorneraven
+    plus-que-perfècte:
+    - auia acornerat
+    - auies acornerat
+    - auie acornerat
+    - auíem acornerat
+    - auíetz acornerat
+    - auien acornerat
+    preterit:
+    - acornerè
+    - acornerès o acornerères
+    - acornerèc
+    - acornerèrem
+    - acornerèretz
+    - acornerèren
+    preterit anterior:
+    - auí acornerat
+    - auís acornerat
+    - auec acornerat
+    - auérem acornerat
+    - auéretz acornerat
+    - auren acornerat
+    futur:
+    - acornerarè
+    - acorneraràs
+    - acornerarà
+    - acorneraram
+    - acorneraratz
+    - acorneraràn
+    futur anterior:
+    - aurè acornerat
+    - auràs acornerat
+    - aurà acornerat
+    - aurem acornerat
+    - auretz acornerat
+    - auràn acornerat
+  subjunctiu:
+    present:
+    - acorneraria
+    - acorneraries
+    - acornerarie
+    - acorneraríem
+    - acorneraríetz
+    - acornerarien
+    passat compausat:
+    - auria acornerat
+    - auries acornerat
+    - aurie acornerat
+    - auríem acornerat
+    - auríetz acornerat
+    - aurien acornerat
+  imperatiu:
+    present:
+    - acornèra
+    - acornères
+    - acornère
+    - acornerem
+    - acorneretz
+    - acornèren
+    passat compausat:
+    - aja acornerat
+    - ages acornerat
+    - age acornerat
+    - ajam acornerat
+    - ajatz acornerat
+    - agen acornerat
+    imperfècte:
+    - acornerèssa
+    - acornerèsses
+    - acornerèsse
+    - acornerèssem
+    - acornerèssetz
+    - acornerèssen
+    plus-que-perfècte:
+    - auessa acornerat
+    - auesses acornerat
+    - auesse acornerat
+    - auéssem acornerat
+    - auéssetz acornerat
+    - auessen acornerat
+notes: ''

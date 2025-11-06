@@ -1,0 +1,105 @@
+verb: remontar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - remonti
+    - remontes
+    - remonte
+    - remontam
+    - remontatz
+    - remonten
+    passat compausat:
+    - è remontat
+    - as remontat
+    - a remontat
+    - auem remontat
+    - auetz remontat
+    - an remontat
+    imperfècte:
+    - remontaua o remontava
+    - remontaues o remontaves
+    - remontaue o remontave
+    - remontàuem o remontàvem
+    - remontàuetz o remontàvetz
+    - remontauen o remontaven
+    plus-que-perfècte:
+    - auia remontat
+    - auies remontat
+    - auie remontat
+    - auíem remontat
+    - auíetz remontat
+    - auien remontat
+    preterit:
+    - remontè
+    - remontès o remontères
+    - remontèc
+    - remontèrem
+    - remontèretz
+    - remontèren
+    preterit anterior:
+    - auí remontat
+    - auís remontat
+    - auec remontat
+    - auérem remontat
+    - auéretz remontat
+    - auren remontat
+    futur:
+    - remontarè
+    - remontaràs
+    - remontarà
+    - remontaram
+    - remontaratz
+    - remontaràn
+    futur anterior:
+    - aurè remontat
+    - auràs remontat
+    - aurà remontat
+    - aurem remontat
+    - auretz remontat
+    - auràn remontat
+  subjunctiu:
+    present:
+    - remontaria
+    - remontaries
+    - remontarie
+    - remontaríem
+    - remontaríetz
+    - remontarien
+    passat compausat:
+    - auria remontat
+    - auries remontat
+    - aurie remontat
+    - auríem remontat
+    - auríetz remontat
+    - aurien remontat
+  imperatiu:
+    present:
+    - remonta
+    - remontes
+    - remonte
+    - remontem
+    - remontetz
+    - remonten
+    passat compausat:
+    - aja remontat
+    - ages remontat
+    - age remontat
+    - ajam remontat
+    - ajatz remontat
+    - agen remontat
+    imperfècte:
+    - remontèssa
+    - remontèsses
+    - remontèsse
+    - remontèssem
+    - remontèssetz
+    - remontèssen
+    plus-que-perfècte:
+    - auessa remontat
+    - auesses remontat
+    - auesse remontat
+    - auéssem remontat
+    - auéssetz remontat
+    - auessen remontat
+notes: ''

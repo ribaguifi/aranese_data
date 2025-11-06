@@ -1,0 +1,105 @@
+verb: favorir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - favorisqui
+    - favorisses
+    - favorís
+    - favorim
+    - favoritz
+    - favorissen
+    passat compausat:
+    - è favorit
+    - as favorit
+    - a favorit
+    - auem favorit
+    - auetz favorit
+    - an favorit
+    imperfècte:
+    - favoria o favoriva
+    - favories o favorives
+    - favorie o favorive
+    - favoríem o favorívem
+    - favoríetz o favorívetz
+    - favorien o favoriven
+    plus-que-perfècte:
+    - auia favorit
+    - auies favorit
+    - auie favorit
+    - auíem favorit
+    - auíetz favorit
+    - auien favorit
+    preterit:
+    - favorí
+    - favorís o favorires
+    - favoric
+    - favorírem
+    - favoríretz
+    - favoriren
+    preterit anterior:
+    - auí favorit
+    - auís favorit
+    - auec favorit
+    - auérem favorit
+    - auéretz favorit
+    - auren favorit
+    futur:
+    - favorirè
+    - favoriràs
+    - favorirà
+    - favoriram
+    - favoriratz
+    - favoriràn
+    futur anterior:
+    - aurè favorit
+    - auràs favorit
+    - aurà favorit
+    - aurem favorit
+    - auretz favorit
+    - auràn favorit
+  subjunctiu:
+    present:
+    - favoriria
+    - favoriries
+    - favoririe
+    - favoriríem
+    - favoriríetz
+    - favoririen
+    passat compausat:
+    - auria favorit
+    - auries favorit
+    - aurie favorit
+    - auríem favorit
+    - auríetz favorit
+    - aurien favorit
+  imperatiu:
+    present:
+    - favorisca
+    - favorisques
+    - favorisque
+    - favorigam
+    - favorigatz
+    - favorisquen
+    passat compausat:
+    - aja favorit
+    - ages favorit
+    - age favorit
+    - ajam favorit
+    - ajatz favorit
+    - agen favorit
+    imperfècte:
+    - favorissa
+    - favorisses
+    - favorisse
+    - favoríssem
+    - favoríssetz
+    - favorissen
+    plus-que-perfècte:
+    - auessa favorit
+    - auesses favorit
+    - auesse favorit
+    - auéssem favorit
+    - auéssetz favorit
+    - auessen favorit
+notes: ''

@@ -1,0 +1,105 @@
+verb: constar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - cònsti
+    - cònstes
+    - cònste
+    - constam
+    - constatz
+    - cònsten
+    passat compausat:
+    - è constat
+    - as constat
+    - a constat
+    - auem constat
+    - auetz constat
+    - an constat
+    imperfècte:
+    - constaua o constava
+    - constaues o constaves
+    - constaue o constave
+    - constàuem o constàvem
+    - constàuetz o constàvetz
+    - constauen o constaven
+    plus-que-perfècte:
+    - auia constat
+    - auies constat
+    - auie constat
+    - auíem constat
+    - auíetz constat
+    - auien constat
+    preterit:
+    - constè
+    - constès o constères
+    - constèc
+    - constèrem
+    - constèretz
+    - constèren
+    preterit anterior:
+    - auí constat
+    - auís constat
+    - auec constat
+    - auérem constat
+    - auéretz constat
+    - auren constat
+    futur:
+    - constarè
+    - constaràs
+    - constarà
+    - constaram
+    - constaratz
+    - constaràn
+    futur anterior:
+    - aurè constat
+    - auràs constat
+    - aurà constat
+    - aurem constat
+    - auretz constat
+    - auràn constat
+  subjunctiu:
+    present:
+    - constaria
+    - constaries
+    - constarie
+    - constaríem
+    - constaríetz
+    - constarien
+    passat compausat:
+    - auria constat
+    - auries constat
+    - aurie constat
+    - auríem constat
+    - auríetz constat
+    - aurien constat
+  imperatiu:
+    present:
+    - cònsta
+    - cònstes
+    - cònste
+    - constem
+    - constetz
+    - cònsten
+    passat compausat:
+    - aja constat
+    - ages constat
+    - age constat
+    - ajam constat
+    - ajatz constat
+    - agen constat
+    imperfècte:
+    - constèssa
+    - constèsses
+    - constèsse
+    - constèssem
+    - constèssetz
+    - constèssen
+    plus-que-perfècte:
+    - auessa constat
+    - auesses constat
+    - auesse constat
+    - auéssem constat
+    - auéssetz constat
+    - auessen constat
+notes: ''

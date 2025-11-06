@@ -1,0 +1,105 @@
+verb: embelinar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - embelini
+    - embelines
+    - embeline
+    - embelinam
+    - embelinatz
+    - embelinen
+    passat compausat:
+    - è embelinat
+    - as embelinat
+    - a embelinat
+    - auem embelinat
+    - auetz embelinat
+    - an embelinat
+    imperfècte:
+    - embelinaua o embelinava
+    - embelinaues o embelinaves
+    - embelinaue o embelinave
+    - embelinàuem o embelinàvem
+    - embelinàuetz o embelinàvetz
+    - embelinauen o embelinaven
+    plus-que-perfècte:
+    - auia embelinat
+    - auies embelinat
+    - auie embelinat
+    - auíem embelinat
+    - auíetz embelinat
+    - auien embelinat
+    preterit:
+    - embelinè
+    - embelinès o embelinères
+    - embelinèc
+    - embelinèrem
+    - embelinèretz
+    - embelinèren
+    preterit anterior:
+    - auí embelinat
+    - auís embelinat
+    - auec embelinat
+    - auérem embelinat
+    - auéretz embelinat
+    - auren embelinat
+    futur:
+    - embelinarè
+    - embelinaràs
+    - embelinarà
+    - embelinaram
+    - embelinaratz
+    - embelinaràn
+    futur anterior:
+    - aurè embelinat
+    - auràs embelinat
+    - aurà embelinat
+    - aurem embelinat
+    - auretz embelinat
+    - auràn embelinat
+  subjunctiu:
+    present:
+    - embelinaria
+    - embelinaries
+    - embelinarie
+    - embelinaríem
+    - embelinaríetz
+    - embelinarien
+    passat compausat:
+    - auria embelinat
+    - auries embelinat
+    - aurie embelinat
+    - auríem embelinat
+    - auríetz embelinat
+    - aurien embelinat
+  imperatiu:
+    present:
+    - embelina
+    - embelines
+    - embeline
+    - embelinem
+    - embelinetz
+    - embelinen
+    passat compausat:
+    - aja embelinat
+    - ages embelinat
+    - age embelinat
+    - ajam embelinat
+    - ajatz embelinat
+    - agen embelinat
+    imperfècte:
+    - embelinèssa
+    - embelinèsses
+    - embelinèsse
+    - embelinèssem
+    - embelinèssetz
+    - embelinèssen
+    plus-que-perfècte:
+    - auessa embelinat
+    - auesses embelinat
+    - auesse embelinat
+    - auéssem embelinat
+    - auéssetz embelinat
+    - auessen embelinat
+notes: ''

@@ -1,0 +1,105 @@
+verb: abanderar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - abandèri
+    - abandères
+    - abandère
+    - abanderam
+    - abanderatz
+    - abandèren
+    passat compausat:
+    - è abanderat
+    - as abanderat
+    - a abanderat
+    - auem abanderat
+    - auetz abanderat
+    - an abanderat
+    imperfècte:
+    - abanderaua o abanderava
+    - abanderaues o abanderaves
+    - abanderaue o abanderave
+    - abanderàuem o abanderàvem
+    - abanderàuetz o abanderàvetz
+    - abanderauen o abanderaven
+    plus-que-perfècte:
+    - auia abanderat
+    - auies abanderat
+    - auie abanderat
+    - auíem abanderat
+    - auíetz abanderat
+    - auien abanderat
+    preterit:
+    - abanderè
+    - abanderès o abanderères
+    - abanderèc
+    - abanderèrem
+    - abanderèretz
+    - abanderèren
+    preterit anterior:
+    - auí abanderat
+    - auís abanderat
+    - auec abanderat
+    - auérem abanderat
+    - auéretz abanderat
+    - auren abanderat
+    futur:
+    - abanderarè
+    - abanderaràs
+    - abanderarà
+    - abanderaram
+    - abanderaratz
+    - abanderaràn
+    futur anterior:
+    - aurè abanderat
+    - auràs abanderat
+    - aurà abanderat
+    - aurem abanderat
+    - auretz abanderat
+    - auràn abanderat
+  subjunctiu:
+    present:
+    - abanderaria
+    - abanderaries
+    - abanderarie
+    - abanderaríem
+    - abanderaríetz
+    - abanderarien
+    passat compausat:
+    - auria abanderat
+    - auries abanderat
+    - aurie abanderat
+    - auríem abanderat
+    - auríetz abanderat
+    - aurien abanderat
+  imperatiu:
+    present:
+    - abandèra
+    - abandères
+    - abandère
+    - abanderem
+    - abanderetz
+    - abandèren
+    passat compausat:
+    - aja abanderat
+    - ages abanderat
+    - age abanderat
+    - ajam abanderat
+    - ajatz abanderat
+    - agen abanderat
+    imperfècte:
+    - abanderèssa
+    - abanderèsses
+    - abanderèsse
+    - abanderèssem
+    - abanderèssetz
+    - abanderèssen
+    plus-que-perfècte:
+    - auessa abanderat
+    - auesses abanderat
+    - auesse abanderat
+    - auéssem abanderat
+    - auéssetz abanderat
+    - auessen abanderat
+notes: ''

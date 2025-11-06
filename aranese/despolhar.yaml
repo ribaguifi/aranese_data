@@ -1,0 +1,105 @@
+verb: despolhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - despolhi
+    - despolhes
+    - despolhe
+    - despolham
+    - despolhatz
+    - despolhen
+    passat compausat:
+    - è despolhat
+    - as despolhat
+    - a despolhat
+    - auem despolhat
+    - auetz despolhat
+    - an despolhat
+    imperfècte:
+    - despolhaua o despolhava
+    - despolhaues o despolhaves
+    - despolhaue o despolhave
+    - despolhàuem o despolhàvem
+    - despolhàuetz o despolhàvetz
+    - despolhauen o despolhaven
+    plus-que-perfècte:
+    - auia despolhat
+    - auies despolhat
+    - auie despolhat
+    - auíem despolhat
+    - auíetz despolhat
+    - auien despolhat
+    preterit:
+    - despolhè
+    - despolhès o despolhères
+    - despolhèc
+    - despolhèrem
+    - despolhèretz
+    - despolhèren
+    preterit anterior:
+    - auí despolhat
+    - auís despolhat
+    - auec despolhat
+    - auérem despolhat
+    - auéretz despolhat
+    - auren despolhat
+    futur:
+    - despolharè
+    - despolharàs
+    - despolharà
+    - despolharam
+    - despolharatz
+    - despolharàn
+    futur anterior:
+    - aurè despolhat
+    - auràs despolhat
+    - aurà despolhat
+    - aurem despolhat
+    - auretz despolhat
+    - auràn despolhat
+  subjunctiu:
+    present:
+    - despolharia
+    - despolharies
+    - despolharie
+    - despolharíem
+    - despolharíetz
+    - despolharien
+    passat compausat:
+    - auria despolhat
+    - auries despolhat
+    - aurie despolhat
+    - auríem despolhat
+    - auríetz despolhat
+    - aurien despolhat
+  imperatiu:
+    present:
+    - despolha
+    - despolhes
+    - despolhe
+    - despolhem
+    - despolhetz
+    - despolhen
+    passat compausat:
+    - aja despolhat
+    - ages despolhat
+    - age despolhat
+    - ajam despolhat
+    - ajatz despolhat
+    - agen despolhat
+    imperfècte:
+    - despolhèssa
+    - despolhèsses
+    - despolhèsse
+    - despolhèssem
+    - despolhèssetz
+    - despolhèssen
+    plus-que-perfècte:
+    - auessa despolhat
+    - auesses despolhat
+    - auesse despolhat
+    - auéssem despolhat
+    - auéssetz despolhat
+    - auessen despolhat
+notes: ''

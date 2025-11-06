@@ -1,0 +1,105 @@
+verb: acompanhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - acompanhi
+    - acompanhes
+    - acompanhe
+    - acompanham
+    - acompanhatz
+    - acompanhen
+    passat compausat:
+    - è acompanhat
+    - as acompanhat
+    - a acompanhat
+    - auem acompanhat
+    - auetz acompanhat
+    - an acompanhat
+    imperfècte:
+    - acompanhaua o acompanhava
+    - acompanhaues o acompanhaves
+    - acompanhaue o acompanhave
+    - acompanhàuem o acompanhàvem
+    - acompanhàuetz o acompanhàvetz
+    - acompanhauen o acompanhaven
+    plus-que-perfècte:
+    - auia acompanhat
+    - auies acompanhat
+    - auie acompanhat
+    - auíem acompanhat
+    - auíetz acompanhat
+    - auien acompanhat
+    preterit:
+    - acompanhè
+    - acompanhès o acompanhères
+    - acompanhèc
+    - acompanhèrem
+    - acompanhèretz
+    - acompanhèren
+    preterit anterior:
+    - auí acompanhat
+    - auís acompanhat
+    - auec acompanhat
+    - auérem acompanhat
+    - auéretz acompanhat
+    - auren acompanhat
+    futur:
+    - acompanharè
+    - acompanharàs
+    - acompanharà
+    - acompanharam
+    - acompanharatz
+    - acompanharàn
+    futur anterior:
+    - aurè acompanhat
+    - auràs acompanhat
+    - aurà acompanhat
+    - aurem acompanhat
+    - auretz acompanhat
+    - auràn acompanhat
+  subjunctiu:
+    present:
+    - acompanharia
+    - acompanharies
+    - acompanharie
+    - acompanharíem
+    - acompanharíetz
+    - acompanharien
+    passat compausat:
+    - auria acompanhat
+    - auries acompanhat
+    - aurie acompanhat
+    - auríem acompanhat
+    - auríetz acompanhat
+    - aurien acompanhat
+  imperatiu:
+    present:
+    - acompanha
+    - acompanhes
+    - acompanhe
+    - acompanhem
+    - acompanhetz
+    - acompanhen
+    passat compausat:
+    - aja acompanhat
+    - ages acompanhat
+    - age acompanhat
+    - ajam acompanhat
+    - ajatz acompanhat
+    - agen acompanhat
+    imperfècte:
+    - acompanhèssa
+    - acompanhèsses
+    - acompanhèsse
+    - acompanhèssem
+    - acompanhèssetz
+    - acompanhèssen
+    plus-que-perfècte:
+    - auessa acompanhat
+    - auesses acompanhat
+    - auesse acompanhat
+    - auéssem acompanhat
+    - auéssetz acompanhat
+    - auessen acompanhat
+notes: ''

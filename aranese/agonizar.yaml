@@ -1,0 +1,105 @@
+verb: agonizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - agonizi
+    - agonizes
+    - agonize
+    - agonizam
+    - agonizatz
+    - agonizen
+    passat compausat:
+    - è agonizat
+    - as agonizat
+    - a agonizat
+    - auem agonizat
+    - auetz agonizat
+    - an agonizat
+    imperfècte:
+    - agonizaua o agonizava
+    - agonizaues o agonizaves
+    - agonizaue o agonizave
+    - agonizàuem o agonizàvem
+    - agonizàuetz o agonizàvetz
+    - agonizauen o agonizaven
+    plus-que-perfècte:
+    - auia agonizat
+    - auies agonizat
+    - auie agonizat
+    - auíem agonizat
+    - auíetz agonizat
+    - auien agonizat
+    preterit:
+    - agonizè
+    - agonizès o agonizères
+    - agonizèc
+    - agonizèrem
+    - agonizèretz
+    - agonizèren
+    preterit anterior:
+    - auí agonizat
+    - auís agonizat
+    - auec agonizat
+    - auérem agonizat
+    - auéretz agonizat
+    - auren agonizat
+    futur:
+    - agonizarè
+    - agonizaràs
+    - agonizarà
+    - agonizaram
+    - agonizaratz
+    - agonizaràn
+    futur anterior:
+    - aurè agonizat
+    - auràs agonizat
+    - aurà agonizat
+    - aurem agonizat
+    - auretz agonizat
+    - auràn agonizat
+  subjunctiu:
+    present:
+    - agonizaria
+    - agonizaries
+    - agonizarie
+    - agonizaríem
+    - agonizaríetz
+    - agonizarien
+    passat compausat:
+    - auria agonizat
+    - auries agonizat
+    - aurie agonizat
+    - auríem agonizat
+    - auríetz agonizat
+    - aurien agonizat
+  imperatiu:
+    present:
+    - agoniza
+    - agonizes
+    - agonize
+    - agonizem
+    - agonizetz
+    - agonizen
+    passat compausat:
+    - aja agonizat
+    - ages agonizat
+    - age agonizat
+    - ajam agonizat
+    - ajatz agonizat
+    - agen agonizat
+    imperfècte:
+    - agonizèssa
+    - agonizèsses
+    - agonizèsse
+    - agonizèssem
+    - agonizèssetz
+    - agonizèssen
+    plus-que-perfècte:
+    - auessa agonizat
+    - auesses agonizat
+    - auesse agonizat
+    - auéssem agonizat
+    - auéssetz agonizat
+    - auessen agonizat
+notes: ''

@@ -1,0 +1,105 @@
+verb: encaminar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - encamini
+    - encamines
+    - encamine
+    - encaminam
+    - encaminatz
+    - encaminen
+    passat compausat:
+    - è encaminat
+    - as encaminat
+    - a encaminat
+    - auem encaminat
+    - auetz encaminat
+    - an encaminat
+    imperfècte:
+    - encaminaua o encaminava
+    - encaminaues o encaminaves
+    - encaminaue o encaminave
+    - encaminàuem o encaminàvem
+    - encaminàuetz o encaminàvetz
+    - encaminauen o encaminaven
+    plus-que-perfècte:
+    - auia encaminat
+    - auies encaminat
+    - auie encaminat
+    - auíem encaminat
+    - auíetz encaminat
+    - auien encaminat
+    preterit:
+    - encaminè
+    - encaminès o encaminères
+    - encaminèc
+    - encaminèrem
+    - encaminèretz
+    - encaminèren
+    preterit anterior:
+    - auí encaminat
+    - auís encaminat
+    - auec encaminat
+    - auérem encaminat
+    - auéretz encaminat
+    - auren encaminat
+    futur:
+    - encaminarè
+    - encaminaràs
+    - encaminarà
+    - encaminaram
+    - encaminaratz
+    - encaminaràn
+    futur anterior:
+    - aurè encaminat
+    - auràs encaminat
+    - aurà encaminat
+    - aurem encaminat
+    - auretz encaminat
+    - auràn encaminat
+  subjunctiu:
+    present:
+    - encaminaria
+    - encaminaries
+    - encaminarie
+    - encaminaríem
+    - encaminaríetz
+    - encaminarien
+    passat compausat:
+    - auria encaminat
+    - auries encaminat
+    - aurie encaminat
+    - auríem encaminat
+    - auríetz encaminat
+    - aurien encaminat
+  imperatiu:
+    present:
+    - encamina
+    - encamines
+    - encamine
+    - encaminem
+    - encaminetz
+    - encaminen
+    passat compausat:
+    - aja encaminat
+    - ages encaminat
+    - age encaminat
+    - ajam encaminat
+    - ajatz encaminat
+    - agen encaminat
+    imperfècte:
+    - encaminèssa
+    - encaminèsses
+    - encaminèsse
+    - encaminèssem
+    - encaminèssetz
+    - encaminèssen
+    plus-que-perfècte:
+    - auessa encaminat
+    - auesses encaminat
+    - auesse encaminat
+    - auéssem encaminat
+    - auéssetz encaminat
+    - auessen encaminat
+notes: ''

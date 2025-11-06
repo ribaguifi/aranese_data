@@ -1,0 +1,105 @@
+verb: talhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - talhi
+    - talhes
+    - talhe
+    - talham
+    - talhatz
+    - talhen
+    passat compausat:
+    - è talhat
+    - as talhat
+    - a talhat
+    - auem talhat
+    - auetz talhat
+    - an talhat
+    imperfècte:
+    - talhaua o talhava
+    - talhaues o talhaves
+    - talhaue o talhave
+    - talhàuem o talhàvem
+    - talhàuetz o talhàvetz
+    - talhauen o talhaven
+    plus-que-perfècte:
+    - auia talhat
+    - auies talhat
+    - auie talhat
+    - auíem talhat
+    - auíetz talhat
+    - auien talhat
+    preterit:
+    - talhè
+    - talhès o talhères
+    - talhèc
+    - talhèrem
+    - talhèretz
+    - talhèren
+    preterit anterior:
+    - auí talhat
+    - auís talhat
+    - auec talhat
+    - auérem talhat
+    - auéretz talhat
+    - auren talhat
+    futur:
+    - talharè
+    - talharàs
+    - talharà
+    - talharam
+    - talharatz
+    - talharàn
+    futur anterior:
+    - aurè talhat
+    - auràs talhat
+    - aurà talhat
+    - aurem talhat
+    - auretz talhat
+    - auràn talhat
+  subjunctiu:
+    present:
+    - talharia
+    - talharies
+    - talharie
+    - talharíem
+    - talharíetz
+    - talharien
+    passat compausat:
+    - auria talhat
+    - auries talhat
+    - aurie talhat
+    - auríem talhat
+    - auríetz talhat
+    - aurien talhat
+  imperatiu:
+    present:
+    - talha
+    - talhes
+    - talhe
+    - talhem
+    - talhetz
+    - talhen
+    passat compausat:
+    - aja talhat
+    - ages talhat
+    - age talhat
+    - ajam talhat
+    - ajatz talhat
+    - agen talhat
+    imperfècte:
+    - talhèssa
+    - talhèsses
+    - talhèsse
+    - talhèssem
+    - talhèssetz
+    - talhèssen
+    plus-que-perfècte:
+    - auessa talhat
+    - auesses talhat
+    - auesse talhat
+    - auéssem talhat
+    - auéssetz talhat
+    - auessen talhat
+notes: ''

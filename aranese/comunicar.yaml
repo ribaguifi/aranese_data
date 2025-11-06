@@ -1,0 +1,105 @@
+verb: comunicar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - comuniqui
+    - comuniques
+    - comunique
+    - comunicam
+    - comunicatz
+    - comuniquen
+    passat compausat:
+    - è comunicat
+    - as comunicat
+    - a comunicat
+    - auem comunicat
+    - auetz comunicat
+    - an comunicat
+    imperfècte:
+    - comunicaua o comunicava
+    - comunicaues o comunicaves
+    - comunicaue o comunicave
+    - comunicàuem o comunicàvem
+    - comunicàuetz o comunicàvetz
+    - comunicauen o comunicaven
+    plus-que-perfècte:
+    - auia comunicat
+    - auies comunicat
+    - auie comunicat
+    - auíem comunicat
+    - auíetz comunicat
+    - auien comunicat
+    preterit:
+    - comuniquè
+    - comuniquès o comuniquères
+    - comuniquèc
+    - comuniquèrem
+    - comuniquèretz
+    - comuniquèren
+    preterit anterior:
+    - auí comunicat
+    - auís comunicat
+    - auec comunicat
+    - auérem comunicat
+    - auéretz comunicat
+    - auren comunicat
+    futur:
+    - comunicarè
+    - comunicaràs
+    - comunicarà
+    - comunicaram
+    - comunicaratz
+    - comunicaràn
+    futur anterior:
+    - aurè comunicat
+    - auràs comunicat
+    - aurà comunicat
+    - aurem comunicat
+    - auretz comunicat
+    - auràn comunicat
+  subjunctiu:
+    present:
+    - comunicaria
+    - comunicaries
+    - comunicarie
+    - comunicaríem
+    - comunicaríetz
+    - comunicarien
+    passat compausat:
+    - auria comunicat
+    - auries comunicat
+    - aurie comunicat
+    - auríem comunicat
+    - auríetz comunicat
+    - aurien comunicat
+  imperatiu:
+    present:
+    - comunica
+    - comuniques
+    - comunique
+    - comuniquem
+    - comuniquetz
+    - comuniquen
+    passat compausat:
+    - aja comunicat
+    - ages comunicat
+    - age comunicat
+    - ajam comunicat
+    - ajatz comunicat
+    - agen comunicat
+    imperfècte:
+    - comuniquèssa
+    - comuniquèsses
+    - comuniquèsse
+    - comuniquèssem
+    - comuniquèssetz
+    - comuniquèssen
+    plus-que-perfècte:
+    - auessa comunicat
+    - auesses comunicat
+    - auesse comunicat
+    - auéssem comunicat
+    - auéssetz comunicat
+    - auessen comunicat
+notes: ''

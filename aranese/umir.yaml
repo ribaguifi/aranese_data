@@ -1,0 +1,105 @@
+verb: umir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - umisqui
+    - umisses
+    - umís
+    - umim
+    - umitz
+    - umissen
+    passat compausat:
+    - è umit
+    - as umit
+    - a umit
+    - auem umit
+    - auetz umit
+    - an umit
+    imperfècte:
+    - umia o umiva
+    - umies o umives
+    - umie o umive
+    - umíem o umívem
+    - umíetz o umívetz
+    - umien o umiven
+    plus-que-perfècte:
+    - auia umit
+    - auies umit
+    - auie umit
+    - auíem umit
+    - auíetz umit
+    - auien umit
+    preterit:
+    - umí
+    - umís o umires
+    - umic
+    - umírem
+    - umíretz
+    - umiren
+    preterit anterior:
+    - auí umit
+    - auís umit
+    - auec umit
+    - auérem umit
+    - auéretz umit
+    - auren umit
+    futur:
+    - umirè
+    - umiràs
+    - umirà
+    - umiram
+    - umiratz
+    - umiràn
+    futur anterior:
+    - aurè umit
+    - auràs umit
+    - aurà umit
+    - aurem umit
+    - auretz umit
+    - auràn umit
+  subjunctiu:
+    present:
+    - umiria
+    - umiries
+    - umirie
+    - umiríem
+    - umiríetz
+    - umirien
+    passat compausat:
+    - auria umit
+    - auries umit
+    - aurie umit
+    - auríem umit
+    - auríetz umit
+    - aurien umit
+  imperatiu:
+    present:
+    - umisca
+    - umisques
+    - umisque
+    - umigam
+    - umigatz
+    - umisquen
+    passat compausat:
+    - aja umit
+    - ages umit
+    - age umit
+    - ajam umit
+    - ajatz umit
+    - agen umit
+    imperfècte:
+    - umissa
+    - umisses
+    - umisse
+    - umíssem
+    - umíssetz
+    - umissen
+    plus-que-perfècte:
+    - auessa umit
+    - auesses umit
+    - auesse umit
+    - auéssem umit
+    - auéssetz umit
+    - auessen umit
+notes: ''

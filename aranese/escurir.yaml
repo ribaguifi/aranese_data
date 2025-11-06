@@ -1,0 +1,105 @@
+verb: escurir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - escurisqui
+    - escurisses
+    - escurís
+    - escurim
+    - escuritz
+    - escurissen
+    passat compausat:
+    - è escurit
+    - as escurit
+    - a escurit
+    - auem escurit
+    - auetz escurit
+    - an escurit
+    imperfècte:
+    - escuria o escuriva
+    - escuries o escurives
+    - escurie o escurive
+    - escuríem o escurívem
+    - escuríetz o escurívetz
+    - escurien o escuriven
+    plus-que-perfècte:
+    - auia escurit
+    - auies escurit
+    - auie escurit
+    - auíem escurit
+    - auíetz escurit
+    - auien escurit
+    preterit:
+    - escurí
+    - escurís o escurires
+    - escuric
+    - escurírem
+    - escuríretz
+    - escuriren
+    preterit anterior:
+    - auí escurit
+    - auís escurit
+    - auec escurit
+    - auérem escurit
+    - auéretz escurit
+    - auren escurit
+    futur:
+    - escurirè
+    - escuriràs
+    - escurirà
+    - escuriram
+    - escuriratz
+    - escuriràn
+    futur anterior:
+    - aurè escurit
+    - auràs escurit
+    - aurà escurit
+    - aurem escurit
+    - auretz escurit
+    - auràn escurit
+  subjunctiu:
+    present:
+    - escuriria
+    - escuriries
+    - escuririe
+    - escuriríem
+    - escuriríetz
+    - escuririen
+    passat compausat:
+    - auria escurit
+    - auries escurit
+    - aurie escurit
+    - auríem escurit
+    - auríetz escurit
+    - aurien escurit
+  imperatiu:
+    present:
+    - escurisca
+    - escurisques
+    - escurisque
+    - escurigam
+    - escurigatz
+    - escurisquen
+    passat compausat:
+    - aja escurit
+    - ages escurit
+    - age escurit
+    - ajam escurit
+    - ajatz escurit
+    - agen escurit
+    imperfècte:
+    - escurissa
+    - escurisses
+    - escurisse
+    - escuríssem
+    - escuríssetz
+    - escurissen
+    plus-que-perfècte:
+    - auessa escurit
+    - auesses escurit
+    - auesse escurit
+    - auéssem escurit
+    - auéssetz escurit
+    - auessen escurit
+notes: ''

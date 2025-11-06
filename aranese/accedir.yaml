@@ -1,0 +1,105 @@
+verb: accedir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - accedisqui
+    - accedisses
+    - accedís
+    - accedim
+    - acceditz
+    - accedissen
+    passat compausat:
+    - è accedit
+    - as accedit
+    - a accedit
+    - auem accedit
+    - auetz accedit
+    - an accedit
+    imperfècte:
+    - accedia o accediva
+    - accedies o accedives
+    - accedie o accedive
+    - accedíem o accedívem
+    - accedíetz o accedívetz
+    - accedien o accediven
+    plus-que-perfècte:
+    - auia accedit
+    - auies accedit
+    - auie accedit
+    - auíem accedit
+    - auíetz accedit
+    - auien accedit
+    preterit:
+    - accedí
+    - accedís o accedires
+    - accedic
+    - accedírem
+    - accedíretz
+    - accediren
+    preterit anterior:
+    - auí accedit
+    - auís accedit
+    - auec accedit
+    - auérem accedit
+    - auéretz accedit
+    - auren accedit
+    futur:
+    - accedirè
+    - accediràs
+    - accedirà
+    - accediram
+    - accediratz
+    - accediràn
+    futur anterior:
+    - aurè accedit
+    - auràs accedit
+    - aurà accedit
+    - aurem accedit
+    - auretz accedit
+    - auràn accedit
+  subjunctiu:
+    present:
+    - accediria
+    - accediries
+    - accedirie
+    - accediríem
+    - accediríetz
+    - accedirien
+    passat compausat:
+    - auria accedit
+    - auries accedit
+    - aurie accedit
+    - auríem accedit
+    - auríetz accedit
+    - aurien accedit
+  imperatiu:
+    present:
+    - accedisca
+    - accedisques
+    - accedisque
+    - accedigam
+    - accedigatz
+    - accedisquen
+    passat compausat:
+    - aja accedit
+    - ages accedit
+    - age accedit
+    - ajam accedit
+    - ajatz accedit
+    - agen accedit
+    imperfècte:
+    - accedissa
+    - accedisses
+    - accedisse
+    - accedíssem
+    - accedíssetz
+    - accedissen
+    plus-que-perfècte:
+    - auessa accedit
+    - auesses accedit
+    - auesse accedit
+    - auéssem accedit
+    - auéssetz accedit
+    - auessen accedit
+notes: ''

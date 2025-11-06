@@ -1,0 +1,105 @@
+verb: encarnar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - encarni
+    - encarnes
+    - encarne
+    - encarnam
+    - encarnatz
+    - encarnen
+    passat compausat:
+    - è encarnat
+    - as encarnat
+    - a encarnat
+    - auem encarnat
+    - auetz encarnat
+    - an encarnat
+    imperfècte:
+    - encarnaua o encarnava
+    - encarnaues o encarnaves
+    - encarnaue o encarnave
+    - encarnàuem o encarnàvem
+    - encarnàuetz o encarnàvetz
+    - encarnauen o encarnaven
+    plus-que-perfècte:
+    - auia encarnat
+    - auies encarnat
+    - auie encarnat
+    - auíem encarnat
+    - auíetz encarnat
+    - auien encarnat
+    preterit:
+    - encarnè
+    - encarnès o encarnères
+    - encarnèc
+    - encarnèrem
+    - encarnèretz
+    - encarnèren
+    preterit anterior:
+    - auí encarnat
+    - auís encarnat
+    - auec encarnat
+    - auérem encarnat
+    - auéretz encarnat
+    - auren encarnat
+    futur:
+    - encarnarè
+    - encarnaràs
+    - encarnarà
+    - encarnaram
+    - encarnaratz
+    - encarnaràn
+    futur anterior:
+    - aurè encarnat
+    - auràs encarnat
+    - aurà encarnat
+    - aurem encarnat
+    - auretz encarnat
+    - auràn encarnat
+  subjunctiu:
+    present:
+    - encarnaria
+    - encarnaries
+    - encarnarie
+    - encarnaríem
+    - encarnaríetz
+    - encarnarien
+    passat compausat:
+    - auria encarnat
+    - auries encarnat
+    - aurie encarnat
+    - auríem encarnat
+    - auríetz encarnat
+    - aurien encarnat
+  imperatiu:
+    present:
+    - encarna
+    - encarnes
+    - encarne
+    - encarnem
+    - encarnetz
+    - encarnen
+    passat compausat:
+    - aja encarnat
+    - ages encarnat
+    - age encarnat
+    - ajam encarnat
+    - ajatz encarnat
+    - agen encarnat
+    imperfècte:
+    - encarnèssa
+    - encarnèsses
+    - encarnèsse
+    - encarnèssem
+    - encarnèssetz
+    - encarnèssen
+    plus-que-perfècte:
+    - auessa encarnat
+    - auesses encarnat
+    - auesse encarnat
+    - auéssem encarnat
+    - auéssetz encarnat
+    - auessen encarnat
+notes: ''

@@ -1,0 +1,105 @@
+verb: improvisar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - improvisi
+    - improvises
+    - improvise
+    - improvisam
+    - improvisatz
+    - improvisen
+    passat compausat:
+    - è improvisat
+    - as improvisat
+    - a improvisat
+    - auem improvisat
+    - auetz improvisat
+    - an improvisat
+    imperfècte:
+    - improvisaua o improvisava
+    - improvisaues o improvisaves
+    - improvisaue o improvisave
+    - improvisàuem o improvisàvem
+    - improvisàuetz o improvisàvetz
+    - improvisauen o improvisaven
+    plus-que-perfècte:
+    - auia improvisat
+    - auies improvisat
+    - auie improvisat
+    - auíem improvisat
+    - auíetz improvisat
+    - auien improvisat
+    preterit:
+    - improvisè
+    - improvisès o improvisères
+    - improvisèc
+    - improvisèrem
+    - improvisèretz
+    - improvisèren
+    preterit anterior:
+    - auí improvisat
+    - auís improvisat
+    - auec improvisat
+    - auérem improvisat
+    - auéretz improvisat
+    - auren improvisat
+    futur:
+    - improvisarè
+    - improvisaràs
+    - improvisarà
+    - improvisaram
+    - improvisaratz
+    - improvisaràn
+    futur anterior:
+    - aurè improvisat
+    - auràs improvisat
+    - aurà improvisat
+    - aurem improvisat
+    - auretz improvisat
+    - auràn improvisat
+  subjunctiu:
+    present:
+    - improvisaria
+    - improvisaries
+    - improvisarie
+    - improvisaríem
+    - improvisaríetz
+    - improvisarien
+    passat compausat:
+    - auria improvisat
+    - auries improvisat
+    - aurie improvisat
+    - auríem improvisat
+    - auríetz improvisat
+    - aurien improvisat
+  imperatiu:
+    present:
+    - improvisa
+    - improvises
+    - improvise
+    - improvisem
+    - improvisetz
+    - improvisen
+    passat compausat:
+    - aja improvisat
+    - ages improvisat
+    - age improvisat
+    - ajam improvisat
+    - ajatz improvisat
+    - agen improvisat
+    imperfècte:
+    - improvisèssa
+    - improvisèsses
+    - improvisèsse
+    - improvisèssem
+    - improvisèssetz
+    - improvisèssen
+    plus-que-perfècte:
+    - auessa improvisat
+    - auesses improvisat
+    - auesse improvisat
+    - auéssem improvisat
+    - auéssetz improvisat
+    - auessen improvisat
+notes: ''

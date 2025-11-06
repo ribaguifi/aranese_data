@@ -1,0 +1,105 @@
+verb: ornar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - orni
+    - ornes
+    - orne
+    - ornam
+    - ornatz
+    - ornen
+    passat compausat:
+    - è ornat
+    - as ornat
+    - a ornat
+    - auem ornat
+    - auetz ornat
+    - an ornat
+    imperfècte:
+    - ornaua o ornava
+    - ornaues o ornaves
+    - ornaue o ornave
+    - ornàuem o ornàvem
+    - ornàuetz o ornàvetz
+    - ornauen o ornaven
+    plus-que-perfècte:
+    - auia ornat
+    - auies ornat
+    - auie ornat
+    - auíem ornat
+    - auíetz ornat
+    - auien ornat
+    preterit:
+    - ornè
+    - ornès o ornères
+    - ornèc
+    - ornèrem
+    - ornèretz
+    - ornèren
+    preterit anterior:
+    - auí ornat
+    - auís ornat
+    - auec ornat
+    - auérem ornat
+    - auéretz ornat
+    - auren ornat
+    futur:
+    - ornarè
+    - ornaràs
+    - ornarà
+    - ornaram
+    - ornaratz
+    - ornaràn
+    futur anterior:
+    - aurè ornat
+    - auràs ornat
+    - aurà ornat
+    - aurem ornat
+    - auretz ornat
+    - auràn ornat
+  subjunctiu:
+    present:
+    - ornaria
+    - ornaries
+    - ornarie
+    - ornaríem
+    - ornaríetz
+    - ornarien
+    passat compausat:
+    - auria ornat
+    - auries ornat
+    - aurie ornat
+    - auríem ornat
+    - auríetz ornat
+    - aurien ornat
+  imperatiu:
+    present:
+    - orna
+    - ornes
+    - orne
+    - ornem
+    - ornetz
+    - ornen
+    passat compausat:
+    - aja ornat
+    - ages ornat
+    - age ornat
+    - ajam ornat
+    - ajatz ornat
+    - agen ornat
+    imperfècte:
+    - ornèssa
+    - ornèsses
+    - ornèsse
+    - ornèssem
+    - ornèssetz
+    - ornèssen
+    plus-que-perfècte:
+    - auessa ornat
+    - auesses ornat
+    - auesse ornat
+    - auéssem ornat
+    - auéssetz ornat
+    - auessen ornat
+notes: ''

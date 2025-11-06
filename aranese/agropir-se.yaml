@@ -1,0 +1,105 @@
+verb: agropir-se
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - m' agropisqui
+    - t' agropisses
+    - s' agropís
+    - mos agropim
+    - vos agropitz
+    - s' agropissen
+    passat compausat:
+    - m' è agropit
+    - t' as agropit
+    - s' a agropit
+    - mos auem agropit
+    - vos auetz agropit
+    - s' an agropit
+    imperfècte:
+    - m' agropia o agropiva
+    - t' agropies o agropives
+    - s' agropie o agropive
+    - mos agropíem o agropívem
+    - vos agropíetz o agropívetz
+    - s' agropien o agropiven
+    plus-que-perfècte:
+    - m' auia agropit
+    - t' auies agropit
+    - s' auie agropit
+    - mos auíem agropit
+    - vos auíetz agropit
+    - s' auien agropit
+    preterit:
+    - m' agropí
+    - t' agropís o agropires
+    - s' agropic
+    - mos agropírem
+    - vos agropíretz
+    - s' agropiren
+    preterit anterior:
+    - m' auí agropit
+    - t' auís agropit
+    - s' auec agropit
+    - mos auérem agropit
+    - vos auéretz agropit
+    - s' auren agropit
+    futur:
+    - m' agropirè
+    - t' agropiràs
+    - s' agropirà
+    - mos agropiram
+    - vos agropiratz
+    - s' agropiràn
+    futur anterior:
+    - m' aurè agropit
+    - t' auràs agropit
+    - s' aurà agropit
+    - mos aurem agropit
+    - vos auretz agropit
+    - s' auràn agropit
+  subjunctiu:
+    present:
+    - m' agropiria
+    - t' agropiries
+    - s' agropirie
+    - mos agropiríem
+    - vos agropiríetz
+    - s' agropirien
+    passat compausat:
+    - m' auria agropit
+    - t' auries agropit
+    - s' aurie agropit
+    - mos auríem agropit
+    - vos auríetz agropit
+    - s' aurien agropit
+  imperatiu:
+    present:
+    - m' agropisca
+    - t' agropisques
+    - s' agropisque
+    - mos agropigam
+    - vos agropigatz
+    - s' agropisquen
+    passat compausat:
+    - m' aja agropit
+    - t' ages agropit
+    - s' age agropit
+    - mos ajam agropit
+    - vos ajatz agropit
+    - s' agen agropit
+    imperfècte:
+    - m' agropissa
+    - t' agropisses
+    - s' agropisse
+    - mos agropíssem
+    - vos agropíssetz
+    - s' agropissen
+    plus-que-perfècte:
+    - m' auessa agropit
+    - t' auesses agropit
+    - s' auesse agropit
+    - mos auéssem agropit
+    - vos auéssetz agropit
+    - s' auessen agropit
+notes: ''

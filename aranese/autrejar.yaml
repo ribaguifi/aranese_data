@@ -1,0 +1,105 @@
+verb: autrejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - autregi
+    - autreges
+    - autrege
+    - autrejam
+    - autrejatz
+    - autregen
+    passat compausat:
+    - è autrejat
+    - as autrejat
+    - a autrejat
+    - auem autrejat
+    - auetz autrejat
+    - an autrejat
+    imperfècte:
+    - autrejaua o autrejava
+    - autrejaues o autrejaves
+    - autrejaue o autrejave
+    - autrejàuem o autrejàvem
+    - autrejàuetz o autrejàvetz
+    - autrejauen o autrejaven
+    plus-que-perfècte:
+    - auia autrejat
+    - auies autrejat
+    - auie autrejat
+    - auíem autrejat
+    - auíetz autrejat
+    - auien autrejat
+    preterit:
+    - autregè
+    - autregès o autregères
+    - autregèc
+    - autregèrem
+    - autregèretz
+    - autregèren
+    preterit anterior:
+    - auí autrejat
+    - auís autrejat
+    - auec autrejat
+    - auérem autrejat
+    - auéretz autrejat
+    - auren autrejat
+    futur:
+    - autrejarè
+    - autrejaràs
+    - autrejarà
+    - autrejaram
+    - autrejaratz
+    - autrejaràn
+    futur anterior:
+    - aurè autrejat
+    - auràs autrejat
+    - aurà autrejat
+    - aurem autrejat
+    - auretz autrejat
+    - auràn autrejat
+  subjunctiu:
+    present:
+    - autrejaria
+    - autrejaries
+    - autrejarie
+    - autrejaríem
+    - autrejaríetz
+    - autrejarien
+    passat compausat:
+    - auria autrejat
+    - auries autrejat
+    - aurie autrejat
+    - auríem autrejat
+    - auríetz autrejat
+    - aurien autrejat
+  imperatiu:
+    present:
+    - autreja
+    - autreges
+    - autrege
+    - autregem
+    - autregetz
+    - autregen
+    passat compausat:
+    - aja autrejat
+    - ages autrejat
+    - age autrejat
+    - ajam autrejat
+    - ajatz autrejat
+    - agen autrejat
+    imperfècte:
+    - autregèssa
+    - autregèsses
+    - autregèsse
+    - autregèssem
+    - autregèssetz
+    - autregèssen
+    plus-que-perfècte:
+    - auessa autrejat
+    - auesses autrejat
+    - auesse autrejat
+    - auéssem autrejat
+    - auéssetz autrejat
+    - auessen autrejat
+notes: ''

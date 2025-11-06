@@ -1,0 +1,105 @@
+verb: tornejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - tornegi
+    - torneges
+    - tornege
+    - tornejam
+    - tornejatz
+    - tornegen
+    passat compausat:
+    - è tornejat
+    - as tornejat
+    - a tornejat
+    - auem tornejat
+    - auetz tornejat
+    - an tornejat
+    imperfècte:
+    - tornejaua o tornejava
+    - tornejaues o tornejaves
+    - tornejaue o tornejave
+    - tornejàuem o tornejàvem
+    - tornejàuetz o tornejàvetz
+    - tornejauen o tornejaven
+    plus-que-perfècte:
+    - auia tornejat
+    - auies tornejat
+    - auie tornejat
+    - auíem tornejat
+    - auíetz tornejat
+    - auien tornejat
+    preterit:
+    - tornegè
+    - tornegès o tornegères
+    - tornegèc
+    - tornegèrem
+    - tornegèretz
+    - tornegèren
+    preterit anterior:
+    - auí tornejat
+    - auís tornejat
+    - auec tornejat
+    - auérem tornejat
+    - auéretz tornejat
+    - auren tornejat
+    futur:
+    - tornejarè
+    - tornejaràs
+    - tornejarà
+    - tornejaram
+    - tornejaratz
+    - tornejaràn
+    futur anterior:
+    - aurè tornejat
+    - auràs tornejat
+    - aurà tornejat
+    - aurem tornejat
+    - auretz tornejat
+    - auràn tornejat
+  subjunctiu:
+    present:
+    - tornejaria
+    - tornejaries
+    - tornejarie
+    - tornejaríem
+    - tornejaríetz
+    - tornejarien
+    passat compausat:
+    - auria tornejat
+    - auries tornejat
+    - aurie tornejat
+    - auríem tornejat
+    - auríetz tornejat
+    - aurien tornejat
+  imperatiu:
+    present:
+    - torneja
+    - torneges
+    - tornege
+    - tornegem
+    - tornegetz
+    - tornegen
+    passat compausat:
+    - aja tornejat
+    - ages tornejat
+    - age tornejat
+    - ajam tornejat
+    - ajatz tornejat
+    - agen tornejat
+    imperfècte:
+    - tornegèssa
+    - tornegèsses
+    - tornegèsse
+    - tornegèssem
+    - tornegèssetz
+    - tornegèssen
+    plus-que-perfècte:
+    - auessa tornejat
+    - auesses tornejat
+    - auesse tornejat
+    - auéssem tornejat
+    - auéssetz tornejat
+    - auessen tornejat
+notes: ''

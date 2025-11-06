@@ -1,0 +1,105 @@
+verb: conversar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - convèrsi
+    - convèrses
+    - convèrse
+    - conversam
+    - conversatz
+    - convèrsen
+    passat compausat:
+    - è conversat
+    - as conversat
+    - a conversat
+    - auem conversat
+    - auetz conversat
+    - an conversat
+    imperfècte:
+    - conversaua o conversava
+    - conversaues o conversaves
+    - conversaue o conversave
+    - conversàuem o conversàvem
+    - conversàuetz o conversàvetz
+    - conversauen o conversaven
+    plus-que-perfècte:
+    - auia conversat
+    - auies conversat
+    - auie conversat
+    - auíem conversat
+    - auíetz conversat
+    - auien conversat
+    preterit:
+    - conversè
+    - conversès o conversères
+    - conversèc
+    - conversèrem
+    - conversèretz
+    - conversèren
+    preterit anterior:
+    - auí conversat
+    - auís conversat
+    - auec conversat
+    - auérem conversat
+    - auéretz conversat
+    - auren conversat
+    futur:
+    - conversarè
+    - conversaràs
+    - conversarà
+    - conversaram
+    - conversaratz
+    - conversaràn
+    futur anterior:
+    - aurè conversat
+    - auràs conversat
+    - aurà conversat
+    - aurem conversat
+    - auretz conversat
+    - auràn conversat
+  subjunctiu:
+    present:
+    - conversaria
+    - conversaries
+    - conversarie
+    - conversaríem
+    - conversaríetz
+    - conversarien
+    passat compausat:
+    - auria conversat
+    - auries conversat
+    - aurie conversat
+    - auríem conversat
+    - auríetz conversat
+    - aurien conversat
+  imperatiu:
+    present:
+    - convèrsa
+    - convèrses
+    - convèrse
+    - conversem
+    - conversetz
+    - convèrsen
+    passat compausat:
+    - aja conversat
+    - ages conversat
+    - age conversat
+    - ajam conversat
+    - ajatz conversat
+    - agen conversat
+    imperfècte:
+    - conversèssa
+    - conversèsses
+    - conversèsse
+    - conversèssem
+    - conversèssetz
+    - conversèssen
+    plus-que-perfècte:
+    - auessa conversat
+    - auesses conversat
+    - auesse conversat
+    - auéssem conversat
+    - auéssetz conversat
+    - auessen conversat
+notes: ''

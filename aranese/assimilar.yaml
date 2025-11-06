@@ -1,0 +1,105 @@
+verb: assimilar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - assimili
+    - assimiles
+    - assimile
+    - assimilam
+    - assimilatz
+    - assimilen
+    passat compausat:
+    - è assimilat
+    - as assimilat
+    - a assimilat
+    - auem assimilat
+    - auetz assimilat
+    - an assimilat
+    imperfècte:
+    - assimilaua o assimilava
+    - assimilaues o assimilaves
+    - assimilaue o assimilave
+    - assimilàuem o assimilàvem
+    - assimilàuetz o assimilàvetz
+    - assimilauen o assimilaven
+    plus-que-perfècte:
+    - auia assimilat
+    - auies assimilat
+    - auie assimilat
+    - auíem assimilat
+    - auíetz assimilat
+    - auien assimilat
+    preterit:
+    - assimilè
+    - assimilès o assimilères
+    - assimilèc
+    - assimilèrem
+    - assimilèretz
+    - assimilèren
+    preterit anterior:
+    - auí assimilat
+    - auís assimilat
+    - auec assimilat
+    - auérem assimilat
+    - auéretz assimilat
+    - auren assimilat
+    futur:
+    - assimilarè
+    - assimilaràs
+    - assimilarà
+    - assimilaram
+    - assimilaratz
+    - assimilaràn
+    futur anterior:
+    - aurè assimilat
+    - auràs assimilat
+    - aurà assimilat
+    - aurem assimilat
+    - auretz assimilat
+    - auràn assimilat
+  subjunctiu:
+    present:
+    - assimilaria
+    - assimilaries
+    - assimilarie
+    - assimilaríem
+    - assimilaríetz
+    - assimilarien
+    passat compausat:
+    - auria assimilat
+    - auries assimilat
+    - aurie assimilat
+    - auríem assimilat
+    - auríetz assimilat
+    - aurien assimilat
+  imperatiu:
+    present:
+    - assimila
+    - assimiles
+    - assimile
+    - assimilem
+    - assimiletz
+    - assimilen
+    passat compausat:
+    - aja assimilat
+    - ages assimilat
+    - age assimilat
+    - ajam assimilat
+    - ajatz assimilat
+    - agen assimilat
+    imperfècte:
+    - assimilèssa
+    - assimilèsses
+    - assimilèsse
+    - assimilèssem
+    - assimilèssetz
+    - assimilèssen
+    plus-que-perfècte:
+    - auessa assimilat
+    - auesses assimilat
+    - auesse assimilat
+    - auéssem assimilat
+    - auéssetz assimilat
+    - auessen assimilat
+notes: ''

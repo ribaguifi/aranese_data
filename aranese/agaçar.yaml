@@ -1,0 +1,105 @@
+verb: agaçar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - agaci
+    - agaces
+    - agace
+    - agaçam
+    - agaçatz
+    - agacen
+    passat compausat:
+    - è agaçat
+    - as agaçat
+    - a agaçat
+    - auem agaçat
+    - auetz agaçat
+    - an agaçat
+    imperfècte:
+    - agaçaua o agaçava
+    - agaçaues o agaçaves
+    - agaçaue o agaçave
+    - agaçàuem o agaçàvem
+    - agaçàuetz o agaçàvetz
+    - agaçauen o agaçaven
+    plus-que-perfècte:
+    - auia agaçat
+    - auies agaçat
+    - auie agaçat
+    - auíem agaçat
+    - auíetz agaçat
+    - auien agaçat
+    preterit:
+    - agacè
+    - agacès o agacères
+    - agacèc
+    - agacèrem
+    - agacèretz
+    - agacèren
+    preterit anterior:
+    - auí agaçat
+    - auís agaçat
+    - auec agaçat
+    - auérem agaçat
+    - auéretz agaçat
+    - auren agaçat
+    futur:
+    - agaçarè
+    - agaçaràs
+    - agaçarà
+    - agaçaram
+    - agaçaratz
+    - agaçaràn
+    futur anterior:
+    - aurè agaçat
+    - auràs agaçat
+    - aurà agaçat
+    - aurem agaçat
+    - auretz agaçat
+    - auràn agaçat
+  subjunctiu:
+    present:
+    - agaçaria
+    - agaçaries
+    - agaçarie
+    - agaçaríem
+    - agaçaríetz
+    - agaçarien
+    passat compausat:
+    - auria agaçat
+    - auries agaçat
+    - aurie agaçat
+    - auríem agaçat
+    - auríetz agaçat
+    - aurien agaçat
+  imperatiu:
+    present:
+    - agaça
+    - agaces
+    - agace
+    - agacem
+    - agacetz
+    - agacen
+    passat compausat:
+    - aja agaçat
+    - ages agaçat
+    - age agaçat
+    - ajam agaçat
+    - ajatz agaçat
+    - agen agaçat
+    imperfècte:
+    - agacèssa
+    - agacèsses
+    - agacèsse
+    - agacèssem
+    - agacèssetz
+    - agacèssen
+    plus-que-perfècte:
+    - auessa agaçat
+    - auesses agaçat
+    - auesse agaçat
+    - auéssem agaçat
+    - auéssetz agaçat
+    - auessen agaçat
+notes: ''

@@ -1,0 +1,105 @@
+verb: pigmentar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pigmenti
+    - pigmentes
+    - pigmente
+    - pigmentam
+    - pigmentatz
+    - pigmenten
+    passat compausat:
+    - è pigmentat
+    - as pigmentat
+    - a pigmentat
+    - auem pigmentat
+    - auetz pigmentat
+    - an pigmentat
+    imperfècte:
+    - pigmentaua o pigmentava
+    - pigmentaues o pigmentaves
+    - pigmentaue o pigmentave
+    - pigmentàuem o pigmentàvem
+    - pigmentàuetz o pigmentàvetz
+    - pigmentauen o pigmentaven
+    plus-que-perfècte:
+    - auia pigmentat
+    - auies pigmentat
+    - auie pigmentat
+    - auíem pigmentat
+    - auíetz pigmentat
+    - auien pigmentat
+    preterit:
+    - pigmentè
+    - pigmentès o pigmentères
+    - pigmentèc
+    - pigmentèrem
+    - pigmentèretz
+    - pigmentèren
+    preterit anterior:
+    - auí pigmentat
+    - auís pigmentat
+    - auec pigmentat
+    - auérem pigmentat
+    - auéretz pigmentat
+    - auren pigmentat
+    futur:
+    - pigmentarè
+    - pigmentaràs
+    - pigmentarà
+    - pigmentaram
+    - pigmentaratz
+    - pigmentaràn
+    futur anterior:
+    - aurè pigmentat
+    - auràs pigmentat
+    - aurà pigmentat
+    - aurem pigmentat
+    - auretz pigmentat
+    - auràn pigmentat
+  subjunctiu:
+    present:
+    - pigmentaria
+    - pigmentaries
+    - pigmentarie
+    - pigmentaríem
+    - pigmentaríetz
+    - pigmentarien
+    passat compausat:
+    - auria pigmentat
+    - auries pigmentat
+    - aurie pigmentat
+    - auríem pigmentat
+    - auríetz pigmentat
+    - aurien pigmentat
+  imperatiu:
+    present:
+    - pigmenta
+    - pigmentes
+    - pigmente
+    - pigmentem
+    - pigmentetz
+    - pigmenten
+    passat compausat:
+    - aja pigmentat
+    - ages pigmentat
+    - age pigmentat
+    - ajam pigmentat
+    - ajatz pigmentat
+    - agen pigmentat
+    imperfècte:
+    - pigmentèssa
+    - pigmentèsses
+    - pigmentèsse
+    - pigmentèssem
+    - pigmentèssetz
+    - pigmentèssen
+    plus-que-perfècte:
+    - auessa pigmentat
+    - auesses pigmentat
+    - auesse pigmentat
+    - auéssem pigmentat
+    - auéssetz pigmentat
+    - auessen pigmentat
+notes: ''

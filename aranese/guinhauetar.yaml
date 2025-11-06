@@ -1,0 +1,105 @@
+verb: guinhauetar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - guinhaueti
+    - guinhauetes
+    - guinhauete
+    - guinhauetam
+    - guinhauetatz
+    - guinhaueten
+    passat compausat:
+    - è guinhauetat
+    - as guinhauetat
+    - a guinhauetat
+    - auem guinhauetat
+    - auetz guinhauetat
+    - an guinhauetat
+    imperfècte:
+    - guinhauetaua o guinhauetava
+    - guinhauetaues o guinhauetaves
+    - guinhauetaue o guinhauetave
+    - guinhauetàuem o guinhauetàvem
+    - guinhauetàuetz o guinhauetàvetz
+    - guinhauetauen o guinhauetaven
+    plus-que-perfècte:
+    - auia guinhauetat
+    - auies guinhauetat
+    - auie guinhauetat
+    - auíem guinhauetat
+    - auíetz guinhauetat
+    - auien guinhauetat
+    preterit:
+    - guinhauetè
+    - guinhauetès o guinhauetères
+    - guinhauetèc
+    - guinhauetèrem
+    - guinhauetèretz
+    - guinhauetèren
+    preterit anterior:
+    - auí guinhauetat
+    - auís guinhauetat
+    - auec guinhauetat
+    - auérem guinhauetat
+    - auéretz guinhauetat
+    - auren guinhauetat
+    futur:
+    - guinhauetarè
+    - guinhauetaràs
+    - guinhauetarà
+    - guinhauetaram
+    - guinhauetaratz
+    - guinhauetaràn
+    futur anterior:
+    - aurè guinhauetat
+    - auràs guinhauetat
+    - aurà guinhauetat
+    - aurem guinhauetat
+    - auretz guinhauetat
+    - auràn guinhauetat
+  subjunctiu:
+    present:
+    - guinhauetaria
+    - guinhauetaries
+    - guinhauetarie
+    - guinhauetaríem
+    - guinhauetaríetz
+    - guinhauetarien
+    passat compausat:
+    - auria guinhauetat
+    - auries guinhauetat
+    - aurie guinhauetat
+    - auríem guinhauetat
+    - auríetz guinhauetat
+    - aurien guinhauetat
+  imperatiu:
+    present:
+    - guinhaueta
+    - guinhauetes
+    - guinhauete
+    - guinhauetem
+    - guinhauetetz
+    - guinhaueten
+    passat compausat:
+    - aja guinhauetat
+    - ages guinhauetat
+    - age guinhauetat
+    - ajam guinhauetat
+    - ajatz guinhauetat
+    - agen guinhauetat
+    imperfècte:
+    - guinhauetèssa
+    - guinhauetèsses
+    - guinhauetèsse
+    - guinhauetèssem
+    - guinhauetèssetz
+    - guinhauetèssen
+    plus-que-perfècte:
+    - auessa guinhauetat
+    - auesses guinhauetat
+    - auesse guinhauetat
+    - auéssem guinhauetat
+    - auéssetz guinhauetat
+    - auessen guinhauetat
+notes: ''

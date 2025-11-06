@@ -1,0 +1,105 @@
+verb: brembar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - brembi
+    - brembes
+    - brembe
+    - brembam
+    - brembatz
+    - bremben
+    passat compausat:
+    - è brembat
+    - as brembat
+    - a brembat
+    - auem brembat
+    - auetz brembat
+    - an brembat
+    imperfècte:
+    - brembaua o brembava
+    - brembaues o brembaves
+    - brembaue o brembave
+    - brembàuem o brembàvem
+    - brembàuetz o brembàvetz
+    - brembauen o brembaven
+    plus-que-perfècte:
+    - auia brembat
+    - auies brembat
+    - auie brembat
+    - auíem brembat
+    - auíetz brembat
+    - auien brembat
+    preterit:
+    - brembè
+    - brembès o brembères
+    - brembèc
+    - brembèrem
+    - brembèretz
+    - brembèren
+    preterit anterior:
+    - auí brembat
+    - auís brembat
+    - auec brembat
+    - auérem brembat
+    - auéretz brembat
+    - auren brembat
+    futur:
+    - brembarè
+    - brembaràs
+    - brembarà
+    - brembaram
+    - brembaratz
+    - brembaràn
+    futur anterior:
+    - aurè brembat
+    - auràs brembat
+    - aurà brembat
+    - aurem brembat
+    - auretz brembat
+    - auràn brembat
+  subjunctiu:
+    present:
+    - brembaria
+    - brembaries
+    - brembarie
+    - brembaríem
+    - brembaríetz
+    - brembarien
+    passat compausat:
+    - auria brembat
+    - auries brembat
+    - aurie brembat
+    - auríem brembat
+    - auríetz brembat
+    - aurien brembat
+  imperatiu:
+    present:
+    - bremba
+    - brembes
+    - brembe
+    - brembem
+    - brembetz
+    - bremben
+    passat compausat:
+    - aja brembat
+    - ages brembat
+    - age brembat
+    - ajam brembat
+    - ajatz brembat
+    - agen brembat
+    imperfècte:
+    - brembèssa
+    - brembèsses
+    - brembèsse
+    - brembèssem
+    - brembèssetz
+    - brembèssen
+    plus-que-perfècte:
+    - auessa brembat
+    - auesses brembat
+    - auesse brembat
+    - auéssem brembat
+    - auéssetz brembat
+    - auessen brembat
+notes: ''

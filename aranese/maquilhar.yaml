@@ -1,0 +1,105 @@
+verb: maquilhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - maquilhi
+    - maquilhes
+    - maquilhe
+    - maquilham
+    - maquilhatz
+    - maquilhen
+    passat compausat:
+    - è maquilhat
+    - as maquilhat
+    - a maquilhat
+    - auem maquilhat
+    - auetz maquilhat
+    - an maquilhat
+    imperfècte:
+    - maquilhaua o maquilhava
+    - maquilhaues o maquilhaves
+    - maquilhaue o maquilhave
+    - maquilhàuem o maquilhàvem
+    - maquilhàuetz o maquilhàvetz
+    - maquilhauen o maquilhaven
+    plus-que-perfècte:
+    - auia maquilhat
+    - auies maquilhat
+    - auie maquilhat
+    - auíem maquilhat
+    - auíetz maquilhat
+    - auien maquilhat
+    preterit:
+    - maquilhè
+    - maquilhès o maquilhères
+    - maquilhèc
+    - maquilhèrem
+    - maquilhèretz
+    - maquilhèren
+    preterit anterior:
+    - auí maquilhat
+    - auís maquilhat
+    - auec maquilhat
+    - auérem maquilhat
+    - auéretz maquilhat
+    - auren maquilhat
+    futur:
+    - maquilharè
+    - maquilharàs
+    - maquilharà
+    - maquilharam
+    - maquilharatz
+    - maquilharàn
+    futur anterior:
+    - aurè maquilhat
+    - auràs maquilhat
+    - aurà maquilhat
+    - aurem maquilhat
+    - auretz maquilhat
+    - auràn maquilhat
+  subjunctiu:
+    present:
+    - maquilharia
+    - maquilharies
+    - maquilharie
+    - maquilharíem
+    - maquilharíetz
+    - maquilharien
+    passat compausat:
+    - auria maquilhat
+    - auries maquilhat
+    - aurie maquilhat
+    - auríem maquilhat
+    - auríetz maquilhat
+    - aurien maquilhat
+  imperatiu:
+    present:
+    - maquilha
+    - maquilhes
+    - maquilhe
+    - maquilhem
+    - maquilhetz
+    - maquilhen
+    passat compausat:
+    - aja maquilhat
+    - ages maquilhat
+    - age maquilhat
+    - ajam maquilhat
+    - ajatz maquilhat
+    - agen maquilhat
+    imperfècte:
+    - maquilhèssa
+    - maquilhèsses
+    - maquilhèsse
+    - maquilhèssem
+    - maquilhèssetz
+    - maquilhèssen
+    plus-que-perfècte:
+    - auessa maquilhat
+    - auesses maquilhat
+    - auesse maquilhat
+    - auéssem maquilhat
+    - auéssetz maquilhat
+    - auessen maquilhat
+notes: ''

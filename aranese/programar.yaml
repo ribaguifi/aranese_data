@@ -1,0 +1,105 @@
+verb: programar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - programi
+    - programes
+    - programe
+    - programam
+    - programatz
+    - programen
+    passat compausat:
+    - è programat
+    - as programat
+    - a programat
+    - auem programat
+    - auetz programat
+    - an programat
+    imperfècte:
+    - programaua o programava
+    - programaues o programaves
+    - programaue o programave
+    - programàuem o programàvem
+    - programàuetz o programàvetz
+    - programauen o programaven
+    plus-que-perfècte:
+    - auia programat
+    - auies programat
+    - auie programat
+    - auíem programat
+    - auíetz programat
+    - auien programat
+    preterit:
+    - programè
+    - programès o programères
+    - programèc
+    - programèrem
+    - programèretz
+    - programèren
+    preterit anterior:
+    - auí programat
+    - auís programat
+    - auec programat
+    - auérem programat
+    - auéretz programat
+    - auren programat
+    futur:
+    - programarè
+    - programaràs
+    - programarà
+    - programaram
+    - programaratz
+    - programaràn
+    futur anterior:
+    - aurè programat
+    - auràs programat
+    - aurà programat
+    - aurem programat
+    - auretz programat
+    - auràn programat
+  imperatiu:
+    present:
+    - programa
+    - programes
+    - programe
+    - programem
+    - programetz
+    - programen
+    passat compausat:
+    - aja programat
+    - ages programat
+    - age programat
+    - ajam programat
+    - ajatz programat
+    - agen programat
+    imperfècte:
+    - programèssa
+    - programèsses
+    - programèsse
+    - programèssem
+    - programèssetz
+    - programèssen
+    plus-que-perfècte:
+    - auessa programat
+    - auesses programat
+    - auesse programat
+    - auéssem programat
+    - auéssetz programat
+    - auessen programat
+  subjunctiu:
+    present:
+    - programaria
+    - programaries
+    - programarie
+    - programaríem
+    - programaríetz
+    - programarien
+    passat compausat:
+    - auria programat
+    - auries programat
+    - aurie programat
+    - auríem programat
+    - auríetz programat
+    - aurien programat
+notes: ''

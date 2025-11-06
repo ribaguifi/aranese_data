@@ -1,0 +1,105 @@
+verb: tintar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - tinti
+    - tintes
+    - tinte
+    - tintam
+    - tintatz
+    - tinten
+    passat compausat:
+    - è tintat
+    - as tintat
+    - a tintat
+    - auem tintat
+    - auetz tintat
+    - an tintat
+    imperfècte:
+    - tintaua o tintava
+    - tintaues o tintaves
+    - tintaue o tintave
+    - tintàuem o tintàvem
+    - tintàuetz o tintàvetz
+    - tintauen o tintaven
+    plus-que-perfècte:
+    - auia tintat
+    - auies tintat
+    - auie tintat
+    - auíem tintat
+    - auíetz tintat
+    - auien tintat
+    preterit:
+    - tintè
+    - tintès o tintères
+    - tintèc
+    - tintèrem
+    - tintèretz
+    - tintèren
+    preterit anterior:
+    - auí tintat
+    - auís tintat
+    - auec tintat
+    - auérem tintat
+    - auéretz tintat
+    - auren tintat
+    futur:
+    - tintarè
+    - tintaràs
+    - tintarà
+    - tintaram
+    - tintaratz
+    - tintaràn
+    futur anterior:
+    - aurè tintat
+    - auràs tintat
+    - aurà tintat
+    - aurem tintat
+    - auretz tintat
+    - auràn tintat
+  subjunctiu:
+    present:
+    - tintaria
+    - tintaries
+    - tintarie
+    - tintaríem
+    - tintaríetz
+    - tintarien
+    passat compausat:
+    - auria tintat
+    - auries tintat
+    - aurie tintat
+    - auríem tintat
+    - auríetz tintat
+    - aurien tintat
+  imperatiu:
+    present:
+    - tinta
+    - tintes
+    - tinte
+    - tintem
+    - tintetz
+    - tinten
+    passat compausat:
+    - aja tintat
+    - ages tintat
+    - age tintat
+    - ajam tintat
+    - ajatz tintat
+    - agen tintat
+    imperfècte:
+    - tintèssa
+    - tintèsses
+    - tintèsse
+    - tintèssem
+    - tintèssetz
+    - tintèssen
+    plus-que-perfècte:
+    - auessa tintat
+    - auesses tintat
+    - auesse tintat
+    - auéssem tintat
+    - auéssetz tintat
+    - auessen tintat
+notes: ''

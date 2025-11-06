@@ -1,0 +1,105 @@
+verb: administrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - administri
+    - administres
+    - administre
+    - administram
+    - administratz
+    - administren
+    passat compausat:
+    - è administrat
+    - as administrat
+    - a administrat
+    - auem administrat
+    - auetz administrat
+    - an administrat
+    imperfècte:
+    - administraua o administrava
+    - administraues o administraves
+    - administraue o administrave
+    - administràuem o administràvem
+    - administràuetz o administràvetz
+    - administrauen o administraven
+    plus-que-perfècte:
+    - auia administrat
+    - auies administrat
+    - auie administrat
+    - auíem administrat
+    - auíetz administrat
+    - auien administrat
+    preterit:
+    - administrè
+    - administrès o administrères
+    - administrèc
+    - administrèrem
+    - administrèretz
+    - administrèren
+    preterit anterior:
+    - auí administrat
+    - auís administrat
+    - auec administrat
+    - auérem administrat
+    - auéretz administrat
+    - auren administrat
+    futur:
+    - administrarè
+    - administraràs
+    - administrarà
+    - administraram
+    - administraratz
+    - administraràn
+    futur anterior:
+    - aurè administrat
+    - auràs administrat
+    - aurà administrat
+    - aurem administrat
+    - auretz administrat
+    - auràn administrat
+  subjunctiu:
+    present:
+    - administraria
+    - administraries
+    - administrarie
+    - administraríem
+    - administraríetz
+    - administrarien
+    passat compausat:
+    - auria administrat
+    - auries administrat
+    - aurie administrat
+    - auríem administrat
+    - auríetz administrat
+    - aurien administrat
+  imperatiu:
+    present:
+    - administra
+    - administres
+    - administre
+    - administrem
+    - administretz
+    - administren
+    passat compausat:
+    - aja administrat
+    - ages administrat
+    - age administrat
+    - ajam administrat
+    - ajatz administrat
+    - agen administrat
+    imperfècte:
+    - administrèssa
+    - administrèsses
+    - administrèsse
+    - administrèssem
+    - administrèssetz
+    - administrèssen
+    plus-que-perfècte:
+    - auessa administrat
+    - auesses administrat
+    - auesse administrat
+    - auéssem administrat
+    - auéssetz administrat
+    - auessen administrat
+notes: ''

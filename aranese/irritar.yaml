@@ -1,0 +1,105 @@
+verb: irritar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - irriti
+    - irrites
+    - irrite
+    - irritam
+    - irritatz
+    - irriten
+    passat compausat:
+    - è irritat
+    - as irritat
+    - a irritat
+    - auem irritat
+    - auetz irritat
+    - an irritat
+    imperfècte:
+    - irritaua o irritava
+    - irritaues o irritaves
+    - irritaue o irritave
+    - irritàuem o irritàvem
+    - irritàuetz o irritàvetz
+    - irritauen o irritaven
+    plus-que-perfècte:
+    - auia irritat
+    - auies irritat
+    - auie irritat
+    - auíem irritat
+    - auíetz irritat
+    - auien irritat
+    preterit:
+    - irritè
+    - irritès o irritères
+    - irritèc
+    - irritèrem
+    - irritèretz
+    - irritèren
+    preterit anterior:
+    - auí irritat
+    - auís irritat
+    - auec irritat
+    - auérem irritat
+    - auéretz irritat
+    - auren irritat
+    futur:
+    - irritarè
+    - irritaràs
+    - irritarà
+    - irritaram
+    - irritaratz
+    - irritaràn
+    futur anterior:
+    - aurè irritat
+    - auràs irritat
+    - aurà irritat
+    - aurem irritat
+    - auretz irritat
+    - auràn irritat
+  subjunctiu:
+    present:
+    - irritaria
+    - irritaries
+    - irritarie
+    - irritaríem
+    - irritaríetz
+    - irritarien
+    passat compausat:
+    - auria irritat
+    - auries irritat
+    - aurie irritat
+    - auríem irritat
+    - auríetz irritat
+    - aurien irritat
+  imperatiu:
+    present:
+    - irrita
+    - irrites
+    - irrite
+    - irritem
+    - irritetz
+    - irriten
+    passat compausat:
+    - aja irritat
+    - ages irritat
+    - age irritat
+    - ajam irritat
+    - ajatz irritat
+    - agen irritat
+    imperfècte:
+    - irritèssa
+    - irritèsses
+    - irritèsse
+    - irritèssem
+    - irritèssetz
+    - irritèssen
+    plus-que-perfècte:
+    - auessa irritat
+    - auesses irritat
+    - auesse irritat
+    - auéssem irritat
+    - auéssetz irritat
+    - auessen irritat
+notes: ''

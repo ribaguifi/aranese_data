@@ -1,0 +1,105 @@
+verb: aprimar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - aprimi
+    - aprimes
+    - aprime
+    - aprimam
+    - aprimatz
+    - aprimen
+    passat compausat:
+    - è aprimat
+    - as aprimat
+    - a aprimat
+    - auem aprimat
+    - auetz aprimat
+    - an aprimat
+    imperfècte:
+    - aprimaua o aprimava
+    - aprimaues o aprimaves
+    - aprimaue o aprimave
+    - aprimàuem o aprimàvem
+    - aprimàuetz o aprimàvetz
+    - aprimauen o aprimaven
+    plus-que-perfècte:
+    - auia aprimat
+    - auies aprimat
+    - auie aprimat
+    - auíem aprimat
+    - auíetz aprimat
+    - auien aprimat
+    preterit:
+    - aprimè
+    - aprimès o aprimères
+    - aprimèc
+    - aprimèrem
+    - aprimèretz
+    - aprimèren
+    preterit anterior:
+    - auí aprimat
+    - auís aprimat
+    - auec aprimat
+    - auérem aprimat
+    - auéretz aprimat
+    - auren aprimat
+    futur:
+    - aprimarè
+    - aprimaràs
+    - aprimarà
+    - aprimaram
+    - aprimaratz
+    - aprimaràn
+    futur anterior:
+    - aurè aprimat
+    - auràs aprimat
+    - aurà aprimat
+    - aurem aprimat
+    - auretz aprimat
+    - auràn aprimat
+  subjunctiu:
+    present:
+    - aprimaria
+    - aprimaries
+    - aprimarie
+    - aprimaríem
+    - aprimaríetz
+    - aprimarien
+    passat compausat:
+    - auria aprimat
+    - auries aprimat
+    - aurie aprimat
+    - auríem aprimat
+    - auríetz aprimat
+    - aurien aprimat
+  imperatiu:
+    present:
+    - aprima
+    - aprimes
+    - aprime
+    - aprimem
+    - aprimetz
+    - aprimen
+    passat compausat:
+    - aja aprimat
+    - ages aprimat
+    - age aprimat
+    - ajam aprimat
+    - ajatz aprimat
+    - agen aprimat
+    imperfècte:
+    - aprimèssa
+    - aprimèsses
+    - aprimèsse
+    - aprimèssem
+    - aprimèssetz
+    - aprimèssen
+    plus-que-perfècte:
+    - auessa aprimat
+    - auesses aprimat
+    - auesse aprimat
+    - auéssem aprimat
+    - auéssetz aprimat
+    - auessen aprimat
+notes: ''

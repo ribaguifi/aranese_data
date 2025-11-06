@@ -1,0 +1,105 @@
+verb: transcríuer
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - transcriui
+    - transcriues
+    - transcriu
+    - transcriuem
+    - transcriuetz
+    - transcriuen
+    passat compausat:
+    - è transcrit
+    - as transcrit
+    - a transcrit
+    - auem transcrit
+    - auetz transcrit
+    - an transcrit
+    imperfècte:
+    - transcriuia o transcriveva
+    - transcriuies o transcriveves
+    - transcriuie o transcriveve
+    - transcriuíem o transcrivévem
+    - transcriuíetz o transcrivévetz
+    - transcriuien o transcriveven
+    plus-que-perfècte:
+    - auia transcrit
+    - auies transcrit
+    - auie transcrit
+    - auíem transcrit
+    - auíetz transcrit
+    - auien transcrit
+    preterit:
+    - transcriuí
+    - transcriuís o transcriueres
+    - transcriuec
+    - transcriuérem
+    - transcriuéretz
+    - transcriueren
+    preterit anterior:
+    - auí transcrit
+    - auís transcrit
+    - auec transcrit
+    - auérem transcrit
+    - auéretz transcrit
+    - auren transcrit
+    futur:
+    - transcriuerè
+    - transcriueràs
+    - transcriuerà
+    - transcriueram
+    - transcriueratz
+    - transcriueràn
+    futur anterior:
+    - aurè transcrit
+    - auràs transcrit
+    - aurà transcrit
+    - aurem transcrit
+    - auretz transcrit
+    - auràn transcrit
+  subjunctiu:
+    present:
+    - transcriueria
+    - transcriueries
+    - transcriuerie
+    - transcriueríem
+    - transcriueríetz
+    - transcriuerien
+    passat compausat:
+    - auria transcrit
+    - auries transcrit
+    - aurie transcrit
+    - auríem transcrit
+    - auríetz transcrit
+    - aurien transcrit
+  imperatiu:
+    present:
+    - transcriua o transcriga
+    - transcriues o transcrigues
+    - transcriue o transcrigue
+    - transcriuam o transcrigam
+    - transcriuatz o transcrigatz
+    - transcriuen o transcriguen
+    passat compausat:
+    - aja transcrit
+    - ages transcrit
+    - age transcrit
+    - ajam transcrit
+    - ajatz transcrit
+    - agen transcrit
+    imperfècte:
+    - transcriuessa
+    - transcriuesses
+    - transcriuesse
+    - transcriuéssem
+    - transcriuéssetz
+    - transcriuessen
+    plus-que-perfècte:
+    - auessa transcrit
+    - auesses transcrit
+    - auesse transcrit
+    - auéssem transcrit
+    - auéssetz transcrit
+    - auessen transcrit
+notes: ''

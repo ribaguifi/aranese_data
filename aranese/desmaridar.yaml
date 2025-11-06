@@ -1,0 +1,105 @@
+verb: desmaridar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desmaridi
+    - desmarides
+    - desmaride
+    - desmaridam
+    - desmaridatz
+    - desmariden
+    passat compausat:
+    - è desmaridat
+    - as desmaridat
+    - a desmaridat
+    - auem desmaridat
+    - auetz desmaridat
+    - an desmaridat
+    imperfècte:
+    - desmaridaua o desmaridava
+    - desmaridaues o desmaridaves
+    - desmaridaue o desmaridave
+    - desmaridàuem o desmaridàvem
+    - desmaridàuetz o desmaridàvetz
+    - desmaridauen o desmaridaven
+    plus-que-perfècte:
+    - auia desmaridat
+    - auies desmaridat
+    - auie desmaridat
+    - auíem desmaridat
+    - auíetz desmaridat
+    - auien desmaridat
+    preterit:
+    - desmaridè
+    - desmaridès o desmaridères
+    - desmaridèc
+    - desmaridèrem
+    - desmaridèretz
+    - desmaridèren
+    preterit anterior:
+    - auí desmaridat
+    - auís desmaridat
+    - auec desmaridat
+    - auérem desmaridat
+    - auéretz desmaridat
+    - auren desmaridat
+    futur:
+    - desmaridarè
+    - desmaridaràs
+    - desmaridarà
+    - desmaridaram
+    - desmaridaratz
+    - desmaridaràn
+    futur anterior:
+    - aurè desmaridat
+    - auràs desmaridat
+    - aurà desmaridat
+    - aurem desmaridat
+    - auretz desmaridat
+    - auràn desmaridat
+  subjunctiu:
+    present:
+    - desmaridaria
+    - desmaridaries
+    - desmaridarie
+    - desmaridaríem
+    - desmaridaríetz
+    - desmaridarien
+    passat compausat:
+    - auria desmaridat
+    - auries desmaridat
+    - aurie desmaridat
+    - auríem desmaridat
+    - auríetz desmaridat
+    - aurien desmaridat
+  imperatiu:
+    present:
+    - desmarida
+    - desmarides
+    - desmaride
+    - desmaridem
+    - desmaridetz
+    - desmariden
+    passat compausat:
+    - aja desmaridat
+    - ages desmaridat
+    - age desmaridat
+    - ajam desmaridat
+    - ajatz desmaridat
+    - agen desmaridat
+    imperfècte:
+    - desmaridèssa
+    - desmaridèsses
+    - desmaridèsse
+    - desmaridèssem
+    - desmaridèssetz
+    - desmaridèssen
+    plus-que-perfècte:
+    - auessa desmaridat
+    - auesses desmaridat
+    - auesse desmaridat
+    - auéssem desmaridat
+    - auéssetz desmaridat
+    - auessen desmaridat
+notes: ''

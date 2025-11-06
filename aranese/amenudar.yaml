@@ -1,0 +1,105 @@
+verb: amenudar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - amenudi
+    - amenudes
+    - amenude
+    - amenudam
+    - amenudatz
+    - amenuden
+    passat compausat:
+    - è amenudat
+    - as amenudat
+    - a amenudat
+    - auem amenudat
+    - auetz amenudat
+    - an amenudat
+    imperfècte:
+    - amenudaua o amenudava
+    - amenudaues o amenudaves
+    - amenudaue o amenudave
+    - amenudàuem o amenudàvem
+    - amenudàuetz o amenudàvetz
+    - amenudauen o amenudaven
+    plus-que-perfècte:
+    - auia amenudat
+    - auies amenudat
+    - auie amenudat
+    - auíem amenudat
+    - auíetz amenudat
+    - auien amenudat
+    preterit:
+    - amenudè
+    - amenudès o amenudères
+    - amenudèc
+    - amenudèrem
+    - amenudèretz
+    - amenudèren
+    preterit anterior:
+    - auí amenudat
+    - auís amenudat
+    - auec amenudat
+    - auérem amenudat
+    - auéretz amenudat
+    - auren amenudat
+    futur:
+    - amenudarè
+    - amenudaràs
+    - amenudarà
+    - amenudaram
+    - amenudaratz
+    - amenudaràn
+    futur anterior:
+    - aurè amenudat
+    - auràs amenudat
+    - aurà amenudat
+    - aurem amenudat
+    - auretz amenudat
+    - auràn amenudat
+  subjunctiu:
+    present:
+    - amenudaria
+    - amenudaries
+    - amenudarie
+    - amenudaríem
+    - amenudaríetz
+    - amenudarien
+    passat compausat:
+    - auria amenudat
+    - auries amenudat
+    - aurie amenudat
+    - auríem amenudat
+    - auríetz amenudat
+    - aurien amenudat
+  imperatiu:
+    present:
+    - amenuda
+    - amenudes
+    - amenude
+    - amenudem
+    - amenudetz
+    - amenuden
+    passat compausat:
+    - aja amenudat
+    - ages amenudat
+    - age amenudat
+    - ajam amenudat
+    - ajatz amenudat
+    - agen amenudat
+    imperfècte:
+    - amenudèssa
+    - amenudèsses
+    - amenudèsse
+    - amenudèssem
+    - amenudèssetz
+    - amenudèssen
+    plus-que-perfècte:
+    - auessa amenudat
+    - auesses amenudat
+    - auesse amenudat
+    - auéssem amenudat
+    - auéssetz amenudat
+    - auessen amenudat
+notes: ''

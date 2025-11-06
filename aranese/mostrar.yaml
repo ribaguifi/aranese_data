@@ -1,0 +1,105 @@
+verb: mostrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - mòstri
+    - mòstres
+    - mòstre
+    - mostram
+    - mostratz
+    - mòstren
+    passat compausat:
+    - è mostrat
+    - as mostrat
+    - a mostrat
+    - auem mostrat
+    - auetz mostrat
+    - an mostrat
+    imperfècte:
+    - mostraua o mostrava
+    - mostraues o mostraves
+    - mostraue o mostrave
+    - mostràuem o mostràvem
+    - mostràuetz o mostràvetz
+    - mostrauen o mostraven
+    plus-que-perfècte:
+    - auia mostrat
+    - auies mostrat
+    - auie mostrat
+    - auíem mostrat
+    - auíetz mostrat
+    - auien mostrat
+    preterit:
+    - mostrè
+    - mostrès o mostrères
+    - mostrèc
+    - mostrèrem
+    - mostrèretz
+    - mostrèren
+    preterit anterior:
+    - auí mostrat
+    - auís mostrat
+    - auec mostrat
+    - auérem mostrat
+    - auéretz mostrat
+    - auren mostrat
+    futur:
+    - mostrarè
+    - mostraràs
+    - mostrarà
+    - mostraram
+    - mostraratz
+    - mostraràn
+    futur anterior:
+    - aurè mostrat
+    - auràs mostrat
+    - aurà mostrat
+    - aurem mostrat
+    - auretz mostrat
+    - auràn mostrat
+  subjunctiu:
+    present:
+    - mostraria
+    - mostraries
+    - mostrarie
+    - mostraríem
+    - mostraríetz
+    - mostrarien
+    passat compausat:
+    - auria mostrat
+    - auries mostrat
+    - aurie mostrat
+    - auríem mostrat
+    - auríetz mostrat
+    - aurien mostrat
+  imperatiu:
+    present:
+    - mòstra
+    - mòstres
+    - mòstre
+    - mostrem
+    - mostretz
+    - mòstren
+    passat compausat:
+    - aja mostrat
+    - ages mostrat
+    - age mostrat
+    - ajam mostrat
+    - ajatz mostrat
+    - agen mostrat
+    imperfècte:
+    - mostrèssa
+    - mostrèsses
+    - mostrèsse
+    - mostrèssem
+    - mostrèssetz
+    - mostrèssen
+    plus-que-perfècte:
+    - auessa mostrat
+    - auesses mostrat
+    - auesse mostrat
+    - auéssem mostrat
+    - auéssetz mostrat
+    - auessen mostrat
+notes: ''

@@ -1,0 +1,105 @@
+verb: shurmar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - shurmi
+    - shurmes
+    - shurme
+    - shurmam
+    - shurmatz
+    - shurmen
+    passat compausat:
+    - è shurmat
+    - as shurmat
+    - a shurmat
+    - auem shurmat
+    - auetz shurmat
+    - an shurmat
+    imperfècte:
+    - shurmaua o shurmava
+    - shurmaues o shurmaves
+    - shurmaue o shurmave
+    - shurmàuem o shurmàvem
+    - shurmàuetz o shurmàvetz
+    - shurmauen o shurmaven
+    plus-que-perfècte:
+    - auia shurmat
+    - auies shurmat
+    - auie shurmat
+    - auíem shurmat
+    - auíetz shurmat
+    - auien shurmat
+    preterit:
+    - shurmè
+    - shurmès o shurmères
+    - shurmèc
+    - shurmèrem
+    - shurmèretz
+    - shurmèren
+    preterit anterior:
+    - auí shurmat
+    - auís shurmat
+    - auec shurmat
+    - auérem shurmat
+    - auéretz shurmat
+    - auren shurmat
+    futur:
+    - shurmarè
+    - shurmaràs
+    - shurmarà
+    - shurmaram
+    - shurmaratz
+    - shurmaràn
+    futur anterior:
+    - aurè shurmat
+    - auràs shurmat
+    - aurà shurmat
+    - aurem shurmat
+    - auretz shurmat
+    - auràn shurmat
+  subjunctiu:
+    present:
+    - shurmaria
+    - shurmaries
+    - shurmarie
+    - shurmaríem
+    - shurmaríetz
+    - shurmarien
+    passat compausat:
+    - auria shurmat
+    - auries shurmat
+    - aurie shurmat
+    - auríem shurmat
+    - auríetz shurmat
+    - aurien shurmat
+  imperatiu:
+    present:
+    - shurma
+    - shurmes
+    - shurme
+    - shurmem
+    - shurmetz
+    - shurmen
+    passat compausat:
+    - aja shurmat
+    - ages shurmat
+    - age shurmat
+    - ajam shurmat
+    - ajatz shurmat
+    - agen shurmat
+    imperfècte:
+    - shurmèssa
+    - shurmèsses
+    - shurmèsse
+    - shurmèssem
+    - shurmèssetz
+    - shurmèssen
+    plus-que-perfècte:
+    - auessa shurmat
+    - auesses shurmat
+    - auesse shurmat
+    - auéssem shurmat
+    - auéssetz shurmat
+    - auessen shurmat
+notes: ''

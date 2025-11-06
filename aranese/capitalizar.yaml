@@ -1,0 +1,105 @@
+verb: capitalizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - capitalizi
+    - capitalizes
+    - capitalize
+    - capitalizam
+    - capitalizatz
+    - capitalizen
+    passat compausat:
+    - è capitalizat
+    - as capitalizat
+    - a capitalizat
+    - auem capitalizat
+    - auetz capitalizat
+    - an capitalizat
+    imperfècte:
+    - capitalizaua o capitalizava
+    - capitalizaues o capitalizaves
+    - capitalizaue o capitalizave
+    - capitalizàuem o capitalizàvem
+    - capitalizàuetz o capitalizàvetz
+    - capitalizauen o capitalizaven
+    plus-que-perfècte:
+    - auia capitalizat
+    - auies capitalizat
+    - auie capitalizat
+    - auíem capitalizat
+    - auíetz capitalizat
+    - auien capitalizat
+    preterit:
+    - capitalizè
+    - capitalizès o capitalizères
+    - capitalizèc
+    - capitalizèrem
+    - capitalizèretz
+    - capitalizèren
+    preterit anterior:
+    - auí capitalizat
+    - auís capitalizat
+    - auec capitalizat
+    - auérem capitalizat
+    - auéretz capitalizat
+    - auren capitalizat
+    futur:
+    - capitalizarè
+    - capitalizaràs
+    - capitalizarà
+    - capitalizaram
+    - capitalizaratz
+    - capitalizaràn
+    futur anterior:
+    - aurè capitalizat
+    - auràs capitalizat
+    - aurà capitalizat
+    - aurem capitalizat
+    - auretz capitalizat
+    - auràn capitalizat
+  subjunctiu:
+    present:
+    - capitalizaria
+    - capitalizaries
+    - capitalizarie
+    - capitalizaríem
+    - capitalizaríetz
+    - capitalizarien
+    passat compausat:
+    - auria capitalizat
+    - auries capitalizat
+    - aurie capitalizat
+    - auríem capitalizat
+    - auríetz capitalizat
+    - aurien capitalizat
+  imperatiu:
+    present:
+    - capitaliza
+    - capitalizes
+    - capitalize
+    - capitalizem
+    - capitalizetz
+    - capitalizen
+    passat compausat:
+    - aja capitalizat
+    - ages capitalizat
+    - age capitalizat
+    - ajam capitalizat
+    - ajatz capitalizat
+    - agen capitalizat
+    imperfècte:
+    - capitalizèssa
+    - capitalizèsses
+    - capitalizèsse
+    - capitalizèssem
+    - capitalizèssetz
+    - capitalizèssen
+    plus-que-perfècte:
+    - auessa capitalizat
+    - auesses capitalizat
+    - auesse capitalizat
+    - auéssem capitalizat
+    - auéssetz capitalizat
+    - auessen capitalizat
+notes: ''

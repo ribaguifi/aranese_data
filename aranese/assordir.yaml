@@ -1,0 +1,105 @@
+verb: assordir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - assordisqui
+    - assordisses
+    - assordís
+    - assordim
+    - assorditz
+    - assordissen
+    passat compausat:
+    - è assordit
+    - as assordit
+    - a assordit
+    - auem assordit
+    - auetz assordit
+    - an assordit
+    imperfècte:
+    - assordia o assordiva
+    - assordies o assordives
+    - assordie o assordive
+    - assordíem o assordívem
+    - assordíetz o assordívetz
+    - assordien o assordiven
+    plus-que-perfècte:
+    - auia assordit
+    - auies assordit
+    - auie assordit
+    - auíem assordit
+    - auíetz assordit
+    - auien assordit
+    preterit:
+    - assordí
+    - assordís o assordires
+    - assordic
+    - assordírem
+    - assordíretz
+    - assordiren
+    preterit anterior:
+    - auí assordit
+    - auís assordit
+    - auec assordit
+    - auérem assordit
+    - auéretz assordit
+    - auren assordit
+    futur:
+    - assordirè
+    - assordiràs
+    - assordirà
+    - assordiram
+    - assordiratz
+    - assordiràn
+    futur anterior:
+    - aurè assordit
+    - auràs assordit
+    - aurà assordit
+    - aurem assordit
+    - auretz assordit
+    - auràn assordit
+  subjunctiu:
+    present:
+    - assordiria
+    - assordiries
+    - assordirie
+    - assordiríem
+    - assordiríetz
+    - assordirien
+    passat compausat:
+    - auria assordit
+    - auries assordit
+    - aurie assordit
+    - auríem assordit
+    - auríetz assordit
+    - aurien assordit
+  imperatiu:
+    present:
+    - assordisca
+    - assordisques
+    - assordisque
+    - assordigam
+    - assordigatz
+    - assordisquen
+    passat compausat:
+    - aja assordit
+    - ages assordit
+    - age assordit
+    - ajam assordit
+    - ajatz assordit
+    - agen assordit
+    imperfècte:
+    - assordissa
+    - assordisses
+    - assordisse
+    - assordíssem
+    - assordíssetz
+    - assordissen
+    plus-que-perfècte:
+    - auessa assordit
+    - auesses assordit
+    - auesse assordit
+    - auéssem assordit
+    - auéssetz assordit
+    - auessen assordit
+notes: ''

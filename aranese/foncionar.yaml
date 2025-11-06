@@ -1,0 +1,105 @@
+verb: foncionar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - foncioni
+    - fonciones
+    - foncione
+    - foncionam
+    - foncionatz
+    - foncionen
+    passat compausat:
+    - è foncionat
+    - as foncionat
+    - a foncionat
+    - auem foncionat
+    - auetz foncionat
+    - an foncionat
+    imperfècte:
+    - foncionaua o foncionava
+    - foncionaues o foncionaves
+    - foncionaue o foncionave
+    - foncionàuem o foncionàvem
+    - foncionàuetz o foncionàvetz
+    - foncionauen o foncionaven
+    plus-que-perfècte:
+    - auia foncionat
+    - auies foncionat
+    - auie foncionat
+    - auíem foncionat
+    - auíetz foncionat
+    - auien foncionat
+    preterit:
+    - foncionè
+    - foncionès o foncionères
+    - foncionèc
+    - foncionèrem
+    - foncionèretz
+    - foncionèren
+    preterit anterior:
+    - auí foncionat
+    - auís foncionat
+    - auec foncionat
+    - auérem foncionat
+    - auéretz foncionat
+    - auren foncionat
+    futur:
+    - foncionarè
+    - foncionaràs
+    - foncionarà
+    - foncionaram
+    - foncionaratz
+    - foncionaràn
+    futur anterior:
+    - aurè foncionat
+    - auràs foncionat
+    - aurà foncionat
+    - aurem foncionat
+    - auretz foncionat
+    - auràn foncionat
+  subjunctiu:
+    present:
+    - foncionaria
+    - foncionaries
+    - foncionarie
+    - foncionaríem
+    - foncionaríetz
+    - foncionarien
+    passat compausat:
+    - auria foncionat
+    - auries foncionat
+    - aurie foncionat
+    - auríem foncionat
+    - auríetz foncionat
+    - aurien foncionat
+  imperatiu:
+    present:
+    - fonciona
+    - fonciones
+    - foncione
+    - foncionem
+    - foncionetz
+    - foncionen
+    passat compausat:
+    - aja foncionat
+    - ages foncionat
+    - age foncionat
+    - ajam foncionat
+    - ajatz foncionat
+    - agen foncionat
+    imperfècte:
+    - foncionèssa
+    - foncionèsses
+    - foncionèsse
+    - foncionèssem
+    - foncionèssetz
+    - foncionèssen
+    plus-que-perfècte:
+    - auessa foncionat
+    - auesses foncionat
+    - auesse foncionat
+    - auéssem foncionat
+    - auéssetz foncionat
+    - auessen foncionat
+notes: ''

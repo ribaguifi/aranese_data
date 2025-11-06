@@ -1,0 +1,105 @@
+verb: heregar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - heregui
+    - heregues
+    - heregue
+    - heregam
+    - heregatz
+    - hereguen
+    passat compausat:
+    - è heregat
+    - as heregat
+    - a heregat
+    - auem heregat
+    - auetz heregat
+    - an heregat
+    imperfècte:
+    - heregaua o heregava
+    - heregaues o heregaves
+    - heregaue o heregave
+    - heregàuem o heregàvem
+    - heregàuetz o heregàvetz
+    - heregauen o heregaven
+    plus-que-perfècte:
+    - auia heregat
+    - auies heregat
+    - auie heregat
+    - auíem heregat
+    - auíetz heregat
+    - auien heregat
+    preterit:
+    - hereguè
+    - hereguès o hereguères
+    - hereguèc
+    - hereguèrem
+    - hereguèretz
+    - hereguèren
+    preterit anterior:
+    - auí heregat
+    - auís heregat
+    - auec heregat
+    - auérem heregat
+    - auéretz heregat
+    - auren heregat
+    futur:
+    - heregarè
+    - heregaràs
+    - heregarà
+    - heregaram
+    - heregaratz
+    - heregaràn
+    futur anterior:
+    - aurè heregat
+    - auràs heregat
+    - aurà heregat
+    - aurem heregat
+    - auretz heregat
+    - auràn heregat
+  subjunctiu:
+    present:
+    - heregaria
+    - heregaries
+    - heregarie
+    - heregaríem
+    - heregaríetz
+    - heregarien
+    passat compausat:
+    - auria heregat
+    - auries heregat
+    - aurie heregat
+    - auríem heregat
+    - auríetz heregat
+    - aurien heregat
+  imperatiu:
+    present:
+    - herega
+    - heregues
+    - heregue
+    - hereguem
+    - hereguetz
+    - hereguen
+    passat compausat:
+    - aja heregat
+    - ages heregat
+    - age heregat
+    - ajam heregat
+    - ajatz heregat
+    - agen heregat
+    imperfècte:
+    - hereguèssa
+    - hereguèsses
+    - hereguèsse
+    - hereguèssem
+    - hereguèssetz
+    - hereguèssen
+    plus-que-perfècte:
+    - auessa heregat
+    - auesses heregat
+    - auesse heregat
+    - auéssem heregat
+    - auéssetz heregat
+    - auessen heregat
+notes: ''

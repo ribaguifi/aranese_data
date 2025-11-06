@@ -1,0 +1,105 @@
+verb: cabussar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - cabussi
+    - cabusses
+    - cabusse
+    - cabussam
+    - cabussatz
+    - cabussen
+    passat compausat:
+    - è cabussat
+    - as cabussat
+    - a cabussat
+    - auem cabussat
+    - auetz cabussat
+    - an cabussat
+    imperfècte:
+    - cabussaua o cabussava
+    - cabussaues o cabussaves
+    - cabussaue o cabussave
+    - cabussàuem o cabussàvem
+    - cabussàuetz o cabussàvetz
+    - cabussauen o cabussaven
+    plus-que-perfècte:
+    - auia cabussat
+    - auies cabussat
+    - auie cabussat
+    - auíem cabussat
+    - auíetz cabussat
+    - auien cabussat
+    preterit:
+    - cabussè
+    - cabussès o cabussères
+    - cabussèc
+    - cabussèrem
+    - cabussèretz
+    - cabussèren
+    preterit anterior:
+    - auí cabussat
+    - auís cabussat
+    - auec cabussat
+    - auérem cabussat
+    - auéretz cabussat
+    - auren cabussat
+    futur:
+    - cabussarè
+    - cabussaràs
+    - cabussarà
+    - cabussaram
+    - cabussaratz
+    - cabussaràn
+    futur anterior:
+    - aurè cabussat
+    - auràs cabussat
+    - aurà cabussat
+    - aurem cabussat
+    - auretz cabussat
+    - auràn cabussat
+  subjunctiu:
+    present:
+    - cabussaria
+    - cabussaries
+    - cabussarie
+    - cabussaríem
+    - cabussaríetz
+    - cabussarien
+    passat compausat:
+    - auria cabussat
+    - auries cabussat
+    - aurie cabussat
+    - auríem cabussat
+    - auríetz cabussat
+    - aurien cabussat
+  imperatiu:
+    present:
+    - cabussa
+    - cabusses
+    - cabusse
+    - cabussem
+    - cabussetz
+    - cabussen
+    passat compausat:
+    - aja cabussat
+    - ages cabussat
+    - age cabussat
+    - ajam cabussat
+    - ajatz cabussat
+    - agen cabussat
+    imperfècte:
+    - cabussèssa
+    - cabussèsses
+    - cabussèsse
+    - cabussèssem
+    - cabussèssetz
+    - cabussèssen
+    plus-que-perfècte:
+    - auessa cabussat
+    - auesses cabussat
+    - auesse cabussat
+    - auéssem cabussat
+    - auéssetz cabussat
+    - auessen cabussat
+notes: ''

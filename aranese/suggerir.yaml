@@ -1,0 +1,105 @@
+verb: suggerir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - suggerisqui
+    - suggerisses
+    - suggerís
+    - suggerim
+    - suggeritz
+    - suggerissen
+    passat compausat:
+    - è suggerit
+    - as suggerit
+    - a suggerit
+    - auem suggerit
+    - auetz suggerit
+    - an suggerit
+    imperfècte:
+    - suggeria o suggeriva
+    - suggeries o suggerives
+    - suggerie o suggerive
+    - suggeríem o suggerívem
+    - suggeríetz o suggerívetz
+    - suggerien o suggeriven
+    plus-que-perfècte:
+    - auia suggerit
+    - auies suggerit
+    - auie suggerit
+    - auíem suggerit
+    - auíetz suggerit
+    - auien suggerit
+    preterit:
+    - suggerí
+    - suggerís o suggerires
+    - suggeric
+    - suggerírem
+    - suggeríretz
+    - suggeriren
+    preterit anterior:
+    - auí suggerit
+    - auís suggerit
+    - auec suggerit
+    - auérem suggerit
+    - auéretz suggerit
+    - auren suggerit
+    futur:
+    - suggerirè
+    - suggeriràs
+    - suggerirà
+    - suggeriram
+    - suggeriratz
+    - suggeriràn
+    futur anterior:
+    - aurè suggerit
+    - auràs suggerit
+    - aurà suggerit
+    - aurem suggerit
+    - auretz suggerit
+    - auràn suggerit
+  subjunctiu:
+    present:
+    - suggeriria
+    - suggeriries
+    - suggeririe
+    - suggeriríem
+    - suggeriríetz
+    - suggeririen
+    passat compausat:
+    - auria suggerit
+    - auries suggerit
+    - aurie suggerit
+    - auríem suggerit
+    - auríetz suggerit
+    - aurien suggerit
+  imperatiu:
+    present:
+    - suggerisca
+    - suggerisques
+    - suggerisque
+    - suggerigam
+    - suggerigatz
+    - suggerisquen
+    passat compausat:
+    - aja suggerit
+    - ages suggerit
+    - age suggerit
+    - ajam suggerit
+    - ajatz suggerit
+    - agen suggerit
+    imperfècte:
+    - suggerissa
+    - suggerisses
+    - suggerisse
+    - suggeríssem
+    - suggeríssetz
+    - suggerissen
+    plus-que-perfècte:
+    - auessa suggerit
+    - auesses suggerit
+    - auesse suggerit
+    - auéssem suggerit
+    - auéssetz suggerit
+    - auessen suggerit
+notes: ''

@@ -1,0 +1,105 @@
+verb: implicar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - impliqui
+    - impliques
+    - implique
+    - implicam
+    - implicatz
+    - impliquen
+    passat compausat:
+    - è implicat
+    - as implicat
+    - a implicat
+    - auem implicat
+    - auetz implicat
+    - an implicat
+    imperfècte:
+    - implicaua o implicava
+    - implicaues o implicaves
+    - implicaue o implicave
+    - implicàuem o implicàvem
+    - implicàuetz o implicàvetz
+    - implicauen o implicaven
+    plus-que-perfècte:
+    - auia implicat
+    - auies implicat
+    - auie implicat
+    - auíem implicat
+    - auíetz implicat
+    - auien implicat
+    preterit:
+    - impliquè
+    - impliquès o impliquères
+    - impliquèc
+    - impliquèrem
+    - impliquèretz
+    - impliquèren
+    preterit anterior:
+    - auí implicat
+    - auís implicat
+    - auec implicat
+    - auérem implicat
+    - auéretz implicat
+    - auren implicat
+    futur:
+    - implicarè
+    - implicaràs
+    - implicarà
+    - implicaram
+    - implicaratz
+    - implicaràn
+    futur anterior:
+    - aurè implicat
+    - auràs implicat
+    - aurà implicat
+    - aurem implicat
+    - auretz implicat
+    - auràn implicat
+  subjunctiu:
+    present:
+    - implicaria
+    - implicaries
+    - implicarie
+    - implicaríem
+    - implicaríetz
+    - implicarien
+    passat compausat:
+    - auria implicat
+    - auries implicat
+    - aurie implicat
+    - auríem implicat
+    - auríetz implicat
+    - aurien implicat
+  imperatiu:
+    present:
+    - implica
+    - impliques
+    - implique
+    - impliquem
+    - impliquetz
+    - impliquen
+    passat compausat:
+    - aja implicat
+    - ages implicat
+    - age implicat
+    - ajam implicat
+    - ajatz implicat
+    - agen implicat
+    imperfècte:
+    - impliquèssa
+    - impliquèsses
+    - impliquèsse
+    - impliquèssem
+    - impliquèssetz
+    - impliquèssen
+    plus-que-perfècte:
+    - auessa implicat
+    - auesses implicat
+    - auesse implicat
+    - auéssem implicat
+    - auéssetz implicat
+    - auessen implicat
+notes: ''

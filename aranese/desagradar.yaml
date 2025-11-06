@@ -1,0 +1,105 @@
+verb: desagradar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desagradi
+    - desagrades
+    - desagrade
+    - desagradam
+    - desagradatz
+    - desagraden
+    passat compausat:
+    - è desagradat
+    - as desagradat
+    - a desagradat
+    - auem desagradat
+    - auetz desagradat
+    - an desagradat
+    imperfècte:
+    - desagradaua o desagradava
+    - desagradaues o desagradaves
+    - desagradaue o desagradave
+    - desagradàuem o desagradàvem
+    - desagradàuetz o desagradàvetz
+    - desagradauen o desagradaven
+    plus-que-perfècte:
+    - auia desagradat
+    - auies desagradat
+    - auie desagradat
+    - auíem desagradat
+    - auíetz desagradat
+    - auien desagradat
+    preterit:
+    - desagradè
+    - desagradès o desagradères
+    - desagradèc
+    - desagradèrem
+    - desagradèretz
+    - desagradèren
+    preterit anterior:
+    - auí desagradat
+    - auís desagradat
+    - auec desagradat
+    - auérem desagradat
+    - auéretz desagradat
+    - auren desagradat
+    futur:
+    - desagradarè
+    - desagradaràs
+    - desagradarà
+    - desagradaram
+    - desagradaratz
+    - desagradaràn
+    futur anterior:
+    - aurè desagradat
+    - auràs desagradat
+    - aurà desagradat
+    - aurem desagradat
+    - auretz desagradat
+    - auràn desagradat
+  subjunctiu:
+    present:
+    - desagradaria
+    - desagradaries
+    - desagradarie
+    - desagradaríem
+    - desagradaríetz
+    - desagradarien
+    passat compausat:
+    - auria desagradat
+    - auries desagradat
+    - aurie desagradat
+    - auríem desagradat
+    - auríetz desagradat
+    - aurien desagradat
+  imperatiu:
+    present:
+    - desagrada
+    - desagrades
+    - desagrade
+    - desagradem
+    - desagradetz
+    - desagraden
+    passat compausat:
+    - aja desagradat
+    - ages desagradat
+    - age desagradat
+    - ajam desagradat
+    - ajatz desagradat
+    - agen desagradat
+    imperfècte:
+    - desagradèssa
+    - desagradèsses
+    - desagradèsse
+    - desagradèssem
+    - desagradèssetz
+    - desagradèssen
+    plus-que-perfècte:
+    - auessa desagradat
+    - auesses desagradat
+    - auesse desagradat
+    - auéssem desagradat
+    - auéssetz desagradat
+    - auessen desagradat
+notes: ''

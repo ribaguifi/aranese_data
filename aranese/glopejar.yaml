@@ -1,0 +1,105 @@
+verb: glopejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - glopegi
+    - glopeges
+    - glopege
+    - glopejam
+    - glopejatz
+    - glopegen
+    passat compausat:
+    - è glopejat
+    - as glopejat
+    - a glopejat
+    - auem glopejat
+    - auetz glopejat
+    - an glopejat
+    imperfècte:
+    - glopejaua o glopejava
+    - glopejaues o glopejaves
+    - glopejaue o glopejave
+    - glopejàuem o glopejàvem
+    - glopejàuetz o glopejàvetz
+    - glopejauen o glopejaven
+    plus-que-perfècte:
+    - auia glopejat
+    - auies glopejat
+    - auie glopejat
+    - auíem glopejat
+    - auíetz glopejat
+    - auien glopejat
+    preterit:
+    - glopegè
+    - glopegès o glopegères
+    - glopegèc
+    - glopegèrem
+    - glopegèretz
+    - glopegèren
+    preterit anterior:
+    - auí glopejat
+    - auís glopejat
+    - auec glopejat
+    - auérem glopejat
+    - auéretz glopejat
+    - auren glopejat
+    futur:
+    - glopejarè
+    - glopejaràs
+    - glopejarà
+    - glopejaram
+    - glopejaratz
+    - glopejaràn
+    futur anterior:
+    - aurè glopejat
+    - auràs glopejat
+    - aurà glopejat
+    - aurem glopejat
+    - auretz glopejat
+    - auràn glopejat
+  subjunctiu:
+    present:
+    - glopejaria
+    - glopejaries
+    - glopejarie
+    - glopejaríem
+    - glopejaríetz
+    - glopejarien
+    passat compausat:
+    - auria glopejat
+    - auries glopejat
+    - aurie glopejat
+    - auríem glopejat
+    - auríetz glopejat
+    - aurien glopejat
+  imperatiu:
+    present:
+    - glopeja
+    - glopeges
+    - glopege
+    - glopegem
+    - glopegetz
+    - glopegen
+    passat compausat:
+    - aja glopejat
+    - ages glopejat
+    - age glopejat
+    - ajam glopejat
+    - ajatz glopejat
+    - agen glopejat
+    imperfècte:
+    - glopegèssa
+    - glopegèsses
+    - glopegèsse
+    - glopegèssem
+    - glopegèssetz
+    - glopegèssen
+    plus-que-perfècte:
+    - auessa glopejat
+    - auesses glopejat
+    - auesse glopejat
+    - auéssem glopejat
+    - auéssetz glopejat
+    - auessen glopejat
+notes: ''

@@ -1,0 +1,105 @@
+verb: ennerir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ennerisqui
+    - ennerisses
+    - ennerís
+    - ennerim
+    - enneritz
+    - ennerissen
+    passat compausat:
+    - è ennerit
+    - as ennerit
+    - a ennerit
+    - auem ennerit
+    - auetz ennerit
+    - an ennerit
+    imperfècte:
+    - enneria o enneriva
+    - enneries o ennerives
+    - ennerie o ennerive
+    - enneríem o ennerívem
+    - enneríetz o ennerívetz
+    - ennerien o enneriven
+    plus-que-perfècte:
+    - auia ennerit
+    - auies ennerit
+    - auie ennerit
+    - auíem ennerit
+    - auíetz ennerit
+    - auien ennerit
+    preterit:
+    - ennerí
+    - ennerís o ennerires
+    - enneric
+    - ennerírem
+    - enneríretz
+    - enneriren
+    preterit anterior:
+    - auí ennerit
+    - auís ennerit
+    - auec ennerit
+    - auérem ennerit
+    - auéretz ennerit
+    - auren ennerit
+    futur:
+    - ennerirè
+    - enneriràs
+    - ennerirà
+    - enneriram
+    - enneriratz
+    - enneriràn
+    futur anterior:
+    - aurè ennerit
+    - auràs ennerit
+    - aurà ennerit
+    - aurem ennerit
+    - auretz ennerit
+    - auràn ennerit
+  subjunctiu:
+    present:
+    - enneriria
+    - enneriries
+    - enneririe
+    - enneriríem
+    - enneriríetz
+    - enneririen
+    passat compausat:
+    - auria ennerit
+    - auries ennerit
+    - aurie ennerit
+    - auríem ennerit
+    - auríetz ennerit
+    - aurien ennerit
+  imperatiu:
+    present:
+    - ennerisca
+    - ennerisques
+    - ennerisque
+    - ennerigam
+    - ennerigatz
+    - ennerisquen
+    passat compausat:
+    - aja ennerit
+    - ages ennerit
+    - age ennerit
+    - ajam ennerit
+    - ajatz ennerit
+    - agen ennerit
+    imperfècte:
+    - ennerissa
+    - ennerisses
+    - ennerisse
+    - enneríssem
+    - enneríssetz
+    - ennerissen
+    plus-que-perfècte:
+    - auessa ennerit
+    - auesses ennerit
+    - auesse ennerit
+    - auéssem ennerit
+    - auéssetz ennerit
+    - auessen ennerit
+notes: ''

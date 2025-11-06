@@ -1,0 +1,105 @@
+verb: demandar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - demandi
+    - demandes
+    - demande
+    - demandam
+    - demandatz
+    - demanden
+    passat compausat:
+    - è demandat
+    - as demandat
+    - a demandat
+    - auem demandat
+    - auetz demandat
+    - an demandat
+    imperfècte:
+    - demandaua o demandava
+    - demandaues o demandaves
+    - demandaue o demandave
+    - demandàuem o demandàvem
+    - demandàuetz o demandàvetz
+    - demandauen o demandaven
+    plus-que-perfècte:
+    - auia demandat
+    - auies demandat
+    - auie demandat
+    - auíem demandat
+    - auíetz demandat
+    - auien demandat
+    preterit:
+    - demandè
+    - demandès o demandères
+    - demandèc
+    - demandèrem
+    - demandèretz
+    - demandèren
+    preterit anterior:
+    - auí demandat
+    - auís demandat
+    - auec demandat
+    - auérem demandat
+    - auéretz demandat
+    - auren demandat
+    futur:
+    - demandarè
+    - demandaràs
+    - demandarà
+    - demandaram
+    - demandaratz
+    - demandaràn
+    futur anterior:
+    - aurè demandat
+    - auràs demandat
+    - aurà demandat
+    - aurem demandat
+    - auretz demandat
+    - auràn demandat
+  subjunctiu:
+    present:
+    - demandaria
+    - demandaries
+    - demandarie
+    - demandaríem
+    - demandaríetz
+    - demandarien
+    passat compausat:
+    - auria demandat
+    - auries demandat
+    - aurie demandat
+    - auríem demandat
+    - auríetz demandat
+    - aurien demandat
+  imperatiu:
+    present:
+    - demanda
+    - demandes
+    - demande
+    - demandem
+    - demandetz
+    - demanden
+    passat compausat:
+    - aja demandat
+    - ages demandat
+    - age demandat
+    - ajam demandat
+    - ajatz demandat
+    - agen demandat
+    imperfècte:
+    - demandèssa
+    - demandèsses
+    - demandèsse
+    - demandèssem
+    - demandèssetz
+    - demandèssen
+    plus-que-perfècte:
+    - auessa demandat
+    - auesses demandat
+    - auesse demandat
+    - auéssem demandat
+    - auéssetz demandat
+    - auessen demandat
+notes: ''

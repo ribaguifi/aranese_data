@@ -1,0 +1,105 @@
+verb: voler
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - vòi o vòlgui
+    - vòs
+    - vò o vòu
+    - volem
+    - voletz
+    - vòlen
+    passat compausat:
+    - è volut o volgut
+    - as volut o volgut
+    - a volut o volgut
+    - auem volut o volgut
+    - auetz volut o volgut
+    - an volut o volgut
+    imperfècte:
+    - volia
+    - volies
+    - volie
+    - volíem
+    - volíetz
+    - volien
+    plus-que-perfècte:
+    - auia volut o volgut
+    - auies volut o volgut
+    - auie volut o volgut
+    - auíem volut o volgut
+    - auíetz volut o volgut
+    - auien volut o volgut
+    preterit:
+    - volí
+    - volís o voleres
+    - volec
+    - volérem
+    - voléretz
+    - voleren
+    preterit anterior:
+    - auí volut o volgut
+    - auís volut o volgut
+    - auec volut o volgut
+    - auérem volut o volgut
+    - auéretz volut o volgut
+    - auren volut o volgut
+    futur:
+    - volerè
+    - voleràs
+    - volerà
+    - voleram
+    - voleratz
+    - voleràn
+    futur anterior:
+    - aurè volut o volgut
+    - auràs volut o volgut
+    - aurà volut o volgut
+    - aurem volut o volgut
+    - auretz volut o volgut
+    - auràn volut o volgut
+  subjunctiu:
+    present:
+    - voleria
+    - voleries
+    - volerie
+    - voleríem
+    - voleríetz
+    - volerien
+    passat compausat:
+    - auria volut o volgut
+    - auries volut o volgut
+    - aurie volut o volgut
+    - auríem volut o volgut
+    - auríetz volut o volgut
+    - aurien volut o volgut
+  imperatiu:
+    present:
+    - vòlga
+    - vòlgues
+    - vòlgue
+    - volgam
+    - volgatz
+    - vòlguen
+    passat compausat:
+    - aja volut o volgut
+    - ages volut o volgut
+    - age volut o volgut
+    - ajam volut o volgut
+    - ajatz volut o volgut
+    - agen volut o volgut
+    imperfècte:
+    - volessa
+    - volesses
+    - volesse
+    - voléssem
+    - voléssetz
+    - volessen
+    plus-que-perfècte:
+    - auessa volut o volgut
+    - auesses volut o volgut
+    - auesse volut o volgut
+    - auéssem volut o volgut
+    - auéssetz volut o volgut
+    - auessen volut o volgut
+notes: ''

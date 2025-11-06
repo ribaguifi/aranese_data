@@ -1,0 +1,105 @@
+verb: prorogar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - prorògui
+    - prorògues
+    - prorògue
+    - prorogam
+    - prorogatz
+    - proròguen
+    passat compausat:
+    - è prorogat
+    - as prorogat
+    - a prorogat
+    - auem prorogat
+    - auetz prorogat
+    - an prorogat
+    imperfècte:
+    - prorogaua o prorogava
+    - prorogaues o prorogaves
+    - prorogaue o prorogave
+    - prorogàuem o prorogàvem
+    - prorogàuetz o prorogàvetz
+    - prorogauen o prorogaven
+    plus-que-perfècte:
+    - auia prorogat
+    - auies prorogat
+    - auie prorogat
+    - auíem prorogat
+    - auíetz prorogat
+    - auien prorogat
+    preterit:
+    - proroguè
+    - proroguès o proroguères
+    - proroguèc
+    - proroguèm
+    - proroguètz
+    - proroguèren
+    preterit anterior:
+    - auí prorogat
+    - auís prorogat
+    - auec prorogat
+    - auérem prorogat
+    - auéretz prorogat
+    - auren prorogat
+    futur:
+    - prorogarè
+    - prorogaràs
+    - prorogarà
+    - prorogaram
+    - prorogaratz
+    - prorogaràn
+    futur anterior:
+    - aurè prorogat
+    - auràs prorogat
+    - aurà prorogat
+    - aurem prorogat
+    - auretz prorogat
+    - auràn prorogat
+  imperatiu:
+    present:
+    - proròga
+    - prorògues
+    - prorògue
+    - proroguem
+    - proroguetz
+    - proròguen
+    passat compausat:
+    - aja prorogat
+    - ages prorogat
+    - age prorogat
+    - ajam prorogat
+    - ajatz prorogat
+    - agen prorogat
+    imperfècte:
+    - proroguèssa
+    - proroguèsses
+    - proroguèsse
+    - proroguèssem
+    - proroguèssetz
+    - proroguèssen
+    plus-que-perfècte:
+    - auessa prorogat
+    - auesses prorogat
+    - auesse prorogat
+    - auéssem prorogat
+    - auéssetz prorogat
+    - auessen prorogat
+  subjunctiu:
+    present:
+    - prorogaria
+    - prorogaries
+    - prorogarie
+    - prorogaríem
+    - prorogaríetz
+    - prorogarien
+    passat compausat:
+    - auria prorogat
+    - auries prorogat
+    - aurie prorogat
+    - auríem prorogat
+    - auríetz prorogat
+    - aurien prorogat
+notes: ''

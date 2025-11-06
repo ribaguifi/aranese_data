@@ -1,0 +1,105 @@
+verb: empeutar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - empeuti
+    - empeutes
+    - empeute
+    - empeutam
+    - empeutatz
+    - empeuten
+    passat compausat:
+    - è empeutat
+    - as empeutat
+    - a empeutat
+    - auem empeutat
+    - auetz empeutat
+    - an empeutat
+    imperfècte:
+    - empeutaua o empeutava
+    - empeutaues o empeutaves
+    - empeutaue o empeutave
+    - empeutàuem o empeutàvem
+    - empeutàuetz o empeutàvetz
+    - empeutauen o empeutaven
+    plus-que-perfècte:
+    - auia empeutat
+    - auies empeutat
+    - auie empeutat
+    - auíem empeutat
+    - auíetz empeutat
+    - auien empeutat
+    preterit:
+    - empeutè
+    - empeutès o empeutères
+    - empeutèc
+    - empeutèrem
+    - empeutèretz
+    - empeutèren
+    preterit anterior:
+    - auí empeutat
+    - auís empeutat
+    - auec empeutat
+    - auérem empeutat
+    - auéretz empeutat
+    - auren empeutat
+    futur:
+    - empeutarè
+    - empeutaràs
+    - empeutarà
+    - empeutaram
+    - empeutaratz
+    - empeutaràn
+    futur anterior:
+    - aurè empeutat
+    - auràs empeutat
+    - aurà empeutat
+    - aurem empeutat
+    - auretz empeutat
+    - auràn empeutat
+  subjunctiu:
+    present:
+    - empeutaria
+    - empeutaries
+    - empeutarie
+    - empeutaríem
+    - empeutaríetz
+    - empeutarien
+    passat compausat:
+    - auria empeutat
+    - auries empeutat
+    - aurie empeutat
+    - auríem empeutat
+    - auríetz empeutat
+    - aurien empeutat
+  imperatiu:
+    present:
+    - empeuta
+    - empeutes
+    - empeute
+    - empeutem
+    - empeutetz
+    - empeuten
+    passat compausat:
+    - aja empeutat
+    - ages empeutat
+    - age empeutat
+    - ajam empeutat
+    - ajatz empeutat
+    - agen empeutat
+    imperfècte:
+    - empeutèssa
+    - empeutèsses
+    - empeutèsse
+    - empeutèssem
+    - empeutèssetz
+    - empeutèssen
+    plus-que-perfècte:
+    - auessa empeutat
+    - auesses empeutat
+    - auesse empeutat
+    - auéssem empeutat
+    - auéssetz empeutat
+    - auessen empeutat
+notes: ''

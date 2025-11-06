@@ -1,0 +1,105 @@
+verb: argumentar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - argumenti
+    - argumentes
+    - argumente
+    - argumentam
+    - argumentatz
+    - argumenten
+    passat compausat:
+    - è argumentat
+    - as argumentat
+    - a argumentat
+    - auem argumentat
+    - auetz argumentat
+    - an argumentat
+    imperfècte:
+    - argumentaua o argumentava
+    - argumentaues o argumentaves
+    - argumentaue o argumentave
+    - argumentàuem o argumentàvem
+    - argumentàuetz o argumentàvetz
+    - argumentauen o argumentaven
+    plus-que-perfècte:
+    - auia argumentat
+    - auies argumentat
+    - auie argumentat
+    - auíem argumentat
+    - auíetz argumentat
+    - auien argumentat
+    preterit:
+    - argumentè
+    - argumentès o argumentères
+    - argumentèc
+    - argumentèrem
+    - argumentèretz
+    - argumentèren
+    preterit anterior:
+    - auí argumentat
+    - auís argumentat
+    - auec argumentat
+    - auérem argumentat
+    - auéretz argumentat
+    - auren argumentat
+    futur:
+    - argumentarè
+    - argumentaràs
+    - argumentarà
+    - argumentaram
+    - argumentaratz
+    - argumentaràn
+    futur anterior:
+    - aurè argumentat
+    - auràs argumentat
+    - aurà argumentat
+    - aurem argumentat
+    - auretz argumentat
+    - auràn argumentat
+  subjunctiu:
+    present:
+    - argumentaria
+    - argumentaries
+    - argumentarie
+    - argumentaríem
+    - argumentaríetz
+    - argumentarien
+    passat compausat:
+    - auria argumentat
+    - auries argumentat
+    - aurie argumentat
+    - auríem argumentat
+    - auríetz argumentat
+    - aurien argumentat
+  imperatiu:
+    present:
+    - argumenta
+    - argumentes
+    - argumente
+    - argumentem
+    - argumentetz
+    - argumenten
+    passat compausat:
+    - aja argumentat
+    - ages argumentat
+    - age argumentat
+    - ajam argumentat
+    - ajatz argumentat
+    - agen argumentat
+    imperfècte:
+    - argumentèssa
+    - argumentèsses
+    - argumentèsse
+    - argumentèssem
+    - argumentèssetz
+    - argumentèssen
+    plus-que-perfècte:
+    - auessa argumentat
+    - auesses argumentat
+    - auesse argumentat
+    - auéssem argumentat
+    - auéssetz argumentat
+    - auessen argumentat
+notes: ''

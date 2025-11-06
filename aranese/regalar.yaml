@@ -1,0 +1,105 @@
+verb: regalar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - regali
+    - regales
+    - regale
+    - regalam
+    - regalatz
+    - regalen
+    passat compausat:
+    - è regalat
+    - as regalat
+    - a regalat
+    - auem regalat
+    - auetz regalat
+    - an regalat
+    imperfècte:
+    - regalaua o regalava
+    - regalaues o regalaves
+    - regalaue o regalave
+    - regalàuem o regalàvem
+    - regalàuetz o regalàvetz
+    - regalauen o regalaven
+    plus-que-perfècte:
+    - auia regalat
+    - auies regalat
+    - auie regalat
+    - auíem regalat
+    - auíetz regalat
+    - auien regalat
+    preterit:
+    - regalè
+    - regalès o regalères
+    - regalèc
+    - regalèrem
+    - regalèretz
+    - regalèren
+    preterit anterior:
+    - auí regalat
+    - auís regalat
+    - auec regalat
+    - auérem regalat
+    - auéretz regalat
+    - auren regalat
+    futur:
+    - regalarè
+    - regalaràs
+    - regalarà
+    - regalaram
+    - regalaratz
+    - regalaràn
+    futur anterior:
+    - aurè regalat
+    - auràs regalat
+    - aurà regalat
+    - aurem regalat
+    - auretz regalat
+    - auràn regalat
+  imperatiu:
+    present:
+    - regala
+    - regales
+    - regale
+    - regalem
+    - regaletz
+    - regalen
+    passat compausat:
+    - aja regalat
+    - ages regalat
+    - age regalat
+    - ajam regalat
+    - ajatz regalat
+    - agen regalat
+    imperfècte:
+    - regalèssa
+    - regalèsses
+    - regalèsse
+    - regalèssem
+    - regalèssetz
+    - regalèssen
+    plus-que-perfècte:
+    - auessa regalat
+    - auesses regalat
+    - auesse regalat
+    - auéssem regalat
+    - auéssetz regalat
+    - auessen regalat
+  subjunctiu:
+    present:
+    - regalaria
+    - regalaries
+    - regalarie
+    - regalaríem
+    - regalaríetz
+    - regalarien
+    passat compausat:
+    - auria regalat
+    - auries regalat
+    - aurie regalat
+    - auríem regalat
+    - auríetz regalat
+    - aurien regalat
+notes: ''

@@ -1,0 +1,105 @@
+verb: sollicitar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - solliciti
+    - sollicites
+    - sollicite
+    - sollicitam
+    - sollicitatz
+    - solliciten
+    passat compausat:
+    - è sollicitat
+    - as sollicitat
+    - a sollicitat
+    - auem sollicitat
+    - auetz sollicitat
+    - an sollicitat
+    imperfècte:
+    - sollicitaua o sollicitava
+    - sollicitaues o sollicitaves
+    - sollicitaue o sollicitave
+    - sollicitàuem o sollicitàvem
+    - sollicitàuetz o sollicitàvetz
+    - sollicitauen o sollicitaven
+    plus-que-perfècte:
+    - auia sollicitat
+    - auies sollicitat
+    - auie sollicitat
+    - auíem sollicitat
+    - auíetz sollicitat
+    - auien sollicitat
+    preterit:
+    - sollicitè
+    - sollicitès o sollicitères
+    - sollicitèc
+    - sollicitèrem
+    - sollicitèretz
+    - sollicitèren
+    preterit anterior:
+    - auí sollicitat
+    - auís sollicitat
+    - auec sollicitat
+    - auérem sollicitat
+    - auéretz sollicitat
+    - auren sollicitat
+    futur:
+    - sollicitarè
+    - sollicitaràs
+    - sollicitarà
+    - sollicitaram
+    - sollicitaratz
+    - sollicitaràn
+    futur anterior:
+    - aurè sollicitat
+    - auràs sollicitat
+    - aurà sollicitat
+    - aurem sollicitat
+    - auretz sollicitat
+    - auràn sollicitat
+  subjunctiu:
+    present:
+    - sollicitaria
+    - sollicitaries
+    - sollicitarie
+    - sollicitaríem
+    - sollicitaríetz
+    - sollicitarien
+    passat compausat:
+    - auria sollicitat
+    - auries sollicitat
+    - aurie sollicitat
+    - auríem sollicitat
+    - auríetz sollicitat
+    - aurien sollicitat
+  imperatiu:
+    present:
+    - sollicita
+    - sollicites
+    - sollicite
+    - sollicitem
+    - sollicitetz
+    - solliciten
+    passat compausat:
+    - aja sollicitat
+    - ages sollicitat
+    - age sollicitat
+    - ajam sollicitat
+    - ajatz sollicitat
+    - agen sollicitat
+    imperfècte:
+    - sollicitèssa
+    - sollicitèsses
+    - sollicitèsse
+    - sollicitèssem
+    - sollicitèssetz
+    - sollicitèssen
+    plus-que-perfècte:
+    - auessa sollicitat
+    - auesses sollicitat
+    - auesse sollicitat
+    - auéssem sollicitat
+    - auéssetz sollicitat
+    - auessen sollicitat
+notes: ''

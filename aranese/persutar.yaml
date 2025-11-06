@@ -1,0 +1,105 @@
+verb: persutar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - persuti
+    - persutes
+    - persute
+    - persutam
+    - persutatz
+    - persuten
+    passat compausat:
+    - è persutat
+    - as persutat
+    - a persutat
+    - auem persutat
+    - auetz persutat
+    - an persutat
+    imperfècte:
+    - persutaua o persutava
+    - persutaues o persutaves
+    - persutaue o persutave
+    - persutàuem o persutàvem
+    - persutàuetz o persutàvetz
+    - persutauen o persutaven
+    plus-que-perfècte:
+    - auia persutat
+    - auies persutat
+    - auie persutat
+    - auíem persutat
+    - auíetz persutat
+    - auien persutat
+    preterit:
+    - persutè
+    - persutès o persutères
+    - persutèc
+    - persutèrem
+    - persutèretz
+    - persutèren
+    preterit anterior:
+    - auí persutat
+    - auís persutat
+    - auec persutat
+    - auérem persutat
+    - auéretz persutat
+    - auren persutat
+    futur:
+    - persutarè
+    - persutaràs
+    - persutarà
+    - persutaram
+    - persutaratz
+    - persutaràn
+    futur anterior:
+    - aurè persutat
+    - auràs persutat
+    - aurà persutat
+    - aurem persutat
+    - auretz persutat
+    - auràn persutat
+  subjunctiu:
+    present:
+    - persutaria
+    - persutaries
+    - persutarie
+    - persutaríem
+    - persutaríetz
+    - persutarien
+    passat compausat:
+    - auria persutat
+    - auries persutat
+    - aurie persutat
+    - auríem persutat
+    - auríetz persutat
+    - aurien persutat
+  imperatiu:
+    present:
+    - persuta
+    - persutes
+    - persute
+    - persutem
+    - persutetz
+    - persuten
+    passat compausat:
+    - aja persutat
+    - ages persutat
+    - age persutat
+    - ajam persutat
+    - ajatz persutat
+    - agen persutat
+    imperfècte:
+    - persutèssa
+    - persutèsses
+    - persutèsse
+    - persutèssem
+    - persutèssetz
+    - persutèssen
+    plus-que-perfècte:
+    - auessa persutat
+    - auesses persutat
+    - auesse persutat
+    - auéssem persutat
+    - auéssetz persutat
+    - auessen persutat
+notes: ''

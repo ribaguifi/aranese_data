@@ -1,0 +1,105 @@
+verb: cabelhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - cabelhi
+    - cabelhes
+    - cabelhe
+    - cabelham
+    - cabelhatz
+    - cabelhen
+    passat compausat:
+    - è cabelhat
+    - as cabelhat
+    - a cabelhat
+    - auem cabelhat
+    - auetz cabelhat
+    - an cabelhat
+    imperfècte:
+    - cabelhaua o cabelhava
+    - cabelhaues o cabelhaves
+    - cabelhaue o cabelhave
+    - cabelhàuem o cabelhàvem
+    - cabelhàuetz o cabelhàvetz
+    - cabelhauen o cabelhaven
+    plus-que-perfècte:
+    - auia cabelhat
+    - auies cabelhat
+    - auie cabelhat
+    - auíem cabelhat
+    - auíetz cabelhat
+    - auien cabelhat
+    preterit:
+    - cabelhè
+    - cabelhès o cabelhères
+    - cabelhèc
+    - cabelhèrem
+    - cabelhèretz
+    - cabelhèren
+    preterit anterior:
+    - auí cabelhat
+    - auís cabelhat
+    - auec cabelhat
+    - auérem cabelhat
+    - auéretz cabelhat
+    - auren cabelhat
+    futur:
+    - cabelharè
+    - cabelharàs
+    - cabelharà
+    - cabelharam
+    - cabelharatz
+    - cabelharàn
+    futur anterior:
+    - aurè cabelhat
+    - auràs cabelhat
+    - aurà cabelhat
+    - aurem cabelhat
+    - auretz cabelhat
+    - auràn cabelhat
+  subjunctiu:
+    present:
+    - cabelharia
+    - cabelharies
+    - cabelharie
+    - cabelharíem
+    - cabelharíetz
+    - cabelharien
+    passat compausat:
+    - auria cabelhat
+    - auries cabelhat
+    - aurie cabelhat
+    - auríem cabelhat
+    - auríetz cabelhat
+    - aurien cabelhat
+  imperatiu:
+    present:
+    - cabelha
+    - cabelhes
+    - cabelhe
+    - cabelhem
+    - cabelhetz
+    - cabelhen
+    passat compausat:
+    - aja cabelhat
+    - ages cabelhat
+    - age cabelhat
+    - ajam cabelhat
+    - ajatz cabelhat
+    - agen cabelhat
+    imperfècte:
+    - cabelhèssa
+    - cabelhèsses
+    - cabelhèsse
+    - cabelhèssem
+    - cabelhèssetz
+    - cabelhèssen
+    plus-que-perfècte:
+    - auessa cabelhat
+    - auesses cabelhat
+    - auesse cabelhat
+    - auéssem cabelhat
+    - auéssetz cabelhat
+    - auessen cabelhat
+notes: ''

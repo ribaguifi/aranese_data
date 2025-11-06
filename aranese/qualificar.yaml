@@ -1,0 +1,105 @@
+verb: qualificar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - qualifiqui
+    - qualifiques
+    - qualifique
+    - qualificam
+    - qualificatz
+    - qualifiquen
+    passat compausat:
+    - è qualificat
+    - as qualificat
+    - a qualificat
+    - auem qualificat
+    - auetz qualificat
+    - an qualificat
+    imperfècte:
+    - qualificaua o qualificava
+    - qualificaues o qualificaves
+    - qualificaue o qualificave
+    - qualificàuem o qualificàvem
+    - qualificàuetz o qualificàvetz
+    - qualificauen o qualificaven
+    plus-que-perfècte:
+    - auia qualificat
+    - auies qualificat
+    - auie qualificat
+    - auíem qualificat
+    - auíetz qualificat
+    - auien qualificat
+    preterit:
+    - qualifiquè
+    - qualifiquès o qualifiquères
+    - qualifiquèc
+    - qualifiquèrem
+    - qualifiquèretz
+    - qualifiquèren
+    preterit anterior:
+    - auí qualificat
+    - auís qualificat
+    - auec qualificat
+    - auérem qualificat
+    - auéretz qualificat
+    - auren qualificat
+    futur:
+    - qualificarè
+    - qualificaràs
+    - qualificarà
+    - qualificaram
+    - qualificaratz
+    - qualificaràn
+    futur anterior:
+    - aurè qualificat
+    - auràs qualificat
+    - aurà qualificat
+    - aurem qualificat
+    - auretz qualificat
+    - auràn qualificat
+  subjunctiu:
+    present:
+    - qualificaria
+    - qualificaries
+    - qualificarie
+    - qualificaríem
+    - qualificaríetz
+    - qualificarien
+    passat compausat:
+    - auria qualificat
+    - auries qualificat
+    - aurie qualificat
+    - auríem qualificat
+    - auríetz qualificat
+    - aurien qualificat
+  imperatiu:
+    present:
+    - qualifica
+    - qualifiques
+    - qualifique
+    - qualifiquem
+    - qualifiquetz
+    - qualifiquen
+    passat compausat:
+    - aja qualificat
+    - ages qualificat
+    - age qualificat
+    - ajam qualificat
+    - ajatz qualificat
+    - agen qualificat
+    imperfècte:
+    - qualifiquèssa
+    - qualifiquèsses
+    - qualifiquèsse
+    - qualifiquèssem
+    - qualifiquèssetz
+    - qualifiquèssen
+    plus-que-perfècte:
+    - auessa qualificat
+    - auesses qualificat
+    - auesse qualificat
+    - auéssem qualificat
+    - auéssetz qualificat
+    - auessen qualificat
+notes: ''

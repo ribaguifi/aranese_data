@@ -1,0 +1,105 @@
+verb: descargar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - descargui
+    - descargues
+    - descargue
+    - descargam
+    - descargatz
+    - descarguen
+    passat compausat:
+    - è descargat
+    - as descargat
+    - a descargat
+    - auem descargat
+    - auetz descargat
+    - an descargat
+    imperfècte:
+    - descargaua o descargava
+    - descargaues o descargaves
+    - descargaue o descargave
+    - descargàuem o descargàvem
+    - descargàuetz o descargàvetz
+    - descargauen o descargaven
+    plus-que-perfècte:
+    - auia descargat
+    - auies descargat
+    - auie descargat
+    - auíem descargat
+    - auíetz descargat
+    - auien descargat
+    preterit:
+    - descarguè
+    - descarguès o descarguères
+    - descarguèc
+    - descarguèm
+    - descarguètz
+    - descarguèren
+    preterit anterior:
+    - auí descargat
+    - auís descargat
+    - auec descargat
+    - auérem descargat
+    - auéretz descargat
+    - auren descargat
+    futur:
+    - descargarè
+    - descargaràs
+    - descargarà
+    - descargaram
+    - descargaratz
+    - descargaràn
+    futur anterior:
+    - aurè descargat
+    - auràs descargat
+    - aurà descargat
+    - aurem descargat
+    - auretz descargat
+    - auràn descargat
+  subjunctiu:
+    present:
+    - descargaria
+    - descargaries
+    - descargarie
+    - descargaríem
+    - descargaríetz
+    - descargarien
+    passat compausat:
+    - auria descargat
+    - auries descargat
+    - aurie descargat
+    - auríem descargat
+    - auríetz descargat
+    - aurien descargat
+  imperatiu:
+    present:
+    - descarga
+    - descargues
+    - descargue
+    - descarguem
+    - descarguetz
+    - descarguen
+    passat compausat:
+    - aja descargat
+    - ages descargat
+    - age descargat
+    - ajam descargat
+    - ajatz descargat
+    - agen descargat
+    imperfècte:
+    - descarguèssa
+    - descarguèsses
+    - descarguèsse
+    - descarguèssem
+    - descarguèssetz
+    - descarguèssen
+    plus-que-perfècte:
+    - auessa descargat
+    - auesses descargat
+    - auesse descargat
+    - auéssem descargat
+    - auéssetz descargat
+    - auessen descargat
+notes: ''

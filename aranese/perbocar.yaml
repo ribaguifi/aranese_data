@@ -1,0 +1,105 @@
+verb: perbocar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - perbòqui
+    - perbòques
+    - perbòque
+    - perbocam
+    - perbocatz
+    - perbòquen
+    passat compausat:
+    - è perbocat
+    - as perbocat
+    - a perbocat
+    - auem perbocat
+    - auetz perbocat
+    - an perbocat
+    imperfècte:
+    - perbocaua o perbocava
+    - perbocaues o perbocaves
+    - perbocaue o perbocave
+    - perbocàuem o perbocàvem
+    - perbocàuetz o perbocàvetz
+    - perbocauen o perbocaven
+    plus-que-perfècte:
+    - auia perbocat
+    - auies perbocat
+    - auie perbocat
+    - auíem perbocat
+    - auíetz perbocat
+    - auien perbocat
+    preterit:
+    - perboquè
+    - perboquès o perboquères
+    - perboquèc
+    - perboquèrem
+    - perboquèretz
+    - perboquèren
+    preterit anterior:
+    - auí perbocat
+    - auís perbocat
+    - auec perbocat
+    - auérem perbocat
+    - auéretz perbocat
+    - auren perbocat
+    futur:
+    - perbocarè
+    - perbocaràs
+    - perbocarà
+    - perbocaram
+    - perbocaratz
+    - perbocaràn
+    futur anterior:
+    - aurè perbocat
+    - auràs perbocat
+    - aurà perbocat
+    - aurem perbocat
+    - auretz perbocat
+    - auràn perbocat
+  subjunctiu:
+    present:
+    - perbocaria
+    - perbocaries
+    - perbocarie
+    - perbocaríem
+    - perbocaríetz
+    - perbocarien
+    passat compausat:
+    - auria perbocat
+    - auries perbocat
+    - aurie perbocat
+    - auríem perbocat
+    - auríetz perbocat
+    - aurien perbocat
+  imperatiu:
+    present:
+    - perbòca
+    - perbòques
+    - perbòque
+    - perboquem
+    - perboquetz
+    - perbòquen
+    passat compausat:
+    - aja perbocat
+    - ages perbocat
+    - age perbocat
+    - ajam perbocat
+    - ajatz perbocat
+    - agen perbocat
+    imperfècte:
+    - perboquèssa
+    - perboquèsses
+    - perboquèsse
+    - perboquèssem
+    - perboquèssetz
+    - perboquèssen
+    plus-que-perfècte:
+    - auessa perbocat
+    - auesses perbocat
+    - auesse perbocat
+    - auéssem perbocat
+    - auéssetz perbocat
+    - auessen perbocat
+notes: ''

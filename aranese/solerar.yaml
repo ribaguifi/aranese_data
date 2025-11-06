@@ -1,0 +1,105 @@
+verb: solerar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - solèri
+    - solères
+    - solère
+    - soleram
+    - soleratz
+    - solèren
+    passat compausat:
+    - è solerat
+    - as solerat
+    - a solerat
+    - auem solerat
+    - auetz solerat
+    - an solerat
+    imperfècte:
+    - soleraua o solerava
+    - soleraues o soleraves
+    - soleraue o solerave
+    - soleràuem o soleràvem
+    - soleràuetz o soleràvetz
+    - solerauen o soleraven
+    plus-que-perfècte:
+    - auia solerat
+    - auies solerat
+    - auie solerat
+    - auíem solerat
+    - auíetz solerat
+    - auien solerat
+    preterit:
+    - solerè
+    - solerès o solerères
+    - solerèc
+    - solerèrem
+    - solerèretz
+    - solerèren
+    preterit anterior:
+    - auí solerat
+    - auís solerat
+    - auec solerat
+    - auérem solerat
+    - auéretz solerat
+    - auren solerat
+    futur:
+    - solerarè
+    - soleraràs
+    - solerarà
+    - soleraram
+    - soleraratz
+    - soleraràn
+    futur anterior:
+    - aurè solerat
+    - auràs solerat
+    - aurà solerat
+    - aurem solerat
+    - auretz solerat
+    - auràn solerat
+  subjunctiu:
+    present:
+    - soleraria
+    - soleraries
+    - solerarie
+    - soleraríem
+    - soleraríetz
+    - solerarien
+    passat compausat:
+    - auria solerat
+    - auries solerat
+    - aurie solerat
+    - auríem solerat
+    - auríetz solerat
+    - aurien solerat
+  imperatiu:
+    present:
+    - solèra
+    - solères
+    - solère
+    - solerem
+    - soleretz
+    - solèren
+    passat compausat:
+    - aja solerat
+    - ages solerat
+    - age solerat
+    - ajam solerat
+    - ajatz solerat
+    - agen solerat
+    imperfècte:
+    - solerèssa
+    - solerèsses
+    - solerèsse
+    - solerèssem
+    - solerèssetz
+    - solerèssen
+    plus-que-perfècte:
+    - auessa solerat
+    - auesses solerat
+    - auesse solerat
+    - auéssem solerat
+    - auéssetz solerat
+    - auessen solerat
+notes: ''

@@ -1,0 +1,105 @@
+verb: vrenhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - vrenhi
+    - vrenhes
+    - vrenhe
+    - vrenham
+    - vrenhatz
+    - vrenhen
+    passat compausat:
+    - è vrenhat
+    - as vrenhat
+    - a vrenhat
+    - auem vrenhat
+    - auetz vrenhat
+    - an vrenhat
+    imperfècte:
+    - vrenhaua o vrenhava
+    - vrenhaues o vrenhaves
+    - vrenhaue o vrenhave
+    - vrenhàuem o vrenhàvem
+    - vrenhàuetz o vrenhàvetz
+    - vrenhauen o vrenhaven
+    plus-que-perfècte:
+    - auia vrenhat
+    - auies vrenhat
+    - auie vrenhat
+    - auíem vrenhat
+    - auíetz vrenhat
+    - auien vrenhat
+    preterit:
+    - vrenhè
+    - vrenhès o vrenhères
+    - vrenhèc
+    - vrenhèrem
+    - vrenhèretz
+    - vrenhèren
+    preterit anterior:
+    - auí vrenhat
+    - auís vrenhat
+    - auec vrenhat
+    - auérem vrenhat
+    - auéretz vrenhat
+    - auren vrenhat
+    futur:
+    - vrenharè
+    - vrenharàs
+    - vrenharà
+    - vrenharam
+    - vrenharatz
+    - vrenharàn
+    futur anterior:
+    - aurè vrenhat
+    - auràs vrenhat
+    - aurà vrenhat
+    - aurem vrenhat
+    - auretz vrenhat
+    - auràn vrenhat
+  subjunctiu:
+    present:
+    - vrenharia
+    - vrenharies
+    - vrenharie
+    - vrenharíem
+    - vrenharíetz
+    - vrenharien
+    passat compausat:
+    - auria vrenhat
+    - auries vrenhat
+    - aurie vrenhat
+    - auríem vrenhat
+    - auríetz vrenhat
+    - aurien vrenhat
+  imperatiu:
+    present:
+    - vrenha
+    - vrenhes
+    - vrenhe
+    - vrenhem
+    - vrenhetz
+    - vrenhen
+    passat compausat:
+    - aja vrenhat
+    - ages vrenhat
+    - age vrenhat
+    - ajam vrenhat
+    - ajatz vrenhat
+    - agen vrenhat
+    imperfècte:
+    - vrenhèssa
+    - vrenhèsses
+    - vrenhèsse
+    - vrenhèssem
+    - vrenhèssetz
+    - vrenhèssen
+    plus-que-perfècte:
+    - auessa vrenhat
+    - auesses vrenhat
+    - auesse vrenhat
+    - auéssem vrenhat
+    - auéssetz vrenhat
+    - auessen vrenhat
+notes: ''

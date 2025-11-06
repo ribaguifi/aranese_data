@@ -1,0 +1,105 @@
+verb: jubilar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - jubili
+    - jubiles
+    - jubile
+    - jubilam
+    - jubilatz
+    - jubilen
+    passat compausat:
+    - è jubilat
+    - as jubilat
+    - a jubilat
+    - auem jubilat
+    - auetz jubilat
+    - an jubilat
+    imperfècte:
+    - jubilaua o jubilava
+    - jubilaues o jubilaves
+    - jubilaue o jubilave
+    - jubilàuem o jubilàvem
+    - jubilàuetz o jubilàvetz
+    - jubilauen o jubilaven
+    plus-que-perfècte:
+    - auia jubilat
+    - auies jubilat
+    - auie jubilat
+    - auíem jubilat
+    - auíetz jubilat
+    - auien jubilat
+    preterit:
+    - jubilè
+    - jubilès o jubilères
+    - jubilèc
+    - jubilèrem
+    - jubilèretz
+    - jubilèren
+    preterit anterior:
+    - auí jubilat
+    - auís jubilat
+    - auec jubilat
+    - auérem jubilat
+    - auéretz jubilat
+    - auren jubilat
+    futur:
+    - jubilarè
+    - jubilaràs
+    - jubilarà
+    - jubilaram
+    - jubilaratz
+    - jubilaràn
+    futur anterior:
+    - aurè jubilat
+    - auràs jubilat
+    - aurà jubilat
+    - aurem jubilat
+    - auretz jubilat
+    - auràn jubilat
+  subjunctiu:
+    present:
+    - jubilaria
+    - jubilaries
+    - jubilarie
+    - jubilaríem
+    - jubilaríetz
+    - jubilarien
+    passat compausat:
+    - auria jubilat
+    - auries jubilat
+    - aurie jubilat
+    - auríem jubilat
+    - auríetz jubilat
+    - aurien jubilat
+  imperatiu:
+    present:
+    - jubila
+    - jubiles
+    - jubile
+    - jubilem
+    - jubiletz
+    - jubilen
+    passat compausat:
+    - aja jubilat
+    - ages jubilat
+    - age jubilat
+    - ajam jubilat
+    - ajatz jubilat
+    - agen jubilat
+    imperfècte:
+    - jubilèssa
+    - jubilèsses
+    - jubilèsse
+    - jubilèssem
+    - jubilèssetz
+    - jubilèssen
+    plus-que-perfècte:
+    - auessa jubilat
+    - auesses jubilat
+    - auesse jubilat
+    - auéssem jubilat
+    - auéssetz jubilat
+    - auessen jubilat
+notes: ''

@@ -1,0 +1,105 @@
+verb: pegar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pegui
+    - pegues
+    - pegue
+    - pegam
+    - pegatz
+    - peguen
+    passat compausat:
+    - è pegat
+    - as pegat
+    - a pegat
+    - auem pegat
+    - auetz pegat
+    - an pegat
+    imperfècte:
+    - pegaua o pegava
+    - pegaues o pegaves
+    - pegaue o pegave
+    - pegàuem o pegàvem
+    - pegàuetz o pegàvetz
+    - pegauen o pegaven
+    plus-que-perfècte:
+    - auia pegat
+    - auies pegat
+    - auie pegat
+    - auíem pegat
+    - auíetz pegat
+    - auien pegat
+    preterit:
+    - peguè
+    - peguès o peguères
+    - peguèc
+    - peguèrem
+    - peguèretz
+    - peguèren
+    preterit anterior:
+    - auí pegat
+    - auís pegat
+    - auec pegat
+    - auérem pegat
+    - auéretz pegat
+    - auren pegat
+    futur:
+    - pegarè
+    - pegaràs
+    - pegarà
+    - pegaram
+    - pegaratz
+    - pegaràn
+    futur anterior:
+    - aurè pegat
+    - auràs pegat
+    - aurà pegat
+    - aurem pegat
+    - auretz pegat
+    - auràn pegat
+  subjunctiu:
+    present:
+    - pegaria
+    - pegaries
+    - pegarie
+    - pegaríem
+    - pegaríetz
+    - pegarien
+    passat compausat:
+    - auria pegat
+    - auries pegat
+    - aurie pegat
+    - auríem pegat
+    - auríetz pegat
+    - aurien pegat
+  imperatiu:
+    present:
+    - pega
+    - pegues
+    - pegue
+    - peguem
+    - peguetz
+    - peguen
+    passat compausat:
+    - aja pegat
+    - ages pegat
+    - age pegat
+    - ajam pegat
+    - ajatz pegat
+    - agen pegat
+    imperfècte:
+    - peguèssa
+    - peguèsses
+    - peguèsse
+    - peguèssem
+    - peguèssetz
+    - peguèssen
+    plus-que-perfècte:
+    - auessa pegat
+    - auesses pegat
+    - auesse pegat
+    - auéssem pegat
+    - auéssetz pegat
+    - auessen pegat
+notes: ''

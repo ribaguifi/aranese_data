@@ -1,0 +1,105 @@
+verb: desensacar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desensaqui
+    - desensaques
+    - desensaque
+    - desensacam
+    - desensacatz
+    - desensaquen
+    passat compausat:
+    - è desensacat
+    - as desensacat
+    - a desensacat
+    - auem desensacat
+    - auetz desensacat
+    - an desensacat
+    imperfècte:
+    - desensacaua o desensacava
+    - desensacaues o desensacaves
+    - desensacaue o desensacave
+    - desensacàuem o desensacàvem
+    - desensacàuetz o desensacàvetz
+    - desensacauen o desensacaven
+    plus-que-perfècte:
+    - auia desensacat
+    - auies desensacat
+    - auie desensacat
+    - auíem desensacat
+    - auíetz desensacat
+    - auien desensacat
+    preterit:
+    - desensaquè
+    - desensaquès o desensaquères
+    - desensaquèc
+    - desensaquèrem
+    - desensaquèretz
+    - desensaquèren
+    preterit anterior:
+    - auí desensacat
+    - auís desensacat
+    - auec desensacat
+    - auérem desensacat
+    - auéretz desensacat
+    - auren desensacat
+    futur:
+    - desensacarè
+    - desensacaràs
+    - desensacarà
+    - desensacaram
+    - desensacaratz
+    - desensacaràn
+    futur anterior:
+    - aurè desensacat
+    - auràs desensacat
+    - aurà desensacat
+    - aurem desensacat
+    - auretz desensacat
+    - auràn desensacat
+  subjunctiu:
+    present:
+    - desensacaria
+    - desensacaries
+    - desensacarie
+    - desensacaríem
+    - desensacaríetz
+    - desensacarien
+    passat compausat:
+    - auria desensacat
+    - auries desensacat
+    - aurie desensacat
+    - auríem desensacat
+    - auríetz desensacat
+    - aurien desensacat
+  imperatiu:
+    present:
+    - desensaca
+    - desensaques
+    - desensaque
+    - desensaquem
+    - desensaquetz
+    - desensaquen
+    passat compausat:
+    - aja desensacat
+    - ages desensacat
+    - age desensacat
+    - ajam desensacat
+    - ajatz desensacat
+    - agen desensacat
+    imperfècte:
+    - desensaquèssa
+    - desensaquèsses
+    - desensaquèsse
+    - desensaquèssem
+    - desensaquèssetz
+    - desensaquèssen
+    plus-que-perfècte:
+    - auessa desensacat
+    - auesses desensacat
+    - auesse desensacat
+    - auéssem desensacat
+    - auéssetz desensacat
+    - auessen desensacat
+notes: ''

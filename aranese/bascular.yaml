@@ -1,0 +1,105 @@
+verb: bascular
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - basculi
+    - bascules
+    - bascule
+    - basculam
+    - basculatz
+    - basculen
+    passat compausat:
+    - è basculat
+    - as basculat
+    - a basculat
+    - auem basculat
+    - auetz basculat
+    - an basculat
+    imperfècte:
+    - basculaua o basculava
+    - basculaues o basculaves
+    - basculaue o basculave
+    - basculàuem o basculàvem
+    - basculàuetz o basculàvetz
+    - basculauen o basculaven
+    plus-que-perfècte:
+    - auia basculat
+    - auies basculat
+    - auie basculat
+    - auíem basculat
+    - auíetz basculat
+    - auien basculat
+    preterit:
+    - basculè
+    - basculès o basculères
+    - basculèc
+    - basculèrem
+    - basculèretz
+    - basculèren
+    preterit anterior:
+    - auí basculat
+    - auís basculat
+    - auec basculat
+    - auérem basculat
+    - auéretz basculat
+    - auren basculat
+    futur:
+    - bascularè
+    - bascularàs
+    - bascularà
+    - bascularam
+    - bascularatz
+    - bascularàn
+    futur anterior:
+    - aurè basculat
+    - auràs basculat
+    - aurà basculat
+    - aurem basculat
+    - auretz basculat
+    - auràn basculat
+  subjunctiu:
+    present:
+    - bascularia
+    - bascularies
+    - bascularie
+    - bascularíem
+    - bascularíetz
+    - bascularien
+    passat compausat:
+    - auria basculat
+    - auries basculat
+    - aurie basculat
+    - auríem basculat
+    - auríetz basculat
+    - aurien basculat
+  imperatiu:
+    present:
+    - bascula
+    - bascules
+    - bascule
+    - basculem
+    - basculetz
+    - basculen
+    passat compausat:
+    - aja basculat
+    - ages basculat
+    - age basculat
+    - ajam basculat
+    - ajatz basculat
+    - agen basculat
+    imperfècte:
+    - basculèssa
+    - basculèsses
+    - basculèsse
+    - basculèssem
+    - basculèssetz
+    - basculèssen
+    plus-que-perfècte:
+    - auessa basculat
+    - auesses basculat
+    - auesse basculat
+    - auéssem basculat
+    - auéssetz basculat
+    - auessen basculat
+notes: ''

@@ -1,0 +1,105 @@
+verb: prebotjar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - prebotgi
+    - prebotges
+    - prebotge
+    - prebotjam
+    - prebotjatz
+    - prebotgen
+    passat compausat:
+    - è prebotjat
+    - as prebotjat
+    - a prebotjat
+    - auem prebotjat
+    - auetz prebotjat
+    - an prebotjat
+    imperfècte:
+    - prebotjaua o prebotjava
+    - prebotjaues o prebotjaves
+    - prebotjaue o prebotjave
+    - prebotjàuem o prebotjàvem
+    - prebotjàuetz o prebotjàvetz
+    - prebotjauen o prebotjaven
+    plus-que-perfècte:
+    - auia prebotjat
+    - auies prebotjat
+    - auie prebotjat
+    - auíem prebotjat
+    - auíetz prebotjat
+    - auien prebotjat
+    preterit:
+    - prebotgè
+    - prebotgès o prebotgères
+    - prebotgèc
+    - prebotgèrem
+    - prebotgèretz
+    - prebotgèren
+    preterit anterior:
+    - auí prebotjat
+    - auís prebotjat
+    - auec prebotjat
+    - auérem prebotjat
+    - auéretz prebotjat
+    - auren prebotjat
+    futur:
+    - prebotjarè
+    - prebotjaràs
+    - prebotjarà
+    - prebotjaram
+    - prebotjaratz
+    - prebotjaràn
+    futur anterior:
+    - aurè prebotjat
+    - auràs prebotjat
+    - aurà prebotjat
+    - aurem prebotjat
+    - auretz prebotjat
+    - auràn prebotjat
+  subjunctiu:
+    present:
+    - prebotjaria
+    - prebotjaries
+    - prebotjarie
+    - prebotjaríem
+    - prebotjaríetz
+    - prebotjarien
+    passat compausat:
+    - auria prebotjat
+    - auries prebotjat
+    - aurie prebotjat
+    - auríem prebotjat
+    - auríetz prebotjat
+    - aurien prebotjat
+  imperatiu:
+    present:
+    - prebotja
+    - prebotges
+    - prebotge
+    - prebotgem
+    - prebotgetz
+    - prebotgen
+    passat compausat:
+    - aja prebotjat
+    - ages prebotjat
+    - age prebotjat
+    - ajam prebotjat
+    - ajatz prebotjat
+    - agen prebotjat
+    imperfècte:
+    - prebotgèssa
+    - prebotgèsses
+    - prebotgèsse
+    - prebotgèssem
+    - prebotgèssetz
+    - prebotgèssen
+    plus-que-perfècte:
+    - auessa prebotjat
+    - auesses prebotjat
+    - auesse prebotjat
+    - auéssem prebotjat
+    - auéssetz prebotjat
+    - auessen prebotjat
+notes: ''

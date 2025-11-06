@@ -1,0 +1,105 @@
+verb: atrèir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - atrèigui
+    - atrès
+    - atrè
+    - atrèm o atreiguem
+    - atrètz o atreiguetz
+    - atrèn
+    passat compausat:
+    - è atrèt
+    - as atrèt
+    - a atrèt
+    - auem atrèt
+    - auetz atrèt
+    - an atrèt
+    imperfècte:
+    - atrèja o atreiguia o atrèva
+    - atrèges o atreiguies o atrèves
+    - atrège o atreiguie o atrève
+    - atrègem o atreiguíem o atrèvem
+    - atrègetz o atreiguíetz o atrèvetz
+    - atrègen o atreiguien o atrèven
+    plus-que-perfècte:
+    - auia atrèt
+    - auies atrèt
+    - auie atrèt
+    - auíem atrèt
+    - auíetz atrèt
+    - auien atrèt
+    preterit:
+    - atreiguí
+    - atreiguís o atreigueres
+    - atreiguec
+    - atreiguérem
+    - atreiguéretz
+    - atreigueren
+    preterit anterior:
+    - auí atrèt
+    - auís atrèt
+    - auec atrèt
+    - auérem atrèt
+    - auéretz atrèt
+    - auren atrèt
+    futur:
+    - atreirè
+    - atreiràs
+    - atreirà
+    - atreiram
+    - atreiratz
+    - atreiràn
+    futur anterior:
+    - aurè atrèt
+    - auràs atrèt
+    - aurà atrèt
+    - aurem atrèt
+    - auretz atrèt
+    - auràn atrèt
+  subjunctiu:
+    present:
+    - atreiria
+    - atreiries
+    - atreirie
+    - atreiríem
+    - atreiríetz
+    - atreirien
+    passat compausat:
+    - auria atrèt
+    - auries atrèt
+    - aurie atrèt
+    - auríem atrèt
+    - auríetz atrèt
+    - aurien atrèt
+  imperatiu:
+    present:
+    - atrèiga
+    - atrèigues
+    - atrèigue
+    - atreigam
+    - atreigatz
+    - atrèiguen
+    passat compausat:
+    - aja atrèt
+    - ages atrèt
+    - age atrèt
+    - ajam atrèt
+    - ajatz atrèt
+    - agen atrèt
+    imperfècte:
+    - atreiguessa
+    - atreiguesses
+    - atreiguesse
+    - atreiguéssem
+    - atreiguéssetz
+    - atreiguessen
+    plus-que-perfècte:
+    - auessa atrèt
+    - auesses atrèt
+    - auesse atrèt
+    - auéssem atrèt
+    - auéssetz atrèt
+    - auessen atrèt
+notes: ''

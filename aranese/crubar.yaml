@@ -1,0 +1,105 @@
+verb: crubar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - crubi
+    - crubes
+    - crube
+    - crubam
+    - crubatz
+    - cruben
+    passat compausat:
+    - è crubat
+    - as crubat
+    - a crubat
+    - auem crubat
+    - auetz crubat
+    - an crubat
+    imperfècte:
+    - crubaua o crubava
+    - crubaues o crubaves
+    - crubaue o crubave
+    - crubàuem o crubàvem
+    - crubàuetz o crubàvetz
+    - crubauen o crubaven
+    plus-que-perfècte:
+    - auia crubat
+    - auies crubat
+    - auie crubat
+    - auíem crubat
+    - auíetz crubat
+    - auien crubat
+    preterit:
+    - crubè
+    - crubès o crubères
+    - crubèc
+    - crubèrem
+    - crubèretz
+    - crubèren
+    preterit anterior:
+    - auí crubat
+    - auís crubat
+    - auec crubat
+    - auérem crubat
+    - auéretz crubat
+    - auren crubat
+    futur:
+    - crubarè
+    - crubaràs
+    - crubarà
+    - crubaram
+    - crubaratz
+    - crubaràn
+    futur anterior:
+    - aurè crubat
+    - auràs crubat
+    - aurà crubat
+    - aurem crubat
+    - auretz crubat
+    - auràn crubat
+  subjunctiu:
+    present:
+    - crubaria
+    - crubaries
+    - crubarie
+    - crubaríem
+    - crubaríetz
+    - crubarien
+    passat compausat:
+    - auria crubat
+    - auries crubat
+    - aurie crubat
+    - auríem crubat
+    - auríetz crubat
+    - aurien crubat
+  imperatiu:
+    present:
+    - cruba
+    - crubes
+    - crube
+    - crubem
+    - crubetz
+    - cruben
+    passat compausat:
+    - aja crubat
+    - ages crubat
+    - age crubat
+    - ajam crubat
+    - ajatz crubat
+    - agen crubat
+    imperfècte:
+    - crubèssa
+    - crubèsses
+    - crubèsse
+    - crubèssem
+    - crubèssetz
+    - crubèssen
+    plus-que-perfècte:
+    - auessa crubat
+    - auesses crubat
+    - auesse crubat
+    - auéssem crubat
+    - auéssetz crubat
+    - auessen crubat
+notes: ''

@@ -1,0 +1,105 @@
+verb: juxtapausar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - juxtapausi
+    - juxtapauses
+    - juxtapause
+    - juxtapausam
+    - juxtapausatz
+    - juxtapausen
+    passat compausat:
+    - è juxtapausat
+    - as juxtapausat
+    - a juxtapausat
+    - auem juxtapausat
+    - auetz juxtapausat
+    - an juxtapausat
+    imperfècte:
+    - juxtapausaua o juxtapausava
+    - juxtapausaues o juxtapausaves
+    - juxtapausaue o juxtapausave
+    - juxtapausàuem o juxtapausàvem
+    - juxtapausàuetz o juxtapausàvetz
+    - juxtapausauen o juxtapausaven
+    plus-que-perfècte:
+    - auia juxtapausat
+    - auies juxtapausat
+    - auie juxtapausat
+    - auíem juxtapausat
+    - auíetz juxtapausat
+    - auien juxtapausat
+    preterit:
+    - juxtapausè
+    - juxtapausès o juxtapausères
+    - juxtapausèc
+    - juxtapausèrem
+    - juxtapausèretz
+    - juxtapausèren
+    preterit anterior:
+    - auí juxtapausat
+    - auís juxtapausat
+    - auec juxtapausat
+    - auérem juxtapausat
+    - auéretz juxtapausat
+    - auren juxtapausat
+    futur:
+    - juxtapausarè
+    - juxtapausaràs
+    - juxtapausarà
+    - juxtapausaram
+    - juxtapausaratz
+    - juxtapausaràn
+    futur anterior:
+    - aurè juxtapausat
+    - auràs juxtapausat
+    - aurà juxtapausat
+    - aurem juxtapausat
+    - auretz juxtapausat
+    - auràn juxtapausat
+  subjunctiu:
+    present:
+    - juxtapausaria
+    - juxtapausaries
+    - juxtapausarie
+    - juxtapausaríem
+    - juxtapausaríetz
+    - juxtapausarien
+    passat compausat:
+    - auria juxtapausat
+    - auries juxtapausat
+    - aurie juxtapausat
+    - auríem juxtapausat
+    - auríetz juxtapausat
+    - aurien juxtapausat
+  imperatiu:
+    present:
+    - juxtapausa
+    - juxtapauses
+    - juxtapause
+    - juxtapausem
+    - juxtapausetz
+    - juxtapausen
+    passat compausat:
+    - aja juxtapausat
+    - ages juxtapausat
+    - age juxtapausat
+    - ajam juxtapausat
+    - ajatz juxtapausat
+    - agen juxtapausat
+    imperfècte:
+    - juxtapausèssa
+    - juxtapausèsses
+    - juxtapausèsse
+    - juxtapausèssem
+    - juxtapausèssetz
+    - juxtapausèssen
+    plus-que-perfècte:
+    - auessa juxtapausat
+    - auesses juxtapausat
+    - auesse juxtapausat
+    - auéssem juxtapausat
+    - auéssetz juxtapausat
+    - auessen juxtapausat
+notes: ''

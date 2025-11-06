@@ -1,0 +1,105 @@
+verb: ensajar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ensagi
+    - ensages
+    - ensage
+    - ensajam
+    - ensajatz
+    - ensagen
+    passat compausat:
+    - è ensajat
+    - as ensajat
+    - a ensajat
+    - auem ensajat
+    - auetz ensajat
+    - an ensajat
+    imperfècte:
+    - ensajaua o ensajava
+    - ensajaues o ensajaves
+    - ensajaue o ensajave
+    - ensajàuem o ensajàvem
+    - ensajàuetz o ensajàvetz
+    - ensajauen o ensajaven
+    plus-que-perfècte:
+    - auia ensajat
+    - auies ensajat
+    - auie ensajat
+    - auíem ensajat
+    - auíetz ensajat
+    - auien ensajat
+    preterit:
+    - ensagè
+    - ensagès o ensagères
+    - ensagèc
+    - ensagèrem
+    - ensagèretz
+    - ensagèren
+    preterit anterior:
+    - auí ensajat
+    - auís ensajat
+    - auec ensajat
+    - auérem ensajat
+    - auéretz ensajat
+    - auren ensajat
+    futur:
+    - ensajarè
+    - ensajaràs
+    - ensajarà
+    - ensajaram
+    - ensajaratz
+    - ensajaràn
+    futur anterior:
+    - aurè ensajat
+    - auràs ensajat
+    - aurà ensajat
+    - aurem ensajat
+    - auretz ensajat
+    - auràn ensajat
+  subjunctiu:
+    present:
+    - ensajaria
+    - ensajaries
+    - ensajarie
+    - ensajaríem
+    - ensajaríetz
+    - ensajarien
+    passat compausat:
+    - auria ensajat
+    - auries ensajat
+    - aurie ensajat
+    - auríem ensajat
+    - auríetz ensajat
+    - aurien ensajat
+  imperatiu:
+    present:
+    - ensaja
+    - ensages
+    - ensage
+    - ensagem
+    - ensagetz
+    - ensagen
+    passat compausat:
+    - aja ensajat
+    - ages ensajat
+    - age ensajat
+    - ajam ensajat
+    - ajatz ensajat
+    - agen ensajat
+    imperfècte:
+    - ensagèssa
+    - ensagèsses
+    - ensagèsse
+    - ensagèssem
+    - ensagèssetz
+    - ensagèssen
+    plus-que-perfècte:
+    - auessa ensajat
+    - auesses ensajat
+    - auesse ensajat
+    - auéssem ensajat
+    - auéssetz ensajat
+    - auessen ensajat
+notes: ''

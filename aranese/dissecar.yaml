@@ -1,0 +1,105 @@
+verb: dissecar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - dissèqui
+    - dissèques
+    - dissèque
+    - dissequem
+    - dissequetz
+    - dissèquen
+    passat compausat:
+    - è dissecat
+    - as dissecat
+    - a dissecat
+    - auem dissecat
+    - auetz dissecat
+    - an dissecat
+    imperfècte:
+    - dissecaua o dissecava
+    - dissecaues o dissecaves
+    - dissecaue o dissecave
+    - dissecàuem o dissecàvem
+    - dissecàuetz o dissecàvetz
+    - dissecauen o dissecaven
+    plus-que-perfècte:
+    - auia dissecat
+    - auies dissecat
+    - auie dissecat
+    - auíem dissecat
+    - auíetz dissecat
+    - auien dissecat
+    preterit:
+    - dissequè
+    - dissequès o dissequères
+    - dissequèc
+    - dissequèrem
+    - dissequèretz
+    - dissequèren
+    preterit anterior:
+    - auí dissecat
+    - auís dissecat
+    - auec dissecat
+    - auérem dissecat
+    - auéretz dissecat
+    - auren dissecat
+    futur:
+    - dissecarè
+    - dissecaràs
+    - dissecarà
+    - dissecaram
+    - dissecaratz
+    - dissecaràn
+    futur anterior:
+    - aurè dissecat
+    - auràs dissecat
+    - aurà dissecat
+    - aurem dissecat
+    - auretz dissecat
+    - auràn dissecat
+  subjunctiu:
+    present:
+    - dissecaria
+    - dissecaries
+    - dissecarie
+    - dissecaríem
+    - dissecaríetz
+    - dissecarien
+    passat compausat:
+    - auria dissecat
+    - auries dissecat
+    - aurie dissecat
+    - auríem dissecat
+    - auríetz dissecat
+    - aurien dissecat
+  imperatiu:
+    present:
+    - dissèca
+    - dissèques
+    - dissèque
+    - dissequem
+    - dissequetz
+    - dissèquen
+    passat compausat:
+    - aja dissecat
+    - ages dissecat
+    - age dissecat
+    - ajam dissecat
+    - ajatz dissecat
+    - agen dissecat
+    imperfècte:
+    - dissequèssa
+    - dissequèsses
+    - dissequèsse
+    - dissequèssem
+    - dissequèssetz
+    - dissequèssen
+    plus-que-perfècte:
+    - auessa dissecat
+    - auesses dissecat
+    - auesse dissecat
+    - auéssem dissecat
+    - auéssetz dissecat
+    - auessen dissecat
+notes: ''

@@ -1,0 +1,105 @@
+verb: polluïr
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - polluïsqui
+    - polluïsses
+    - polluís
+    - polluïm
+    - polluïtz
+    - polluïssen
+    passat compausat:
+    - è polluït
+    - as polluït
+    - a polluït
+    - auem polluït
+    - auetz polluït
+    - an polluït
+    imperfècte:
+    - polluïa o polluïva
+    - polluïes o polluïves
+    - polluïe o polluïve
+    - polluíem o polluívem
+    - polluíetz o polluívetz
+    - polluïen o polluïven
+    plus-que-perfècte:
+    - auia polluït
+    - auies polluït
+    - auie polluït
+    - auíem polluït
+    - auíetz polluït
+    - auien polluït
+    preterit:
+    - polluí
+    - polluís o polluïres
+    - polluïc
+    - polluírem
+    - polluíretz
+    - polluïren
+    preterit anterior:
+    - auí polluït
+    - auís polluït
+    - auec polluït
+    - auérem polluït
+    - auéretz polluït
+    - auren polluït
+    futur:
+    - polluïré
+    - polluïràs
+    - polluïrà
+    - polluïram
+    - polluïratz
+    - polluïràn
+    futur anterior:
+    - aurè polluït
+    - auràs polluït
+    - aurà polluït
+    - aurem polluït
+    - auretz polluït
+    - auràn polluït
+  subjunctiu:
+    present:
+    - polluïria
+    - polluïries
+    - polluïrie
+    - polluïríem
+    - polluïríetz
+    - polluïrien
+    passat compausat:
+    - auria polluït
+    - auries polluït
+    - aurie polluït
+    - auríem polluït
+    - auríetz polluït
+    - aurien polluït
+  imperatiu:
+    present:
+    - polluïsca
+    - polluïsques
+    - polluïsque
+    - polluïsgam
+    - polluïsgatz
+    - polluïsquen
+    passat compausat:
+    - aja polluït
+    - ages polluït
+    - age polluït
+    - ajam polluït
+    - ajatz polluït
+    - agen polluït
+    imperfècte:
+    - polluïssa
+    - polluïsses
+    - polluïsse
+    - polluíssem
+    - polluíssetz
+    - polluïssen
+    plus-que-perfècte:
+    - auessa polluït
+    - auesses polluït
+    - auesse polluït
+    - auéssem polluït
+    - auéssetz polluït
+    - auessen polluït
+notes: ''

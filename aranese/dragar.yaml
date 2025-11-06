@@ -1,0 +1,105 @@
+verb: dragar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - dragui
+    - dragues
+    - drague
+    - dragam
+    - dragatz
+    - draguen
+    passat compausat:
+    - è dragat
+    - as dragat
+    - a dragat
+    - auem dragat
+    - auetz dragat
+    - an dragat
+    imperfècte:
+    - dragaua o dragava
+    - dragaues o dragaves
+    - dragaue o dragave
+    - dragàuem o dragàvem
+    - dragàuetz o dragàvetz
+    - dragauen o dragaven
+    plus-que-perfècte:
+    - auia dragat
+    - auies dragat
+    - auie dragat
+    - auíem dragat
+    - auíetz dragat
+    - auien dragat
+    preterit:
+    - draguè
+    - draguès o draguères
+    - draguèc
+    - draguèm
+    - draguètz
+    - draguèren
+    preterit anterior:
+    - auí dragat
+    - auís dragat
+    - auec dragat
+    - auérem dragat
+    - auéretz dragat
+    - auren dragat
+    futur:
+    - dragarè
+    - dragaràs
+    - dragarà
+    - dragaram
+    - dragaratz
+    - dragaràn
+    futur anterior:
+    - aurè dragat
+    - auràs dragat
+    - aurà dragat
+    - aurem dragat
+    - auretz dragat
+    - auràn dragat
+  subjunctiu:
+    present:
+    - dragaria
+    - dragaries
+    - dragarie
+    - dragaríem
+    - dragaríetz
+    - dragarien
+    passat compausat:
+    - auria dragat
+    - auries dragat
+    - aurie dragat
+    - auríem dragat
+    - auríetz dragat
+    - aurien dragat
+  imperatiu:
+    present:
+    - draga
+    - dragues
+    - drague
+    - draguem
+    - draguetz
+    - draguen
+    passat compausat:
+    - aja dragat
+    - ages dragat
+    - age dragat
+    - ajam dragat
+    - ajatz dragat
+    - agen dragat
+    imperfècte:
+    - draguèssa
+    - draguèsses
+    - draguèsse
+    - draguèssem
+    - draguèssetz
+    - draguèssen
+    plus-que-perfècte:
+    - auessa dragat
+    - auesses dragat
+    - auesse dragat
+    - auéssem dragat
+    - auéssetz dragat
+    - auessen dragat
+notes: ''

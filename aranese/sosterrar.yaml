@@ -1,0 +1,105 @@
+verb: sosterrar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - sostèrri
+    - sostèrres
+    - sostèrre
+    - sosterram
+    - sosterratz
+    - sostèrren
+    passat compausat:
+    - è sosterrat
+    - as sosterrat
+    - a sosterrat
+    - auem sosterrat
+    - auetz sosterrat
+    - an sosterrat
+    imperfècte:
+    - sosterraua o sosterrava
+    - sosterraues o sosterraves
+    - sosterraue o sosterrave
+    - sosterràuem o sosterràvem
+    - sosterràuetz o sosterràvetz
+    - sosterrauen o sosterraven
+    plus-que-perfècte:
+    - auia sosterrat
+    - auies sosterrat
+    - auie sosterrat
+    - auíem sosterrat
+    - auíetz sosterrat
+    - auien sosterrat
+    preterit:
+    - sosterrè
+    - sosterrès o sosterrères
+    - sosterrèc
+    - sosterrèrem
+    - sosterrèretz
+    - sosterrèren
+    preterit anterior:
+    - auí sosterrat
+    - auís sosterrat
+    - auec sosterrat
+    - auérem sosterrat
+    - auéretz sosterrat
+    - auren sosterrat
+    futur:
+    - sosterrarè
+    - sosterraràs
+    - sosterrarà
+    - sosterraram
+    - sosterraratz
+    - sosterraràn
+    futur anterior:
+    - aurè sosterrat
+    - auràs sosterrat
+    - aurà sosterrat
+    - aurem sosterrat
+    - auretz sosterrat
+    - auràn sosterrat
+  subjunctiu:
+    present:
+    - sosterraria
+    - sosterraries
+    - sosterrarie
+    - sosterraríem
+    - sosterraríetz
+    - sosterrarien
+    passat compausat:
+    - auria sosterrat
+    - auries sosterrat
+    - aurie sosterrat
+    - auríem sosterrat
+    - auríetz sosterrat
+    - aurien sosterrat
+  imperatiu:
+    present:
+    - sostèrra
+    - sostèrres
+    - sostèrre
+    - sosterrem
+    - sosterretz
+    - sostèrren
+    passat compausat:
+    - aja sosterrat
+    - ages sosterrat
+    - age sosterrat
+    - ajam sosterrat
+    - ajatz sosterrat
+    - agen sosterrat
+    imperfècte:
+    - sosterrèssa
+    - sosterrèsses
+    - sosterrèsse
+    - sosterrèssem
+    - sosterrèssetz
+    - sosterrèssen
+    plus-que-perfècte:
+    - auessa sosterrat
+    - auesses sosterrat
+    - auesse sosterrat
+    - auéssem sosterrat
+    - auéssetz sosterrat
+    - auessen sosterrat
+notes: ''

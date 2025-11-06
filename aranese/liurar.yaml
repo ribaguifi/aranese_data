@@ -1,0 +1,105 @@
+verb: liurar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - liuri
+    - liures
+    - liure
+    - liuram
+    - liuratz
+    - liuren
+    passat compausat:
+    - è liurat
+    - as liurat
+    - a liurat
+    - auem liurat
+    - auetz liurat
+    - an liurat
+    imperfècte:
+    - liuraua o liurava
+    - liuraues o liuraves
+    - liuraue o liurave
+    - liuràuem o liuràvem
+    - liuràuetz o liuràvetz
+    - liurauen o liuraven
+    plus-que-perfècte:
+    - auia liurat
+    - auies liurat
+    - auie liurat
+    - auíem liurat
+    - auíetz liurat
+    - auien liurat
+    preterit:
+    - liurè
+    - liurès o liurères
+    - liurèc
+    - liurèrem
+    - liurèretz
+    - liurèren
+    preterit anterior:
+    - auí liurat
+    - auís liurat
+    - auec liurat
+    - auérem liurat
+    - auéretz liurat
+    - auren liurat
+    futur:
+    - liurarè
+    - liuraràs
+    - liurarà
+    - liuraram
+    - liuraratz
+    - liuraràn
+    futur anterior:
+    - aurè liurat
+    - auràs liurat
+    - aurà liurat
+    - aurem liurat
+    - auretz liurat
+    - auràn liurat
+  subjunctiu:
+    present:
+    - liuraria
+    - liuraries
+    - liurarie
+    - liuraríem
+    - liuraríetz
+    - liurarien
+    passat compausat:
+    - auria liurat
+    - auries liurat
+    - aurie liurat
+    - auríem liurat
+    - auríetz liurat
+    - aurien liurat
+  imperatiu:
+    present:
+    - liura
+    - liures
+    - liure
+    - liurem
+    - liuretz
+    - liuren
+    passat compausat:
+    - aja liurat
+    - ages liurat
+    - age liurat
+    - ajam liurat
+    - ajatz liurat
+    - agen liurat
+    imperfècte:
+    - liurèssa
+    - liurèsses
+    - liurèsse
+    - liurèssem
+    - liurèssetz
+    - liurèssen
+    plus-que-perfècte:
+    - auessa liurat
+    - auesses liurat
+    - auesse liurat
+    - auéssem liurat
+    - auéssetz liurat
+    - auessen liurat
+notes: ''

@@ -1,0 +1,105 @@
+verb: endeutar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - endeuti
+    - endeutes
+    - endeute
+    - endeutam
+    - endeutatz
+    - endeuten
+    passat compausat:
+    - è endeutat
+    - as endeutat
+    - a endeutat
+    - auem endeutat
+    - auetz endeutat
+    - an endeutat
+    imperfècte:
+    - endeutaua o endeutava
+    - endeutaues o endeutaves
+    - endeutaue o endeutave
+    - endeutàuem o endeutàvem
+    - endeutàuetz o endeutàvetz
+    - endeutauen o endeutaven
+    plus-que-perfècte:
+    - auia endeutat
+    - auies endeutat
+    - auie endeutat
+    - auíem endeutat
+    - auíetz endeutat
+    - auien endeutat
+    preterit:
+    - endeutè
+    - endeutès o endeutères
+    - endeutèc
+    - endeutèrem
+    - endeutèretz
+    - endeutèren
+    preterit anterior:
+    - auí endeutat
+    - auís endeutat
+    - auec endeutat
+    - auérem endeutat
+    - auéretz endeutat
+    - auren endeutat
+    futur:
+    - endeutarè
+    - endeutaràs
+    - endeutarà
+    - endeutaram
+    - endeutaratz
+    - endeutaràn
+    futur anterior:
+    - aurè endeutat
+    - auràs endeutat
+    - aurà endeutat
+    - aurem endeutat
+    - auretz endeutat
+    - auràn endeutat
+  subjunctiu:
+    present:
+    - endeutaria
+    - endeutaries
+    - endeutarie
+    - endeutaríem
+    - endeutaríetz
+    - endeutarien
+    passat compausat:
+    - auria endeutat
+    - auries endeutat
+    - aurie endeutat
+    - auríem endeutat
+    - auríetz endeutat
+    - aurien endeutat
+  imperatiu:
+    present:
+    - endeuta
+    - endeutes
+    - endeute
+    - endeutem
+    - endeutetz
+    - endeuten
+    passat compausat:
+    - aja endeutat
+    - ages endeutat
+    - age endeutat
+    - ajam endeutat
+    - ajatz endeutat
+    - agen endeutat
+    imperfècte:
+    - endeutèssa
+    - endeutèsses
+    - endeutèsse
+    - endeutèssem
+    - endeutèssetz
+    - endeutèssen
+    plus-que-perfècte:
+    - auessa endeutat
+    - auesses endeutat
+    - auesse endeutat
+    - auéssem endeutat
+    - auéssetz endeutat
+    - auessen endeutat
+notes: ''

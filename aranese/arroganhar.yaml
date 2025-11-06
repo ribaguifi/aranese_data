@@ -1,0 +1,105 @@
+verb: arroganhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - arroganhi
+    - arroganhes
+    - arroganhe
+    - arroganham
+    - arroganhatz
+    - arroganhen
+    passat compausat:
+    - è arroganhat
+    - as arroganhat
+    - a arroganhat
+    - auem arroganhat
+    - auetz arroganhat
+    - an arroganhat
+    imperfècte:
+    - arroganhaua o arroganhava
+    - arroganhaues o arroganhaves
+    - arroganhaue o arroganhave
+    - arroganhàuem o arroganhàvem
+    - arroganhàuetz o arroganhàvetz
+    - arroganhauen o arroganhaven
+    plus-que-perfècte:
+    - auia arroganhat
+    - auies arroganhat
+    - auie arroganhat
+    - auíem arroganhat
+    - auíetz arroganhat
+    - auien arroganhat
+    preterit:
+    - arroganhè
+    - arroganhès o arroganhères
+    - arroganhèc
+    - arroganhèrem
+    - arroganhèretz
+    - arroganhèren
+    preterit anterior:
+    - auí arroganhat
+    - auís arroganhat
+    - auec arroganhat
+    - auérem arroganhat
+    - auéretz arroganhat
+    - auren arroganhat
+    futur:
+    - arroganharè
+    - arroganharàs
+    - arroganharà
+    - arroganharam
+    - arroganharatz
+    - arroganharàn
+    futur anterior:
+    - aurè arroganhat
+    - auràs arroganhat
+    - aurà arroganhat
+    - aurem arroganhat
+    - auretz arroganhat
+    - auràn arroganhat
+  subjunctiu:
+    present:
+    - arroganharia
+    - arroganharies
+    - arroganharie
+    - arroganharíem
+    - arroganharíetz
+    - arroganharien
+    passat compausat:
+    - auria arroganhat
+    - auries arroganhat
+    - aurie arroganhat
+    - auríem arroganhat
+    - auríetz arroganhat
+    - aurien arroganhat
+  imperatiu:
+    present:
+    - arroganha
+    - arroganhes
+    - arroganhe
+    - arroganhem
+    - arroganhetz
+    - arroganhen
+    passat compausat:
+    - aja arroganhat
+    - ages arroganhat
+    - age arroganhat
+    - ajam arroganhat
+    - ajatz arroganhat
+    - agen arroganhat
+    imperfècte:
+    - arroganhèssa
+    - arroganhèsses
+    - arroganhèsse
+    - arroganhèssem
+    - arroganhèssetz
+    - arroganhèssen
+    plus-que-perfècte:
+    - auessa arroganhat
+    - auesses arroganhat
+    - auesse arroganhat
+    - auéssem arroganhat
+    - auéssetz arroganhat
+    - auessen arroganhat
+notes: ''

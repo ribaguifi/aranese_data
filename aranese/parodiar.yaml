@@ -1,0 +1,105 @@
+verb: parodiar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - paròdii
+    - paròdies
+    - paròdie
+    - parodiam
+    - parodiatz
+    - paròdien
+    passat compausat:
+    - è parodiat
+    - as parodiat
+    - a parodiat
+    - auem parodiat
+    - auetz parodiat
+    - an parodiat
+    imperfècte:
+    - parodiaua o parodiava
+    - parodiaues o parodiaves
+    - parodiaue o parodiave
+    - parodiàuem o parodiàvem
+    - parodiàuetz o parodiàvetz
+    - parodiauen o parodiaven
+    plus-que-perfècte:
+    - auia parodiat
+    - auies parodiat
+    - auie parodiat
+    - auíem parodiat
+    - auíetz parodiat
+    - auien parodiat
+    preterit:
+    - parodiè
+    - parodiès o parodières
+    - parodièc
+    - parodièrem
+    - parodièretz
+    - parodièren
+    preterit anterior:
+    - auí parodiat
+    - auís parodiat
+    - auec parodiat
+    - auérem parodiat
+    - auéretz parodiat
+    - auren parodiat
+    futur:
+    - parodiarè
+    - parodiaràs
+    - parodiarà
+    - parodiaram
+    - parodiaratz
+    - parodiaràn
+    futur anterior:
+    - aurè parodiat
+    - auràs parodiat
+    - aurà parodiat
+    - aurem parodiat
+    - auretz parodiat
+    - auràn parodiat
+  subjunctiu:
+    present:
+    - parodiaria
+    - parodiaries
+    - parodiarie
+    - parodiaríem
+    - parodiaríetz
+    - parodiarien
+    passat compausat:
+    - auria parodiat
+    - auries parodiat
+    - aurie parodiat
+    - auríem parodiat
+    - auríetz parodiat
+    - aurien parodiat
+  imperatiu:
+    present:
+    - paròdia
+    - paròdies
+    - paròdie
+    - parodiem
+    - parodietz
+    - paròdien
+    passat compausat:
+    - aja parodiat
+    - ages parodiat
+    - age parodiat
+    - ajam parodiat
+    - ajatz parodiat
+    - agen parodiat
+    imperfècte:
+    - parodièssa
+    - parodièsses
+    - parodièsse
+    - parodièssem
+    - parodièssetz
+    - parodièssen
+    plus-que-perfècte:
+    - auessa parodiat
+    - auesses parodiat
+    - auesse parodiat
+    - auéssem parodiat
+    - auéssetz parodiat
+    - auessen parodiat
+notes: ''

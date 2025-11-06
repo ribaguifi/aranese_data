@@ -1,0 +1,105 @@
+verb: tartalhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - tartalhi
+    - tartalhes
+    - tartalhe
+    - tartalham
+    - tartalhatz
+    - tartalhen
+    passat compausat:
+    - è tartalhat
+    - as tartalhat
+    - a tartalhat
+    - auem tartalhat
+    - auetz tartalhat
+    - an tartalhat
+    imperfècte:
+    - tartalhaua o tartalhava
+    - tartalhaues o tartalhaves
+    - tartalhaue o tartalhave
+    - tartalhàuem o tartalhàvem
+    - tartalhàuetz o tartalhàvetz
+    - tartalhauen o tartalhaven
+    plus-que-perfècte:
+    - auia tartalhat
+    - auies tartalhat
+    - auie tartalhat
+    - auíem tartalhat
+    - auíetz tartalhat
+    - auien tartalhat
+    preterit:
+    - tartalhè
+    - tartalhès o tartalhères
+    - tartalhèc
+    - tartalhèrem
+    - tartalhèretz
+    - tartalhèren
+    preterit anterior:
+    - auí tartalhat
+    - auís tartalhat
+    - auec tartalhat
+    - auérem tartalhat
+    - auéretz tartalhat
+    - auren tartalhat
+    futur:
+    - tartalharè
+    - tartalharàs
+    - tartalharà
+    - tartalharam
+    - tartalharatz
+    - tartalharàn
+    futur anterior:
+    - aurè tartalhat
+    - auràs tartalhat
+    - aurà tartalhat
+    - aurem tartalhat
+    - auretz tartalhat
+    - auràn tartalhat
+  subjunctiu:
+    present:
+    - tartalharia
+    - tartalharies
+    - tartalharie
+    - tartalharíem
+    - tartalharíetz
+    - tartalharien
+    passat compausat:
+    - auria tartalhat
+    - auries tartalhat
+    - aurie tartalhat
+    - auríem tartalhat
+    - auríetz tartalhat
+    - aurien tartalhat
+  imperatiu:
+    present:
+    - tartalha
+    - tartalhes
+    - tartalhe
+    - tartalhem
+    - tartalhetz
+    - tartalhen
+    passat compausat:
+    - aja tartalhat
+    - ages tartalhat
+    - age tartalhat
+    - ajam tartalhat
+    - ajatz tartalhat
+    - agen tartalhat
+    imperfècte:
+    - tartalhèssa
+    - tartalhèsses
+    - tartalhèsse
+    - tartalhèssem
+    - tartalhèssetz
+    - tartalhèssen
+    plus-que-perfècte:
+    - auessa tartalhat
+    - auesses tartalhat
+    - auesse tartalhat
+    - auéssem tartalhat
+    - auéssetz tartalhat
+    - auessen tartalhat
+notes: ''

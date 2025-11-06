@@ -1,0 +1,105 @@
+verb: traïr
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - traïsqui
+    - traïsses
+    - traís
+    - traïm
+    - traïtz
+    - traïssen
+    passat compausat:
+    - è traït
+    - as traït
+    - a traït
+    - auem traït
+    - auetz traït
+    - an traït
+    imperfècte:
+    - traïa o traïva
+    - traïes o traïve
+    - traïe o traïve
+    - traíem o traívem
+    - traíetz o traívetz
+    - traïen o traïven
+    plus-que-perfècte:
+    - auia traït
+    - auies traït
+    - auie traït
+    - auíem traït
+    - auíetz traït
+    - auien traït
+    preterit:
+    - traí
+    - traís o traïres
+    - traïc
+    - traírem
+    - traíretz
+    - traïren
+    preterit anterior:
+    - auí traït
+    - auís traït
+    - auec traït
+    - auérem traït
+    - auéretz traït
+    - auren traït
+    futur:
+    - traïrè
+    - traïràs
+    - traïrà
+    - traïram
+    - traïratz
+    - traïràn
+    futur anterior:
+    - aurè traït
+    - auràs traït
+    - aurà traït
+    - aurem traït
+    - auretz traït
+    - auràn traït
+  subjunctiu:
+    present:
+    - traïria
+    - traïries
+    - traïrie
+    - traïríem
+    - traïríetz
+    - traïrien
+    passat compausat:
+    - auria traït
+    - auries traït
+    - aurie traït
+    - auríem traït
+    - auríetz traït
+    - aurien traït
+  imperatiu:
+    present:
+    - traïsca
+    - traïsques
+    - traïsque
+    - traïgam
+    - traïgatz
+    - traïsquen
+    passat compausat:
+    - aja traït
+    - ages traït
+    - age traït
+    - ajam traït
+    - ajatz traït
+    - agen traït
+    imperfècte:
+    - traïssa
+    - traïsses
+    - traïsse
+    - traíssem
+    - traíssetz
+    - traïssen
+    plus-que-perfècte:
+    - auessa traït
+    - auesses traït
+    - auesse traït
+    - auéssem traït
+    - auéssetz traït
+    - auessen traït
+notes: ''

@@ -1,0 +1,105 @@
+verb: auer
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - è
+    - as
+    - a
+    - auem
+    - auetz
+    - an
+    passat compausat:
+    - è agut o auut
+    - as agut o auut
+    - a agut o auut
+    - auem agut o auut
+    - auetz agut o auut
+    - an agut o auut
+    imperfècte:
+    - auia
+    - auies
+    - auie
+    - auíem
+    - auíetz
+    - auien
+    plus-que-perfècte:
+    - auia agut o auut
+    - auies agut o auut
+    - auie agut o auut
+    - auíem agut o auut
+    - auíetz agut o auut
+    - auien agut o auut
+    preterit:
+    - auí
+    - auís o aueres
+    - auec
+    - auérem
+    - auéretz
+    - aueren
+    preterit anterior:
+    - auí agut o auut
+    - auís agut o auut
+    - auec agut o auut
+    - auérem agut o auut
+    - auéretz agut o auut
+    - auren agut o auut
+    futur:
+    - aurè
+    - auràs
+    - aurà
+    - auram
+    - auratz
+    - auràn
+    futur anterior:
+    - aurè agut o auut
+    - auràs agut o auut
+    - aurà agut o auut
+    - aurem agut o auut
+    - auretz agut o auut
+    - auràn agut o auut
+  subjunctiu:
+    present:
+    - auria
+    - auries
+    - aurie
+    - auríem
+    - auríetz
+    - aurien
+    passat compausat:
+    - auria agut o auut
+    - auries agut o auut
+    - aurie agut o auut
+    - auríem agut o auut
+    - auríetz agut o auut
+    - aurien agut o auut
+  imperatiu:
+    present:
+    - aja
+    - ages
+    - age
+    - ajam
+    - ajatz
+    - agen
+    passat compausat:
+    - aja agut o auut
+    - ages agut o auut
+    - age agut o auut
+    - ajam agut o auut
+    - ajatz agut o auut
+    - agen agut o auut
+    imperfècte:
+    - auessa
+    - auesses
+    - auesse
+    - auéssem
+    - auéssetz
+    - auessen
+    plus-que-perfècte:
+    - auessa agut o auut
+    - auesses agut o auut
+    - auesse agut o auut
+    - auéssem agut o auut
+    - auéssetz agut o auut
+    - auessen agut o auut
+notes: ''

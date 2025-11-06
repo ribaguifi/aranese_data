@@ -1,0 +1,105 @@
+verb: apertier
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - apertengui
+    - aperties
+    - aperten o apertie
+    - apertiem o apertenguem
+    - apertietz o apertenguetz
+    - apertien
+    passat compausat:
+    - è apertengut
+    - as apertengut
+    - a apertengut
+    - auem apertengut
+    - auetz apertengut
+    - an apertengut
+    imperfècte:
+    - apertieja o apertenguia o apertieva
+    - apertieges o apertenguies o apertieves
+    - apertiege o apertenguie o apertieve
+    - apertiégem o apertenguíem o apertiévem
+    - apertiégetz o apertenguíetz o apertiévetz
+    - apertiegen o apertenguien o apertieven
+    plus-que-perfècte:
+    - auia apertengut
+    - auies apertengut
+    - auie apertengut
+    - auíem apertengut
+    - auíetz apertengut
+    - auien apertengut
+    preterit:
+    - apertenguí
+    - apertenguís o apertengueres
+    - apertenguec
+    - apertenguérem
+    - apertenguéretz
+    - apertengueren
+    preterit anterior:
+    - auí apertengut
+    - auís apertengut
+    - auec apertengut
+    - auérem apertengut
+    - auéretz apertengut
+    - auren apertengut
+    futur:
+    - apertierè
+    - apertieràs
+    - apertierà
+    - apertieram
+    - apertieratz
+    - apertieràn
+    futur anterior:
+    - aurè apertengut
+    - auràs apertengut
+    - aurà apertengut
+    - aurem apertengut
+    - auretz apertengut
+    - auràn apertengut
+  subjunctiu:
+    present:
+    - apertieria
+    - apertieries
+    - apertierie
+    - apertieríem
+    - apertieríetz
+    - apertierien
+    passat compausat:
+    - auria apertengut
+    - auries apertengut
+    - aurie apertengut
+    - auríem apertengut
+    - auríetz apertengut
+    - aurien apertengut
+  imperatiu:
+    present:
+    - apertenga
+    - apertengues
+    - apertengue
+    - apertengam o apertenguésquem
+    - apertengatz o apertenguésquetz
+    - apertenguen
+    passat compausat:
+    - aja apertengut
+    - ages apertengut
+    - age apertengut
+    - ajam apertengut
+    - ajatz apertengut
+    - agen apertengut
+    imperfècte:
+    - apertenguessa
+    - apertenguesses
+    - apertenguesse
+    - apertenguéssem
+    - apertenguéssetz
+    - apertenguessen
+    plus-que-perfècte:
+    - auessa apertengut
+    - auesses apertengut
+    - auesse apertengut
+    - auéssem apertengut
+    - auéssetz apertengut
+    - auessen apertengut
+notes: ''

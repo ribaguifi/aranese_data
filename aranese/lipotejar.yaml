@@ -1,0 +1,105 @@
+verb: lipotejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - lipotegi
+    - lipoteges
+    - lipotege
+    - lipotejam
+    - lipotejatz
+    - lipotegen
+    passat compausat:
+    - è lipotejat
+    - as lipotejat
+    - a lipotejat
+    - auem lipotejat
+    - auetz lipotejat
+    - an lipotejat
+    imperfècte:
+    - lipotejaua o lipotejava
+    - lipotejaues o lipotejaves
+    - lipotejaue o lipotejave
+    - lipotejàuem o lipotejàvem
+    - lipotejàuetz o lipotejàvetz
+    - lipotejauen o lipotejaven
+    plus-que-perfècte:
+    - auia lipotejat
+    - auies lipotejat
+    - auie lipotejat
+    - auíem lipotejat
+    - auíetz lipotejat
+    - auien lipotejat
+    preterit:
+    - lipotegè
+    - lipotegès o lipotegères
+    - lipotegèc
+    - lipotegèrem
+    - lipotegèretz
+    - lipotegèren
+    preterit anterior:
+    - auí lipotejat
+    - auís lipotejat
+    - auec lipotejat
+    - auérem lipotejat
+    - auéretz lipotejat
+    - auren lipotejat
+    futur:
+    - lipotejarè
+    - lipotejaràs
+    - lipotejarà
+    - lipotejaram
+    - lipotejaratz
+    - lipotejaràn
+    futur anterior:
+    - aurè lipotejat
+    - auràs lipotejat
+    - aurà lipotejat
+    - aurem lipotejat
+    - auretz lipotejat
+    - auràn lipotejat
+  subjunctiu:
+    present:
+    - lipotejaria
+    - lipotejaries
+    - lipotejarie
+    - lipotejaríem
+    - lipotejaríetz
+    - lipotejarien
+    passat compausat:
+    - auria lipotejat
+    - auries lipotejat
+    - aurie lipotejat
+    - auríem lipotejat
+    - auríetz lipotejat
+    - aurien lipotejat
+  imperatiu:
+    present:
+    - lipoteja
+    - lipoteges
+    - lipotege
+    - lipotegem
+    - lipotegetz
+    - lipotegen
+    passat compausat:
+    - aja lipotejat
+    - ages lipotejat
+    - age lipotejat
+    - ajam lipotejat
+    - ajatz lipotejat
+    - agen lipotejat
+    imperfècte:
+    - lipotegèssa
+    - lipotegèsses
+    - lipotegèsse
+    - lipotegèssem
+    - lipotegèssetz
+    - lipotegèssen
+    plus-que-perfècte:
+    - auessa lipotejat
+    - auesses lipotejat
+    - auesse lipotejat
+    - auéssem lipotejat
+    - auéssetz lipotejat
+    - auessen lipotejat
+notes: ''

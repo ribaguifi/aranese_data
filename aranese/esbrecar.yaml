@@ -1,0 +1,105 @@
+verb: esbrecar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - esbrèqui
+    - esbrèques
+    - esbrèque
+    - esbrequem
+    - esbrequetz
+    - esbrèquen
+    passat compausat:
+    - è esbrecat
+    - as esbrecat
+    - a esbrecat
+    - auem esbrecat
+    - auetz esbrecat
+    - an esbrecat
+    imperfècte:
+    - esbrecaua o esbrecava
+    - esbrecaues o esbrecaves
+    - esbrecaue o esbrecave
+    - esbrecàuem o esbrecàvem
+    - esbrecàuetz o esbrecàvetz
+    - esbrecauen o esbrecaven
+    plus-que-perfècte:
+    - auia esbrecat
+    - auies esbrecat
+    - auie esbrecat
+    - auíem esbrecat
+    - auíetz esbrecat
+    - auien esbrecat
+    preterit:
+    - esbrequè
+    - esbrequès o esbrequères
+    - esbrequèc
+    - esbrequèrem
+    - esbrequèretz
+    - esbrequèren
+    preterit anterior:
+    - auí esbrecat
+    - auís esbrecat
+    - auec esbrecat
+    - auérem esbrecat
+    - auéretz esbrecat
+    - auren esbrecat
+    futur:
+    - esbrecarè
+    - esbrecaràs
+    - esbrecarà
+    - esbrecaram
+    - esbrecaratz
+    - esbrecaràn
+    futur anterior:
+    - aurè esbrecat
+    - auràs esbrecat
+    - aurà esbrecat
+    - aurem esbrecat
+    - auretz esbrecat
+    - auràn esbrecat
+  subjunctiu:
+    present:
+    - esbrecaria
+    - esbrecaries
+    - esbrecarie
+    - esbrecaríem
+    - esbrecaríetz
+    - esbrecarien
+    passat compausat:
+    - auria esbrecat
+    - auries esbrecat
+    - aurie esbrecat
+    - auríem esbrecat
+    - auríetz esbrecat
+    - aurien esbrecat
+  imperatiu:
+    present:
+    - esbrèca
+    - esbrèques
+    - esbrèque
+    - esbrequem
+    - esbrequetz
+    - esbrèquen
+    passat compausat:
+    - aja esbrecat
+    - ages esbrecat
+    - age esbrecat
+    - ajam esbrecat
+    - ajatz esbrecat
+    - agen esbrecat
+    imperfècte:
+    - esbrequèssa
+    - esbrequèsses
+    - esbrequèsse
+    - esbrequèssem
+    - esbrequèssetz
+    - esbrequèssen
+    plus-que-perfècte:
+    - auessa esbrecat
+    - auesses esbrecat
+    - auesse esbrecat
+    - auéssem esbrecat
+    - auéssetz esbrecat
+    - auessen esbrecat
+notes: ''

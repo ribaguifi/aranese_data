@@ -1,0 +1,105 @@
+verb: demorar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - demori
+    - demores
+    - demore
+    - demoram
+    - demoratz
+    - demoren
+    passat compausat:
+    - è demorat
+    - as demorat
+    - a demorat
+    - auem demorat
+    - auetz demorat
+    - an demorat
+    imperfècte:
+    - demoraua o demorava
+    - demoraues o demoraves
+    - demoraue o demorave
+    - demoràuem o demoràvem
+    - demoràuetz o demoràvetz
+    - demorauen o demoraven
+    plus-que-perfècte:
+    - auia demorat
+    - auies demorat
+    - auie demorat
+    - auíem demorat
+    - auíetz demorat
+    - auien demorat
+    preterit:
+    - demorè
+    - demorès o demorères
+    - demorèc
+    - demorèrem
+    - demorèretz
+    - demorèren
+    preterit anterior:
+    - auí demorat
+    - auís demorat
+    - auec demorat
+    - auérem demorat
+    - auéretz demorat
+    - auren demorat
+    futur:
+    - demorarè
+    - demoraràs
+    - demorarà
+    - demoraram
+    - demoraratz
+    - demoraràn
+    futur anterior:
+    - aurè demorat
+    - auràs demorat
+    - aurà demorat
+    - aurem demorat
+    - auretz demorat
+    - auràn demorat
+  subjunctiu:
+    present:
+    - demoraria
+    - demoraries
+    - demorarie
+    - demoraríem
+    - demoraríetz
+    - demorarien
+    passat compausat:
+    - auria demorat
+    - auries demorat
+    - aurie demorat
+    - auríem demorat
+    - auríetz demorat
+    - aurien demorat
+  imperatiu:
+    present:
+    - demora
+    - demores
+    - demore
+    - demorem
+    - demoretz
+    - demoren
+    passat compausat:
+    - aja demorat
+    - ages demorat
+    - age demorat
+    - ajam demorat
+    - ajatz demorat
+    - agen demorat
+    imperfècte:
+    - demorèssa
+    - demorèsses
+    - demorèsse
+    - demorèssem
+    - demorèssetz
+    - demorèssen
+    plus-que-perfècte:
+    - auessa demorat
+    - auesses demorat
+    - auesse demorat
+    - auéssem demorat
+    - auéssetz demorat
+    - auessen demorat
+notes: ''

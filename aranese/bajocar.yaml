@@ -1,0 +1,105 @@
+verb: bajocar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - bajoqui
+    - bajoques
+    - bajoque
+    - bajocam
+    - bajocatz
+    - bajoquen
+    passat compausat:
+    - è bajocat
+    - as bajocat
+    - a bajocat
+    - auem bajocat
+    - auetz bajocat
+    - an bajocat
+    imperfècte:
+    - bajocaua o bajocava
+    - bajocaues o bajocaves
+    - bajocaue o bajocave
+    - bajocàuem o bajocàvem
+    - bajocàuetz o bajocàvetz
+    - bajocauen o bajocaven
+    plus-que-perfècte:
+    - auia bajocat
+    - auies bajocat
+    - auie bajocat
+    - auíem bajocat
+    - auíetz bajocat
+    - auien bajocat
+    preterit:
+    - bajoquè
+    - bajoquès o bajoquères
+    - bajoquèc
+    - bajoquèrem
+    - bajoquèretz
+    - bajoquèren
+    preterit anterior:
+    - auí bajocat
+    - auís bajocat
+    - auec bajocat
+    - auérem bajocat
+    - auéretz bajocat
+    - auren bajocat
+    futur:
+    - bajocarè
+    - bajocaràs
+    - bajocarà
+    - bajocaram
+    - bajocaratz
+    - bajocaràn
+    futur anterior:
+    - aurè bajocat
+    - auràs bajocat
+    - aurà bajocat
+    - aurem bajocat
+    - auretz bajocat
+    - auràn bajocat
+  subjunctiu:
+    present:
+    - bajocaria
+    - bajocaries
+    - bajocarie
+    - bajocaríem
+    - bajocaríetz
+    - bajocarien
+    passat compausat:
+    - auria bajocat
+    - auries bajocat
+    - aurie bajocat
+    - auríem bajocat
+    - auríetz bajocat
+    - aurien bajocat
+  imperatiu:
+    present:
+    - bajoca
+    - bajoques
+    - bajoque
+    - bajoquem
+    - bajoquetz
+    - bajoquen
+    passat compausat:
+    - aja bajocat
+    - ages bajocat
+    - age bajocat
+    - ajam bajocat
+    - ajatz bajocat
+    - agen bajocat
+    imperfècte:
+    - bajoquèssa
+    - bajoquèsses
+    - bajoquèsse
+    - bajoquèssem
+    - bajoquèssetz
+    - bajoquèssen
+    plus-que-perfècte:
+    - auessa bajocat
+    - auesses bajocat
+    - auesse bajocat
+    - auéssem bajocat
+    - auéssetz bajocat
+    - auessen bajocat
+notes: ''

@@ -1,0 +1,105 @@
+verb: serar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - sèri
+    - sères
+    - sère
+    - seram
+    - seratz
+    - sèren
+    passat compausat:
+    - è serat
+    - as serat
+    - a serat
+    - auem serat
+    - auetz serat
+    - an serat
+    imperfècte:
+    - seraua o serava
+    - seraues o seraves
+    - seraue o serave
+    - seràuem o seràvem
+    - seràuetz o seràvetz
+    - serauen o seraven
+    plus-que-perfècte:
+    - auia serat
+    - auies serat
+    - auie serat
+    - auíem serat
+    - auíetz serat
+    - auien serat
+    preterit:
+    - serè
+    - serès o serères
+    - serèc
+    - serèrem
+    - serèretz
+    - serèren
+    preterit anterior:
+    - auí serat
+    - auís serat
+    - auec serat
+    - auérem serat
+    - auéretz serat
+    - auren serat
+    futur:
+    - serarè
+    - seraràs
+    - serarà
+    - seraram
+    - seraratz
+    - seraràn
+    futur anterior:
+    - aurè serat
+    - auràs serat
+    - aurà serat
+    - aurem serat
+    - auretz serat
+    - auràn serat
+  subjunctiu:
+    present:
+    - seraria
+    - seraries
+    - serarie
+    - seraríem
+    - seraríetz
+    - serarien
+    passat compausat:
+    - auria serat
+    - auries serat
+    - aurie serat
+    - auríem serat
+    - auríetz serat
+    - aurien serat
+  imperatiu:
+    present:
+    - sèra
+    - sères
+    - sère
+    - serem
+    - seretz
+    - sèren
+    passat compausat:
+    - aja serat
+    - ages serat
+    - age serat
+    - ajam serat
+    - ajatz serat
+    - agen serat
+    imperfècte:
+    - serèssa
+    - serèsses
+    - serèsse
+    - serèssem
+    - serèssetz
+    - serèssen
+    plus-que-perfècte:
+    - auessa serat
+    - auesses serat
+    - auesse serat
+    - auéssem serat
+    - auéssetz serat
+    - auessen serat
+notes: ''

@@ -1,0 +1,105 @@
+verb: shecar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - shequi
+    - sheques
+    - sheque
+    - shecam
+    - shecatz
+    - shequen
+    passat compausat:
+    - è shecat
+    - as shecat
+    - a shecat
+    - auem shecat
+    - auetz shecat
+    - an shecat
+    imperfècte:
+    - shecaua o shecava
+    - shecaues o shecaves
+    - shecaue o shecave
+    - shecàuem o shecàvem
+    - shecàuetz o shecàvetz
+    - shecauen o shecaven
+    plus-que-perfècte:
+    - auia shecat
+    - auies shecat
+    - auie shecat
+    - auíem shecat
+    - auíetz shecat
+    - auien shecat
+    preterit:
+    - shequè
+    - shequès o shequères
+    - shequèc
+    - shequèrem
+    - shequèretz
+    - shequèren
+    preterit anterior:
+    - auí shecat
+    - auís shecat
+    - auec shecat
+    - auérem shecat
+    - auéretz shecat
+    - auren shecat
+    futur:
+    - shecarè
+    - shecaràs
+    - shecarà
+    - shecaram
+    - shecaratz
+    - shecaràn
+    futur anterior:
+    - aurè shecat
+    - auràs shecat
+    - aurà shecat
+    - aurem shecat
+    - auretz shecat
+    - auràn shecat
+  subjunctiu:
+    present:
+    - shecaria
+    - shecaries
+    - shecarie
+    - shecaríem
+    - shecaríetz
+    - shecarien
+    passat compausat:
+    - auria shecat
+    - auries shecat
+    - aurie shecat
+    - auríem shecat
+    - auríetz shecat
+    - aurien shecat
+  imperatiu:
+    present:
+    - sheca
+    - sheques
+    - sheque
+    - shequem
+    - shequetz
+    - shequen
+    passat compausat:
+    - aja shecat
+    - ages shecat
+    - age shecat
+    - ajam shecat
+    - ajatz shecat
+    - agen shecat
+    imperfècte:
+    - shequèssa
+    - shequèsses
+    - shequèsse
+    - shequèssem
+    - shequèssetz
+    - shequèssen
+    plus-que-perfècte:
+    - auessa shecat
+    - auesses shecat
+    - auesse shecat
+    - auéssem shecat
+    - auéssetz shecat
+    - auessen shecat
+notes: ''

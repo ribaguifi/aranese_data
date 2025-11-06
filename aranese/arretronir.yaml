@@ -1,0 +1,105 @@
+verb: arretronir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - arretronisqui
+    - arretronisses
+    - arretronís
+    - arretronim
+    - arretronitz
+    - arretronissen
+    passat compausat:
+    - è arretronit
+    - as arretronit
+    - a arretronit
+    - auem arretronit
+    - auetz arretronit
+    - an arretronit
+    imperfècte:
+    - arretronia o arretroniva
+    - arretronies o arretronives
+    - arretronie o arretronive
+    - arretroníem o arretronívem
+    - arretroníetz o arretronívetz
+    - arretronien o arretroniven
+    plus-que-perfècte:
+    - auia arretronit
+    - auies arretronit
+    - auie arretronit
+    - auíem arretronit
+    - auíetz arretronit
+    - auien arretronit
+    preterit:
+    - arretroní
+    - arretronís o arretronires
+    - arretronic
+    - arretronírem
+    - arretroníretz
+    - arretroniren
+    preterit anterior:
+    - auí arretronit
+    - auís arretronit
+    - auec arretronit
+    - auérem arretronit
+    - auéretz arretronit
+    - auren arretronit
+    futur:
+    - arretronirè
+    - arretroniràs
+    - arretronirà
+    - arretroniram
+    - arretroniratz
+    - arretroniràn
+    futur anterior:
+    - aurè arretronit
+    - auràs arretronit
+    - aurà arretronit
+    - aurem arretronit
+    - auretz arretronit
+    - auràn arretronit
+  subjunctiu:
+    present:
+    - arretroniria
+    - arretroniries
+    - arretronirie
+    - arretroniríem
+    - arretroniríetz
+    - arretronirien
+    passat compausat:
+    - auria arretronit
+    - auries arretronit
+    - aurie arretronit
+    - auríem arretronit
+    - auríetz arretronit
+    - aurien arretronit
+  imperatiu:
+    present:
+    - arretronisca
+    - arretronisques
+    - arretronisque
+    - arretronigam
+    - arretronigatz
+    - arretronisquen
+    passat compausat:
+    - aja arretronit
+    - ages arretronit
+    - age arretronit
+    - ajam arretronit
+    - ajatz arretronit
+    - agen arretronit
+    imperfècte:
+    - arretronissa
+    - arretronisses
+    - arretronisse
+    - arretroníssem
+    - arretroníssetz
+    - arretronissen
+    plus-que-perfècte:
+    - auessa arretronit
+    - auesses arretronit
+    - auesse arretronit
+    - auéssem arretronit
+    - auéssetz arretronit
+    - auessen arretronit
+notes: ''

@@ -1,0 +1,105 @@
+verb: gemir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - gemisqui
+    - gemisses
+    - gemís
+    - gemim
+    - gemitz
+    - gemissen
+    passat compausat:
+    - è gemit
+    - as gemit
+    - a gemit
+    - auem gemit
+    - auetz gemit
+    - an gemit
+    imperfècte:
+    - gemia o gemiva
+    - gemies o gemives
+    - gemie o gemive
+    - gemíem o gemívem
+    - gemíetz o gemívetz
+    - gemien o gemiven
+    plus-que-perfècte:
+    - auia gemit
+    - auies gemit
+    - auie gemit
+    - auíem gemit
+    - auíetz gemit
+    - auien gemit
+    preterit:
+    - gemí
+    - gemís o gemires
+    - gemic
+    - gemírem
+    - gemíretz
+    - gemiren
+    preterit anterior:
+    - auí gemit
+    - auís gemit
+    - auec gemit
+    - auérem gemit
+    - auéretz gemit
+    - auren gemit
+    futur:
+    - gemirè
+    - gemiràs
+    - gemirà
+    - gemiram
+    - gemiratz
+    - gemiràn
+    futur anterior:
+    - aurè gemit
+    - auràs gemit
+    - aurà gemit
+    - aurem gemit
+    - auretz gemit
+    - auràn gemit
+  subjunctiu:
+    present:
+    - gemiria
+    - gemiries
+    - gemirie
+    - gemiríem
+    - gemiríetz
+    - gemirien
+    passat compausat:
+    - auria gemit
+    - auries gemit
+    - aurie gemit
+    - auríem gemit
+    - auríetz gemit
+    - aurien gemit
+  imperatiu:
+    present:
+    - gemisca
+    - gemisques
+    - gemisque
+    - gemigam
+    - gemigatz
+    - gemisquen
+    passat compausat:
+    - aja gemit
+    - ages gemit
+    - age gemit
+    - ajam gemit
+    - ajatz gemit
+    - agen gemit
+    imperfècte:
+    - gemissa
+    - gemisses
+    - gemisse
+    - gemíssem
+    - gemíssetz
+    - gemissen
+    plus-que-perfècte:
+    - auessa gemit
+    - auesses gemit
+    - auesse gemit
+    - auéssem gemit
+    - auéssetz gemit
+    - auessen gemit
+notes: ''

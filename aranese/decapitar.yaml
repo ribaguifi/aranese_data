@@ -1,0 +1,105 @@
+verb: decapitar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - decapiti
+    - decapites
+    - decapite
+    - decapitam
+    - decapitatz
+    - decapiten
+    passat compausat:
+    - è decapitat
+    - as decapitat
+    - a decapitat
+    - auem decapitat
+    - auetz decapitat
+    - an decapitat
+    imperfècte:
+    - decapitaua o decapitava
+    - decapitaues o decapitaves
+    - decapitaue o decapitave
+    - decapitàuem o decapitàvem
+    - decapitàuetz o decapitàvetz
+    - decapitauen o decapitaven
+    plus-que-perfècte:
+    - auia decapitat
+    - auies decapitat
+    - auie decapitat
+    - auíem decapitat
+    - auíetz decapitat
+    - auien decapitat
+    preterit:
+    - decapitè
+    - decapitès o decapitères
+    - decapitèc
+    - decapitèrem
+    - decapitèretz
+    - decapitèren
+    preterit anterior:
+    - auí decapitat
+    - auís decapitat
+    - auec decapitat
+    - auérem decapitat
+    - auéretz decapitat
+    - auren decapitat
+    futur:
+    - decapitarè
+    - decapitaràs
+    - decapitarà
+    - decapitaram
+    - decapitaratz
+    - decapitaràn
+    futur anterior:
+    - aurè decapitat
+    - auràs decapitat
+    - aurà decapitat
+    - aurem decapitat
+    - auretz decapitat
+    - auràn decapitat
+  subjunctiu:
+    present:
+    - decapitaria
+    - decapitaries
+    - decapitarie
+    - decapitaríem
+    - decapitaríetz
+    - decapitarien
+    passat compausat:
+    - auria decapitat
+    - auries decapitat
+    - aurie decapitat
+    - auríem decapitat
+    - auríetz decapitat
+    - aurien decapitat
+  imperatiu:
+    present:
+    - decapita
+    - decapites
+    - decapite
+    - decapitem
+    - decapitetz
+    - decapiten
+    passat compausat:
+    - aja decapitat
+    - ages decapitat
+    - age decapitat
+    - ajam decapitat
+    - ajatz decapitat
+    - agen decapitat
+    imperfècte:
+    - decapitèssa
+    - decapitèsses
+    - decapitèsse
+    - decapitèssem
+    - decapitèssetz
+    - decapitèssen
+    plus-que-perfècte:
+    - auessa decapitat
+    - auesses decapitat
+    - auesse decapitat
+    - auéssem decapitat
+    - auéssetz decapitat
+    - auessen decapitat
+notes: ''

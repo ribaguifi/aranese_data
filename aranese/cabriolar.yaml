@@ -1,0 +1,105 @@
+verb: cabriolar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - cabriòli
+    - cabriòles
+    - cabriòle
+    - cabriolam
+    - cabriolatz
+    - cabriòlen
+    passat compausat:
+    - è cabriolat
+    - as cabriolat
+    - a cabriolat
+    - auem cabriolat
+    - auetz cabriolat
+    - an cabriolat
+    imperfècte:
+    - cabriolaua o cabriolava
+    - cabriolaues o cabriolaves
+    - cabriolaue o cabriolave
+    - cabriolàuem o cabriolàvem
+    - cabriolàuetz o cabriolàvetz
+    - cabriolauen o cabriolaven
+    plus-que-perfècte:
+    - auia cabriolat
+    - auies cabriolat
+    - auie cabriolat
+    - auíem cabriolat
+    - auíetz cabriolat
+    - auien cabriolat
+    preterit:
+    - cabriolè
+    - cabriolès o cabriolères
+    - cabriolèc
+    - cabriolèrem
+    - cabriolèretz
+    - cabriolèren
+    preterit anterior:
+    - auí cabriolat
+    - auís cabriolat
+    - auec cabriolat
+    - auérem cabriolat
+    - auéretz cabriolat
+    - auren cabriolat
+    futur:
+    - cabriolarè
+    - cabriolaràs
+    - cabriolarà
+    - cabriolaram
+    - cabriolaratz
+    - cabriolaràn
+    futur anterior:
+    - aurè cabriolat
+    - auràs cabriolat
+    - aurà cabriolat
+    - aurem cabriolat
+    - auretz cabriolat
+    - auràn cabriolat
+  subjunctiu:
+    present:
+    - cabriolaria
+    - cabriolaries
+    - cabriolarie
+    - cabriolaríem
+    - cabriolaríetz
+    - cabriolarien
+    passat compausat:
+    - auria cabriolat
+    - auries cabriolat
+    - aurie cabriolat
+    - auríem cabriolat
+    - auríetz cabriolat
+    - aurien cabriolat
+  imperatiu:
+    present:
+    - cabriòla
+    - cabriòles
+    - cabriòle
+    - cabriolem
+    - cabrioletz
+    - cabriòlen
+    passat compausat:
+    - aja cabriolat
+    - ages cabriolat
+    - age cabriolat
+    - ajam cabriolat
+    - ajatz cabriolat
+    - agen cabriolat
+    imperfècte:
+    - cabriolèssa
+    - cabriolèsses
+    - cabriolèsse
+    - cabriolèssem
+    - cabriolèssetz
+    - cabriolèssen
+    plus-que-perfècte:
+    - auessa cabriolat
+    - auesses cabriolat
+    - auesse cabriolat
+    - auéssem cabriolat
+    - auéssetz cabriolat
+    - auessen cabriolat
+notes: ''

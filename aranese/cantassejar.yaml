@@ -1,0 +1,105 @@
+verb: cantassejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - cantassegi
+    - cantasseges
+    - cantassege
+    - cantassejam
+    - cantassejatz
+    - cantassegen
+    passat compausat:
+    - è cantassejat
+    - as cantassejat
+    - a cantassejat
+    - auem cantassejat
+    - auetz cantassejat
+    - an cantassejat
+    imperfècte:
+    - cantassejaua o cantassejava
+    - cantassejaues o cantassejaves
+    - cantassejaue o cantassejave
+    - cantassejàuem o cantassejàvem
+    - cantassejàuetz o cantassejàvetz
+    - cantassejauen o cantassejaven
+    plus-que-perfècte:
+    - auia cantassejat
+    - auies cantassejat
+    - auie cantassejat
+    - auíem cantassejat
+    - auíetz cantassejat
+    - auien cantassejat
+    preterit:
+    - cantassegè
+    - cantassegès o cantassegères
+    - cantassegèc
+    - cantassegèrem
+    - cantassegèretz
+    - cantassegèren
+    preterit anterior:
+    - auí cantassejat
+    - auís cantassejat
+    - auec cantassejat
+    - auérem cantassejat
+    - auéretz cantassejat
+    - auren cantassejat
+    futur:
+    - cantassejarè
+    - cantassejaràs
+    - cantassejarà
+    - cantassejaram
+    - cantassejaratz
+    - cantassejaràn
+    futur anterior:
+    - aurè cantassejat
+    - auràs cantassejat
+    - aurà cantassejat
+    - aurem cantassejat
+    - auretz cantassejat
+    - auràn cantassejat
+  subjunctiu:
+    present:
+    - cantassejaria
+    - cantassejaries
+    - cantassejarie
+    - cantassejaríem
+    - cantassejaríetz
+    - cantassejarien
+    passat compausat:
+    - auria cantassejat
+    - auries cantassejat
+    - aurie cantassejat
+    - auríem cantassejat
+    - auríetz cantassejat
+    - aurien cantassejat
+  imperatiu:
+    present:
+    - cantasseja
+    - cantasseges
+    - cantassege
+    - cantassegem
+    - cantassegetz
+    - cantassegen
+    passat compausat:
+    - aja cantassejat
+    - ages cantassejat
+    - age cantassejat
+    - ajam cantassejat
+    - ajatz cantassejat
+    - agen cantassejat
+    imperfècte:
+    - cantassegèssa
+    - cantassegèsses
+    - cantassegèsse
+    - cantassegèssem
+    - cantassegèssetz
+    - cantassegèssen
+    plus-que-perfècte:
+    - auessa cantassejat
+    - auesses cantassejat
+    - auesse cantassejat
+    - auéssem cantassejat
+    - auéssetz cantassejat
+    - auessen cantassejat
+notes: ''

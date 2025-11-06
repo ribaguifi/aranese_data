@@ -1,0 +1,105 @@
+verb: ondejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ondegi
+    - ondeges
+    - ondege
+    - ondejam
+    - ondejatz
+    - ondegen
+    passat compausat:
+    - è ondejat
+    - as ondejat
+    - a ondejat
+    - auem ondejat
+    - auetz ondejat
+    - an ondejat
+    imperfècte:
+    - ondejaua o ondejava
+    - ondejaues o ondejaves
+    - ondejaue o ondejave
+    - ondejàuem o ondejàvem
+    - ondejàuetz o ondejàvetz
+    - ondejauen o ondejaven
+    plus-que-perfècte:
+    - auia ondejat
+    - auies ondejat
+    - auie ondejat
+    - auíem ondejat
+    - auíetz ondejat
+    - auien ondejat
+    preterit:
+    - ondegè
+    - ondegès o ondegères
+    - ondegèc
+    - ondegèrem
+    - ondegèretz
+    - ondegèren
+    preterit anterior:
+    - auí ondejat
+    - auís ondejat
+    - auec ondejat
+    - auérem ondejat
+    - auéretz ondejat
+    - auren ondejat
+    futur:
+    - ondejarè
+    - ondejaràs
+    - ondejarà
+    - ondejaram
+    - ondejaratz
+    - ondejaràn
+    futur anterior:
+    - aurè ondejat
+    - auràs ondejat
+    - aurà ondejat
+    - aurem ondejat
+    - auretz ondejat
+    - auràn ondejat
+  subjunctiu:
+    present:
+    - ondejaria
+    - ondejaries
+    - ondejarie
+    - ondejaríem
+    - ondejaríetz
+    - ondejarien
+    passat compausat:
+    - auria ondejat
+    - auries ondejat
+    - aurie ondejat
+    - auríem ondejat
+    - auríetz ondejat
+    - aurien ondejat
+  imperatiu:
+    present:
+    - ondeja
+    - ondeges
+    - ondege
+    - ondegem
+    - ondegetz
+    - ondegen
+    passat compausat:
+    - aja ondejat
+    - ages ondejat
+    - age ondejat
+    - ajam ondejat
+    - ajatz ondejat
+    - agen ondejat
+    imperfècte:
+    - ondegèssa
+    - ondegèsses
+    - ondegèsse
+    - ondegèssem
+    - ondegèssetz
+    - ondegèssen
+    plus-que-perfècte:
+    - auessa ondejat
+    - auesses ondejat
+    - auesse ondejat
+    - auéssem ondejat
+    - auéssetz ondejat
+    - auessen ondejat
+notes: ''

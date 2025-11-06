@@ -1,0 +1,105 @@
+verb: opausar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - opausi
+    - opauses
+    - opause
+    - opausam
+    - opausatz
+    - opausen
+    passat compausat:
+    - è opausat
+    - as opausat
+    - a opausat
+    - auem opausat
+    - auetz opausat
+    - an opausat
+    imperfècte:
+    - opausaua o opausava
+    - opausaues o opausaves
+    - opausaue o opausave
+    - opausàuem o opausàvem
+    - opausàuetz o opausàvetz
+    - opausauen o opausaven
+    plus-que-perfècte:
+    - auia opausat
+    - auies opausat
+    - auie opausat
+    - auíem opausat
+    - auíetz opausat
+    - auien opausat
+    preterit:
+    - opausè
+    - opausès o opausères
+    - opausèc
+    - opausèrem
+    - opausèretz
+    - opausèren
+    preterit anterior:
+    - auí opausat
+    - auís opausat
+    - auec opausat
+    - auérem opausat
+    - auéretz opausat
+    - auren opausat
+    futur:
+    - opausarè
+    - opausaràs
+    - opausarà
+    - opausaram
+    - opausaratz
+    - opausaràn
+    futur anterior:
+    - aurè opausat
+    - auràs opausat
+    - aurà opausat
+    - aurem opausat
+    - auretz opausat
+    - auràn opausat
+  subjunctiu:
+    present:
+    - opausaria
+    - opausaries
+    - opausarie
+    - opausaríem
+    - opausaríetz
+    - opausarien
+    passat compausat:
+    - auria opausat
+    - auries opausat
+    - aurie opausat
+    - auríem opausat
+    - auríetz opausat
+    - aurien opausat
+  imperatiu:
+    present:
+    - opausa
+    - opauses
+    - opause
+    - opausem
+    - opausetz
+    - opausen
+    passat compausat:
+    - aja opausat
+    - ages opausat
+    - age opausat
+    - ajam opausat
+    - ajatz opausat
+    - agen opausat
+    imperfècte:
+    - opausèssa
+    - opausèsses
+    - opausèsse
+    - opausèssem
+    - opausèssetz
+    - opausèssen
+    plus-que-perfècte:
+    - auessa opausat
+    - auesses opausat
+    - auesse opausat
+    - auéssem opausat
+    - auéssetz opausat
+    - auessen opausat
+notes: ''

@@ -1,0 +1,105 @@
+verb: pressentir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pressentisqui
+    - pressentisses
+    - pressentís
+    - pressentim
+    - pressentitz
+    - pressentissen
+    passat compausat:
+    - è pressentit
+    - as pressentit
+    - a pressentit
+    - auem pressentit
+    - auetz pressentit
+    - an pressentit
+    imperfècte:
+    - pressentia o pressentiva
+    - pressenties o pressentives
+    - pressentie o pressentive
+    - pressentíem o pressentívem
+    - pressentíetz o pressentívetz
+    - pressentien o pressentiven
+    plus-que-perfècte:
+    - auia pressentit
+    - auies pressentit
+    - auie pressentit
+    - auíem pressentit
+    - auíetz pressentit
+    - auien pressentit
+    preterit:
+    - pressentí
+    - pressentís o pressentires
+    - pressentic
+    - pressentírem
+    - pressentíretz
+    - pressentiren
+    preterit anterior:
+    - auí pressentit
+    - auís pressentit
+    - auec pressentit
+    - auérem pressentit
+    - auéretz pressentit
+    - auren pressentit
+    futur:
+    - pressentirè
+    - pressentiràs
+    - pressentirà
+    - pressentiram
+    - pressentiratz
+    - pressentiràn
+    futur anterior:
+    - aurè pressentit
+    - auràs pressentit
+    - aurà pressentit
+    - aurem pressentit
+    - auretz pressentit
+    - auràn pressentit
+  subjunctiu:
+    present:
+    - pressentiria
+    - pressentiries
+    - pressentirie
+    - pressentiríem
+    - pressentiríetz
+    - pressentirien
+    passat compausat:
+    - auria pressentit
+    - auries pressentit
+    - aurie pressentit
+    - auríem pressentit
+    - auríetz pressentit
+    - aurien pressentit
+  imperatiu:
+    present:
+    - pressentisca
+    - pressentisques
+    - pressentisque
+    - pressentigam
+    - pressentigatz
+    - pressentisquen
+    passat compausat:
+    - aja pressentit
+    - ages pressentit
+    - age pressentit
+    - ajam pressentit
+    - ajatz pressentit
+    - agen pressentit
+    imperfècte:
+    - pressentissa
+    - pressentisses
+    - pressentisse
+    - pressentíssem
+    - pressentíssetz
+    - pressentissen
+    plus-que-perfècte:
+    - auessa pressentit
+    - auesses pressentit
+    - auesse pressentit
+    - auéssem pressentit
+    - auéssetz pressentit
+    - auessen pressentit
+notes: ''

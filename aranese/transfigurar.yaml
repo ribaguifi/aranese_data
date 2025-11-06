@@ -1,0 +1,105 @@
+verb: transfigurar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - transfiguri
+    - transfigures
+    - transfigure
+    - transfiguram
+    - transfiguratz
+    - transfiguren
+    passat compausat:
+    - è transfigurat
+    - as transfigurat
+    - a transfigurat
+    - auem transfigurat
+    - auetz transfigurat
+    - an transfigurat
+    imperfècte:
+    - transfiguraua o transfigurava
+    - transfiguraues o transfiguraves
+    - transfiguraue o transfigurave
+    - transfiguràuem o transfiguràvem
+    - transfiguràuetz o transfiguràvetz
+    - transfigurauen o transfiguraven
+    plus-que-perfècte:
+    - auia transfigurat
+    - auies transfigurat
+    - auie transfigurat
+    - auíem transfigurat
+    - auíetz transfigurat
+    - auien transfigurat
+    preterit:
+    - transfigurè
+    - transfigurès o transfigurères
+    - transfigurèc
+    - transfigurèrem
+    - transfigurèretz
+    - transfigurèren
+    preterit anterior:
+    - auí transfigurat
+    - auís transfigurat
+    - auec transfigurat
+    - auérem transfigurat
+    - auéretz transfigurat
+    - auren transfigurat
+    futur:
+    - transfigurarè
+    - transfiguraràs
+    - transfigurarà
+    - transfiguraram
+    - transfiguraratz
+    - transfiguraràn
+    futur anterior:
+    - aurè transfigurat
+    - auràs transfigurat
+    - aurà transfigurat
+    - aurem transfigurat
+    - auretz transfigurat
+    - auràn transfigurat
+  subjunctiu:
+    present:
+    - transfiguraria
+    - transfiguraries
+    - transfigurarie
+    - transfiguraríem
+    - transfiguraríetz
+    - transfigurarien
+    passat compausat:
+    - auria transfigurat
+    - auries transfigurat
+    - aurie transfigurat
+    - auríem transfigurat
+    - auríetz transfigurat
+    - aurien transfigurat
+  imperatiu:
+    present:
+    - transfigura
+    - transfigures
+    - transfigure
+    - transfigurem
+    - transfiguretz
+    - transfiguren
+    passat compausat:
+    - aja transfigurat
+    - ages transfigurat
+    - age transfigurat
+    - ajam transfigurat
+    - ajatz transfigurat
+    - agen transfigurat
+    imperfècte:
+    - transfigurèssa
+    - transfigurèsses
+    - transfigurèsse
+    - transfigurèssem
+    - transfigurèssetz
+    - transfigurèssen
+    plus-que-perfècte:
+    - auessa transfigurat
+    - auesses transfigurat
+    - auesse transfigurat
+    - auéssem transfigurat
+    - auéssetz transfigurat
+    - auessen transfigurat
+notes: ''

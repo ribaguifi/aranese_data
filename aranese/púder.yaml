@@ -1,0 +1,105 @@
+verb: púder
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pudi
+    - pudes
+    - putz
+    - pudem
+    - pudetz
+    - puden
+    passat compausat:
+    - è pudut
+    - as pudut
+    - a pudut
+    - auem pudut
+    - auetz pudut
+    - an pudut
+    imperfècte:
+    - pudia o pudeva
+    - pudies o pudeves
+    - pudie o pudeve
+    - pudíem o pudévem
+    - pudíetz o pudévetz
+    - pudien o pudeven
+    plus-que-perfècte:
+    - auia pudut
+    - auies pudut
+    - auie pudut
+    - auíem pudut
+    - auíetz pudut
+    - auien pudut
+    preterit:
+    - pudí
+    - pudís o puderes
+    - pudec
+    - pudérem
+    - pudéretz
+    - puderen
+    preterit anterior:
+    - auí pudut
+    - auís pudut
+    - auec pudut
+    - auérem pudut
+    - auéretz pudut
+    - auren pudut
+    futur:
+    - puderè
+    - puderàs
+    - puderà
+    - puderam
+    - puderatz
+    - puderàn
+    futur anterior:
+    - aurè pudut
+    - auràs pudut
+    - aurà pudut
+    - aurem pudut
+    - auretz pudut
+    - auràn pudut
+  subjunctiu:
+    present:
+    - puderia
+    - puderies
+    - puderie
+    - puderíem
+    - puderíetz
+    - puderien
+    passat compausat:
+    - auria pudut
+    - auries pudut
+    - aurie pudut
+    - auríem pudut
+    - auríetz pudut
+    - aurien pudut
+  imperatiu:
+    present:
+    - puda
+    - pudes
+    - pude
+    - pudam
+    - pudatz
+    - puden
+    passat compausat:
+    - aja pudut
+    - ages pudut
+    - age pudut
+    - ajam pudut
+    - ajatz pudut
+    - agen pudut
+    imperfècte:
+    - pudessa
+    - pudesses
+    - pudesse
+    - pudéssem
+    - pudéssetz
+    - pudessen
+    plus-que-perfècte:
+    - auessa pudut
+    - auesses pudut
+    - auesse pudut
+    - auéssem pudut
+    - auéssetz pudut
+    - auessen pudut
+notes: ''

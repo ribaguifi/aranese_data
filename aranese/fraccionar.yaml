@@ -1,0 +1,105 @@
+verb: fraccionar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - fraccioni
+    - fracciones
+    - fraccione
+    - fraccionam
+    - fraccionatz
+    - fraccionen
+    passat compausat:
+    - è fraccionat
+    - as fraccionat
+    - a fraccionat
+    - auem fraccionat
+    - auetz fraccionat
+    - an fraccionat
+    imperfècte:
+    - fraccionaua o fraccionava
+    - fraccionaues o fraccionaves
+    - fraccionaue o fraccionave
+    - fraccionàuem o fraccionàvem
+    - fraccionàuetz o fraccionàvetz
+    - fraccionauen o fraccionaven
+    plus-que-perfècte:
+    - auia fraccionat
+    - auies fraccionat
+    - auie fraccionat
+    - auíem fraccionat
+    - auíetz fraccionat
+    - auien fraccionat
+    preterit:
+    - fraccionè
+    - fraccionès o fraccionères
+    - fraccionèc
+    - fraccionèrem
+    - fraccionèretz
+    - fraccionèren
+    preterit anterior:
+    - auí fraccionat
+    - auís fraccionat
+    - auec fraccionat
+    - auérem fraccionat
+    - auéretz fraccionat
+    - auren fraccionat
+    futur:
+    - fraccionarè
+    - fraccionaràs
+    - fraccionarà
+    - fraccionaram
+    - fraccionaratz
+    - fraccionaràn
+    futur anterior:
+    - aurè fraccionat
+    - auràs fraccionat
+    - aurà fraccionat
+    - aurem fraccionat
+    - auretz fraccionat
+    - auràn fraccionat
+  subjunctiu:
+    present:
+    - fraccionaria
+    - fraccionaries
+    - fraccionarie
+    - fraccionaríem
+    - fraccionaríetz
+    - fraccionarien
+    passat compausat:
+    - auria fraccionat
+    - auries fraccionat
+    - aurie fraccionat
+    - auríem fraccionat
+    - auríetz fraccionat
+    - aurien fraccionat
+  imperatiu:
+    present:
+    - fracciona
+    - fracciones
+    - fraccione
+    - fraccionem
+    - fraccionetz
+    - fraccionen
+    passat compausat:
+    - aja fraccionat
+    - ages fraccionat
+    - age fraccionat
+    - ajam fraccionat
+    - ajatz fraccionat
+    - agen fraccionat
+    imperfècte:
+    - fraccionèssa
+    - fraccionèsses
+    - fraccionèsse
+    - fraccionèssem
+    - fraccionèssetz
+    - fraccionèssen
+    plus-que-perfècte:
+    - auessa fraccionat
+    - auesses fraccionat
+    - auesse fraccionat
+    - auéssem fraccionat
+    - auéssetz fraccionat
+    - auessen fraccionat
+notes: ''

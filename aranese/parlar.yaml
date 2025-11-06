@@ -1,0 +1,105 @@
+verb: parlar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - parli
+    - parles
+    - parle
+    - parlam
+    - parlatz
+    - parlen
+    passat compausat:
+    - è parlat
+    - as parlat
+    - a parlat
+    - auem parlat
+    - auetz parlat
+    - an parlat
+    imperfècte:
+    - parlaua o parlava
+    - parlaues o parlaves
+    - parlaue o parlave
+    - parlàuem o parlàvem
+    - parlàuetz o parlàvetz
+    - parlauen o parlaven
+    plus-que-perfècte:
+    - auia parlat
+    - auies parlat
+    - auie parlat
+    - auíem parlat
+    - auíetz parlat
+    - auien parlat
+    preterit:
+    - parlè
+    - parlès o parlères
+    - parlèc
+    - parlèrem
+    - parlèretz
+    - parlèren
+    preterit anterior:
+    - auí parlat
+    - auís parlat
+    - auec parlat
+    - auérem parlat
+    - auéretz parlat
+    - auren parlat
+    futur:
+    - parlarè
+    - parlaràs
+    - parlarà
+    - parlaram
+    - parlaratz
+    - parlaràn
+    futur anterior:
+    - aurè parlat
+    - auràs parlat
+    - aurà parlat
+    - aurem parlat
+    - auretz parlat
+    - auràn parlat
+  subjunctiu:
+    present:
+    - parlaria
+    - parlaries
+    - parlarie
+    - parlaríem
+    - parlaríetz
+    - parlarien
+    passat compausat:
+    - auria parlat
+    - auries parlat
+    - aurie parlat
+    - auríem parlat
+    - auríetz parlat
+    - aurien parlat
+  imperatiu:
+    present:
+    - parla
+    - parles
+    - parle
+    - parlem
+    - parletz
+    - parlen
+    passat compausat:
+    - aja parlat
+    - ages parlat
+    - age parlat
+    - ajam parlat
+    - ajatz parlat
+    - agen parlat
+    imperfècte:
+    - parlèssa
+    - parlèsses
+    - parlèsse
+    - parlèssem
+    - parlèssetz
+    - parlèssen
+    plus-que-perfècte:
+    - auessa parlat
+    - auesses parlat
+    - auesse parlat
+    - auéssem parlat
+    - auéssetz parlat
+    - auessen parlat
+notes: ''

@@ -1,0 +1,105 @@
+verb: ensabonar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - ensaboni
+    - ensabones
+    - ensabone
+    - ensabonam
+    - ensabonatz
+    - ensabonen
+    passat compausat:
+    - è ensabonat
+    - as ensabonat
+    - a ensabonat
+    - auem ensabonat
+    - auetz ensabonat
+    - an ensabonat
+    imperfècte:
+    - ensabonaua o ensabonava
+    - ensabonaues o ensabonaves
+    - ensabonaue o ensabonave
+    - ensabonàuem o ensabonàvem
+    - ensabonàuetz o ensabonàvetz
+    - ensabonauen o ensabonaven
+    plus-que-perfècte:
+    - auia ensabonat
+    - auies ensabonat
+    - auie ensabonat
+    - auíem ensabonat
+    - auíetz ensabonat
+    - auien ensabonat
+    preterit:
+    - ensabonè
+    - ensabonès o ensabonères
+    - ensabonèc
+    - ensabonèrem
+    - ensabonèretz
+    - ensabonèren
+    preterit anterior:
+    - auí ensabonat
+    - auís ensabonat
+    - auec ensabonat
+    - auérem ensabonat
+    - auéretz ensabonat
+    - auren ensabonat
+    futur:
+    - ensabonarè
+    - ensabonaràs
+    - ensabonarà
+    - ensabonaram
+    - ensabonaratz
+    - ensabonaràn
+    futur anterior:
+    - aurè ensabonat
+    - auràs ensabonat
+    - aurà ensabonat
+    - aurem ensabonat
+    - auretz ensabonat
+    - auràn ensabonat
+  subjunctiu:
+    present:
+    - ensabonaria
+    - ensabonaries
+    - ensabonarie
+    - ensabonaríem
+    - ensabonaríetz
+    - ensabonarien
+    passat compausat:
+    - auria ensabonat
+    - auries ensabonat
+    - aurie ensabonat
+    - auríem ensabonat
+    - auríetz ensabonat
+    - aurien ensabonat
+  imperatiu:
+    present:
+    - ensabona
+    - ensabones
+    - ensabone
+    - ensabonem
+    - ensabonetz
+    - ensabonen
+    passat compausat:
+    - aja ensabonat
+    - ages ensabonat
+    - age ensabonat
+    - ajam ensabonat
+    - ajatz ensabonat
+    - agen ensabonat
+    imperfècte:
+    - ensabonèssa
+    - ensabonèsses
+    - ensabonèsse
+    - ensabonèssem
+    - ensabonèssetz
+    - ensabonèssen
+    plus-que-perfècte:
+    - auessa ensabonat
+    - auesses ensabonat
+    - auesse ensabonat
+    - auéssem ensabonat
+    - auéssetz ensabonat
+    - auessen ensabonat
+notes: ''

@@ -1,0 +1,105 @@
+verb: blanquir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - blanquisqui
+    - blanquisses
+    - blanquís
+    - blanquim
+    - blanquitz
+    - blanquissen
+    passat compausat:
+    - è blanquit
+    - as blanquit
+    - a blanquit
+    - auem blanquit
+    - auetz blanquit
+    - an blanquit
+    imperfècte:
+    - blanquia o blanquiva
+    - blanquies o blanquives
+    - blanquie o blanquive
+    - blanquíem o blanquívem
+    - blanquíetz o blanquívetz
+    - blanquien o blanquiven
+    plus-que-perfècte:
+    - auia blanquit
+    - auies blanquit
+    - auie blanquit
+    - auíem blanquit
+    - auíetz blanquit
+    - auien blanquit
+    preterit:
+    - blanquí
+    - blanquís o blanquires
+    - blanquic
+    - blanquírem
+    - blanquíretz
+    - blanquiren
+    preterit anterior:
+    - auí blanquit
+    - auís blanquit
+    - auec blanquit
+    - auérem blanquit
+    - auéretz blanquit
+    - auren blanquit
+    futur:
+    - blanquirè
+    - blanquiràs
+    - blanquirà
+    - blanquiram
+    - blanquiratz
+    - blanquiràn
+    futur anterior:
+    - aurè blanquit
+    - auràs blanquit
+    - aurà blanquit
+    - aurem blanquit
+    - auretz blanquit
+    - auràn blanquit
+  subjunctiu:
+    present:
+    - blanquiria
+    - blanquiries
+    - blanquirie
+    - blanquiríem
+    - blanquiríetz
+    - blanquirien
+    passat compausat:
+    - auria blanquit
+    - auries blanquit
+    - aurie blanquit
+    - auríem blanquit
+    - auríetz blanquit
+    - aurien blanquit
+  imperatiu:
+    present:
+    - blanquisca
+    - blanquisques
+    - blanquisque
+    - blanquigam
+    - blanquigatz
+    - blanquisquen
+    passat compausat:
+    - aja blanquit
+    - ages blanquit
+    - age blanquit
+    - ajam blanquit
+    - ajatz blanquit
+    - agen blanquit
+    imperfècte:
+    - blanquissa
+    - blanquisses
+    - blanquisse
+    - blanquíssem
+    - blanquíssetz
+    - blanquissen
+    plus-que-perfècte:
+    - auessa blanquit
+    - auesses blanquit
+    - auesse blanquit
+    - auéssem blanquit
+    - auéssetz blanquit
+    - auessen blanquit
+notes: ''

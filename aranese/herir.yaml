@@ -1,0 +1,105 @@
+verb: herir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - herisqui
+    - herisses
+    - herís
+    - herim
+    - heritz
+    - herissen
+    passat compausat:
+    - è herit
+    - as herit
+    - a herit
+    - auem herit
+    - auetz herit
+    - an herit
+    imperfècte:
+    - heria o heriva
+    - heries o herives
+    - herie o herive
+    - heríem o herívem
+    - heríetz o herívetz
+    - herien o heriven
+    plus-que-perfècte:
+    - auia herit
+    - auies herit
+    - auie herit
+    - auíem herit
+    - auíetz herit
+    - auien herit
+    preterit:
+    - herí
+    - herís o herires
+    - heric
+    - herírem
+    - heríretz
+    - heriren
+    preterit anterior:
+    - auí herit
+    - auís herit
+    - auec herit
+    - auérem herit
+    - auéretz herit
+    - auren herit
+    futur:
+    - herirè
+    - heriràs
+    - herirà
+    - heriram
+    - heriratz
+    - heriràn
+    futur anterior:
+    - aurè herit
+    - auràs herit
+    - aurà herit
+    - aurem herit
+    - auretz herit
+    - auràn herit
+  subjunctiu:
+    present:
+    - heriria
+    - heriries
+    - heririe
+    - heriríem
+    - heriríetz
+    - heririen
+    passat compausat:
+    - auria herit
+    - auries herit
+    - aurie herit
+    - auríem herit
+    - auríetz herit
+    - aurien herit
+  imperatiu:
+    present:
+    - herisca
+    - herisques
+    - herisque
+    - herigam
+    - herigatz
+    - herisquen
+    passat compausat:
+    - aja herit
+    - ages herit
+    - age herit
+    - ajam herit
+    - ajatz herit
+    - agen herit
+    imperfècte:
+    - herissa
+    - herisses
+    - herisse
+    - heríssem
+    - heríssetz
+    - herissen
+    plus-que-perfècte:
+    - auessa herit
+    - auesses herit
+    - auesse herit
+    - auéssem herit
+    - auéssetz herit
+    - auessen herit
+notes: ''

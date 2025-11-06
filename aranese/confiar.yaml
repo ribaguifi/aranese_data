@@ -1,0 +1,105 @@
+verb: confiar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - confii
+    - confies
+    - confie
+    - confiam
+    - confiatz
+    - confien
+    passat compausat:
+    - è confiat
+    - as confiat
+    - a confiat
+    - auem confiat
+    - auetz confiat
+    - an confiat
+    imperfècte:
+    - confiaua o confiava
+    - confiaues o confiaves
+    - confiaue o confiave
+    - confiàuem o confiàvem
+    - confiàuetz o confiàvetz
+    - confiauen o confiaven
+    plus-que-perfècte:
+    - auia confiat
+    - auies confiat
+    - auie confiat
+    - auíem confiat
+    - auíetz confiat
+    - auien confiat
+    preterit:
+    - confiè
+    - confiès o confières
+    - confièc
+    - confièrem
+    - confièretz
+    - confièren
+    preterit anterior:
+    - auí confiat
+    - auís confiat
+    - auec confiat
+    - auérem confiat
+    - auéretz confiat
+    - auren confiat
+    futur:
+    - confiarè
+    - confiaràs
+    - confiarà
+    - confiaram
+    - confiaratz
+    - confiaràn
+    futur anterior:
+    - aurè confiat
+    - auràs confiat
+    - aurà confiat
+    - aurem confiat
+    - auretz confiat
+    - auràn confiat
+  subjunctiu:
+    present:
+    - confiaria
+    - confiaries
+    - confiarie
+    - confiaríem
+    - confiaríetz
+    - confiarien
+    passat compausat:
+    - auria confiat
+    - auries confiat
+    - aurie confiat
+    - auríem confiat
+    - auríetz confiat
+    - aurien confiat
+  imperatiu:
+    present:
+    - confia
+    - confies
+    - confie
+    - confiem
+    - confietz
+    - confien
+    passat compausat:
+    - aja confiat
+    - ages confiat
+    - age confiat
+    - ajam confiat
+    - ajatz confiat
+    - agen confiat
+    imperfècte:
+    - confièssa
+    - confièsses
+    - confièsse
+    - confièssem
+    - confièssetz
+    - confièssen
+    plus-que-perfècte:
+    - auessa confiat
+    - auesses confiat
+    - auesse confiat
+    - auéssem confiat
+    - auéssetz confiat
+    - auessen confiat
+notes: ''

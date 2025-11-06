@@ -1,0 +1,105 @@
+verb: velhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - velhi
+    - velhes
+    - velhe
+    - velham
+    - velhatz
+    - velhen
+    passat compausat:
+    - è velhat
+    - as velhat
+    - a velhat
+    - auem velhat
+    - auetz velhat
+    - an velhat
+    imperfècte:
+    - velhaua o velhava
+    - velhaues o velhaves
+    - velhaue o velhave
+    - velhàuem o velhàvem
+    - velhàuetz o velhàvetz
+    - velhauen o velhaven
+    plus-que-perfècte:
+    - auia velhat
+    - auies velhat
+    - auie velhat
+    - auíem velhat
+    - auíetz velhat
+    - auien velhat
+    preterit:
+    - velhè
+    - velhès o velhères
+    - velhèc
+    - velhèrem
+    - velhèretz
+    - velhèren
+    preterit anterior:
+    - auí velhat
+    - auís velhat
+    - auec velhat
+    - auérem velhat
+    - auéretz velhat
+    - auren velhat
+    futur:
+    - velharè
+    - velharàs
+    - velharà
+    - velharam
+    - velharatz
+    - velharàn
+    futur anterior:
+    - aurè velhat
+    - auràs velhat
+    - aurà velhat
+    - aurem velhat
+    - auretz velhat
+    - auràn velhat
+  subjunctiu:
+    present:
+    - velharia
+    - velharies
+    - velharie
+    - velharíem
+    - velharíetz
+    - velharien
+    passat compausat:
+    - auria velhat
+    - auries velhat
+    - aurie velhat
+    - auríem velhat
+    - auríetz velhat
+    - aurien velhat
+  imperatiu:
+    present:
+    - velha
+    - velhes
+    - velhe
+    - velhem
+    - velhetz
+    - velhen
+    passat compausat:
+    - aja velhat
+    - ages velhat
+    - age velhat
+    - ajam velhat
+    - ajatz velhat
+    - agen velhat
+    imperfècte:
+    - velhèssa
+    - velhèsses
+    - velhèsse
+    - velhèssem
+    - velhèssetz
+    - velhèssen
+    plus-que-perfècte:
+    - auessa velhat
+    - auesses velhat
+    - auesse velhat
+    - auéssem velhat
+    - auéssetz velhat
+    - auessen velhat
+notes: ''

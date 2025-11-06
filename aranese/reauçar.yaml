@@ -1,0 +1,105 @@
+verb: reauçar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - reauci
+    - reauces
+    - reauce
+    - reauçam
+    - reauçatz
+    - reaucen
+    passat compausat:
+    - è reauçat
+    - as reauçat
+    - a reauçat
+    - auem reauçat
+    - auetz reauçat
+    - an reauçat
+    imperfècte:
+    - reauçaua o reauçava
+    - reauçaues o reauçaves
+    - reauçaue o reauçave
+    - reauçàuem o reauçàvem
+    - reauçàuetz o reauçàvetz
+    - reauçauen o reauçaven
+    plus-que-perfècte:
+    - auia reauçat
+    - auies reauçat
+    - auie reauçat
+    - auíem reauçat
+    - auíetz reauçat
+    - auien reauçat
+    preterit:
+    - reaucè
+    - reaucès o reaucères
+    - reaucèc
+    - reaucèrem
+    - reaucèretz
+    - reaucèren
+    preterit anterior:
+    - auí reauçat
+    - auís reauçat
+    - auec reauçat
+    - auérem reauçat
+    - auéretz reauçat
+    - auren reauçat
+    futur:
+    - reauçarè
+    - reauçaràs
+    - reauçarà
+    - reauçaram
+    - reauçaratz
+    - reauçaràn
+    futur anterior:
+    - aurè reauçat
+    - auràs reauçat
+    - aurà reauçat
+    - aurem reauçat
+    - auretz reauçat
+    - auràn reauçat
+  subjunctiu:
+    present:
+    - reauçaria
+    - reauçaries
+    - reauçarie
+    - reauçaríem
+    - reauçaríetz
+    - reauçarien
+    passat compausat:
+    - auria reauçat
+    - auries reauçat
+    - aurie reauçat
+    - auríem reauçat
+    - auríetz reauçat
+    - aurien reauçat
+  imperatiu:
+    present:
+    - reauça
+    - reauces
+    - reauce
+    - reaucem
+    - reaucetz
+    - reaucen
+    passat compausat:
+    - aja reauçat
+    - ages reauçat
+    - age reauçat
+    - ajam reauçat
+    - ajatz reauçat
+    - agen reauçat
+    imperfècte:
+    - reaucèssa
+    - reaucèsses
+    - reaucèsse
+    - reaucèssem
+    - reaucèssetz
+    - reaucèssen
+    plus-que-perfècte:
+    - auessa reauçat
+    - auesses reauçat
+    - auesse reauçat
+    - auéssem reauçat
+    - auéssetz reauçat
+    - auessen reauçat
+notes: ''

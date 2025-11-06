@@ -1,0 +1,105 @@
+verb: pilhar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - pilhi
+    - pilhes
+    - pilhe
+    - pilham
+    - pilhatz
+    - pilhen
+    passat compausat:
+    - è pilhat
+    - as pilhat
+    - a pilhat
+    - auem pilhat
+    - auetz pilhat
+    - an pilhat
+    imperfècte:
+    - pilhaua o pilhava
+    - pilhaues o pilhaves
+    - pilhaue o pilhave
+    - pilhàuem o pilhàvem
+    - pilhàuetz o pilhàvetz
+    - pilhauen o pilhaven
+    plus-que-perfècte:
+    - auia pilhat
+    - auies pilhat
+    - auie pilhat
+    - auíem pilhat
+    - auíetz pilhat
+    - auien pilhat
+    preterit:
+    - pilhè
+    - pilhès o pilhères
+    - pilhèc
+    - pilhèrem
+    - pilhèretz
+    - pilhèren
+    preterit anterior:
+    - auí pilhat
+    - auís pilhat
+    - auec pilhat
+    - auérem pilhat
+    - auéretz pilhat
+    - auren pilhat
+    futur:
+    - pilharè
+    - pilharàs
+    - pilharà
+    - pilharam
+    - pilharatz
+    - pilharàn
+    futur anterior:
+    - aurè pilhat
+    - auràs pilhat
+    - aurà pilhat
+    - aurem pilhat
+    - auretz pilhat
+    - auràn pilhat
+  subjunctiu:
+    present:
+    - pilharia
+    - pilharies
+    - pilharie
+    - pilharíem
+    - pilharíetz
+    - pilharien
+    passat compausat:
+    - auria pilhat
+    - auries pilhat
+    - aurie pilhat
+    - auríem pilhat
+    - auríetz pilhat
+    - aurien pilhat
+  imperatiu:
+    present:
+    - pilha
+    - pilhes
+    - pilhe
+    - pilhem
+    - pilhetz
+    - pilhen
+    passat compausat:
+    - aja pilhat
+    - ages pilhat
+    - age pilhat
+    - ajam pilhat
+    - ajatz pilhat
+    - agen pilhat
+    imperfècte:
+    - pilhèssa
+    - pilhèsses
+    - pilhèsse
+    - pilhèssem
+    - pilhèssetz
+    - pilhèssen
+    plus-que-perfècte:
+    - auessa pilhat
+    - auesses pilhat
+    - auesse pilhat
+    - auéssem pilhat
+    - auéssetz pilhat
+    - auessen pilhat
+notes: ''

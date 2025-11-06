@@ -1,0 +1,105 @@
+verb: arrememoriar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - arrememòrii
+    - arrememòries
+    - arrememòrie
+    - arrememoriam
+    - arrememoriatz
+    - arrememòrien
+    passat compausat:
+    - è arrememoriat
+    - as arrememoriat
+    - a arrememoriat
+    - auem arrememoriat
+    - auetz arrememoriat
+    - an arrememoriat
+    imperfècte:
+    - arrememoriaua o arrememoriava
+    - arrememoriaues o arrememoriaves
+    - arrememoriaue o arrememoriave
+    - arrememoriàuem o arrememoriàvem
+    - arrememoriàuetz o arrememoriàvetz
+    - arrememoriauen o arrememoriaven
+    plus-que-perfècte:
+    - auia arrememoriat
+    - auies arrememoriat
+    - auie arrememoriat
+    - auíem arrememoriat
+    - auíetz arrememoriat
+    - auien arrememoriat
+    preterit:
+    - arrememoriè
+    - arrememoriès o arrememorières
+    - arrememorièc
+    - arrememorièrem
+    - arrememorièretz
+    - arrememorièren
+    preterit anterior:
+    - auí arrememoriat
+    - auís arrememoriat
+    - auec arrememoriat
+    - auérem arrememoriat
+    - auéretz arrememoriat
+    - auren arrememoriat
+    futur:
+    - arrememoriarè
+    - arrememoriaràs
+    - arrememoriarà
+    - arrememoriaram
+    - arrememoriaratz
+    - arrememoriaràn
+    futur anterior:
+    - aurè arrememoriat
+    - auràs arrememoriat
+    - aurà arrememoriat
+    - aurem arrememoriat
+    - auretz arrememoriat
+    - auràn arrememoriat
+  subjunctiu:
+    present:
+    - arrememoriaria
+    - arrememoriaries
+    - arrememoriarie
+    - arrememoriaríem
+    - arrememoriaríetz
+    - arrememoriarien
+    passat compausat:
+    - auria arrememoriat
+    - auries arrememoriat
+    - aurie arrememoriat
+    - auríem arrememoriat
+    - auríetz arrememoriat
+    - aurien arrememoriat
+  imperatiu:
+    present:
+    - arrememòria
+    - arrememòries
+    - arrememòrie
+    - arrememoriem
+    - arrememorietz
+    - arrememòrien
+    passat compausat:
+    - aja arrememoriat
+    - ages arrememoriat
+    - age arrememoriat
+    - ajam arrememoriat
+    - ajatz arrememoriat
+    - agen arrememoriat
+    imperfècte:
+    - arrememorièssa
+    - arrememorièsses
+    - arrememorièsse
+    - arrememorièssem
+    - arrememorièssetz
+    - arrememorièssen
+    plus-que-perfècte:
+    - auessa arrememoriat
+    - auesses arrememoriat
+    - auesse arrememoriat
+    - auéssem arrememoriat
+    - auéssetz arrememoriat
+    - auessen arrememoriat
+notes: ''

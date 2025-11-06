@@ -1,0 +1,105 @@
+verb: serpejar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - serpegi
+    - serpeges
+    - serpege
+    - serpejam
+    - serpejatz
+    - serpegen
+    passat compausat:
+    - è serpejat
+    - as serpejat
+    - a serpejat
+    - auem serpejat
+    - auetz serpejat
+    - an serpejat
+    imperfècte:
+    - serpejaua o serpejava
+    - serpejaues o serpejaves
+    - serpejaue o serpejave
+    - serpejàuem o serpejàvem
+    - serpejàuetz o serpejàvetz
+    - serpejauen o serpejaven
+    plus-que-perfècte:
+    - auia serpejat
+    - auies serpejat
+    - auie serpejat
+    - auíem serpejat
+    - auíetz serpejat
+    - auien serpejat
+    preterit:
+    - serpegè
+    - serpegès o serpegères
+    - serpegèc
+    - serpegèrem
+    - serpegèretz
+    - serpegèren
+    preterit anterior:
+    - auí serpejat
+    - auís serpejat
+    - auec serpejat
+    - auérem serpejat
+    - auéretz serpejat
+    - auren serpejat
+    futur:
+    - serpejarè
+    - serpejaràs
+    - serpejarà
+    - serpejaram
+    - serpejaratz
+    - serpejaràn
+    futur anterior:
+    - aurè serpejat
+    - auràs serpejat
+    - aurà serpejat
+    - aurem serpejat
+    - auretz serpejat
+    - auràn serpejat
+  subjunctiu:
+    present:
+    - serpejaria
+    - serpejaries
+    - serpejarie
+    - serpejaríem
+    - serpejaríetz
+    - serpejarien
+    passat compausat:
+    - auria serpejat
+    - auries serpejat
+    - aurie serpejat
+    - auríem serpejat
+    - auríetz serpejat
+    - aurien serpejat
+  imperatiu:
+    present:
+    - serpeja
+    - serpeges
+    - serpege
+    - serpegem
+    - serpegetz
+    - serpegen
+    passat compausat:
+    - aja serpejat
+    - ages serpejat
+    - age serpejat
+    - ajam serpejat
+    - ajatz serpejat
+    - agen serpejat
+    imperfècte:
+    - serpegèssa
+    - serpegèsses
+    - serpegèsse
+    - serpegèssem
+    - serpegèssetz
+    - serpegèssen
+    plus-que-perfècte:
+    - auessa serpejat
+    - auesses serpejat
+    - auesse serpejat
+    - auéssem serpejat
+    - auéssetz serpejat
+    - auessen serpejat
+notes: ''

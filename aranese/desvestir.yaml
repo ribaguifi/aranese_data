@@ -1,0 +1,105 @@
+verb: desvestir
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - desvestisqui
+    - desvestisses
+    - desvestís
+    - desvestim
+    - desvestitz
+    - desvestissen
+    passat compausat:
+    - è desvestit
+    - as desvestit
+    - a desvestit
+    - auem desvestit
+    - auetz desvestit
+    - an desvestit
+    imperfècte:
+    - desvestia o desvestiva
+    - desvesties o desvestives
+    - desvestie o desvestive
+    - desvestíem o desvestívem
+    - desvestíetz o desvestívetz
+    - desvestien o desvestiven
+    plus-que-perfècte:
+    - auia desvestit
+    - auies desvestit
+    - auie desvestit
+    - auíem desvestit
+    - auíetz desvestit
+    - auien desvestit
+    preterit:
+    - desvestí
+    - desvestís o desvestires
+    - desvestic
+    - desvestírem
+    - desvestíretz
+    - desvestiren
+    preterit anterior:
+    - auí desvestit
+    - auís desvestit
+    - auec desvestit
+    - auérem desvestit
+    - auéretz desvestit
+    - auren desvestit
+    futur:
+    - desvestirè
+    - desvestiràs
+    - desvestirà
+    - desvestiram
+    - desvestiratz
+    - desvestiràn
+    futur anterior:
+    - aurè desvestit
+    - auràs desvestit
+    - aurà desvestit
+    - aurem desvestit
+    - auretz desvestit
+    - auràn desvestit
+  subjunctiu:
+    present:
+    - desvestiria
+    - desvestiries
+    - desvestirie
+    - desvestiríem
+    - desvestiríetz
+    - desvestirien
+    passat compausat:
+    - auria desvestit
+    - auries desvestit
+    - aurie desvestit
+    - auríem desvestit
+    - auríetz desvestit
+    - aurien desvestit
+  imperatiu:
+    present:
+    - desvestisca
+    - desvestisques
+    - desvestisque
+    - desvestigam
+    - desvestigatz
+    - desvestisquen
+    passat compausat:
+    - aja desvestit
+    - ages desvestit
+    - age desvestit
+    - ajam desvestit
+    - ajatz desvestit
+    - agen desvestit
+    imperfècte:
+    - desvestissa
+    - desvestisses
+    - desvestisse
+    - desvestíssem
+    - desvestíssetz
+    - desvestissen
+    plus-que-perfècte:
+    - auessa desvestit
+    - auesses desvestit
+    - auesse desvestit
+    - auéssem desvestit
+    - auéssetz desvestit
+    - auessen desvestit
+notes: ''

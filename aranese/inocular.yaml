@@ -1,0 +1,105 @@
+verb: inocular
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - inoculi
+    - inocules
+    - inocule
+    - inoculam
+    - inoculatz
+    - inoculen
+    passat compausat:
+    - è inoculat
+    - as inoculat
+    - a inoculat
+    - auem inoculat
+    - auetz inoculat
+    - an inoculat
+    imperfècte:
+    - inoculaua o inoculava
+    - inoculaues o inoculaves
+    - inoculaue o inoculave
+    - inoculàuem o inoculàvem
+    - inoculàuetz o inoculàvetz
+    - inoculauen o inoculaven
+    plus-que-perfècte:
+    - auia inoculat
+    - auies inoculat
+    - auie inoculat
+    - auíem inoculat
+    - auíetz inoculat
+    - auien inoculat
+    preterit:
+    - inoculè
+    - inoculès o inoculères
+    - inoculèc
+    - inoculèrem
+    - inoculèretz
+    - inoculèren
+    preterit anterior:
+    - auí inoculat
+    - auís inoculat
+    - auec inoculat
+    - auérem inoculat
+    - auéretz inoculat
+    - auren inoculat
+    futur:
+    - inocularè
+    - inocularàs
+    - inocularà
+    - inocularam
+    - inocularatz
+    - inocularàn
+    futur anterior:
+    - aurè inoculat
+    - auràs inoculat
+    - aurà inoculat
+    - aurem inoculat
+    - auretz inoculat
+    - auràn inoculat
+  subjunctiu:
+    present:
+    - inocularia
+    - inocularies
+    - inocularie
+    - inocularíem
+    - inocularíetz
+    - inocularien
+    passat compausat:
+    - auria inoculat
+    - auries inoculat
+    - aurie inoculat
+    - auríem inoculat
+    - auríetz inoculat
+    - aurien inoculat
+  imperatiu:
+    present:
+    - inocula
+    - inocules
+    - inocule
+    - inoculem
+    - inoculetz
+    - inoculen
+    passat compausat:
+    - aja inoculat
+    - ages inoculat
+    - age inoculat
+    - ajam inoculat
+    - ajatz inoculat
+    - agen inoculat
+    imperfècte:
+    - inoculèssa
+    - inoculèsses
+    - inoculèsse
+    - inoculèssem
+    - inoculèssetz
+    - inoculèssen
+    plus-que-perfècte:
+    - auessa inoculat
+    - auesses inoculat
+    - auesse inoculat
+    - auéssem inoculat
+    - auéssetz inoculat
+    - auessen inoculat
+notes: ''

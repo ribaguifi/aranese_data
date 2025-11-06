@@ -1,0 +1,105 @@
+verb: vocalizar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - vocalizi
+    - vocalizes
+    - vocalize
+    - vocalizam
+    - vocalizatz
+    - vocalizen
+    passat compausat:
+    - è vocalizat
+    - as vocalizat
+    - a vocalizat
+    - auem vocalizat
+    - auetz vocalizat
+    - an vocalizat
+    imperfècte:
+    - vocalizaua o vocalizava
+    - vocalizaues o vocalizaves
+    - vocalizaue o vocalizave
+    - vocalizàuem o vocalizàvem
+    - vocalizàuetz o vocalizàvetz
+    - vocalizauen o vocalizaven
+    plus-que-perfècte:
+    - auia vocalizat
+    - auies vocalizat
+    - auie vocalizat
+    - auíem vocalizat
+    - auíetz vocalizat
+    - auien vocalizat
+    preterit:
+    - vocalizè
+    - vocalizès o vocalizères
+    - vocalizèc
+    - vocalizèrem
+    - vocalizèretz
+    - vocalizèren
+    preterit anterior:
+    - auí vocalizat
+    - auís vocalizat
+    - auec vocalizat
+    - auérem vocalizat
+    - auéretz vocalizat
+    - auren vocalizat
+    futur:
+    - vocalizarè
+    - vocalizaràs
+    - vocalizarà
+    - vocalizaram
+    - vocalizaratz
+    - vocalizaràn
+    futur anterior:
+    - aurè vocalizat
+    - auràs vocalizat
+    - aurà vocalizat
+    - aurem vocalizat
+    - auretz vocalizat
+    - auràn vocalizat
+  subjunctiu:
+    present:
+    - vocalizaria
+    - vocalizaries
+    - vocalizarie
+    - vocalizaríem
+    - vocalizaríetz
+    - vocalizarien
+    passat compausat:
+    - auria vocalizat
+    - auries vocalizat
+    - aurie vocalizat
+    - auríem vocalizat
+    - auríetz vocalizat
+    - aurien vocalizat
+  imperatiu:
+    present:
+    - vocaliza
+    - vocalizes
+    - vocalize
+    - vocalizem
+    - vocalizetz
+    - vocalizen
+    passat compausat:
+    - aja vocalizat
+    - ages vocalizat
+    - age vocalizat
+    - ajam vocalizat
+    - ajatz vocalizat
+    - agen vocalizat
+    imperfècte:
+    - vocalizèssa
+    - vocalizèsses
+    - vocalizèsse
+    - vocalizèssem
+    - vocalizèssetz
+    - vocalizèssen
+    plus-que-perfècte:
+    - auessa vocalizat
+    - auesses vocalizat
+    - auesse vocalizat
+    - auéssem vocalizat
+    - auéssetz vocalizat
+    - auessen vocalizat
+notes: ''

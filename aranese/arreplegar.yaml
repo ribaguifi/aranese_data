@@ -1,0 +1,105 @@
+verb: arreplegar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - arreplegui
+    - arreplegues
+    - arreplegue
+    - arreplegam
+    - arreplegatz
+    - arrepleguen
+    passat compausat:
+    - è arreplegat
+    - as arreplegat
+    - a arreplegat
+    - auem arreplegat
+    - auetz arreplegat
+    - an arreplegat
+    imperfècte:
+    - arreplegaua o arreplegava
+    - arreplegaues o arreplegaves
+    - arreplegaue o arreplegave
+    - arreplegàuem o arreplegàvem
+    - arreplegàuetz o arreplegàvetz
+    - arreplegauen o arreplegaven
+    plus-que-perfècte:
+    - auia arreplegat
+    - auies arreplegat
+    - auie arreplegat
+    - auíem arreplegat
+    - auíetz arreplegat
+    - auien arreplegat
+    preterit:
+    - arrepleguè
+    - arrepleguès o arrepleguères
+    - arrepleguèc
+    - arrepleguèrem
+    - arrepleguèretz
+    - arrepleguèren
+    preterit anterior:
+    - auí arreplegat
+    - auís arreplegat
+    - auec arreplegat
+    - auérem arreplegat
+    - auéretz arreplegat
+    - auren arreplegat
+    futur:
+    - arreplegarè
+    - arreplegaràs
+    - arreplegarà
+    - arreplegaram
+    - arreplegaratz
+    - arreplegaràn
+    futur anterior:
+    - aurè arreplegat
+    - auràs arreplegat
+    - aurà arreplegat
+    - aurem arreplegat
+    - auretz arreplegat
+    - auràn arreplegat
+  subjunctiu:
+    present:
+    - arreplegaria
+    - arreplegaries
+    - arreplegarie
+    - arreplegaríem
+    - arreplegaríetz
+    - arreplegarien
+    passat compausat:
+    - auria arreplegat
+    - auries arreplegat
+    - aurie arreplegat
+    - auríem arreplegat
+    - auríetz arreplegat
+    - aurien arreplegat
+  imperatiu:
+    present:
+    - arreplega
+    - arreplegues
+    - arreplegue
+    - arrepleguem
+    - arrepleguetz
+    - arrepleguen
+    passat compausat:
+    - aja arreplegat
+    - ages arreplegat
+    - age arreplegat
+    - ajam arreplegat
+    - ajatz arreplegat
+    - agen arreplegat
+    imperfècte:
+    - arrepleguèssa
+    - arrepleguèsses
+    - arrepleguèsse
+    - arrepleguèssem
+    - arrepleguèssetz
+    - arrepleguèssen
+    plus-que-perfècte:
+    - auessa arreplegat
+    - auesses arreplegat
+    - auesse arreplegat
+    - auéssem arreplegat
+    - auéssetz arreplegat
+    - auessen arreplegat
+notes: ''

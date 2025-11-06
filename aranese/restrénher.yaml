@@ -1,0 +1,105 @@
+verb: restrénher
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - restrenhi
+    - restrenhes
+    - restrenh
+    - restrenhem
+    - restrenhetz
+    - restrenhen
+    passat compausat:
+    - è restrenhut
+    - as restrenhut
+    - a restrenhut
+    - auem restrenhut
+    - auetz restrenhut
+    - an restrenhut
+    imperfècte:
+    - restrenhia o restrenheva
+    - restrenhies o restrenheves
+    - restrenhie o restrenheve
+    - restrenhíem o restrenhévem
+    - restrenhíetz o restrenhévetz
+    - restrenhien o restrenheven
+    plus-que-perfècte:
+    - auia restrenhut
+    - auies restrenhut
+    - auie restrenhut
+    - auíem restrenhut
+    - auíetz restrenhut
+    - auien restrenhut
+    preterit:
+    - restrenhí
+    - restrenhís o restrenheres
+    - restrenhec
+    - restrenhérem
+    - restrenhéretz
+    - restrenhéren
+    preterit anterior:
+    - auí restrenhut
+    - auís restrenhut
+    - auec restrenhut
+    - auérem restrenhut
+    - auéretz restrenhut
+    - auren restrenhut
+    futur:
+    - restrenherè
+    - restrenheràs
+    - restrenherà
+    - restrenheram
+    - restrenheratz
+    - restrenheràn
+    futur anterior:
+    - aurè restrenhut
+    - auràs restrenhut
+    - aurà restrenhut
+    - aurem restrenhut
+    - auretz restrenhut
+    - auràn restrenhut
+  subjunctiu:
+    present:
+    - restrenheria
+    - restrenheries
+    - restrenherie
+    - restrenheríem
+    - restrenheríetz
+    - restrenherien
+    passat compausat:
+    - auria restrenhut
+    - auries restrenhut
+    - aurie restrenhut
+    - auríem restrenhut
+    - auríetz restrenhut
+    - aurien restrenhut
+  imperatiu:
+    present:
+    - restrenha
+    - restrenhes
+    - restrenhe
+    - restrenham
+    - restrenhatz
+    - restrenhen
+    passat compausat:
+    - aja restrenhut
+    - ages restrenhut
+    - age restrenhut
+    - ajam restrenhut
+    - ajatz restrenhut
+    - agen restrenhut
+    imperfècte:
+    - restrenhessa
+    - restrenhesses
+    - restrenhesse
+    - restrenhéssem
+    - restrenhéssetz
+    - restrenhessen
+    plus-que-perfècte:
+    - auessa restrenhut
+    - auesses restrenhut
+    - auesse restrenhut
+    - auéssem restrenhut
+    - auéssetz restrenhut
+    - auessen restrenhut
+notes: ''

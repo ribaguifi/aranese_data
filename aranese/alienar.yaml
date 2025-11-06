@@ -1,0 +1,105 @@
+verb: alienar
+model: ''
+conjugations:
+  indicatiu:
+    present:
+    - alieni
+    - alienes
+    - aliene
+    - alienam
+    - alienatz
+    - alienen
+    passat compausat:
+    - è alienat
+    - as alienat
+    - a alienat
+    - auem alienat
+    - auetz alienat
+    - an alienat
+    imperfècte:
+    - alienaua o alienava
+    - alienaues o alienaves
+    - alienaue o alienave
+    - alienàuem o alienàvem
+    - alienàuetz o alienàvetz
+    - alienauen o alienaven
+    plus-que-perfècte:
+    - auia alienat
+    - auies alienat
+    - auie alienat
+    - auíem alienat
+    - auíetz alienat
+    - auien alienat
+    preterit:
+    - alienè
+    - alienès o alienères
+    - alienèc
+    - alienèrem
+    - alienèretz
+    - alienèren
+    preterit anterior:
+    - auí alienat
+    - auís alienat
+    - auec alienat
+    - auérem alienat
+    - auéretz alienat
+    - auren alienat
+    futur:
+    - alienarè
+    - alienaràs
+    - alienarà
+    - alienaram
+    - alienaratz
+    - alienaràn
+    futur anterior:
+    - aurè alienat
+    - auràs alienat
+    - aurà alienat
+    - aurem alienat
+    - auretz alienat
+    - auràn alienat
+  subjunctiu:
+    present:
+    - alienaria
+    - alienaries
+    - alienarie
+    - alienaríem
+    - alienaríetz
+    - alienarien
+    passat compausat:
+    - auria alienat
+    - auries alienat
+    - aurie alienat
+    - auríem alienat
+    - auríetz alienat
+    - aurien alienat
+  imperatiu:
+    present:
+    - aliena
+    - alienes
+    - aliene
+    - alienem
+    - alienetz
+    - alienen
+    passat compausat:
+    - aja alienat
+    - ages alienat
+    - age alienat
+    - ajam alienat
+    - ajatz alienat
+    - agen alienat
+    imperfècte:
+    - alienèssa
+    - alienèsses
+    - alienèsse
+    - alienèssem
+    - alienèssetz
+    - alienèssen
+    plus-que-perfècte:
+    - auessa alienat
+    - auesses alienat
+    - auesse alienat
+    - auéssem alienat
+    - auéssetz alienat
+    - auessen alienat
+notes: ''

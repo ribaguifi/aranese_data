@@ -1,0 +1,105 @@
+verb: retronir
+model: ''
+conjugations:
+  subjunctiu:
+    present:
+    - retroniria
+    - retroniries
+    - retronirie
+    - retroniríem
+    - retroniríetz
+    - retronirien
+    passat compausat:
+    - auria retronit
+    - auries retronit
+    - aurie retronit
+    - auríem retronit
+    - auríetz retronit
+    - aurien retronit
+  imperatiu:
+    present:
+    - retronisca
+    - retronisques
+    - retronisque
+    - retronigam
+    - retronigatz
+    - retronisquen
+    passat compausat:
+    - aja retronit
+    - ages retronit
+    - age retronit
+    - ajam retronit
+    - ajatz retronit
+    - agen retronit
+    imperfècte:
+    - retronissa
+    - retronisses
+    - retronisse
+    - retroníssem
+    - retroníssetz
+    - retronissen
+    plus-que-perfècte:
+    - auessa retronit
+    - auesses retronit
+    - auesse retronit
+    - auéssem retronit
+    - auéssetz retronit
+    - auessen retronit
+  indicatiu:
+    present:
+    - retronisqui
+    - retronisses
+    - retronís
+    - retronim
+    - retronitz
+    - retronissen
+    passat compausat:
+    - è retronit
+    - as retronit
+    - a retronit
+    - auem retronit
+    - auetz retronit
+    - an retronit
+    imperfècte:
+    - retronia o retroniva
+    - retronies o retronives
+    - retronie o retronive
+    - retroníem o retronívem
+    - retroníetz o retronívetz
+    - retronien o retroniven
+    plus-que-perfècte:
+    - auia retronit
+    - auies retronit
+    - auie retronit
+    - auíem retronit
+    - auíetz retronit
+    - auien retronit
+    preterit:
+    - retroní
+    - retronís o retronires
+    - retronic
+    - retronírem
+    - retroníretz
+    - retroniren
+    preterit anterior:
+    - auí retronit
+    - auís retronit
+    - auec retronit
+    - auérem retronit
+    - auéretz retronit
+    - auren retronit
+    futur:
+    - retronirè
+    - retroniràs
+    - retronirà
+    - retroniram
+    - retroniratz
+    - retroniràn
+    futur anterior:
+    - aurè retronit
+    - auràs retronit
+    - aurà retronit
+    - aurem retronit
+    - auretz retronit
+    - auràn retronit
+notes: ''
