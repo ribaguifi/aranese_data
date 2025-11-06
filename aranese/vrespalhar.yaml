@@ -43,7 +43,7 @@ conjugations:
     - auec vrespalhat
     - auérem vrespalhat
     - auéretz vrespalhat
-    - auren vrespalhat
+    - aueren vrespalhat
     futur:
     - vrespalharè
     - vrespalharàs
@@ -55,24 +55,9 @@ conjugations:
     - aurè vrespalhat
     - auràs vrespalhat
     - aurà vrespalhat
-    - aurem vrespalhat
-    - auretz vrespalhat
+    - auram vrespalhat
+    - auratz vrespalhat
     - auràn vrespalhat
-  subjunctiu:
-    present:
-    - vrespalharia
-    - vrespalharies
-    - vrespalharie
-    - vrespalharíem
-    - vrespalharíetz
-    - vrespalharien
-    passat compausat:
-    - auria vrespalhat
-    - auries vrespalhat
-    - aurie vrespalhat
-    - auríem vrespalhat
-    - auríetz vrespalhat
-    - aurien vrespalhat
   imperatiu:
     present:
     - vrespalha
@@ -102,4 +87,19 @@ conjugations:
     - auéssem vrespalhat
     - auéssetz vrespalhat
     - auessen vrespalhat
+  subjunctiu:
+    present:
+    - vrespalharia
+    - vrespalharies
+    - vrespalharie
+    - vrespalharíem
+    - vrespalharíetz
+    - vrespalharien
+    passat compausat:
+    - auria vrespalhat
+    - auries vrespalhat
+    - aurie vrespalhat
+    - auríem vrespalhat
+    - auríetz vrespalhat
+    - aurien vrespalhat
 notes: ''

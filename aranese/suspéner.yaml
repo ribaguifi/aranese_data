@@ -36,14 +36,14 @@ conjugations:
     - suspenec
     - suspenérem
     - suspenéretz
-    - suspenéren
+    - suspeneren
     preterit anterior:
     - auí suspenut
     - auís suspenut
     - auec suspenut
     - auérem suspenut
     - auéretz suspenut
-    - auren suspenut
+    - aueren suspenut
     futur:
     - suspenerè
     - suspeneràs
@@ -55,8 +55,8 @@ conjugations:
     - aurè suspenut
     - auràs suspenut
     - aurà suspenut
-    - aurem suspenut
-    - auretz suspenut
+    - auram suspenut
+    - auratz suspenut
     - auràn suspenut
   subjunctiu:
     present:
@@ -76,10 +76,10 @@ conjugations:
   imperatiu:
     present:
     - suspena
-    - suspenes
+    - suspen
     - suspene
-    - suspenam
-    - suspenatz
+    - suspenem o suspenam
+    - suspenetz
     - suspenen
     passat compausat:
     - aja suspenut

@@ -1,35 +1,6 @@
 verb: renonciar
 model: ''
 conjugations:
-  imperatiu:
-    present:
-    - renóncia
-    - renóncies
-    - renóncie
-    - renonciem
-    - renoncietz
-    - renóncien
-    passat compausat:
-    - aja renonciat
-    - ages renonciat
-    - age renonciat
-    - ajam renonciat
-    - ajatz renonciat
-    - agen renonciat
-    imperfècte:
-    - renoncièssa
-    - renoncièsses
-    - renoncièsse
-    - renoncièssem
-    - renoncièssetz
-    - renoncièssen
-    plus-que-perfècte:
-    - auessa renonciat
-    - auesses renonciat
-    - auesse renonciat
-    - auéssem renonciat
-    - auéssetz renonciat
-    - auessen renonciat
   indicatiu:
     present:
     - renóncii
@@ -72,7 +43,7 @@ conjugations:
     - auec renonciat
     - auérem renonciat
     - auéretz renonciat
-    - auren renonciat
+    - aueren renonciat
     futur:
     - renonciarè
     - renonciaràs
@@ -84,8 +55,8 @@ conjugations:
     - aurè renonciat
     - auràs renonciat
     - aurà renonciat
-    - aurem renonciat
-    - auretz renonciat
+    - auram renonciat
+    - auratz renonciat
     - auràn renonciat
   subjunctiu:
     present:
@@ -102,4 +73,33 @@ conjugations:
     - auríem renonciat
     - auríetz renonciat
     - aurien renonciat
+  imperatiu:
+    present:
+    - renóncia
+    - renóncies
+    - renóncie
+    - renonciem
+    - renoncietz
+    - renóncien
+    passat compausat:
+    - aja renonciat
+    - ages renonciat
+    - age renonciat
+    - ajam renonciat
+    - ajatz renonciat
+    - agen renonciat
+    imperfècte:
+    - renoncièssa
+    - renoncièsses
+    - renoncièsse
+    - renoncièssem
+    - renoncièssetz
+    - renoncièssen
+    plus-que-perfècte:
+    - auessa renonciat
+    - auesses renonciat
+    - auesse renonciat
+    - auéssem renonciat
+    - auéssetz renonciat
+    - auessen renonciat
 notes: ''

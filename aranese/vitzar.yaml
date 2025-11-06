@@ -43,7 +43,7 @@ conjugations:
     - auec vitzat
     - auérem vitzat
     - auéretz vitzat
-    - auren vitzat
+    - aueren vitzat
     futur:
     - vitzarè
     - vitzaràs
@@ -55,24 +55,9 @@ conjugations:
     - aurè vitzat
     - auràs vitzat
     - aurà vitzat
-    - aurem vitzat
-    - auretz vitzat
+    - auram vitzat
+    - auratz vitzat
     - auràn vitzat
-  subjunctiu:
-    present:
-    - vitzaria
-    - vitzaries
-    - vitzarie
-    - vitzaríem
-    - vitzaríetz
-    - vitzarien
-    passat compausat:
-    - auria vitzat
-    - auries vitzat
-    - aurie vitzat
-    - auríem vitzat
-    - auríetz vitzat
-    - aurien vitzat
   imperatiu:
     present:
     - vitza
@@ -102,4 +87,19 @@ conjugations:
     - auéssem vitzat
     - auéssetz vitzat
     - auessen vitzat
+  subjunctiu:
+    present:
+    - vitzaria
+    - vitzaries
+    - vitzarie
+    - vitzaríem
+    - vitzaríetz
+    - vitzarien
+    passat compausat:
+    - auria vitzat
+    - auries vitzat
+    - aurie vitzat
+    - auríem vitzat
+    - auríetz vitzat
+    - aurien vitzat
 notes: ''

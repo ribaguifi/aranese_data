@@ -34,8 +34,8 @@ conjugations:
     - preguè
     - preguès o preguères
     - preguèc
-    - preguèm
-    - preguètz
+    - preguèrem
+    - preguèretz
     - preguèren
     preterit anterior:
     - auí pregat
@@ -43,7 +43,7 @@ conjugations:
     - auec pregat
     - auérem pregat
     - auéretz pregat
-    - auren pregat
+    - aueren pregat
     futur:
     - pregarè
     - pregaràs
@@ -55,9 +55,24 @@ conjugations:
     - aurè pregat
     - auràs pregat
     - aurà pregat
-    - aurem pregat
-    - auretz pregat
+    - auram pregat
+    - auratz pregat
     - auràn pregat
+  subjunctiu:
+    present:
+    - pregaria
+    - pregaries
+    - pregarie
+    - pregaríem
+    - pregaríetz
+    - pregarien
+    passat compausat:
+    - auria pregat
+    - auries pregat
+    - aurie pregat
+    - auríem pregat
+    - auríetz pregat
+    - aurien pregat
   imperatiu:
     present:
     - prèga
@@ -87,19 +102,4 @@ conjugations:
     - auéssem pregat
     - auéssetz pregat
     - auessen pregat
-  subjunctiu:
-    present:
-    - pregaria
-    - pregaries
-    - pregarie
-    - pregaríem
-    - pregaríetz
-    - pregarien
-    passat compausat:
-    - auria pregat
-    - auries pregat
-    - aurie pregat
-    - auríem pregat
-    - auríetz pregat
-    - aurien pregat
 notes: ''

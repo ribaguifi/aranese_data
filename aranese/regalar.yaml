@@ -43,7 +43,7 @@ conjugations:
     - auec regalat
     - auérem regalat
     - auéretz regalat
-    - auren regalat
+    - aueren regalat
     futur:
     - regalarè
     - regalaràs
@@ -55,9 +55,24 @@ conjugations:
     - aurè regalat
     - auràs regalat
     - aurà regalat
-    - aurem regalat
-    - auretz regalat
+    - auram regalat
+    - auratz regalat
     - auràn regalat
+  subjunctiu:
+    present:
+    - regalaria
+    - regalaries
+    - regalarie
+    - regalaríem
+    - regalaríetz
+    - regalarien
+    passat compausat:
+    - auria regalat
+    - auries regalat
+    - aurie regalat
+    - auríem regalat
+    - auríetz regalat
+    - aurien regalat
   imperatiu:
     present:
     - regala
@@ -87,19 +102,4 @@ conjugations:
     - auéssem regalat
     - auéssetz regalat
     - auessen regalat
-  subjunctiu:
-    present:
-    - regalaria
-    - regalaries
-    - regalarie
-    - regalaríem
-    - regalaríetz
-    - regalarien
-    passat compausat:
-    - auria regalat
-    - auries regalat
-    - aurie regalat
-    - auríem regalat
-    - auríetz regalat
-    - aurien regalat
 notes: ''

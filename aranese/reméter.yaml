@@ -43,7 +43,7 @@ conjugations:
     - auec remetut
     - auérem remetut
     - auéretz remetut
-    - auren remetut
+    - aueren remetut
     futur:
     - remeterè
     - remeteràs
@@ -55,9 +55,24 @@ conjugations:
     - aurè remetut
     - auràs remetut
     - aurà remetut
-    - aurem remetut
-    - auretz remetut
+    - auram remetut
+    - auratz remetut
     - auràn remetut
+  subjunctiu:
+    present:
+    - remeteria
+    - remeteries
+    - remeterie
+    - remeteríem
+    - remeteríetz
+    - remeterien
+    passat compausat:
+    - auria remetut
+    - auries remetut
+    - aurie remetut
+    - auríem remetut
+    - auríetz remetut
+    - aurien remetut
   imperatiu:
     present:
     - remeta
@@ -87,19 +102,4 @@ conjugations:
     - auéssem remetut
     - auéssetz remetut
     - auessen remetut
-  subjunctiu:
-    present:
-    - remeteria
-    - remeteries
-    - remeterie
-    - remeteríem
-    - remeteríetz
-    - remeterien
-    passat compausat:
-    - auria remetut
-    - auries remetut
-    - aurie remetut
-    - auríem remetut
-    - auríetz remetut
-    - aurien remetut
 notes: ''

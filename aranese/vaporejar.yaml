@@ -43,7 +43,7 @@ conjugations:
     - auec vaporejat
     - auérem vaporejat
     - auéretz vaporejat
-    - auren vaporejat
+    - aueren vaporejat
     futur:
     - vaporejarè
     - vaporejaràs
@@ -55,24 +55,9 @@ conjugations:
     - aurè vaporejat
     - auràs vaporejat
     - aurà vaporejat
-    - aurem vaporejat
-    - auretz vaporejat
+    - auram vaporejat
+    - auratz vaporejat
     - auràn vaporejat
-  subjunctiu:
-    present:
-    - vaporejaria
-    - vaporejaries
-    - vaporejarie
-    - vaporejaríem
-    - vaporejaríetz
-    - vaporejarien
-    passat compausat:
-    - auria vaporejat
-    - auries vaporejat
-    - aurie vaporejat
-    - auríem vaporejat
-    - auríetz vaporejat
-    - aurien vaporejat
   imperatiu:
     present:
     - vaporeja
@@ -102,4 +87,19 @@ conjugations:
     - auéssem vaporejat
     - auéssetz vaporejat
     - auessen vaporejat
+  subjunctiu:
+    present:
+    - vaporejaria
+    - vaporejaries
+    - vaporejarie
+    - vaporejaríem
+    - vaporejaríetz
+    - vaporejarien
+    passat compausat:
+    - auria vaporejat
+    - auries vaporejat
+    - aurie vaporejat
+    - auríem vaporejat
+    - auríetz vaporejat
+    - aurien vaporejat
 notes: ''

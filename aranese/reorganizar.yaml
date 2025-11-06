@@ -43,7 +43,7 @@ conjugations:
     - auec reorganizat
     - auérem reorganizat
     - auéretz reorganizat
-    - auren reorganizat
+    - aueren reorganizat
     futur:
     - reorganizarè
     - reorganizaràs
@@ -55,9 +55,24 @@ conjugations:
     - aurè reorganizat
     - auràs reorganizat
     - aurà reorganizat
-    - aurem reorganizat
-    - auretz reorganizat
+    - auram reorganizat
+    - auratz reorganizat
     - auràn reorganizat
+  subjunctiu:
+    present:
+    - reorganizaria
+    - reorganizaries
+    - reorganizarie
+    - reorganizaríem
+    - reorganizaríetz
+    - reorganizarien
+    passat compausat:
+    - auria reorganizat
+    - auries reorganizat
+    - aurie reorganizat
+    - auríem reorganizat
+    - auríetz reorganizat
+    - aurien reorganizat
   imperatiu:
     present:
     - reorganiza
@@ -87,19 +102,4 @@ conjugations:
     - auéssem reorganizat
     - auéssetz reorganizat
     - auessen reorganizat
-  subjunctiu:
-    present:
-    - reorganizaria
-    - reorganizaries
-    - reorganizarie
-    - reorganizaríem
-    - reorganizaríetz
-    - reorganizarien
-    passat compausat:
-    - auria reorganizat
-    - auries reorganizat
-    - aurie reorganizat
-    - auríem reorganizat
-    - auríetz reorganizat
-    - aurien reorganizat
 notes: ''

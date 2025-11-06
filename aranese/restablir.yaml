@@ -43,7 +43,7 @@ conjugations:
     - auec restablit
     - auérem restablit
     - auéretz restablit
-    - auren restablit
+    - aueren restablit
     futur:
     - restablirè
     - restabliràs
@@ -55,24 +55,9 @@ conjugations:
     - aurè restablit
     - auràs restablit
     - aurà restablit
-    - aurem restablit
-    - auretz restablit
+    - auram restablit
+    - auratz restablit
     - auràn restablit
-  subjunctiu:
-    present:
-    - restabliria
-    - restabliries
-    - restablirie
-    - restabliríem
-    - restabliríetz
-    - restablirien
-    passat compausat:
-    - auria restablit
-    - auries restablit
-    - aurie restablit
-    - auríem restablit
-    - auríetz restablit
-    - aurien restablit
   imperatiu:
     present:
     - restablisca
@@ -102,4 +87,19 @@ conjugations:
     - auéssem restablit
     - auéssetz restablit
     - auessen restablit
+  subjunctiu:
+    present:
+    - restabliria
+    - restabliries
+    - restablirie
+    - restabliríem
+    - restabliríetz
+    - restablirien
+    passat compausat:
+    - auria restablit
+    - auries restablit
+    - aurie restablit
+    - auríem restablit
+    - auríetz restablit
+    - aurien restablit
 notes: ''

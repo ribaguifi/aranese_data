@@ -43,7 +43,7 @@ conjugations:
     - auec usurpat
     - auérem usurpat
     - auéretz usurpat
-    - auren usurpat
+    - aueren usurpat
     futur:
     - usurparè
     - usurparàs
@@ -55,24 +55,9 @@ conjugations:
     - aurè usurpat
     - auràs usurpat
     - aurà usurpat
-    - aurem usurpat
-    - auretz usurpat
+    - auram usurpat
+    - auratz usurpat
     - auràn usurpat
-  subjunctiu:
-    present:
-    - usurparia
-    - usurparies
-    - usurparie
-    - usurparíem
-    - usurparíetz
-    - usurparien
-    passat compausat:
-    - auria usurpat
-    - auries usurpat
-    - aurie usurpat
-    - auríem usurpat
-    - auríetz usurpat
-    - aurien usurpat
   imperatiu:
     present:
     - usurpa
@@ -102,4 +87,19 @@ conjugations:
     - auéssem usurpat
     - auéssetz usurpat
     - auessen usurpat
+  subjunctiu:
+    present:
+    - usurparia
+    - usurparies
+    - usurparie
+    - usurparíem
+    - usurparíetz
+    - usurparien
+    passat compausat:
+    - auria usurpat
+    - auries usurpat
+    - aurie usurpat
+    - auríem usurpat
+    - auríetz usurpat
+    - aurien usurpat
 notes: ''

@@ -43,7 +43,7 @@ conjugations:
     - auec substituït
     - auérem substituït
     - auéretz substituït
-    - auren substituït
+    - aueren substituït
     futur:
     - substituïré
     - substituïràs
@@ -55,31 +55,16 @@ conjugations:
     - aurè substituït
     - auràs substituït
     - aurà substituït
-    - aurem substituït
-    - auretz substituït
+    - auram substituït
+    - auratz substituït
     - auràn substituït
-  subjunctiu:
-    present:
-    - substituïria
-    - substituïries
-    - substituïrie
-    - substituïríem
-    - substituïríetz
-    - substituïrien
-    passat compausat:
-    - auria substituït
-    - auries substituït
-    - aurie substituït
-    - auríem substituït
-    - auríetz substituït
-    - aurien substituït
   imperatiu:
     present:
     - substituïsca
     - substituïsques
     - substituïsque
-    - substituïsgam
-    - substituïsgatz
+    - substituïgam
+    - substituïgatz
     - substituïsquen
     passat compausat:
     - aja substituït
@@ -102,4 +87,19 @@ conjugations:
     - auéssem substituït
     - auéssetz substituït
     - auessen substituït
+  subjunctiu:
+    present:
+    - substituïria
+    - substituïries
+    - substituïrie
+    - substituïríem
+    - substituïríetz
+    - substituïrien
+    passat compausat:
+    - auria substituït
+    - auries substituït
+    - aurie substituït
+    - auríem substituït
+    - auríetz substituït
+    - aurien substituït
 notes: ''

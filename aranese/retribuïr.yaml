@@ -43,7 +43,7 @@ conjugations:
     - auec retribuït
     - auérem retribuït
     - auéretz retribuït
-    - auren retribuït
+    - aueren retribuït
     futur:
     - retribuïré
     - retribuïràs
@@ -55,31 +55,16 @@ conjugations:
     - aurè retribuït
     - auràs retribuït
     - aurà retribuït
-    - aurem retribuït
-    - auretz retribuït
+    - auram retribuït
+    - auratz retribuït
     - auràn retribuït
-  subjunctiu:
-    present:
-    - retribuïria
-    - retribuïries
-    - retribuïrie
-    - retribuïríem
-    - retribuïríetz
-    - retribuïrien
-    passat compausat:
-    - auria retribuït
-    - auries retribuït
-    - aurie retribuït
-    - auríem retribuït
-    - auríetz retribuït
-    - aurien retribuït
   imperatiu:
     present:
     - retribuïsca
     - retribuïsques
     - retribuïsque
-    - retribuïsgam
-    - retribuïsgatz
+    - retribuïgam
+    - retribuïgatz
     - retribuïsquen
     passat compausat:
     - aja retribuït
@@ -102,4 +87,19 @@ conjugations:
     - auéssem retribuït
     - auéssetz retribuït
     - auessen retribuït
+  subjunctiu:
+    present:
+    - retribuïria
+    - retribuïries
+    - retribuïrie
+    - retribuïríem
+    - retribuïríetz
+    - retribuïrien
+    passat compausat:
+    - auria retribuït
+    - auries retribuït
+    - aurie retribuït
+    - auríem retribuït
+    - auríetz retribuït
+    - aurien retribuït
 notes: ''

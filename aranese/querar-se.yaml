@@ -43,7 +43,7 @@ conjugations:
     - s' auec querat
     - mos auérem querat
     - vos auéretz querat
-    - s' auren querat
+    - s' aueren querat
     futur:
     - me querarè
     - te queraràs
@@ -55,9 +55,24 @@ conjugations:
     - m' aurè querat
     - t' auràs querat
     - s' aurà querat
-    - mos aurem querat
-    - vos auretz querat
+    - mos auram querat
+    - vos auratz querat
     - s' auràn querat
+  subjunctiu:
+    present:
+    - me queraria
+    - te queraries
+    - se querarie
+    - mos queraríem
+    - vos queraríetz
+    - se querarien
+    passat compausat:
+    - m' auria querat
+    - t' auries querat
+    - s' aurie querat
+    - mos auríem querat
+    - vos auríetz querat
+    - s' aurien querat
   imperatiu:
     present:
     - me quèra
@@ -87,19 +102,4 @@ conjugations:
     - mos auéssem querat
     - vos auéssetz querat
     - s' auessen querat
-  subjunctiu:
-    present:
-    - me queraria
-    - te queraries
-    - se querarie
-    - mos queraríem
-    - vos queraríetz
-    - se querarien
-    passat compausat:
-    - m' auria querat
-    - t' auries querat
-    - s' aurie querat
-    - mos auríem querat
-    - vos auríetz querat
-    - s' aurien querat
 notes: ''

@@ -43,7 +43,7 @@ conjugations:
     - auec sagerat
     - auérem sagerat
     - auéretz sagerat
-    - auren sagerat
+    - aueren sagerat
     futur:
     - sagerarè
     - sageraràs
@@ -55,24 +55,9 @@ conjugations:
     - aurè sagerat
     - auràs sagerat
     - aurà sagerat
-    - aurem sagerat
-    - auretz sagerat
+    - auram sagerat
+    - auratz sagerat
     - auràn sagerat
-  subjunctiu:
-    present:
-    - sageraria
-    - sageraries
-    - sagerarie
-    - sageraríem
-    - sageraríetz
-    - sagerarien
-    passat compausat:
-    - auria sagerat
-    - auries sagerat
-    - aurie sagerat
-    - auríem sagerat
-    - auríetz sagerat
-    - aurien sagerat
   imperatiu:
     present:
     - sagèra
@@ -102,4 +87,19 @@ conjugations:
     - auéssem sagerat
     - auéssetz sagerat
     - auessen sagerat
+  subjunctiu:
+    present:
+    - sageraria
+    - sageraries
+    - sagerarie
+    - sageraríem
+    - sageraríetz
+    - sagerarien
+    passat compausat:
+    - auria sagerat
+    - auries sagerat
+    - aurie sagerat
+    - auríem sagerat
+    - auríetz sagerat
+    - aurien sagerat
 notes: ''

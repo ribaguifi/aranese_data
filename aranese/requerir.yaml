@@ -43,7 +43,7 @@ conjugations:
     - auec requerit
     - auérem requerit
     - auéretz requerit
-    - auren requerit
+    - aueren requerit
     futur:
     - requerirè
     - requeriràs
@@ -55,9 +55,24 @@ conjugations:
     - aurè requerit
     - auràs requerit
     - aurà requerit
-    - aurem requerit
-    - auretz requerit
+    - auram requerit
+    - auratz requerit
     - auràn requerit
+  subjunctiu:
+    present:
+    - requeriria
+    - requeriries
+    - requeririe
+    - requeriríem
+    - requeriríetz
+    - requeririen
+    passat compausat:
+    - auria requerit
+    - auries requerit
+    - aurie requerit
+    - auríem requerit
+    - auríetz requerit
+    - aurien requerit
   imperatiu:
     present:
     - requerisca
@@ -87,19 +102,4 @@ conjugations:
     - auéssem requerit
     - auéssetz requerit
     - auessen requerit
-  subjunctiu:
-    present:
-    - requeriria
-    - requeriries
-    - requeririe
-    - requeriríem
-    - requeriríetz
-    - requeririen
-    passat compausat:
-    - auria requerit
-    - auries requerit
-    - aurie requerit
-    - auríem requerit
-    - auríetz requerit
-    - aurien requerit
 notes: ''

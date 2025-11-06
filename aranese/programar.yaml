@@ -43,7 +43,7 @@ conjugations:
     - auec programat
     - auérem programat
     - auéretz programat
-    - auren programat
+    - aueren programat
     futur:
     - programarè
     - programaràs
@@ -55,9 +55,24 @@ conjugations:
     - aurè programat
     - auràs programat
     - aurà programat
-    - aurem programat
-    - auretz programat
+    - auram programat
+    - auratz programat
     - auràn programat
+  subjunctiu:
+    present:
+    - programaria
+    - programaries
+    - programarie
+    - programaríem
+    - programaríetz
+    - programarien
+    passat compausat:
+    - auria programat
+    - auries programat
+    - aurie programat
+    - auríem programat
+    - auríetz programat
+    - aurien programat
   imperatiu:
     present:
     - programa
@@ -87,19 +102,4 @@ conjugations:
     - auéssem programat
     - auéssetz programat
     - auessen programat
-  subjunctiu:
-    present:
-    - programaria
-    - programaries
-    - programarie
-    - programaríem
-    - programaríetz
-    - programarien
-    passat compausat:
-    - auria programat
-    - auries programat
-    - aurie programat
-    - auríem programat
-    - auríetz programat
-    - aurien programat
 notes: ''

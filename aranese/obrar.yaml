@@ -43,7 +43,7 @@ conjugations:
     - auec obrat
     - auérem obrat
     - auéretz obrat
-    - auren obrat
+    - aueren obrat
     futur:
     - obrarè
     - obraràs
@@ -55,9 +55,24 @@ conjugations:
     - aurè obrat
     - auràs obrat
     - aurà obrat
-    - aurem obrat
-    - auretz obrat
+    - auram obrat
+    - auratz obrat
     - auràn obrat
+  subjunctiu:
+    present:
+    - obraria
+    - obraries
+    - obrarie
+    - obraríem
+    - obraríetz
+    - obrarien
+    passat compausat:
+    - auria obrat
+    - auries obrat
+    - aurie obrat
+    - auríem obrat
+    - auríetz obrat
+    - aurien obrat
   imperatiu:
     present:
     - òbra
@@ -87,19 +102,4 @@ conjugations:
     - auéssem obrat
     - auéssetz obrat
     - auessen obrat
-  subjunctiu:
-    present:
-    - obraria
-    - obraries
-    - obrarie
-    - obraríem
-    - obraríetz
-    - obrarien
-    passat compausat:
-    - auria obrat
-    - auries obrat
-    - aurie obrat
-    - auríem obrat
-    - auríetz obrat
-    - aurien obrat
 notes: ''

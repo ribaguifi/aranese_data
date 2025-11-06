@@ -43,7 +43,7 @@ conjugations:
     - auec reculat
     - auérem reculat
     - auéretz reculat
-    - auren reculat
+    - aueren reculat
     futur:
     - recularè
     - recularàs
@@ -55,9 +55,24 @@ conjugations:
     - aurè reculat
     - auràs reculat
     - aurà reculat
-    - aurem reculat
-    - auretz reculat
+    - auram reculat
+    - auratz reculat
     - auràn reculat
+  subjunctiu:
+    present:
+    - recularia
+    - recularies
+    - recularie
+    - recularíem
+    - recularíetz
+    - recularien
+    passat compausat:
+    - auria reculat
+    - auries reculat
+    - aurie reculat
+    - auríem reculat
+    - auríetz reculat
+    - aurien reculat
   imperatiu:
     present:
     - recula
@@ -87,19 +102,4 @@ conjugations:
     - auéssem reculat
     - auéssetz reculat
     - auessen reculat
-  subjunctiu:
-    present:
-    - recularia
-    - recularies
-    - recularie
-    - recularíem
-    - recularíetz
-    - recularien
-    passat compausat:
-    - auria reculat
-    - auries reculat
-    - aurie reculat
-    - auríem reculat
-    - auríetz reculat
-    - aurien reculat
 notes: ''

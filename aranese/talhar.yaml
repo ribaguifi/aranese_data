@@ -43,7 +43,7 @@ conjugations:
     - auec talhat
     - auérem talhat
     - auéretz talhat
-    - auren talhat
+    - aueren talhat
     futur:
     - talharè
     - talharàs
@@ -55,24 +55,9 @@ conjugations:
     - aurè talhat
     - auràs talhat
     - aurà talhat
-    - aurem talhat
-    - auretz talhat
+    - auram talhat
+    - auratz talhat
     - auràn talhat
-  subjunctiu:
-    present:
-    - talharia
-    - talharies
-    - talharie
-    - talharíem
-    - talharíetz
-    - talharien
-    passat compausat:
-    - auria talhat
-    - auries talhat
-    - aurie talhat
-    - auríem talhat
-    - auríetz talhat
-    - aurien talhat
   imperatiu:
     present:
     - talha
@@ -102,4 +87,19 @@ conjugations:
     - auéssem talhat
     - auéssetz talhat
     - auessen talhat
+  subjunctiu:
+    present:
+    - talharia
+    - talharies
+    - talharie
+    - talharíem
+    - talharíetz
+    - talharien
+    passat compausat:
+    - auria talhat
+    - auries talhat
+    - aurie talhat
+    - auríem talhat
+    - auríetz talhat
+    - aurien talhat
 notes: ''

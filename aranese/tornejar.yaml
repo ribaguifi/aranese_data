@@ -43,7 +43,7 @@ conjugations:
     - auec tornejat
     - auérem tornejat
     - auéretz tornejat
-    - auren tornejat
+    - aueren tornejat
     futur:
     - tornejarè
     - tornejaràs
@@ -55,24 +55,9 @@ conjugations:
     - aurè tornejat
     - auràs tornejat
     - aurà tornejat
-    - aurem tornejat
-    - auretz tornejat
+    - auram tornejat
+    - auratz tornejat
     - auràn tornejat
-  subjunctiu:
-    present:
-    - tornejaria
-    - tornejaries
-    - tornejarie
-    - tornejaríem
-    - tornejaríetz
-    - tornejarien
-    passat compausat:
-    - auria tornejat
-    - auries tornejat
-    - aurie tornejat
-    - auríem tornejat
-    - auríetz tornejat
-    - aurien tornejat
   imperatiu:
     present:
     - torneja
@@ -102,4 +87,19 @@ conjugations:
     - auéssem tornejat
     - auéssetz tornejat
     - auessen tornejat
+  subjunctiu:
+    present:
+    - tornejaria
+    - tornejaries
+    - tornejarie
+    - tornejaríem
+    - tornejaríetz
+    - tornejarien
+    passat compausat:
+    - auria tornejat
+    - auries tornejat
+    - aurie tornejat
+    - auríem tornejat
+    - auríetz tornejat
+    - aurien tornejat
 notes: ''

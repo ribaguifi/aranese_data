@@ -43,7 +43,7 @@ conjugations:
     - auec reelegit
     - auérem reelegit
     - auéretz reelegit
-    - auren reelegit
+    - aueren reelegit
     futur:
     - reelegirè
     - reelegiràs
@@ -55,9 +55,24 @@ conjugations:
     - aurè reelegit
     - auràs reelegit
     - aurà reelegit
-    - aurem reelegit
-    - auretz reelegit
+    - auram reelegit
+    - auratz reelegit
     - auràn reelegit
+  subjunctiu:
+    present:
+    - reelegiria
+    - reelegiries
+    - reelegirie
+    - reelegiríem
+    - reelegiríetz
+    - reelegirien
+    passat compausat:
+    - auria reelegit
+    - auries reelegit
+    - aurie reelegit
+    - auríem reelegit
+    - auríetz reelegit
+    - aurien reelegit
   imperatiu:
     present:
     - reelegisca
@@ -87,19 +102,4 @@ conjugations:
     - auéssem reelegit
     - auéssetz reelegit
     - auessen reelegit
-  subjunctiu:
-    present:
-    - reelegiria
-    - reelegiries
-    - reelegirie
-    - reelegiríem
-    - reelegiríetz
-    - reelegirien
-    passat compausat:
-    - auria reelegit
-    - auries reelegit
-    - aurie reelegit
-    - auríem reelegit
-    - auríetz reelegit
-    - aurien reelegit
 notes: ''

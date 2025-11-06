@@ -36,14 +36,14 @@ conjugations:
     - premec
     - premérem
     - preméretz
-    - preméren
+    - premeren
     preterit anterior:
     - auí premut
     - auís premut
     - auec premut
     - auérem premut
     - auéretz premut
-    - auren premut
+    - aueren premut
     futur:
     - premerè
     - premeràs
@@ -55,8 +55,8 @@ conjugations:
     - aurè premut
     - auràs premut
     - aurà premut
-    - aurem premut
-    - auretz premut
+    - auram premut
+    - auratz premut
     - auràn premut
   subjunctiu:
     present:
@@ -76,10 +76,10 @@ conjugations:
   imperatiu:
     present:
     - prema
-    - premes
+    - prem
     - preme
-    - premam
-    - prematz
+    - premem o premam
+    - premetz
     - premen
     passat compausat:
     - aja premut

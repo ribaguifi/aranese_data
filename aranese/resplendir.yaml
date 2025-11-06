@@ -43,7 +43,7 @@ conjugations:
     - auec resplendit
     - auérem resplendit
     - auéretz resplendit
-    - auren resplendit
+    - aueren resplendit
     futur:
     - resplendirè
     - resplendiràs
@@ -55,9 +55,24 @@ conjugations:
     - aurè resplendit
     - auràs resplendit
     - aurà resplendit
-    - aurem resplendit
-    - auretz resplendit
+    - auram resplendit
+    - auratz resplendit
     - auràn resplendit
+  subjunctiu:
+    present:
+    - resplendiria
+    - resplendiries
+    - resplendirie
+    - resplendiríem
+    - resplendiríetz
+    - resplendirien
+    passat compausat:
+    - auria resplendit
+    - auries resplendit
+    - aurie resplendit
+    - auríem resplendit
+    - auríetz resplendit
+    - aurien resplendit
   imperatiu:
     present:
     - resplendisca
@@ -87,19 +102,4 @@ conjugations:
     - auéssem resplendit
     - auéssetz resplendit
     - auessen resplendit
-  subjunctiu:
-    present:
-    - resplendiria
-    - resplendiries
-    - resplendirie
-    - resplendiríem
-    - resplendiríetz
-    - resplendirien
-    passat compausat:
-    - auria resplendit
-    - auries resplendit
-    - aurie resplendit
-    - auríem resplendit
-    - auríetz resplendit
-    - aurien resplendit
 notes: ''

@@ -43,7 +43,7 @@ conjugations:
     - auec semblat
     - auérem semblat
     - auéretz semblat
-    - auren semblat
+    - aueren semblat
     futur:
     - semblarè
     - semblaràs
@@ -55,24 +55,9 @@ conjugations:
     - aurè semblat
     - auràs semblat
     - aurà semblat
-    - aurem semblat
-    - auretz semblat
+    - auram semblat
+    - auratz semblat
     - auràn semblat
-  subjunctiu:
-    present:
-    - semblaria
-    - semblaries
-    - semblarie
-    - semblaríem
-    - semblaríetz
-    - semblarien
-    passat compausat:
-    - auria semblat
-    - auries semblat
-    - aurie semblat
-    - auríem semblat
-    - auríetz semblat
-    - aurien semblat
   imperatiu:
     present:
     - sembla
@@ -102,4 +87,19 @@ conjugations:
     - auéssem semblat
     - auéssetz semblat
     - auessen semblat
+  subjunctiu:
+    present:
+    - semblaria
+    - semblaries
+    - semblarie
+    - semblaríem
+    - semblaríetz
+    - semblarien
+    passat compausat:
+    - auria semblat
+    - auries semblat
+    - aurie semblat
+    - auríem semblat
+    - auríetz semblat
+    - aurien semblat
 notes: ''
